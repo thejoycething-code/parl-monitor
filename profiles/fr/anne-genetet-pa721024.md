@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
@@ -85,10 +85,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 45 of 173 sitting(s) (127 excused or with a reason given), 2025-01-29 to 2026-10-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 45 of 174 sitting(s) (128 excused or with a reason given), 2025-01-29 to 2026-11-04.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 11 of 32 sitting(s), 2025-03-25 to 2025-09-04.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 14 sitting(s), 2026-06-09 to 2026-11-04.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 12 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2024-10-16.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 12 sitting(s), 2026-06-09 to 2026-10-28.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 6 sitting(s), 2025-03-26 to 2026-06-17.
 - **Commission des affaires sociales**: attended 3 of 3 sitting(s), 2026-04-15 to 2026-04-15.

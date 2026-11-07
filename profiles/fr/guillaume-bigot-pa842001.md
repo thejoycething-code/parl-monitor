@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (97)
 
@@ -69,7 +69,7 @@ The latest 20:
 
 ## Committees and groups (8)
 
-- **Committees:** Commission des affaires étrangères (Membre, since 20 July 2024); Commission des affaires européennes (Membre, since 12 October 2024).
+- **Committees:** Commission des affaires étrangères (Membre, since 5 November 2026); Commission des affaires européennes (Membre, since 12 October 2024).
 - **Cross-party groups:** Énergies durables et hydrogène (Membre, since 28 January 2025); Enjeux frontaliers et transfrontaliers (Membre, since 28 January 2025).
 - **Delegations:** **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Membre, since 20 September 2024)** (on our ground: the women's rights delegation); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Vice-Président, since 6 March 2025).
 - **Other bodies:** Conseil national du développement et de la solidarité internationale (Membre titulaire, since 6 November 2024).
@@ -95,9 +95,10 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires étrangères**: attended 86 of 183 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-10-28.
-- **Commission des affaires européennes**: attended 23 of 75 sitting(s), 2024-10-16 to 2026-10-28.
+- **Commission des affaires européennes**: attended 23 of 76 sitting(s), 2024-10-16 to 2026-11-04.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 1 of 44 sitting(s), 2024-10-02 to 2026-10-27.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 4 sitting(s), 2025-11-07 to 2026-09-29.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 3 sitting(s), 2026-11-04 to 2026-11-04.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 2 sitting(s), 2024-11-13 to 2025-02-18.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-04-08 to 2026-04-08.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-02-18 to 2025-02-18.

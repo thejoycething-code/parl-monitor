@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 16 April 2026).
+- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 16 April 2026).
 
 ## Votes on our ground (1110)
 
@@ -95,13 +95,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 84 of 173 sitting(s) (45 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires étrangères**: attended 86 of 175 sitting(s) (45 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 20 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission des affaires sociales**: attended 20 of 32 sitting(s) (1 excused or with a reason given), 2025-04-01 to 2026-04-02.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 14 of 27 sitting(s), 2024-10-31 to 2025-04-01.
-- **Délégation aux droits des enfants**: attended 5 of 21 sitting(s) (1 excused or with a reason given), 2025-05-07 to 2026-10-28.
+- **Délégation aux droits des enfants**: attended 6 of 22 sitting(s) (1 excused or with a reason given), 2025-05-07 to 2026-11-04.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 6 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des affaires économiques**: attended 1 of 5 sitting(s), 2025-05-16 to 2025-06-10.
+- **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

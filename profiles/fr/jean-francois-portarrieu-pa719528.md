@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 31 October 2024, last 20 October 2026).
+- Recorded at votes in the store: HOR (first 31 October 2024, last 4 November 2026).
 
 ## Votes on our ground (50)
 
@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 77 of 175 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires étrangères**: attended 78 of 177 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 4 sitting(s), 2026-04-08 to 2026-04-08.
 - **Commission des affaires économiques**: attended 2 of 3 sitting(s), 2025-04-30 to 2025-05-21.

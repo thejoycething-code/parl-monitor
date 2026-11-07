@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -60,7 +60,7 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** Commission des affaires économiques (Membre, since 8 October 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 5 November 2026).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 11 March 2025)** (on our ground: a study group on Christians in the East or the Holy See); Gastronomie, métiers de bouche et arts de la table (Membre, since 29 January 2025); Grande distribution et grande consommation (Membre, since 24 February 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Conseil national de l'alimentation (Membre titulaire, since 6 November 2024).
 
@@ -82,8 +82,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 48 of 249 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-10-28.
-- **Commission des affaires sociales**: attended 1 of 4 sitting(s), 2026-04-08 to 2026-10-07.
+- **Commission des affaires économiques**: attended 48 of 251 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-11-03.
+- **Commission des affaires sociales**: attended 1 of 6 sitting(s), 2026-04-08 to 2026-11-04.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 4 sitting(s), 2025-07-09 to 2025-10-22.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 3 of 4 sitting(s), 2024-12-11 to 2026-09-23.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 2 sitting(s), 2025-10-21 to 2025-10-21.

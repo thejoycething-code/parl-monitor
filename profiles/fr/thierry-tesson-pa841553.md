@@ -16,12 +16,12 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 30 October 2026).
+- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026).
 
 ## Votes on our ground (280)
 
@@ -83,12 +83,12 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission de la défense nationale et des forces armées**: attended 66 of 124 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-04-01.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 23 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 1 of 54 sitting(s), 2025-06-18 to 2025-11-27.
-- **Commission des affaires culturelles et de l'éducation**: attended 31 of 52 sitting(s), 2025-10-15 to 2026-10-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 31 of 53 sitting(s), 2025-10-15 to 2026-11-04.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 6 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 1 of 43 sitting(s), 2025-03-20 to 2025-07-09.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 1 of 41 sitting(s), 2026-06-17 to 2026-10-14.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 17 sitting(s), 2024-10-03 to 2026-10-13.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 5 of 12 sitting(s), 2026-06-09 to 2026-10-28.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 6 of 14 sitting(s), 2026-06-09 to 2026-11-04.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 9 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-02-18 to 2025-02-18.

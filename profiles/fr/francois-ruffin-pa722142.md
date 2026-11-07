@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
@@ -68,7 +68,7 @@ The latest 20:
 
 ## Committees and groups (2)
 
-- **Committees:** Commission des affaires économiques (Membre, since 22 October 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 7 November 2026).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -89,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 36 of 194 sitting(s) (27 excused or with a reason given), 2024-10-24 to 2026-10-28.
+- **Commission des affaires économiques**: attended 36 of 197 sitting(s) (30 excused or with a reason given), 2024-10-24 to 2026-11-04.
 - **Commission de la défense nationale et des forces armées**: attended 12 of 43 sitting(s), 2024-07-20 to 2026-10-21.
 - **Commission des affaires sociales**: attended 9 of 10 sitting(s), 2024-10-16 to 2026-10-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 7 sitting(s), 2025-10-20 to 2026-06-03.

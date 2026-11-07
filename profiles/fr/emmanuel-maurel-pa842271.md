@@ -16,14 +16,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); GDR (1
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 8 October 2024, last 30 October 2026).
+- Recorded at votes in the store: GDR (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (16)
 
@@ -55,7 +55,7 @@ Every vote:
 
 ## Committees and groups (10)
 
-- **Committees:** Commission des affaires européennes (Membre, since 5 June 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 27 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** Commission des affaires européennes (Membre, since 5 June 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 5 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** Cinéma et production audiovisuelle (Membre, since 15 January 2025); Cinéma et production audiovisuelle (Vice-Président, since 10 February 2025); Francophonie (Membre, since 15 January 2025).
 - **Delegations:** Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre du Bureau, since 17 June 2025).
 - **Other bodies:** Comité de suivi chargé de veiller au suivi de la mise en œuvre et à l'évaluation des mesures de soutien financier aux entreprises confrontées à l'épidémie de covid-19 et aux perturbations économiques engendrées par les conséquences de l'agression de la Russie contre l'Ukraine (Membre titulaire, since 27 November 2024); Comité de surveillance des investissements d'avenir (Membre titulaire, since 6 November 2024).
@@ -77,14 +77,14 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 101 of 291 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-29.
+- **Commission des affaires européennes**: attended 10 of 64 sitting(s), 2024-11-20 to 2026-11-04.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 28 of 64 sitting(s), 2025-11-12 to 2026-04-27.
-- **Commission des affaires européennes**: attended 10 of 63 sitting(s), 2024-11-20 to 2026-10-28.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 9 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 2 of 23 sitting(s), 2025-04-08 to 2026-10-14.
+- **Commission des affaires étrangères**: attended 6 of 11 sitting(s), 2025-11-05 to 2026-11-04.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 4 of 11 sitting(s), 2024-11-07 to 2025-04-08.
-- **Commission des affaires étrangères**: attended 5 of 10 sitting(s), 2025-11-05 to 2026-06-03.
-- **Commission des affaires culturelles et de l'éducation**: attended 5 of 6 sitting(s), 2026-05-20 to 2026-06-10.
+- **Commission des affaires culturelles et de l'éducation**: attended 6 of 7 sitting(s), 2026-05-20 to 2026-11-04.
 - **Commission des affaires économiques**: attended 3 of 5 sitting(s), 2025-05-13 to 2026-04-08.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 1 sitting(s), 2026-10-01 to 2026-10-01.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances pour 2025**: attended 1 of 1 sitting(s), 2025-01-30 to 2025-01-30.

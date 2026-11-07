@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 13 October 2026, last 28 October 2026).
+- Recorded at votes in the store: HOR (first 13 October 2026, last 4 November 2026).
 
 ## Votes on our ground (1)
 
@@ -42,7 +42,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 7 sitting(s), 2026-10-19 to 2026-10-29.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 13 sitting(s), 2026-10-19 to 2026-11-04.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

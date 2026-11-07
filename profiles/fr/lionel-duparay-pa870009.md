@@ -16,7 +16,7 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 13 November 2025, last 29 October 2026).
+- Recorded at votes in the store: DR (first 13 November 2025, last 4 November 2026).
 
 ## Votes on our ground (364)
 
@@ -70,13 +70,14 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 52 of 92 sitting(s) (2 excused or with a reason given), 2025-11-19 to 2026-10-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 53 of 93 sitting(s) (2 excused or with a reason given), 2025-11-19 to 2026-11-04.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 5 of 10 sitting(s) (2 excused or with a reason given), 2026-04-02 to 2026-10-22.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 7 sitting(s), 2026-01-08 to 2026-01-10.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 6 sitting(s), 2026-04-08 to 2026-04-22.
 - **Commission des affaires économiques**: attended 4 of 4 sitting(s), 2026-09-21 to 2026-09-22.
 - **Commission des affaires sociales**: attended 1 of 3 sitting(s) (2 excused or with a reason given), 2025-11-26 to 2026-10-07.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 2 sitting(s), 2026-06-16 to 2026-07-07.
+- **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à l'organisation, à la gestion et au financement du sport professionnel**: attended 1 of 1 sitting(s), 2026-07-08 to 2026-07-08.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

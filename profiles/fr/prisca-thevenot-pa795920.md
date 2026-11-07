@@ -25,7 +25,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 27 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (365)
 
@@ -67,12 +67,12 @@ The latest 20:
 |---|---|---|---|---|
 | 30 Jun 2025 | [Protéger les personnes engagées dans un projet parental des discriminations au travail](https://www.assemblee-nationale.fr/dyn/17/dossiers/proteger_personnes_engagees_projet_parental_discriminations_travail) | DLR5L17N50689 | first author (initiator of the dossier) | surrogacy and embryology |
 
-## Committees and groups (11)
+## Committees and groups (9)
 
 - **Committees:** **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires culturelles et de l'éducation (Membre, since 17 June 2026).
 - **Cross-party groups:** Antisémitisme (Membre, since 23 January 2025); Francophonie (Membre, since 23 January 2025).
 - **Delegations:** **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Membre, since 2 October 2024)** (on our ground: the women's rights delegation); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre du Bureau, since 10 March 2025).
-- **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil d'administration de la société Radio-France (Membre titulaire, since 2 October 2024); Mission d'information sur la santé des femmes (Co-rapporteur, since 1 April 2026); Mission d'information sur la santé des femmes (Membre, since 1 April 2026).
+- **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil d'administration de la société Radio-France (Membre titulaire, since 2 October 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -95,7 +95,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 70 of 186 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 71 of 187 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 0 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 11 of 44 sitting(s), 2024-10-02 to 2026-10-27.
 - **Commission des affaires sociales**: attended 21 of 34 sitting(s), 2024-10-21 to 2025-11-26.
@@ -103,7 +103,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 0 of 12 sitting(s), 2025-01-30 to 2025-04-02.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 10 sitting(s), 2024-11-13 to 2026-03-25.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 4 of 10 sitting(s), 2026-06-23 to 2026-07-15.
-- **Commission des affaires étrangères**: attended 1 of 5 sitting(s), 2024-10-09 to 2025-07-08.
+- **Commission des affaires étrangères**: attended 2 of 6 sitting(s), 2024-10-09 to 2026-11-04.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 3 sitting(s), 2025-12-22 to 2025-12-23.
 - **Commission des affaires économiques**: attended 1 of 2 sitting(s), 2025-01-13 to 2025-01-13.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2025-12-03 to 2025-12-03.

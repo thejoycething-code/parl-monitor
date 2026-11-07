@@ -16,7 +16,7 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 13 November 2025, last 30 October 2026).
+- Recorded at votes in the store: HOR (first 13 November 2025, last 4 November 2026).
 
 ## Votes on our ground (357)
 
@@ -60,15 +60,16 @@ The latest 20:
 
 337 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (1)
+## Committees and groups (2)
 
 - **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 13 May 2026).
+- **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 5 November 2026)** (on our ground: a study group on Christians in the East or the Holy See).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 47 of 65 sitting(s) (4 excused or with a reason given), 2025-11-19 to 2026-10-28.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 48 of 66 sitting(s) (4 excused or with a reason given), 2025-11-19 to 2026-11-03.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 3 of 33 sitting(s) (1 excused or with a reason given), 2026-01-06 to 2026-06-02.
 - **Commission des affaires économiques**: attended 4 of 5 sitting(s), 2026-05-04 to 2026-05-06.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-06-24 to 2026-06-24.

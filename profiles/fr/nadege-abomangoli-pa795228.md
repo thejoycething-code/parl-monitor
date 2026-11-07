@@ -26,7 +26,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (379)
 
@@ -123,7 +123,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 40 of 168 sitting(s) (125 excused or with a reason given), 2024-09-11 to 2026-10-28.
+- **Commission des affaires étrangères**: attended 40 of 170 sitting(s) (127 excused or with a reason given), 2024-09-11 to 2026-11-04.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 7 of 52 sitting(s), 2025-12-18 to 2026-04-27.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 1 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 1 of 32 sitting(s), 2025-03-25 to 2025-09-04.

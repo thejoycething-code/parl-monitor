@@ -16,12 +16,12 @@ Group spells, as the source dates them: NI (10 April 2026 to 10 April 2026); SOC
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 13 April 2026, last 30 October 2026).
+- Recorded at votes in the store: SOC (first 13 April 2026, last 4 November 2026).
 
 ## Votes on our ground (196)
 
@@ -59,16 +59,18 @@ The latest 20:
 
 ## Committees and groups (3)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 1 September 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 4 November 2026).
 - **Cross-party groups:** **Discriminations et LGBTQI-phobies (Co-Président, since 27 May 2026)** (on our ground: the study group on LGBTQI discrimination); **Discriminations et LGBTQI-phobies (Membre, since 27 May 2026)** (on our ground: the study group on LGBTQI discrimination).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 25 of 44 sitting(s) (2 excused or with a reason given), 2026-04-13 to 2026-10-28.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 3 sitting(s), 2026-07-21 to 2026-07-21.
+- **Commission des affaires culturelles et de l'éducation**: attended 26 of 45 sitting(s) (2 excused or with a reason given), 2026-04-13 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 4 sitting(s), 2026-07-21 to 2026-11-03.
+- **Commission des affaires économiques**: attended 1 of 2 sitting(s), 2026-11-03 to 2026-11-03.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2026-05-19 to 2026-10-07.
+- **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 1 of 1 sitting(s), 2026-04-27 to 2026-04-27.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 1 of 1 sitting(s), 2026-09-07 to 2026-09-07.
 

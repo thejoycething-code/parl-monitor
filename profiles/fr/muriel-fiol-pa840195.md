@@ -16,21 +16,23 @@ Group spells, as the source dates them: RN (8 October 2026 to now).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 8 October 2026, last 29 October 2026).
+- Recorded at votes in the store: RN (first 8 October 2026, last 4 November 2026).
 
-## Committees and groups (1)
+## Committees and groups (5)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 8 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 7 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Cross-party groups:** Cheval (Membre, since 3 November 2026); Déserts médicaux et accès aux soins (Membre, since 3 November 2026); Santé mentale (Membre, since 6 November 2026); Vigne, vin et œnologie (Membre, since 3 November 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 15 of 16 sitting(s), 2026-10-12 to 2026-10-28.
+- **Commission des affaires sociales**: attended 18 of 19 sitting(s), 2026-10-12 to 2026-11-04.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

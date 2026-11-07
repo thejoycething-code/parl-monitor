@@ -18,7 +18,7 @@ Group spells, as the source dates them: SOC (25 June 2002 to 19 June 2007); NI (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
@@ -75,7 +75,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission de la défense nationale et des forces armées**: attended 84 of 187 sitting(s) (24 excused or with a reason given), 2024-07-20 to 2026-10-28.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 12 of 12 sitting(s), 2026-06-09 to 2026-10-28.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 13 of 14 sitting(s), 2026-06-09 to 2026-11-04.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-09-30 to 2026-09-30.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

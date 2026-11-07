@@ -16,7 +16,7 @@ Group spells, as the source dates them: NI (24 January 2025 to 24 January 2025);
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (24 January 2025 to 24 January 2025);
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 27 January 2025, last 29 October 2026).
+- Recorded at votes in the store: EPR (first 27 January 2025, last 4 November 2026).
 
 ## Votes on our ground (115)
 
@@ -86,9 +86,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 69 of 139 sitting(s), 2025-03-11 to 2026-10-28.
+- **Commission des affaires économiques**: attended 71 of 144 sitting(s), 2025-03-11 to 2026-11-04.
 - **Commission des affaires sociales**: attended 45 of 71 sitting(s), 2025-01-27 to 2026-10-15.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 3 of 14 sitting(s), 2026-07-21 to 2026-10-27.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 3 of 15 sitting(s), 2026-07-21 to 2026-11-03.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 9 sitting(s), 2025-02-19 to 2025-11-12.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 8 of 9 sitting(s), 2025-03-19 to 2025-04-08.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 6 sitting(s), 2025-03-12 to 2026-04-01.

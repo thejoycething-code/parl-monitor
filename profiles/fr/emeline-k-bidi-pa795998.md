@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR -
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
@@ -25,7 +25,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR -
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: GDR (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (128)
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 57 of 175 sitting(s) (106 excused or with a reason given), 2024-07-20 to 2026-10-29.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 58 of 181 sitting(s) (109 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Délégation aux outre-mer**: attended 8 of 23 sitting(s), 2024-10-02 to 2026-10-29.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 19 sitting(s) (4 excused or with a reason given), 2024-10-31 to 2026-10-23.
 - **Commission des affaires économiques**: attended 3 of 12 sitting(s), 2024-10-30 to 2026-07-08.

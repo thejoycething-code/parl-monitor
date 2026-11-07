@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
@@ -26,7 +26,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (511)
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 108 of 206 sitting(s) (95 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires sociales**: attended 108 of 209 sitting(s) (98 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **PO847238**: attended 5 of 33 sitting(s), 2024-10-09 to 2026-07-08.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 7 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 8 sitting(s), 2025-02-19 to 2026-05-06.

@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
@@ -27,7 +27,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (824)
 
@@ -65,7 +65,7 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 22 October 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 7 November 2026).
 - **Cross-party groups:** Groupe d'études à vocation internationale France-Syrie (Membre, since 24 February 2025); Kurdes (Membre, since 15 January 2025).
 - **Delegations:** Délégation française à l'Assemblée parlementaire du Conseil de l'Europe (Membre titulaire, since 15 October 2024).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Mission d'information sur l'ouverture de la voie du Nord et les enjeux de défense (Co-rapporteur, since 8 April 2026); Mission d'information sur l'ouverture de la voie du Nord et les enjeux de défense (Membre, since 8 April 2026).

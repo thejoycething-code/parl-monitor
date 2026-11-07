@@ -16,14 +16,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 29 July 2024); LIOT (
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 22 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LIOT (first 22 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (196)
 
@@ -94,7 +94,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 77 of 139 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 77 of 140 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-03.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 43 of 52 sitting(s) (8 excused or with a reason given), 2025-06-24 to 2026-02-11.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 16 of 32 sitting(s) (1 excused or with a reason given), 2025-03-25 to 2025-09-04.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 13 of 20 sitting(s), 2026-09-07 to 2026-10-01.

@@ -17,13 +17,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (17)
 
@@ -88,8 +88,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 68 of 173 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-10-28.
-- **Commission des affaires européennes**: attended 16 of 69 sitting(s) (3 excused or with a reason given), 2024-10-02 to 2026-10-28.
+- **Commission des affaires étrangères**: attended 69 of 175 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires européennes**: attended 16 of 70 sitting(s) (3 excused or with a reason given), 2024-10-02 to 2026-11-04.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 0 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 0 of 41 sitting(s), 2025-01-16 to 2025-05-20.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 2 of 11 sitting(s), 2024-11-07 to 2025-04-08.

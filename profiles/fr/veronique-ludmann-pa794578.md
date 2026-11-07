@@ -16,13 +16,13 @@ Group spells, as the source dates them: NI (2 March 2026 to 22 March 2026); HOR 
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 1 April 2026, last 29 October 2026).
+- Recorded at votes in the store: HOR (first 1 April 2026, last 4 November 2026).
 
 ## Votes on our ground (45)
 
@@ -68,9 +68,10 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 36 of 53 sitting(s), 2026-03-24 to 2026-10-28.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 5 of 12 sitting(s), 2026-06-09 to 2026-10-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 37 of 54 sitting(s), 2026-03-24 to 2026-11-04.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 7 of 14 sitting(s), 2026-06-09 to 2026-11-04.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 8 of 10 sitting(s), 2026-06-23 to 2026-07-15.
+- **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

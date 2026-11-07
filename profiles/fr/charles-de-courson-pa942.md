@@ -17,13 +17,13 @@ Group spells, as the source dates them: UDF (25 June 2002 to 19 June 2007); NI (
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 14 October 2024, last 28 October 2026).
+- Recorded at votes in the store: LIOT (first 14 October 2024, last 4 November 2026).
 
 ## Votes on our ground (88)
 
@@ -94,7 +94,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 207 of 315 sitting(s) (27 excused or with a reason given), 2024-07-20 to 2026-10-29.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 210 of 318 sitting(s) (27 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 38 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission des affaires économiques**: attended 7 of 9 sitting(s), 2025-04-30 to 2026-09-22.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s), 2024-11-05 to 2024-11-19.

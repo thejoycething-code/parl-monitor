@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -80,7 +80,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 54 of 120 sitting(s) (20 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 54 of 121 sitting(s) (20 excused or with a reason given), 2024-07-20 to 2026-11-03.
 - **Commission des affaires économiques**: attended 14 of 27 sitting(s) (1 excused or with a reason given), 2024-11-27 to 2025-11-26.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 8 sitting(s) (1 excused or with a reason given), 2024-11-27 to 2025-12-03.
 - **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2026-02-03 to 2026-02-03.

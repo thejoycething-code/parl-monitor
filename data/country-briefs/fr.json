@@ -3,13 +3,14 @@
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell",
    "2026-10-19 tools/country_briefs.py refreshed by the builder",
-   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-07 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "668d1d85a21cf53b71d09d26e9b96e10190cff1ce0e3a967e45feba4a9c5096f",
+  "content": "0917c5abbed39fdf89cbfcf4683cc76779825a75beaf6b9290a8bb15974affe9",
   "generated": "2026-10-17",
   "key": "DLR5L17N55079",
   "ready": false,
-  "sha": "a5dd54508ac14ad2eb3b70f522faaef61c19c4d7da11aeadd28b19d07ae4f1bd",
+  "sha": "fa7b91cabc85f9508013062003681ab1a5dc71db09668be6335a42b23c33c05f",
   "title": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation"
  },
  "fr-examen-du-texte-ruanr5l17s2027idc461417pt37880": {
@@ -38,6 +39,17 @@
   "sha": "f4cad41dbe2375bc32e95d8a98dbac36b4939ea1eddae27abad2bca6a96465a9",
   "title": "La nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans"
  },
+ "fr-necessite-pour-l-union-europeenne-de-se-doter-d-ruanr5l17s2027idc461513": {
+  "changelog": [
+   "2026-11-07 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "8cb4923d2b8d4586f005d77b5b35837c59409cf3f78301de5a8b76642c877dcb",
+  "generated": "2026-11-07",
+  "key": "RUANR5L17S2027IDC461513",
+  "ready": false,
+  "sha": "94c2f1a203d31a31095aecb43b47a039470aaf84b0a86bf0d6d44a6364b09b34",
+  "title": "Nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans (n° 3355) : examen de la proposition de résolution européenne (Mme Constance Le Grip, rapporteure) ;"
+ },
  "fr-nomination-de-rapporteur-ruanr5l17s2027idc461260pt37876": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell"
@@ -62,6 +74,17 @@
   "sha": "6a2631d0230784794c1d5dd5324e97f5de816f65e0baf521950b41eddd7be2bb",
   "title": "Proposition de loi visant à faciliter l'accès à l'interruption volontaire de grossesse"
  },
+ "fr-proposition-de-resolution-en-application-de-l-ar-sen-ppr26-137": {
+  "changelog": [
+   "2026-11-07 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "82db884d070394c580066a5c82f7361edac1b1f781a278ca9ba576c7052b4f88",
+  "generated": "2026-11-07",
+  "key": "SEN-ppr26-137",
+  "ready": false,
+  "sha": "d369a04376c204e2686e434d5b39ca519e39bc763cfc73599ef1deb159b98e90",
+  "title": "proposition de résolution en application de l'article 34-1 de la Constitution, visant à lutter contre la banalisation des discours de haine dans le débat public"
+ },
  "fr-proteger-les-mineurs-contre-les-dangers-des-rese-dlr5l17n54708": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
@@ -81,13 +104,14 @@
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
    "2026-10-17 tools/country_briefs.py refreshed by the builder",
-   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-07 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "32275277ff28778623ec7c7e4bd7703d35d4bbfbda9ade7e2b0ed3d2ac7c06c4",
+  "content": "72598cf6c11cab57b8ce0fa5a6fe07089a059b1045d1f64110de92287cb722bd",
   "generated": "2026-10-10",
   "key": "DLR5L17N55019",
   "ready": false,
-  "sha": "2198d15a3a1fca506c457202393224d9316f87967d745be0d54dd6e57bf54abc",
+  "sha": "faa9e9cc5e198ffaa1a4be9061447945e43961e5f8fc6117035116d89ecd0f35",
   "title": "Rapport d'information déposé en application de l'article 145 du règlement, par la commission des affaires culturelles et de l'éducation, en conclusion des travaux d'une mission d'information sur l’instruction en famille"
  },
  "fr-supprimer-la-clause-de-conscience-specifique-en-dlr5l17n54992": {

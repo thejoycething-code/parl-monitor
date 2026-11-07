@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (6)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 1 September 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 4 October 2024); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 4 October 2024); Commission du développement durable et de l'aménagement du territoire (Membre, since 7 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Delegations:** Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024).
 - **Other bodies:** Mission d'information sur l’évaluation de la mise en œuvre de la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic (Membre, since 17 December 2025); Mission d'information sur l’évaluation de la mise en œuvre de la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic (Rapporteur, since 17 December 2025).
 
@@ -99,7 +99,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 98 of 186 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-10-29.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 102 of 192 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 0 of 16 sitting(s) (1 excused or with a reason given), 2024-11-14 to 2026-10-13.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 7 sitting(s), 2025-04-02 to 2025-12-10.

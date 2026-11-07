@@ -16,13 +16,13 @@ Group spells, as the source dates them: NI (26 April 2026 to 26 April 2026); RN 
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 5 May 2026, last 29 October 2026).
+- Recorded at votes in the store: RN (first 5 May 2026, last 4 November 2026).
 
 ## Votes on our ground (60)
 
@@ -60,14 +60,14 @@ The latest 20:
 
 ## Committees and groups (9)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 16 June 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 5 September 2026)** (on our ground: a special committee on sexual violence or child protection).
+- **Committees:** **Commission des affaires sociales (Membre, since 7 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 5 September 2026)** (on our ground: a special committee on sexual violence or child protection).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 20 May 2026)** (on our ground: a study group on Christians in the East or the Holy See); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 11 June 2026)** (on our ground: a study group on Christians in the East or the Holy See); Commerce, artisanat et métiers d'art (Membre, since 20 May 2026); Impact des changements climatiques (Membre, since 20 May 2026); Littoral (Membre, since 20 May 2026); Tourisme et patrimoine (Membre, since 20 May 2026); Vigne, vin et œnologie (Membre, since 20 May 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 16 of 48 sitting(s), 2026-04-27 to 2026-10-29.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 19 of 54 sitting(s), 2026-04-27 to 2026-11-04.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 7 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2026-06-03 to 2026-10-13.
 - **Commission des affaires étrangères**: attended 0 of 2 sitting(s), 2026-06-10 to 2026-06-10.

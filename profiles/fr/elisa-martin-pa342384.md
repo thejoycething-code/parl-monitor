@@ -18,13 +18,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (263)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (9)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 27 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 23 September 2026)** (on our ground: a special committee on sexual violence or child protection).
+- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 23 September 2026)** (on our ground: a special committee on sexual violence or child protection); Commission de la défense nationale et des forces armées (Membre, since 7 November 2026).
 - **Cross-party groups:** **Racisme et discriminations raciales ou religieuses (Membre, since 23 January 2025)** (on our ground: the study group on racial and religious discrimination); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 19 December 2024); Prisons et conditions carcérales (Membre, since 19 December 2024).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 20 September 2024); Délégation aux collectivités territoriales et à la décentralisation (Secrétaire, since 3 October 2024).
 - **Other bodies:** Commission nationale consultative des droits de l'homme (Membre titulaire, since 6 November 2024); Mission d'information sur l’évaluation de la mise en œuvre de la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic (Membre, since 8 January 2026).
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 119 of 189 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-10-29.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 123 of 195 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 14 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 26 of 44 sitting(s), 2026-01-22 to 2026-06-09.

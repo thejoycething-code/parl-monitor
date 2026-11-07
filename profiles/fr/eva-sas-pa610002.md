@@ -17,7 +17,7 @@ Group spells, as the source dates them: Écolo (26 June 2012 to 19 May 2016); NI
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -25,7 +25,7 @@ Group spells, as the source dates them: Écolo (26 June 2012 to 19 May 2016); NI
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (193)
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 136 of 292 sitting(s) (70 excused or with a reason given), 2024-07-20 to 2026-10-26.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 137 of 295 sitting(s) (70 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 14 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission des affaires sociales**: attended 6 of 6 sitting(s), 2025-04-11 to 2026-02-04.
 - **Commission des affaires économiques**: attended 2 of 6 sitting(s) (3 excused or with a reason given), 2026-04-08 to 2026-10-28.

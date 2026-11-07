@@ -18,13 +18,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (237)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (3)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 22 October 2026).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 4 November 2026).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -91,8 +91,8 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission du développement durable et de l'aménagement du territoire**: attended 63 of 132 sitting(s), 2024-07-20 to 2026-10-28.
+- **Commission des affaires économiques**: attended 4 of 9 sitting(s), 2024-10-09 to 2026-11-03.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 9 sitting(s), 2024-10-30 to 2026-10-08.
-- **Commission des affaires économiques**: attended 3 of 7 sitting(s), 2024-10-09 to 2025-11-26.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 3 sitting(s), 2026-10-21 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 2 sitting(s), 2025-05-28 to 2025-05-28.
 

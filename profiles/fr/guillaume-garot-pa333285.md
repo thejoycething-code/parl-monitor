@@ -18,14 +18,14 @@ Group spells, as the source dates them: S.R.C. (27 June 2007 to 19 June 2012); S
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 27 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (480)
 
@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (8)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 4 December 2025).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 7 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
 - **Cross-party groups:** Attractivité économique et export (Membre, since 8 January 2025); Déserts médicaux et accès aux soins (Co-Président, since 28 January 2025); Déserts médicaux et accès aux soins (Membre, since 14 January 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 17 February 2025); Ruralité (Membre, since 8 January 2025).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 

@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (386)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (2)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 23 September 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 7 November 2026).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

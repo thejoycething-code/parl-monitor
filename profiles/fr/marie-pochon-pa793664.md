@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (66)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (30)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 1 October 2026); Commission du développement durable et de l'aménagement du territoire (Secrétaire, since 1 October 2026).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 4 November 2026); Commission du développement durable et de l'aménagement du territoire (Secrétaire, since 4 November 2026).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 20 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 15 January 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 15 January 2025); Déserts médicaux et accès aux soins (Membre, since 15 January 2025); Déserts médicaux et accès aux soins (Vice-Président, since 10 June 2025); Eau et biodiversité (Membre, since 15 January 2025); Élevage et pastoralisme (Membre, since 15 January 2025); Élevage et pastoralisme (Vice-Président, since 4 March 2025); Forêt et filière bois (Membre, since 15 January 2025); Forêt et filière bois (Secrétaire, since 18 February 2025); Groupe d’études à vocation internationale Corée du Nord (Membre, since 20 February 2025); Groupe d'études à vocation internationale France-Syrie (Membre, since 5 February 2025); Groupe d'études à vocation internationale France-Syrie (Vice-Président, since 5 February 2025); Impact des changements climatiques (Membre, since 15 January 2025); Kurdes (Membre, since 15 January 2025); Kurdes (Secrétaire, since 5 March 2025); Langues et cultures régionales (Membre, since 15 January 2025); Langues et cultures régionales (Vice-Président, since 12 February 2025); Montagne (Membre, since 15 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 15 January 2025); Ruralité (Membre, since 15 January 2025); Ruralité (Vice-Président, since 26 March 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 15 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Secrétaire, since 4 March 2025); Vigne, vin et œnologie (Membre, since 15 January 2025).
 - **Other bodies:** Comité de pilotage de l'Observatoire de la formation des prix et des marges des produits alimentaires (Membre titulaire, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Commission supérieure du numérique et des postes (Membre titulaire, since 27 November 2024).
 
@@ -111,7 +111,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission du développement durable et de l'aménagement du territoire**: attended 77 of 128 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-10-28.
-- **Commission des affaires économiques**: attended 23 of 30 sitting(s) (1 excused or with a reason given), 2024-09-25 to 2026-07-01.
+- **Commission des affaires économiques**: attended 25 of 32 sitting(s) (1 excused or with a reason given), 2024-09-25 to 2026-11-03.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 10 of 12 sitting(s), 2024-10-28 to 2026-10-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 9 sitting(s), 2025-03-03 to 2026-07-08.
 - **Commission des affaires sociales**: attended 6 of 7 sitting(s), 2025-02-05 to 2025-12-03.

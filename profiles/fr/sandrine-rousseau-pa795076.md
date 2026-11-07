@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
@@ -26,7 +26,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (854)
 
@@ -62,12 +62,12 @@ The latest 20:
 
 834 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (13)
+## Committees and groups (10)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 8 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission des affaires sociales (Secrétaire, since 8 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 7 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection).
 - **Cross-party groups:** Condition et bien-être des animaux (Membre, since 29 January 2025); Condition et bien-être des animaux (Vice-Président, since 4 March 2025); Santé mentale (Membre, since 18 February 2025); Santé mentale (Vice-Président, since 18 February 2025).
 - **Delegations:** **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Membre, since 20 September 2024)** (on our ground: the women's rights delegation).
-- **Other bodies:** Comité national de l'initiative française pour les récifs coralliens (Membre titulaire, since 6 November 2024); Mission d’information commune sur les suites à donner à l’affaire Le Scouarnec (Membre, since 8 April 2026); Mission d’information commune sur les suites à donner à l’affaire Le Scouarnec (Rapporteur, since 8 April 2026); Mission d'information sur la santé des femmes (Co-rapporteur, since 1 April 2026); Mission d'information sur la santé des femmes (Membre, since 1 April 2026).
+- **Other bodies:** Comité national de l'initiative française pour les récifs coralliens (Membre titulaire, since 6 November 2024); Mission d’information commune sur les suites à donner à l’affaire Le Scouarnec (Membre, since 8 April 2026); Mission d’information commune sur les suites à donner à l’affaire Le Scouarnec (Rapporteur, since 8 April 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 126 of 214 sitting(s), 2024-07-20 to 2026-10-28.
+- **Commission des affaires sociales**: attended 127 of 217 sitting(s), 2024-07-20 to 2026-11-04.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 6 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 46 of 49 sitting(s) (1 excused or with a reason given), 2024-10-22 to 2025-04-02.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 8 of 44 sitting(s), 2024-10-02 to 2026-10-27.

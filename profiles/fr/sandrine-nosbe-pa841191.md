@@ -16,14 +16,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NF
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (442)
 
@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (14)
 
-- **Committees:** Commission des affaires économiques (Membre, since 27 October 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 5 November 2026).
 - **Cross-party groups:** Condition et bien-être des animaux (Membre, since 29 January 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 29 January 2025); Eau et biodiversité (Membre, since 29 January 2025); Handicap et inclusion (Membre, since 29 January 2025); Logement et écoconstruction (Membre, since 29 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 29 January 2025); Ruralité (Membre, since 29 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 29 January 2025).
 - **Delegations:** Délégation aux outre-mer (Membre, since 20 September 2024); Délégation aux outre-mer (Secrétaire, since 2 October 2024).
 - **Other bodies:** Commission de la modernisation de la diffusion audiovisuelle (Membre titulaire, since 24 September 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil d'administration du Fonds national des aides à la pierre (Membre titulaire, since 6 November 2024).
@@ -83,10 +83,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 134 of 254 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires économiques**: attended 137 of 257 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 7 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Délégation aux outre-mer**: attended 8 of 23 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-29.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 12 of 17 sitting(s), 2024-09-25 to 2026-10-26.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 14 of 20 sitting(s), 2024-09-25 to 2026-11-04.
 - **Commission des affaires sociales**: attended 12 of 13 sitting(s), 2025-02-12 to 2026-06-09.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 10 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 9 of 9 sitting(s), 2024-10-30 to 2026-06-17.

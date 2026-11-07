@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 14 October 2024, last 30 October 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 14 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (134)
 
@@ -82,8 +82,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 115 of 279 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-28.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 6 sitting(s), 2024-11-04 to 2026-10-14.
+- **Commission des affaires économiques**: attended 118 of 284 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 7 sitting(s), 2024-11-04 to 2026-11-04.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2025-06-04 to 2025-06-04.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi de simplification du droit de l’urbanisme et du logement**: attended 1 of 1 sitting(s), 2025-07-03 to 2025-07-03.

@@ -17,13 +17,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: HOR (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (45)
 
@@ -59,10 +59,10 @@ The latest 20:
 
 25 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (6)
 
 - **Committees:** **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires étrangères (Membre, since 27 March 2026).
-- **Cross-party groups:** Groupe d'études à vocation internationale Taïwan (Membre, since 1 October 2026).
+- **Cross-party groups:** Groupe d'études à vocation internationale Taïwan (Membre, since 1 October 2026); Handicap et inclusion (Membre, since 4 November 2026).
 - **Other bodies:** Mission d'information sur la vulnérabilité des détroits et passages maritimes (Co-rapporteur, since 23 September 2026); Mission d'information sur la vulnérabilité des détroits et passages maritimes (Membre, since 23 September 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 34 of 47 sitting(s), 2024-10-23 to 2026-10-28.
+- **Commission des affaires étrangères**: attended 34 of 49 sitting(s), 2024-10-23 to 2026-11-04.
 - **Commission des affaires sociales**: attended 2 of 11 sitting(s), 2024-07-20 to 2024-10-22.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 6 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-09-30 to 2026-09-30.

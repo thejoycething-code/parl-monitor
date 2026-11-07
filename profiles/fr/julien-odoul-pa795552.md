@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 23 October 2024, last 29 October 2026).
+- Recorded at votes in the store: RN (first 23 October 2024, last 4 November 2026).
 
 ## Votes on our ground (134)
 
@@ -91,10 +91,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 60 of 180 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 60 of 181 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission des affaires sociales**: attended 12 of 26 sitting(s) (1 excused or with a reason given), 2025-04-09 to 2026-02-11.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 4 of 20 sitting(s), 2025-07-02 to 2025-12-10.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 12 sitting(s), 2026-06-09 to 2026-10-28.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 14 sitting(s), 2026-06-09 to 2026-11-04.
 - **Commission des affaires européennes**: attended 1 of 2 sitting(s), 2025-07-02 to 2025-07-09.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-10-26 to 2026-10-26.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à l'organisation, à la gestion et au financement du sport professionnel**: attended 0 of 1 sitting(s), 2026-07-08 to 2026-07-08.

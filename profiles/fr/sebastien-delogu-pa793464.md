@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (188)
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 34 of 136 sitting(s), 2024-07-20 to 2026-10-14.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 13 of 71 sitting(s) (6 excused or with a reason given), 2025-09-24 to 2026-10-28.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 13 of 72 sitting(s) (6 excused or with a reason given), 2025-09-24 to 2026-11-03.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 9 sitting(s), 2024-11-20 to 2025-03-07.
 - **Commission des affaires économiques**: attended 1 of 5 sitting(s), 2025-01-29 to 2026-10-13.
 - **Commission des affaires sociales**: attended 3 of 4 sitting(s), 2024-09-18 to 2025-03-05.

@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LIOT 
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 22 October 2024, last 27 October 2026).
+- Recorded at votes in the store: LIOT (first 22 October 2024, last 4 November 2026).
 
 ## Votes on our ground (419)
 
@@ -60,9 +60,9 @@ The latest 20:
 
 399 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (10)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 8 September 2026).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 8 September 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer l’effectivité des droits voisins des éditeurs et des agences de presse (Membre suppléant, since 3 November 2026).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 7 November 2024).
 - **Other bodies:** Mission d'information sur la situation de l'audiovisuel dans les outre-mer (Co-rapporteur, since 2 April 2026); Mission d'information sur la situation de l'audiovisuel dans les outre-mer (Membre, since 2 April 2026); mission d'information sur les éco-organismes et les éco-contributions (Membre, since 4 February 2026); Mission flash sur l’impact des taxes et redevances qui s’appliquent au transport aérien desservant les outre-mer (Co-rapporteur, since 12 February 2026); Mission flash sur l’impact des taxes et redevances qui s’appliquent au transport aérien desservant les outre-mer (Membre, since 12 February 2026); Office franco-québécois pour la jeunesse (Membre titulaire, since 6 November 2024).
 
@@ -81,7 +81,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 36 of 137 sitting(s) (85 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 37 of 138 sitting(s) (85 excused or with a reason given), 2024-07-20 to 2026-11-03.
 - **Délégation aux outre-mer**: attended 9 of 23 sitting(s) (3 excused or with a reason given), 2024-10-02 to 2026-10-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 7 sitting(s), 2025-06-18 to 2026-05-20.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 0 of 7 sitting(s) (7 excused or with a reason given), 2024-11-05 to 2024-11-19.
@@ -89,6 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires étrangères**: attended 0 of 4 sitting(s) (2 excused or with a reason given), 2025-03-19 to 2025-04-09.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 3 sitting(s), 2026-04-21 to 2026-04-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2025-11-12 to 2025-11-12.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer l’effectivité des droits voisins des éditeurs et des agences de presse**: attended 0 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 1 of 1 sitting(s), 2026-09-07 to 2026-09-07.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

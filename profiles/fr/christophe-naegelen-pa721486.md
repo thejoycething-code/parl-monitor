@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LC (2
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 22 October 2024, last 19 October 2026).
+- Recorded at votes in the store: LIOT (first 22 October 2024, last 4 November 2026).
 
 ## Votes on our ground (51)
 
@@ -100,10 +100,10 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires économiques**: attended 25 of 108 sitting(s) (2 excused or with a reason given), 2024-10-01 to 2026-06-24.
 - **Commission des affaires étrangères**: attended 24 of 75 sitting(s) (41 excused or with a reason given), 2025-10-02 to 2026-10-14.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 26 of 29 sitting(s) (1 excused or with a reason given), 2025-03-05 to 2025-07-02.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 23 sitting(s) (10 excused or with a reason given), 2025-04-09 to 2026-11-04.
 - **Commission des affaires sociales**: attended 17 of 21 sitting(s), 2025-01-22 to 2026-10-12.
 - **Commission des affaires culturelles et de l'éducation**: attended 13 of 19 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-06-24.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 17 sitting(s) (7 excused or with a reason given), 2025-04-09 to 2026-10-29.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 14 of 14 sitting(s), 2026-07-21 to 2026-10-27.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 15 of 15 sitting(s), 2026-07-21 to 2026-11-03.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 9 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 6 sitting(s), 2025-02-05 to 2026-10-21.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 4 sitting(s) (1 excused or with a reason given), 2025-05-13 to 2026-06-03.

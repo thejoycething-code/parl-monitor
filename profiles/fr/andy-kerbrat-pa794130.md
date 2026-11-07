@@ -18,14 +18,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (201)
 
@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (5)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 29 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 5 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
 - **Cross-party groups:** **Discriminations et LGBTQI-phobies (Membre, since 12 February 2026)** (on our ground: the study group on LGBTQI discrimination); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 12 February 2026); VIH et Sida (Membre, since 12 February 2026).
 - **Delegations:** Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024).
 
@@ -82,15 +82,15 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 56 of 139 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-10-29.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 56 of 141 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-11-02.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 0 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission des affaires européennes**: attended 1 of 14 sitting(s) (2 excused or with a reason given), 2024-10-16 to 2025-02-12.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 14 sitting(s), 2025-03-05 to 2026-10-28.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 13 sitting(s), 2024-11-27 to 2026-03-25.
 - **Commission des affaires étrangères**: attended 0 of 10 sitting(s), 2025-01-22 to 2026-01-21.
+- **Commission des affaires sociales**: attended 5 of 6 sitting(s), 2026-01-14 to 2026-11-04.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 4 sitting(s), 2024-10-02 to 2026-02-04.
 - **Commission des affaires économiques**: attended 0 of 4 sitting(s), 2025-02-19 to 2025-06-11.
-- **Commission des affaires sociales**: attended 2 of 3 sitting(s), 2026-01-14 to 2026-10-27.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 1 sitting(s), 2025-03-25 to 2025-03-25.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer la sécurité, la rétention administrative et la prévention des risques d'attentat**: attended 1 of 1 sitting(s), 2026-06-04 to 2026-06-04.
 

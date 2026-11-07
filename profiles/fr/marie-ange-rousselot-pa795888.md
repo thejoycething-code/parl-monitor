@@ -63,6 +63,7 @@ The latest 20:
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 3 sitting(s), 2025-02-12 to 2025-05-21.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2025-04-08 to 2025-04-08.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-05-21 to 2025-05-21.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer l’effectivité des droits voisins des éditeurs et des agences de presse**: attended 0 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (17 June 2012 to 19 June 2012); NI (2
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
@@ -26,7 +26,7 @@ Group spells, as the source dates them: NI (17 June 2012 to 19 June 2012); NI (2
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (328)
 
@@ -106,7 +106,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 123 of 216 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires sociales**: attended 125 of 219 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 8 of 33 sitting(s), 2026-01-06 to 2026-06-02.
 - **PO847238**: attended 19 of 33 sitting(s) (2 excused or with a reason given), 2024-10-09 to 2026-07-08.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 8 of 9 sitting(s), 2024-09-25 to 2026-01-08.

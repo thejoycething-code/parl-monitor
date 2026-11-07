@@ -18,14 +18,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (363)
 
@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (20)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 20 July 2024)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission des affaires européennes (Membre, since 3 April 2026); Commission des affaires européennes (Vice-Président, since 14 October 2026).
+- **Committees:** Commission des affaires étrangères (Membre, since 7 November 2026); Commission des affaires européennes (Membre, since 3 April 2026); Commission des affaires européennes (Vice-Président, since 14 October 2026).
 - **Cross-party groups:** Chasse et pêche (Membre, since 15 January 2025); Commerce, artisanat et métiers d'art (Membre, since 15 January 2025); Eau et biodiversité (Membre, since 15 January 2025); Élevage et pastoralisme (Membre, since 15 January 2025); Énergies durables et hydrogène (Membre, since 15 January 2025); Forêt et filière bois (Membre, since 15 January 2025); Forêt et filière bois (Vice-Président, since 18 February 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 15 January 2025); Prisons et conditions carcérales (Membre, since 15 January 2025); Ruralité (Membre, since 15 January 2025); Simplification administrative (Membre, since 15 January 2025); Tourisme et patrimoine (Membre, since 15 January 2025); Vigne, vin et œnologie (Membre, since 15 January 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Mission d'information sur le maillage scolaire à l'épreuve du défi démographique (Membre, since 26 May 2026).
 
@@ -122,10 +122,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 108 of 199 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-10-29.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 108 of 202 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-11-03.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 2 of 38 sitting(s), 2026-02-25 to 2026-06-17.
-- **Commission des affaires européennes**: attended 5 of 18 sitting(s), 2026-04-08 to 2026-10-28.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 2 of 12 sitting(s), 2026-06-09 to 2026-10-28.
+- **Commission des affaires européennes**: attended 5 of 19 sitting(s), 2026-04-08 to 2026-11-04.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 2 of 14 sitting(s), 2026-06-09 to 2026-11-04.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 2 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires sociales**: attended 2 of 2 sitting(s), 2025-12-09 to 2025-12-10.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2025-05-14 to 2026-10-07.

@@ -42,7 +42,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 9 of 16 sitting(s), 2026-10-12 to 2026-10-28.
+- **Commission des affaires sociales**: attended 12 of 19 sitting(s), 2026-10-12 to 2026-11-04.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

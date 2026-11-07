@@ -18,13 +18,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 3 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (139)
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 117 of 270 sitting(s) (23 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires économiques**: attended 120 of 275 sitting(s) (23 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 0 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 0 of 41 sitting(s), 2026-06-17 to 2026-10-14.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 1 of 35 sitting(s) (1 excused or with a reason given), 2024-10-17 to 2026-10-22.

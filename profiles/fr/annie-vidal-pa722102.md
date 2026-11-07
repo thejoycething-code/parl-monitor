@@ -18,13 +18,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 27 October 2026).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 4 November 2026).
 
 ## Votes on our ground (937)
 
@@ -86,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 187 of 231 sitting(s), 2024-07-20 to 2026-10-28.
+- **Commission des affaires sociales**: attended 190 of 234 sitting(s), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 0 of 42 sitting(s), 2025-03-26 to 2025-07-09.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 32 of 33 sitting(s), 2026-01-06 to 2026-06-02.
 - **PO847238**: attended 4 of 33 sitting(s) (1 excused or with a reason given), 2024-10-09 to 2026-07-08.

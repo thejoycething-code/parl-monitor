@@ -17,13 +17,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 9 October 2024, last 21 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (35)
 
@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (15)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 24 September 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 7 November 2026).
 - **Cross-party groups:** Condition et bien-être des animaux (Membre, since 16 January 2025); Enjeux frontaliers et transfrontaliers (Membre, since 10 January 2026); Grande distribution et grande consommation (Membre, since 16 January 2025); Logement et écoconstruction (Membre, since 16 January 2025); Maladie de Lyme (Membre, since 14 February 2025); Polices municipales (Membre, since 10 January 2026); Sécurité privée (Membre, since 14 February 2025); Simplification administrative (Membre, since 10 January 2026); Villes et banlieues (Membre, since 16 January 2025); Villes et banlieues (Vice-Président, since 11 March 2025).
 - **Delegations:** Délégation française à l'Assemblée parlementaire du Conseil de l'Europe (Membre suppléant, since 15 October 2024).
 - **Inquiries:** Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Membre, since 20 July 2026); Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Président, since 21 July 2026).
@@ -96,8 +96,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 46 of 179 sitting(s) (48 excused or with a reason given), 2024-07-20 to 2026-10-29.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 14 of 14 sitting(s), 2026-07-21 to 2026-10-27.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 48 of 185 sitting(s) (52 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 15 of 15 sitting(s), 2026-07-21 to 2026-11-03.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 11 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires sociales**: attended 0 of 6 sitting(s), 2026-04-28 to 2026-09-23.
 - **Commission des affaires étrangères**: attended 1 of 6 sitting(s), 2024-10-09 to 2026-07-15.

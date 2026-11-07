@@ -55,11 +55,13 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 9 of 42 sitting(s), 2026-04-28 to 2026-10-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 10 of 43 sitting(s), 2026-04-28 to 2026-11-04.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 1 of 41 sitting(s) (1 excused or with a reason given), 2026-06-17 to 2026-10-14.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 16 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 1 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 2 sitting(s), 2026-09-16 to 2026-09-16.
+- **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
@@ -26,7 +26,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (820)
 
@@ -64,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (10)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 24 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 4 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** Kurdes (Membre, since 4 February 2025); Kurdes (Vice-Président, since 5 March 2025); Logement et écoconstruction (Membre, since 5 February 2026); Vie associative, éducation populaire et bénévolat (Co-Président, since 28 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 9 January 2025).
 - **Other bodies:** Comité national d'orientation de la société anonyme Bpifrance (Membre titulaire, since 28 November 2024); Commission nationale du débat public (Membre titulaire, since 6 November 2024); Mission d’information sur le potentiel d’économies que représente l’intelligence artificielle dans le secteur public (Membre, since 4 June 2025); Mission d’information sur le potentiel d’économies que représente l’intelligence artificielle dans le secteur public (Rapporteur, since 4 June 2025).
 
@@ -85,9 +85,9 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 46 of 134 sitting(s), 2024-07-20 to 2026-10-23.
-- **Commission des affaires sociales**: attended 77 of 129 sitting(s), 2025-04-09 to 2026-10-28.
+- **Commission des affaires sociales**: attended 77 of 131 sitting(s), 2025-04-09 to 2026-11-04.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 8 of 55 sitting(s), 2026-01-27 to 2026-07-01.
-- **Commission des affaires économiques**: attended 7 of 15 sitting(s), 2024-10-22 to 2026-02-11.
+- **Commission des affaires économiques**: attended 9 of 18 sitting(s), 2024-10-22 to 2026-11-04.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 9 sitting(s), 2024-10-29 to 2026-05-13.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 8 of 8 sitting(s), 2026-09-21 to 2026-09-23.
 - **Commission des affaires étrangères**: attended 0 of 4 sitting(s), 2025-05-07 to 2026-02-03.

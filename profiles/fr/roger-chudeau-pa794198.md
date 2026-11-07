@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 22 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 22 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (337)
 
@@ -80,13 +80,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 101 of 212 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 102 of 213 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 6 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 5 of 55 sitting(s), 2025-03-05 to 2025-06-13.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 1 of 8 sitting(s), 2026-06-23 to 2026-07-02.
 - **Commission des affaires européennes**: attended 1 of 3 sitting(s), 2025-05-07 to 2025-05-21.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2025-03-12 to 2025-11-26.
 - **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2025-11-26 to 2025-11-26.
+- **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2024-10-22 to 2024-10-22.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à la lutte contre l'antisémitisme, le racisme, les discriminations, les violences et la haine dans l'enseignement supérieur**: attended 1 of 1 sitting(s), 2025-05-27 to 2025-05-27.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer le parcours inclusif des enfants à besoins éducatifs particuliers**: attended 0 of 1 sitting(s), 2025-07-01 to 2025-07-01.

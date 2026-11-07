@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 22 October 2024, last 20 October 2026).
+- Recorded at votes in the store: HOR (first 22 October 2024, last 4 November 2026).
 
 ## Votes on our ground (84)
 
@@ -86,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission des affaires culturelles et de l'éducation**: attended 39 of 103 sitting(s) (16 excused or with a reason given), 2024-07-20 to 2025-09-24.
 - **Commission de la défense nationale et des forces armées**: attended 31 of 96 sitting(s) (44 excused or with a reason given), 2025-10-02 to 2026-10-28.
-- **Commission des affaires européennes**: attended 19 of 75 sitting(s) (12 excused or with a reason given), 2024-10-02 to 2026-10-28.
+- **Commission des affaires européennes**: attended 19 of 76 sitting(s) (13 excused or with a reason given), 2024-10-02 to 2026-11-04.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 9 of 47 sitting(s) (12 excused or with a reason given), 2026-02-18 to 2026-07-08.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 5 of 32 sitting(s) (4 excused or with a reason given), 2025-03-25 to 2025-09-04.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 16 of 20 sitting(s), 2026-09-07 to 2026-10-01.

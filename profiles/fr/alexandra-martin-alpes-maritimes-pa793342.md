@@ -94,7 +94,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission de la défense nationale et des forces armées**: attended 38 of 188 sitting(s) (83 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 2 of 45 sitting(s) (1 excused or with a reason given), 2026-02-11 to 2026-07-01.
-- **Délégation aux droits des enfants**: attended 6 of 37 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-28.
+- **Délégation aux droits des enfants**: attended 6 of 38 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-11-04.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 5 of 27 sitting(s) (1 excused or with a reason given), 2024-10-31 to 2025-04-01.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 1 of 20 sitting(s) (8 excused or with a reason given), 2026-09-07 to 2026-10-01.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 8 of 10 sitting(s), 2026-06-23 to 2026-07-15.

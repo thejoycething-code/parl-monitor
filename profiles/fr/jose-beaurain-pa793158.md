@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 22 October 2026).
+- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026).
 
 ## Votes on our ground (377)
 
@@ -60,9 +60,9 @@ The latest 20:
 
 357 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (7)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 20 July 2024).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 20 July 2024); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer l’effectivité des droits voisins des éditeurs et des agences de presse (Membre suppléant, since 3 November 2026).
 - **Cross-party groups:** Condition et bien-être des animaux (Membre, since 21 January 2025); Handicap et inclusion (Membre, since 21 January 2025).
 - **Other bodies:** Comité de bassin Artois-Picardie (Membre titulaire, since 21 November 2024); Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -83,12 +83,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 54 of 212 sitting(s) (24 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 54 of 213 sitting(s) (24 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 2 of 44 sitting(s), 2025-07-09 to 2025-12-10.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2024-10-02 to 2024-10-02.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-03-12 to 2025-03-12.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2025-10-08 to 2025-10-08.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer l’effectivité des droits voisins des éditeurs et des agences de presse**: attended 0 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

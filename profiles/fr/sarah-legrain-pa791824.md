@@ -18,17 +18,17 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
-- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; consistent (2 items)).
+- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; consistent (2 items)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (800)
 
@@ -64,12 +64,12 @@ The latest 20:
 
 780 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (14)
+## Committees and groups (12)
 
 - **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires culturelles et de l'éducation (Membre, since 8 October 2026).
 - **Cross-party groups:** **Discriminations et LGBTQI-phobies (Membre, since 30 January 2025)** (on our ground: the study group on LGBTQI discrimination); Cinéma et production audiovisuelle (Membre, since 30 January 2025); Cinéma et production audiovisuelle (Vice-Président, since 30 January 2025); Jeu vidéo (Membre, since 30 January 2025); Spectacle vivant (Membre, since 30 January 2025); Spectacle vivant (Vice-Président, since 19 February 2025).
 - **Delegations:** **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Membre, since 20 September 2024)** (on our ground: the women's rights delegation); **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Vice-Président, since 2 October 2024)** (on our ground: the women's rights delegation).
-- **Other bodies:** Conseil d'administration du Centre national du cinéma et de l'image animée (Membre titulaire, since 2 October 2024); Haut Conseil à l'égalité entre les femmes et les hommes (Membre titulaire, since 6 November 2024); Mission d'information sur le projet de loi de finances 2027 (Co-rapporteur, since 27 September 2026); Mission d'information sur le projet de loi de finances 2027 (Membre, since 27 September 2026).
+- **Other bodies:** Conseil d'administration du Centre national du cinéma et de l'image animée (Membre titulaire, since 2 October 2024); Haut Conseil à l'égalité entre les femmes et les hommes (Membre titulaire, since 6 November 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -89,18 +89,18 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 60 of 177 sitting(s) (54 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 61 of 178 sitting(s) (54 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 6 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 21 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 16 of 44 sitting(s), 2024-10-02 to 2026-10-27.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 17 of 20 sitting(s), 2026-09-07 to 2026-10-01.
+- **Commission des affaires sociales**: attended 7 of 9 sitting(s), 2025-01-29 to 2026-11-04.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 9 sitting(s), 2024-10-02 to 2025-07-01.
-- **Commission des affaires sociales**: attended 6 of 8 sitting(s), 2025-01-29 to 2026-06-03.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 0 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 6 sitting(s), 2024-10-29 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 4 sitting(s) (1 excused or with a reason given), 2025-03-05 to 2026-02-04.
+- **Commission des affaires étrangères**: attended 1 of 4 sitting(s) (3 excused or with a reason given), 2026-04-08 to 2026-11-04.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 0 of 3 sitting(s), 2026-05-06 to 2026-05-07.
-- **Commission des affaires étrangères**: attended 0 of 3 sitting(s) (3 excused or with a reason given), 2026-04-08 to 2026-04-08.
 - 3 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

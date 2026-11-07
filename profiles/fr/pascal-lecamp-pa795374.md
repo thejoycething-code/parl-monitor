@@ -17,13 +17,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DEM (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (421)
 
@@ -84,9 +84,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 153 of 273 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-10-28.
-- **Commission des affaires européennes**: attended 21 of 74 sitting(s), 2024-10-16 to 2026-10-28.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 22 of 28 sitting(s), 2024-10-17 to 2026-10-28.
+- **Commission des affaires économiques**: attended 157 of 278 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires européennes**: attended 22 of 75 sitting(s), 2024-10-16 to 2026-11-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 24 of 30 sitting(s), 2024-10-17 to 2026-11-04.
 - **Commission des affaires sociales**: attended 6 of 7 sitting(s), 2025-01-22 to 2026-06-10.
 - **Commission des affaires étrangères**: attended 3 of 5 sitting(s) (2 excused or with a reason given), 2025-05-21 to 2026-04-08.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 4 of 4 sitting(s), 2025-03-25 to 2025-05-07.

@@ -18,14 +18,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 30 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (557)
 
@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (22)
 
-- **Committees:** Commission des affaires étrangères (Membre, since 5 June 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 7 November 2026).
 - **Cross-party groups:** Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 31 January 2025); Eau et biodiversité (Membre, since 31 January 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 31 January 2025); Enjeux frontaliers et transfrontaliers (Membre, since 31 January 2025); Filière brassicole (Membre, since 31 January 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 31 January 2025); Handicap et inclusion (Membre, since 31 January 2025); Illettrisme et illectronisme (Membre, since 31 January 2025); Impact des changements climatiques (Membre, since 31 January 2025); Industries de défense (Membre, since 31 January 2025); Insertion professionnelle des jeunes (Membre, since 31 January 2025); Littoral (Membre, since 31 January 2025); Montagne (Membre, since 31 January 2025); Ruralité (Membre, since 31 January 2025); Santé mentale (Membre, since 31 January 2025); Tourisme et patrimoine (Membre, since 31 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 31 January 2025); Vigne, vin et œnologie (Membre, since 31 January 2025); Villes et banlieues (Membre, since 31 January 2025).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 5 of 166 sitting(s) (155 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires étrangères**: attended 5 of 168 sitting(s) (157 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 1 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Délégation aux outre-mer**: attended 4 of 23 sitting(s), 2024-10-02 to 2026-10-29.
 - **Commission des affaires économiques**: attended 3 of 6 sitting(s) (3 excused or with a reason given), 2025-11-05 to 2025-12-03.

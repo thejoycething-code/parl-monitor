@@ -18,14 +18,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (603)
 
@@ -69,7 +69,7 @@ The latest 20:
 
 ## Committees and groups (14)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 1 October 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 7 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
 - **Cross-party groups:** Cinéma et production audiovisuelle (Membre, since 23 January 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 23 January 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Vice-Président, since 18 February 2025); Déserts médicaux et accès aux soins (Membre, since 23 January 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Membre, since 23 January 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Vice-Président, since 6 February 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 23 January 2025); Réseaux sociaux (Membre, since 23 January 2025); VIH et Sida (Co-Président, since 28 January 2025); VIH et Sida (Membre, since 23 January 2025).
 - **Delegations:** Délégation aux outre-mer (Membre, since 20 September 2024); Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024).
@@ -99,11 +99,11 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires sociales**: attended 35 of 79 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-05-27.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 21 of 34 sitting(s), 2024-10-22 to 2026-07-16.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 32 of 32 sitting(s), 2025-03-25 to 2025-09-04.
-- **Commission des affaires culturelles et de l'éducation**: attended 12 of 30 sitting(s) (1 excused or with a reason given), 2024-10-23 to 2026-10-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 13 of 31 sitting(s) (1 excused or with a reason given), 2024-10-23 to 2026-11-04.
 - **Délégation aux outre-mer**: attended 2 of 23 sitting(s), 2024-10-02 to 2026-10-29.
 - **Commission des affaires européennes**: attended 5 of 6 sitting(s), 2025-03-18 to 2026-10-28.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 5 sitting(s), 2025-06-18 to 2026-01-28.
-- **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2026-05-06 to 2026-05-06.
+- **Commission des affaires étrangères**: attended 3 of 3 sitting(s), 2026-05-06 to 2026-11-04.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 2 sitting(s), 2025-04-09 to 2026-06-03.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi organique visant à reporter le renouvellement général des membres du congrès et des assemblées de province de la Nouvelle-Calédonie afin de permettre la poursuite de la discussion sur l'accord du 12 juillet 2025 et sa mise en œuvre**: attended 1 of 1 sitting(s), 2025-10-27 to 2025-10-27.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux**: attended 1 of 1 sitting(s), 2026-07-20 to 2026-07-20.

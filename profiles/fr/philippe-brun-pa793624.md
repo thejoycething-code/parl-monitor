@@ -25,7 +25,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 21 July 2026); NI (first 8 October 2026, last 28 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 21 July 2026); NI (first 8 October 2026, last 4 November 2026).
 
 ## Votes on our ground (21)
 
@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 125 of 305 sitting(s), 2024-07-20 to 2026-10-29.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 125 of 308 sitting(s), 2024-07-20 to 2026-11-04.
 - **Commission des affaires économiques**: attended 5 of 8 sitting(s), 2024-11-19 to 2025-07-02.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 3 sitting(s), 2026-09-30 to 2026-09-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-07-02 to 2025-07-02.

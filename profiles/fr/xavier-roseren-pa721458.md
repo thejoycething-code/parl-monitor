@@ -18,13 +18,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 14 October 2024, last 29 October 2026).
+- Recorded at votes in the store: HOR (first 14 October 2024, last 4 November 2026).
 
 ## Votes on our ground (32)
 
@@ -85,8 +85,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 99 of 140 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-10-28.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 7 of 14 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-10-27.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 100 of 141 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-11-03.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 7 of 15 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-11-03.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 9 of 10 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2026-05-19 to 2026-09-22.
 - **Commission des affaires étrangères**: attended 1 of 2 sitting(s), 2026-03-31 to 2026-04-01.

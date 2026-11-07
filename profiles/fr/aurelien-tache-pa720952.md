@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; thin (only 1 evidence item on record)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; thin (only 1 evidence item on record)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (21)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (19)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des affaires étrangères (Membre, since 23 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 7 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 8 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Racisme et discriminations raciales ou religieuses (Membre, since 8 January 2025)** (on our ground: the study group on racial and religious discrimination); Francophonie (Membre, since 8 January 2025); Groupe d'études à vocation internationale France-Syrie (Membre, since 3 February 2025); Kurdes (Membre, since 8 January 2025); Logement et écoconstruction (Membre, since 8 January 2025); Logement et écoconstruction (Secrétaire, since 4 March 2025); Villes et banlieues (Membre, since 8 January 2025); Villes et banlieues (Vice-Président, since 11 March 2025).
 - **Delegations:** Délégation aux outre-mer (Membre, since 20 September 2024); Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 7 November 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Secrétaire du Bureau, since 6 March 2025).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil supérieur des archives (Membre titulaire, since 6 November 2024).
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 67 of 172 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires étrangères**: attended 67 of 174 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 2 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 0 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 5 of 47 sitting(s), 2026-02-18 to 2026-07-08.

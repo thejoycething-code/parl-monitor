@@ -17,13 +17,13 @@ Group spells, as the source dates them: NI (24 January 2005 to 19 June 2012); NI
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 14 October 2024, last 28 October 2026).
+- Recorded at votes in the store: NI (first 14 October 2024, last 4 November 2026).
 
 ## Votes on our ground (190)
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 68 of 183 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires étrangères**: attended 68 of 185 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 4 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 0 of 29 sitting(s), 2025-03-05 to 2025-07-02.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 2 of 10 sitting(s) (1 excused or with a reason given), 2026-06-23 to 2026-07-15.

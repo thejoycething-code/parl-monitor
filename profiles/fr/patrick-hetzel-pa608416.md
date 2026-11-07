@@ -17,13 +17,13 @@ Group spells, as the source dates them: UMP (26 June 2012 to 27 November 2012); 
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 8 October 2024, last 13 October 2026).
+- Recorded at votes in the store: DR (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (1099)
 
@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (17)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 11 June 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi portant reconnaissance par la Nation et réparation des préjudices subis par les personnes condamnées pour homosexualité entre 1942 et 1982 (Membre titulaire, since 14 January 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 5 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi portant reconnaissance par la Nation et réparation des préjudices subis par les personnes condamnées pour homosexualité entre 1942 et 1982 (Membre titulaire, since 14 January 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 5 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Enseignement privé (Membre, since 5 February 2025)** (on our ground: the study group on independent schools); **Enseignement privé (Vice-Président, since 4 March 2025)** (on our ground: the study group on independent schools); Antisémitisme (Membre, since 5 February 2025); Antisémitisme (Vice-Président, since 11 February 2025); Attractivité économique et export (Membre, since 5 February 2025); Autisme (Membre, since 5 February 2025); Chasse et pêche (Membre, since 30 June 2025); Commerce, artisanat et métiers d'art (Membre, since 5 February 2025); Filière brassicole (Membre, since 5 February 2025); Filière brassicole (Vice-Président, since 18 February 2025); Handicap et inclusion (Membre, since 5 February 2025); Maladie de Lyme (Membre, since 5 February 2025); Ruralité (Membre, since 5 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -85,10 +85,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 67 of 149 sitting(s) (1 excused or with a reason given), 2024-09-04 to 2026-10-29.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 67 of 152 sitting(s) (1 excused or with a reason given), 2024-09-04 to 2026-11-03.
 - **Commission des affaires sociales**: attended 45 of 54 sitting(s), 2025-02-19 to 2026-06-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 3 sitting(s), 2024-07-20 to 2025-05-28.
+- **Commission des affaires étrangères**: attended 0 of 2 sitting(s), 2026-11-04 to 2026-11-04.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-11-26 to 2025-11-26.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi portant reconnaissance par la Nation et réparation des préjudices subis par les personnes condamnées pour homosexualité entre 1942 et 1982**: attended 1 of 1 sitting(s), 2026-01-15 to 2026-01-15.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de programmation pour la refondation de Mayotte**: attended 1 of 1 sitting(s), 2025-07-08 to 2025-07-08.

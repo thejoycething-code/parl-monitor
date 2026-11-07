@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2024, last 14 October 2026).
+- Recorded at votes in the store: DEM (first 9 October 2024, last 4 November 2026).
 
 ## Votes on our ground (107)
 
@@ -60,9 +60,9 @@ The latest 20:
 
 87 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (14)
+## Committees and groups (16)
 
-- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Rapporteur thématique, since 7 September 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires culturelles et de l'éducation (Membre, since 26 March 2026).
+- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Rapporteur thématique, since 7 September 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires culturelles et de l'éducation (Membre, since 26 March 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer l’effectivité des droits voisins des éditeurs et des agences de presse (Membre titulaire, since 3 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer l’effectivité des droits voisins des éditeurs et des agences de presse (Rapporteur, since 4 November 2026).
 - **Cross-party groups:** Cinéma et production audiovisuelle (Membre, since 3 February 2025); Cinéma et production audiovisuelle (Secrétaire, since 14 March 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 3 February 2025); Langues et cultures régionales (Membre, since 3 February 2025); Prisons et conditions carcérales (Membre, since 3 February 2025); Réseaux sociaux (Membre, since 3 February 2025); Spectacle vivant (Membre, since 3 February 2025); Vie associative, éducation populaire et bénévolat (Membre, since 3 February 2025).
 - **Other bodies:** Comité chargé de proposer des évolutions de la composition du Conseil économique, social et environnemental (Membre titulaire, since 21 November 2024); Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
@@ -81,7 +81,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 100 of 201 sitting(s), 2024-07-20 to 2026-10-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 101 of 202 sitting(s), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 32 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 48 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 0 of 43 sitting(s), 2024-12-19 to 2025-05-28.
@@ -91,9 +91,9 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 0 of 4 sitting(s), 2026-06-23 to 2026-07-06.
 - **Commission des affaires sociales**: attended 2 of 2 sitting(s), 2025-09-30 to 2025-11-26.
+- **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2026-04-28 to 2026-11-04.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-03-25 to 2026-03-25.
-- **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-03-12 to 2025-03-12.
-- 3 more body(ies) in the store.
+- 4 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

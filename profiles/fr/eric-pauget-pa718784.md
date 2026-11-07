@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 15 October 2024, last 27 October 2026).
+- Recorded at votes in the store: DR (first 15 October 2024, last 4 November 2026).
 
 ## Votes on our ground (53)
 
@@ -95,7 +95,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 90 of 185 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-29.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 93 of 191 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission des affaires étrangères**: attended 5 of 6 sitting(s), 2024-10-09 to 2026-01-22.
 - **Commission des affaires européennes**: attended 1 of 2 sitting(s), 2025-12-17 to 2026-01-07.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 2 sitting(s) (1 excused or with a reason given), 2026-06-02 to 2026-06-03.

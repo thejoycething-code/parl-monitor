@@ -17,13 +17,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); NG (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 27 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 3 November 2026).
 
 ## Votes on our ground (57)
 
@@ -79,9 +79,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 147 of 183 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires étrangères**: attended 149 of 185 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission de la défense nationale et des forces armées**: attended 3 of 3 sitting(s), 2025-02-18 to 2026-09-30.
 - **Commission des affaires économiques**: attended 3 of 3 sitting(s), 2024-10-23 to 2026-09-30.
+- **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-09-29 to 2026-09-29.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

@@ -17,13 +17,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 28 October 2024, last 4 June 2025); HOR (first 17 June 2025, last 28 October 2026).
+- Recorded at votes in the store: EPR (first 28 October 2024, last 4 June 2025); HOR (first 17 June 2025, last 4 November 2026).
 
 ## Votes on our ground (193)
 
@@ -83,10 +83,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 74 of 189 sitting(s), 2024-07-20 to 2026-10-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 74 of 190 sitting(s), 2024-07-20 to 2026-11-04.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 5 of 55 sitting(s) (1 excused or with a reason given), 2026-01-27 to 2026-07-01.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 6 of 49 sitting(s), 2024-10-22 to 2025-04-02.
-- **Délégation aux droits des enfants**: attended 7 of 36 sitting(s) (4 excused or with a reason given), 2024-10-15 to 2026-10-28.
+- **Délégation aux droits des enfants**: attended 7 of 37 sitting(s) (4 excused or with a reason given), 2024-10-15 to 2026-11-04.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 6 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Commission des affaires étrangères**: attended 5 of 13 sitting(s), 2025-06-17 to 2025-09-30.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 6 of 7 sitting(s), 2024-09-25 to 2025-12-03.

@@ -17,13 +17,13 @@ Group spells, as the source dates them: UMP (25 June 2002 to 19 June 2007); NI (
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 15 October 2024, last 13 October 2026).
+- Recorded at votes in the store: DR (first 15 October 2024, last 4 November 2026).
 
 ## Votes on our ground (22)
 
@@ -86,11 +86,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 95 of 182 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-28.
-- **Commission des affaires européennes**: attended 7 of 72 sitting(s), 2024-10-02 to 2026-10-28.
+- **Commission des affaires étrangères**: attended 96 of 184 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires européennes**: attended 7 of 73 sitting(s), 2024-10-02 to 2026-11-04.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 0 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 2 sitting(s), 2024-11-13 to 2026-09-30.
+- **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2024-10-31 to 2024-10-31.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2026-09-30 to 2026-09-30.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi autorisant la ratification de la résolution LP.3(4) portant amendement de l'article 6 du Protocole de Londres de 1996 à la Convention de 1972 sur la prévention de la pollution des mers résultant de l'immersion de déchets et autres matières**: attended 1 of 1 sitting(s), 2025-05-14 to 2025-05-14.

@@ -17,12 +17,12 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 15 October 2024, last 23 October 2026).
+- Recorded at votes in the store: RN (first 15 October 2024, last 4 November 2026).
 
 ## Votes on our ground (238)
 
@@ -82,10 +82,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 114 of 226 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires sociales**: attended 116 of 229 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 32 of 33 sitting(s), 2026-01-06 to 2026-06-02.
 - **PO847238**: attended 9 of 33 sitting(s) (1 excused or with a reason given), 2024-10-09 to 2026-07-08.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 14 sitting(s), 2026-07-21 to 2026-10-27.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 15 sitting(s), 2026-07-21 to 2026-11-03.
 - **Commission des affaires économiques**: attended 0 of 3 sitting(s) (3 excused or with a reason given), 2025-04-29 to 2025-04-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-05-14 to 2025-05-14.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-09-22 to 2026-09-22.

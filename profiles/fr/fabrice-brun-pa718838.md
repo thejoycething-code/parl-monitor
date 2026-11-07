@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires culturelles et de l'éducation**: attended 36 of 112 sitting(s), 2024-07-20 to 2026-04-28.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 24 of 70 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-10-28.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 24 of 71 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-11-03.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 7 sitting(s), 2024-10-28 to 2025-11-12.
 - **Commission des affaires économiques**: attended 3 of 4 sitting(s), 2025-03-12 to 2026-01-14.
 - **Commission des affaires étrangères**: attended 1 of 4 sitting(s), 2025-04-02 to 2026-04-28.

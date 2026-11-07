@@ -21,7 +21,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 8 October 2024, last 30 October 2026).
+- Recorded at votes in the store: LIOT (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (19)
 
@@ -108,7 +108,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 46 of 135 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires économiques**: attended 48 of 140 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 5 sitting(s), 2024-10-02 to 2024-10-16.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-07-07 to 2026-07-07.
 

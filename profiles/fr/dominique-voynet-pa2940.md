@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (363)
 
@@ -86,8 +86,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 8 of 11 sitting(s), 2024-09-24 to 2026-10-21.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 8 sitting(s), 2025-01-29 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 4 of 5 sitting(s), 2024-11-13 to 2026-02-11.
+- **Commission des affaires culturelles et de l'éducation**: attended 1 of 5 sitting(s) (1 excused or with a reason given), 2026-10-20 to 2026-11-04.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 5 sitting(s), 2025-11-07 to 2026-10-20.
-- **Commission des affaires culturelles et de l'éducation**: attended 1 of 4 sitting(s) (1 excused or with a reason given), 2026-10-20 to 2026-10-28.
 - **Commission des affaires européennes**: attended 3 of 4 sitting(s), 2024-10-02 to 2026-05-06.
 - **Commission des affaires sociales**: attended 1 of 2 sitting(s), 2025-05-07 to 2025-05-07.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer les conditions d’accès à la nationalité française à Mayotte**: attended 1 of 1 sitting(s), 2025-04-01 to 2025-04-01.

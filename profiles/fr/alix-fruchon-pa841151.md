@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 13 November 2025, last 29 October 2026).
+- Recorded at votes in the store: DR (first 13 November 2025, last 29 October 2026); LIOT (first 4 November 2026, last 4 November 2026).
 
 ## Votes on our ground (126)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (8)
 
-- **Committees:** **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 1 July 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires étrangères (Membre, since 13 November 2025).
+- **Committees:** **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 1 July 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires étrangères (Membre, since 3 November 2026).
 - **Cross-party groups:** Amiante (Membre, since 20 November 2025); Cinéma et production audiovisuelle (Membre, since 20 November 2025); Déserts médicaux et accès aux soins (Membre, since 20 November 2025); Polices municipales (Membre, since 23 June 2026); Ruralité (Membre, since 20 November 2025); Vie associative, éducation populaire et bénévolat (Membre, since 20 November 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 40 of 79 sitting(s) (3 excused or with a reason given), 2025-11-19 to 2026-10-28.
+- **Commission des affaires étrangères**: attended 40 of 81 sitting(s) (3 excused or with a reason given), 2025-11-19 to 2026-11-04.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 8 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 3 of 7 sitting(s), 2026-07-01 to 2026-07-15.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-02-24 to 2026-02-24.

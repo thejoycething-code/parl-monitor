@@ -17,8 +17,8 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -26,7 +26,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (577)
 
@@ -64,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** Commission des affaires étrangères (Membre, since 24 September 2026); Commission des affaires européennes (Membre, since 1 October 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 7 November 2026); Commission des affaires européennes (Membre, since 1 October 2026).
 - **Cross-party groups:** Jeu vidéo (Membre, since 21 January 2025); Logement et écoconstruction (Membre, since 21 January 2025); Villes et banlieues (Membre, since 21 January 2025).
 - **Delegations:** Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
@@ -95,14 +95,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 146 of 181 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-10-28.
-- **Commission des affaires européennes**: attended 25 of 64 sitting(s), 2024-10-02 to 2026-10-28.
+- **Commission des affaires étrangères**: attended 147 of 183 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires européennes**: attended 25 of 65 sitting(s), 2024-10-02 to 2026-11-04.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 5 of 56 sitting(s) (7 excused or with a reason given), 2025-03-05 to 2025-07-10.
 - **Commission des affaires économiques**: attended 7 of 7 sitting(s), 2025-02-18 to 2026-09-22.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 4 sitting(s), 2025-10-15 to 2025-11-07.
 - **Commission de la défense nationale et des forces armées**: attended 3 of 3 sitting(s), 2024-11-13 to 2026-09-30.
+- **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2026-04-07 to 2026-11-04.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 2 sitting(s), 2025-03-04 to 2025-03-05.
-- **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-04-07 to 2026-04-07.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2025-05-13 to 2025-05-13.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à améliorer l’accès au logement des travailleurs des services publics**: attended 1 of 1 sitting(s), 2026-04-28 to 2026-04-28.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi autorisant la ratification de la résolution LP.3(4) portant amendement de l'article 6 du Protocole de Londres de 1996 à la Convention de 1972 sur la prévention de la pollution des mers résultant de l'immersion de déchets et autres matières**: attended 1 of 1 sitting(s), 2025-05-14 to 2025-05-14.

@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 14 October 2024, last 14 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: HOR (first 14 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (447)
 
@@ -93,14 +93,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 71 of 201 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 72 of 202 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 60 of 64 sitting(s) (3 excused or with a reason given), 2025-11-12 to 2026-04-27.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 49 of 52 sitting(s) (1 excused or with a reason given), 2025-06-24 to 2026-02-11.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 3 of 20 sitting(s), 2025-07-02 to 2025-12-10.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires sociales**: attended 2 of 6 sitting(s), 2025-11-26 to 2026-04-08.
 - **Commission des affaires économiques**: attended 1 of 4 sitting(s), 2025-01-22 to 2025-03-12.
-- **Commission des affaires étrangères**: attended 1 of 3 sitting(s), 2024-10-09 to 2024-11-05.
+- **Commission des affaires étrangères**: attended 2 of 4 sitting(s), 2024-10-09 to 2026-11-04.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 2 sitting(s), 2025-05-28 to 2025-05-28.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2024-11-06 to 2024-11-06.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 1 sitting(s), 2026-01-14 to 2026-01-14.

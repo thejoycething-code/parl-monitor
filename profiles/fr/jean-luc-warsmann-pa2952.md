@@ -17,7 +17,7 @@ Group spells, as the source dates them: UMP (26 June 2012 to 1 June 2015); Les R
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
@@ -103,7 +103,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 57 of 182 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-10-29.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 59 of 188 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 20 of 23 sitting(s), 2024-10-16 to 2026-10-28.
 - **Commission des affaires économiques**: attended 17 of 17 sitting(s), 2024-09-18 to 2026-05-13.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 15 sitting(s), 2024-09-24 to 2026-07-01.

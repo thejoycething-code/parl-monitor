@@ -17,12 +17,12 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (21)
 
@@ -60,7 +60,7 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** Commission des affaires étrangères (Membre, since 28 October 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 7 November 2026).
 - **Cross-party groups:** Déserts médicaux et accès aux soins (Membre, since 7 January 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 30 January 2025); Impact des changements climatiques (Membre, since 7 January 2025); Ouïghours (Membre, since 7 January 2025); Ouïghours (Président, since 28 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 7 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -78,7 +78,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 64 of 177 sitting(s) (107 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires étrangères**: attended 65 of 179 sitting(s) (108 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission de la défense nationale et des forces armées**: attended 3 of 8 sitting(s) (5 excused or with a reason given), 2024-11-13 to 2025-06-04.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-10-27 to 2026-10-27.

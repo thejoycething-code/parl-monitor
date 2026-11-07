@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
@@ -27,7 +27,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 22 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 22 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (796)
 
@@ -85,14 +85,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 82 of 170 sitting(s) (76 excused or with a reason given), 2024-07-20 to 2026-10-28.
-- **Commission des affaires européennes**: attended 31 of 64 sitting(s) (20 excused or with a reason given), 2024-10-02 to 2026-10-28.
+- **Commission des affaires étrangères**: attended 84 of 172 sitting(s) (76 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires européennes**: attended 31 of 65 sitting(s) (21 excused or with a reason given), 2024-10-02 to 2026-11-04.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 2 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 5 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission de la défense nationale et des forces armées**: attended 7 of 7 sitting(s), 2024-11-13 to 2026-09-30.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 4 sitting(s), 2025-02-12 to 2026-09-16.
+- **Commission des affaires culturelles et de l'éducation**: attended 1 of 3 sitting(s), 2025-05-05 to 2026-11-04.
 - **Groupe d'études à vocation internationale sur la Biélorussie**: attended 0 of 3 sitting(s), 2025-02-11 to 2025-06-03.
-- **Commission des affaires culturelles et de l'éducation**: attended 0 of 2 sitting(s), 2025-05-05 to 2025-05-05.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2025-02-18 to 2026-09-30.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 2 sitting(s), 2025-11-19 to 2025-11-26.
 - **Délégation aux outre-mer**: attended 0 of 2 sitting(s), 2026-10-01 to 2026-10-29.

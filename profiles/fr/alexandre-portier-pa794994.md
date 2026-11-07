@@ -17,13 +17,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: DR (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (142)
 
@@ -59,9 +59,9 @@ The latest 20:
 
 122 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (10)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 28 January 2025); Commission des affaires culturelles et de l'éducation (Président, since 1 October 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 28 January 2025); Commission des affaires culturelles et de l'éducation (Président, since 1 October 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer l’effectivité des droits voisins des éditeurs et des agences de presse (Membre titulaire, since 3 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer l’effectivité des droits voisins des éditeurs et des agences de presse (Président, since 4 November 2026).
 - **Cross-party groups:** **Enseignement privé (Membre, since 5 February 2025)** (on our ground: the study group on independent schools); **Enseignement privé (Secrétaire, since 4 March 2025)** (on our ground: the study group on independent schools); Chasse et pêche (Membre, since 24 June 2025); Vigne, vin et œnologie (Membre, since 4 February 2025); Vigne, vin et œnologie (Secrétaire, since 19 February 2025).
 - **Delegations:** Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 10 March 2025).
 
@@ -91,14 +91,15 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 129 of 195 sitting(s), 2024-07-20 to 2026-10-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 130 of 196 sitting(s), 2024-07-20 to 2026-11-04.
 - **Commission des affaires sociales**: attended 9 of 9 sitting(s), 2025-04-09 to 2025-11-26.
+- **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2026-04-28 to 2026-11-04.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-09-30 to 2026-09-30.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-03-12 to 2025-03-12.
-- **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-04-28 to 2026-04-28.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2025-10-08 to 2025-10-08.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à l'organisation, à la gestion et au financement du sport professionnel**: attended 1 of 1 sitting(s), 2026-07-08 to 2026-07-08.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux**: attended 1 of 1 sitting(s), 2026-07-20 to 2026-07-20.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer l’effectivité des droits voisins des éditeurs et des agences de presse**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la restitution de biens culturels provenant d'États qui, du fait d'une appropriation illicite, en ont été privés**: attended 1 of 1 sitting(s), 2026-04-30 to 2026-04-30.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relative à l'organisation des jeux Olympiques et Paralympiques de 2030**: attended 1 of 1 sitting(s), 2026-01-27 to 2026-01-27.
 

@@ -17,7 +17,7 @@ Group spells, as the source dates them: GDR (26 June 2012 to 20 June 2017); NI (
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
@@ -26,7 +26,7 @@ Group spells, as the source dates them: GDR (26 June 2012 to 20 June 2017); NI (
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 8 October 2024, last 30 October 2026).
+- Recorded at votes in the store: GDR (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (348)
 
@@ -89,10 +89,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 111 of 301 sitting(s) (32 excused or with a reason given), 2024-07-20 to 2026-10-29.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 114 of 304 sitting(s) (32 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 5 of 31 sitting(s) (2 excused or with a reason given), 2024-11-06 to 2026-10-13.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 1 of 19 sitting(s), 2025-10-07 to 2025-12-10.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 14 sitting(s) (3 excused or with a reason given), 2026-07-21 to 2026-10-27.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 15 sitting(s) (3 excused or with a reason given), 2026-07-21 to 2026-11-03.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 8 sitting(s), 2025-02-05 to 2026-07-01.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 1 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires économiques**: attended 2 of 4 sitting(s), 2024-09-18 to 2024-10-09.

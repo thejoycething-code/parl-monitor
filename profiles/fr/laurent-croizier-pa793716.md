@@ -17,13 +17,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2024, last 27 October 2026).
+- Recorded at votes in the store: DEM (first 9 October 2024, last 4 November 2026).
 
 ## Votes on our ground (83)
 
@@ -84,9 +84,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 94 of 198 sitting(s), 2024-07-20 to 2026-10-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 95 of 199 sitting(s), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 11 of 56 sitting(s), 2025-03-05 to 2025-07-10.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 6 of 12 sitting(s), 2026-06-09 to 2026-10-28.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 8 of 14 sitting(s), 2026-06-09 to 2026-11-04.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 8 sitting(s), 2025-06-18 to 2026-07-15.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 5 of 6 sitting(s), 2026-07-01 to 2026-07-15.
@@ -95,7 +95,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2025-03-12 to 2026-04-15.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2025-10-08 to 2026-10-29.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2025-07-02 to 2025-07-02.
-- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à interdire les dispositifs électroniques de vapotage à usage unique**: attended 1 of 1 sitting(s), 2025-01-23 to 2025-01-23.
+- **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
+- 1 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

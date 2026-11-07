@@ -17,13 +17,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (353)
 
@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (4)
 
-- **Committees:** Commission des affaires étrangères (Membre, since 17 October 2026).
+- **Committees:** Commission des affaires étrangères (Membre, since 5 November 2026).
 - **Cross-party groups:** Réseaux sociaux (Membre, since 12 March 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -89,6 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires économiques**: attended 1 of 4 sitting(s), 2024-11-20 to 2025-04-09.
 - **Commission des affaires étrangères**: attended 3 of 4 sitting(s), 2026-04-28 to 2026-10-28.
 - **Commission des affaires européennes**: attended 2 of 3 sitting(s) (1 excused or with a reason given), 2025-02-19 to 2025-10-22.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 3 sitting(s) (3 excused or with a reason given), 2026-11-04 to 2026-11-04.
 - **Commission des affaires sociales**: attended 0 of 2 sitting(s), 2025-06-03 to 2025-12-17.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

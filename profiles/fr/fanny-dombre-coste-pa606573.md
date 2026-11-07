@@ -18,7 +18,7 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
@@ -94,7 +94,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 76 of 199 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires sociales**: attended 76 of 202 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 7 of 31 sitting(s) (4 excused or with a reason given), 2024-11-06 to 2026-10-13.
 - **Commission des affaires économiques**: attended 0 of 8 sitting(s), 2024-10-24 to 2025-05-07.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 5 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-02-04.

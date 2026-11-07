@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -25,7 +25,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 15 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: HOR (first 15 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (436)
 
@@ -87,19 +87,19 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 107 of 212 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 108 of 213 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 4 of 64 sitting(s), 2025-11-12 to 2026-04-27.
-- **Délégation aux droits des enfants**: attended 26 of 37 sitting(s) (9 excused or with a reason given), 2024-10-02 to 2026-10-28.
+- **Délégation aux droits des enfants**: attended 26 of 38 sitting(s) (10 excused or with a reason given), 2024-10-02 to 2026-11-04.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 2 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 7 of 26 sitting(s), 2025-11-17 to 2026-02-11.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 10 of 10 sitting(s), 2024-10-16 to 2025-11-07.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 6 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 3 of 6 sitting(s), 2026-10-06 to 2026-11-04.
 - **Commission des affaires sociales**: attended 5 of 5 sitting(s), 2025-10-29 to 2026-10-07.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 3 of 4 sitting(s), 2026-10-06 to 2026-10-28.
 - **Commission des affaires économiques**: attended 3 of 3 sitting(s), 2025-03-12 to 2026-05-05.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
-- 2 more body(ies) in the store.
+- 3 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

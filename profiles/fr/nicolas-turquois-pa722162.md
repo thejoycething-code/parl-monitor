@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 15 October 2024, last 23 October 2026).
+- Recorded at votes in the store: DEM (first 15 October 2024, last 4 November 2026).
 
 ## Votes on our ground (559)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 20 May 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission des affaires sociales (Vice-président, since 1 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 5 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission des affaires sociales (Vice-président, since 5 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** Cancer (Membre, since 19 January 2025); Forêt et filière bois (Membre, since 19 January 2025); Maladies rares (Membre, since 19 January 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -98,10 +98,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 160 of 225 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-28.
-- **Commission des affaires économiques**: attended 10 of 13 sitting(s), 2024-10-15 to 2026-05-06.
+- **Commission des affaires sociales**: attended 161 of 226 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-03.
+- **Commission des affaires économiques**: attended 12 of 16 sitting(s), 2024-10-15 to 2026-11-04.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 7 sitting(s), 2025-02-05 to 2026-05-19.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 2 sitting(s), 2025-02-19 to 2025-02-19.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 3 sitting(s), 2025-02-19 to 2026-11-04.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2025-10-22 to 2025-10-22.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi portant transposition des accords nationaux interprofessionnels en faveur de l'emploi des salariés expérimentés et relatif à l'évolution du dialogue social**: attended 1 of 1 sitting(s), 2025-07-08 to 2025-07-08.
 

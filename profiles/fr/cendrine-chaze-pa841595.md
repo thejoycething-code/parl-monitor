@@ -16,13 +16,13 @@ Group spells, as the source dates them: NI (15 April 2026 to 15 April 2026); DR 
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 15 April 2026, last 21 October 2026).
+- Recorded at votes in the store: DR (first 15 April 2026, last 4 November 2026).
 
 ## Votes on our ground (39)
 
@@ -60,15 +60,15 @@ The latest 20:
 
 ## Committees and groups (12)
 
-- **Committees:** Commission des affaires étrangères (Membre, since 16 July 2026).
+- **Committees:** Commission des affaires étrangères (Membre, since 5 November 2026).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 29 April 2026)** (on our ground: a study group on Christians in the East or the Holy See); **Chrétiens d'Orient (Président, since 30 April 2026)** (on our ground: a study group on Christians in the East or the Holy See); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 5 May 2026)** (on our ground: a study group on Christians in the East or the Holy See); Chasse et pêche (Membre, since 5 May 2026); Cheval (Membre, since 5 May 2026); Commerce, artisanat et métiers d'art (Membre, since 5 May 2026); Déserts médicaux et accès aux soins (Membre, since 5 May 2026); Groupe d'études à vocation internationale France-Syrie (Membre, since 5 May 2026); Maladie de Lyme (Membre, since 5 May 2026); Ruralité (Membre, since 5 May 2026); Simplification administrative (Membre, since 5 May 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 23 of 35 sitting(s) (6 excused or with a reason given), 2026-04-28 to 2026-10-28.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 5 sitting(s), 2026-05-19 to 2026-07-15.
+- **Commission des affaires étrangères**: attended 24 of 36 sitting(s) (6 excused or with a reason given), 2026-04-28 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 8 sitting(s), 2026-05-19 to 2026-11-04.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 4 sitting(s), 2026-04-15 to 2026-04-15.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 4 sitting(s), 2026-05-20 to 2026-05-20.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 2 sitting(s), 2026-06-17 to 2026-10-07.

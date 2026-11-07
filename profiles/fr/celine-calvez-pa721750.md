@@ -18,14 +18,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (420)
 
@@ -61,9 +61,9 @@ The latest 20:
 
 400 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (12)
+## Committees and groups (13)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des affaires culturelles et de l'éducation (Membre, since 30 October 2026); Commission des affaires culturelles et de l'éducation (Vice-président, since 30 October 2026); Commission des affaires européennes (Membre, since 16 July 2026).
+- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des affaires culturelles et de l'éducation (Membre, since 30 October 2026); Commission des affaires culturelles et de l'éducation (Vice-président, since 30 October 2026); Commission des affaires européennes (Membre, since 16 July 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer l’effectivité des droits voisins des éditeurs et des agences de presse (Membre titulaire, since 3 November 2026).
 - **Cross-party groups:** Antisémitisme (Membre, since 21 January 2025); Cinéma et production audiovisuelle (Membre, since 20 January 2025); Commerce, artisanat et métiers d'art (Membre, since 20 January 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 21 January 2025); Jeu vidéo (Membre, since 20 January 2025); Réseaux sociaux (Membre, since 20 January 2025); Spectacle vivant (Membre, since 20 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 20 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -82,18 +82,19 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 136 of 211 sitting(s) (34 excused or with a reason given), 2024-07-20 to 2026-10-28.
-- **Commission des affaires européennes**: attended 32 of 67 sitting(s), 2024-10-02 to 2026-10-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 137 of 212 sitting(s) (34 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires européennes**: attended 32 of 68 sitting(s), 2024-10-02 to 2026-11-04.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 53 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 17 sitting(s), 2024-10-03 to 2026-10-13.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 10 of 12 sitting(s), 2024-10-16 to 2026-10-29.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 13 sitting(s), 2024-10-16 to 2026-11-04.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 5 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires sociales**: attended 5 of 6 sitting(s), 2025-05-02 to 2026-06-09.
-- **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2025-02-05 to 2026-04-28.
+- **Commission des affaires étrangères**: attended 3 of 3 sitting(s), 2025-02-05 to 2026-11-04.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-03-12 to 2025-03-12.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 1 sitting(s), 2025-10-20 to 2025-10-20.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 1 sitting(s), 2026-06-03 to 2026-06-03.
-- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 1 of 1 sitting(s), 2024-10-23 to 2024-10-23.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer l’effectivité des droits voisins des éditeurs et des agences de presse**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
+- 1 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

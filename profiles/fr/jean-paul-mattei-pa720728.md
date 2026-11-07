@@ -17,13 +17,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2024, last 28 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DEM (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (266)
 
@@ -89,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 155 of 308 sitting(s) (35 excused or with a reason given), 2024-07-29 to 2026-10-29.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 157 of 311 sitting(s) (35 excused or with a reason given), 2024-07-29 to 2026-11-04.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 32 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 15 sitting(s), 2024-07-20 to 2026-06-03.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 3 sitting(s), 2025-02-12 to 2025-10-08.

@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 30 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (376)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (4)
 
-- **Committees:** Commission des affaires économiques (Membre, since 22 October 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 7 November 2026).
 - **Cross-party groups:** Amiante (Membre, since 4 November 2025).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -87,14 +87,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 74 of 252 sitting(s) (44 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires économiques**: attended 76 of 256 sitting(s) (44 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 56 sitting(s), 2025-03-05 to 2025-07-10.
-- **Commission des affaires sociales**: attended 6 of 14 sitting(s), 2024-11-06 to 2026-10-19.
+- **Commission des affaires sociales**: attended 6 of 15 sitting(s), 2024-11-06 to 2026-11-03.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 9 sitting(s) (5 excused or with a reason given), 2024-10-02 to 2026-04-01.
 - **Commission de la défense nationale et des forces armées**: attended 3 of 8 sitting(s), 2024-12-11 to 2026-09-30.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 0 of 8 sitting(s), 2026-01-22 to 2026-02-05.
 - **Commission des affaires étrangères**: attended 2 of 7 sitting(s), 2025-11-05 to 2026-09-30.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 5 sitting(s), 2026-02-24 to 2026-10-21.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 6 sitting(s), 2026-02-24 to 2026-11-04.
 - **Commission des affaires européennes**: attended 2 of 3 sitting(s), 2025-04-30 to 2026-09-30.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 2 of 2 sitting(s), 2026-10-06 to 2026-10-06.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à relancer les investissements dans le secteur de l’hydroélectricité pour contribuer à la transition énergétique**: attended 1 of 1 sitting(s), 2026-06-02 to 2026-06-02.

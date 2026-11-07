@@ -48,7 +48,7 @@ Every vote:
 
 ## Committees and groups (6)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 29 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** Commission des affaires économiques (Membre, since 7 November 2026).
 - **Cross-party groups:** Gestion des déchets, économie circulaire et économie verte (Membre, since 19 December 2024); Gestion des déchets, économie circulaire et économie verte (Vice-Président, since 19 February 2025); Simplification administrative (Membre, since 19 December 2024).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
@@ -71,7 +71,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 33 of 147 sitting(s) (97 excused or with a reason given), 2024-07-20 to 2026-10-29.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 33 of 153 sitting(s) (100 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 5 of 54 sitting(s) (7 excused or with a reason given), 2025-06-18 to 2025-11-27.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 1 of 29 sitting(s), 2025-03-05 to 2025-07-02.
 - **Délégation aux outre-mer**: attended 8 of 23 sitting(s), 2024-10-02 to 2026-10-29.

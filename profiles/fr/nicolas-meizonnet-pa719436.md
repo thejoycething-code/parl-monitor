@@ -17,13 +17,13 @@ Group spells, as the source dates them: NI (1 February 2020 to 28 June 2022); RN
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 13 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (90)
 
@@ -85,8 +85,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 2 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission des affaires sociales**: attended 0 of 20 sitting(s) (3 excused or with a reason given), 2026-05-12 to 2026-06-17.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 12 sitting(s) (5 excused or with a reason given), 2025-02-18 to 2026-10-07.
+- **Commission des affaires étrangères**: attended 1 of 12 sitting(s) (5 excused or with a reason given), 2025-02-18 to 2026-11-04.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 0 of 11 sitting(s), 2024-11-07 to 2025-04-08.
-- **Commission des affaires étrangères**: attended 1 of 10 sitting(s) (5 excused or with a reason given), 2025-02-18 to 2026-10-28.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 3 sitting(s), 2026-04-10 to 2026-04-15.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à relancer les investissements dans le secteur de l’hydroélectricité pour contribuer à la transition énergétique**: attended 0 of 1 sitting(s), 2026-06-02 to 2026-06-02.
 

@@ -16,13 +16,13 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (119)
 
@@ -60,7 +60,7 @@ The latest 20:
 
 ## Committees and groups (15)
 
-- **Committees:** Commission des affaires économiques (Membre, since 24 September 2026); Commission des affaires européennes (Membre, since 2 July 2026); Commission des affaires européennes (Secrétaire, since 2 July 2026).
+- **Committees:** **Commission des affaires sociales (Membre, since 7 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Commission des affaires européennes (Membre, since 2 July 2026); Commission des affaires européennes (Secrétaire, since 2 July 2026).
 - **Cross-party groups:** Cancer (Membre, since 17 January 2025); Cancer (Vice-Président, since 20 February 2025); Cheval (Membre, since 20 January 2025); Cheval (Vice-Président, since 21 February 2025); Eau et biodiversité (Membre, since 17 January 2025); Eau et biodiversité (Vice-Président, since 24 March 2025); Littoral (Membre, since 17 January 2025); Littoral (Vice-Président, since 5 March 2025); Ruralité (Membre, since 20 January 2025).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); mission d’information sur l’avenir, la gestion et la gouvernance du foncier agricole (Membre, since 22 September 2026).
 
@@ -86,9 +86,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 97 of 271 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-10-28.
-- **Commission des affaires européennes**: attended 15 of 65 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-28.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 11 of 12 sitting(s), 2025-01-15 to 2026-09-23.
+- **Commission des affaires économiques**: attended 98 of 274 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires européennes**: attended 15 of 66 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-11-04.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 11 of 13 sitting(s), 2025-01-15 to 2026-11-03.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 9 sitting(s), 2024-10-28 to 2025-11-08.
 - **Commission des affaires sociales**: attended 2 of 2 sitting(s), 2025-12-03 to 2025-12-03.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi portant diverses mesures visant à adapter le fonctionnement des instances de gouvernance des chambres d’agriculture et de la mutualité sociale agricole**: attended 1 of 1 sitting(s), 2025-02-10 to 2025-02-10.

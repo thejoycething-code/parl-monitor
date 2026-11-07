@@ -18,12 +18,12 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 28 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 2 November 2026).
 
 ## Votes on our ground (180)
 
@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (12)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 22 October 2026); Commission de la défense nationale et des forces armées (Secrétaire, since 22 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 5 November 2026); Commission de la défense nationale et des forces armées (Secrétaire, since 5 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** Aéronautique et espace (Membre, since 23 January 2025); Aéronautique et espace (Vice-Président, since 11 February 2025); Économie, sécurité et souveraineté numériques (Membre, since 23 January 2025); Industries de défense (Membre, since 23 January 2025); Polices municipales (Membre, since 23 January 2025).
 - **Delegations:** **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Membre, since 20 September 2024)** (on our ground: the women's rights delegation).
 - **Other bodies:** Conseil d'administration de l'Agence nationale pour la rénovation urbaine (Membre titulaire, since 6 November 2024); Mission d'information « Préparer le conflit de demain : du MCO de contrat au MCO de combat » (Co-rapporteur, since 8 April 2026); Mission d'information « Préparer le conflit de demain : du MCO de contrat au MCO de combat » (Membre, since 8 April 2026).
@@ -98,9 +98,10 @@ The register's own words; nothing here is a judgement of the interest.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 3 of 44 sitting(s), 2024-10-02 to 2026-10-27.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 6 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission des affaires sociales**: attended 3 of 10 sitting(s), 2025-11-18 to 2026-05-13.
+- **Commission des affaires économiques**: attended 5 of 7 sitting(s), 2025-02-18 to 2026-11-04.
 - **Commission des affaires étrangères**: attended 3 of 3 sitting(s), 2025-02-18 to 2026-10-21.
-- **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2025-02-18 to 2026-10-21.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 2 sitting(s), 2025-05-27 to 2025-05-28.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense**: attended 1 of 1 sitting(s), 2026-06-23 to 2026-06-23.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

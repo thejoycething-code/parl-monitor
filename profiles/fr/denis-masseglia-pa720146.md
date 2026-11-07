@@ -18,13 +18,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 22 October 2024, last 30 October 2026).
+- Recorded at votes in the store: EPR (first 22 October 2024, last 4 November 2026).
 
 ## Votes on our ground (61)
 
@@ -81,11 +81,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 125 of 315 sitting(s), 2024-07-20 to 2026-10-29.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 125 of 318 sitting(s), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 2 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 43 of 43 sitting(s), 2025-03-20 to 2025-07-09.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 2 of 38 sitting(s), 2026-02-25 to 2026-06-17.
-- **Délégation aux droits des enfants**: attended 7 of 37 sitting(s) (7 excused or with a reason given), 2024-10-02 to 2026-10-28.
+- **Délégation aux droits des enfants**: attended 7 of 38 sitting(s) (7 excused or with a reason given), 2024-10-02 to 2026-11-04.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 7 of 22 sitting(s), 2025-05-07 to 2026-10-14.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 5 of 20 sitting(s), 2026-02-24 to 2026-04-27.
 - **Commission des affaires culturelles et de l'éducation**: attended 7 of 7 sitting(s), 2024-10-22 to 2026-10-21.

@@ -16,13 +16,13 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 30 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (398)
 
@@ -60,7 +60,7 @@ The latest 20:
 
 ## Committees and groups (14)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 28 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024).
+- **Committees:** **Commission des affaires sociales (Membre, since 7 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024).
 - **Cross-party groups:** **Prostitution (Membre, since 11 February 2025)** (on our ground: the study group on prostitution); Amiante (Membre, since 12 September 2025); Amiante (Secrétaire, since 4 November 2025); Chasse et pêche (Membre, since 24 January 2025); Chasse et pêche (Secrétaire, since 3 March 2025); Condition et bien-être des animaux (Membre, since 24 January 2025); Condition et bien-être des animaux (Vice-Président, since 4 March 2025); Grande distribution et grande consommation (Membre, since 24 January 2025); Longévité et adaptation de la société au vieillissement (Membre, since 24 January 2025); Vie associative, éducation populaire et bénévolat (Co-Président, since 28 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 24 January 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
@@ -98,7 +98,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission des affaires culturelles et de l'éducation**: attended 100 of 181 sitting(s), 2024-07-20 to 2026-10-20.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 11 of 43 sitting(s), 2025-03-20 to 2025-07-09.
-- **Commission des affaires économiques**: attended 12 of 27 sitting(s), 2024-10-09 to 2026-10-28.
+- **Commission des affaires économiques**: attended 14 of 30 sitting(s), 2024-10-09 to 2026-11-04.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 5 of 17 sitting(s) (1 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 10 of 15 sitting(s), 2024-10-02 to 2026-07-02.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 8 of 12 sitting(s), 2024-10-29 to 2025-12-11.

@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (413)
 
@@ -68,7 +68,7 @@ The latest 20:
 
 ## Committees and groups (13)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 7 October 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 7 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
 - **Cross-party groups:** Chasse et pêche (Membre, since 10 February 2025); Filière brassicole (Membre, since 10 February 2025); Illettrisme et illectronisme (Membre, since 10 February 2025); Illettrisme et illectronisme (Vice-Président, since 19 February 2025); Prisons et conditions carcérales (Membre, since 10 February 2025); Prisons et conditions carcérales (Secrétaire, since 11 February 2025); Ruralité (Membre, since 20 December 2024); Ruralité (Secrétaire, since 26 March 2025); Simplification administrative (Membre, since 10 February 2025); Vie associative, éducation populaire et bénévolat (Membre, since 10 February 2025).
 - **Other bodies:** Comité local d'information et de suivi du laboratoire souterrain de Bure (Membre titulaire, since 6 November 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024).
 

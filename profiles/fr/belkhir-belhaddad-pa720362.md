@@ -26,7 +26,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 6 February 2025); NI (first 10 February 2025, last 8 September 2025); SOC (first 15 October 2025, last 30 October 2026).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 6 February 2025); NI (first 10 February 2025, last 8 September 2025); SOC (first 15 October 2025, last 4 November 2026).
 
 ## Votes on our ground (141)
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 63 of 143 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 63 of 144 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 7 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 19 of 35 sitting(s) (1 excused or with a reason given), 2025-02-12 to 2026-07-01.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 1 of 32 sitting(s) (1 excused or with a reason given), 2025-03-25 to 2025-09-04.

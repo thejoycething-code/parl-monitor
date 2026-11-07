@@ -17,15 +17,15 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; thin (only 1 evidence item on record)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; thin (only 1 evidence item on record)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
-- sex-based rights (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; neutral (spoke, no stance)).
+- sex-based rights (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (167)
 
@@ -69,7 +69,7 @@ The latest 20:
 
 ## Committees and groups (6)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 30 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 17 September 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires européennes (Membre, since 1 October 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 5 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 17 September 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires européennes (Membre, since 1 October 2026).
 - **Cross-party groups:** **Racisme et discriminations raciales ou religieuses (Membre, since 8 January 2025)** (on our ground: the study group on racial and religious discrimination); **Racisme et discriminations raciales ou religieuses (Président, since 28 January 2025)** (on our ground: the study group on racial and religious discrimination); Gens du voyage (Membre, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -86,12 +86,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 84 of 183 sitting(s) (3 excused or with a reason given), 2024-09-04 to 2026-10-21.
-- **Commission des affaires européennes**: attended 18 of 73 sitting(s), 2024-10-02 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 84 of 186 sitting(s) (3 excused or with a reason given), 2024-09-04 to 2026-11-03.
+- **Commission des affaires européennes**: attended 19 of 74 sitting(s), 2024-10-02 to 2026-11-04.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 2 of 19 sitting(s), 2025-07-02 to 2025-12-10.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 5 of 18 sitting(s), 2026-09-07 to 2026-10-01.
+- **Commission des affaires sociales**: attended 2 of 5 sitting(s), 2026-10-01 to 2026-11-04.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 3 sitting(s), 2025-05-28 to 2026-01-14.
-- **Commission des affaires sociales**: attended 1 of 3 sitting(s), 2026-10-01 to 2026-10-28.
 - **Commission des affaires étrangères**: attended 2 of 3 sitting(s), 2024-07-20 to 2025-12-03.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 3 sitting(s), 2026-07-08 to 2026-07-21.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 2 sitting(s), 2026-10-07 to 2026-10-07.

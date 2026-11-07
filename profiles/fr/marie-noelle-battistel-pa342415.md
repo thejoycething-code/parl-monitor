@@ -18,14 +18,14 @@ Group spells, as the source dates them: NI (7 June 2010 to 14 June 2010); S.R.C.
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 28 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (739)
 
@@ -61,9 +61,9 @@ The latest 20:
 
 719 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (18)
+## Committees and groups (17)
 
-- **Committees:** Commission des affaires économiques (Membre, since 24 September 2026); Commission des affaires économiques (Vice-président, since 1 October 2026).
+- **Committees:** Commission des affaires étrangères (Membre, since 7 November 2026).
 - **Cross-party groups:** Déserts médicaux et accès aux soins (Membre, since 30 January 2025); Eau et biodiversité (Membre, since 30 January 2025); Élevage et pastoralisme (Membre, since 19 December 2024); Énergies durables et hydrogène (Membre, since 19 December 2024); Groupe d'études à vocation internationale Taïwan (Membre, since 28 January 2025); Groupe d'études à vocation internationale Taïwan (Président, since 30 January 2025); Montagne (Co-Président, since 28 January 2025); Montagne (Membre, since 19 December 2024); Ouïghours (Membre, since 19 December 2024); Ouïghours (Secrétaire, since 12 March 2025); Ruralité (Membre, since 19 December 2024); Tourisme et patrimoine (Membre, since 30 January 2025).
 - **Delegations:** **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Membre, since 20 September 2024)** (on our ground: the women's rights delegation); Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024); Groupe français de l'Union interparlementaire (U.I.P.) (Vice-Président, since 15 October 2024).
 - **Other bodies:** Conseil national de la montagne (Membre titulaire, since 24 September 2024).

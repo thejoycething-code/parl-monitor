@@ -18,14 +18,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 30 October 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (295)
 
@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (10)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 20 July 2024).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 5 November 2026).
 - **Cross-party groups:** Déserts médicaux et accès aux soins (Membre, since 15 January 2025); Déserts médicaux et accès aux soins (Vice-Président, since 10 June 2025); Énergies durables et hydrogène (Membre, since 15 January 2025); Énergies durables et hydrogène (Vice-Président, since 5 March 2025); Forêt et filière bois (Membre, since 15 January 2025); Gestion des déchets, économie circulaire et économie verte (Membre, since 15 January 2025); Gestion des déchets, économie circulaire et économie verte (Président, since 2 October 2026).
 - **Other bodies:** Conseil national de la transition écologique (Membre titulaire, since 6 November 2024); mission d'information sur les éco-organismes et les éco-contributions (Membre, since 4 February 2026).
 
@@ -87,8 +87,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 77 of 142 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 78 of 143 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-11-03.
 - **PO853879**: attended 1 of 5 sitting(s), 2024-12-17 to 2025-06-24.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 3 sitting(s), 2026-11-04 to 2026-11-04.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer la sécurité des professionnels de santé**: attended 1 of 1 sitting(s), 2025-05-20 to 2025-05-20.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi portant diverses dispositions d’adaptation au droit de l’Union européenne en matière économique, financière, environnementale, énergétique, de transport, de santé et de circulation des personnes**: attended 1 of 1 sitting(s), 2025-03-31 to 2025-03-31.
 

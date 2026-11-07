@@ -18,14 +18,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (1168)
 
@@ -61,13 +61,13 @@ The latest 20:
 
 1148 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (11)
+## Committees and groups (13)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 22 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 5 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** Cheval (Membre, since 28 January 2025); Santé mentale (Membre, since 28 January 2025); Santé mentale (Vice-Président, since 18 February 2025); Vigne, vin et œnologie (Membre, since 28 January 2025).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 20 September 2024)** (on our ground: the children's rights delegation); **Délégation aux droits des enfants (Vice-Président, since 2 October 2024)** (on our ground: the children's rights delegation); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 4 June 2026).
 - **Inquiries:** Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Membre, since 20 July 2026); Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Vice-Président, since 21 July 2026).
-- **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
+- **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Mission d’information sur l'accompagnement à la parentalité (Co-rapporteur, since 4 November 2026); Mission d’information sur l'accompagnement à la parentalité (Membre, since 4 November 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -83,13 +83,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 170 of 228 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires sociales**: attended 172 of 230 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 41 of 44 sitting(s) (1 excused or with a reason given), 2025-07-09 to 2025-12-10.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 19 of 42 sitting(s), 2025-01-16 to 2025-05-28.
-- **Délégation aux droits des enfants**: attended 19 of 37 sitting(s) (4 excused or with a reason given), 2024-10-02 to 2026-10-28.
+- **Délégation aux droits des enfants**: attended 19 of 38 sitting(s) (4 excused or with a reason given), 2024-10-02 to 2026-11-04.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 0 of 33 sitting(s), 2026-01-06 to 2026-06-02.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 8 of 14 sitting(s), 2026-07-21 to 2026-10-27.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 6 of 7 sitting(s), 2025-02-05 to 2026-07-21.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 9 of 15 sitting(s), 2026-07-21 to 2026-11-03.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 10 sitting(s), 2025-02-05 to 2026-11-04.
 - **Commission des affaires économiques**: attended 4 of 5 sitting(s), 2024-11-27 to 2025-05-16.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 4 sitting(s), 2024-10-23 to 2025-11-26.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 2 sitting(s), 2024-12-17 to 2026-01-28.

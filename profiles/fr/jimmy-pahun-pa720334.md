@@ -18,13 +18,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 23 October 2024, last 28 October 2026).
+- Recorded at votes in the store: DEM (first 23 October 2024, last 4 November 2026).
 
 ## Votes on our ground (57)
 
@@ -81,11 +81,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 84 of 140 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-28.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 12 sitting(s), 2024-10-17 to 2025-10-22.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 85 of 141 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-03.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 12 of 13 sitting(s), 2024-10-17 to 2026-11-04.
 - **PO853879**: attended 5 of 5 sitting(s), 2024-12-17 to 2025-06-24.
 - **Commission des affaires étrangères**: attended 4 of 4 sitting(s), 2025-03-19 to 2026-02-04.
-- **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-10-15 to 2025-10-15.
+- **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2025-10-15 to 2026-11-04.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 1 sitting(s), 2026-01-21 to 2026-01-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

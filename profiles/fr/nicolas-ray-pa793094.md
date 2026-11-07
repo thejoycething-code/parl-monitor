@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 15 October 2024, last 30 October 2026).
+- Recorded at votes in the store: DR (first 15 October 2024, last 4 November 2026).
 
 ## Votes on our ground (100)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (24)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 24 October 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 7 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
 - **Cross-party groups:** Alzheimer et maladies neurodégénératives (Membre, since 25 February 2025); Cancer (Membre, since 8 January 2025); Cheval (Membre, since 8 January 2025); Cheval (Vice-Président, since 12 February 2025); Condition et bien-être des animaux (Membre, since 8 January 2025); Déserts médicaux et accès aux soins (Membre, since 8 January 2025); Élevage et pastoralisme (Membre, since 8 January 2025); Élevage et pastoralisme (Vice-Président, since 4 March 2025); Forêt et filière bois (Membre, since 8 January 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 3 February 2025); Longévité et adaptation de la société au vieillissement (Membre, since 8 January 2025); Polices municipales (Membre, since 8 January 2025); Ruralité (Membre, since 8 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 8 January 2025); Simplification administrative (Membre, since 8 January 2025); Thermalisme (Membre, since 8 January 2025); Thermalisme (Vice-Président, since 11 March 2025); Tourisme et patrimoine (Membre, since 8 January 2025).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 20 September 2024); Délégation aux collectivités territoriales et à la décentralisation (Vice-Président, since 3 October 2024).
 - **Other bodies:** Comité des finances locales (Membre suppléant, since 6 November 2024); Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
@@ -97,7 +97,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 166 of 308 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-10-29.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 169 of 311 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 5 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 15 of 32 sitting(s) (3 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission des affaires sociales**: attended 9 of 9 sitting(s), 2024-10-23 to 2026-10-16.

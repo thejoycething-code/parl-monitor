@@ -18,14 +18,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2024, last 28 October 2026).
+- Recorded at votes in the store: DEM (first 9 October 2024, last 4 November 2026).
 
 ## Votes on our ground (141)
 
@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 78 of 263 sitting(s), 2024-07-20 to 2026-10-28.
+- **Commission des affaires économiques**: attended 81 of 268 sitting(s), 2024-07-20 to 2026-11-04.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 4 of 11 sitting(s), 2025-02-11 to 2026-05-13.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2025-05-14 to 2026-01-07.
 - **Commission des affaires sociales**: attended 0 of 1 sitting(s), 2026-05-06 to 2026-05-06.

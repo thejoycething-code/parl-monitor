@@ -18,14 +18,14 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (572)
 
@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (6)
 
-- **Committees:** Commission des affaires économiques (Membre, since 29 October 2026).
+- **Committees:** Commission des affaires étrangères (Membre, since 7 November 2026).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 15 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Chrétiens d'Orient (Vice-Président, since 12 March 2025)** (on our ground: a study group on Christians in the East or the Holy See).
 - **Other bodies:** Conseil d'administration de l'Agence française de développement (Membre suppléant, since 6 November 2024); mission d’information sur l’avenir, la gestion et la gouvernance du foncier agricole (Co-rapporteur, since 22 September 2026); mission d’information sur l’avenir, la gestion et la gouvernance du foncier agricole (Membre, since 22 September 2026).
 
@@ -98,7 +98,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 129 of 274 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires économiques**: attended 132 of 279 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 10 of 15 sitting(s), 2024-10-16 to 2026-10-28.
 - **Commission des affaires européennes**: attended 4 of 6 sitting(s), 2024-10-16 to 2026-07-01.
 - **Commission des affaires sociales**: attended 4 of 6 sitting(s), 2024-10-30 to 2026-04-15.

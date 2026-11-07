@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (17)
 
-- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 23 September 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires étrangères (Membre, since 21 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 23 September 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires économiques (Membre, since 7 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** **Racisme et discriminations raciales ou religieuses (Membre, since 23 January 2025)** (on our ground: the study group on racial and religious discrimination); **Racisme et discriminations raciales ou religieuses (Vice-Président, since 10 February 2025)** (on our ground: the study group on racial and religious discrimination); Antisémitisme (Membre, since 6 March 2025); Gestion des déchets, économie circulaire et économie verte (Membre, since 23 January 2025); Groupe d'études à vocation internationale France-Syrie (Membre, since 23 January 2025); Villes et banlieues (Co-Président, since 28 January 2025); Villes et banlieues (Membre, since 23 January 2025).
 - **Delegations:** Délégation aux outre-mer (Membre, since 20 September 2024); Délégation chargée des groupes d’amitié et des groupes d’études à vocation internationale (Membre, since 6 January 2026); Délégation chargée du patrimoine artistique et culturel (Membre, since 6 January 2026); Délégation française à l'Assemblée parlementaire du Conseil de l'Europe (Membre suppléant, since 6 March 2025).
 - **Other bodies:** Commission d'évaluation de l'aide publique au développement (Membre titulaire, since 24 March 2025); Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Conseil d'administration de Campus France (Membre titulaire, since 18 September 2024).
@@ -97,7 +97,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 67 of 171 sitting(s) (97 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires étrangères**: attended 67 of 173 sitting(s) (99 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 0 of 29 sitting(s) (4 excused or with a reason given), 2025-03-05 to 2025-07-02.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 5 of 23 sitting(s) (3 excused or with a reason given), 2025-04-08 to 2026-10-14.
 - **Délégation aux outre-mer**: attended 2 of 23 sitting(s) (3 excused or with a reason given), 2024-10-02 to 2026-10-29.
@@ -107,8 +107,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 9 of 10 sitting(s), 2024-10-30 to 2026-05-19.
 - **Commission des affaires européennes**: attended 8 of 8 sitting(s), 2025-02-05 to 2026-05-06.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 5 sitting(s), 2025-10-15 to 2026-10-20.
+- **Commission des affaires économiques**: attended 2 of 3 sitting(s), 2026-09-30 to 2026-11-03.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.
-- **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2025-03-05 to 2026-04-08.
 - 4 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

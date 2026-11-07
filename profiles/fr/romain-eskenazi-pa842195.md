@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 30 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 3 November 2026).
 
 ## Votes on our ground (239)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (5)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 24 October 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse (Membre titulaire, since 19 June 2025).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 7 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse (Membre titulaire, since 19 June 2025).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 11 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Racisme et discriminations raciales ou religieuses (Membre, since 13 February 2025)** (on our ground: the study group on racial and religious discrimination); **Racisme et discriminations raciales ou religieuses (Secrétaire, since 13 February 2025)** (on our ground: the study group on racial and religious discrimination).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -89,9 +89,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 80 of 137 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 81 of 138 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-11-03.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 6 of 29 sitting(s), 2025-03-05 to 2025-07-02.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 12 of 18 sitting(s), 2024-10-30 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 13 of 19 sitting(s), 2024-10-30 to 2026-11-04.
 - **Commission des affaires économiques**: attended 3 of 7 sitting(s), 2026-04-14 to 2026-10-27.
 - **Commission des affaires européennes**: attended 3 of 4 sitting(s), 2025-03-18 to 2026-04-08.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 2 sitting(s), 2025-05-28 to 2025-05-28.

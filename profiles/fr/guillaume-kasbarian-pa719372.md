@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 8 October 2024, last 30 October 2026).
+- Recorded at votes in the store: EPR (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (125)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (16)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 30 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 5 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026).
 - **Cross-party groups:** Aéronautique et espace (Membre, since 2 February 2025); Attractivité économique et export (Membre, since 2 February 2025); Chasse et pêche (Membre, since 2 February 2025); Déserts médicaux et accès aux soins (Membre, since 2 February 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 30 January 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 2 February 2025); Groupe d'études à vocation internationale Taïwan (Secrétaire, since 19 February 2025); Industries de défense (Membre, since 2 February 2025); Industries du luxe (Membre, since 2 February 2025); Logement et écoconstruction (Membre, since 2 February 2025); Ruralité (Membre, since 2 February 2025); Simplification administrative (Membre, since 2 February 2025); Vigne, vin et œnologie (Membre, since 2 February 2025).
 - **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 12 June 2026).
 
@@ -103,13 +103,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 42 of 90 sitting(s) (6 excused or with a reason given), 2025-02-19 to 2026-10-01.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 51 of 73 sitting(s), 2024-07-20 to 2026-10-29.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 42 of 92 sitting(s) (6 excused or with a reason given), 2025-02-19 to 2026-11-02.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 52 of 76 sitting(s), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 3 of 45 sitting(s), 2025-11-12 to 2026-02-25.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 2 of 43 sitting(s), 2025-03-20 to 2025-07-09.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 1 of 41 sitting(s), 2026-06-17 to 2026-10-14.
 - **Commission de la défense nationale et des forces armées**: attended 10 of 38 sitting(s) (8 excused or with a reason given), 2024-09-25 to 2025-06-10.
-- **Commission des affaires économiques**: attended 4 of 11 sitting(s) (4 excused or with a reason given), 2025-02-18 to 2026-04-08.
+- **Commission des affaires économiques**: attended 5 of 13 sitting(s) (4 excused or with a reason given), 2025-02-18 to 2026-11-03.
 - **Commission des affaires sociales**: attended 8 of 10 sitting(s), 2025-02-12 to 2026-10-19.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission des affaires étrangères**: attended 1 of 4 sitting(s), 2024-09-11 to 2025-02-18.

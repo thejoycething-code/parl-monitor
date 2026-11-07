@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 8 October 2024, last 30 October 2026).
+- Recorded at votes in the store: LIOT (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (10)
 
@@ -81,8 +81,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 8 of 132 sitting(s) (113 excused or with a reason given), 2024-07-20 to 2026-10-28.
-- **Délégation aux droits des enfants**: attended 2 of 37 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-28.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 8 of 133 sitting(s) (114 excused or with a reason given), 2024-07-20 to 2026-11-03.
+- **Délégation aux droits des enfants**: attended 2 of 38 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-11-04.
 - **Délégation aux outre-mer**: attended 6 of 23 sitting(s), 2024-10-02 to 2026-10-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 7 sitting(s), 2025-02-19 to 2026-05-20.
 - **Commission des affaires économiques**: attended 3 of 4 sitting(s), 2025-10-02 to 2026-06-03.

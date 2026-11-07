@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 22 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (37)
 
@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (6)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 30 October 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 7 November 2026).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024); Délégation aux outre-mer (Secrétaire, since 2 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 83 of 283 sitting(s) (189 excused or with a reason given), 2024-07-20 to 2026-10-26.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 83 of 286 sitting(s) (192 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 44 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Délégation aux outre-mer**: attended 12 of 23 sitting(s), 2024-10-02 to 2026-10-29.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 1 of 11 sitting(s) (10 excused or with a reason given), 2026-09-07 to 2026-09-18.

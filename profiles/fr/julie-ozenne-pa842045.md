@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (198)
 
@@ -60,12 +60,12 @@ The latest 20:
 
 178 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (25)
+## Committees and groups (27)
 
 - **Committees:** **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026); Commission du développement durable et de l'aménagement du territoire (Membre, since 22 October 2026).
 - **Cross-party groups:** Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 22 January 2025); Autisme (Membre, since 27 January 2025); Condition et bien-être des animaux (Membre, since 22 January 2025); Déserts médicaux et accès aux soins (Membre, since 22 January 2025); Eau et biodiversité (Membre, since 22 January 2025); Économie fluviale et maritime et filière halieutique (Membre, since 22 January 2025); Économie, sécurité et souveraineté numériques (Membre, since 22 January 2025); Gens du voyage (Membre, since 18 February 2025); Îles anglo-normandes (Membre, since 18 February 2025); Impact des changements climatiques (Membre, since 22 January 2025); Littoral (Membre, since 22 January 2025); Logement et écoconstruction (Membre, since 22 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 22 January 2025); Réseaux sociaux (Membre, since 22 January 2025); Ruralité (Membre, since 22 January 2025); Simplification administrative (Membre, since 22 January 2025); Tourisme et patrimoine (Membre, since 22 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 22 January 2025); Villes et banlieues (Membre, since 22 January 2025).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 20 September 2024)** (on our ground: the children's rights delegation).
-- **Other bodies:** Commission nationale de l'informatique et des libertés (CNIL) (Membre titulaire, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
+- **Other bodies:** Commission nationale de l'informatique et des libertés (CNIL) (Membre titulaire, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Mission d'information sur les mineurs de moins de treize ans auteurs de violences (Co-rapporteur, since 4 November 2026); Mission d'information sur les mineurs de moins de treize ans auteurs de violences (Membre, since 4 November 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -91,10 +91,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 97 of 136 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 97 of 137 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-11-03.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 24 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 0 of 44 sitting(s), 2025-07-09 to 2025-12-10.
-- **Délégation aux droits des enfants**: attended 19 of 37 sitting(s), 2024-10-02 to 2026-10-28.
+- **Délégation aux droits des enfants**: attended 19 of 38 sitting(s), 2024-10-02 to 2026-11-04.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 16 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Commission des affaires économiques**: attended 16 of 17 sitting(s), 2024-11-25 to 2026-05-06.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 9 of 12 sitting(s) (1 excused or with a reason given), 2024-10-19 to 2026-10-21.

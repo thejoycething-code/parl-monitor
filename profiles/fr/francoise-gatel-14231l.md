@@ -4,7 +4,7 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 - **Party:** UCI; latest seen in the member list
 - **Constituency or region:** Ille-et-Vilaine
-- **Status:** sitting, on the source's current list
+- **Status:** not on the source's current list
 - **Source id:** `14231L`
 
 ## Length of service
@@ -14,11 +14,12 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 ## 5CA placement
 
 - abortion (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-02-28; weak (automatic verdict, not signed off)).
+- gender medicine and children (Sénat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UCI (first 10 October 2023, last 27 October 2026).
+- Recorded at votes in the store: UCI (first 10 October 2023, last 29 October 2026).
 
 ## Votes on our ground (9)
 

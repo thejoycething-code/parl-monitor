@@ -18,14 +18,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 8 October 2024, last 30 October 2026).
+- Recorded at votes in the store: HOR (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (264)
 
@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (20)
 
-- **Committees:** Commission des affaires économiques (Membre, since 5 May 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 23 September 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 4 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 23 September 2026).
 - **Cross-party groups:** Antisémitisme (Membre, since 28 January 2025); Attractivité économique et export (Membre, since 23 October 2026); Chasse et pêche (Membre, since 28 January 2025); Commerce, artisanat et métiers d'art (Membre, since 5 March 2025); Déserts médicaux et accès aux soins (Membre, since 28 January 2025); Eau et biodiversité (Membre, since 23 October 2026); Économie fluviale et maritime et filière halieutique (Membre, since 28 January 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 28 January 2025); Économie, sécurité et souveraineté numériques (Membre, since 23 October 2026); Énergies durables et hydrogène (Membre, since 28 January 2025); Forêt et filière bois (Membre, since 28 January 2025); Impact des changements climatiques (Membre, since 23 October 2026); Littoral (Membre, since 23 October 2026); Ruralité (Membre, since 28 January 2025); Tourisme et patrimoine (Membre, since 28 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 23 October 2026).
 - **Delegations:** Délégation chargée des groupes d’études (Membre, since 10 December 2025); Délégation chargée des groupes d’études (Président, since 10 December 2025).
 
@@ -122,7 +122,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 53 of 222 sitting(s) (34 excused or with a reason given), 2025-01-28 to 2026-10-28.
+- **Commission des affaires économiques**: attended 54 of 225 sitting(s) (34 excused or with a reason given), 2025-01-28 to 2026-11-04.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 1 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 2 of 43 sitting(s) (1 excused or with a reason given), 2025-03-20 to 2025-07-09.

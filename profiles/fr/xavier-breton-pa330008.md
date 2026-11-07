@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); UMP (
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 14 October 2024, last 29 October 2026).
+- Recorded at votes in the store: DR (first 14 October 2024, last 4 November 2026).
 
 ## Votes on our ground (339)
 
@@ -96,18 +96,18 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 64 of 201 sitting(s) (134 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 65 of 202 sitting(s) (134 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 4 of 43 sitting(s) (16 excused or with a reason given), 2024-12-19 to 2025-05-28.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 16 of 17 sitting(s), 2025-10-15 to 2025-12-10.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 9 of 12 sitting(s), 2026-06-09 to 2026-10-28.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 11 of 14 sitting(s), 2026-06-09 to 2026-11-04.
 - **Commission des affaires sociales**: attended 4 of 9 sitting(s) (3 excused or with a reason given), 2025-03-26 to 2026-04-10.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 9 sitting(s), 2025-01-22 to 2026-10-29.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 3 sitting(s) (1 excused or with a reason given), 2025-05-21 to 2025-06-18.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
+- **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2025-03-04 to 2026-11-04.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 2 sitting(s), 2026-07-08 to 2026-07-08.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-03-12 to 2025-03-12.
-- **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2025-03-04 to 2025-03-04.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

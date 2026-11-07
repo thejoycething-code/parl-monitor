@@ -18,13 +18,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LC (2
 ## 5CA placement
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 22 October 2024, last 27 October 2026).
+- Recorded at votes in the store: DEM (first 22 October 2024, last 3 November 2026).
 
 ## Votes on our ground (782)
 
@@ -89,11 +89,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 107 of 217 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires sociales**: attended 108 of 220 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Délégation aux outre-mer**: attended 0 of 22 sitting(s) (3 excused or with a reason given), 2024-10-31 to 2026-10-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 11 of 14 sitting(s), 2025-05-21 to 2026-03-25.
 - **Commission des affaires économiques**: attended 3 of 8 sitting(s), 2025-12-17 to 2026-10-07.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 6 sitting(s), 2025-03-19 to 2026-05-20.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 7 sitting(s), 2025-03-19 to 2026-11-04.
 - **Commission des affaires étrangères**: attended 0 of 2 sitting(s), 2026-06-03 to 2026-06-03.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 2 sitting(s), 2025-10-22 to 2025-12-17.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-05-14 to 2025-05-14.

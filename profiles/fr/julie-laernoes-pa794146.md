@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (506)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** Commission des affaires économiques (Membre, since 23 September 2026).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 7 November 2026).
 - **Cross-party groups:** Énergies durables et hydrogène (Membre, since 22 January 2025); Impact des changements climatiques (Membre, since 19 January 2025); Logement et écoconstruction (Membre, since 22 January 2025); Santé mentale (Membre, since 19 January 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil national de la transition écologique (Membre titulaire, since 6 November 2024).
 
@@ -100,8 +100,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 50 of 228 sitting(s) (37 excused or with a reason given), 2024-07-20 to 2026-10-28.
-- **Commission des affaires sociales**: attended 11 of 13 sitting(s) (1 excused or with a reason given), 2025-04-09 to 2026-06-09.
+- **Commission des affaires économiques**: attended 50 of 231 sitting(s) (37 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires sociales**: attended 11 of 14 sitting(s) (1 excused or with a reason given), 2025-04-09 to 2026-11-03.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 11 sitting(s) (3 excused or with a reason given), 2025-02-19 to 2025-05-14.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 7 of 11 sitting(s) (1 excused or with a reason given), 2024-09-25 to 2026-06-03.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 3 sitting(s), 2024-10-30 to 2026-10-21.

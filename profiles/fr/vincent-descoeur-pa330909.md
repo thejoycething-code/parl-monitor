@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); UMP (
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2024, last 27 October 2026).
+- Recorded at votes in the store: DR (first 22 October 2024, last 4 November 2026).
 
 ## Votes on our ground (84)
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 100 of 138 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 101 of 139 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-03.
 - **Commission des affaires économiques**: attended 3 of 10 sitting(s), 2024-11-13 to 2026-09-30.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 1 of 4 sitting(s), 2026-06-09 to 2026-10-13.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2026-10-21 to 2026-10-21.

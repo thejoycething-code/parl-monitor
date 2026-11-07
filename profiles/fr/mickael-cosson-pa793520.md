@@ -18,14 +18,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2024, last 28 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DEM (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (123)
 
@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (16)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 30 September 2026); Commission du développement durable et de l'aménagement du territoire (Secrétaire, since 1 October 2026).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 5 November 2026); Commission du développement durable et de l'aménagement du territoire (Secrétaire, since 5 November 2026).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 26 March 2025)** (on our ground: a study group on Christians in the East or the Holy See); Chasse et pêche (Membre, since 22 January 2025); Cheval (Membre, since 22 January 2025); Commerce, artisanat et métiers d'art (Membre, since 5 March 2025); Énergies durables et hydrogène (Membre, since 22 January 2025); Filière brassicole (Membre, since 22 January 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 22 January 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 15 May 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 22 January 2025); Spectacle vivant (Membre, since 22 January 2025); Tourisme et patrimoine (Membre, since 22 January 2025); Vigne, vin et œnologie (Membre, since 22 January 2025).
 - **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 26 May 2026).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
@@ -86,10 +86,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 88 of 131 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 89 of 132 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-11-03.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 5 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 0 of 41 sitting(s), 2026-06-17 to 2026-10-14.
-- **Commission des affaires économiques**: attended 17 of 19 sitting(s), 2024-10-23 to 2026-09-29.
+- **Commission des affaires économiques**: attended 18 of 22 sitting(s), 2024-10-23 to 2026-11-04.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 7 sitting(s), 2026-01-08 to 2026-10-21.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 5 sitting(s), 2025-09-09 to 2026-10-21.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 3 sitting(s) (1 excused or with a reason given), 2025-10-22 to 2026-03-26.

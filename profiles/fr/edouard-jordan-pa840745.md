@@ -16,12 +16,12 @@ Group spells, as the source dates them: NI (21 April 2026 to 21 April 2026); RN 
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 4 May 2026, last 29 October 2026).
+- Recorded at votes in the store: RN (first 4 May 2026, last 4 November 2026).
 
 ## Votes on our ground (115)
 
@@ -59,7 +59,7 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** Commission des affaires économiques (Membre, since 13 October 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 5 November 2026).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 28 May 2026)** (on our ground: a study group on Christians in the East or the Holy See); Ruralité (Membre, since 7 May 2026); Simplification administrative (Membre, since 7 May 2026); Vigne, vin et œnologie (Membre, since 5 May 2026).
 - **Inquiries:** Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Membre, since 20 July 2026); Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Vice-Président, since 21 July 2026).
 
@@ -67,8 +67,8 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 26 of 51 sitting(s), 2026-04-28 to 2026-10-28.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 3 of 14 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-10-27.
+- **Commission des affaires économiques**: attended 26 of 53 sitting(s), 2026-04-28 to 2026-11-03.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 3 of 15 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-11-03.
 - **Commission des affaires sociales**: attended 4 of 10 sitting(s), 2026-09-23 to 2026-10-12.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 2 sitting(s), 2026-06-16 to 2026-07-07.
 

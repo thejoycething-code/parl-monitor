@@ -17,13 +17,13 @@ Group spells, as the source dates them: NI (9 March 2024 to 9 March 2024); Dem (
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 23 October 2024, last 28 October 2026).
+- Recorded at votes in the store: DEM (first 23 October 2024, last 4 November 2026).
 
 ## Votes on our ground (120)
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 83 of 176 sitting(s), 2024-10-23 to 2026-10-29.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 86 of 179 sitting(s), 2024-10-23 to 2026-11-04.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 6 of 13 sitting(s), 2025-11-26 to 2026-10-13.
 - **Commission des affaires économiques**: attended 3 of 6 sitting(s), 2026-01-21 to 2026-05-20.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2026-04-14 to 2026-09-29.

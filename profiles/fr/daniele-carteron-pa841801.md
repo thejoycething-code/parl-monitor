@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (22 October 2024 to 22 October 2024);
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 22 October 2024, last 27 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 22 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (257)
 
@@ -62,20 +62,20 @@ The latest 20:
 
 ## Committees and groups (4)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 14 October 2026).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 5 November 2026).
 - **Cross-party groups:** Forêt et filière bois (Membre, since 26 July 2026); Logement et écoconstruction (Membre, since 26 July 2026); Montagne (Membre, since 26 July 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 37 of 51 sitting(s) (3 excused or with a reason given), 2024-10-22 to 2026-10-28.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 38 of 52 sitting(s) (3 excused or with a reason given), 2024-10-22 to 2026-11-03.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 5 sitting(s), 2026-05-13 to 2026-11-04.
 - **Commission des affaires culturelles et de l'éducation**: attended 4 of 4 sitting(s), 2024-12-04 to 2026-07-15.
 - **Commission des affaires sociales**: attended 3 of 4 sitting(s), 2026-06-09 to 2026-10-13.
 - **Commission des affaires économiques**: attended 3 of 4 sitting(s), 2026-09-21 to 2026-09-22.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 3 sitting(s), 2024-11-13 to 2026-06-24.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2026-06-17 to 2026-06-17.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 2 sitting(s), 2026-05-13 to 2026-07-15.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-05-27 to 2026-05-27.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi pour une montagne vivante et souveraine**: attended 1 of 1 sitting(s), 2026-07-16 to 2026-07-16.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 1 of 1 sitting(s), 2024-11-07 to 2024-11-07.

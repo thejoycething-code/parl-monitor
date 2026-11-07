@@ -18,11 +18,12 @@ Group spells, as the source dates them: NI (21 June 2017 to 17 October 2018); LT
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-02-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 22 October 2024, last 28 October 2026).
+- Recorded at votes in the store: LIOT (first 22 October 2024, last 4 November 2026).
 
 ## Votes on our ground (7)
 
@@ -45,7 +46,7 @@ Every vote:
 
 ## Committees and groups (10)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 4 June 2026).
+- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 4 November 2026).
 - **Cross-party groups:** Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 31 March 2026); Langues et cultures régionales (Membre, since 24 January 2025); Langues et cultures régionales (Secrétaire, since 12 February 2025); Littoral (Membre, since 28 January 2025); Logement et écoconstruction (Co-Président, since 28 January 2025); Logement et écoconstruction (Membre, since 24 January 2025).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 5 October 2024).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
@@ -65,14 +66,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 118 of 314 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-29.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 120 of 317 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 1 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 1 of 31 sitting(s), 2024-11-06 to 2026-10-13.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 17 sitting(s), 2024-10-03 to 2026-10-13.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 9 sitting(s), 2024-12-02 to 2026-06-03.
 - **Commission des affaires étrangères**: attended 5 of 5 sitting(s), 2025-02-19 to 2026-09-29.
+- **Commission des affaires économiques**: attended 2 of 3 sitting(s), 2026-04-08 to 2026-11-03.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-10-08 to 2025-10-08.
-- **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-04-08 to 2026-04-08.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2025-12-03 to 2025-12-03.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 1 of 1 sitting(s), 2026-05-19 to 2026-05-19.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à moderniser la gestion du patrimoine immobilier de l’État**: attended 0 of 1 sitting(s), 2026-07-01 to 2026-07-01.

@@ -18,13 +18,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 15 October 2024, last 29 October 2026).
+- Recorded at votes in the store: DEM (first 15 October 2024, last 3 November 2026).
 
 ## Votes on our ground (334)
 
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 74 of 172 sitting(s) (42 excused or with a reason given), 2024-09-04 to 2026-10-29.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 77 of 178 sitting(s) (45 excused or with a reason given), 2024-09-04 to 2026-11-04.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 3 of 17 sitting(s), 2024-10-03 to 2026-10-13.
 - **Commission des affaires sociales**: attended 2 of 11 sitting(s), 2025-06-23 to 2026-03-25.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 7 sitting(s), 2025-03-19 to 2026-02-25.

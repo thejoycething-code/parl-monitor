@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -26,7 +26,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (192)
 
@@ -64,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (6)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 30 October 2026).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 7 November 2026).
 - **Cross-party groups:** Jeu vidéo (Membre, since 30 January 2025); Réseaux sociaux (Membre, since 19 December 2024); Réseaux sociaux (Président, since 28 January 2025).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Mission d'information sur l’évaluation de la mise en œuvre de la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic (Membre, since 8 January 2026).
 
@@ -89,11 +89,11 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 101 of 170 sitting(s), 2024-07-20 to 2026-10-29.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 44 sitting(s) (5 excused or with a reason given), 2024-10-31 to 2026-10-19.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 8 of 45 sitting(s) (5 excused or with a reason given), 2024-10-31 to 2026-11-04.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 43 of 43 sitting(s), 2024-12-19 to 2025-05-28.
+- **Commission des affaires économiques**: attended 1 of 6 sitting(s), 2026-06-17 to 2026-11-04.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 5 sitting(s) (3 excused or with a reason given), 2026-06-03 to 2026-10-06.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 4 sitting(s) (2 excused or with a reason given), 2025-06-18 to 2026-05-20.
-- **Commission des affaires économiques**: attended 0 of 3 sitting(s), 2026-06-17 to 2026-10-13.
 - **Commission des affaires étrangères**: attended 0 of 2 sitting(s), 2025-02-19 to 2025-02-19.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-01-13 to 2026-01-13.
 - **Commission des affaires sociales**: attended 0 of 1 sitting(s), 2026-06-04 to 2026-06-04.

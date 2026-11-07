@@ -18,14 +18,14 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); S.R.C
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (402)
 
@@ -70,7 +70,7 @@ The latest 20:
 
 ## Committees and groups (47)
 
-- **Committees:** Commission des affaires étrangères (Membre, since 30 October 2026); Commission des affaires européennes (Membre, since 18 June 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi portant reconnaissance par la Nation et réparation des préjudices subis par les personnes condamnées pour homosexualité entre 1942 et 1982 (Membre suppléant, since 14 January 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** Commission des affaires étrangères (Membre, since 5 November 2026); Commission des affaires européennes (Membre, since 18 June 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi portant reconnaissance par la Nation et réparation des préjudices subis par les personnes condamnées pour homosexualité entre 1942 et 1982 (Membre suppléant, since 14 January 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** Aéronautique et espace (Membre, since 23 December 2024); Aéronautique et espace (Secrétaire, since 11 February 2025); Amiante (Membre, since 7 July 2025); Cheval (Membre, since 23 December 2024); Cheval (Vice-Président, since 12 February 2025); Cinéma et production audiovisuelle (Membre, since 23 December 2024); Cinéma et production audiovisuelle (Secrétaire, since 10 February 2025); Commerce, artisanat et métiers d'art (Membre, since 23 December 2024); Commerce, artisanat et métiers d'art (Vice-Président, since 5 March 2025); Déserts médicaux et accès aux soins (Membre, since 23 December 2024); Déserts médicaux et accès aux soins (Secrétaire, since 10 June 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 23 December 2024); Économie, sécurité et souveraineté numériques (Membre, since 23 December 2024); Francophonie (Membre, since 23 December 2024); Gestion des déchets, économie circulaire et économie verte (Membre, since 10 February 2025); Groupe d'études à vocation internationale sur la Biélorussie (Membre, since 29 January 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Membre, since 29 January 2025); Handicap et inclusion (Membre, since 23 December 2024); Handicap et inclusion (Secrétaire, since 5 March 2025); Illettrisme et illectronisme (Membre, since 23 December 2024); Illettrisme et illectronisme (Secrétaire, since 19 February 2025); Industries de défense (Membre, since 23 December 2024); Industries de défense (Vice-Président, since 11 February 2025); Industries du luxe (Membre, since 23 December 2024); Industries du luxe (Vice-Président, since 4 March 2025); Longévité et adaptation de la société au vieillissement (Membre, since 23 December 2024); Longévité et adaptation de la société au vieillissement (Vice-Président, since 18 February 2025); Polices municipales (Membre, since 23 December 2024); Réseaux sociaux (Membre, since 23 December 2024); Réseaux sociaux (Secrétaire, since 25 March 2025); Ruralité (Membre, since 23 December 2024); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 23 December 2024); Sapeurs-pompiers, sécurité civile et gestion des crises (Vice-Président, since 4 March 2025); Simplification administrative (Membre, since 23 December 2024); Simplification administrative (Vice-Président, since 20 February 2025); Spectacle vivant (Membre, since 23 December 2024); Tourisme et patrimoine (Membre, since 23 December 2024); Vie associative, éducation populaire et bénévolat (Membre, since 23 December 2024); Villes et banlieues (Membre, since 23 December 2024).
 - **Delegations:** Délégation française à l'Assemblée parlementaire du Conseil de l'Europe (Membre titulaire, since 15 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 7 November 2024).
 - **Other bodies:** Comité de suivi de l'Agence française de l'adoption (Membre titulaire, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
@@ -96,8 +96,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 66 of 158 sitting(s) (34 excused or with a reason given), 2024-07-20 to 2026-09-30.
-- **Commission des affaires européennes**: attended 36 of 72 sitting(s) (16 excused or with a reason given), 2024-10-02 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 68 of 161 sitting(s) (34 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires européennes**: attended 36 of 73 sitting(s) (16 excused or with a reason given), 2024-10-02 to 2026-11-04.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 8 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s) (8 excused or with a reason given), 2025-04-08 to 2026-10-14.
 - **Commission des affaires sociales**: attended 4 of 12 sitting(s) (4 excused or with a reason given), 2025-04-02 to 2026-05-20.

@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2024, last 29 October 2026).
+- Recorded at votes in the store: DEM (first 9 October 2024, last 4 November 2026).
 
 ## Votes on our ground (35)
 
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 49 of 198 sitting(s) (147 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 50 of 199 sitting(s) (147 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 50 of 54 sitting(s) (1 excused or with a reason given), 2025-06-18 to 2025-11-27.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 2 of 33 sitting(s) (1 excused or with a reason given), 2025-01-14 to 2025-06-10.
 - **Délégation aux outre-mer**: attended 13 of 23 sitting(s), 2024-10-02 to 2026-10-29.
@@ -91,9 +91,10 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires sociales**: attended 2 of 2 sitting(s), 2025-10-28 to 2025-10-28.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 2 sitting(s), 2024-10-30 to 2025-05-28.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 2 sitting(s) (1 excused or with a reason given), 2026-06-03 to 2026-06-10.
+- **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la restitution de biens culturels provenant d'États qui, du fait d'une appropriation illicite, en ont été privés**: attended 1 of 1 sitting(s), 2026-04-30 to 2026-04-30.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 1 of 1 sitting(s), 2024-11-07 to 2024-11-07.
-- **Délégation aux collectivités territoriales et à la décentralisation**: attended 1 of 1 sitting(s), 2024-10-03 to 2024-10-03.
+- 1 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (204)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (9)
 
-- **Committees:** Commission des affaires économiques (Membre, since 29 October 2026).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 7 November 2026).
 - **Cross-party groups:** Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 10 February 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 10 February 2025); Vie associative, éducation populaire et bénévolat (Membre, since 10 February 2025); Villes et banlieues (Membre, since 10 February 2025); Villes et banlieues (Vice-Président, since 11 March 2025).
 - **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 26 May 2026); Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Vice-Président, since 17 June 2026).
 - **Other bodies:** Conseil national des politiques de lutte contre la pauvreté et l'exclusion sociale (Membre titulaire, since 6 November 2024).
@@ -84,10 +84,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 104 of 247 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-10-27.
+- **Commission des affaires économiques**: attended 106 of 252 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 3 of 41 sitting(s), 2026-06-17 to 2026-10-14.
 - **Commission des affaires sociales**: attended 9 of 11 sitting(s), 2025-05-07 to 2026-10-07.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 8 of 9 sitting(s), 2024-11-04 to 2026-10-28.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 9 of 10 sitting(s), 2024-11-04 to 2026-11-04.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 3 sitting(s), 2025-06-03 to 2025-06-04.
 - **Commission des affaires étrangères**: attended 3 of 3 sitting(s), 2025-01-15 to 2025-11-05.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2024-12-04 to 2026-01-28.

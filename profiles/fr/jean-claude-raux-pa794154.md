@@ -18,14 +18,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 30 October 2026).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026).
 
 ## Votes on our ground (305)
 
@@ -86,19 +86,19 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 125 of 197 sitting(s), 2024-07-20 to 2026-10-28.
-- **Délégation aux droits des enfants**: attended 8 of 37 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 126 of 198 sitting(s), 2024-07-20 to 2026-11-04.
+- **Délégation aux droits des enfants**: attended 8 of 38 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-11-04.
 - **Commission des affaires sociales**: attended 13 of 16 sitting(s), 2025-03-26 to 2026-10-14.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 16 of 16 sitting(s), 2024-12-04 to 2026-05-06.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 6 of 12 sitting(s), 2026-06-09 to 2026-10-28.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 7 of 14 sitting(s), 2026-06-09 to 2026-11-04.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 7 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 8 of 9 sitting(s), 2024-10-29 to 2026-10-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 6 of 9 sitting(s), 2025-04-02 to 2026-04-01.
 - **Commission des affaires économiques**: attended 5 of 6 sitting(s), 2024-11-19 to 2025-05-14.
 - **Commission des affaires européennes**: attended 2 of 2 sitting(s), 2026-07-01 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 1 of 1 sitting(s), 2025-06-04 to 2025-06-04.
-- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relative à l'organisation des jeux Olympiques et Paralympiques de 2030**: attended 1 of 1 sitting(s), 2026-01-27 to 2026-01-27.
-- 2 more body(ies) in the store.
+- 3 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

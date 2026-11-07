@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (22 October 2024 to 22 October 2024);
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 23 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 23 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (96)
 
@@ -68,13 +68,13 @@ As the parliament records them; a group is flagged on our ground by its name onl
 ## Attendance
 
 - **Commission de la défense nationale et des forces armées**: attended 32 of 70 sitting(s) (8 excused or with a reason given), 2024-10-23 to 2025-11-05.
-- **Commission des affaires étrangères**: attended 13 of 19 sitting(s), 2024-11-13 to 2026-10-28.
+- **Commission des affaires étrangères**: attended 15 of 21 sitting(s), 2024-11-13 to 2026-11-04.
 - **Commission des affaires économiques**: attended 4 of 12 sitting(s), 2025-02-13 to 2025-09-24.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 12 sitting(s), 2025-03-12 to 2026-10-21.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 2 of 11 sitting(s), 2025-10-07 to 2025-11-05.
 - **Commission des affaires européennes**: attended 3 of 4 sitting(s), 2025-03-18 to 2025-07-02.
+- **Commission des affaires culturelles et de l'éducation**: attended 2 of 3 sitting(s), 2025-02-19 to 2026-11-04.
 - **Commission des affaires sociales**: attended 1 of 3 sitting(s), 2025-01-22 to 2025-11-04.
-- **Commission des affaires culturelles et de l'éducation**: attended 1 of 2 sitting(s), 2025-02-19 to 2025-02-19.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 2 sitting(s), 2024-11-20 to 2024-11-20.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 1 of 1 sitting(s), 2026-09-07 to 2026-09-07.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 1 of 1 sitting(s), 2024-11-05 to 2024-11-05.

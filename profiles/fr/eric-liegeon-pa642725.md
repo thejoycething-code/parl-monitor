@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (22 October 2024 to 22 October 2024);
 ## 5CA placement
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2024, last 28 October 2026).
+- Recorded at votes in the store: DR (first 22 October 2024, last 4 November 2026).
 
 ## Votes on our ground (143)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (13)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 10 June 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 7 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 11 March 2025)** (on our ground: a study group on Christians in the East or the Holy See); Condition et bien-être des animaux (Membre, since 15 January 2025); Déserts médicaux et accès aux soins (Membre, since 15 January 2025); Enjeux frontaliers et transfrontaliers (Membre, since 15 January 2025); Maladie de Lyme (Membre, since 18 February 2025); Maladie de Lyme (Secrétaire, since 4 March 2025); Montagne (Membre, since 10 December 2025); Ruralité (Membre, since 15 January 2025); Santé mentale (Membre, since 15 January 2025); Santé mentale (Secrétaire, since 18 February 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
@@ -89,8 +89,8 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires culturelles et de l'éducation**: attended 68 of 150 sitting(s) (3 excused or with a reason given), 2024-10-29 to 2026-05-13.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 26 of 38 sitting(s) (2 excused or with a reason given), 2025-01-15 to 2026-10-28.
-- **Commission des affaires économiques**: attended 19 of 27 sitting(s), 2024-11-20 to 2026-05-06.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 27 of 39 sitting(s) (2 excused or with a reason given), 2025-01-15 to 2026-11-03.
+- **Commission des affaires économiques**: attended 22 of 30 sitting(s), 2024-11-20 to 2026-11-04.
 - **Commission des affaires sociales**: attended 5 of 5 sitting(s), 2025-03-25 to 2025-11-26.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 5 sitting(s), 2025-02-05 to 2026-05-20.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 5 sitting(s), 2025-02-12 to 2026-06-09.

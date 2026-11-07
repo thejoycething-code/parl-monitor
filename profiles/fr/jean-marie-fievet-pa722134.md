@@ -17,13 +17,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (217)
 
@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (9)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 16 July 2026).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 5 November 2026).
 - **Cross-party groups:** Énergies durables et hydrogène (Membre, since 19 February 2025); Industries de défense (Membre, since 19 February 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 19 February 2025).
 - **Delegations:** Assemblée parlementaire de l'Union pour la Méditerranée (Membre, since 15 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 7 November 2024).
 - **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 11 June 2026); Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Président, since 17 June 2026).
@@ -89,11 +89,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 85 of 135 sitting(s) (13 excused or with a reason given), 2024-09-24 to 2026-10-28.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 86 of 136 sitting(s) (13 excused or with a reason given), 2024-09-24 to 2026-11-03.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 37 of 41 sitting(s) (4 excused or with a reason given), 2026-06-17 to 2026-10-14.
 - **Commission des affaires économiques**: attended 9 of 13 sitting(s), 2024-10-15 to 2026-04-15.
 - **Commission de la défense nationale et des forces armées**: attended 3 of 5 sitting(s), 2024-07-20 to 2026-06-24.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 2 sitting(s), 2026-05-13 to 2026-07-15.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 5 sitting(s), 2026-05-13 to 2026-11-04.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-06-03 to 2026-06-03.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2025-10-22 to 2025-10-22.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2025-03-05 to 2025-03-05.

@@ -18,14 +18,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 15 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 15 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (1003)
 
@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (14)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 22 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** Commission des affaires économiques (Membre, since 7 November 2026).
 - **Cross-party groups:** Déserts médicaux et accès aux soins (Membre, since 17 January 2025); Eau et biodiversité (Membre, since 17 January 2025); Forêt et filière bois (Membre, since 17 January 2025); Forêt et filière bois (Vice-Président, since 18 February 2025); Gestion des déchets, économie circulaire et économie verte (Membre, since 17 January 2025); Gestion des déchets, économie circulaire et économie verte (Secrétaire, since 19 February 2025); Logement et écoconstruction (Membre, since 17 January 2025); Logement et écoconstruction (Secrétaire, since 4 March 2025); Longévité et adaptation de la société au vieillissement (Membre, since 17 January 2025); Ruralité (Membre, since 17 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 17 January 2025); Vie associative, éducation populaire et bénévolat (Secrétaire, since 6 February 2025).
 - **Other bodies:** Conseil supérieur de la forêt et du bois (Membre titulaire, since 6 November 2024).
 
@@ -95,7 +95,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission du développement durable et de l'aménagement du territoire**: attended 24 of 90 sitting(s) (48 excused or with a reason given), 2024-07-20 to 2026-07-15.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 31 sitting(s) (3 excused or with a reason given), 2026-04-28 to 2026-10-29.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 34 sitting(s) (3 excused or with a reason given), 2026-04-28 to 2026-11-03.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 12 sitting(s) (2 excused or with a reason given), 2025-04-09 to 2026-10-21.
 - **Commission des affaires économiques**: attended 2 of 6 sitting(s), 2024-10-23 to 2025-06-11.
 - **PO853879**: attended 0 of 5 sitting(s) (3 excused or with a reason given), 2024-12-17 to 2025-06-24.

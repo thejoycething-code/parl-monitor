@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (12)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 23 October 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 7 November 2026).
 - **Cross-party groups:** Déserts médicaux et accès aux soins (Membre, since 21 January 2025); Économie fluviale et maritime et filière halieutique (Membre, since 13 January 2025); Économie fluviale et maritime et filière halieutique (Vice-Président, since 5 March 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 13 January 2025); Logement et écoconstruction (Membre, since 13 January 2025); Longévité et adaptation de la société au vieillissement (Membre, since 13 January 2025); Tourisme et patrimoine (Membre, since 13 January 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); mission d'information sur les éco-organismes et les éco-contributions (Membre, since 4 February 2026); Mission d’information sur les réseaux de collecte, d’acheminement et de distribution d’eau (Membre, since 23 September 2026); Plateforme nationale d'actions globales pour la responsabilité sociétale des entreprises (Membre titulaire, since 6 November 2024).
 
@@ -110,7 +110,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 87 of 127 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 87 of 128 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-03.
 - **Commission des affaires économiques**: attended 19 of 32 sitting(s), 2024-10-09 to 2026-07-01.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 16 of 17 sitting(s), 2024-10-31 to 2026-10-22.
 - **Commission des affaires sociales**: attended 4 of 5 sitting(s), 2024-11-20 to 2026-06-10.

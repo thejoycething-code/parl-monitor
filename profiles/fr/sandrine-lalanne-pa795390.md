@@ -25,7 +25,7 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 13 November 2025, last 30 October 2026).
+- Recorded at votes in the store: EPR (first 13 November 2025, last 4 November 2026).
 
 ## Votes on our ground (141)
 
@@ -83,12 +83,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 24 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 21 of 32 sitting(s), 2025-11-19 to 2026-05-13.
-- **Commission des affaires culturelles et de l'éducation**: attended 16 of 26 sitting(s), 2026-05-19 to 2026-10-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 17 of 27 sitting(s), 2026-05-19 to 2026-11-04.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 13 of 15 sitting(s), 2026-04-01 to 2026-10-21.
 - **Commission des affaires sociales**: attended 3 of 4 sitting(s), 2026-02-04 to 2026-02-05.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 4 sitting(s), 2026-01-09 to 2026-07-22.
 - **Commission des affaires européennes**: attended 2 of 2 sitting(s), 2026-01-28 to 2026-10-14.
 - **Commission des affaires économiques**: attended 1 of 2 sitting(s), 2026-01-21 to 2026-01-21.
+- **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -18,13 +18,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 28 October 2026).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 4 November 2026).
 
 ## Votes on our ground (222)
 
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 98 of 193 sitting(s) (55 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 99 of 194 sitting(s) (55 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 3 of 24 sitting(s) (7 excused or with a reason given), 2024-10-03 to 2026-03-24.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 4 of 10 sitting(s), 2024-10-16 to 2026-05-13.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 8 sitting(s), 2024-10-29 to 2025-11-08.
@@ -90,6 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires économiques**: attended 3 of 5 sitting(s), 2025-03-12 to 2026-01-21.
 - **Commission des affaires sociales**: attended 2 of 3 sitting(s) (1 excused or with a reason given), 2026-04-15 to 2026-04-15.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 2 sitting(s) (2 excused or with a reason given), 2026-06-03 to 2026-06-03.
+- **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 1 sitting(s), 2026-06-10 to 2026-06-10.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relative à l'organisation des jeux Olympiques et Paralympiques de 2030**: attended 1 of 1 sitting(s), 2026-01-27 to 2026-01-27.
 - **Délégation aux outre-mer**: attended 1 of 1 sitting(s), 2024-10-02 to 2024-10-02.

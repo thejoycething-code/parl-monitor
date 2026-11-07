@@ -25,7 +25,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (96)
 
@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 28 May 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 7 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
 - **Cross-party groups:** Villes et banlieues (Membre, since 20 January 2025).
 - **Delegations:** Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024); Groupe français de l'Union interparlementaire (U.I.P.) (Secrétaire, since 15 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 6 March 2025); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre du Bureau, since 6 March 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
@@ -85,12 +85,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 67 of 198 sitting(s) (70 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 68 of 199 sitting(s) (70 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 6 of 42 sitting(s), 2025-01-16 to 2025-05-28.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 5 sitting(s), 2024-11-06 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 1 of 4 sitting(s) (1 excused or with a reason given), 2025-07-02 to 2026-11-04.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 4 sitting(s), 2025-05-28 to 2025-12-10.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 3 sitting(s), 2025-04-30 to 2025-10-02.
-- **Commission des affaires étrangères**: attended 0 of 3 sitting(s) (1 excused or with a reason given), 2025-07-02 to 2025-07-02.
 - **Commission des affaires sociales**: attended 2 of 2 sitting(s), 2025-06-04 to 2025-11-26.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
