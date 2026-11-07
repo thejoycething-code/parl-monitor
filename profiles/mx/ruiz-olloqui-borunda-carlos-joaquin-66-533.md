@@ -8,7 +8,8 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## Length of service
 
-- Not in the service source read (mx-sitl, 21 October 2026: the legislatures the store has read from SITL only; no seat dates): nothing is said about this member's service.
+- **Serving since:** 20 October 2026 (Cámara de Diputados; legislature 66; PVEM; the current unbroken run of periods, as the source dates them)
+- **What the source covers:** the legislatures the store has read from SITL; the day a deputy who took the seat mid-term was sworn in, from the Gaceta's actas. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 

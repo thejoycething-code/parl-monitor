@@ -8,7 +8,7 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 ## Length of service
 
 - **Terms in the source:** legislature 66 (the source says which terms the member sat in, not when they took or left the seat)
-- **What the source covers:** the legislatures the store has read from SITL only; no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+- **What the source covers:** the legislatures the store has read from SITL; the day a deputy who took the seat mid-term was sworn in, from the Gaceta's actas. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
@@ -30,7 +30,7 @@ Every vote:
 |---|---|---|---|---|
 | 29 Apr 2026 | A favor | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMA LA FRACCIÓN VII DEL ARTÍCULO 50 DE LA LEY GENERAL DE LOS DERECHOS DE NIÑAS, NIÑOS ADOLESCENTES, EN MATERIA DE…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=286) | marriage and family, tier 2 |
 | 29 Apr 2026 | A favor | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 199 OCTIES Y 199 NONIES DEL CÓDIGO PENAL FEDERAL Y 16 LA LEY GENERAL PARA PREVENIR…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=283) · their vote meant: to approve the text “DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 199 OCTIES Y 199 NONIES DEL…” in general (its broad terms, before the articles) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
-| 29 Apr 2026 | A favor | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES, EN MATE…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=280) · their vote meant: to approve the text “DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | sex-based rights, parental rights and education, free speech and civil liberties, marriage and family, tier 1 |
+| 29 Apr 2026 | A favor | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES, EN MATE…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=280) · their vote meant: to approve 66/1483 (Lead initiative of the April 2026 reform of the Ley General de los Derechos de Niñas, Niños y Adolescentes…) in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | sex-based rights, parental rights and education, free speech and civil liberties, marriage and family, tier 1 |
 
 ## Notes
 

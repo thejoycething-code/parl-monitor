@@ -1,6 +1,6 @@
 # Mexico: member profiles
 
-Store read 24 October 2026. 566 member(s) listed (sitting, or with a record), 539 with a record on our ground (a profile each); 16 vote(s) on our ground in the store.
+Store read 7 November 2026. 566 member(s) listed (sitting, or with a record), 539 with a record on our ground (a profile each); 16 vote(s) on our ground in the store.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
 |---|---|---|---|---|---|---|---|---|
@@ -18,7 +18,7 @@ Store read 24 October 2026. 566 member(s) listed (sitting, or with a record), 53
 | [Albores Gleason Roberto Armando](albores-gleason-roberto-armando-66-24.md) | PT | Cámara de Diputados | Chiapas, Dtto. 8 | in the source: legislature 66 | 16 |  |  | 2 area(s) (2 auto) |
 | [Aldana Navarro Luis Humberto](aldana-navarro-luis-humberto-66-232.md) | MORENA | Cámara de Diputados | Quintana Roo, Dtto. 3 | in the source: legislature 66 | 16 |  |  | 2 area(s) (2 auto) |
 | [Alegría Gómez José Miguel](alegria-gomez-jose-miguel-66-517.md) |  | Cámara de Diputados |  | in the source: legislature 66 | 5 |  |  | 2 area(s) (2 auto) |
-| [Alonso García Arturo](alonso-garcia-arturo-66-737.md) | MORENA | Cámara de Diputados | San Luis Potosí, Dtto. 4 |  | 1 |  |  |  |
+| [Alonso García Arturo](alonso-garcia-arturo-66-737.md) | MORENA | Cámara de Diputados | San Luis Potosí, Dtto. 4 | serving since 20 October 2026 | 1 |  |  |  |
 | [Alonso Gutiérrez Agustín](alonso-gutierrez-agustin-66-180.md) | MORENA | Cámara de Diputados | Morelos, Dtto. 5 | in the source: legislature 66 | 16 |  |  | 2 area(s) (2 auto) |
 | [Alonso Que Erubiel Lorenzo](alonso-que-erubiel-lorenzo-66-368.md) | MC | Cámara de Diputados | Tabasco, Circ. 2 | in the source: legislature 66 | 16 |  |  | 2 area(s) (2 auto) |
 | [Alonso Reyes Miguel Alejandro](alonso-reyes-miguel-alejandro-66-366.md) | PRI | Cámara de Diputados | Zacatecas, Circ. 2 | in the source: legislature 66 | 16 |  |  | 2 area(s) (2 auto) |
@@ -173,7 +173,7 @@ Store read 24 October 2026. 566 member(s) listed (sitting, or with a record), 53
 | [Esponda Torres Flor de María](esponda-torres-flor-de-maria-66-22.md) | MORENA | Cámara de Diputados | Chiapas, Dtto. 6 | in the source: legislature 66 | 16 |  |  | 2 area(s) (2 auto) |
 | [Estrada Domínguez Francisco Javier](estrada-dominguez-francisco-javier-66-78.md) | MORENA | Cámara de Diputados | Guanajuato, Dtto. 4 | in the source: legislature 66 | 16 |  |  | 2 area(s) (2 auto) |
 | [Farfán Vázquez Leticia](farfan-vazquez-leticia-66-969.md) | MORENA | Cámara de Diputados | Michoacán, Circ. 5 | in the source: legislature 66 | 16 |  |  | 2 area(s) (2 auto) |
-| [Farias Bailon Francisco Javier](farias-bailon-francisco-javier-66-419.md) | MC | Cámara de Diputados | Campeche, Circ. 3 | in the source: legislature 66 | 16 |  |  | 2 area(s) (2 auto) |
+| [Farias Bailon Francisco Javier](farias-bailon-francisco-javier-66-419.md) | PVEM | Cámara de Diputados | Campeche, Circ. 3 | in the source: legislature 66 | 16 |  |  | 2 area(s) (2 auto) |
 | [Fernández Cesar Monica](fernandez-cesar-monica-66-435.md) | MORENA | Cámara de Diputados | Ciudad de México, Circ. 4 | in the source: legislature 66 | 16 |  |  | 2 area(s) (2 auto) |
 | [Fernández Cruz Nayeli Arlen](fernandez-cruz-nayeli-arlen-66-451.md) | PVEM | Cámara de Diputados | Ciudad de México, Circ. 4 | in the source: legislature 66 | 16 |  |  | 2 area(s) (2 auto) |
 | [Fernández Fuentes Luis Humberto](fernandez-fuentes-luis-humberto-66-229.md) | MORENA | Cámara de Diputados | Querétaro, Dtto. 6 | in the source: legislature 66 | 16 |  |  | 2 area(s) (2 auto) |
@@ -376,7 +376,7 @@ Store read 24 October 2026. 566 member(s) listed (sitting, or with a record), 53
 | [Nader Nasrallah Jesús Antonio](nader-nasrallah-jesus-antonio-66-268.md) | PAN | Cámara de Diputados | Tamaulipas, Dtto. 8 | in the source: legislature 66 | 16 |  |  | 1 area(s) (1 auto) |
 | [Narro Céspedes José](narro-cespedes-jose-66-847.md) | MORENA | Cámara de Diputados | Zacatecas, Circ. 2 | in the source: legislature 66 | 16 |  |  |  |
 | [Narro Panameño Blanca Araceli](narro-panameno-blanca-araceli-66-266.md) | MORENA | Cámara de Diputados | Tamaulipas, Dtto. 6 | in the source: legislature 66 | 16 |  |  |  |
-| [Natale López Juan Carlos](natale-lopez-juan-carlos-66-394.md) | MORENA | Cámara de Diputados | Veracruz, Circ. 3 |  | 1 |  |  |  |
+| [Natale López Juan Carlos](natale-lopez-juan-carlos-66-394.md) | MORENA | Cámara de Diputados | Veracruz, Circ. 3 | in the source: legislature 66 | 1 |  |  |  |
 | [Nava García María del Carmen](nava-garcia-maria-del-carmen-66-95.md) | PVEM | Cámara de Diputados | Guerrero, Dtto. 6 | in the source: legislature 66 | 16 |  |  | 2 area(s) (2 auto) |
 | [Navarrete Rivera Alma Delia](navarrete-rivera-alma-delia-66-637.md) | MORENA | Cámara de Diputados | México, Dtto. 13 | in the source: legislature 66 | 12 |  |  | 1 area(s) (1 auto) |
 | [Navarro Acevedo Nadia](navarro-acevedo-nadia-66-448.md) | PRI | Cámara de Diputados | Puebla, Circ. 4 | in the source: legislature 66 | 16 |  |  | 2 area(s) (2 auto) |
@@ -468,7 +468,7 @@ Store read 24 October 2026. 566 member(s) listed (sitting, or with a record), 53
 | [Ruiz López Alma Laura](ruiz-lopez-alma-laura-66-4.md) | MORENA | Cámara de Diputados | Baja California, Dtto. 1 | in the source: legislature 66 | 16 |  |  | 1 area(s) (1 auto) |
 | [Ruiz Massieu Salinas Claudia](ruiz-massieu-salinas-claudia-66-457.md) | MC | Cámara de Diputados | Ciudad de México, Circ. 4 | in the source: legislature 66 | 16 |  |  | 1 area(s) (1 auto) |
 | [Ruíz Moreno Laura Ivonne](ruiz-moreno-laura-ivonne-66-490.md) | PRI | Cámara de Diputados | México, Circ. 5 | in the source: legislature 66 | 16 |  |  | 2 area(s) (2 auto) |
-| [Ruiz Olloqui Borunda Carlos Joaquín](ruiz-olloqui-borunda-carlos-joaquin-66-533.md) | PVEM | Cámara de Diputados | Chihuahua, Dtto. 4 |  | 1 |  |  |  |
+| [Ruiz Olloqui Borunda Carlos Joaquín](ruiz-olloqui-borunda-carlos-joaquin-66-533.md) | PVEM | Cámara de Diputados | Chihuahua, Dtto. 4 | serving since 20 October 2026 | 1 |  |  |  |
 | [Ruiz Páez Montserrat](ruiz-paez-montserrat-66-144.md) | MORENA | Cámara de Diputados | México, Dtto. 20 | in the source: legislature 66 | 16 |  |  | 2 area(s) (2 auto) |
 | [Saiden Quiroz Jessica](saiden-quiroz-jessica-66-296.md) | MORENA | Cámara de Diputados | Yucatán, Dtto. 6 | in the source: legislature 66 | 16 |  |  |  |
 | [Salas Rodríguez Claudia Gabriela](salas-rodriguez-claudia-gabriela-66-336.md) | MC | Cámara de Diputados | Jalisco, Circ. 1 | in the source: legislature 66 | 16 |  |  | 2 area(s) (2 auto) |
@@ -588,5 +588,5 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-mx.yaml (which wins); it is what the vote did, never whose side it was on.
 - 5CA placement: the country's 5CA sheets (data/5ca/mx-5ca-*.csv, src/country5ca.py), from votes a named person signed off; where none places the member, from SPEECH READINGS, the free session judge's reading of their own speeches and questions (src/stance_pass.py), and then from AUTOMATIC verdicts, neither signed off.
 - Party line: no whip line is published here, so it is DERIVED from each roll call (src/party_line.py): the side most of the party's members who voted Yes or No took, for parties of three or more on that vote, ties left out, members with no group line never counted; only where the party is the party at the vote. 'Against their party's majority' marks a recorded Yes or No the other way; a free vote or an allowed split looks the same.
-- Length of service: the parliament's own record of each member's periods (src/member_service.py; mx-sitl read 21 October 2026: the legislatures the store has read from SITL only; no seat dates). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
+- Length of service: the parliament's own record of each member's periods (src/member_service.py; mx-sitl read 7 November 2026: the legislatures the store has read from SITL; the day a deputy who took the seat mid-term was sworn in, from the Gaceta's actas). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.
