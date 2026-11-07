@@ -15,10 +15,11 @@ Group spells, as the source dates them: FORZA ITALIA - BERLUSCONI PRESIDENTE - P
 
 ## 5CA placement
 
-- abortion (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-04-18; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-02-27; weak (automatic verdict, not signed off)).
-- religious freedom (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-05-07; weak (automatic verdict, not signed off)).
-- sex-based rights (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-01-24; weak (automatic verdict, not signed off)).
+- abortion (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- parental rights and education (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- religious freedom (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 

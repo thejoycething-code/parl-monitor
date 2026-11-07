@@ -15,7 +15,8 @@ Group spells, as the source dates them: LEGA NORD PADANIA (5 May 2008 to 14 Marc
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
+- parental rights and education (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 22 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
@@ -57,9 +58,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 0 of 1052 recorded vote(s) (957 absent, 95 excused or on leave), 2025-10-28 to 2025-12-18.
+- **Plenary votes** (derived): cast a vote in 0 of 816 recorded vote(s) (721 absent, 95 excused or on leave), 2025-11-05 to 2025-12-18.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-28. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-05. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

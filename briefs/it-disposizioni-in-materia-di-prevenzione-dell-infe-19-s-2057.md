@@ -33,13 +33,13 @@ Life
 
 ### 🔒 Background / Context
 
-What: Disposizioni in materia di prevenzione dell'infertilità e di preservazione della fertilità femminile. Who: Sen. Sensi Filippo ed altri. The decision lies with the Camera dei deputati. Where it stands: da assegn. a commis. (last recorded event: 2026-10-06). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Disposizioni in materia di prevenzione dell'infertilità e di preservazione della fertilità femminile. Who: Sen. Sensi Filippo ed altri. The decision lies with the Camera dei deputati. Where it stands: assegnato (no esame) (last recorded event: 2026-10-06). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: 211 with us, 139 against, 65 undecided or with no record (Camera dei deputati). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Disposizioni in materia di prevenzione dell'infertilità e di preservazione della fertilità femminile (19/S.2057)
 - Who: Sen. Sensi Filippo ed altri; Camera dei deputati
-- Stage: da assegn. a commis. (2026-10-06)
+- Stage: assegnato (no esame) (2026-10-06)
 - Next date: none published
 - 5CA summary: 211 with us, 139 against, 65 undecided or with no record (Camera dei deputati).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -97,7 +97,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 107; al
 
 ### 🔒 What is happening that we are responding to?
 
-2026-10-06: Disposizioni in materia di prevenzione dell'infertilità e di preservazione della fertilità femminile, stage 'da assegn. a commis.'.
+2026-10-06: Disposizioni in materia di prevenzione dell'infertilità e di preservazione della fertilità femminile, stage 'assegnato (no esame)'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -179,3 +179,4 @@ Changelog:
 - 2026-10-19 tools/country_briefs.py refreshed by the builder
 - 2026-10-24 tools/country_briefs.py refreshed by the builder
 - 2026-10-31 tools/country_briefs.py refreshed by the builder
+- 2026-11-07 tools/country_briefs.py refreshed by the builder

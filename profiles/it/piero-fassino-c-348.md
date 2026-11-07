@@ -15,33 +15,32 @@ Group spells, as the source dates them: PROGRESSISTI - FEDERATIVO (21 April 1994
 
 ## 5CA placement
 
-- abortion (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-07-23; weak (automatic verdict, not signed off)).
-- assisted dying (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-01-19; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-05-27; weak (automatic verdict, not signed off)).
-- marriage and family (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-08; weak (automatic verdict, not signed off)).
-- parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- abortion (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- assisted dying (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 21 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-29; weak (automatic verdict, not signed off)).
-- sex-based rights (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-08; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PD-IDP (first 23 November 2022, last 28 October 2026).
+- Recorded at votes in the store: PD-IDP (first 23 November 2022, last 5 November 2026).
 
 ## Votes on our ground (410)
 
 Recorded positions (410): “aye” 189, “absent” 133, “mission” 66, “abstain” 13, “no” 9.
 By area (every vote): abortion: “absent” 7, “aye” 7, “mission” 2; assisted dying: “aye” 11, “absent” 1; sex-based rights: “absent” 79, “aye” 42, “mission” 11; parental rights and education: “mission” 48, “absent” 19, “aye” 19, “abstain” 1; free speech and civil liberties: “aye” 17, “absent” 8, “no” 2, “mission” 1; religious freedom: “aye” 20, “absent” 7; marriage and family: “aye” 48, “abstain” 13, “absent” 9, “mission” 4, “no” 4; surrogacy and embryology: “aye” 41, “no” 3, “absent” 1; prostitution and trafficking: “absent” 13, “aye” 4, “abstain” 1, “mission” 1, “no” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 198 vote(s): with their party's majority 198, against it 0.
-With us or against us, on the 77 recorded vote(s) with a verdict: with us 18, against us 59 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 78 recorded vote(s) with a verdict: with us 19, against us 59 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 28 Oct 2026 | aye | PD-IDP (at the vote) | [ODG 9/2700-A/34 - Votazione Ordine del giorno 9/2700-A/34; on: Delega al Governo in materia di professioni sanitarie e disposizioni relativ…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Delega al Governo in materia di professioni sanitarie e disposizioni relative alla…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 27 Oct 2026 | aye | PD-IDP (at the vote) | [EM 3.52 - Votazione; on: Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale de…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas · their vote meant: to adopt amendment 3 to the text “Delega al Governo in materia di professioni sanitarie e disposizioni relative alla…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 27 Oct 2026 | aye | PD-IDP (at the vote) | [EM 3.52 - Votazione; on: Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale de…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 3 to the text “Delega al Governo in materia di professioni sanitarie e disposizioni relative alla…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 27 Oct 2026 | aye | PD-IDP (at the vote) | [EM 3.16 - Votazione; on: Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale de…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas · their vote meant: to adopt amendment 3 to the text “Delega al Governo in materia di professioni sanitarie e disposizioni relative alla…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 14 Oct 2026 | no | PD-IDP (at the vote) | Risoluzione n. 6-00300 ZIELLO EDOARDO (M-FNVF) ed altri - Votazione Risoluzione 6\_00300 · bill's areas | marriage and family, tier 1 |
 | 13 Oct 2026 | absent | PD-IDP (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
@@ -71,9 +70,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 2922 of 5324 recorded vote(s) (2022 absent, 380 excused or on leave), 2025-10-28 to 2026-10-28.
+- **Plenary votes** (derived): cast a vote in 2756 of 5238 recorded vote(s) (2102 absent, 380 excused or on leave), 2025-11-05 to 2026-11-05.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-28. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-05. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

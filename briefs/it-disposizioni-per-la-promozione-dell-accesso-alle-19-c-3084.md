@@ -33,12 +33,12 @@ Life
 
 ### 🔒 Background / Context
 
-What: Disposizioni per la promozione dell'accesso alle tecniche di preservazione della fertilità per fini sociali. Who: Dep. Fossi Emiliano. The decision lies with the Camera dei deputati. Where it stands: da assegn. a commis. (last recorded event: 2026-08-14). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Disposizioni per la promozione dell'accesso alle tecniche di preservazione della fertilità per fini sociali. Who: Dep. Fossi Emiliano ed altri. The decision lies with the Camera dei deputati. Where it stands: da assegn. a commis. (last recorded event: 2026-08-14). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: 211 with us, 139 against, 65 undecided or with no record (Camera dei deputati). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Disposizioni per la promozione dell'accesso alle tecniche di preservazione della fertilità per fini sociali (19/C.3084)
-- Who: Dep. Fossi Emiliano; Camera dei deputati
+- Who: Dep. Fossi Emiliano ed altri; Camera dei deputati
 - Stage: da assegn. a commis. (2026-08-14)
 - Next date: none published
 - 5CA summary: 211 with us, 139 against, 65 undecided or with no record (Camera dei deputati).
@@ -162,7 +162,7 @@ Left blank at build time (rulebook cell 35).
 
 - Tier: B (open parliamentary data, the IT store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `19/C.3084`, https://www.camera.it/leg19/126?leg=19&idDocumento=3084, areas 10 (surrogacy and embryology).
-- Store takeaway: Ordinary bill 19/C.3084 in the Camera; presented by Dep. Fossi Emiliano
+- Store takeaway: Ordinary bill 19/C.3084 in the Camera; presented by Dep. Fossi Emiliano ed altri
 - Key dates: introduced 2026-08-14; last recorded event 2026-08-14; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-15; delivery 2026-11-05 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `19/C.3084`. Add a `bill_directions` line (direction with/against, why) to config/it_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc it --confirm-direction 19/C.3084 --by NAME`.
@@ -179,3 +179,4 @@ Changelog:
 - 2026-10-19 tools/country_briefs.py refreshed by the builder
 - 2026-10-24 tools/country_briefs.py refreshed by the builder
 - 2026-10-31 tools/country_briefs.py refreshed by the builder
+- 2026-11-07 tools/country_briefs.py refreshed by the builder

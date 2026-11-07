@@ -46,6 +46,17 @@
   "sha": "35eeefbfc2ba1d53b5ca3b64c7b1529211313b477e8c6b576731c164496f67d0",
   "title": "Discussione sulle linee generali della proposta di legge n. 2562 e abbinate - Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso"
  },
+ "it-disposizioni-concernenti-il-trasferimento-del-mo-19-c-2748": {
+  "changelog": [
+   "2026-11-07 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "2b576314752952b852af9094a45c6c5fca5e87ff1730558f83a0ccac4142b2a5",
+  "generated": "2026-11-07",
+  "key": "19/C.2748",
+  "ready": false,
+  "sha": "9741a2ede8ce45d4d58ee827d81f04a88951ca96b6c359490d169db93c0abe65",
+  "title": "Disposizioni concernenti il trasferimento del montante contributivo dell'assicurato deceduto alla posizione contributiva del coniuge, della parte dell'unione civile o del convivente di fatto ai fini del conseguimento della pensione minima"
+ },
  "it-disposizioni-finalizzate-all-introduzione-di-per-19-s-979": {
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell",
@@ -65,13 +76,14 @@
    "2026-10-12 tools/country_briefs.py drafted every cell",
    "2026-10-19 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-07 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "670b15f087433347175078369a55c8d709f5c68bfb4da1f26fd87a5d655fd2bc",
+  "content": "8d855a5a2de19c88531d036e33cf7aa5672eb8bdc829e065603358005a016949",
   "generated": "2026-10-12",
   "key": "19/S.2057",
   "ready": false,
-  "sha": "d2ec7996bf7ac7284ba3e8f0f0c2ffae7eb38eeb7f13fb8185ddd39c73138072",
+  "sha": "ce29f9c48955d1b1838032ed7d0af9f2a43fd7ff6420549155174704fcccebb7",
   "title": "Disposizioni in materia di prevenzione dell'infertilità e di preservazione della fertilità femminile"
  },
  "it-disposizioni-per-agevolare-l-accesso-alle-presta-19-c-3105": {
@@ -95,13 +107,14 @@
    "2026-10-17 tools/country_briefs.py refreshed by the builder",
    "2026-10-19 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-07 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "47f6ecbfdcba06a8d4fdccf5423fa444418c4f034525a5fbc3bf868bdec943b1",
+  "content": "03218b0a66068caa48e954c7c2a57f6d55d0b3126f5caa34fbf24548bf8302c6",
   "generated": "2026-10-12",
   "key": "19/C.3084",
   "ready": false,
-  "sha": "045eb92a8d57bc117c7157008de6e9b7b76ada6cad0914da34fa93658d4eca65",
+  "sha": "ab393f4fe0db858376151cf8fb2bd2a8621f1f0e28e0d9bdfa4a325897be2c88",
   "title": "Disposizioni per la promozione dell'accesso alle tecniche di preservazione della fertilità per fini sociali"
  },
  "it-introduzione-dell-educazione-all-affettivita-e-a-19-s-294": {
@@ -197,19 +210,31 @@
   "sha": "7b2938291350ecbdf18b581b29e064b6fc686093eed5b27b8f04f254e7641255",
   "title": "Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso (seguito esame C. 1385 Iezzi, C. 2562 Kelany e C. 2702 Bordonali - Rel. Kelany) (Sono previste votazioni)"
  },
+ "it-modifiche-al-codice-penale-e-altre-disposizioni-comm-3501-2026-11-12-4": {
+  "changelog": [
+   "2026-11-07 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "185aeb641d1ee2c5136a473dd4bf3ef8aae9c62be4f15a924f27a72d54ff94dd",
+  "generated": "2026-11-07",
+  "key": "comm-3501-2026-11-12-4",
+  "ready": false,
+  "sha": "adca9c11fb3d6d966c09828ac827995162b95a669a650fa8a68891c67f5ffea0",
+  "title": "Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso (seguito esame C. 2562 Kelany, C. 1385 Iezzi e C. 2702 Bordonali - Rel. Kelany) (Non sono previste votazioni)"
+ },
  "it-modifiche-alla-legge-4-maggio-1983-n-184-in-mate-19-c-3003": {
   "changelog": [
    "2026-10-12 tools/country_briefs.py drafted every cell",
    "2026-10-17 tools/country_briefs.py refreshed by the builder",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-07 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "ad4bf440df24a1ae2a9cd04c235efffb8dd0cc5575dcf10dc5d656ea29709320",
+  "content": "c3946440789a68a5ae487ac48f6d4aab69353b3da74b95677e983e8392a7e277",
   "generated": "2026-10-12",
   "key": "19/C.3003",
   "ready": false,
-  "sha": "1cca4364b4dbc59224d50aa866b94b88ef2146ada483742264c6af0aa08a7727",
+  "sha": "ebe2a7ff29c92e047ece4d6adb68239313f207c6e5cab8107500eb9c1e95dd44",
   "title": "Modifiche alla legge 4 maggio 1983, n. 184, in materia di adozione dei minori da parte delle persone dello stesso sesso unite in unione civile, delle persone conviventi di fatto e delle persone singole"
  },
  "it-ratifica-ed-esecuzione-della-convenzione-del-con-19-s-1188": {
@@ -223,6 +248,17 @@
   "ready": false,
   "sha": "89a8a4ecd140d0e97d22ad107f4b67bc339f4c0cc5e14a6ba2f0d1da6c7fbcc1",
   "title": "Ratifica ed esecuzione della Convenzione del Consiglio d'Europa contro il traffico di organi umani, fatta a Santiago de Compostela il 25 marzo 2015, nonché norme di coordinamento con l'ordinamento interno"
+ },
+ "it-riconoscimento-dell-endometriosi-come-malattia-c-19-c-3176": {
+  "changelog": [
+   "2026-11-07 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "39442b0fff54c1dba8a357bdd6623300bea85d58be842d434026da027364bec5",
+  "generated": "2026-11-07",
+  "key": "19/C.3176",
+  "ready": false,
+  "sha": "521b8c45a1f1744949e1e7b8d86d24b0c5f086f0616ac49733a74b1063877662",
+  "title": "Riconoscimento dell'endometriosi come malattia cronica e invalidante nonché disposizioni per la diagnosi precoce e la cura, la tutela della fertilità e l'assistenza integrata delle donne che ne sono affette"
  },
  "it-seguito-dell-esame-della-proposta-di-legge-n-218-20261014-8-7": {
   "changelog": [

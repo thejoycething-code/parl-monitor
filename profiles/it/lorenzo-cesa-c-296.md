@@ -15,13 +15,14 @@ Group spells, as the source dates them: UDC (CCD-CDU) (3 May 2006 to 28 April 20
 
 ## 5CA placement
 
-- assisted dying (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-01-19; weak (automatic verdict, not signed off)).
+- assisted dying (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
+- parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: NM(N-C-U-I)-M (first 23 November 2022, last 18 April 2024); MISTO (first 7 May 2024, last 22 October 2026); M-ALT (first 17 February 2025, last 28 October 2026).
+- Recorded at votes in the store: NM(N-C-U-I)-M (first 23 November 2022, last 18 April 2024); MISTO (first 7 May 2024, last 22 October 2026); M-ALT (first 17 February 2025, last 5 November 2026).
 
 ## Votes on our ground (410)
 
@@ -67,9 +68,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 91 of 5324 recorded vote(s) (2977 absent, 2256 excused or on leave), 2025-10-28 to 2026-10-28.
+- **Plenary votes** (derived): cast a vote in 91 of 5238 recorded vote(s) (2891 absent, 2256 excused or on leave), 2025-11-05 to 2026-11-05.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-28. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-05. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 
