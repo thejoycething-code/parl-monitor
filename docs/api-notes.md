@@ -1706,3 +1706,19 @@ count, total, page, pageSize, pageCount}`; a position is `{bioguideId, name,
 party, state, position}`. Keyless limit 100 requests per 15 minutes (1,000
 an hour with `X-API-Key`). Not reachable from the cloud session's proxy;
 first live read will be the Mini's US weekly.
+
+## Canada, 7 November 2026 (ship-readiness audit)
+
+- **ParlInfo profile pages are a script shell.** The page lop.parl.ca
+  answered on 3 November 2026 (raw-2026-11-03, `ca-parlinfo_profile-20117`,
+  31 KB) carries only the section headings (Federal Political Experience,
+  Committee, Electoral History ...) with no data in them; the site's own
+  script fills them from `/ParlinfoWebAPI/Person/GetPersonWebProfile/<id>`.
+  tools/ca_parlinfo.py now asks that web API once, right after a page that
+  answers, and archives it; the parser is built from that response.
+- **British Columbia is dissolved, not missing.** LIMS `allSessions` (raw
+  2026-11-04, `prov-bc_sessions`) ends the 43rd Parliament's 2nd session on
+  22 September 2026, so no BC sitting since 28 May 2026 is the record, not
+  a gap. The 44th Parliament's first session is read when LIMS lists it.
+- **Saskatchewan 30-3.** The Progress of Bills names the 3rd session of the
+  30th Legislature; src/ingest/prov_sk.py CURRENT_SESSION is 30-3.
