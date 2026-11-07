@@ -15,18 +15,19 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 
 ## Party history
 
-- Recorded at votes in the store: RP (first 5 August 2026, last 29 October 2026); RP (first 22 October 2026, last 22 October 2026).
+- Recorded at votes in the store: RP (first 5 August 2026, last 29 October 2026); RP (first 22 October 2026, last 22 October 2026); RP (first 29 October 2026, last 29 October 2026).
 
-## Bills and items on our ground they authored or introduced (2)
+## Bills and items on our ground they authored or introduced (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 6 Nov 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL PARA TIPIFICAR LA TRATA DE PERSONAS CON FINES DE RECLUTAMIENTO PARA CONFLICTOS ARMADOS | 00785-2026-2031-CD | author | prostitution and trafficking |
 | 20 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE REGULA LA VIGILANCIA DE LAS ASOCIACIONES DE PADRES DE FAMILIA SOBRE LOS ALIMENTOS DE LOS PROGRAMAS SOCIALES DE… | 00622-2026-2031-CD | author | parental rights and education |
 | 8 Sep 2026 | PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL CONTRA LA INSEGURIDAD CIUDADANA PARA COMBATIR LA EXTORSIÓN, SICARIATO Y TRATA DE PERSONAS | 00161-2026-2031-CD | author | prostitution and trafficking |
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 13 of 21 recorded vote(s) (1 absent, 7 excused or on leave), 2026-08-05 to 2026-10-29.
+- **Plenary votes** (derived): cast a vote in 15 of 23 recorded vote(s) (1 absent, 7 excused or on leave), 2026-08-05 to 2026-10-29.
 
 Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-10-29. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

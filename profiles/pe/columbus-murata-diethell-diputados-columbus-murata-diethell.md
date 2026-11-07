@@ -15,17 +15,18 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 
 ## Party history
 
-- Recorded at votes in the store: FP (first 5 August 2026, last 29 October 2026); FP (first 22 October 2026, last 22 October 2026).
+- Recorded at votes in the store: FP (first 5 August 2026, last 29 October 2026); FP (first 22 October 2026, last 22 October 2026); FP (first 29 October 2026, last 29 October 2026).
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 3 Nov 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 326 DEL CÓDIGO CIVIL, INCORPORA LOS ARTÍCULOS 326-A, 326-B, 326-C, 326-D, 326-E, 326-F, 32… | 00737-2026-2031-CD | author | marriage and family |
 | 19 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 108-B DEL CÓDIGO PENAL PARA FORTALECER LA PROTECCIÓN DE LAS NIÑAS, NIÑOS Y ADOLESCENTES EX… | 00606-2026-2031-CD | author | sex-based rights |
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 17 of 21 recorded vote(s) (2 absent, 2 excused or on leave), 2026-08-05 to 2026-10-29.
+- **Plenary votes** (derived): cast a vote in 19 of 23 recorded vote(s) (2 absent, 2 excused or on leave), 2026-08-05 to 2026-10-29.
 
 Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-10-29. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

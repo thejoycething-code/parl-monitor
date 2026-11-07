@@ -69,6 +69,17 @@
   "sha": "e2e6b099ea2a7f676042b9abb153c8c090a158e0348fa23d4eb13fc2a312f4f9",
   "title": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE MEDIDAS DE PROTECCIÓN Y UNA EDAD MÍNIMA PARA EL USO DE CUENTAS EN REDES SOCIALES POR NIÑAS, NIÑOS Y ADOLESCENTES."
  },
+ "pe-proposicion-legislativa-que-modifica-el-articulo-00733-2026-2031-cd": {
+  "changelog": [
+   "2026-11-07 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "0a8cce1591bd8bc8948688188008a641ec60aa900b692a03bb5716b761837cd7",
+  "generated": "2026-11-07",
+  "key": "00733-2026-2031-CD",
+  "ready": false,
+  "sha": "be7a425a78b2846cfaf8e371f4a868e9619492aae86a1a85c3affad6379a05bd",
+  "title": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 10 DE LA LEY N.° 27282, LEY DE FOMENTO DE LA DONACIÓN DE ÓRGANOS Y TEJIDOS HUMANOS, PARA PROMOVER LA DONACIÓN VOLUNTARIA DE SANGRE MEDIANTE LICENCIA LABORAL REMUNERADA."
+ },
  "pe-proposicion-legislativa-que-modifica-el-codigo-p-00094-2026-2031-cd": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell"
@@ -79,6 +90,17 @@
   "ready": false,
   "sha": "909893b72c4eaf9bb8dac1c40b0f1a6036b7e6cf1b005119797eb3d390ae1d69",
   "title": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL PARA INCORPORAR LA EXPLOTACIÓN PARA LA COMISIÓN DE ACTIVIDADES DELICTIVAS COMO FINALIDAD DE LA TRATA DE PERSONAS Y ESTABLECER LA NO PUNIBILIDAD DE SUS VÍCTIMAS."
+ },
+ "pe-proposicion-legislativa-que-modifica-el-codigo-p-00785-2026-2031-cd": {
+  "changelog": [
+   "2026-11-07 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "5fa5efe38356df1712456ea912c2fdd3888975ae0c8e8dc548616360eb14e541",
+  "generated": "2026-11-07",
+  "key": "00785-2026-2031-CD",
+  "ready": false,
+  "sha": "88f0957efa682d0b61a78b6212ec1eb2ad0e99b9b33e69b1730f0f0b444ca864",
+  "title": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL PARA TIPIFICAR LA TRATA DE PERSONAS CON FINES DE RECLUTAMIENTO PARA CONFLICTOS ARMADOS"
  },
  "pe-proposicion-legislativa-que-modifica-la-ley-n-32-00502-2026-2031-cd": {
   "changelog": [
@@ -114,5 +136,16 @@
   "ready": false,
   "sha": "7a24fafe6b2cdc21843db7193368caa630f186d9a3a9f2592908c637696e52b1",
   "title": "PROPOSICIÓN LEGISLATIVA QUE TIPIFICA LOS DELITOS DE VENTA DE NIÑOS Y ADOPCIÓN IRREGULAR, ESTABLECE SUS AGRAVANTES Y DICTA MEDIDAS DE PROTECCIÓN Y COORDINACIÓN INTERINSTITUCIONAL."
+ },
+ "pe-proposicion-legislativa-sobre-la-proteccion-de-l-00780-2026-2031-cd": {
+  "changelog": [
+   "2026-11-07 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "822773f518b211536116a0285be08b46b4e6edd069c5e4e2ed3d254e8894eed7",
+  "generated": "2026-11-07",
+  "key": "00780-2026-2031-CD",
+  "ready": false,
+  "sha": "85d7286e3c37dabcecae04dce3e0ae78d088b545ea7f82cac1d6f6f2e04ef5bb",
+  "title": "PROPOSICIÓN LEGISLATIVA SOBRE LA PROTECCIÓN DE LA SALUD MENTAL Y BIENESTAR DIGITAL DE NIÑOS Y ADOLESCENTES EN ENTORNOS DIGITALES."
  }
 }

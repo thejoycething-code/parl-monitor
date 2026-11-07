@@ -15,10 +15,11 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 
 - Recorded at votes in the store: JP (first 5 August 2026, last 29 October 2026).
 
-## Bills and items on our ground they authored or introduced (4)
+## Bills and items on our ground they authored or introduced (5)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 2 Nov 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 10 DE LA LEY N.° 27282, LEY DE FOMENTO DE LA DONACIÓN DE ÓRGANOS Y TEJIDOS HUMANOS, PARA P… | 00733-2026-2031-CD | author | organ donation |
 | 22 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL LITERAL D) DEL NUMERAL 1 DEL ARTÍCULO 242 DEL CÓDIGO PROCESAL PENAL Y EL ARTÍCULO 19 DE LA LEY 3036… | 00645-2026-2031-CD | author | sex-based rights |
 | 18 Sep 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 2 DE LA LEY 29719, PARA FORTALECER LA PREVENCIÓN, ATENCIÓN Y ERRADICACIÓN DEL CIBERACOSO E… | 00367-2026-2031-CD | author | free speech and civil liberties |
 | 11 Sep 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL DECRETO LEGISLATIVO 728, LEY DE PRODUCTIVIDAD Y COMPETITIVIDAD LABORAL, PARA INCORPORAR COMO FALTA… | 00207-2026-2031-CD | author | prostitution and trafficking |

@@ -17,10 +17,11 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 
 - Recorded at votes in the store: FP (first 5 August 2026, last 29 October 2026).
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 4 Nov 2026 | PROPOSICIÓN LEGISLATIVA DE LAS ASOCIACIONES DE PADRES DE FAMILIA DE LAS INSTITUCIONES EDUCATIVAS PÚBLICAS. | 00750-2026-2031-CD | author | parental rights and education |
 | 12 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 26497, LEY ORGÁNICA DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL, CON EL FIN DE OPTIM… | 00571-2026-2031-CD | author | marriage and family |
 
 ## Attendance

@@ -15,12 +15,13 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 
 ## Party history
 
-- Recorded at votes in the store: JP (first 5 August 2026, last 29 October 2026).
+- Recorded at votes in the store: JP (first 5 August 2026, last 29 October 2026); JP (first 29 October 2026, last 29 October 2026).
 
-## Bills and items on our ground they authored or introduced (4)
+## Bills and items on our ground they authored or introduced (5)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 2 Nov 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 10 DE LA LEY N.° 27282, LEY DE FOMENTO DE LA DONACIÓN DE ÓRGANOS Y TEJIDOS HUMANOS, PARA P… | 00733-2026-2031-CD | author | organ donation |
 | 22 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL LITERAL D) DEL NUMERAL 1 DEL ARTÍCULO 242 DEL CÓDIGO PROCESAL PENAL Y EL ARTÍCULO 19 DE LA LEY 3036… | 00645-2026-2031-CD | author | sex-based rights |
 | 2 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE ESTABLECE MEDIDAS DE PROTECCIÓN Y UNA EDAD MÍNIMA PARA EL USO DE CUENTAS EN REDES SOCIALES POR NIÑAS, NIÑOS Y A… | 00498-2026-2031-CD | author | parental rights and education, free speech and civil liberties |
 | 18 Sep 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 2 DE LA LEY 29719, PARA FORTALECER LA PREVENCIÓN, ATENCIÓN Y ERRADICACIÓN DEL CIBERACOSO E… | 00367-2026-2031-CD | author | free speech and civil liberties |
@@ -28,7 +29,7 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 20 of 21 recorded vote(s) (1 absent), 2026-08-05 to 2026-10-29.
+- **Plenary votes** (derived): cast a vote in 21 of 23 recorded vote(s) (2 absent), 2026-08-05 to 2026-10-29.
 
 Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-10-29. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

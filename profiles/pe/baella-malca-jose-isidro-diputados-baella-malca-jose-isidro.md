@@ -17,10 +17,11 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 
 - Recorded at votes in the store: RP (first 5 August 2026, last 29 October 2026).
 
-## Bills and items on our ground they authored or introduced (6)
+## Bills and items on our ground they authored or introduced (7)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 6 Nov 2026 | PROPOSICIÓN LEGISLATIVA SOBRE LA PROTECCIÓN DE LA SALUD MENTAL Y BIENESTAR DIGITAL DE NIÑOS Y ADOLESCENTES EN ENTORNOS DIGITALES. | 00780-2026-2031-CD | author | parental rights and education, free speech and civil liberties |
 | 20 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE REGULA LA VIGILANCIA DE LAS ASOCIACIONES DE PADRES DE FAMILIA SOBRE LOS ALIMENTOS DE LOS PROGRAMAS SOCIALES DE… | 00622-2026-2031-CD | author | parental rights and education |
 | 6 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL PACTO ENTRE EL ESTADO, LA ESCUELA Y LA FAMILIA PARA EL FORTALECIMIENTO INTEGRAL DEL NIÑO, NIÑA Y A… | 00522-2026-2031-CD | author | parental rights and education, **watched** |
 | 2 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY N.° 32671, LEY QUE DECLARA MES DE LA VIDA Y LA FAMILIA EL MES DE JUNIO DE CADA AÑO, PARA ESTABL… | 00502-2026-2031-CD | author | abortion, marriage and family, **watched** |
