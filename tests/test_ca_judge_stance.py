@@ -161,6 +161,45 @@ class StanceTests(unittest.TestCase):
             self.assertIsNone(ca_stance.queue_in(self.conn, q, TODAY, log=lambda *a: None))
 
 
+class OnlyTests(unittest.TestCase):
+    """--only (7 November 2026): sitting members' items on the named areas, per chamber."""
+
+    def setUp(self):
+        self.conn = store()
+        c = self.conn
+        for pid, name, sitting in (("1", "Tamara Jansen", 1), ("2", "Gone Member", 0)):
+            c.execute("INSERT INTO ca_members (person_id, name, sitting) VALUES (?,?,?)", (pid, name, sitting))
+        c.execute("INSERT INTO ca_divisions (division_key, chamber, parliament, session, date, number, "
+                  "positions_fetched) VALUES ('senate-45-1-9', 'senate', 45, 1, '2026-06-18', 9, 1)")
+        c.execute("INSERT INTO ca_votes (division_key, person_id, position) VALUES "
+                  "('senate-45-1-9', 'senator-5', 'Yea')")
+        speech(c, "h3", "2026-10-07", "Tamara Jansen", "Gender", areas=(3, 2))   # sitting, area 3
+        speech(c, "h2", "2026-10-07", "Tamara Jansen", "MAID", areas=(2,))       # area not asked for
+        speech(c, "g3", "2026-10-06", "Gone Member", "Gender", pid="2", areas=(3,))   # not sitting
+        speech(c, "s1", "2026-10-05", "Hon. A Senator", "Abortion", pid="senator-5",
+               chamber="senate", areas=(1,))
+        speech(c, "s3", "2026-10-05", "Hon. A Senator", "Gender", pid="senator-5",
+               chamber="senate", areas=(3,))                                   # senate not asked for 3
+        speech(c, "x1", "2026-10-05", "Hon. Former", "Abortion", pid="senator-6",
+               chamber="senate", areas=(1,))                                   # not seated
+        question(c, "45-1/q-1", "2026-10-04", areas=(9,))
+        question(c, "45-1/q-2", "2026-10-04", areas=(2,))
+
+    def test_parse(self):
+        self.assertEqual(ca_stance.parse_only("commons:3,9;senate:1"), {"commons": {3, 9}, "senate": {1}})
+        with self.assertRaises(ValueError):
+            ca_stance.parse_only("lords:1")
+
+    def test_only_sitting_members_on_the_named_areas(self):
+        only = ca_stance.parse_only("commons:3,9;senate:1")
+        got = {e.ref: e.areas for e in ca_stance.evidence(self.conn, only=only)}
+        self.assertEqual(sorted(got), ["ca-question:45-1/q-1", "ca-speech:h3", "ca-speech:s1"])
+        self.assertEqual(sorted(got["ca-speech:h3"]), [2, 3])     # read whole, never twice
+
+    def test_without_only_nothing_changes(self):
+        self.assertEqual(len(ca_stance.evidence(self.conn)), 8)
+
+
 class JobTests(unittest.TestCase):
     def test_sunday_job_runs_the_stance_pass_on_the_whylines_budget(self):
         text = open(os.path.join(ROOT, "jobs", "editions-session-judge.sh"), encoding="utf-8").read()

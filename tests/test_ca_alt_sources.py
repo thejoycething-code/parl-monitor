@@ -527,7 +527,11 @@ class LopClient:
     def get_text(self, url, feed, slug, archive=True, **kw):
         self.urls.append(url)
         self.test.assertTrue(url.startswith("https://lop.parl.ca/sites/ParlInfo/default/en_CA/"
-                                            "People/Profile?personId="), url)
+                                            "People/Profile?personId=")
+                             or url.startswith("https://lop.parl.ca/ParlinfoWebAPI/Person/"
+                                               "GetPersonWebProfile/"), url)
+        if "ParlinfoWebAPI" in url:
+            return getattr(self, "api_answer", '{"Person": {}}')
         if isinstance(self.answer, Exception):
             raise self.answer
         return self.answer
@@ -560,9 +564,22 @@ class ParlInfoTests(Base):
         pi.run(self.conn, LopClient(self, "<title>Just a moment...</title>"), TODAY,
                log=lambda *a: None)
         self.assertIn("challenge page", self.gaps()[-1])
-        pi.run(self.conn, LopClient(self, "<html><h1>Profile</h1></html>"), "2026-10-29",
-               log=lambda *a: None)
+        client = LopClient(self, "<html><h1>Profile</h1></html>")
+        pi.run(self.conn, client, "2026-10-29", log=lambda *a: None)
         self.assertIn("the parser is not built", self.gaps()[-1])
+        # The page is a script shell (3 November 2026): its web API is asked
+        # once, right after it, and that is what gets archived and parsed.
+        lop = [u for u in client.urls if "lop.parl.ca" in u]
+        self.assertEqual(len(lop), 2)
+        self.assertEqual(lop[1], "https://lop.parl.ca/ParlinfoWebAPI/Person/GetPersonWebProfile/9002")
+        self.assertIn("web API", self.gaps()[-1])
+
+    def test_a_challenged_web_api_is_never_worked_around(self):
+        client = LopClient(self, "<html><h1>Profile</h1></html>")
+        client.api_answer = "<title>Just a moment...</title>"
+        pi.run(self.conn, client, TODAY, log=lambda *a: None)
+        self.assertIn("never worked around", self.gaps()[-1])
+        self.assertIn("web API", self.gaps()[-1])
 
     def test_ids_only_asks_parlinfo_nothing(self):
         client = LopClient(self, AssertionError("never"))

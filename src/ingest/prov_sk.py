@@ -82,7 +82,7 @@ from src import prov_classify as pc, prov_names as pn, prov_store as ps
 from src.prov_fetch import Unreadable, html_text, pdf_rows, pdf_text, slug
 
 PROV = "sk"
-CURRENT_SESSION = "30-2"
+CURRENT_SESSION = "30-3"
 BASE = "https://www.legassembly.sk.ca"
 ARCHIVE = BASE + "/legislative-business/archive/?Start={0}&End={1}&Committee=280140000"
 DEFAULT_WINDOW_DAYS = 60

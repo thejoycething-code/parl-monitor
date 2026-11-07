@@ -37,8 +37,10 @@ would guess. This step therefore does two things:
      REFRESH_DAYS). A 403 or a challenge page is a [gap] ("ParlInfo answered
      a bot check; never worked around") and the run stops: one request a
      week while it lasts. A real page is archived to data/raw/ and is
-     ALSO a [gap] ("ParlInfo answered; the parser is not built"): the
-     archived page is what the parser will be built from, with Chris.
+     followed by ONE request to its web API (WEB_API: the page is only a
+     script shell, seen 3 November 2026), archived too, and a [gap]
+     ("ParlInfo answered; the parser is not built"): the archived web API
+     response is what the parser will be built from, with Chris.
 
 Exit 3 = a gap was recorded (the house pattern); 0 = nothing to say.
 Nothing here posts or DMs. The ParlInfo portraits are never requested.
@@ -60,6 +62,11 @@ from src.http import FetchError, HttpClient, refusal_status  # noqa: E402
 FEED = "ca-parlinfo"
 HOST = "lop.parl.ca"
 PROFILE = "https://lop.parl.ca/sites/ParlInfo/default/en_CA/People/Profile?personId={0}"
+# The page is a JavaScript shell (seen 3 November 2026, the first time it
+# answered since 21 October: its sections are empty headings, filled by the
+# site's own script from this web API), so the profile's data is THIS
+# response, asked once right after a page that answered.
+WEB_API = "https://lop.parl.ca/ParlinfoWebAPI/Person/GetPersonWebProfile/{0}"
 PACE_S = 3.0                 # at least three seconds apart on lop.parl.ca (Chris)
 REFRESH_DAYS = 28            # each MP's profile at most monthly
 CREDIT = "Library of Parliament, ParlInfo"
@@ -101,6 +108,27 @@ def is_challenge(text):
     return any(mark in (text or "") for mark in CHALLENGE)
 
 
+def web_api(client, lop, page_url):
+    """(answer, gap detail) after the profile PAGE answered: the page is a
+    script shell, so ask its web API once (the same host, paced) and archive
+    the answer; the parser is built from that archived response."""
+    api = WEB_API.format(lop)
+    try:
+        body = client.get_text(api, FEED, "webapi-{0}".format(lop))
+    except FetchError as exc:
+        return "page (shell); web API refused", (
+            "ParlInfo (lop.parl.ca) answered a profile page ({0}), a script shell with no data; "
+            "its web API ({1}) did not answer: {2}".format(page_url, api, str(exc)[:160]))
+    if is_challenge(body):
+        return "page (shell); web API challenge", (
+            "ParlInfo (lop.parl.ca) answered a profile page ({0}), a script shell with no data; "
+            "its web API ({1}) answered Cloudflare's challenge; never worked around".format(page_url, api))
+    return "web API (not parsed)", (
+        "ParlInfo (lop.parl.ca) answered its web API ({0}) after the profile page ({1}), a script "
+        "shell with no data; the response is archived in data/raw/ and the parser is not built: "
+        "build it from that archived response".format(api, page_url))
+
+
 def gate(conn, client, today, log=print):
     """One ParlInfo profile request (the MP longest unasked). Returns the gap
     detail recorded, or None when nobody is due."""
@@ -126,11 +154,7 @@ def gate(conn, client, today, log=print):
             detail = ("ParlInfo (lop.parl.ca) answered Cloudflare's challenge page; never worked "
                       "around, no ParlInfo service history or associations read")
         else:
-            answer = "page (not parsed)"
-            detail = ("ParlInfo (lop.parl.ca) answered a profile page ({0}) for the first time "
-                      "since 21 October 2026; it is archived in data/raw/, and the parser is not "
-                      "built (its shape was never seen while it challenged us): build it from "
-                      "the archived page".format(url))
+            answer, detail = web_api(client, lop, url)
     conn.execute("UPDATE ca_parlinfo_ids SET asked_at=?, answer=? WHERE person_id=?",
                  (today, answer, pid))
     db.record_gaps(conn, FEED, [detail], edition=today)
