@@ -1,6 +1,6 @@
 # Spain: member profiles
 
-Store read 31 October 2026. 398 member(s) listed (sitting, or with a record), 398 with a record on our ground (a profile each); 91 vote(s) on our ground in the store.
+Store read 7 November 2026. 398 member(s) listed (sitting, or with a record), 398 with a record on our ground (a profile each); 91 vote(s) on our ground in the store.
 65 vote position(s) name someone not matched to exactly one listed member; they are shown under the printed name.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
@@ -30,7 +30,7 @@ Store read 31 October 2026. 398 member(s) listed (sitting, or with a record), 39
 | [Álvaro Vidal, Francesc-Marc](alvaro-vidal-francesc-marc.md) | Grupo Parlamentario Republicano | Congreso de los Diputados | Barcelona | last period ended 6 October 2026 | 91 |  |  | 9 area(s) (1 auto) |
 | [Andala Ubbi, Teslem](andala-ubbi-teslem.md) | Grupo Parlamentario Plurinacional SUMAR | Congreso de los Diputados | Madrid | serving since 16 August 2023 | 91 |  |  | 10 area(s) (2 auto) |
 | [Andrés Añón, Carmen](andres-anon-carmen.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Barcelona | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
-| [Antona Gómez, Asier](antona-gomez-asier.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | S/C Tenerife | last period ended 12 September 2024 | 27 |  |  | 2 area(s) |
+| [Antona Gómez, Asier](antona-gomez-asier.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | S/C Tenerife | last period ended 12 September 2024 | 27 |  |  | 3 area(s) (1 auto) |
 | [Antuñano Colina, Pablo](antunano-colina-pablo.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Cantabria | last period ended 6 October 2026 | 41 |  |  | 10 area(s) (2 auto) |
 | [Aragonés Mendiguchía, Carlos](aragones-mendiguchia-carlos.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Madrid | serving since 11 August 2023; 6 earlier period(s) from 22 June 1993 | 91 |  |  | 10 area(s) (1 auto) |
 | [Aranda Vargas, Francisco](aranda-vargas-francisco.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Barcelona | serving since 26 November 2019; 1 earlier period(s) from 9 May 2019 | 91 |  |  | 10 area(s) (2 auto) |
@@ -62,12 +62,12 @@ Store read 31 October 2026. 398 member(s) listed (sitting, or with a record), 39
 | [Cabezón Casas, Tomás](cabezon-casas-tomas.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Soria | serving since 31 July 2023; 2 earlier period(s) from 7 May 2019 | 91 |  |  | 10 area(s) (2 auto) |
 | [Cacho Isla, Iván](cacho-isla-ivan.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Navarra | last period ended 6 October 2026 | 44 |  |  | 10 area(s) (2 auto) |
 | [Calvo Gómez, Pilar](calvo-gomez-pilar.md) | Grupo Parlamentario Junts per Catalunya | Congreso de los Diputados | Barcelona | last period ended 6 October 2026 | 91 |  |  | 9 area(s) (1 auto) |
-| [Calvo Poyato, Carmen](calvo-poyato-carmen.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Granada | last period ended 13 February 2024 | 3 |  |  |  |
+| [Calvo Poyato, Carmen](calvo-poyato-carmen.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Granada | last period ended 13 February 2024 | 3 |  |  | 1 area(s) (1 auto) |
 | [Camino Miñana, Víctor](camino-minana-victor.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Valencia/València | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
 | [Campos Asensi, Jorge](campos-asensi-jorge.md) | Grupo Parlamentario VOX | Congreso de los Diputados | Balears (Illes) | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (1 auto) |
 | [Canelo Matito, Andrea](canelo-matito-andrea.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Barcelona | last period ended 6 October 2026 | 65 |  |  | 10 area(s) (2 auto) |
 | [Cantalapiedra Álvarez, María de las Mercedes](cantalapiedra-alvarez-maria-de-las-mercedes-cantalapiedra-alvarez-maria-de-las-merce.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Valladolid | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
-| [Cantera de Castro, Zaida](cantera-de-castro-zaida.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Madrid | last period ended 31 May 2024 | 6 |  |  | 1 area(s) |
+| [Cantera de Castro, Zaida](cantera-de-castro-zaida.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Madrid | last period ended 31 May 2024 | 6 |  |  | 2 area(s) (1 auto) |
 | [Carazo Hermoso, Eduardo](carazo-hermoso-eduardo.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Valladolid | serving since 26 November 2019 | 91 |  |  | 10 area(s) (2 auto) |
 | [Carballedo Berlanga, María Eugenia](carballedo-berlanga-maria-eugenia.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Madrid | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
 | [Casares Hontañón, Pedro](casares-hontanon-pedro.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Cantabria | last period ended 29 July 2025 | 50 |  |  | 5 area(s) |
@@ -96,14 +96,14 @@ Store read 31 October 2026. 398 member(s) listed (sitting, or with a record), 39
 | [Cruz-Guzmán García, María Soledad](cruz-guzman-garcia-maria-soledad.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Sevilla | serving since 16 August 2023; 2 earlier period(s) from 14 May 2019 | 91 |  |  | 10 area(s) (2 auto) |
 | [Cuesta Rodríguez, María](cuesta-rodriguez-maria.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Segovia | last period ended 6 October 2026 | 26 |  |  | 7 area(s) (1 auto) |
 | [Cuevas Larrosa, Raúl](cuevas-larrosa-raul.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Zaragoza | last period ended 6 October 2026 | 55 |  |  | 10 area(s) (2 auto) |
-| [De Andrés Guerra, Javier](de-andres-guerra-javier.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Araba/Álava | last period ended 14 March 2024 | 3 |  |  |  |
+| [De Andrés Guerra, Javier](de-andres-guerra-javier.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Araba/Álava | last period ended 14 March 2024 | 3 |  |  | 1 area(s) (1 auto) |
 | [De la Rosa Baena, Olvido](de-la-rosa-baena-olvido.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Granada | last period ended 6 October 2026 | 88 |  |  | 10 area(s) (2 auto) |
 | [De las Cuevas Cortés, Félix](de-las-cuevas-cortes-felix.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Cantabria | serving since 4 August 2023 | 91 |  |  | 10 area(s) (2 auto) |
 | [De los Santos González, Jaime Miguel](de-los-santos-gonzalez-jaime-miguel.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Madrid | serving since 14 August 2023 | 91 |  |  | 10 area(s) (2 auto) |
 | [De Luna Tobarra, Llanos](de-luna-tobarra-llanos.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Barcelona | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
 | [De Meer Méndez, Rocío](de-meer-mendez-rocio.md) | Grupo Parlamentario VOX | Congreso de los Diputados | Almería | serving since 29 November 2019; 1 earlier period(s) from 16 May 2019 | 91 |  |  | 10 area(s) (1 auto) |
 | [De Rosa Torner, Fernando](de-rosa-torner-fernando.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Valencia/València | serving since 10 August 2023 | 91 |  |  | 10 area(s) (2 auto) |
-| [Del Moral Leal, María Luisa](del-moral-leal-maria-luisa.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Jaén | last period ended 28 December 2023 | 2 |  |  |  |
+| [Del Moral Leal, María Luisa](del-moral-leal-maria-luisa.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Jaén | last period ended 28 December 2023 | 2 |  |  | 1 area(s) (1 auto) |
 | [Del Valle Rodríguez, Emilio Jesús](del-valle-rodriguez-emilio-jesus.md) | Grupo Parlamentario VOX | Congreso de los Diputados | Cantabria | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (1 auto) |
 | [Delgado Arce, Celso Luis](delgado-arce-celso-luis.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Ourense | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
 | [Delgado-Taramona Hernández, Jimena](delgado-taramona-hernandez-jimena.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Palmas (Las) | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
@@ -146,14 +146,14 @@ Store read 31 October 2026. 398 member(s) listed (sitting, or with a record), 39
 | [Gil de Reboleño Lastortres, Esther](gil-de-reboleno-lastortres-esther.md) | Grupo Parlamentario Plurinacional SUMAR | Congreso de los Diputados | Cádiz | serving since 3 August 2023 | 91 |  |  | 10 area(s) (2 auto) |
 | [Gil Lázaro, Ignacio](gil-lazaro-ignacio.md) | Grupo Parlamentario VOX | Congreso de los Diputados | Valencia/València | serving since 17 May 2019; 4 earlier period(s) from 7 June 1983 | 91 |  |  | 10 area(s) (1 auto) |
 | [Gil Santiago, Carlos](gil-santiago-carlos.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Valencia/València | last period ended 9 January 2026 | 65 |  |  | 6 area(s) (1 auto) |
-| [Gómez Besteiro, José Ramón](gomez-besteiro-jose-ramon.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Lugo | last period ended 1 March 2024 | 3 |  |  |  |
+| [Gómez Besteiro, José Ramón](gomez-besteiro-jose-ramon.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Lugo | last period ended 1 March 2024 | 3 |  |  | 1 area(s) (1 auto) |
 | [Gómez Piña, Luis Antonio](gomez-pina-luis-antonio.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Pontevedra | last period ended 6 October 2026 | 55 |  |  | 10 area(s) (2 auto) |
-| [González Bella, María del Mar](gonzalez-bella-maria-del-mar.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Zaragoza | last period ended 13 December 2024 | 36 |  |  | 2 area(s) |
+| [González Bella, María del Mar](gonzalez-bella-maria-del-mar.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Zaragoza | last period ended 13 December 2024 | 36 |  |  | 3 area(s) (1 auto) |
 | [González Fernández, Mercedes](gonzalez-fernandez-mercedes.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Madrid | last period ended 17 September 2024 | 27 |  |  | 2 area(s) |
 | [González Gracia, Juan Antonio](gonzalez-gracia-juan-antonio.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Badajoz | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
 | [González Herdaro, Ana](gonzalez-herdaro-ana.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Valencia/València | last period ended 6 October 2026 | 26 |  |  | 10 area(s) (2 auto) |
 | [González López, Nahuel](gonzalez-lopez-nahuel.md) | Grupo Parlamentario Plurinacional SUMAR | Congreso de los Diputados | Valencia/València | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
-| [González Pons, Esteban](gonzalez-pons-esteban.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Valencia/València | last period ended 1 July 2024 | 25 |  |  | 2 area(s) |
+| [González Pons, Esteban](gonzalez-pons-esteban.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Valencia/València | last period ended 1 July 2024 | 25 |  |  | 3 area(s) (1 auto) |
 | [González Vázquez, Marta](gonzalez-vazquez-marta.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Coruña (A) | serving since 5 December 2011 | 91 |  |  | 10 area(s) (2 auto) |
 | [González-Robatto Perote, Jacobo](gonzalez-robatto-perote-jacobo.md) | Grupo Parlamentario VOX | Congreso de los Diputados | Granada | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (1 auto) |
 | [Gracia Blanco, Marta](gracia-blanco-marta.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Zaragoza | last period ended 6 October 2026 | 88 |  |  | 10 area(s) (2 auto) |
@@ -173,7 +173,7 @@ Store read 31 October 2026. 398 member(s) listed (sitting, or with a record), 39
 | [Hita Téllez, Guillermo](hita-tellez-guillermo.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Madrid | serving since 11 June 2024 | 85 |  |  | 10 area(s) (2 auto) |
 | [Hoces Íñiguez, Ignacio](hoces-iniguez-ignacio.md) | Grupo Parlamentario VOX | Congreso de los Diputados | Badajoz | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (1 auto) |
 | [Hoyo Juliá, Belén](hoyo-julia-belen.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Valencia/València | serving since 12 July 2016; 2 earlier period(s) from 2 December 2011 | 91 |  |  | 10 area(s) (2 auto) |
-| [Huguet Tous, Pedro Luis](huguet-tous-pedro-luis.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Tarragona | last period ended 7 June 2024 | 6 |  |  | 1 area(s) |
+| [Huguet Tous, Pedro Luis](huguet-tous-pedro-luis.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Tarragona | last period ended 7 June 2024 | 6 |  |  | 2 area(s) (1 auto) |
 | [Ibáñez Hernando, Ángel](ibanez-hernando-angel.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Burgos | serving since 8 August 2023 | 91 |  |  | 10 area(s) (2 auto) |
 | [Ibáñez Mezquita, Alberto](ibanez-mezquita-alberto.md) | Grupo Parlamentario Plurinacional SUMAR | Congreso de los Diputados | Valencia/València | serving since 8 August 2023 | 91 |  |  | 10 area(s) (2 auto) |
 | [Iñarritu García, Jon](inarritu-garcia-jon.md) | Grupo Parlamentario Euskal Herria Bildu | Congreso de los Diputados | Gipuzkoa | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
@@ -191,7 +191,7 @@ Store read 31 October 2026. 398 member(s) listed (sitting, or with a record), 39
 | [Lima García, Laura María](lima-garcia-laura-maria.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | S/C Tenerife | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
 | [Llamazares Domingo, Esther](llamazares-domingo-esther.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Asturias | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
 | [Llorens Carbonell, Teresa](llorens-carbonell-teresa.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Barcelona | last period ended 3 September 2024 | 26 |  |  | 2 area(s) |
-| [Lois González, Marta](lois-gonzalez-marta.md) | Grupo Parlamentario Plurinacional SUMAR | Congreso de los Diputados | Coruña (A) | last period ended 1 February 2024 | 3 |  |  |  |
+| [Lois González, Marta](lois-gonzalez-marta.md) | Grupo Parlamentario Plurinacional SUMAR | Congreso de los Diputados | Coruña (A) | last period ended 1 February 2024 | 3 |  |  | 1 area(s) (1 auto) |
 | [López Álvarez, Patxi](lopez-alvarez-patxi.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Bizkaia | serving since 11 January 2016; 1 earlier period(s) from 26 October 1987 | 91 |  |  | 10 area(s) (2 auto) |
 | [López Cano, Ignacio](lopez-cano-ignacio.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Málaga | serving since 8 May 2019 | 91 |  |  | 10 area(s) (2 auto) |
 | [López Maraver, Ángel](lopez-maraver-angel.md) | Grupo Parlamentario VOX | Congreso de los Diputados | Guadalajara | serving since 28 November 2019 | 91 |  |  | 10 area(s) (1 auto) |
@@ -236,7 +236,7 @@ Store read 31 October 2026. 398 member(s) listed (sitting, or with a record), 39
 | [Mesquida Mayans, Joan](mesquida-mayans-joan.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Balears (Illes) | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
 | [Micó Micó, Àgueda](mico-mico-agueda.md) | Grupo Parlamentario Mixto | Congreso de los Diputados | Valencia/València | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (1 auto) |
 | [Mínguez García, Montse](minguez-garcia-montse.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Lleida | serving since 9 May 2019 | 91 |  |  | 10 area(s) (2 auto) |
-| [Miñones Conde, José](minones-conde-jose.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Coruña (A) | last period ended 9 April 2024 | 3 |  |  |  |
+| [Miñones Conde, José](minones-conde-jose.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Coruña (A) | last period ended 9 April 2024 | 3 |  |  | 1 area(s) (1 auto) |
 | [Molina León, Ainhoa](molina-leon-ainhoa.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | S/C Tenerife | last period ended 6 October 2026 | 64 |  |  | 10 area(s) (2 auto) |
 | [Moneo Díez, María Sandra](moneo-diez-maria-sandra.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Burgos | serving since 27 March 2008; 2 earlier period(s) from 21 May 1996 | 91 |  |  | 10 area(s) (2 auto) |
 | [Montávez Aguillaume, Vicente](montavez-aguillaume-vicente.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Madrid | serving since 17 September 2024 | 64 |  |  | 10 area(s) (2 auto) |
@@ -273,7 +273,7 @@ Store read 31 October 2026. 398 member(s) listed (sitting, or with a record), 39
 | [Parra Aparicio, Julia](parra-aparicio-julia.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Alicante/Alacant | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
 | [Parra Gallego, Agustín](parra-gallego-agustin.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Barcelona | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
 | [Pascual Rocamora, Sandra](pascual-rocamora-sandra.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Alicante/Alacant | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
-| [Pastor Julián, Ana María](pastor-julian-ana-maria.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Pontevedra | last period ended 31 May 2024 | 6 |  |  | 1 area(s) |
+| [Pastor Julián, Ana María](pastor-julian-ana-maria.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Pontevedra | last period ended 31 May 2024 | 6 |  |  | 2 area(s) (1 auto) |
 | [Pedreño Molina, Juan Luis](pedreno-molina-juan-luis.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Murcia | last period ended 6 October 2026 | 91 |  |  | 9 area(s) (2 auto) |
 | [Peña Camarero, Esther](pena-camarero-esther.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Burgos | serving since 14 July 2016; 1 earlier period(s) from 4 January 2016 | 91 |  |  | 10 area(s) (2 auto) |
 | [Perea i Conillas, María Mercè](perea-i-conillas-maria-merce.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Barcelona | serving since 13 July 2016; 1 earlier period(s) from 8 January 2016 | 91 |  |  | 10 area(s) (2 auto) |
@@ -305,14 +305,14 @@ Store read 31 October 2026. 398 member(s) listed (sitting, or with a record), 39
 | [Ramos Esteban, César Joaquín](ramos-esteban-cesar-joaquin.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Cáceres | serving since 25 November 2019; 3 earlier period(s) from 4 January 2016 | 91 |  |  | 10 area(s) (2 auto) |
 | [Recas Martín, Alda](recas-martin-alda.md) | Grupo Parlamentario Plurinacional SUMAR | Congreso de los Diputados | Madrid | last period ended 6 October 2026 | 62 |  |  | 10 area(s) (2 auto) |
 | [Redondo Cárdenas, Gonzalo](redondo-cardenas-gonzalo.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Ciudad Real | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
-| [Regades Fernández, David](regades-fernandez-david.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Pontevedra | last period ended 3 April 2024 | 3 |  |  |  |
+| [Regades Fernández, David](regades-fernandez-david.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Pontevedra | last period ended 3 April 2024 | 3 |  |  | 1 area(s) (1 auto) |
 | [Rego Candamil, Néstor](rego-candamil-nestor.md) | Grupo Parlamentario Mixto | Congreso de los Diputados | Coruña (A) | serving since 19 November 2019 | 91 |  |  | 10 area(s) (2 auto) |
 | [Renteria Lasanta, Nerea](renteria-lasanta-nerea.md) | Grupo Parlamentario Vasco (EAJ-PNV) | Congreso de los Diputados | Bizkaia | last period ended 6 October 2026 | 47 |  |  | 9 area(s) (1 auto) |
 | [Requena Ruiz, Juan Diego](requena-ruiz-juan-diego.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Jaén | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
 | [Rey de las Heras, Luis Alfonso](rey-de-las-heras-luis-alfonso.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Soria | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
 | [Reynal Reillo, Esperanza](reynal-reillo-esperanza.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Valencia/València | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
 | [Rivera Arias, Engracia](rivera-arias-engracia.md) | Grupo Parlamentario Plurinacional SUMAR | Congreso de los Diputados | Sevilla | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
-| [Rivera de la Cruz, Marta María](rivera-de-la-cruz-marta-maria.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Madrid | last period ended 19 January 2024 | 3 |  |  |  |
+| [Rivera de la Cruz, Marta María](rivera-de-la-cruz-marta-maria.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Madrid | last period ended 19 January 2024 | 3 |  |  | 1 area(s) (1 auto) |
 | [Rives Arcayna, Caridad](rives-arcayna-caridad.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Murcia | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
 | [Robles López, Joaquín](robles-lopez-joaquin.md) | Grupo Parlamentario VOX | Congreso de los Diputados | Murcia | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (1 auto) |
 | [Rodríguez Almeida, Andrés Alberto](rodriguez-almeida-andres-alberto.md) | Grupo Parlamentario VOX | Congreso de los Diputados | Palmas (Las) | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (1 auto) |
@@ -346,7 +346,7 @@ Store read 31 October 2026. 398 member(s) listed (sitting, or with a record), 39
 | [Salvador i Duch, Jordi](salvador-i-duch-jordi.md) | Grupo Parlamentario Republicano | Congreso de los Diputados | Tarragona | last period ended 6 October 2026 | 91 |  |  | 9 area(s) (1 auto) |
 | [Sánchez Díaz, María Carmen](sanchez-diaz-maria-carmen.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Cádiz | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
 | [Sánchez García, José María](sanchez-garcia-jose-maria.md) | Grupo Parlamentario VOX | Congreso de los Diputados | Alicante/Alacant | serving since 28 November 2019 | 91 |  |  | 10 area(s) (1 auto) |
-| [Sánchez Jiménez, Raquel](sanchez-jimenez-raquel.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Barcelona | last period ended 28 December 2023 | 2 |  |  |  |
+| [Sánchez Jiménez, Raquel](sanchez-jimenez-raquel.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Barcelona | last period ended 28 December 2023 | 2 |  |  | 1 area(s) (1 auto) |
 | [Sánchez Ojeda, Carlos Alberto](sanchez-ojeda-carlos-alberto.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Palmas (Las) | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
 | [Sánchez Pérez, César](sanchez-perez-cesar.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Alicante/Alacant | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
 | [Sánchez Pérez-Castejón, Pedro](sanchez-perez-castejon-pedro.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Madrid | last period ended 6 October 2026 | 91 |  |  | 7 area(s) (1 auto) |
@@ -371,7 +371,7 @@ Store read 31 October 2026. 398 member(s) listed (sitting, or with a record), 39
 | [Simarro Vicens, Carlos](simarro-vicens-carlos.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Balears (Illes) | last period ended 6 October 2026 | 41 |  |  | 8 area(s) (2 auto) |
 | [Soldevilla Novials, Alba](soldevilla-novials-alba.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Barcelona | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
 | [Soler Mur, Alejandro](soler-mur-alejandro.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Alicante/Alacant | serving since 13 May 2019 | 91 |  |  | 10 area(s) (2 auto) |
-| [Sumelzo Jordán, Susana](sumelzo-jordan-susana.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Zaragoza | last period ended 11 January 2024 | 3 |  |  |  |
+| [Sumelzo Jordán, Susana](sumelzo-jordan-susana.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Zaragoza | last period ended 11 January 2024 | 3 |  |  | 1 area(s) (1 auto) |
 | [Taboadela Álvarez, Obdulia](taboadela-alvarez-obdulia.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Coruña (A) | last period ended 11 September 2026 | 89 |  |  | 10 area(s) (2 auto) |
 | [Taibo Monelos, Diego](taibo-monelos-diego.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Coruña (A) | last period ended 6 October 2026 | 2 |  |  |  |
 | [Tarno Blanco, Ricardo](tarno-blanco-ricardo.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Sevilla | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
@@ -380,7 +380,7 @@ Store read 31 October 2026. 398 member(s) listed (sitting, or with a record), 39
 | [Tolón Jaime, Milagros](tolon-jaime-milagros.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Toledo | last period ended 13 December 2023 | 1 |  |  |  |
 | [Tomás Olivares, Violante](tomas-olivares-violante.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Murcia | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
 | [Torres Tejada, María](torres-tejada-maria.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Jaén | last period ended 6 October 2026 | 89 |  |  | 10 area(s) (2 auto) |
-| [Toscano de Balbín, Carla](toscano-de-balbin-carla.md) | Grupo Parlamentario VOX | Congreso de los Diputados | Madrid | last period ended 11 January 2024 | 3 |  |  |  |
+| [Toscano de Balbín, Carla](toscano-de-balbin-carla.md) | Grupo Parlamentario VOX | Congreso de los Diputados | Madrid | last period ended 11 January 2024 | 3 |  |  | 1 area(s) (1 auto) |
 | [Trenzano Rubio, Marta](trenzano-rubio-marta.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Valencia/València | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
 | [Uriarte Bengoechea, Edurne](uriarte-bengoechea-edurne.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Madrid | last period ended 6 October 2026 | 88 |  |  | 10 area(s) (2 auto) |
 | [Valero Morales, Juan Antonio](valero-morales-juan-antonio.md) | Grupo Parlamentario Plurinacional SUMAR | Congreso de los Diputados | Málaga | serving since 3 August 2023 | 91 |  |  | 10 area(s) (2 auto) |
@@ -390,7 +390,7 @@ Store read 31 October 2026. 398 member(s) listed (sitting, or with a record), 39
 | [Varela Pazos, Marta](varela-pazos-marta.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Madrid | serving since 16 August 2023 | 91 |  |  | 10 area(s) (2 auto) |
 | [Vázquez Blanco, Ana Belén](vazquez-blanco-ana-belen.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Ourense | serving since 8 May 2019; 5 earlier period(s) from 30 March 2000 | 91 |  |  | 10 area(s) (2 auto) |
 | [Vázquez Jiménez, María del Mar](vazquez-jimenez-maria-del-mar.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Málaga | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
-| [Vázquez Vega, Pablo](vazquez-vega-pablo.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Madrid | last period ended 19 January 2024 | 3 |  |  |  |
+| [Vázquez Vega, Pablo](vazquez-vega-pablo.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Madrid | last period ended 19 January 2024 | 3 |  |  | 1 area(s) (1 auto) |
 | [Vedrina Conesa, María Elisa](vedrina-conesa-maria-elisa.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Tarragona | last period ended 6 October 2026 | 85 |  |  | 10 area(s) (2 auto) |
 | [Velarde Gómez, Martina](velarde-gomez-martina.md) | Grupo Parlamentario Mixto | Congreso de los Diputados | Granada | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
 | [Velasco Morillo, Elvira](velasco-morillo-elvira.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Zamora | serving since 18 November 2019; 2 earlier period(s) from 1 April 2004 | 91 |  |  | 10 area(s) (2 auto) |
@@ -398,7 +398,7 @@ Store read 31 October 2026. 398 member(s) listed (sitting, or with a record), 39
 | [Verano Domínguez, Bella](verano-dominguez-bella.md) | Grupo Parlamentario Popular en el Congreso | Congreso de los Diputados | Huelva | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
 | [Verdejo Vicente, Ferran](verdejo-vicente-ferran.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Barcelona | last period ended 6 October 2026 | 91 |  |  | 10 area(s) (2 auto) |
 | [Vergara Román, Laura](vergara-roman-laura.md) | Grupo Parlamentario Plurinacional SUMAR | Congreso de los Diputados | Zaragoza | last period ended 6 October 2026 | 26 |  |  | 10 area(s) (2 auto) |
-| [Verstrynge Revuelta, Lilith](verstrynge-revuelta-lilith.md) | Grupo Parlamentario Mixto | Congreso de los Diputados | Barcelona | last period ended 26 January 2024 | 3 |  |  |  |
+| [Verstrynge Revuelta, Lilith](verstrynge-revuelta-lilith.md) | Grupo Parlamentario Mixto | Congreso de los Diputados | Barcelona | last period ended 26 January 2024 | 3 |  |  | 1 area(s) (1 auto) |
 | [Vidal Matas, Vicenç](vidal-matas-vicenc.md) | Grupo Parlamentario Plurinacional SUMAR | Congreso de los Diputados | Balears (Illes) | serving since 9 August 2023 | 91 |  |  | 10 area(s) (2 auto) |
 | [Vidal Sáez, Aina](vidal-saez-aina.md) | Grupo Parlamentario Plurinacional SUMAR | Congreso de los Diputados | Barcelona | serving since 27 November 2019; 3 earlier period(s) from 4 January 2016 | 91 |  |  | 10 area(s) (1 auto) |
 | [Zaragoza Alonso, José](zaragoza-alonso-jose.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Barcelona | serving since 13 July 2016; 2 earlier period(s) from 2 December 2011 | 91 |  |  | 10 area(s) (2 auto) |

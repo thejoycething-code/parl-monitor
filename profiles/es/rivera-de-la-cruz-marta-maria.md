@@ -18,7 +18,8 @@ Group spells, as the source dates them: Grupo Parlamentario Ciudadanos (20 Janua
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/es-5ca-*.csv).
+- free speech and civil liberties (Congreso): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-19; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/es-5ca-*.csv).
 
 ## Party history
 

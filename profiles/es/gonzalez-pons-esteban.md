@@ -18,6 +18,7 @@ Group spells, as the source dates them: Grupo Parlamentario Popular en el Congre
 
 ## 5CA placement
 
+- free speech and civil liberties (Congreso): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-19; weak (automatic verdict, not signed off)).
 - parental rights and education (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/es-5ca-*.csv).
