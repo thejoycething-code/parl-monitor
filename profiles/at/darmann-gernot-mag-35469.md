@@ -21,8 +21,10 @@ Group spells, as the source dates them: Parlamentsklub des BZÖ (30 October 2006
 - gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
 - marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
 - parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-05-23; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
 - sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2015-01-21; derived (group vote, confirmed reading; not the member's own record)).
 - From the sheets (data/5ca/at-5ca-*.csv).
 
 ## Votes on our ground (116)
@@ -70,7 +72,7 @@ The latest 20:
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 27 Oct 2026 | [Vollzug des Anti-Gesichtsverhüllungsgesetzes in Wien - Frist für die Beantwortung 27.12.2026 (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7431) | XXVIII/J/7431 | named on the item (Schriftliche Anfrage) | religious freedom |
-| 12 Oct 2026 | [Verbotsgesetz für den politischen Islam (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/M/93) | XXVIII/M/93 | named on the item (Mündliche Anfrage) | religious freedom |
+| 15 Oct 2026 | [Verbotsgesetz für den politischen Islam (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/M/93) | XXVIII/M/93 | named on the item (Mündliche Anfrage) | religious freedom |
 | 26 May 2026 | [Altersfeststellung, Obsorge, Kosten sowie Leistungen für unbegleitete minderjährige Fremde - beantwortet durch 5564/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/6150) | XXVIII/J/6150 | named on the item (Schriftliche Anfrage) | marriage and family |
 | 21 May 2026 | [Mögliche Scheinunternehmensstrukturen, ungeklärte Finanzflüsse sowie sicherheitspolitische Risiken im Umfeld des Imam-Ali-Zentrums in Wien…](https://www.parlament.gv.at/gegenstand/XXVIII/J/6124) | XXVIII/J/6124 | named on the item (Schriftliche Anfrage) | religious freedom |
 | 18 Jun 2025 | [islamistische Radikalisierungsanfälligkeit in Österreich - Lehren aus der Münster-Studie - beantwortet durch 2244/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2688) | XXVIII/J/2688 | named on the item (Schriftliche Anfrage) | religious freedom |

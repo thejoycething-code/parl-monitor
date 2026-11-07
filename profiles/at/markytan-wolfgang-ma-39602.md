@@ -15,8 +15,7 @@ Group spells, as the source dates them: SPÖ (25 March 2026 to now).
 
 ## 5CA placement
 
-- assisted dying (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-15; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/at-5ca-*.csv).
+Not placed on any 5CA sheet (data/5ca/at-5ca-*.csv).
 
 ## Votes on our ground (6)
 

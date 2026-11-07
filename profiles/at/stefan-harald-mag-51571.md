@@ -17,14 +17,15 @@ Group spells, as the source dates them: FPÖ (28 October 2008 to now).
 
 - abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
 - assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
-- conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-03-01; weak (automatic verdict, not signed off)).
+- conversion practices (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
 - free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
 - gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
 - marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
 - parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
-- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-09; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2019-03-27; derived (group vote, confirmed reading; not the member's own record)).
 - religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
 - sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2015-01-21; derived (group vote, confirmed reading; not the member's own record)).
 - From the sheets (data/5ca/at-5ca-*.csv).
 
 ## Votes on our ground (395)
@@ -91,8 +92,8 @@ The latest 20:
 | 31 Jan 2017 | [Sachwalterschafts-, Obsorge- und Kontaktrechtsverfahren - beantwortet durch 11171/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/J/11538) | XXV/J/11538 | named on the item (Schriftliche Anfrage) | marriage and family |
 | 15 Mar 2016 | [Islamgesetz 2015 - beantwortet durch 8260/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/J/8618) | XXV/J/8618 | named on the item (Schriftliche Anfrage) | religious freedom |
 | 11 Mar 2016 | [Islamgesetz 2015 - beantwortet durch 8242/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/J/8600) | XXV/J/8600 | named on the item (Schriftliche Anfrage) | religious freedom |
-| 22 Apr 2015 | [Zwangsverheiratung in Österreich - beantwortet durch 4489/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/J/4649) | XXV/J/4649 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
-| 22 Apr 2015 | [Zwangsverheiratung in Österreich - beantwortet durch 4402/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/J/4648) | XXV/J/4648 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
+| 22 Apr 2015 | [Zwangsverheiratung in Österreich - beantwortet durch 4489/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/J/4649) | XXV/J/4649 | named on the item (Schriftliche Anfrage) | marriage and family, prostitution and trafficking |
+| 22 Apr 2015 | [Zwangsverheiratung in Österreich - beantwortet durch 4402/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/J/4648) | XXV/J/4648 | named on the item (Schriftliche Anfrage) | marriage and family, prostitution and trafficking |
 | 15 Dec 2014 | [Verhandlungen zum Islamgesetz - beantwortet durch 3176/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/J/3326) | XXV/J/3326 | named on the item (Schriftliche Anfrage) | religious freedom |
 | 15 Mar 2013 | [Vorratsdatenspeicherung - beantwortet durch 13963/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXIV/J/14246) | XXIV/J/14246 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
 

@@ -15,11 +15,10 @@ Group spells, as the source dates them: SPÖ (6 February 2025 to now).
 
 ## 5CA placement
 
-- assisted dying (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-15; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Bundesrat): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), this week; neutral (spoke, no stance)).
+- free speech and civil liberties (Bundesrat): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), last week; neutral (spoke, no stance)).
 - marriage and family (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-07-17; weak (automatic verdict, not signed off)).
 - religious freedom (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/at-5ca-*.csv): 1 of these 4 rest on speech readings.
+- From the sheets (data/5ca/at-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Votes on our ground (17)
 

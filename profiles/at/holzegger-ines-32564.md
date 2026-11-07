@@ -63,17 +63,18 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (5)
+## Declared interests (6)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 | Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2026 |  | 2 (von 1.151 bis 4.000 Euro) | 2026-01-01 to now |
 | Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 voraussichtlich (von 1.151 bis 4.000 Euro) für 2025 |  | 2 voraussichtlich (von 1.151 bis 4.000 Euro) | 2025-01-01 to now |
-| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | European Liberal Youth (LYMEC) | Präsidentin | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | European Liberal Youth (LYMEC) | Präsidentin (bis 18.04.2026) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | NEOS | Bezirkssprecherin NEOS Josefstadt (ab 08.06.2026) | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | NEOS Wien | Mitglied des Erweiterten Landesteams | keine Vermögensvorteile |  |
 | Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | A-Trust GmbH | Produkt & Innovationsmanagement | Vermögensvorteile (lit. a) |  |
 
-From the declaration lodged with the the register on 30 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+From the declaration lodged with the the register on 6 November 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
 
 The register's own words; nothing here is a judgement of the interest.
 

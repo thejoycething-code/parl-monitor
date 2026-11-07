@@ -15,9 +15,8 @@ Group spells, as the source dates them: FPÖ (25 March 2026 to now).
 
 ## 5CA placement
 
-- assisted dying (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-15; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Bundesrat): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), this week; neutral (spoke, no stance)).
-- From the sheets (data/5ca/at-5ca-*.csv): 1 of these 2 rest on speech readings.
+- prostitution and trafficking (Bundesrat): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), last week; neutral (spoke, no stance)).
+- From the sheets (data/5ca/at-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Votes on our ground (6)
 

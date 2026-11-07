@@ -64,17 +64,19 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (5)
+## Declared interests (7)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 | Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 4 (von 8.001 bis 12.000 Euro) für 2025 |  | 4 (von 8.001 bis 12.000 Euro) | 2025-01-01 to now |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Netzwerk Tirol Hilft | Obmann-Stellvertreter | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Republik Malta | Honorarkonsul in Tirol (bis 11.03.2025) | keine Vermögensvorteile |  |
-| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | GSR Grüner Seekirchner Rechtsanwälte GmbH | Geschäftsführender Gesellschafter | Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Fellner Wratzfeld & Partner Rechtsanwälte GmbH | Geschäftsführender Gesellschafter (ab 01.11.2026) | Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | GSR Grüner Seekirchner Rechtsanwälte GmbH | Geschäftsführender Gesellschafter (bis 31.10.2026) | Vermögensvorteile |  |
 | Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Hypo Tirol Bank AG, Innsbruck, FN 171611 w | Mitglied des Aufsichtsrats (bis 31.03.2025) | Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Innsiva GmbH | Geschäftsführender Gesellschafter (ab 01.11.2026) | Vermögensvorteile |  |
 
-From the declaration lodged with the the register on 29 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+From the declaration lodged with the the register on 3 November 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
 
 The register's own words; nothing here is a judgement of the interest.
 

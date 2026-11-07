@@ -18,13 +18,14 @@ Group spells, as the source dates them: FPÖ (20 December 2017 to 22 October 201
 
 - abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
 - assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-07-02; weak (automatic verdict, not signed off)).
 - gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
 - marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
 - parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
-- prostitution and trafficking (Nationalrat): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; neutral (spoke, no stance)).
+- prostitution and trafficking (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2019-03-27; derived (group vote, confirmed reading; not the member's own record)).
 - religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
 - sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
-- From the sheets (data/5ca/at-5ca-*.csv): 1 of these 8 rest on speech readings.
+- From the sheets (data/5ca/at-5ca-*.csv).
 
 ## Votes on our ground (112)
 
@@ -68,10 +69,11 @@ The latest 20:
 | 15 Oct 2025 | [Schluss mit Gender-Ideologie an Schulen! (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/A/504) | XXVIII/A/504 | named on the item (Selbständiger Entschließungsantrag) | gender medicine and children, sex-based rights, parental rights and education, **watched** |
 | 5 Dec 2018 | [Patientenverfügungs-Gesetz (PatVG-Novelle 2018)](https://www.parlament.gv.at/gegenstand/XXVI/I/440) | XXVI/I/440 | named on the item (Ausschussbericht) | assisted dying |
 
-## Questions on our ground (6)
+## Questions on our ground (7)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 2 Nov 2026 | [Benachteiligung christlicher Schüler und organisatorische Missstände beim Religionsunterricht an Wiener Pflichtschulen - Frist für die Bean…](https://www.parlament.gv.at/gegenstand/XXVIII/J/7447) | XXVIII/J/7447 | named on the item (Schriftliche Anfrage) | religious freedom |
 | 18 Sep 2026 | [Prognostizierte Bezieherzahlen der Familienbeihilfe per 1. Jänner 2027 aufgeschlüsselt nach Staatsbürgerschaften - Frist für die Beantwortu…](https://www.parlament.gv.at/gegenstand/XXVIII/J/6897) | XXVIII/J/6897 | named on the item (Schriftliche Anfrage) | marriage and family |
 | 25 Aug 2026 | [Bundesweite Schutzzonen vor Einrichtungen, in denen Schwangerschaftsabbrüche durchgeführt werden - Datengrundlage, konkrete Vorfälle und Au…](https://www.parlament.gv.at/gegenstand/XXVIII/J/6815) | XXVIII/J/6815 | named on the item (Schriftliche Anfrage) | abortion |
 | 25 Aug 2026 | [Bundesweite Schutzzonen vor Einrichtungen, in denen Schwangerschaftsabbrüche durchgeführt werden - Datengrundlage, konkrete Vorfälle und Au…](https://www.parlament.gv.at/gegenstand/XXVIII/J/6814) | XXVIII/J/6814 | named on the item (Schriftliche Anfrage) | abortion |
