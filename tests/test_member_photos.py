@@ -343,7 +343,24 @@ class FetchTests(Base):
         m = mph.load_manifest("ca", self.manifests)
         self.assertEqual(m["members"]["123"]["route"], "house-of-commons")
         self.assertNotIn("official_due", m["members"]["123"])
-        self.assertEqual(m["migrated"], ["house-of-commons-wikimedia-commons"])
+        self.assertEqual(m["migrated"], ["house-of-commons-wikimedia-commons",
+                                         "house-of-commons-wikimedia-commons/2"])
+
+    def test_the_first_runs_dropped_flags_are_set_again(self):
+        # The manifest the first run of 8 November 2026 left: flags dropped.
+        os.makedirs(self.manifests, exist_ok=True)
+        with open(mph.manifest_path("ca", self.manifests), "w", encoding="utf-8") as fh:
+            json.dump({"migrated": ["house-of-commons-wikimedia-commons"], "members": {"123": {
+                "name": "Pat Commons", "route": "house-of-commons-wikimedia-commons",
+                "file": "x.jpg", "image_url": "https://upload.wikimedia.org/x.jpg",
+                "fetched": "2026-10-22", "sitting": True, "source_file": "Pat.jpg"}},
+                "missing": {}}, fh)
+        self.assertTrue(mph.load_manifest("ca", self.manifests)["members"]["123"]["official_due"])
+        # The House refuses: the Commons photo stays.
+        client = FakeClient(dict(self.SENATE, **{self.HOUSE_PAGE: 403}))
+        self.run_country(client, "ca", today="2026-11-08")
+        row = mph.load_manifest("ca", self.manifests)["members"]["123"]
+        self.assertEqual(row["route"], "house-of-commons-wikimedia-commons")
 
     def test_robots_refusal(self):
         got = self.run_country(FakeClient(self.files()), "us",

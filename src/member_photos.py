@@ -1413,9 +1413,21 @@ def migrate_manifest(cc, got):
     none for (its 'checked' becomes the fallback's 'checked_by'), so the new
     official route asks every one of them at once."""
     old, new = MIGRATE_RIDS.get(cc, (None, None))
-    if not old or new in (got.get("migrated") or []):
+    if not old:
+        return got
+    done = set(got.get("migrated") or [])
+    if new in done and new + "/2" not in done:
+        # 8 November 2026: the first run left www.ourcommons.ca after 32 MPs
+        # and dropped the flag of the 304 it skipped; flag again every
+        # Commons photo the official route has not asked about.
+        got["migrated"] = sorted(done | {new + "/2"})
+        for key, row in got["members"].items():
+            if row.get("route") == new and "checked" not in (got["missing"].get(key) or {}):
+                row["official_due"] = True
+        return got
+    if new in done:
         return got                       # once per manifest
-    got["migrated"] = sorted(set(got.get("migrated") or []) | {new})
+    got["migrated"] = sorted(done | {new, new + "/2"})
     for row in got["members"].values():
         if row.get("route") == old and row.get("source_file"):
             row["route"] = new
@@ -1595,9 +1607,11 @@ class Run:
         (as before) and each Commons fallback's in ['checked_by'], so the two
         recheck on their own clocks."""
         prev = manifest["missing"].get(key)
-        if not route.fallback:
-            (manifest["members"].get(key) or {}).pop("official_due", None)
         got = self._fetch_one(cc, route, key, name, hint, index_value, manifest)
+        if not route.fallback and got != "skipped":
+            # Asked (8 November 2026: a host left for the run skips the rest,
+            # and a skipped member keeps the flag for the next run).
+            (manifest["members"].get(key) or {}).pop("official_due", None)
         if got not in ("fetched", "skipped") and key in manifest["missing"]:
             if route.fallback:
                 note = manifest["missing"].pop(key)
