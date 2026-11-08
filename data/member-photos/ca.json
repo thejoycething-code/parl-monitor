@@ -3,22 +3,16 @@
   "102275": {
    "name": "Michael Barrett",
    "route": "house-of-commons",
-   "file": "d0283ba71fc94e98.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Michael_Barrett_-_2018_%2845482137854%29_%28cropped%29.jpg/250px-Michael_Barrett_-_2018_%2845482137854%29_%28cropped%29.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Michael_Barrett_-_2018_(45482137854)_(cropped).jpg",
-   "fetched": "2026-10-22",
-   "bytes": 4736,
-   "sitting": true,
-   "credit": "Andrew Scheer, CC0, via Wikimedia Commons",
-   "licence": "CC0",
-   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "author": "Andrew Scheer",
-   "source_file": "Michael Barrett - 2018 (45482137854) (cropped).jpg",
-   "wikidata": "Q19876367"
+   "file": "bc185bf25b0fee2b.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BarrettMichael_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/102275",
+   "fetched": "2026-11-08",
+   "bytes": 10930,
+   "sitting": true
   },
   "102653": {
    "name": "Scot Davidson",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "1c39be4494b07d88.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/ScotDavidson.jpg/250px-ScotDavidson.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:ScotDavidson.jpg",
@@ -32,9 +26,19 @@
    "source_file": "ScotDavidson.jpg",
    "wikidata": "Q61881929"
   },
+  "104571": {
+   "name": "Jaime Battiste",
+   "route": "house-of-commons",
+   "file": "ca308d779668f04a.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BattisteJaime_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/104571",
+   "fetched": "2026-11-08",
+   "bytes": 11162,
+   "sitting": true
+  },
   "104630": {
    "name": "Sébastien Lemire",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "81e75c720541b83b.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/S%C3%A9bastien_Lemire_2020.jpg/250px-S%C3%A9bastien_Lemire_2020.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Lemire_2020.jpg",
@@ -50,7 +54,7 @@
   },
   "104669": {
    "name": "Yves-François Blanchet",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "6423d57554aea063.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Yves-Fran%C3%A7ois_Blanchet_Entrevue_no_smile_2023_%28cropped%29.png/250px-Yves-Fran%C3%A7ois_Blanchet_Entrevue_no_smile_2023_%28cropped%29.png",
    "page_url": "https://commons.wikimedia.org/wiki/File:Yves-Fran%C3%A7ois_Blanchet_Entrevue_no_smile_2023_(cropped).png",
@@ -66,7 +70,7 @@
   },
   "104705": {
    "name": "Maxime Blanchette-Joncas",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "88657837c0ce1df7.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Maxime_Blanchette-Joncas.jpg/250px-Maxime_Blanchette-Joncas.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Maxime_Blanchette-Joncas.jpg",
@@ -82,7 +86,7 @@
   },
   "104947": {
    "name": "Christine Normandin",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "7dc7f6f5323b11e7.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Christine_Normandin_1.jpg/250px-Christine_Normandin_1.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Christine_Normandin_1.jpg",
@@ -98,7 +102,7 @@
   },
   "105045": {
    "name": "Maninder Sidhu",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "d3f146a12fc2c944.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/2025-08-27_Reuni%C3%A3o_entre_Tarc%C3%ADsio_de_Freitas_e_Maninder_Sidhu%2C_011_%28cropped%29.jpg/250px-2025-08-27_Reuni%C3%A3o_entre_Tarc%C3%ADsio_de_Freitas_e_Maninder_Sidhu%2C_011_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:2025-08-27_Reuni%C3%A3o_entre_Tarc%C3%ADsio_de_Freitas_e_Maninder_Sidhu,_011_(cropped).jpg",
@@ -115,22 +119,16 @@
   "105121": {
    "name": "Yvan Baker",
    "route": "house-of-commons",
-   "file": "c01b1a7c8f37c21d.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Yvan_Baker_2017.jpg/250px-Yvan_Baker_2017.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Yvan_Baker_2017.jpg",
-   "fetched": "2026-10-22",
-   "bytes": 6253,
-   "sitting": true,
-   "credit": "Mykola Swarnyk, CC BY-SA 3.0, via Wikimedia Commons",
-   "licence": "CC BY-SA 3.0",
-   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "author": "Mykola Swarnyk",
-   "source_file": "Yvan Baker 2017.jpg",
-   "wikidata": "Q17180515"
+   "file": "6ba8bd9ba0e26dff.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BakerYvan_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105121",
+   "fetched": "2026-11-08",
+   "bytes": 10651,
+   "sitting": true
   },
   "105186": {
    "name": "Eric Melillo",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "c736e2fd4384fdb6.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Mellilo%2C_Eric_portrait.jpg/250px-Mellilo%2C_Eric_portrait.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Mellilo,_Eric_portrait.jpg",
@@ -146,7 +144,7 @@
   },
   "105291": {
    "name": "Philip Lawrence",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "0e050b18873d51f4.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Philip_Lawrence_CPC.jpg/250px-Philip_Lawrence_CPC.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Philip_Lawrence_CPC.jpg",
@@ -162,7 +160,7 @@
   },
   "105340": {
    "name": "Scott Aitchison",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "49123ddbff722d67.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Scott_Aitchison_Headshot_%28cropped%29.jpg/250px-Scott_Aitchison_Headshot_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Scott_Aitchison_Headshot_(cropped).jpg",
@@ -178,7 +176,7 @@
   },
   "105422": {
    "name": "Eric Duncan",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "9623ac669e5a0ae9.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Eric_Duncan_%2852510773399%29_%28cropped%29.jpg/250px-Eric_Duncan_%2852510773399%29_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Eric_Duncan_(52510773399)_(cropped).jpg",
@@ -194,7 +192,7 @@
   },
   "105437": {
    "name": "Marcus Powlowski",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "2167b07ef1e5f4f4.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Marcus_Powlowski.jpg/250px-Marcus_Powlowski.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Marcus_Powlowski.jpg",
@@ -210,7 +208,7 @@
   },
   "105521": {
    "name": "Raquel Dancho",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "db9bc2493ff7cda2.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Raquel_Dancho_1.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Raquel_Dancho_1.jpg",
@@ -226,7 +224,7 @@
   },
   "105581": {
    "name": "Warren Steinley",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "1705778052f17ae2.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/SteinleyMP.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:SteinleyMP.jpg",
@@ -242,7 +240,7 @@
   },
   "105623": {
    "name": "Greg McLean",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "eed97d662dfec1e1.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Greg_McLean_%2852520622512%29_%28cropped%29.jpg/250px-Greg_McLean_%2852520622512%29_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Greg_McLean_(52520622512)_(cropped).jpg",
@@ -258,7 +256,7 @@
   },
   "105630": {
    "name": "Jasraj Hallan",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "70a4e3c2b05c9334.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/JasrajSinghHallan.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:JasrajSinghHallan.jpg",
@@ -274,7 +272,7 @@
   },
   "105689": {
    "name": "Heather McPherson",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "835a16b2b2eaf621.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Heather_McPherson_at_convention_2023.jpg/250px-Heather_McPherson_at_convention_2023.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Heather_McPherson_at_convention_2023.jpg",
@@ -290,7 +288,7 @@
   },
   "105774": {
    "name": "Tamara Jansen",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "ba2c0107e18ca4c3.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Tamara_Jansen_cropped.jpg/250px-Tamara_Jansen_cropped.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Tamara_Jansen_cropped.jpg",
@@ -306,7 +304,7 @@
   },
   "105811": {
    "name": "Tako Van Popta",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "c44e94875e0282c1.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/2021-04-27_DR24990_3_4.jpg/250px-2021-04-27_DR24990_3_4.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:2021-04-27_DR24990_3_4.jpg",
@@ -322,7 +320,7 @@
   },
   "105863": {
    "name": "Helena Konanz",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "dd315071a6c791ca.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Helena_Konanz_in_Penticton_%2848188151487%29_%28cropped%29.jpg/250px-Helena_Konanz_in_Penticton_%2848188151487%29_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Helena_Konanz_in_Penticton_(48188151487)_(cropped).jpg",
@@ -338,7 +336,7 @@
   },
   "108395": {
    "name": "Branden Leslie",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "bdd7942b9fa61220.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/2023_07_01_brandenleslie_%28cropped%29.jpg/250px-2023_07_01_brandenleslie_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:2023_07_01_brandenleslie_(cropped).jpg",
@@ -354,7 +352,7 @@
   },
   "109867": {
    "name": "Clifford Small",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "d89138bc66fa5b02.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Clifford_Small%2C_MP.jpg/250px-Clifford_Small%2C_MP.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Clifford_Small,_MP.jpg",
@@ -368,9 +366,19 @@
    "source_file": "Clifford Small, MP.jpg",
    "wikidata": "Q108687511"
   },
+  "109872": {
+   "name": "Carol Anstey",
+   "route": "house-of-commons",
+   "file": "82517628948649f6.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/AnsteyCarol_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/109872",
+   "fetched": "2026-11-08",
+   "bytes": 10871,
+   "sitting": true
+  },
   "109877": {
    "name": "Joanne Thompson",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "3bbded9b39f3496c.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Joanne_Thompson%2C_Canadian_Minister_for_Fisheries%2C_in_2026.jpg/250px-Joanne_Thompson%2C_Canadian_Minister_for_Fisheries%2C_in_2026.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Joanne_Thompson,_Canadian_Minister_for_Fisheries,_in_2026.jpg",
@@ -386,7 +394,7 @@
   },
   "110009": {
    "name": "Dominique Vien",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "ba4d6374d7140073.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Dominique_Vien_%28cropped%29.jpg/250px-Dominique_Vien_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Dominique_Vien_(cropped).jpg",
@@ -402,7 +410,7 @@
   },
   "110189": {
    "name": "Jean-Denis Garon",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "d477b4b88f438271.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/JeanDenisGaron2023.jpg/250px-JeanDenisGaron2023.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:JeanDenisGaron2023.jpg",
@@ -418,7 +426,7 @@
   },
   "110225": {
    "name": "Sophie Chatel",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "79b3229ad1ffd4a4.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/OECD_Profile_Pic.jpg/250px-OECD_Profile_Pic.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:OECD_Profile_Pic.jpg",
@@ -432,9 +440,19 @@
    "source_file": "OECD Profile Pic.jpg",
    "wikidata": "Q108635691"
   },
+  "110339": {
+   "name": "Shafqat Ali",
+   "route": "house-of-commons",
+   "file": "cd59804bea8d1266.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/AliShafqat_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/110339",
+   "fetched": "2026-11-08",
+   "bytes": 10983,
+   "sitting": true
+  },
   "110373": {
    "name": "Michael Coteau",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "e80c7940cb150457.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Michael_Coteau_-_2017_CFC_Annual_BBQ_Fundraiser_%2836996970172%29_%28cropped%29.jpg/250px-Michael_Coteau_-_2017_CFC_Annual_BBQ_Fundraiser_%2836996970172%29_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Michael_Coteau_-_2017_CFC_Annual_BBQ_Fundraiser_(36996970172)_(cropped).jpg",
@@ -450,7 +468,7 @@
   },
   "110446": {
    "name": "Lisa Hepfner",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "adf06f76e5e6b47f.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Lisa_Hepfner_MP.jpg/250px-Lisa_Hepfner_MP.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Lisa_Hepfner_MP.jpg",
@@ -466,7 +484,7 @@
   },
   "110454": {
    "name": "Shelby Kramp-Neuman",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "d017d020803d9abd.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Shelby_Kramp-Neuman_in_Taiwan_in_2026.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Shelby_Kramp-Neuman_in_Taiwan_in_2026.jpg",
@@ -482,7 +500,7 @@
   },
   "110459": {
    "name": "Jenna Sudds",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "4ce75d1d3e831e36.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Jenna_Sudds.jpg/250px-Jenna_Sudds.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Jenna_Sudds.jpg",
@@ -498,7 +516,7 @@
   },
   "110502": {
    "name": "Arielle Kayabaga",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "12d552f93808343d.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Arielle_Kayabaga_-_26_January_2019_01_%28cropped%29.jpg/250px-Arielle_Kayabaga_-_26_January_2019_01_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Arielle_Kayabaga_-_26_January_2019_01_(cropped).jpg",
@@ -514,7 +532,7 @@
   },
   "110534": {
    "name": "Iqwinder Gaheer",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "0e681c949eaae82d.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Iqwinder_Gaheer_-_2025.jpg/250px-Iqwinder_Gaheer_-_2025.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Iqwinder_Gaheer_-_2025.jpg",
@@ -530,7 +548,7 @@
   },
   "110538": {
    "name": "Rechie Valdez",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "7b781b661adc3d11.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Rechie_Valdez_%28261026%29.jpg/250px-Rechie_Valdez_%28261026%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Rechie_Valdez_(261026).jpg",
@@ -546,7 +564,7 @@
   },
   "110572": {
    "name": "Yasir Naqvi",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "a9709c71793a0c0f.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Yasir_Naqvi_-_2021_%28cropped%29.jpg/250px-Yasir_Naqvi_-_2021_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Yasir_Naqvi_-_2021_(cropped).jpg",
@@ -562,7 +580,7 @@
   },
   "110649": {
    "name": "Adam Chambers",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "3112b8669108cfda.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Adam_Chambers_in_Taiwan_in_2026.jpg/250px-Adam_Chambers_in_Taiwan_in_2026.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Adam_Chambers_in_Taiwan_in_2026.jpg",
@@ -578,7 +596,7 @@
   },
   "110665": {
    "name": "Melissa Lantsman",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "809e9ee4a373d83d.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/MelissaLantsman2022.jpg/250px-MelissaLantsman2022.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:MelissaLantsman2022.jpg",
@@ -595,22 +613,16 @@
   "110791": {
    "name": "Buckley Belanger",
    "route": "house-of-commons",
-   "file": "3cd2dec96d6eed2b.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Buckley_Belanger_at_gdi_agm_2022.jpg/250px-Buckley_Belanger_at_gdi_agm_2022.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Buckley_Belanger_at_gdi_agm_2022.jpg",
-   "fetched": "2026-10-22",
-   "bytes": 3224,
-   "sitting": true,
-   "credit": "Mis4mark, CC BY-SA 4.0, via Wikimedia Commons",
-   "licence": "CC BY-SA 4.0",
-   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "author": "Mis4mark",
-   "source_file": "Buckley Belanger at gdi agm 2022.jpg",
-   "wikidata": "Q4983346"
+   "file": "553079ac9b6fe586.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BelangerBuckley_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/110791",
+   "fetched": "2026-11-08",
+   "bytes": 10868,
+   "sitting": true
   },
   "111007": {
    "name": "Frank Caputo",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "b9aa8e9e67fd9b1b.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Frank_Caputo_at_Le_Estcwicwey_on_2022-05-23.jpg/250px-Frank_Caputo_at_Le_Estcwicwey_on_2022-05-23.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Frank_Caputo_at_Le_Estcwicwey_on_2022-05-23.jpg",
@@ -627,22 +639,16 @@
   "111067": {
    "name": "Parm Bains",
    "route": "house-of-commons",
-   "file": "9e43b742b297eb52.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Parm_Bains_2025_Cropped.jpg/250px-Parm_Bains_2025_Cropped.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Parm_Bains_2025_Cropped.jpg",
-   "fetched": "2026-10-22",
-   "bytes": 5542,
-   "sitting": true,
-   "credit": "Ornithoptera, CC BY-SA 4.0, via Wikimedia Commons",
-   "licence": "CC BY-SA 4.0",
-   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "author": "Ornithoptera",
-   "source_file": "Parm Bains 2025 Cropped.jpg",
-   "wikidata": "Q108655435"
+   "file": "f3b06520c2f87581.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BainsParm_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/111067",
+   "fetched": "2026-11-08",
+   "bytes": 10702,
+   "sitting": true
   },
   "111116": {
    "name": "Lori Idlout",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "50e709be4ede8176.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Lori_Idlout_and_Jeff_Avery_at_Kullik_Elementary_School_2022-04-12_4_%28cropped%29.jpg/250px-Lori_Idlout_and_Jeff_Avery_at_Kullik_Elementary_School_2022-04-12_4_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Lori_Idlout_and_Jeff_Avery_at_Kullik_Elementary_School_2022-04-12_4_(cropped).jpg",
@@ -658,7 +664,7 @@
   },
   "114349": {
    "name": "Charles Sousa",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "3dd570a9c727a1f9.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/CS_Headshot_4.jpg/250px-CS_Headshot_4.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:CS_Headshot_4.jpg",
@@ -674,7 +680,7 @@
   },
   "118689": {
    "name": "Jamil Jivani",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "49276d5b6ce1edee.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Jamil_Jivani_-_Rhonda_Kirkland_Conservative_Campaign_Launch_March_23_2025_034_%28cropped%29.jpg/250px-Jamil_Jivani_-_Rhonda_Kirkland_Conservative_Campaign_Launch_March_23_2025_034_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Jamil_Jivani_-_Rhonda_Kirkland_Conservative_Campaign_Launch_March_23_2025_034_(cropped).jpg",
@@ -690,7 +696,7 @@
   },
   "119705": {
    "name": "Leslie Church",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "4ae119061e2b3bc8.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Leslie_Church_Election_Night_2025.jpg/250px-Leslie_Church_Election_Night_2025.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Leslie_Church_Election_Night_2025.jpg",
@@ -706,7 +712,7 @@
   },
   "122375": {
    "name": "Tom Osborne",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "71430089a7400aef.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Tom_Osborne_at_an_event_in_the_District_of_Waterford_Valley_-_July_2017.jpg/250px-Tom_Osborne_at_an_event_in_the_District_of_Waterford_Valley_-_July_2017.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Tom_Osborne_at_an_event_in_the_District_of_Waterford_Valley_-_July_2017.jpg",
@@ -722,7 +728,7 @@
   },
   "122394": {
    "name": "Kent MacDonald",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "f12f729bc2e343f5.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kent_MacDonald_Canadian_flag_%283-4_cropped%29.jpg/250px-Kent_MacDonald_Canadian_flag_%283-4_cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Kent_MacDonald_Canadian_flag_(3-4_cropped).jpg",
@@ -738,7 +744,7 @@
   },
   "122428": {
    "name": "Shannon Miedema",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "6f226722ab6d3310.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Shannon_Miedema_Headshot_%28cropped%29.jpg/250px-Shannon_Miedema_Headshot_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Shannon_Miedema_Headshot_(cropped).jpg",
@@ -754,7 +760,7 @@
   },
   "122462": {
    "name": "David Myles",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "73933409c6361409.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/David_Myles_at_the_Sean_O%27Sullivan_Theatre.jpg/250px-David_Myles_at_the_Sean_O%27Sullivan_Theatre.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:David_Myles_at_the_Sean_O%27Sullivan_Theatre.jpg",
@@ -770,7 +776,7 @@
   },
   "122473": {
    "name": "Guillaume Deschênes-Thériault",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "4371f0a4c374dcce.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Guillaume_Desch%C3%AAnes-Th%C3%A9riault.jpg/250px-Guillaume_Desch%C3%AAnes-Th%C3%A9riault.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Guillaume_Desch%C3%AAnes-Th%C3%A9riault.jpg",
@@ -786,7 +792,7 @@
   },
   "122476": {
    "name": "Mike Dawson",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "8a626bf6d68df500.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/MP_Mike_Dawson.png/250px-MP_Mike_Dawson.png",
    "page_url": "https://commons.wikimedia.org/wiki/File:MP_Mike_Dawson.png",
@@ -802,7 +808,7 @@
   },
   "122492": {
    "name": "Mandy Gull-Masty",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "1847edba6f5f4aac.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Mandy_Gull-Masty.jpg/250px-Mandy_Gull-Masty.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Mandy_Gull-Masty.jpg",
@@ -818,7 +824,7 @@
   },
   "122579": {
    "name": "Alexis Deschênes",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "05939b5ff34768ef.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Alexis_Desch%C3%AAnes_en_Gasp%C3%A9sie.jpg/250px-Alexis_Desch%C3%AAnes_en_Gasp%C3%A9sie.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Alexis_Desch%C3%AAnes_en_Gasp%C3%A9sie.jpg",
@@ -834,7 +840,7 @@
   },
   "122709": {
    "name": "Patrick Bonin",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "1236a18651d6d7a2.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Patrick_Bonin_TVA_Nouvelles.jpg/250px-Patrick_Bonin_TVA_Nouvelles.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Patrick_Bonin_TVA_Nouvelles.jpg",
@@ -850,7 +856,7 @@
   },
   "122773": {
    "name": "Jennifer McKelvie",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "9168cfbfc92a8d55.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Jennifer_McKelvie_-_Collision_2023_-_Centre_Stage_VR3_8170_%2853005287167%29_%28cropped%29.jpg/250px-Jennifer_McKelvie_-_Collision_2023_-_Centre_Stage_VR3_8170_%2853005287167%29_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Jennifer_McKelvie_-_Collision_2023_-_Centre_Stage_VR3_8170_(53005287167)_(cropped).jpg",
@@ -866,7 +872,7 @@
   },
   "122801": {
    "name": "Amandeep Sodhi",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "bdacc35872ea7e7d.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Amandeep_Sodhi%2C_Brampton_Centre_-_20250425_-_01_%28cropped%29.jpg/250px-Amandeep_Sodhi%2C_Brampton_Centre_-_20250425_-_01_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Amandeep_Sodhi,_Brampton_Centre_-_20250425_-_01_(cropped).jpg",
@@ -882,7 +888,7 @@
   },
   "122911": {
    "name": "Vince Gasparro",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "c545c10237c69595.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Vince_Gasparro.png/250px-Vince_Gasparro.png",
    "page_url": "https://commons.wikimedia.org/wiki/File:Vince_Gasparro.png",
@@ -898,7 +904,7 @@
   },
   "123019": {
    "name": "Tim Hodgson",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "56b9cc38d7a0553a.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Tim_Hodgson_-_2026_%28P-070128-00-06%29_%28cropped%29.jpg/250px-Tim_Hodgson_-_2026_%28P-070128-00-06%29_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Tim_Hodgson_-_2026_(P-070128-00-06)_(cropped).jpg",
@@ -914,7 +920,7 @@
   },
   "123027": {
    "name": "Kristina Tesser Derksen",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "b4884c438f0383f9.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Kristina_Tesser_Derksen_Portrait_%28cropped%29.jpg/250px-Kristina_Tesser_Derksen_Portrait_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Kristina_Tesser_Derksen_Portrait_(cropped).jpg",
@@ -928,9 +934,29 @@
    "source_file": "Kristina Tesser Derksen Portrait (cropped).jpg",
    "wikidata": "Q134305819"
   },
+  "123033": {
+   "name": "Fares Al Soud",
+   "route": "house-of-commons",
+   "file": "84726a9adbc01768.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/AlSoudFares_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123033",
+   "fetched": "2026-11-08",
+   "bytes": 10834,
+   "sitting": true
+  },
+  "123092": {
+   "name": "Sima Acan",
+   "route": "house-of-commons",
+   "file": "c3b851e7f1d983a7.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/AcanSima_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123092",
+   "fetched": "2026-11-08",
+   "bytes": 11530,
+   "sitting": true
+  },
   "123104": {
    "name": "Rhonda Kirkland",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "9c0298b72a421d2d.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Rhonda_Kirkland_Conservative_Campaign_Launch_March_23_2025_068_%28cropped%29.jpg/250px-Rhonda_Kirkland_Conservative_Campaign_Launch_March_23_2025_068_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Rhonda_Kirkland_Conservative_Campaign_Launch_March_23_2025_068_(cropped).jpg",
@@ -946,7 +972,7 @@
   },
   "123144": {
    "name": "Giovanna Mingarelli",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "f5c51b25ba011fd9.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Giovanna_Mingarelli_in_the_video_%27Insight_Reporting_-_The_Eureka_Effect%27.png/250px-Giovanna_Mingarelli_in_the_video_%27Insight_Reporting_-_The_Eureka_Effect%27.png",
    "page_url": "https://commons.wikimedia.org/wiki/File:Giovanna_Mingarelli_in_the_video_%27Insight_Reporting_-_The_Eureka_Effect%27.png",
@@ -960,9 +986,29 @@
    "source_file": "Giovanna Mingarelli in the video 'Insight Reporting - The Eureka Effect'.png",
    "wikidata": "Q134267687"
   },
+  "123208": {
+   "name": "Jim Bélanger",
+   "route": "house-of-commons",
+   "file": "e9eb260445b98c66.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BelangerJim_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123208",
+   "fetched": "2026-11-08",
+   "bytes": 10952,
+   "sitting": true
+  },
+  "123214": {
+   "name": "Karim Bardeesy",
+   "route": "house-of-commons",
+   "file": "b2f99d84cb79f968.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BardeesyKarim_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123214",
+   "fetched": "2026-11-08",
+   "bytes": 10877,
+   "sitting": true
+  },
   "123229": {
    "name": "Evan Solomon",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "a403ad7b056c8157.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Evan_Solomon_at_the_2023_US-Canada_Summit_%2852806999641%29_%28cropped%29.jpg/250px-Evan_Solomon_at_the_2023_US-Canada_Summit_%2852806999641%29_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Evan_Solomon_at_the_2023_US-Canada_Summit_(52806999641)_(cropped).jpg",
@@ -979,22 +1025,26 @@
   "123276": {
    "name": "Roman Baber",
    "route": "house-of-commons",
-   "file": "cb1ffc7a9ea6e6ee.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Roman_Baber_mic_pic_%28cropped%29.jpg/250px-Roman_Baber_mic_pic_%28cropped%29.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Roman_Baber_mic_pic_(cropped).jpg",
-   "fetched": "2026-10-22",
-   "bytes": 8193,
-   "sitting": true,
-   "credit": "Aaronposner, CC BY-SA 4.0, via Wikimedia Commons",
-   "licence": "CC BY-SA 4.0",
-   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "author": "Aaronposner",
-   "source_file": "Roman Baber mic pic (cropped).jpg",
-   "wikidata": "Q55081065"
+   "file": "d2fccc075b57b199.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BaberRoman_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123276",
+   "fetched": "2026-11-08",
+   "bytes": 11067,
+   "sitting": true
+  },
+  "123372": {
+   "name": "David Bexte",
+   "route": "house-of-commons",
+   "file": "62370ede887db1bf.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BexteDavid_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123372",
+   "fetched": "2026-11-08",
+   "bytes": 10669,
+   "sitting": true
   },
   "123447": {
    "name": "Billy Morin",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "75b63742eeefd846.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Naitgrad_%28cropped%29.jpg/250px-Naitgrad_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Naitgrad_(cropped).jpg",
@@ -1008,9 +1058,19 @@
    "source_file": "Naitgrad (cropped).jpg",
    "wikidata": "Q115518743"
   },
+  "123500": {
+   "name": "Burton Bailey",
+   "route": "house-of-commons",
+   "file": "06f2656ba5bb1d7e.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BaileyBurton_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123500",
+   "fetched": "2026-11-08",
+   "bytes": 10986,
+   "sitting": true
+  },
   "123520": {
    "name": "Wade Chang",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "cef60a409b718d74.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Wade_Chang_%28cropped%29.jpg/250px-Wade_Chang_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Wade_Chang_(cropped).jpg",
@@ -1026,7 +1086,7 @@
   },
   "123563": {
    "name": "Stephanie McLean",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "822732e476ab8f1e.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Stephanie_McLean_in_her_campaign_office%2C_prior_to_being_elected_MLA_for_Calgary_Varsity_%2817172988618%29_%28cropped%29.jpg/250px-Stephanie_McLean_in_her_campaign_office%2C_prior_to_being_elected_MLA_for_Calgary_Varsity_%2817172988618%29_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Stephanie_McLean_in_her_campaign_office,_prior_to_being_elected_MLA_for_Calgary_Varsity_(17172988618)_(cropped).jpg",
@@ -1043,22 +1103,16 @@
   "123608": {
    "name": "Chak Au",
    "route": "house-of-commons",
-   "file": "fb5b3b67d3a07c65.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Chak_Au_2_%2832732172364%29.jpg/250px-Chak_Au_2_%2832732172364%29.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Chak_Au_2_(32732172364).jpg",
-   "fetched": "2026-10-22",
-   "bytes": 4254,
-   "sitting": true,
-   "credit": "BC NDP, CC BY 2.0, via Wikimedia Commons",
-   "licence": "CC BY 2.0",
-   "licence_url": "https://creativecommons.org/licenses/by/2.0",
-   "author": "BC NDP",
-   "source_file": "Chak Au 2 (32732172364).jpg",
-   "wikidata": "Q134284375"
+   "file": "1ff3014ce9600211.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/AuChak_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123608",
+   "fetched": "2026-11-08",
+   "bytes": 10916,
+   "sitting": true
   },
   "123622": {
    "name": "Ellis Ross",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "95a6fc9a1a0e1d0d.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ellis_Ross_in_Vancouver_in_March_2021.jpg/250px-Ellis_Ross_in_Vancouver_in_March_2021.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Ellis_Ross_in_Vancouver_in_March_2021.jpg",
@@ -1074,7 +1128,7 @@
   },
   "123625": {
    "name": "Ernie Klassen",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "28f747abec82dc32.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Ernie_Klassen.jpg/250px-Ernie_Klassen.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Ernie_Klassen.jpg",
@@ -1090,7 +1144,7 @@
   },
   "123644": {
    "name": "Gregor Robertson",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "f96f482f9ce5188d.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Gregor_Robertson_%282021%29.jpg/250px-Gregor_Robertson_%282021%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Gregor_Robertson_(2021).jpg",
@@ -1106,7 +1160,7 @@
   },
   "123653": {
    "name": "Wade Grant",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "dcd03ac6155b246f.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/WADE-GRANT.png/250px-WADE-GRANT.png",
    "page_url": "https://commons.wikimedia.org/wiki/File:WADE-GRANT.png",
@@ -1120,9 +1174,19 @@
    "source_file": "WADE-GRANT.png",
    "wikidata": "Q134269325"
   },
+  "123675": {
+   "name": "Rebecca Alty",
+   "route": "house-of-commons",
+   "file": "4b0c65e996559b7e.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/AltyRebecca_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123675",
+   "fetched": "2026-11-08",
+   "bytes": 10923,
+   "sitting": true
+  },
   "141713": {
    "name": "Doly Begum",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "81a1b33327e3cc97.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Doly_Begum_MS_2023.jpg/250px-Doly_Begum_MS_2023.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Doly_Begum_MS_2023.jpg",
@@ -1138,7 +1202,7 @@
   },
   "1589": {
    "name": "Hedy Fry",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "a7d089b175055cc8.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Special_Representative_on_Gender_Issues_Hedy_Fry_-_2017_%2832687209370%29_%28cropped%29.jpg/250px-Special_Representative_on_Gender_Issues_Hedy_Fry_-_2017_%2832687209370%29_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Special_Representative_on_Gender_Issues_Hedy_Fry_-_2017_(32687209370)_(cropped).jpg",
@@ -1154,7 +1218,7 @@
   },
   "17210": {
    "name": "Rob Moore",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "a8dbbeeabc2ad34a.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Rob_Moore.jpg/250px-Rob_Moore.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Rob_Moore.jpg",
@@ -1170,7 +1234,7 @@
   },
   "1787": {
    "name": "Judy A. Sgro",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "d67d1dadee52db3c.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Judy_Sgro.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Judy_Sgro.jpg",
@@ -1186,7 +1250,7 @@
   },
   "1809": {
    "name": "Cheryl Gallant",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "711a65ccf1c99c8a.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Cheryl_Gallant_in_2017.png/250px-Cheryl_Gallant_in_2017.png",
    "page_url": "https://commons.wikimedia.org/wiki/File:Cheryl_Gallant_in_2017.png",
@@ -1202,7 +1266,7 @@
   },
   "1813": {
    "name": "Dominic LeBlanc",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "157b65ba925e2a42.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Dominic_LeBlanc_2023-03-06.jpg/250px-Dominic_LeBlanc_2023-03-06.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Dominic_LeBlanc_2023-03-06.jpg",
@@ -1218,7 +1282,7 @@
   },
   "1827": {
    "name": "Scott Reid",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "74b3d5e91bdf62bf.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Scott_Reid.jpg/250px-Scott_Reid.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Scott_Reid.jpg",
@@ -1235,22 +1299,16 @@
   "25446": {
    "name": "Dean Allison",
    "route": "house-of-commons",
-   "file": "f728163d05fecf32.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Dean_Allison_in_USA_-_2018_%2825896188228%29_%28cropped%29.jpg/250px-Dean_Allison_in_USA_-_2018_%2825896188228%29_%28cropped%29.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Dean_Allison_in_USA_-_2018_(25896188228)_(cropped).jpg",
-   "fetched": "2026-10-22",
-   "bytes": 5260,
-   "sitting": true,
-   "credit": "Andre Forget - Andrew Scheer, CC0, via Wikimedia Commons",
-   "licence": "CC0",
-   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "author": "Andre Forget - Andrew Scheer",
-   "source_file": "Dean Allison in USA - 2018 (25896188228) (cropped).jpg",
-   "wikidata": "Q3020613"
+   "file": "2401a78ab6ce6a56.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/AllisonDean_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/25446",
+   "fetched": "2026-11-08",
+   "bytes": 10609,
+   "sitting": true
   },
   "25453": {
    "name": "Francis Scarpaleggia",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "a3ffa3a5ea5f48e4.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Francis_Scarpaleggia_July_2025_%283-4_cropped%29.jpg/250px-Francis_Scarpaleggia_July_2025_%283-4_cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Francis_Scarpaleggia_July_2025_(3-4_cropped).jpg",
@@ -1266,7 +1324,7 @@
   },
   "25454": {
    "name": "Andrew Scheer",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "0ead55c601885846.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Andrew_Scheer_in_Delta_-_2019_%2848898645342%29_%28cropped%29.jpg/250px-Andrew_Scheer_in_Delta_-_2019_%2848898645342%29_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Andrew_Scheer_in_Delta_-_2019_(48898645342)_(cropped).jpg",
@@ -1283,22 +1341,16 @@
   "25475": {
    "name": "James Bezan",
    "route": "house-of-commons",
-   "file": "9fd53cd09a80cc71.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/James_Bezan_2014.jpg/250px-James_Bezan_2014.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:James_Bezan_2014.jpg",
-   "fetched": "2026-10-22",
-   "bytes": 6690,
-   "sitting": true,
-   "credit": "Paul Shapka of US Embassy Canada, CC BY 2.0, via Wikimedia Commons",
-   "licence": "CC BY 2.0",
-   "licence_url": "https://creativecommons.org/licenses/by/2.0",
-   "author": "Paul Shapka of US Embassy Canada",
-   "source_file": "James Bezan 2014.jpg",
-   "wikidata": "Q3160939"
+   "file": "3460ec6ae8286cb2.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BezanJames_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/25475",
+   "fetched": "2026-11-08",
+   "bytes": 11460,
+   "sitting": true
   },
   "25488": {
    "name": "Michael Chong",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "455e9f535621ade4.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Michael_Chong.jpg/250px-Michael_Chong.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Michael_Chong.jpg",
@@ -1314,7 +1366,7 @@
   },
   "25524": {
    "name": "Pierre Poilievre",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "b44932a8e640a23c.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Pierre_Poilievre_in_2023_%28edited%29.jpg/250px-Pierre_Poilievre_in_2023_%28edited%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Pierre_Poilievre_in_2023_(edited).jpg",
@@ -1330,7 +1382,7 @@
   },
   "28286": {
    "name": "Mark Carney",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "660b210a00b2ad36.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mark_Carney_Argentina_v_Spain_19_July_2026-303_%283x4_close_up_cropped%29.jpg/250px-Mark_Carney_Argentina_v_Spain_19_July_2026-303_%283x4_close_up_cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Mark_Carney_Argentina_v_Spain_19_July_2026-303_(3x4_close_up_cropped).jpg",
@@ -1346,7 +1398,7 @@
   },
   "2897": {
    "name": "Elizabeth May",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "422071b2373723f1.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Elizabeth_May%2C_2024_%28cropped%29.jpg/250px-Elizabeth_May%2C_2024_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Elizabeth_May,_2024_(cropped).jpg",
@@ -1360,9 +1412,19 @@
    "source_file": "Elizabeth May, 2024 (cropped).jpg",
    "wikidata": "Q445620"
   },
+  "30330": {
+   "name": "Tony Baldinelli",
+   "route": "house-of-commons",
+   "file": "b1796f5379fe4de4.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BaldinelliTony_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/30330",
+   "fetched": "2026-11-08",
+   "bytes": 10982,
+   "sitting": true
+  },
   "30552": {
    "name": "Kevin Lamoureux",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "22a3c66e8dde0a8d.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kevin_Lamoureux.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Kevin_Lamoureux.jpg",
@@ -1378,7 +1440,7 @@
   },
   "30645": {
    "name": "Tim Uppal",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "6e490bf81106b355.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Uppalmp.png/250px-Uppalmp.png",
    "page_url": "https://commons.wikimedia.org/wiki/File:Uppalmp.png",
@@ -1394,7 +1456,7 @@
   },
   "31098": {
    "name": "Sukh Dhaliwal",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "4b2c3a9d691f462c.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Sukh_Dhaliwal.jpg/250px-Sukh_Dhaliwal.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Sukh_Dhaliwal.jpg",
@@ -1410,7 +1472,7 @@
   },
   "31119": {
    "name": "Terry Duguid",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "1c2f5d4f48fb040a.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/TerryDuguid.JPG/250px-TerryDuguid.JPG",
    "page_url": "https://commons.wikimedia.org/wiki/File:TerryDuguid.JPG",
@@ -1426,7 +1488,7 @@
   },
   "35397": {
    "name": "Jacques Gourde",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "f483d773c01ab84e.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Jacques_Gourde_2018.jpg/250px-Jacques_Gourde_2018.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Jacques_Gourde_2018.jpg",
@@ -1442,7 +1504,7 @@
   },
   "35600": {
    "name": "Ben Lobb",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "66077cc69b0cee94.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/BenLobb_2018_KSF.jpg/250px-BenLobb_2018_KSF.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:BenLobb_2018_KSF.jpg",
@@ -1458,7 +1520,7 @@
   },
   "35857": {
    "name": "Mike Lake",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "2c61fa4fd0fc8a5b.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Mike_Lake_2015.jpg/250px-Mike_Lake_2015.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Mike_Lake_2015.jpg",
@@ -1474,7 +1536,7 @@
   },
   "35886": {
    "name": "Chris Warkentin",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "3e5d7bb83c7463cd.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Chris_Warkentin_MP_2014.jpg/250px-Chris_Warkentin_MP_2014.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Chris_Warkentin_MP_2014.jpg",
@@ -1490,7 +1552,7 @@
   },
   "35909": {
    "name": "Marc Dalton",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "ef3da05d0532e3db.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/2020_MPDalton_Headshot_01.jpg/250px-2020_MPDalton_Headshot_01.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:2020_MPDalton_Headshot_01.jpg",
@@ -1507,22 +1569,16 @@
   "376": {
    "name": "Mario Beaulieu",
    "route": "house-of-commons",
-   "file": "72f3cd2b8a08fcaf.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/MarioBeaulieuBCInterimLeader2018.jpg/250px-MarioBeaulieuBCInterimLeader2018.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:MarioBeaulieuBCInterimLeader2018.jpg",
-   "fetched": "2026-10-22",
-   "bytes": 4468,
-   "sitting": true,
-   "credit": "Kek-9, Public domain, via Wikimedia Commons",
-   "licence": "Public domain",
-   "licence_url": null,
-   "author": "Kek-9",
-   "source_file": "MarioBeaulieuBCInterimLeader2018.jpg",
-   "wikidata": "Q17174697"
+   "file": "dad1fec6b6c7ef23.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BeaulieuMario_BQ.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/376",
+   "fetched": "2026-11-08",
+   "bytes": 11589,
+   "sitting": true
   },
   "49344": {
    "name": "Chris d'Entremont",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "3c945e1d3d92df5e.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/ChrisdEntremont.png/250px-ChrisdEntremont.png",
    "page_url": "https://commons.wikimedia.org/wiki/File:ChrisdEntremont.png",
@@ -1538,7 +1594,7 @@
   },
   "58621": {
    "name": "Alexandra Mendès",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "6f99910b3a6b0711.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Alexandra_Mendes_2011.jpg/250px-Alexandra_Mendes_2011.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Alexandra_Mendes_2011.jpg",
@@ -1554,7 +1610,7 @@
   },
   "58757": {
    "name": "Eric Lefebvre",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "89f8fc38b9cc4a42.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Eric_Lefebvre_23_avril_2024.png/250px-Eric_Lefebvre_23_avril_2024.png",
    "page_url": "https://commons.wikimedia.org/wiki/File:Eric_Lefebvre_23_avril_2024.png",
@@ -1570,7 +1626,7 @@
   },
   "58841": {
    "name": "Kyle Seeback",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "17b1ec46b248e99c.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Kyle_Seeback.jpg/250px-Kyle_Seeback.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Kyle_Seeback.jpg",
@@ -1586,7 +1642,7 @@
   },
   "58858": {
    "name": "Robert Oliphant",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "a3d9a087bf3b5d03.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Rob_Oliphant_January_2023_%28cropped%29.jpg/250px-Rob_Oliphant_January_2023_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Rob_Oliphant_January_2023_(cropped).jpg",
@@ -1602,7 +1658,7 @@
   },
   "59148": {
    "name": "Randy Hoback",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "070cbec905d18576.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/MPRandyHoback.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:MPRandyHoback.jpg",
@@ -1618,7 +1674,7 @@
   },
   "59156": {
    "name": "Kelly Block",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "e4c965f2f06584fb.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/MPBlock.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:MPBlock.jpg",
@@ -1634,7 +1690,7 @@
   },
   "59235": {
    "name": "Blake Richards",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "60fb752ab0bc2a49.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Blake_Richards.jpg/250px-Blake_Richards.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Blake_Richards.jpg",
@@ -1650,7 +1706,7 @@
   },
   "59294": {
    "name": "Zoe Royer",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "bce747d1c8ce7e19.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Zoe_Royer_in_the_video_%27Tri-Cities_Environmental_Groups_Hold_All_Candidates_Forum_in_Coquitlam%27.png/250px-Zoe_Royer_in_the_video_%27Tri-Cities_Environmental_Groups_Hold_All_Candidates_Forum_in_Coquitlam%27.png",
    "page_url": "https://commons.wikimedia.org/wiki/File:Zoe_Royer_in_the_video_%27Tri-Cities_Environmental_Groups_Hold_All_Candidates_Forum_in_Coquitlam%27.png",
@@ -1666,7 +1722,7 @@
   },
   "59325": {
    "name": "Don Davies",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "7f2337a39e447d21.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Don_Davies_NDP.JPG/250px-Don_Davies_NDP.JPG",
    "page_url": "https://commons.wikimedia.org/wiki/File:Don_Davies_NDP.JPG",
@@ -1682,7 +1738,7 @@
   },
   "63908": {
    "name": "Bernard Généreux",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "a4f6413b28f8f122.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bernard_G%C3%A9n%C3%A9reux_-_2018_%2842122913425%29_%28cropped%29.jpg/250px-Bernard_G%C3%A9n%C3%A9reux_-_2018_%2842122913425%29_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Bernard_G%C3%A9n%C3%A9reux_-_2018_(42122913425)_(cropped).jpg",
@@ -1698,7 +1754,7 @@
   },
   "71270": {
    "name": "Sean Casey",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "72c242fcb479b57c.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Capture.P11NG.png/250px-Capture.P11NG.png",
    "page_url": "https://commons.wikimedia.org/wiki/File:Capture.P11NG.png",
@@ -1714,7 +1770,7 @@
   },
   "71323": {
    "name": "John Williamson",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "bb211c259ee146d9.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/John_Williamson_MP.jpg/250px-John_Williamson_MP.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:John_Williamson_MP.jpg",
@@ -1730,7 +1786,7 @@
   },
   "71337": {
    "name": "Angelo Iacono",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "7e6a9bf38aa00c1e.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Angelo_Iacono_-_OSCE_-_Minsk_-_2017.jpg/250px-Angelo_Iacono_-_OSCE_-_Minsk_-_2017.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Angelo_Iacono_-_OSCE_-_Minsk_-_2017.jpg",
@@ -1746,7 +1802,7 @@
   },
   "71454": {
    "name": "Pierre Paul-Hus",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "d1772347d5024bce.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Pierre_Paul-Hus_-_f%C3%AAte_nationale_-_2017_%28cropped%29.jpg/250px-Pierre_Paul-Hus_-_f%C3%AAte_nationale_-_2017_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Pierre_Paul-Hus_-_f%C3%AAte_nationale_-_2017_(cropped).jpg",
@@ -1762,7 +1818,7 @@
   },
   "71692": {
    "name": "Peter Fonseca",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "37f82e0d3b5ccb0d.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Peter_Fonseca_2022.jpg/250px-Peter_Fonseca_2022.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Peter_Fonseca_2022.jpg",
@@ -1778,7 +1834,7 @@
   },
   "71738": {
    "name": "Anita Vandenbeld",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "a55820b538547bf7.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Anita_Vandenbeld_%2852525396114%29.jpg/250px-Anita_Vandenbeld_%2852525396114%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Anita_Vandenbeld_(52525396114).jpg",
@@ -1794,7 +1850,7 @@
   },
   "71762": {
    "name": "Costas Menegakis",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "4ee1f1950be15047.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Costas_Menegakis_in_Richmond_Hill_-_2019_%2848600179727%29_%28cropped%29.jpg/250px-Costas_Menegakis_in_Richmond_Hill_-_2019_%2848600179727%29_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Costas_Menegakis_in_Richmond_Hill_-_2019_(48600179727)_(cropped).jpg",
@@ -1810,7 +1866,7 @@
   },
   "71902": {
    "name": "Michelle Rempel Garner",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "5f2e0b56eac05fb1.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Michelle_Rempel_2017_%28cropped%29.jpg/250px-Michelle_Rempel_2017_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Michelle_Rempel_2017_(cropped).jpg",
@@ -1826,7 +1882,7 @@
   },
   "71986": {
    "name": "Mark Strahl",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "ae2f7c70b09e12e0.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Mark_Strahl_-_2017_%2838985000371%29_%28cropped%29.jpg/250px-Mark_Strahl_-_2017_%2838985000371%29_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Mark_Strahl_-_2017_(38985000371)_(cropped).jpg",
@@ -1843,22 +1899,16 @@
   "72029": {
    "name": "Dan Albas",
    "route": "house-of-commons",
-   "file": "9d237c2deb2cbb2a.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Dan_Albas_in_Kelowna_Chamber_-_2018_%2840564630864%29_%28cropped%29.jpg/250px-Dan_Albas_in_Kelowna_Chamber_-_2018_%2840564630864%29_%28cropped%29.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Dan_Albas_in_Kelowna_Chamber_-_2018_(40564630864)_(cropped).jpg",
-   "fetched": "2026-10-22",
-   "bytes": 5647,
-   "sitting": true,
-   "credit": "Andrew Scheer, CC0, via Wikimedia Commons",
-   "licence": "CC0",
-   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "author": "Andrew Scheer",
-   "source_file": "Dan Albas in Kelowna Chamber - 2018 (40564630864) (cropped).jpg",
-   "wikidata": "Q3013003"
+   "file": "a246413fb55f9a41.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/44/AlbasDan_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/72029",
+   "fetched": "2026-11-08",
+   "bytes": 11525,
+   "sitting": true
   },
   "72035": {
    "name": "Bob Zimmer",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "36f35ed024cad041.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Bob_Zimmer.jpg/250px-Bob_Zimmer.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Bob_Zimmer.jpg",
@@ -1874,7 +1924,7 @@
   },
   "84672": {
    "name": "Ted Falk",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "3258c1c7faa17275.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ted_Falk_MP.png",
    "page_url": "https://commons.wikimedia.org/wiki/File:Ted_Falk_MP.png",
@@ -1890,7 +1940,7 @@
   },
   "84882": {
    "name": "Corey Tochor",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "30a9443999869dab.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/CoreyTochor.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:CoreyTochor.jpg",
@@ -1907,22 +1957,16 @@
   "86261": {
    "name": "John Barlow",
    "route": "house-of-commons",
-   "file": "eaa1aaee2c0e141f.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/John_Barlow_in_USA_-_2018_%2825896188228%29_%28cropped%29.jpg/250px-John_Barlow_in_USA_-_2018_%2825896188228%29_%28cropped%29.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:John_Barlow_in_USA_-_2018_(25896188228)_(cropped).jpg",
-   "fetched": "2026-10-22",
-   "bytes": 5655,
-   "sitting": true,
-   "credit": "Andre Forget - Andrew Scheer, CC0, via Wikimedia Commons",
-   "licence": "CC0",
-   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "author": "Andre Forget - Andrew Scheer",
-   "source_file": "John Barlow in USA - 2018 (25896188228) (cropped).jpg",
-   "wikidata": "Q17305669"
+   "file": "5995102ab18c15d0.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BarlowJohn_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/86261",
+   "fetched": "2026-11-08",
+   "bytes": 11645,
+   "sitting": true
   },
   "87121": {
    "name": "Leah Gazan",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "d5abc943d1e457e9.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/NDP_MP_Leah_Gazan.jpg/250px-NDP_MP_Leah_Gazan.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:NDP_MP_Leah_Gazan.jpg",
@@ -1938,7 +1982,7 @@
   },
   "88308": {
    "name": "Robert Morrissey",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "b0437e9a234a03a7.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Bobby_002.jpg/250px-Bobby_002.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Bobby_002.jpg",
@@ -1954,7 +1998,7 @@
   },
   "88316": {
    "name": "Sean Fraser",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "2fd725f45e8b7fb9.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Sean_Fraser_-_Collision_2023_-_Centre_Stage_VR3_8228_%28cropped%29.jpg/250px-Sean_Fraser_-_Collision_2023_-_Centre_Stage_VR3_8228_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Sean_Fraser_-_Collision_2023_-_Centre_Stage_VR3_8228_(cropped).jpg",
@@ -1970,7 +2014,7 @@
   },
   "88323": {
    "name": "Darren Fisher",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "81e5a488e7c6f117.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Darren_Fisher.jpg/250px-Darren_Fisher.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Darren_Fisher.jpg",
@@ -1986,7 +2030,7 @@
   },
   "88364": {
    "name": "Ginette Petitpas Taylor",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "1705894012bce5ae.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Canadian_Cabinet_Minister_Ginette_Petitpas_Taylor.jpg/250px-Canadian_Cabinet_Minister_Ginette_Petitpas_Taylor.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Canadian_Cabinet_Minister_Ginette_Petitpas_Taylor.jpg",
@@ -2002,7 +2046,7 @@
   },
   "88368": {
    "name": "Wayne Long",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "1ef4340de29f065c.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Wayne_long_speaking_at_his_2019_re-election_kick-off_luncheon.jpg/250px-Wayne_long_speaking_at_his_2019_re-election_kick-off_luncheon.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Wayne_long_speaking_at_his_2019_re-election_kick-off_luncheon.jpg",
@@ -2018,7 +2062,7 @@
   },
   "88369": {
    "name": "Richard Bragdon",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "fbe813b54e89a8c6.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Richard_Bragdon_1.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Richard_Bragdon_1.jpg",
@@ -2034,7 +2078,7 @@
   },
   "88418": {
    "name": "Yves Perron",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "761cbaf4b45e0c67.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Yves_Perron%2C_assembl%C3%A9e_d%27investiture_%28cropped%29.jpg/250px-Yves_Perron%2C_assembl%C3%A9e_d%27investiture_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Yves_Perron,_assembl%C3%A9e_d%27investiture_(cropped).jpg",
@@ -2051,22 +2095,16 @@
   "88422": {
    "name": "Xavier Barsalou-Duval",
    "route": "house-of-commons",
-   "file": "6537d8e7ea6ecd54.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Xavier_richelieu.jpg/250px-Xavier_richelieu.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Xavier_richelieu.jpg",
-   "fetched": "2026-10-22",
-   "bytes": 4597,
-   "sitting": true,
-   "credit": "Bobby212Charest, CC BY-SA 4.0, via Wikimedia Commons",
-   "licence": "CC BY-SA 4.0",
-   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "author": "Bobby212Charest",
-   "source_file": "Xavier richelieu.jpg",
-   "wikidata": "Q21284594"
+   "file": "33f9432c3fc7aa9a.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/Barsalou-DuvalXavier_BQ.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88422",
+   "fetched": "2026-11-08",
+   "bytes": 10795,
+   "sitting": true
   },
   "88468": {
    "name": "Steven MacKinnon",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "dada3c95c82599cf.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Steven_MacKinnon_2025.jpg/250px-Steven_MacKinnon_2025.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Steven_MacKinnon_2025.jpg",
@@ -2082,7 +2120,7 @@
   },
   "88478": {
    "name": "Greg Fergus",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "41a15ab0dcd388fe.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Greg_Fergus_in_Estonia_on_6_March_2024_%28cropped%29.jpg/250px-Greg_Fergus_in_Estonia_on_6_March_2024_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Greg_Fergus_in_Estonia_on_6_March_2024_(cropped).jpg",
@@ -2098,7 +2136,7 @@
   },
   "88485": {
    "name": "Gabriel Ste-Marie",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "b190f101298619b5.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Gabriel_Ste-Marie.jpg/250px-Gabriel_Ste-Marie.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Gabriel_Ste-Marie.jpg",
@@ -2114,7 +2152,7 @@
   },
   "88532": {
    "name": "Joël Lightbound",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "7946422bc878bc5f.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Joel_Lightbound.jpg/250px-Joel_Lightbound.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Joel_Lightbound.jpg",
@@ -2130,7 +2168,7 @@
   },
   "88535": {
    "name": "Gérard Deltell",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "e14640950033122a.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/G%C3%A9rard_Deltell_-_2018_%2841609596932%29_%28cropped%29.jpg/250px-G%C3%A9rard_Deltell_-_2018_%2841609596932%29_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:G%C3%A9rard_Deltell_-_2018_(41609596932)_(cropped).jpg",
@@ -2147,22 +2185,16 @@
   "88541": {
    "name": "Luc Berthold",
    "route": "house-of-commons",
-   "file": "c9a81da3ad804faf.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Luc_Berthold_2019.jpg/250px-Luc_Berthold_2019.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Luc_Berthold_2019.jpg",
-   "fetched": "2026-10-22",
-   "bytes": 5313,
-   "sitting": true,
-   "credit": "Andrew Scheer, CC0, via Wikimedia Commons",
-   "licence": "CC0",
-   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "author": "Andrew Scheer",
-   "source_file": "Luc Berthold 2019.jpg",
-   "wikidata": "Q21891834"
+   "file": "0c92dcc13792204b.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BertholdLuc_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88541",
+   "fetched": "2026-11-08",
+   "bytes": 11084,
+   "sitting": true
   },
   "88558": {
    "name": "Anthony Housefather",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "d4f1bc415137209e.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Anthony_campaign_shot_december_2014.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Anthony_campaign_shot_december_2014.jpg",
@@ -2179,22 +2211,16 @@
   "88567": {
    "name": "Rachel Bendayan",
    "route": "house-of-commons",
-   "file": "1d99d4b6ada979d0.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Rachel_Bendayan_%28cropped%29.jpg/250px-Rachel_Bendayan_%28cropped%29.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Rachel_Bendayan_(cropped).jpg",
-   "fetched": "2026-10-22",
-   "bytes": 5549,
-   "sitting": true,
-   "credit": "Mff34, CC BY-SA 4.0, via Wikimedia Commons",
-   "licence": "CC BY-SA 4.0",
-   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "author": "Mff34",
-   "source_file": "Rachel Bendayan (cropped).jpg",
-   "wikidata": "Q61881930"
+   "file": "89f77a5bcc85e92d.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BendayanRachel_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88567",
+   "fetched": "2026-11-08",
+   "bytes": 11618,
+   "sitting": true
   },
   "88601": {
    "name": "Linda Lapointe",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "b6bc4fc96366ceeb.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/LapointeLinda.jpg/250px-LapointeLinda.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:LapointeLinda.jpg",
@@ -2210,7 +2236,7 @@
   },
   "88605": {
    "name": "Rhéal Éloi Fortin",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "bad0fe7126722bb7.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Rh%C3%A9al_Fortin.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Rh%C3%A9al_Fortin.jpg",
@@ -2226,7 +2252,7 @@
   },
   "88633": {
    "name": "François-Philippe Champagne",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "9668c357829d046c.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Fran%C3%A7ois-Philippe_Champagne_-_2017_%2832684778620%29_%28cropped%29.jpg/250px-Fran%C3%A7ois-Philippe_Champagne_-_2017_%2832684778620%29_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois-Philippe_Champagne_-_2017_(32684778620)_(cropped).jpg",
@@ -2242,7 +2268,7 @@
   },
   "88649": {
    "name": "Peter Schiefke",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "509ee3a2db3e613c.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Peter_schiefke.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Peter_schiefke.jpg",
@@ -2258,7 +2284,7 @@
   },
   "88660": {
    "name": "Marc Miller",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "cbf52959e793d3d1.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Marc_Miller_at_Woman_Life_Freedom_Protest_2023_002_%28cropped%29.jpg/250px-Marc_Miller_at_Woman_Life_Freedom_Protest_2023_002_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Marc_Miller_at_Woman_Life_Freedom_Protest_2023_002_(cropped).jpg",
@@ -2274,7 +2300,7 @@
   },
   "88674": {
    "name": "John Brassard",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "f392e3c0f711797d.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/John_Brassard_-_2019_%2847899551081%29_%28cropped%29.jpg/250px-John_Brassard_-_2019_%2847899551081%29_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:John_Brassard_-_2019_(47899551081)_(cropped).jpg",
@@ -2290,7 +2316,7 @@
   },
   "88698": {
    "name": "Ruby Sahota",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "6e7873d2fd14ba2c.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Ruby_Sahota_2021.png/250px-Ruby_Sahota_2021.png",
    "page_url": "https://commons.wikimedia.org/wiki/File:Ruby_Sahota_2021.png",
@@ -2306,7 +2332,7 @@
   },
   "88703": {
    "name": "Sonia Sidhu",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "4296494b29eb47b8.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Sonia_Sidhu_-_Member_of_Parliament_for_Brampton_South%2C_Canada.jpg/250px-Sonia_Sidhu_-_Member_of_Parliament_for_Brampton_South%2C_Canada.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Sonia_Sidhu_-_Member_of_Parliament_for_Brampton_South,_Canada.jpg",
@@ -2322,7 +2348,7 @@
   },
   "88715": {
    "name": "Karina Gould",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "e6bdf7ee36feae26.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Karina_Gould%2C_LPC_MPP_for_Burlington%2C_Minister_Of_Democratic_Institutions.jpg/250px-Karina_Gould%2C_LPC_MPP_for_Burlington%2C_Minister_Of_Democratic_Institutions.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Karina_Gould,_LPC_MPP_for_Burlington,_Minister_Of_Democratic_Institutions.jpg",
@@ -2338,7 +2364,7 @@
   },
   "88721": {
    "name": "Julie Dzerowicz",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "f7d0e887c55605b3.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Julie_Dzerowicz.jpg/250px-Julie_Dzerowicz.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Julie_Dzerowicz.jpg",
@@ -2354,7 +2380,7 @@
   },
   "88748": {
    "name": "James Maloney",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "d7d9e1ddf3c1c62b.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/James_Maloney_Ukr_Cons_2022.jpg/250px-James_Maloney_Ukr_Cons_2022.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:James_Maloney_Ukr_Cons_2022.jpg",
@@ -2370,7 +2396,7 @@
   },
   "88770": {
    "name": "Jamie Schmale",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "f5de128bbf9ec334.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/MPSchmale.png",
    "page_url": "https://commons.wikimedia.org/wiki/File:MPSchmale.png",
@@ -2386,7 +2412,7 @@
   },
   "88802": {
    "name": "Mark Gerretsen",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "188896cf36de0602.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Mayor_Mark_Gerretsen_at_the_Kingston_Council_on_Aging_4_Life_Expo_%28cropped%29.jpg/250px-Mayor_Mark_Gerretsen_at_the_Kingston_Council_on_Aging_4_Life_Expo_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Mayor_Mark_Gerretsen_at_the_Kingston_Council_on_Aging_4_Life_Expo_(cropped).jpg",
@@ -2402,7 +2428,7 @@
   },
   "88810": {
    "name": "Tim Louis",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "fdcccd9c072b51fa.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Tim_Louis.jpg/250px-Tim_Louis.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Tim_Louis.jpg",
@@ -2418,7 +2444,7 @@
   },
   "88827": {
    "name": "Peter Fragiskatos",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "893825a9db2f102a.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Peter_f_3385p-2.jpg/250px-Peter_f_3385p-2.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Peter_f_3385p-2.jpg",
@@ -2434,7 +2460,7 @@
   },
   "88849": {
    "name": "Iqra Khalid",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "474a7c3b39264b3b.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Iqra_Khalid_MP.jpg/250px-Iqra_Khalid_MP.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Iqra_Khalid_MP.jpg",
@@ -2450,7 +2476,7 @@
   },
   "88917": {
    "name": "John Nater",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "5c92635280ea67ec.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/John_Nater_MP.jpg/250px-John_Nater_MP.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:John_Nater_MP.jpg",
@@ -2464,9 +2490,19 @@
    "source_file": "John Nater MP.jpg",
    "wikidata": "Q21642848"
   },
+  "88934": {
+   "name": "Chris Bittle",
+   "route": "house-of-commons",
+   "file": "d978200930b73381.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BittleChris_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88934",
+   "fetched": "2026-11-08",
+   "bytes": 11894,
+   "sitting": true
+  },
   "88938": {
    "name": "Marilyn Gladu",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "1e64f6ef3dcfd54d.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Marilyn_Gladu.png/250px-Marilyn_Gladu.png",
    "page_url": "https://commons.wikimedia.org/wiki/File:Marilyn_Gladu.png",
@@ -2482,7 +2518,7 @@
   },
   "88950": {
    "name": "Salma Zahid",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "6cafbd24b270a274.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Zahid_headshot.jpg/250px-Zahid_headshot.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Zahid_headshot.jpg",
@@ -2498,7 +2534,7 @@
   },
   "88958": {
    "name": "Leslyn Lewis",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "052764ceab618755.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/LeslynLewis-HEADSHOT1-lg.jpg/250px-LeslynLewis-HEADSHOT1-lg.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:LeslynLewis-HEADSHOT1-lg.jpg",
@@ -2514,7 +2550,7 @@
   },
   "88984": {
    "name": "Patty Hajdu",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "b3a4cd071f760ddc.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Patty_Hajdu%2C_2016_%28cropped%29.jpg/250px-Patty_Hajdu%2C_2016_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Patty_Hajdu,_2016_(cropped).jpg",
@@ -2530,7 +2566,7 @@
   },
   "88994": {
    "name": "Julie Dabrusin",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "ae760b8894fcd016.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Julie_Dabrusin_-_2018_CFC_Annual_Gala_%26_Auction_%2839592363104%29_%28cropped%29.jpg/250px-Julie_Dabrusin_-_2018_CFC_Annual_Gala_%26_Auction_%2839592363104%29_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Julie_Dabrusin_-_2018_CFC_Annual_Gala_%26_Auction_(39592363104)_(cropped).jpg",
@@ -2546,7 +2582,7 @@
   },
   "89000": {
    "name": "Bardish Chagger",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "f403edfbbcdd9171.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Bardish_Chagger_-_2015.jpg/250px-Bardish_Chagger_-_2015.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Bardish_Chagger_-_2015.jpg",
@@ -2562,7 +2598,7 @@
   },
   "89010": {
    "name": "Ali Ehsassi",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "4f26909e52111ade.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Ali_Ehsassi_20170523.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Ali_Ehsassi_20170523.jpg",
@@ -2578,7 +2614,7 @@
   },
   "89020": {
    "name": "Ahmed Hussen",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "1c5941cedd767a04.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Ahmed_Hussen_at_the_Toronto_Caribbean_Carnival_-_2017_%2836258275322%29.jpg/250px-Ahmed_Hussen_at_the_Toronto_Caribbean_Carnival_-_2017_%2836258275322%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Ahmed_Hussen_at_the_Toronto_Caribbean_Carnival_-_2017_(36258275322).jpg",
@@ -2594,7 +2630,7 @@
   },
   "89027": {
    "name": "Doug Eyolfson",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "6da6476892fab303.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Dr._Doug_Eyolfson.jpg/250px-Dr._Doug_Eyolfson.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Dr._Doug_Eyolfson.jpg",
@@ -2610,7 +2646,7 @@
   },
   "89080": {
    "name": "Michael Kram",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "208b3506739dfdf6.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Michael_Kram_-_2019_%2849064433513%29_%28cropped%29.jpg/250px-Michael_Kram_-_2019_%2849064433513%29_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Michael_Kram_-_2019_(49064433513)_(cropped).jpg",
@@ -2626,7 +2662,7 @@
   },
   "89084": {
    "name": "Kevin Waugh",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "4671728094f156f3.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/MPWaugh.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:MPWaugh.jpg",
@@ -2642,7 +2678,7 @@
   },
   "89130": {
    "name": "Pat Kelly",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "ada8ed8fdf8262f1.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Pat_Kelly.png/250px-Pat_Kelly.png",
    "page_url": "https://commons.wikimedia.org/wiki/File:Pat_Kelly.png",
@@ -2658,7 +2694,7 @@
   },
   "89136": {
    "name": "Tom Kmiec",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "9455813129f6eed1.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Tom_Kmiec_%28cropped%29.jpg/250px-Tom_Kmiec_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Tom_Kmiec_(cropped).jpg",
@@ -2674,7 +2710,7 @@
   },
   "89150": {
    "name": "Kerry Diotte",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "b090cd630badb4cb.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2013-05-16_Kerry_Diotte.jpg/250px-2013-05-16_Kerry_Diotte.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:2013-05-16_Kerry_Diotte.jpg",
@@ -2691,22 +2727,16 @@
   "89156": {
    "name": "Ziad Aboultaif",
    "route": "house-of-commons",
-   "file": "bc1ffa2f682416e4.jpg",
-   "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/MPAboultaif.png",
-   "page_url": "https://commons.wikimedia.org/wiki/File:MPAboultaif.png",
-   "fetched": "2026-10-22",
-   "bytes": 5163,
-   "sitting": true,
-   "credit": "Andrew Scheer, CC0, via Wikimedia Commons",
-   "licence": "CC0",
-   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "author": "Andrew Scheer",
-   "source_file": "MPAboultaif.png",
-   "wikidata": "Q22002979"
+   "file": "d7acf5859fc3e14b.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/AboultaifZiad_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89156",
+   "fetched": "2026-11-08",
+   "bytes": 10898,
+   "sitting": true
   },
   "89167": {
    "name": "Matt Jeneroux",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "a4fcddd86acb69f0.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Jeneroux_Matt_Cropped.jpg/250px-Jeneroux_Matt_Cropped.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Jeneroux_Matt_Cropped.jpg",
@@ -2722,7 +2752,7 @@
   },
   "89171": {
    "name": "Eleanor Olszewski",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "33128ec2125c6cd7.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/EleanorOlszewski-PrairiesCan.jpg/250px-EleanorOlszewski-PrairiesCan.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:EleanorOlszewski-PrairiesCan.jpg",
@@ -2738,7 +2768,7 @@
   },
   "89198": {
    "name": "Shannon Stubbs",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "9d4a8197d247b1eb.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/StubbsShannonMP.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:StubbsShannonMP.jpg",
@@ -2754,7 +2784,7 @@
   },
   "89200": {
    "name": "Rachael Thomas",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "c5cc05712d772ca4.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Rachael_Harder_2021-16.jpg/250px-Rachael_Harder_2021-16.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Rachael_Harder_2021-16.jpg",
@@ -2770,7 +2800,7 @@
   },
   "89211": {
    "name": "Arnold Viersen",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "81a3deeed924c0f3.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Arnold.Viersen.jpg/250px-Arnold.Viersen.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Arnold.Viersen.jpg",
@@ -2786,7 +2816,7 @@
   },
   "89219": {
    "name": "Michael Cooper",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "d57d7532d2e58c1c.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Michael_Cooper%2C_Member_of_Parliament_%28cropped%29.jpg/250px-Michael_Cooper%2C_Member_of_Parliament_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Michael_Cooper,_Member_of_Parliament_(cropped).jpg",
@@ -2802,7 +2832,7 @@
   },
   "89226": {
    "name": "Garnett Genuis",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "6a63ccdd280ce037.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Garnett_Genuis.jpg/250px-Garnett_Genuis.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Garnett_Genuis.jpg",
@@ -2819,22 +2849,16 @@
   "89236": {
    "name": "Terry Beech",
    "route": "house-of-commons",
-   "file": "0b73a65146ec61b1.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Terry_Beech_-_2014.jpg/250px-Terry_Beech_-_2014.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Terry_Beech_-_2014.jpg",
-   "fetched": "2026-10-22",
-   "bytes": 6918,
-   "sitting": true,
-   "credit": "Simon Fraser University, CC BY 2.0, via Wikimedia Commons",
-   "licence": "CC BY 2.0",
-   "licence_url": "https://creativecommons.org/licenses/by/2.0",
-   "author": "Simon Fraser University",
-   "source_file": "Terry Beech - 2014.jpg",
-   "wikidata": "Q21716242"
+   "file": "ba7b07254c3f68c9.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BeechTerry_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89236",
+   "fetched": "2026-11-08",
+   "bytes": 10978,
+   "sitting": true
   },
   "89249": {
    "name": "Todd Doherty",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "61157007ce46b8a6.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/MPDoherty.png/250px-MPDoherty.png",
    "page_url": "https://commons.wikimedia.org/wiki/File:MPDoherty.png",
@@ -2848,9 +2872,19 @@
    "source_file": "MPDoherty.png",
    "wikidata": "Q22277600"
   },
+  "89259": {
+   "name": "Scott Anderson",
+   "route": "house-of-commons",
+   "file": "c51892c8319d1dad.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/AndersonScott_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89259",
+   "fetched": "2026-11-08",
+   "bytes": 10892,
+   "sitting": true
+  },
   "89263": {
    "name": "Gord Johns",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "2565b44576add465.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Gord_Johns_at_convention_2023.jpg/250px-Gord_Johns_at_convention_2023.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Gord_Johns_at_convention_2023.jpg",
@@ -2867,22 +2901,16 @@
   "89294": {
    "name": "Mel Arnold",
    "route": "house-of-commons",
-   "file": "728719a4e154e789.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Mel_Arnold_-_2018_%2840564630864%29_%28cropped%29.jpg/250px-Mel_Arnold_-_2018_%2840564630864%29_%28cropped%29.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Mel_Arnold_-_2018_(40564630864)_(cropped).jpg",
-   "fetched": "2026-10-22",
-   "bytes": 5641,
-   "sitting": true,
-   "credit": "Andrew Scheer, CC0, via Wikimedia Commons",
-   "licence": "CC0",
-   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "author": "Andrew Scheer",
-   "source_file": "Mel Arnold - 2018 (40564630864) (cropped).jpg",
-   "wikidata": "Q22003182"
+   "file": "a1697c02dc943822.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ArnoldMel_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89294",
+   "fetched": "2026-11-08",
+   "bytes": 11098,
+   "sitting": true
   },
   "89339": {
    "name": "Randeep Sarai",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "2d80db424ab86f8a.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Randeep_Sarai_-_2025_%28cropped%29.jpg/250px-Randeep_Sarai_-_2025_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Randeep_Sarai_-_2025_(cropped).jpg",
@@ -2898,7 +2926,7 @@
   },
   "89346": {
    "name": "Jenny Kwan",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "f420cb6812db97cf.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/NDP_MP_Jenny_Kwan.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:NDP_MP_Jenny_Kwan.jpg",
@@ -2914,7 +2942,7 @@
   },
   "89407": {
    "name": "Joël Godin",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "cadbb58b99a18c0e.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Jo%C3%ABl_Godin_-_2017_%2837389373365%29_%28cropped%29.jpg/250px-Jo%C3%ABl_Godin_-_2017_%2837389373365%29_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Jo%C3%ABl_Godin_-_2017_(37389373365)_(cropped).jpg",
@@ -2930,7 +2958,7 @@
   },
   "89408": {
    "name": "Jean-Yves Duclos",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "bb55a57a79f2cc61.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jean-Yves_Duclos_%282024%29_%28cropped%29.jpg/250px-Jean-Yves_Duclos_%282024%29_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Jean-Yves_Duclos_(2024)_(cropped).jpg",
@@ -2947,22 +2975,16 @@
   "89449": {
    "name": "Gary Anandasangaree",
    "route": "house-of-commons",
-   "file": "a86d92afa4ef7020.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/2025_Gary_Anandasangaree_-_%28cropped%29.jpg/250px-2025_Gary_Anandasangaree_-_%28cropped%29.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:2025_Gary_Anandasangaree_-_(cropped).jpg",
-   "fetched": "2026-10-22",
-   "bytes": 4642,
-   "sitting": true,
-   "credit": "UK Home Office, CC BY 4.0, via Wikimedia Commons",
-   "licence": "CC BY 4.0",
-   "licence_url": "https://creativecommons.org/licenses/by/4.0",
-   "author": "UK Home Office",
-   "source_file": "2025 Gary Anandasangaree - (cropped).jpg",
-   "wikidata": "Q21160212"
+   "file": "5510f767b896b311.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/AnandasangareeGary_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89449",
+   "fetched": "2026-11-08",
+   "bytes": 10914,
+   "sitting": true
   },
   "92209": {
    "name": "Marie-France Lalonde",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "1e88c1ca85c9e485.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Marie-France_Lalonde_at_2016_AMO_Conference_%2828416650454%29_%28cropped%29.jpg/250px-Marie-France_Lalonde_at_2016_AMO_Conference_%2828416650454%29_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Marie-France_Lalonde_at_2016_AMO_Conference_(28416650454)_(cropped).jpg",
@@ -2978,7 +3000,7 @@
   },
   "94305": {
    "name": "Glen Motz",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "cdd4589df018c4c5.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/MPGlenMotz.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:MPGlenMotz.jpg",
@@ -2994,7 +3016,7 @@
   },
   "9486": {
    "name": "David McGuinty",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "bdc8565521bcc26d.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/David_McGuinty_2025.jpg/250px-David_McGuinty_2025.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:David_McGuinty_2025.jpg",
@@ -3011,22 +3033,16 @@
   "96081": {
    "name": "Anita Anand",
    "route": "house-of-commons",
-   "file": "2b8e47bfd6bcc238.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Anita_Anand%2C_December_2025_%28P-068488_00-05%29_%28cropped%29.jpg/250px-Anita_Anand%2C_December_2025_%28P-068488_00-05%29_%28cropped%29.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Anita_Anand,_December_2025_(P-068488_00-05)_(cropped).jpg",
-   "fetched": "2026-10-22",
-   "bytes": 5402,
-   "sitting": true,
-   "credit": "Jennifer Jacquemart / European Commission, CC BY 4.0, via Wikimedia Commons",
-   "licence": "CC BY 4.0",
-   "licence_url": "https://creativecommons.org/licenses/by/4.0",
-   "author": "Jennifer Jacquemart / European Commission",
-   "source_file": "Anita Anand, December 2025 (P-068488 00-05) (cropped).jpg",
-   "wikidata": "Q67442310"
+   "file": "668ad49a51b5ca91.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/AnandAnita_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/96081",
+   "fetched": "2026-11-08",
+   "bytes": 11351,
+   "sitting": true
   },
   "96350": {
    "name": "Emmanuella Lambropoulos",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "be0d72fafdeb697f.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Emmanuella_Lambropoulos_au_Le_Challenger_%28cropped%29.jpg/250px-Emmanuella_Lambropoulos_au_Le_Challenger_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Emmanuella_Lambropoulos_au_Le_Challenger_(cropped).jpg",
@@ -3042,7 +3058,7 @@
   },
   "96367": {
    "name": "Stephanie Kusie",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "ca7a79021a96985f.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/StephanieKusie2.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:StephanieKusie2.jpg",
@@ -3058,7 +3074,7 @@
   },
   "98749": {
    "name": "Rosemarie Falk",
-   "route": "house-of-commons",
+   "route": "house-of-commons-wikimedia-commons",
    "file": "df28f26eba924441.jpg",
    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Rosemarie_Falk_in_the_House_of_Commons_-_2018_%2826120505928%29_%28cropped%29.jpg/250px-Rosemarie_Falk_in_the_House_of_Commons_-_2018_%2826120505928%29_%28cropped%29.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Rosemarie_Falk_in_the_House_of_Commons_-_2018_(26120505928)_(cropped).jpg",
@@ -4415,734 +4431,941 @@
  },
  "missing": {
   "104531": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "104555": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
-  "104571": {
-   "checked": "2026-10-22",
-   "why": "no photo for this member",
-   "page_url": null
+  "104669": {
+   "checked": "2026-11-08",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BlanchetYves-François_BQ.jpg",
+   "why": "fetch failed: 'ascii' codec can't encode character '\\xe7' in position 74: ordinal not in range(128)"
   },
   "104741": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "104773": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "104786": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "104806": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "104957": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "104973": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "104977": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "105009": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "105031": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "105052": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "105070": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "105082": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "105088": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "105120": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "105191": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "105210": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "105229": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "105242": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "105410": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "105480": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "105559": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "105598": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "105807": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "105918": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "107294": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
-  },
-  "109872": {
-   "checked": "2026-10-22",
-   "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "109891": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "109915": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "110124": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
-  },
-  "110339": {
-   "checked": "2026-10-22",
-   "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "110365": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "110415": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "110441": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "110663": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "110706": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "110800": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "110918": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "111025": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "111109": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "115736": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "115744": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "116022": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "119991": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122369": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122380": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122389": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122419": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122437": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122443": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122507": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122518": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122533": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122539": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122552": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122559": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122587": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122589": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122606": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122615": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122637": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122646": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122656": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122668": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122678": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122684": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122753": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122756": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122788": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122825": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122850": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122899": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122913": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122925": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122933": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122946": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122959": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122975": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122988": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "122994": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123006": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
-  },
-  "123033": {
-   "checked": "2026-10-22",
-   "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123060": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123073": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123081": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
-  },
-  "123092": {
-   "checked": "2026-10-22",
-   "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123133": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123141": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123153": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123192": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
-  },
-  "123208": {
-   "checked": "2026-10-22",
-   "why": "no photo for this member",
-   "page_url": null
-  },
-  "123214": {
-   "checked": "2026-10-22",
-   "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123248": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123272": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123282": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123287": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123305": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123361": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
-  },
-  "123372": {
-   "checked": "2026-10-22",
-   "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123382": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123401": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123415": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123418": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123455": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
-  },
-  "123500": {
-   "checked": "2026-10-22",
-   "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123513": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123517": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123552": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123556": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123583": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123586": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "123665": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
-  },
-  "123675": {
-   "checked": "2026-10-22",
-   "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "1422": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "142763": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "142764": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
-  },
-  "30330": {
-   "checked": "2026-10-22",
-   "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "3306": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "35315": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "35897": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "413": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "54157": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "59293": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "72023": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "88350": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "88384": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "88394": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "88453": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "88515": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "88521": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "88538": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "88552": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
-  },
-  "88934": {
-   "checked": "2026-10-22",
-   "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "88944": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "89179": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
-  },
-  "89259": {
-   "checked": "2026-10-22",
-   "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "89279": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "89289": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "89464": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "90964": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "96356": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "98079": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "98747": {
-   "checked": "2026-10-22",
    "why": "no photo for this member",
-   "page_url": null
+   "page_url": null,
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   },
   "senator-174": {
-   "checked": "2026-10-22",
+   "checked": "2026-11-08",
    "why": "no photo for this member",
-   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/174/"
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/174/",
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
   }
  },
  "country": "ca",
@@ -5151,13 +5374,25 @@
    "route": "house-of-commons",
    "chamber": "House of Commons",
    "legislature": "45th Parliament",
+   "licence_class": "unclear_used",
+   "licence": "no photo licence published; the House's notices bar commercial use (used on Chris's instruction, 12 October 2026)",
+   "terms_url": "https://www.ourcommons.ca/en/important-notices",
+   "credit": "House of Commons of Canada (official portrait; non-commercial use)",
+   "fetched": true,
+   "hold": null
+  },
+  {
+   "route": "house-of-commons-wikimedia-commons",
+   "chamber": "House of Commons (Wikimedia Commons)",
+   "legislature": "45th Parliament",
    "licence_class": "attribution",
    "licence": "free licences only (CC0, public domain, CC BY, CC BY-SA), each photo's own, from Wikimedia Commons via Wikidata",
    "terms_url": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
    "credit": "Wikimedia Commons (each photo's author and licence on its card and the photo credits page)",
    "fetched": true,
    "hold": null,
-   "per_photo": true
+   "per_photo": true,
+   "fallback": true
   },
   {
    "route": "senate",
@@ -5170,5 +5405,8 @@
    "fetched": true,
    "hold": null
   }
+ ],
+ "migrated": [
+  "house-of-commons-wikimedia-commons"
  ]
 }
