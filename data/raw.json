@@ -3153,7 +3153,7 @@
       "sha256": "4dc66f1190b2a5b3421f47ed92b6b52cb8a166a0ee711489de6eeae63ecda12c"
     },
     "2026-11-08": {
-      "bytes": 13368225,
+      "bytes": 15595201,
       "feeds": [
         "be-rollcalls",
         "bills",
@@ -3161,6 +3161,10 @@
         "committees",
         "consultation",
         "division",
+        "do-agenda",
+        "do-amendment-text",
+        "do-govdocs",
+        "do-rollcalls",
         "edm",
         "hansard",
         "latam-ministers",
@@ -3181,10 +3185,10 @@
         "whatson",
         "wms"
       ],
-      "files": 2800,
+      "files": 3953,
       "published_by": "local",
-      "published_utc": "2026-11-08T08:13:48Z",
-      "sha256": "ced7e1bd82dfdc10a099eb3d91e49e9c925f21c95a63dfbd14d2aef40463f83c"
+      "published_utc": "2026-11-08T09:26:48Z",
+      "sha256": "4d6255194529fdf9c03f6d4a000887f3556e184f04945b4158adbca894a6dd42"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
