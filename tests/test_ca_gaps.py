@@ -144,7 +144,7 @@ class ReaderAdapter(Base):
         self.assertEqual(v["rebels"], ["Eve Liberal (Liberal)"])
         self.assertEqual(len(v["positions"]), 5)
         self.assertIn("division No. 177", v["takeaway"])
-        self.assertEqual(v["url"], "https://www.ourcommons.ca/members/en/votes/45/1/177")
+        self.assertEqual(v["url"], "https://www.ourcommons.ca/Members/en/votes/45/1/177")
         s = votes["senate-45-1-555"]
         self.assertTrue(s["url"].startswith("https://sencanada.ca/en/in-the-chamber/votes/details/555/"))
         self.assertTrue(s["final"])

@@ -21,7 +21,7 @@ redirect hop (src/robots_guard.guard; ourcommons.ca disallows only /Embed/,
 sencanada.ca's robots.txt is empty, 19 October 2026):
 
   * Commons: the division's own page,
-    www.ourcommons.ca/members/en/votes/<parl>/<session>/<number>, whose
+    www.ourcommons.ca/Members/en/votes/<parl>/<session>/<number>, whose
     "Motion Text" block prints the question put ("That the House
     recognize ...", "That the motion be amended by adding ..."). About 700 KB
     a page (every member's position is in it), so it is read once and cached.
@@ -75,7 +75,7 @@ from src import amendtext, ca_store, filter as filt
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
 FEED = "ca-amendment-text"
-COMMONS_VOTE = "https://www.ourcommons.ca/members/en/votes/{0}/{1}/{2}"
+COMMONS_VOTE = "https://www.ourcommons.ca/Members/en/votes/{0}/{1}/{2}"
 SENATE_VOTE = "https://sencanada.ca/en/in-the-chamber/votes/details/{0}/{1}-{2}"
 SENATE = "https://sencanada.ca"
 LOOKBACK_LINES = 120
