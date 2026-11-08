@@ -1,5 +1,6 @@
 """Build Politician Profiles (src/politicians.py): every sitting MP, peer, MSP,
-Senedd member and MLA, and the index with a tab for each chamber.
+Senedd member and MLA, and the index with a tab for each chamber; then
+every country edition's members on the same design (src/country_politicians.py).
 
     python3 tools/make_politicians.py [partner_site]
 
@@ -16,7 +17,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db, politicians  # noqa: E402
+from src import country_politicians, db, politicians  # noqa: E402
 
 
 def main(argv=None):
@@ -25,6 +26,14 @@ def main(argv=None):
     conn = db.connect(os.path.join(ROOT, "data", "parl-monitor.db"))
     done = politicians.write(site, conn, datetime.date.today())
     print("politicians: " + ", ".join("{0} {1}".format(n, k) for k, n in done.items()))
+    # A country edition's profiles on the same design (src/country_politicians.py,
+    # 8 November 2026: every country with a shared vote page). Never fatal: an
+    # edition without them keeps linking its older Member profiles.
+    try:
+        done = country_politicians.write(site, conn, datetime.date.today())
+        print("country politicians: " + ", ".join("{0} {1}".format(n, k) for k, n in done.items()))
+    except Exception as exc:                                # noqa: BLE001
+        print("[gap] country politicians not built ({0}); the editions keep their Member profiles".format(exc))
     return 0
 
 

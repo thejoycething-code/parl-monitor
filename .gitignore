@@ -69,6 +69,9 @@ partner_site/*/members/
 # Politician Profiles (src/politicians.py, 23 October 2026): ~1,600 pages, ~86 MB,
 # built by every deploy and never committed.
 partner_site/politicians/
+# Canada's (src/country_politicians.py, 8 November 2026), built in the deploy the same way.
+partner_site/*/politicians/
+partner_site/*/politicians.html
 partner_site/profile-pages.css
 
 # Member photos for the cards (src/member_photos.py, 22 October 2026): the
