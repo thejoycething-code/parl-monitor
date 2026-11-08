@@ -473,7 +473,10 @@ def vp_events(html):
                         # Word) <p class="votesProceedingsDocdivisionHeader">
                         # closed inside a bordered div
                         r'<(?:h5 class="divisionHeader"|p class="votesProceedingsDocdivisionHeader")>'
-                        r'(.*?)</(?:h5|p)>(?:\s*</div>)?'
+                        # (since 28 October 2026 the h5 sits in its own
+                        # table cell: "</h5></td></tr></tbody></table>"
+                        # before the votesList table)
+                        r'(.*?)</(?:h5|p)>(?:\s*</(?:div|td|tr|tbody|table)>)*'
                         r'(?:\s*<table class="[^"]*\b(?:votesList|drum-table)\b[^"]*"[^>]*>(.*?)</table>)?',
                         re.S)
         for m in rx.finditer(html):
