@@ -5,11 +5,11 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (21)
+## Votes on our ground (23)
 
-Recorded positions (21): “SI” 21.
-By area (every vote): abortion: “SI” 2; assisted dying: “SI” 2; free speech and civil liberties: “SI” 12; religious freedom: “SI” 4; marriage and family: “SI” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 21 vote(s): with their party's majority 21, against it 0.
+Recorded positions (23): “SI” 23.
+By area (every vote): abortion: “SI” 2; assisted dying: “SI” 2; free speech and civil liberties: “SI” 14; religious freedom: “SI” 4; marriage and family: “SI” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 23 vote(s): with their party's majority 23, against it 0.
 
 The latest 20:
 
@@ -36,7 +36,7 @@ The latest 20:
 | 5 Dec 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 5A DT: Solicitud de diputados del grupo parlamentario Nuevas Ideas, en el sentido se emita pronunciamiento público en el marco de cel…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/940FB044-DFF4-457B-B715-08833AAA9698.pdf) | religious freedom, tier 2 |
 | 5 Dec 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/8A34D993-D9BC-4E5C-8CE3-2C3D51CBC6A3.pdf) | free speech and civil liberties, tier 2 |
 
-1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

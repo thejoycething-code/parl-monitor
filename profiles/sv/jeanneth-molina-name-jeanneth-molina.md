@@ -5,11 +5,11 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (8)
+## Votes on our ground (12)
 
-Recorded positions (8): “SI” 8.
-By area (every vote): free speech and civil liberties: “SI” 6; religious freedom: “SI” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
+Recorded positions (12): “SI” 12.
+By area (every vote): assisted dying: “SI” 2; free speech and civil liberties: “SI” 8; religious freedom: “SI” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 12, against it 0.
 
 Every vote:
 
@@ -23,6 +23,10 @@ Every vote:
 | 5 Dec 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 5A FS: Solicitud de diputados del grupo parlamentario Nuevas Ideas, en el sentido se emita pronunciamiento público en el marco de cel…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/08C88344-8D71-4E80-B231-CA361931B1C6.pdf) | religious freedom, tier 2 |
 | 5 Nov 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 2A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/E1104BFA-7C46-424A-8984-1D05A29B1C4F.pdf) | free speech and civil liberties, tier 2 |
 | 5 Nov 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 2A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/98097BA2-62BA-4D93-A7FD-10FEF461FD29.pdf) | free speech and civil liberties, tier 2 |
+| 10 Sep 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 2A DT: Solicitud de los diputados Marcela Villatoro y Francisco Lira, en el sentido se emita pronunciamiento público por conmemorarse…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/7A7B374A-5F24-4713-997B-93EDA2A5AEC9.pdf) | assisted dying, tier 2 |
+| 10 Sep 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 2A FS: Solicitud de los diputados Marcela Villatoro y Francisco Lira, en el sentido se emita pronunciamiento público por conmemorarse…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/531986D5-CC0D-4168-B808-99BBBD8A4374.pdf) | assisted dying, tier 2 |
+| 3 Sep 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/B9ED063A-DC69-4B54-930D-A2639E55C2CD.pdf) | free speech and civil liberties, tier 2 |
+| 3 Sep 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/4270C45C-35D3-4BA3-995E-5516DCD8A03B.pdf) | free speech and civil liberties, tier 2 |
 
 ## Notes
 

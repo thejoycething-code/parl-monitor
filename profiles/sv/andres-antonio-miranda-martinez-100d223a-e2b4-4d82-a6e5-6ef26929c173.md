@@ -9,13 +9,13 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 ## Party history
 
-- Recorded at votes in the store: NUEVAS IDEAS (first 9 May 2024, last 14 January 2025); NUEVAS IDEAS (first 23 July 2025, last 28 October 2026).
+- Recorded at votes in the store: NUEVAS IDEAS (first 9 May 2024, last 14 January 2025); NUEVAS IDEAS (first 23 July 2025, last 4 November 2026).
 
-## Votes on our ground (50)
+## Votes on our ground (57)
 
-Recorded positions (50): “SI” 50.
-By area (every vote): abortion: “SI” 2; assisted dying: “SI” 2; sex-based rights: “SI” 3; free speech and civil liberties: “SI” 35; religious freedom: “SI” 4; marriage and family: “SI” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 50 vote(s): with their party's majority 50, against it 0.
+Recorded positions (57): “SI” 57.
+By area (every vote): abortion: “SI” 2; assisted dying: “SI” 4; sex-based rights: “SI” 4; free speech and civil liberties: “SI” 39; religious freedom: “SI” 4; marriage and family: “SI” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 57 vote(s): with their party's majority 57, against it 0.
 
 The latest 20:
 
@@ -42,7 +42,7 @@ The latest 20:
 | 26 Mar 2026 | SI | NUEVAS IDEAS (at the vote) | [COMISION POLITICA DICTAMEN #15 FAVORABLE: a la iniciativa del presidente de la República por medio del ministro de Seguridad Pública y Just…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/15D3A87B-7DDF-4890-9052-F8AE9ADCCD0A.pdf) | sex-based rights, tier 2 |
 | 24 Feb 2026 | SI | NUEVAS IDEAS (at the vote) | [Pieza 2A Dispensa de Tramites: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/B9BC037B-E275-4AE9-BF91-7D191400212C.pdf) | free speech and civil liberties, tier 2 |
 
-30 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+37 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -5,11 +5,11 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (30)
+## Votes on our ground (37)
 
-Recorded positions (30): “SI” 28, “No Votado” 2.
-By area (every vote): abortion: “SI” 1; sex-based rights: “SI” 1; free speech and civil liberties: “SI” 22, “No Votado” 1; religious freedom: “SI” 2; marriage and family: “SI” 2, “No Votado” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 28 vote(s): with their party's majority 28, against it 0.
+Recorded positions (37): “SI” 35, “No Votado” 2.
+By area (every vote): abortion: “SI” 1; assisted dying: “SI” 2; sex-based rights: “SI” 2; free speech and civil liberties: “SI” 26, “No Votado” 1; religious freedom: “SI” 2; marriage and family: “SI” 3, “No Votado” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 35 vote(s): with their party's majority 35, against it 0.
 
 The latest 20:
 
@@ -36,7 +36,7 @@ The latest 20:
 | 29 Oct 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/588A8590-690E-4F11-B127-94A1B077A54A.pdf) | free speech and civil liberties, tier 2 |
 | 29 Oct 2025 | No Votado | NUEVAS IDEAS (at the vote) | [PIEZA 2A DT: Iniciativa del presidente de la República, por medio del ministro de Trabajo, en el sentido se apruebe “Disposiciones especial…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/4836076A-792F-410D-8091-A92DD5B529D7.pdf) | marriage and family, tier 2 |
 
-10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

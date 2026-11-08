@@ -1,15 +1,15 @@
-# ELIU SERVANDO
+# Eliu Servando
 
 El Salvador. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [El Salvador members](index.md).
 
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (13)
+## Votes on our ground (16)
 
-Recorded positions (13): “SI” 12, “No Votado” 1.
-By area (every vote): abortion: “SI” 1; assisted dying: “No Votado” 1; sex-based rights: “SI” 2; free speech and civil liberties: “SI” 6; religious freedom: “SI” 2; marriage and family: “SI” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 12, against it 0.
+Recorded positions (16): “SI” 15, “No Votado” 1.
+By area (every vote): abortion: “SI” 1; assisted dying: “No Votado” 1; sex-based rights: “SI” 3; free speech and civil liberties: “SI” 8; religious freedom: “SI” 2; marriage and family: “SI” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 15 vote(s): with their party's majority 15, against it 0.
 
 Every vote:
 
@@ -28,6 +28,9 @@ Every vote:
 | 10 Sep 2025 | No Votado | NUEVAS IDEAS (at the vote) | [PIEZA 2A DT: Solicitud de la diputada Marcela Villatoro, en el sentido se emita pronunciamiento público, por conmemorarse el 10 de septiemb…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/5DB318B3-FE47-470A-A6F9-75ECE44C9787.pdf) | assisted dying, tier 2 |
 | 31 Jul 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 3A DT REGIMEN DE EXCEPCION: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/F2DCBAF1-B8B8-45D1-81E8-66BF6BFB59B0.pdf) | free speech and civil liberties, tier 2 |
 | 31 Jul 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 3A FS REGIMEN DE EXCEPCION: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/02BB21CE-AFF1-452D-9E5A-D9C7D4527D7D.pdf) | free speech and civil liberties, tier 2 |
+| 27 Aug 2024 | SI | NUEVAS IDEAS (at the vote) | [COMISION DE LA NIÑEZ E INTEGRACION SOCIAL DICTAMEN #1 FAVORABLE Ley del Registro del Estado Familiar: a la iniciativa del presidente de la…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/9F755376-1A4A-4BF3-BD3A-DDB40BF58924.pdf) | sex-based rights, marriage and family, tier 2 |
+| 8 Aug 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/490E1CBD-B22B-46FC-939C-123736814D42.pdf) | free speech and civil liberties, tier 2 |
+| 8 Aug 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/3122296F-F9C1-41DA-8C11-504483E36A9C.pdf) | free speech and civil liberties, tier 2 |
 
 ## Notes
 

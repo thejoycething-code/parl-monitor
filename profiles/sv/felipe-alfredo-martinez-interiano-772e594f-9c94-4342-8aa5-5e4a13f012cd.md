@@ -11,11 +11,11 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 - Recorded at votes in the store: NUEVAS IDEAS (first 9 May 2024, last 14 January 2025); NUEVAS IDEAS (first 23 July 2025, last 28 October 2026).
 
-## Votes on our ground (41)
+## Votes on our ground (48)
 
-Recorded positions (41): “SI” 41.
-By area (every vote): abortion: “SI” 2; assisted dying: “SI” 2; sex-based rights: “SI” 3; free speech and civil liberties: “SI” 28; religious freedom: “SI” 2; marriage and family: “SI” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 41 vote(s): with their party's majority 41, against it 0.
+Recorded positions (48): “SI” 48.
+By area (every vote): abortion: “SI” 2; assisted dying: “SI” 4; sex-based rights: “SI” 4; free speech and civil liberties: “SI” 32; religious freedom: “SI” 2; marriage and family: “SI” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 48 vote(s): with their party's majority 48, against it 0.
 
 The latest 20:
 
@@ -42,7 +42,7 @@ The latest 20:
 | 24 Feb 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 2A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/1B80455A-A907-4560-94D0-83D51A6C3EFB.pdf) | free speech and civil liberties, tier 2 |
 | 29 Jan 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/8225EAD2-9A3F-4549-B709-8085F0EB2D50.pdf) | free speech and civil liberties, tier 2 |
 
-21 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

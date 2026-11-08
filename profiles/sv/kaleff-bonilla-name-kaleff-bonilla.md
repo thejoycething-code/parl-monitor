@@ -5,11 +5,11 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (15)
+## Votes on our ground (17)
 
-Recorded positions (15): “SI” 12, “No Votado” 3.
-By area (every vote): free speech and civil liberties: “SI” 12, “No Votado” 2; marriage and family: “No Votado” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 12, against it 0.
+Recorded positions (17): “SI” 14, “No Votado” 3.
+By area (every vote): free speech and civil liberties: “SI” 14, “No Votado” 2; marriage and family: “No Votado” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 14 vote(s): with their party's majority 14, against it 0.
 
 Every vote:
 
@@ -30,6 +30,8 @@ Every vote:
 | 1 Oct 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/3F351F39-B17B-46AA-B15D-E293DCE9D7EF.pdf) | free speech and civil liberties, tier 2 |
 | 5 Jan 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/E3F0E9D8-B2A7-499C-9694-56DD5804C0E5.pdf) | free speech and civil liberties, tier 2 |
 | 5 Jan 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN DE EXCEPCION: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/7C258E64-5243-4965-8645-F2A6120385BD.pdf) | free speech and civil liberties, tier 2 |
+| 8 Aug 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/490E1CBD-B22B-46FC-939C-123736814D42.pdf) | free speech and civil liberties, tier 2 |
+| 8 Aug 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/3122296F-F9C1-41DA-8C11-504483E36A9C.pdf) | free speech and civil liberties, tier 2 |
 
 ## Notes
 

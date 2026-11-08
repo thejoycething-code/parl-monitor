@@ -9,12 +9,12 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 ## Party history
 
-- Recorded at votes in the store: PCN (first 9 May 2024, last 22 January 2025); PCN (first 23 July 2025, last 28 October 2026).
+- Recorded at votes in the store: PCN (first 9 May 2024, last 22 January 2025); PCN (first 23 July 2025, last 4 November 2026).
 
-## Votes on our ground (44)
+## Votes on our ground (48)
 
-Recorded positions (44): “SI” 43, “No Votado” 1.
-By area (every vote): abortion: “SI” 2; assisted dying: “SI” 2; sex-based rights: “SI” 1; free speech and civil liberties: “SI” 32; religious freedom: “SI” 3; marriage and family: “SI” 3, “No Votado” 1.
+Recorded positions (48): “SI” 47, “No Votado” 1.
+By area (every vote): abortion: “SI” 2; assisted dying: “SI” 4; sex-based rights: “SI” 1; free speech and civil liberties: “SI” 34; religious freedom: “SI” 3; marriage and family: “SI” 3, “No Votado” 1.
 
 The latest 20:
 
@@ -41,7 +41,7 @@ The latest 20:
 | 24 Feb 2026 | SI | PCN (at the vote) | [Pieza 2A Dispensa de Tramites: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/B9BC037B-E275-4AE9-BF91-7D191400212C.pdf) | free speech and civil liberties, tier 2 |
 | 24 Feb 2026 | SI | PCN (at the vote) | [PIEZA 2A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/1B80455A-A907-4560-94D0-83D51A6C3EFB.pdf) | free speech and civil liberties, tier 2 |
 
-24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

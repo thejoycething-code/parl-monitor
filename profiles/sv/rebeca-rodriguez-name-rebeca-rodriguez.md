@@ -5,10 +5,10 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (22)
+## Votes on our ground (27)
 
-Recorded positions (22): “SI” 22.
-By area (every vote): abortion: “SI” 1; assisted dying: “SI” 2; sex-based rights: “SI” 1; free speech and civil liberties: “SI” 11; religious freedom: “SI” 4; marriage and family: “SI” 3.
+Recorded positions (27): “SI” 27.
+By area (every vote): abortion: “SI” 1; assisted dying: “SI” 2; sex-based rights: “SI” 2; free speech and civil liberties: “SI” 15; religious freedom: “SI” 4; marriage and family: “SI” 4.
 
 The latest 20:
 
@@ -35,7 +35,7 @@ The latest 20:
 | 5 Dec 2024 | SI | PCN (at the vote) | [PIEZA 5A FS: Solicitud de diputados del grupo parlamentario Nuevas Ideas, en el sentido se emita pronunciamiento público en el marco de cel…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/08C88344-8D71-4E80-B231-CA361931B1C6.pdf) | religious freedom, tier 2 |
 | 12 Nov 2024 | SI | PCN (at the vote) | [SEGURIDAD NACIONAL Y JUSTICIA DICTAMEN #11 FAVORABLE: a la iniciativa del presidente de la República, por medio del ministro de Justicia y…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/100290B2-4B7C-4122-846F-851AA447D869.pdf) | free speech and civil liberties, tier 2 |
 
-2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+7 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

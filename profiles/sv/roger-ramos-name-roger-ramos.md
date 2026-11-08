@@ -5,11 +5,11 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (8)
+## Votes on our ground (9)
 
-Recorded positions (8): “SI” 8.
-By area (every vote): free speech and civil liberties: “SI” 5; religious freedom: “SI” 1; marriage and family: “SI” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
+Recorded positions (9): “SI” 9.
+By area (every vote): sex-based rights: “SI” 1; free speech and civil liberties: “SI” 5; religious freedom: “SI” 1; marriage and family: “SI” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
 
 Every vote:
 
@@ -23,6 +23,7 @@ Every vote:
 | 1 Oct 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/3F351F39-B17B-46AA-B15D-E293DCE9D7EF.pdf) | free speech and civil liberties, tier 2 |
 | 1 Oct 2025 | SI | NUEVAS IDEAS (at the vote) | [COMISION DE HACIENDA DICTAMEN #139 FAVORABLE: a la iniciativa del diputado Saúl Mancía, en el sentido se exonere a Misión Iglesia Bautista…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/13209E12-8650-4FB2-B702-7BB1F2795C61.pdf) | religious freedom, tier 2 |
 | 12 Nov 2024 | SI | NUEVAS IDEAS (at the vote) | [SEGURIDAD NACIONAL Y JUSTICIA DICTAMEN #11 FAVORABLE: a la iniciativa del presidente de la República, por medio del ministro de Justicia y…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/100290B2-4B7C-4122-846F-851AA447D869.pdf) | free speech and civil liberties, tier 2 |
+| 27 Aug 2024 | SI | NUEVAS IDEAS (at the vote) | [COMISION DE LA NIÑEZ E INTEGRACION SOCIAL DICTAMEN #1 FAVORABLE Ley del Registro del Estado Familiar: a la iniciativa del presidente de la…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/9F755376-1A4A-4BF3-BD3A-DDB40BF58924.pdf) | sex-based rights, marriage and family, tier 2 |
 
 ## Notes
 

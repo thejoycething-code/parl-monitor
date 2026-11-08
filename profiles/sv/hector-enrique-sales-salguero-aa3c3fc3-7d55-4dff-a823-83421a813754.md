@@ -9,13 +9,13 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 ## Party history
 
-- Recorded at votes in the store: NUEVAS IDEAS (first 9 May 2024, last 22 January 2025); NUEVAS IDEAS (first 23 July 2025, last 28 October 2026).
+- Recorded at votes in the store: NUEVAS IDEAS (first 9 May 2024, last 22 January 2025); NUEVAS IDEAS (first 23 July 2025, last 4 November 2026).
 
-## Votes on our ground (46)
+## Votes on our ground (50)
 
-Recorded positions (46): “SI” 45, “No Votado” 1.
-By area (every vote): abortion: “SI” 1; assisted dying: “SI” 2; sex-based rights: “SI” 3; free speech and civil liberties: “SI” 32, “No Votado” 1; religious freedom: “SI” 3; marriage and family: “SI” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 45 vote(s): with their party's majority 45, against it 0.
+Recorded positions (50): “SI” 49, “No Votado” 1.
+By area (every vote): abortion: “SI” 1; assisted dying: “SI” 4; sex-based rights: “SI” 3; free speech and civil liberties: “SI” 34, “No Votado” 1; religious freedom: “SI” 3; marriage and family: “SI” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 49 vote(s): with their party's majority 49, against it 0.
 
 The latest 20:
 
@@ -42,7 +42,7 @@ The latest 20:
 | 29 Jan 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/2075D82B-64B8-4078-914E-5A3C9EFA71E7.pdf) | free speech and civil liberties, tier 2 |
 | 23 Dec 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 4A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/6C87D735-74B2-4E4B-B05E-37A6175DD8DE.pdf) | free speech and civil liberties, tier 2 |
 
-26 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+30 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

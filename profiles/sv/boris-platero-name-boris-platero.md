@@ -5,11 +5,11 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (31)
+## Votes on our ground (33)
 
-Recorded positions (31): “SI” 30, “No Votado” 1.
-By area (every vote): assisted dying: “SI” 2; sex-based rights: “SI” 3; free speech and civil liberties: “SI” 22; religious freedom: “SI” 1; marriage and family: “SI” 2, “No Votado” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 30 vote(s): with their party's majority 30, against it 0.
+Recorded positions (33): “SI” 32, “No Votado” 1.
+By area (every vote): assisted dying: “SI” 2; sex-based rights: “SI” 3; free speech and civil liberties: “SI” 24; religious freedom: “SI” 1; marriage and family: “SI” 2, “No Votado” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 32 vote(s): with their party's majority 32, against it 0.
 
 The latest 20:
 
@@ -36,7 +36,7 @@ The latest 20:
 | 18 Nov 2025 | SI | NUEVAS IDEAS (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #166 FAVORABLE: a la iniciativa del presidente de la República, por medio del mini…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/295278A9-2441-4428-BFCA-A4487BF6DDAE.pdf) | marriage and family, tier 2 |
 | 29 Oct 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/C5084DFD-B12B-4C09-8ED5-57ACDE2647AA.pdf) | free speech and civil liberties, tier 2 |
 
-11 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+13 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

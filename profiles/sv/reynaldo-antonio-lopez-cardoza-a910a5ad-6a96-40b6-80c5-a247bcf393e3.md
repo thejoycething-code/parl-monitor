@@ -9,12 +9,12 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 ## Party history
 
-- Recorded at votes in the store: PCN (first 9 May 2024, last 22 January 2025); PCN (first 23 July 2025, last 28 October 2026).
+- Recorded at votes in the store: PCN (first 9 May 2024, last 22 January 2025); PCN (first 23 July 2025, last 4 November 2026).
 
-## Votes on our ground (28)
+## Votes on our ground (30)
 
-Recorded positions (28): “SI” 25, “No Votado” 3.
-By area (every vote): abortion: “SI” 1; sex-based rights: “No Votado” 2; free speech and civil liberties: “SI” 23, “No Votado” 1; marriage and family: “SI” 1.
+Recorded positions (30): “SI” 27, “No Votado” 3.
+By area (every vote): abortion: “SI” 1; assisted dying: “SI” 2; sex-based rights: “No Votado” 2; free speech and civil liberties: “SI” 23, “No Votado” 1; marriage and family: “SI” 1.
 
 The latest 20:
 
@@ -41,7 +41,7 @@ The latest 20:
 | 25 Nov 2025 | No Votado | PCN (at the vote) | [PIEZA 4A FS: Solicitud de la diputada Suecy Callejas, en el sentido se emita pronunciamiento público por conmemorarse el 25 de noviembre de…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/0F208F3A-5A70-4554-B1AE-E8EDFC2D6E4E.pdf) | sex-based rights, tier 2 |
 | 18 Nov 2025 | SI | PCN (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #166 FAVORABLE: a la iniciativa del presidente de la República, por medio del mini…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/295278A9-2441-4428-BFCA-A4487BF6DDAE.pdf) | marriage and family, tier 2 |
 
-8 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

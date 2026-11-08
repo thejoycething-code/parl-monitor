@@ -9,12 +9,12 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 ## Party history
 
-- Recorded at votes in the store: VAMOS (first 9 May 2024, last 22 January 2025); VAMOS (first 31 July 2025, last 21 October 2026).
+- Recorded at votes in the store: VAMOS (first 9 May 2024, last 22 January 2025); VAMOS (first 31 July 2025, last 4 November 2026).
 
-## Votes on our ground (41)
+## Votes on our ground (48)
 
-Recorded positions (41): “No Votado” 21, “NO” 15, “SI” 4, “ABST” 1.
-By area (every vote): abortion: “No Votado” 2; assisted dying: “SI” 2; sex-based rights: “No Votado” 3; free speech and civil liberties: “NO” 15, “No Votado” 11, “ABST” 1; religious freedom: “No Votado” 3; marriage and family: “No Votado” 2, “SI” 2.
+Recorded positions (48): “No Votado” 23, “NO” 17, “SI” 6, “ABST” 2.
+By area (every vote): abortion: “No Votado” 2; assisted dying: “SI” 4; sex-based rights: “No Votado” 3, “ABST” 1; free speech and civil liberties: “NO” 17, “No Votado” 13, “ABST” 1; religious freedom: “No Votado” 3; marriage and family: “No Votado” 2, “SI” 2, “ABST” 1.
 
 The latest 20:
 
@@ -41,7 +41,7 @@ The latest 20:
 | 24 Feb 2026 | NO | VAMOS (at the vote) | [PIEZA 2A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/1B80455A-A907-4560-94D0-83D51A6C3EFB.pdf) | free speech and civil liberties, tier 2 |
 | 23 Dec 2025 | NO | VAMOS (at the vote) | [PIEZA 4A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/6C87D735-74B2-4E4B-B05E-37A6175DD8DE.pdf) | free speech and civil liberties, tier 2 |
 
-21 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

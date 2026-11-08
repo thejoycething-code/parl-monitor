@@ -5,10 +5,10 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (12)
+## Votes on our ground (14)
 
-Recorded positions (12): “No Votado” 8, “SI” 3, “ABST” 1.
-By area (every vote): free speech and civil liberties: “No Votado” 7, “ABST” 1; religious freedom: “SI” 3; marriage and family: “No Votado” 1.
+Recorded positions (14): “No Votado” 9, “SI” 3, “ABST” 2.
+By area (every vote): free speech and civil liberties: “No Votado” 8, “ABST” 2; religious freedom: “SI” 3; marriage and family: “No Votado” 1.
 
 Every vote:
 
@@ -26,6 +26,8 @@ Every vote:
 | 5 Dec 2024 | SI | ARENA (at the vote) | [PIEZA 5A FS: Solicitud de diputados del grupo parlamentario Nuevas Ideas, en el sentido se emita pronunciamiento público en el marco de cel…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/08C88344-8D71-4E80-B231-CA361931B1C6.pdf) | religious freedom, tier 2 |
 | 5 Nov 2024 | ABST | ARENA (at the vote) | [PIEZA 2A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/E1104BFA-7C46-424A-8984-1D05A29B1C4F.pdf) | free speech and civil liberties, tier 2 |
 | 5 Nov 2024 | No Votado | ARENA (at the vote) | [PIEZA 2A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/98097BA2-62BA-4D93-A7FD-10FEF461FD29.pdf) | free speech and civil liberties, tier 2 |
+| 3 Sep 2024 | No Votado | ARENA (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/B9ED063A-DC69-4B54-930D-A2639E55C2CD.pdf) | free speech and civil liberties, tier 2 |
+| 3 Sep 2024 | ABST | ARENA (at the vote) | [PIEZA 1A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/4270C45C-35D3-4BA3-995E-5516DCD8A03B.pdf) | free speech and civil liberties, tier 2 |
 
 ## Notes
 

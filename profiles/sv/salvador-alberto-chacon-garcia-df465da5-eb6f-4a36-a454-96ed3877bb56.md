@@ -9,13 +9,13 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 ## Party history
 
-- Recorded at votes in the store: NUEVAS IDEAS (first 22 May 2024, last 22 January 2025); NUEVAS IDEAS (first 23 July 2025, last 28 October 2026).
+- Recorded at votes in the store: NUEVAS IDEAS (first 22 May 2024, last 22 January 2025); NUEVAS IDEAS (first 23 July 2025, last 4 November 2026).
 
-## Votes on our ground (29)
+## Votes on our ground (35)
 
-Recorded positions (29): “SI” 27, “No Votado” 2.
-By area (every vote): assisted dying: “SI” 2; sex-based rights: “SI” 1; free speech and civil liberties: “SI” 23, “No Votado” 1; marriage and family: “No Votado” 1, “SI” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 27 vote(s): with their party's majority 27, against it 0.
+Recorded positions (35): “SI” 33, “No Votado” 2.
+By area (every vote): assisted dying: “SI” 4; sex-based rights: “SI” 1; free speech and civil liberties: “SI” 27, “No Votado” 1; marriage and family: “No Votado” 1, “SI” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 33 vote(s): with their party's majority 33, against it 0.
 
 The latest 20:
 
@@ -42,7 +42,7 @@ The latest 20:
 | 29 Oct 2025 | No Votado | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/C5084DFD-B12B-4C09-8ED5-57ACDE2647AA.pdf) | free speech and civil liberties, tier 2 |
 | 29 Oct 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/588A8590-690E-4F11-B127-94A1B077A54A.pdf) | free speech and civil liberties, tier 2 |
 
-9 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

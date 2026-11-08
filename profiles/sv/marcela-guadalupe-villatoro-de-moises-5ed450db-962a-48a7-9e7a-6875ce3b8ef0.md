@@ -11,10 +11,10 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 - Recorded at votes in the store: ARENA (first 9 May 2024, last 22 January 2025); ARENA (first 23 July 2025, last 28 October 2026).
 
-## Votes on our ground (23)
+## Votes on our ground (30)
 
-Recorded positions (23): “No Votado” 11, “SI” 9, “ABST” 3.
-By area (every vote): abortion: “No Votado” 2; assisted dying: “SI” 2; sex-based rights: “No Votado” 2, “SI” 1; free speech and civil liberties: “No Votado” 6, “ABST” 3; religious freedom: “SI” 4; marriage and family: “SI” 2, “No Votado” 1.
+Recorded positions (30): “No Votado” 14, “SI” 11, “ABST” 5.
+By area (every vote): abortion: “No Votado” 2; assisted dying: “SI” 4; sex-based rights: “No Votado” 3, “SI” 1; free speech and civil liberties: “No Votado” 8, “ABST” 5; religious freedom: “SI” 4; marriage and family: “No Votado” 2, “SI” 2.
 
 The latest 20:
 
@@ -41,7 +41,7 @@ The latest 20:
 | 5 Dec 2024 | ABST | ARENA (at the vote) | [PIEZA 1A FONDO DE LO SOLICITADO REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se pro…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/DF5897A6-12CB-44C0-B022-24A14C2347F8.pdf) | free speech and civil liberties, tier 2 |
 | 5 Dec 2024 | SI | ARENA (at the vote) | [PIEZA 5A DT: Solicitud de diputados del grupo parlamentario Nuevas Ideas, en el sentido se emita pronunciamiento público en el marco de cel…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/940FB044-DFF4-457B-B715-08833AAA9698.pdf) | religious freedom, tier 2 |
 
-3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 
