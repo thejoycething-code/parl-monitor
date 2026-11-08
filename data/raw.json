@@ -3153,7 +3153,7 @@
       "sha256": "4dc66f1190b2a5b3421f47ed92b6b52cb8a166a0ee711489de6eeae63ecda12c"
     },
     "2026-11-08": {
-      "bytes": 12839773,
+      "bytes": 13368225,
       "feeds": [
         "be-rollcalls",
         "bills",
@@ -3163,6 +3163,7 @@
         "division",
         "edm",
         "hansard",
+        "latam-ministers",
         "member-intel",
         "pl-agenda",
         "pl-chamber",
@@ -3175,13 +3176,15 @@
         "pl-rollcalls",
         "pq",
         "si",
+        "uy-rollcalls",
+        "uy-secleg",
         "whatson",
         "wms"
       ],
-      "files": 2723,
+      "files": 2800,
       "published_by": "local",
-      "published_utc": "2026-11-08T04:23:19Z",
-      "sha256": "d8e60d9e95d7b8cd358797425969889646a064f61b78415ccf1e75399d6a3a46"
+      "published_utc": "2026-11-08T08:13:48Z",
+      "sha256": "ced7e1bd82dfdc10a099eb3d91e49e9c925f21c95a63dfbd14d2aef40463f83c"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
