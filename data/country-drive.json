@@ -13,6 +13,13 @@
    "month": "2026-10",
    "sha": "3ef5b1d62e7e2448",
    "title": "2026-10 AT Brief DRAFT: Verschärfung des Schutzes vor Zwangsverschleierung und Anpassung des Anti-Gesichtsverhüllungsgesetzes nach internationalem Vorbild (FPÖ)"
+  },
+  "sk-navrh-poslankyne-narodnej-rady-slovenskej-republ-9-1254": {
+   "cc": "sk",
+   "id": "1FKYGGfL2a7G-ypOTEpSJHoWmSnH8fXe8DYPDTWTIK8A",
+   "month": "2026-11",
+   "sha": "210c7def7c19618c",
+   "title": "2026-11 SK Brief DRAFT: Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a "
   }
  },
  "packs": {
@@ -148,14 +155,26 @@
    "folder_id": "1NO92ahPGd58IFElAF2ts1xy3mmbpTV8U",
    "url": "https://drive.google.com/drive/folders/1NO92ahPGd58IFElAF2ts1xy3mmbpTV8U"
   },
+  "ca-2026-11-03-medical-assistance-in-dying-safeguards-act": {
+   "cc": "ca",
+   "files": {
+    "README.md": "ba01c99e2273afeee34a27d3ff330f1a",
+    "checklist.md": "bebfe93acbbd1aeebcc539d8a27c8d0f",
+    "members.csv": "257b3cc80f72de9303b8eb55a9bb77bd",
+    "pack.md": "ec405ed69b6fbe8307de34135b5009ed",
+    "summary.md": "d24287e8f0c6008e8e26c4a62268e43e"
+   },
+   "folder_id": "1cjImvSYUln0ztCKV1e4nPjU33wTVth9J",
+   "url": "https://drive.google.com/drive/folders/1cjImvSYUln0ztCKV1e4nPjU33wTVth9J"
+  },
   "ca-2026-11-03-resuming-debate-on-the-motion-of-the-honoura": {
    "cc": "ca",
    "files": {
-    "README.md": "791af536fd1fe90834172ecaf02fb0ab",
+    "README.md": "f11d3ec85026c2e1e629eac8cf56ebd9",
     "checklist.md": "028610974208868a91102e477b3dda75",
     "members.csv": "257b3cc80f72de9303b8eb55a9bb77bd",
-    "pack.md": "2ec4d529d94990a5b428ad9c0cb03e55",
-    "summary.md": "f1e70abbad9b2c88be54644851acd4a8"
+    "pack.md": "1a6830326e2ec3eb77a431da57cc770e",
+    "summary.md": "316e93ccd50d40871bcd881b9d2474c7"
    },
    "folder_id": "1pMZ4HnsxCdi7cDR5w9T7hjc60Lz-pj_O",
    "url": "https://drive.google.com/drive/folders/1pMZ4HnsxCdi7cDR5w9T7hjc60Lz-pj_O"
@@ -163,11 +182,11 @@
   "de-2026-11-05-top-14-beratung-der-beschlussempfehlung-und": {
    "cc": "de",
    "files": {
-    "README.md": "2285c075d1143d1ad12410fc1a0ab26b",
+    "README.md": "8d3f61eee7c9680b5ecc0de3da4d274c",
     "checklist.md": "fefbf41b723cfb0df4d5643ab9b8a49d",
     "members.csv": "257b3cc80f72de9303b8eb55a9bb77bd",
-    "pack.md": "34a02b3b9f3f79a4dfaf205bc609750e",
-    "summary.md": "74e322c8bad1cc00259de5053ec3a590"
+    "pack.md": "4d1c6342d97ddfc0939c9a2f9de9ae55",
+    "summary.md": "4596a75cd86032a759c51c4a8a1349ff"
    },
    "folder_id": "1QQdAYDuafFJRqfpIEEXDL99TGTdeAu3o",
    "url": "https://drive.google.com/drive/folders/1QQdAYDuafFJRqfpIEEXDL99TGTdeAu3o"
@@ -279,6 +298,18 @@
    },
    "folder_id": "1TZJChns0J5ivl91DGBp9sGZd6nqb99i8",
    "url": "https://drive.google.com/drive/folders/1TZJChns0J5ivl91DGBp9sGZd6nqb99i8"
+  },
+  "nl-2026-11-18-antwoorden-op-vragen-commissie-over-de-kabin": {
+   "cc": "nl",
+   "files": {
+    "README.md": "3f8e85b61cc30b7480a6858ccc1a3eb8",
+    "checklist.md": "1dac0c34a7f838707ad6e6af5f84d621",
+    "members.csv": "0d43958bc3622897cebc99fb72db5ddd",
+    "pack.md": "8afe821dd0e9a3e7f334f01d75312fd4",
+    "summary.md": "75e9d500fe4c2e14650bf892ef277771"
+   },
+   "folder_id": "1xBOed5TVuAQTqLvOdFxWoM_a8ysqR-gP",
+   "url": "https://drive.google.com/drive/folders/1xBOed5TVuAQTqLvOdFxWoM_a8ysqR-gP"
   },
   "pl-2026-10-20-poselski-projekt-ustawy-o-zmianie-ustawy-kod": {
    "cc": "pl",
