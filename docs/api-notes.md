@@ -1732,3 +1732,13 @@ where before it stood bare. The reader read 0 names for the divisions of 28
 and 29 October and refused them on the tally check; it now steps over the
 closing tags. Read from a GitHub runner (probe-hosts.yml with `grep`, run
 42503245653): ola.org answers it, and the page is one 138 KB line.
+
+## Canada: the House answers again, and its member paths are case-sensitive (8 November 2026)
+
+Checked from the Mac Mini (31.51.160.193) on 8 November 2026 with the repo's UA:
+`www.ourcommons.ca/en/sitting-calendar/2026` answers 200, so the IP refusal of
+21 October has lifted. `members/en/votes/xml?parlSession=45-1` (lower-case m)
+now answers 302 to `/ErrorPage/Default.aspx?...&StatusCode=404`, while
+`/Members/en/votes/xml?parlSession=45-1` answers 200. Every ourcommons.ca
+`/members/` URL in src/ and tools/ now uses `/Members/`. The 3 November "ErrorPage
+redirect" gaps were this, not the block.

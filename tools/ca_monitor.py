@@ -250,7 +250,7 @@ def division_url(r):
     if r["chamber"] == "senate":
         return "https://sencanada.ca/en/in-the-chamber/votes/details/{0}/{1}-{2}".format(
             r["number"], r["parliament"], r["session"])
-    return "https://www.ourcommons.ca/members/en/votes/{0}/{1}/{2}".format(
+    return "https://www.ourcommons.ca/Members/en/votes/{0}/{1}/{2}".format(
         r["parliament"], r["session"], r["number"])
 
 

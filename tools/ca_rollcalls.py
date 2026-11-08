@@ -10,10 +10,10 @@ GROUNDWORK (26 September 2026). Nothing schedules this and nothing reads its
 tables yet; see docs/canada-scope.md. Every source here is open, keyless and
 official:
 
-  * ourcommons.ca/members/en/votes/xml?parlSession=P-S  -- every division of
+  * ourcommons.ca/Members/en/votes/xml?parlSession=P-S  -- every division of
     a session in ONE call (174 for 45-1, 928 for 44-1), with the House's own
     result and tallies.
-  * ourcommons.ca/members/en/votes/P/S/N/xml  -- every member's position on
+  * ourcommons.ca/Members/en/votes/P/S/N/xml  -- every member's position on
     division N, with the caucus they voted in. ~250 KB each.
   * parl.ca/legisinfo/en/bills/json?parlsession=P-S  -- every bill of the
     session with status, sponsor and stage dates, in ONE call.
@@ -58,8 +58,8 @@ FEED = "ca-rollcalls"
 CURRENT_SESSION = "45-1"
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
 WATCHLIST = os.path.join(ROOT, "config", "watchlist-ca.yaml")
-DIVISIONS = "https://www.ourcommons.ca/members/en/votes/xml?parlSession={0}"
-DIVISION = "https://www.ourcommons.ca/members/en/votes/{0}/{1}/{2}/xml"
+DIVISIONS = "https://www.ourcommons.ca/Members/en/votes/xml?parlSession={0}"
+DIVISION = "https://www.ourcommons.ca/Members/en/votes/{0}/{1}/{2}/xml"
 BILLS = "https://www.parl.ca/legisinfo/en/bills/json?parlsession={0}"
 # The LIST leaves every sponsor field empty (SponsorPersonName is " " for all
 # 187 bills of 45-1, measured 26 September 2026); the per-bill DETAIL has them.

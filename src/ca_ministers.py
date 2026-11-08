@@ -7,7 +7,7 @@
 
 THE SOURCES.
 
-  * The House of Commons' Ministry list, www.ourcommons.ca/members/en/
+  * The House of Commons' Ministry list, www.ourcommons.ca/Members/en/
     ministry/xml (the XML link on its /members/en/ministries page): every
     member of the Ministry (Cabinet and the Secretaries of State, 38 on 28
     October 2026) with the House's PersonId,
@@ -49,7 +49,7 @@ import unicodedata
 import xml.etree.ElementTree as ET
 
 FEED = "ca-ministers"
-MINISTRY_URL = "https://www.ourcommons.ca/members/en/ministry/xml"   # the Ministry page's own XML link
+MINISTRY_URL = "https://www.ourcommons.ca/Members/en/ministry/xml"   # the Ministry page's own XML link
 PS_URL = "https://www.ourcommons.ca/Members/en/parliamentary-secretaries/xml"
 PM_BASE = "https://www.pm.gc.ca"
 PM_PAGES = (("cabinet", PM_BASE + "/en/cabinet"),

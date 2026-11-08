@@ -73,7 +73,7 @@ class RouteTests(unittest.TestCase):
         self.assertIn("CC BY 4.0", r.licence)
         self.assertTrue(mph.held("https://business.senedd.wales/UserData/8/3/0/Info00005038/"
                                  "bigpic.jpg"))
-        self.assertEqual(mph.credit("sd"), mph.ROUTES["ca"][0].credit)   # Commons only
+        self.assertEqual(mph.credit("sd"), mph.ROUTES["ca"][1].credit)   # Commons only
 
     def test_northern_ireland_internal_from_the_person_id(self):
         r = mph.ROUTES["ni"][0]

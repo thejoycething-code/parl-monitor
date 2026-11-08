@@ -58,6 +58,19 @@ recorded in data/portraits/ca.json as missing with that reason; the card shows
 initials. When the Commons serves us again, the route is the member page's
 `img.ce-mip-mp-picture` (tools/review_photos.py), or ask PhotoService@parl.gc.ca.
 
+**Canada, 8 November 2026: the House's official portraits first.** The Mini's
+check that day found www.ourcommons.ca answering again (its paths now
+case-sensitive: `/Members/`). Chris: "Find and add house portraits for all.
+Use Wikimedia and others as the fallback." Each sitting MP's page,
+`www.ourcommons.ca/Members/en/<PersonId>`, names the portrait under
+`/Content/Parliamentarians/Images/OfficialMPPhotos/45/`; class "Used on
+Chris's instruction, licence unclear", credited "House of Commons of Canada
+(official portrait; non-commercial use)"; host paced at 2 s and left for the
+run at its first refusal. Wikimedia Commons (free licences only, each photo's
+own credit) is the fallback; the photos it gave as the only route move to it
+and are asked of the House at once (src/member_photos.migrate_manifest).
+openparliament.ca's copies are still never used.
+
 **The UK's devolved chambers, 23 October 2026 (Chris, "Find me profile
 images for MLAs, MSs and MSPs").** Terms read that day; robots.txt checked
 on every host. Built in `src/member_photos.py` under the codes the UK

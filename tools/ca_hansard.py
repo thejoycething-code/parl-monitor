@@ -68,7 +68,7 @@ CURRENT_SESSION = "45-1"
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
 WATCHLIST = os.path.join(ROOT, "config", "watchlist-ca.yaml")
 SITTING = "https://www.ourcommons.ca/Content/House/{0}{1}/Debates/{2:03d}/HAN{2:03d}-E.XML"
-ROSTER = "https://www.ourcommons.ca/members/en/search/xml?parliament={0}"
+ROSTER = "https://www.ourcommons.ca/Members/en/search/xml?parliament={0}"
 DEFAULT_LIMIT = 10          # a sitting week is four days; ten covers a missed week
 HIDDEN_AREAS = (11,)        # migration: collated, never campaigned
 
@@ -193,7 +193,7 @@ def refresh_members(conn, client, today, first=40, last=None, log=print):
     return moved
 
 
-CURRENT_ROSTER = "https://www.ourcommons.ca/members/en/search/xml"
+CURRENT_ROSTER = "https://www.ourcommons.ca/Members/en/search/xml"
 
 
 def roster_or_gap(conn, client, parliament, today, feed=FEED, log=print):

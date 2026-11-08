@@ -231,7 +231,11 @@ class CommonsRouteTests(Base):
         web = FakeWeb(self)
         got = self.run_ca(web)
         self.assertEqual(got["fetched"], 3)                     # Ana, Steven Brook, Eve
-        self.assertFalse(any("ourcommons" in u or "openparliament" in u for u in web.calls))
+        # The House's own page is asked first (8 November 2026) and fails here,
+        # so Commons is the fallback; openparliament.ca is never asked.
+        self.assertFalse(any("openparliament" in u for u in web.calls))
+        self.assertTrue(all(u.startswith(mph.CA_HOUSE_PAGE.format(""))
+                            for u in web.calls if "ourcommons" in u))
         self.assertEqual(web.throttles.get("commons.wikimedia.org"), 1.0)
         m = mph.load_manifest("ca", os.path.join(self.tmp, "m"))
         ana = m["members"]["101"]
