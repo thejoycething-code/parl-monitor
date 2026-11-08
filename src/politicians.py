@@ -309,7 +309,7 @@ _SIDE = {"Aye": "aye", "Content": "aye", "Yes": "aye", "For": "aye", "Yea": "aye
          "No": "no", "Not content": "no", "Against": "no", "Nay": "no"}
 
 
-def party_lines(data, notes):
+def party_lines(data, notes, side_of=None):
     """{division key: {party: 'aye' | 'no'}} for the votes that look whipped."""
     words, groups = data["words"], data["groups"]
     out = {}
@@ -318,7 +318,7 @@ def party_lines(data, notes):
             continue
         tally = {}
         for p in d["p"]:
-            side = _SIDE.get(words[p[1]] if p[1] < len(words) else "")
+            side = (side_of or _SIDE.get)(words[p[1]] if p[1] < len(words) else "")
             g = groups[p[2]] if isinstance(p[2], int) and p[2] < len(groups) else ""
             if side and g:
                 tally.setdefault(g, {"aye": 0, "no": 0})[side] += 1
@@ -329,13 +329,13 @@ def party_lines(data, notes):
     return out
 
 
-def whip_record(i, rows, lines, words, groups):
+def whip_record(i, rows, lines, words, groups, side_of=None):
     """{n: whipped votes, defied: [(date, title)]} for member index i."""
     n, defied = 0, []
     for d, p in rows:
         line = lines.get(d["k"]) or {}
         g = groups[p[2]] if isinstance(p[2], int) and p[2] < len(groups) else ""
-        side = _SIDE.get(words[p[1]] if p[1] < len(words) else "")
+        side = (side_of or _SIDE.get)(words[p[1]] if p[1] < len(words) else "")
         if g in line and side:
             n += 1
             if side != line[g]:
@@ -1057,7 +1057,7 @@ INDEX_JS = r"""
       if (pcNote) pcNote.innerHTML = 'Postcode ' + esc(v.toUpperCase()) + ': <a href="/constituencies/' + seat.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.html">' + esc(seat) + ' →</a>';
       draw(); }).catch(draw); });
   var start = (location.hash || '').slice(1);
-  open(D[start] ? start : 'mps');
+  open(D[start] ? start : (D.mps ? 'mps' : tabs[0].dataset.c));
 })();
 """
 

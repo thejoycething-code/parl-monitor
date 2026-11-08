@@ -259,7 +259,11 @@ def gather(conn, cc, today, site_dir, prefix=False):
     for d in data["divisions"]:
         for p in d["p"]:
             rows_of.setdefault(p[0], []).append((d, p))
-    lines = pol.party_lines(data, {})
+    # Each country's own words for a Yes and a No (src/country_votes.side_of:
+    # "Za", "Pour", "Yea"), so its whipped votes are found, not only English ones.
+    def side_of(word, cc=cc):
+        return {"yea": "aye", "nay": "no"}.get(cv.side_of(cc, word) or "") or pol._SIDE.get(word)
+    lines = pol.party_lines(data, {}, side_of)
     split = bill_and_stage if cc == "ca" else generic_bill_and_stage
     chambers = list(data.get("chambers") or [])
     for m in roster:
@@ -315,7 +319,7 @@ def gather(conn, cc, today, site_dir, prefix=False):
                 "chips": card.get("fca") or [], "fca_url": card.get("fcau"),
                 "events": {"debate": debates.get(key, [])}, "said": [],
                 "photo": pol._devolved_photo(cc, key), "bio": None,
-                "whip": pol.whip_record(i, rows_of.get(i, []), lines, words, groups) if i is not None else {"n": 0, "defied": []},
+                "whip": pol.whip_record(i, rows_of.get(i, []), lines, words, groups, side_of) if i is not None else {"n": 0, "defied": []},
             })
         if not people:
             continue

@@ -157,6 +157,23 @@ class Poland(unittest.TestCase):
             shutil.rmtree(site, ignore_errors=True)
 
 
+class WhipAndTabs(unittest.TestCase):
+    def test_a_countrys_own_vote_words_count_for_the_whip(self):
+        from src import politicians
+        data = {"words": ["YES", "NO"], "groups": ["PiS"],
+                "divisions": [{"k": "d1", "d": "2026-06-01", "t": "x", "p": [[i, 0 if i else 1, 0, 0] for i in range(12)]}]}
+        self.assertEqual(politicians.party_lines(data, {}), {})                  # English words only: nothing found
+        side = {"YES": "aye", "NO": "no"}.get
+        self.assertEqual(politicians.party_lines(data, {}, side), {"d1": {"PiS": "aye"}})
+        rows = [(data["divisions"][0], data["divisions"][0]["p"][0])]
+        rec = politicians.whip_record(0, rows, politicians.party_lines(data, {}, side), data["words"], data["groups"], side)
+        self.assertEqual((rec["n"], len(rec["defied"])), (1, 1))
+
+    def test_an_index_without_mps_opens_its_first_tab(self):
+        from src import politicians
+        self.assertIn("D.mps ? 'mps' : tabs[0].dataset.c", politicians.INDEX_JS)
+
+
 class ScriptSafety(unittest.TestCase):
     def test_a_name_cannot_close_the_inline_script(self):
         import json
