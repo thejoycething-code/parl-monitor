@@ -1,0 +1,380 @@
+"""Politician Profiles for every country edition: the UK's design, not the
+old Markdown profiles.
+
+Chris, 8 November 2026: "Can you explain why Canada's page on my dashboard
+uses the old pages for politican profiles etc. Look at the UK for what pages
+should look like", then "Add all countries to the new builder not just
+Canada". The UK's profiles (src/politicians.py, 23 to 25 October 2026) were
+built for the five UK chambers only; every other edition kept the generic
+Markdown profiles (src/member_profiles.py -> /<edition>/members/). This
+module gives every country with a vote page on the shared template
+(src/country_votes.COUNTRIES: 24 countries and the European Parliament) the
+UK's pages: the shared member card, the Overview (positions, recent
+activity, loyalty and the whip), the Timeline, the Votes tab grouped by
+bill, the Debates tab where the edition names who spoke, and the Biography
+tab, with an index that has a tab per chamber, all drawn by
+src/politicians.py's own renderers.
+
+    write(site_dir, conn, today) -> {"<cc>/<chamber>": pages}
+
+    /<edition>/politicians.html                   the index, a tab per chamber
+    /<edition>/politicians/<chamber>/<key>.html   one page per sitting member
+
+Latin America is one edition of several countries (country_site.LATAM): its
+index has a tab per country and chamber ('cl-camara').
+
+WHERE EACH PART COMES FROM, all already in the store or the repo:
+  votes      the country's vote page data (src/country_votes.build), so a
+             profile and /<cc>-votes.html can never disagree: each division
+             with the member's own word, the party at the vote, the verdict
+             (with us, against us) and whether they voted against their
+             group's majority.
+  card       the vote page's member card facts (src/member_cards.fields):
+             photo, contact, committees, groups, declared interests, 5CA
+             chips; for Canada also the post in the Ministry, as a
+             parliamentary secretary or in the shadow cabinet.
+  debates    the edition's debate items that name their speakers, where its
+             adapter sets DEBATE_SPEAKERS (Canada so far).
+  sitting    the member list's own flag where it keeps one; for a chamber
+             whose list does not (Canada's Senate), the members recorded on
+             its latest division, as the Canada 5CA sheets do.
+  live bills the country tracker's bills whose next step is still to come.
+
+Not yet collected outside the UK, and so not shown: written questions by
+member, biographies (data/bios.json is the UK's) and free-vote notes.
+Germany (its own vote page), Uruguay (no roll calls) and the older editions
+with their own vote pages (Australia, Ireland, the US) keep their Member
+profiles for now.
+
+Read-only on the store. No fetch, no AI call.
+"""
+
+import datetime
+import json
+import os
+import re
+
+from src import politicians as pol
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+# A chamber's own tab words where the vote data's chamber name is not the
+# word staff use: (slug, tab label, member title). Others: the chamber's name.
+CHAMBER_WORDS = {
+    ("ca", "House of Commons"): ("mps", "MPs", "Member of Parliament"),
+    ("ca", "Senate"): ("senators", "Senators", "Senator"),
+}
+# The tracker's next step names its chamber first in Canada ("Senate (Order
+# Paper): Second reading of Bill S-240"); elsewhere every live bill of the
+# country shows on each chamber.
+LIVE_WORDS = {("ca", "mps"): ("house",), ("ca", "senators"): ("senate",)}
+SEAT_WORD = {"ca": "riding or province"}
+
+_BILL = re.compile(r"\b(?:Bill\s+)?([CS]-\d+[A-Z]?)\b")
+
+
+def bill_and_stage(d):
+    """(bill, stage) for a Canadian division: the bill by its number and long
+    title ('Bill C-218, An Act to amend the Criminal Code (medical assistance
+    in dying)'), the stage as the record words it ('2nd reading', 'Third
+    Reading - Amendment (Sen. Martin)'). A division on no bill is its own."""
+    title = (d.get("t") or "").strip()
+    long_title = (d.get("g") or "").strip()
+    m = _BILL.search(title)
+    if not m:
+        return (long_title or title or "A division"), "Division"
+    number = m.group(1)
+    parts = [p.strip() for p in title.split(" - ")]
+    if not long_title:                                  # no bill row: the record's own words for it
+        rest = title[m.end():].lstrip(" ,")
+        long_title = rest if rest.startswith("An Act") else (parts[0] if len(parts) >= 3 and parts[0] != number else "")
+    bill = "Bill {0}, {1}".format(number, long_title) if long_title else "Bill " + number
+    if len(parts) >= 3 and any(_BILL.fullmatch(p) for p in parts):   # the Senate's 'Short title - C-16 - Third Reading'
+        at = next(i for i, p in enumerate(parts) if _BILL.fullmatch(p))
+        stage = " - ".join(parts[at + 1:])
+    else:
+        stage = title[:m.start()].strip()
+        stage = re.sub(r"\s+(?:of|to|for|on)$", "", stage).strip(" ,:-")
+    return bill, (stage[:1].upper() + stage[1:]) if stage else "Division"
+
+
+def _since(note):
+    """'serving since 3 December 2018' -> '3 December 2018'."""
+    m = re.search(r"since (.+)$", note or "")
+    return m.group(1).strip() if m else None
+
+
+def _posts(conn):
+    """{person_id: current post}: the Ministry first, then a parliamentary
+    secretary's title, then a shadow cabinet role."""
+    out = {}
+    for sql, rank in (("SELECT person_id, title FROM ca_gov_posts WHERE kind = 'ministry' AND gone_seen IS NULL "
+                       "AND ended IS NULL ORDER BY precedence", 0),
+                      ("SELECT person_id, title FROM ca_gov_posts WHERE kind = 'parliamentary_secretary' "
+                       "AND gone_seen IS NULL ORDER BY title", 1),
+                      ("SELECT person_id, role FROM ca_shadow_posts WHERE gone_seen IS NULL ORDER BY position", 2)):
+        try:
+            rows = conn.execute(sql).fetchall()
+        except Exception:                                   # noqa: BLE001
+            continue
+        for pid, title in rows:
+            if title and str(pid) not in out:
+                out[str(pid)] = title
+    return out
+
+
+def _debates(conn, cc, today):
+    """{member key: [(date, line, url)]} newest first: the debates on our
+    ground they spoke in."""
+    from src import member_profiles as mp
+    out = {}
+    for key, rows in mp.debates_of(mp.edition_items(conn, cc, today)).items():
+        seen, lines = set(), []
+        for r in sorted(rows, key=lambda r: (r.get("date") or "", r.get("key") or ""), reverse=True):
+            if r.get("key") in seen:
+                continue
+            seen.add(r.get("key"))
+            n = r.get("speeches")
+            where = r.get("where") or ""
+            line = "Spoke in: {0}{1}".format(r.get("title") or "a debate",
+                                           " ({0}{1})".format(where, ", {0} speeches".format(n) if isinstance(n, int) and n > 1 else "")
+                                           if where else "")
+            lines.append((r.get("date") or "", line, r.get("url")))
+        out[str(key)] = lines[:pol.EVENT_CAP]
+    return out
+
+
+def _live(cc, ed, site_dir, words, today):
+    """The country's bills whose next step is still to come, from its
+    edition's tracker; with `words`, only steps in that chamber."""
+    try:
+        items = pol._page_data(os.path.join(site_dir, ed, "tracker", "index.html")).get("items") or []
+    except Exception:                                       # noqa: BLE001
+        return []
+    t = today.isoformat() if hasattr(today, "isoformat") else str(today)
+    out = []
+    for it in items:
+        if it.get("type") != "bill" or not (it.get("next") or "") >= t or it.get("cc", cc) != cc:
+            continue
+        step = (it.get("next_label") or "").lower()
+        if words and not any(step.startswith(w) for w in words):
+            continue
+        out.append((it["next"], it.get("title") or "", it.get("next_label") or it.get("stage") or "", it.get("url"),
+                    [a for a in it.get("areas") or [] if isinstance(a, str)]))
+    return sorted(out)[:6]
+
+
+def _facts(card, post, since):
+    """The UK card's facts from a country card (src/member_cards.fields)."""
+    f = {}
+    if card.get("ct"):
+        f["ct"] = card["ct"]
+    if card.get("com"):
+        f["com"] = card["com"]
+    if card.get("grp"):
+        f["grp"] = card["grp"]
+    if card.get("int"):
+        f["int"] = card["int"]
+    if post:
+        f["post"] = post
+    if since:
+        f["since"] = since
+    return f
+
+
+
+def generic_bill_and_stage(d):
+    """(bill, stage) for any other country's division: under its bill's title
+    where the vote page names one, else the division's own title."""
+    title = (d.get("t") or "").strip()
+    bill = (d.get("g") or "").strip()
+    if bill:
+        return bill, (title if title and title != bill else "Division")
+    return pol.bill_and_stage(title or "A division")
+
+
+def edition_of(cc):
+    from src import country_site
+    return "latam" if cc in country_site.LATAM else cc
+
+
+def countries():
+    """The countries this builds: every vote page on the shared template."""
+    from src import country_votes as cv
+    return tuple(cv.COUNTRIES)
+
+
+def _slug(text):
+    from src import member_cards
+    return re.sub(r"[^a-z0-9]+", "-", member_cards.fold(text or "")).strip("-") or "members"
+
+
+def _sitting(data, roster, chamber):
+    """The member keys sitting in a chamber now: the member list's own flag;
+    for a chamber whose list keeps none, everyone recorded on its latest
+    division."""
+    flagged = {m.key for m in roster if m.chamber == chamber and m.current is True and not m.stub}
+    if flagged:
+        return flagged
+    keys = data.get("_keys") or []
+    latest = next((d for d in data["divisions"] if (d.get("c") or "") == chamber and d.get("p")), None)
+    if latest is None:
+        return set()
+    return {str(keys[p[0]]) for p in latest["p"] if p[0] < len(keys)}
+
+
+def gather(conn, cc, today, site_dir, prefix=False):
+    """[{chamber row, people: [person]}] for one country's chambers."""
+    import sqlite3
+    from src import country_votes as cv, member_cards, member_profiles as mp, parties
+    today = today.isoformat() if hasattr(today, "isoformat") else str(today)     # the editions take ISO text
+    data = cv.build(conn, cc, today)
+    conn.row_factory = sqlite3.Row
+    try:
+        roster = list(mp.roster(conn, mp.SPECS[cc]).by_key.values())
+    except Exception:                                       # noqa: BLE001
+        roster = []
+    conn.row_factory = sqlite3.Row
+    by_key = {m.key: m for m in roster}
+    posts = _posts(conn) if cc == "ca" else {}
+    speakers = False
+    try:
+        import importlib
+        speakers = bool(getattr(importlib.import_module("src.editions.{0}".format(cc)), "DEBATE_SPEAKERS", False))
+    except Exception:                                       # noqa: BLE001
+        speakers = False
+    debates = {}
+    if speakers:
+        try:
+            debates = _debates(conn, cc, today)
+        except Exception as exc:                            # noqa: BLE001
+            print("  [gap] {0} politicians: no debates ({1})".format(cc, exc))
+        finally:
+            conn.row_factory = sqlite3.Row
+    keys = [str(k) for k in data.get("_keys") or []]
+    index_of = {k: i for i, k in enumerate(keys)}
+    cards = data.get("cards") or {}
+    words, groups = data["words"], data["groups"]
+    rows_of = {}
+    for d in data["divisions"]:
+        for p in d["p"]:
+            rows_of.setdefault(p[0], []).append((d, p))
+    # Each country's own words for a Yes and a No (src/country_votes.side_of:
+    # "Za", "Pour", "Yea"), so its whipped votes are found, not only English ones.
+    def side_of(word, cc=cc):
+        return {"yea": "aye", "nay": "no"}.get(cv.side_of(cc, word) or "") or pol._SIDE.get(word)
+    lines = pol.party_lines(data, {}, side_of)
+    split = bill_and_stage if cc == "ca" else generic_bill_and_stage
+    chambers = list(data.get("chambers") or [])
+    for m in roster:
+        if m.chamber and m.current is True and m.chamber not in chambers:
+            chambers.append(m.chamber)
+    ed = edition_of(cc)
+    name = mp.country_name(cc)
+    sitting_of = {ch: _sitting(data, roster, ch) for ch in chambers}
+    # Sitting members no division names still get the card's facts.
+    missing = [(k, by_key[k].shown if k in by_key else k) for ks in sitting_of.values() for k in ks if k not in index_of]
+    try:
+        extra = member_cards.fields(conn, cc, missing, today) if missing else {}
+    except Exception:                                       # noqa: BLE001
+        extra = {}
+    finally:
+        conn.row_factory = sqlite3.Row
+    out = []
+    for chamber in chambers:
+        slug, label, title = CHAMBER_WORDS.get((cc, chamber), (_slug(chamber), chamber, "Member, " + chamber))
+        if prefix:
+            slug, label = "{0}-{1}".format(cc, slug), "{0} · {1}".format(name, label)
+        own = sum(1 for d in data["divisions"] if (d.get("c") or "") == chamber)
+        ch = {"slug": slug, "label": label, "code": cc, "chamber": chamber, "title": title,
+              "parliament": chamber, "kinds": ("debate",) if speakers else (),
+              "index": "/{0}/politicians.html".format(ed),
+              "live": _live(cc, ed, site_dir, LIVE_WORDS.get((cc, slug.split("-", 1)[-1] if prefix else slug)), today)}
+        people = []
+        for key in sitting_of[chamber]:
+            i = index_of.get(key)
+            m = data["members"][i] if i is not None else None
+            r = by_key.get(key)
+            card = cards.get(str(i), {}) if i is not None else extra.get(key, {})
+            votes = []
+            for d, p in rows_of.get(i, []) if i is not None else []:
+                bill, stage = split(d)
+                verdict = "good" if i in (d.get("wu") or []) else "bad" if i in (d.get("wa") or []) else None
+                votes.append({"d": d["d"], "bill": bill, "stage": stage, "word": words[p[1]] if p[1] < len(words) else "",
+                              "party": groups[p[2]] if isinstance(p[2], int) and p[2] < len(groups) else "",
+                              "v": verdict, "auto": bool(d.get("v") and d["v"].get("auto")) and verdict is not None,
+                              "reb": i in (d.get("rb") or []), "u": d.get("u"), "a": d.get("a") or [],
+                              "res": d.get("r"), "y": d.get("y"), "n": d.get("n")})
+            votes.sort(key=lambda v: v["d"] or "", reverse=True)
+            shown = (m[0] if m else None) or (r.shown if r else key)
+            party = (m[1] if m else None) or (r.party if r else "") or ""
+            seat = (m[3] if m else None) or (r.region if r else "") or ""
+            people.append({
+                "key": key, "slug": slug, "name": shown, "party": party, "seat": seat,
+                "colour": parties.info(party)[0] if party else None,
+                "votes": votes, "own": own, "took": len(votes),
+                "good": sum(1 for v in votes if v["v"] == "good"), "bad": sum(1 for v in votes if v["v"] == "bad"),
+                "rebels": sum(1 for v in votes if v["reb"]), "auto": any(v["auto"] for v in votes),
+                "facts": _facts(card, posts.get(key), _since(m[6] if m and len(m) > 6 else None)),
+                "chips": card.get("fca") or [], "fca_url": card.get("fcau"),
+                "events": {"debate": debates.get(key, [])}, "said": [],
+                "photo": pol._devolved_photo(cc, key), "bio": None,
+                "whip": pol.whip_record(i, rows_of.get(i, []), lines, words, groups, side_of) if i is not None else {"n": 0, "defied": []},
+            })
+        if not people:
+            continue
+        people.sort(key=lambda p: (p["name"].split()[-1].lower() if p["name"] else "", p["name"]))
+        ch["people"] = people
+        out.append(ch)
+    return out
+
+
+def index_spec(ed, site_dir):
+    """The index's words and links for an edition (src/politicians.index_page)."""
+    from src import country_site, member_profiles as mp
+    ccs = [cc for cc in country_site.members(ed) if cc in countries()]
+    name = "Latin America" if ed == "latam" else mp.country_name(ed)
+    debates = "" if ed != "ca" else " and the debates on our issues they spoke in"
+    return {
+        "base": "/{0}/politicians/".format(ed), "eyebrow": "{0} · Politicians".format(name),
+        "title": "Politician Profiles", "page_title": "Politician Profiles · {0} · CitizenGO staff".format(name),
+        "lang": "en", "placeholder": "Find by name, {0}".format(SEAT_WORD.get(ed, "seat or region")),
+        "constituencies": "/{0}/constituencies.html".format(ed)
+        if os.path.exists(os.path.join(site_dir, ed, "constituencies.html")) else None,
+        "votes": "/{0}-votes.html".format(ccs[0]) if len(ccs) == 1 else "/votes-countries.html",
+        "who": False, "postcode": False, "groups_page": None,
+        "foot": "Sitting members only. Each profile carries the member card, their votes on our issues{0}.".format(debates),
+    }
+
+
+def write(site_dir, conn, today=None, only=None):
+    """Every sitting member's profile and the index, per edition;
+    {"<cc>/<chamber>": pages}. A country that fails is left out (its edition
+    keeps its Member profiles link), never the rest."""
+    from src import home_page, member_cards
+    today = today or datetime.date.today()
+    done, by_ed = {}, {}
+    for cc in (only or countries()):
+        by_ed.setdefault(edition_of(cc), []).append(cc)
+    for ed, ccs in by_ed.items():
+        chambers = []
+        for cc in ccs:
+            try:
+                chambers += gather(conn, cc, today, site_dir, prefix=ed != cc)
+            except Exception as exc:                        # noqa: BLE001
+                print("  [gap] {0} politicians not built ({1})".format(cc, exc))
+        if not chambers:
+            continue
+        for ch in chambers:
+            folder = os.path.join(site_dir, ed, "politicians", ch["slug"])
+            os.makedirs(folder, exist_ok=True)
+            for person in ch["people"]:
+                rel = "{0}/politicians/{1}/{2}.html".format(ed, ch["slug"], re.sub(r"[^A-Za-z0-9_-]", "-", person["key"]))
+                page = member_cards.inject(pol.profile_page(person, ch))
+                with open(os.path.join(site_dir, rel), "w", encoding="utf-8") as handle:
+                    handle.write(home_page.wrap(page, rel))
+            done["{0}/{1}".format(ch["code"], ch["slug"])] = len(ch["people"])
+        rel = "{0}/politicians.html".format(ed)
+        with open(os.path.join(site_dir, rel), "w", encoding="utf-8") as handle:
+            handle.write(home_page.wrap(pol.index_page(chambers, site_dir, index_spec(ed, site_dir)), rel))
+    return done

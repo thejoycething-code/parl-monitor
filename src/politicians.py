@@ -49,12 +49,20 @@ CHAMBERS = (
     ("ms", "MSs", "sd", None, "Member of the Senedd", "Senedd"),
     ("mlas", "MLAs", "ni", None, "Member of the Legislative Assembly", "Northern Ireland Assembly"),
 )
-VOTE_PAGE = {"uk": "/uk-votes.html", "sp": "/sp-votes.html", "sd": "/sd-votes.html", "ni": "/ni-votes.html"}
+VOTE_PAGE = {"uk": "/uk-votes.html", "sp": "/sp-votes.html", "sd": "/sd-votes.html", "ni": "/ni-votes.html",
+             "ca": "/ca-votes.html"}       # Canada: src/country_politicians.py (8 November 2026)
 COLUMN = {0: "++", 1: "+", 2: "0", 3: "-", 4: "--"}
 EVENT_KINDS = (("debate", "Debates"), ("pq", "Questions"), ("edm", "EDMs"))
 BIOS = os.path.join(ROOT, "data", "bios.json")          # tools/fetch_bios.py: Wikidata facts and Wikipedia's lead
 EVENT_CAP = 300
 HIDDEN = {11}                                       # migration: matched, never shown
+
+
+def js(value, **kw):
+    """JSON for an inline <script>: a '</' in a member's name or a source's
+    text can never close the script (names come from many parliaments'
+    feeds since 8 November 2026)."""
+    return json.dumps(value, **kw).replace("</", "<\\/").replace("<!--", "\\u003c!--")
 
 
 def e(text):
@@ -297,10 +305,11 @@ def devolved_facts(conn):
 # their party's line is evidence of willingness to defy the whip; none in
 # UNLIKELY_AFTER or more whipped votes makes it unlikely; fewer is no evidence yet.
 WHIP_SHARE, WHIP_MIN, UNLIKELY_AFTER = 0.9, 10, 40
-_SIDE = {"Aye": "aye", "Content": "aye", "Yes": "aye", "For": "aye", "No": "no", "Not content": "no", "Against": "no"}
+_SIDE = {"Aye": "aye", "Content": "aye", "Yes": "aye", "For": "aye", "Yea": "aye",
+         "No": "no", "Not content": "no", "Against": "no", "Nay": "no"}
 
 
-def party_lines(data, notes):
+def party_lines(data, notes, side_of=None):
     """{division key: {party: 'aye' | 'no'}} for the votes that look whipped."""
     words, groups = data["words"], data["groups"]
     out = {}
@@ -309,7 +318,7 @@ def party_lines(data, notes):
             continue
         tally = {}
         for p in d["p"]:
-            side = _SIDE.get(words[p[1]] if p[1] < len(words) else "")
+            side = (side_of or _SIDE.get)(words[p[1]] if p[1] < len(words) else "")
             g = groups[p[2]] if isinstance(p[2], int) and p[2] < len(groups) else ""
             if side and g:
                 tally.setdefault(g, {"aye": 0, "no": 0})[side] += 1
@@ -320,13 +329,13 @@ def party_lines(data, notes):
     return out
 
 
-def whip_record(i, rows, lines, words, groups):
+def whip_record(i, rows, lines, words, groups, side_of=None):
     """{n: whipped votes, defied: [(date, title)]} for member index i."""
     n, defied = 0, []
     for d, p in rows:
         line = lines.get(d["k"]) or {}
         g = groups[p[2]] if isinstance(p[2], int) and p[2] < len(groups) else ""
-        side = _SIDE.get(words[p[1]] if p[1] < len(words) else "")
+        side = (side_of or _SIDE.get)(words[p[1]] if p[1] < len(words) else "")
         if g in line and side:
             n += 1
             if side != line[g]:
@@ -639,14 +648,14 @@ def card_input(person, ch):
     return {"name": person["name"], "photo": _photo_src(photo), "credit": credit,
             "party": person["party"], "colour": person["colour"],
             "seat": person["seat"], "chamber": ch["parliament"], "since": since,
-            "post": f.get("post") or ("Backbencher" if ch["slug"] == "mps" and f else None),
+            "post": f.get("post") or ("Backbencher" if ch["slug"] == "mps" and ch["code"] == "uk" and f else None),
             "groups": f.get("grp") or [],
             "spoke": _spoke(person),
             "interests": f.get("int"), "committees": f.get("com"), "contact": f.get("ct"),
             "took": [person["took"], person["own"]], "good": person["good"], "bad": person["bad"],
             "auto": person["auto"], "rebels": person["rebels"], "fca": person["chips"],
-            "fcaUrl": {"mps": "/5ca.html", "peers": "/5ca-peers.html"}.get(ch["slug"]),
-            "lines": lines, "back": "/politicians.html#" + ch["slug"]}
+            "fcaUrl": person.get("fca_url") or ({"mps": "/5ca.html", "peers": "/5ca-peers.html"}.get(ch["slug"]) if ch["code"] == "uk" else None),
+            "lines": lines, "back": ch.get("index", "/politicians.html") + "#" + ch["slug"]}
 
 
 def _votes_tab(person, ch):
@@ -698,7 +707,7 @@ def _votes_tab(person, ch):
         empty = "Sinn Féin MPs don't take their seats at Westminster, so they never vote there."
     body = (filt + cards) if votes else '<p class="pp-empty">' + empty + '</p>'
     note = ('<p class="pp-note">The divisions, positions and verdicts are the {0} vote page\'s own (<a href="{1}">every division</a>). '
-            '{2}</p>').format(e(ch["parliament"]), VOTE_PAGE[ch["code"]],
+            '{2}</p>').format(e(ch["parliament"]), VOTE_PAGE.get(ch["code"], "/{0}-votes.html".format(ch["code"])),
                               "* An automatic verdict from our settled positions, not signed off." if person["auto"] else "")
     return ('<section data-pane="votes">' + live_html +
             '<div class="pp-div">The record · {0} vote{1}{2}</div>'.format(len(votes), "" if len(votes) == 1 else "s", ", " + span if span else "") +
@@ -954,6 +963,8 @@ def profile_page(person, ch):
         _loyalty_card(person, ch), _committees_card(person), _interests_card(person, ch))
     counts = {k: len((person["events"] or {}).get(k) or []) for k, _l in EVENT_KINDS}
     kinds = [(k, label) for k, label in EVENT_KINDS if not (k == "edm" and ch["slug"] != "mps")]      # EDMs are the Commons' alone
+    if ch.get("kinds") is not None:                     # a parliament with its own set (Canada: debates only)
+        kinds = [(k, label) for k, label in EVENT_KINDS if k in ch["kinds"]]
     tabs = [("overview", "Overview", ""), ("timeline", "Timeline", "")] + [("votes", "Votes", len(person["votes"]))] + [
         (k, label, counts[k] if person["events"] is not None else "") for k, label in kinds] + [("bio", "Biography", "")]
     bar = '<nav class="pp-tabs" role="tablist">' + "".join(
@@ -966,7 +977,7 @@ def profile_page(person, ch):
             "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*/" + PAGE_CSS + "</style>"
             "<!--__MEMBER_CARD__--></head><body>"
             '<div id="pp-card"></div>' + bar + body +
-            "<script>window.PP_CARD = " + json.dumps(card_input(person, ch), ensure_ascii=False) + ";" + PAGE_JS + "</script></body></html>")
+            "<script>window.PP_CARD = " + js(card_input(person, ch), ensure_ascii=False) + ";" + PAGE_JS + "</script></body></html>")
     return brand.inject(page)
 
 
@@ -1008,7 +1019,7 @@ INDEX_JS = r"""
     n.textContent = rows.length + ' of ' + c.people.length;
     grid.innerHTML = rows.map(function(p){
       var ini = p[1].split(/\s+/).filter(function(w){ return /^[A-Za-zÀ-ÿ]/.test(w) && !/^(Mr|Mrs|Ms|Miss|Dr|Sir|Dame|Lord|Lady|Baroness|Baron|Viscount|Earl|The|Rt|Hon|Professor|Prof)\.?$/i.test(w); }).slice(0, 2).map(function(w){ return w[0]; }).join('');
-      return '<a class="pi-c" href="/politicians/' + cur + '/' + p[0].replace(/[^A-Za-z0-9_-]/g, '-') + '.html"><span class="pi-av">' + esc(ini) +
+      return '<a class="pi-c" href="' + (window.PI_BASE || '/politicians/') + cur + '/' + p[0].replace(/[^A-Za-z0-9_-]/g, '-') + '.html"><span class="pi-av">' + esc(ini) +
         (p[6] ? '<img loading="lazy" alt="" src="' + esc(p[6]) + '" onerror="this.remove()">' : '') + '</span><span><b>' + esc(p[1]) + '</b><small>' +
         (typeof ptag === 'function' ? ptag(p[2]) : esc(p[2]) + ' · ') + esc(p[3]) + '</small></span><span class="pi-s">' +
         (p[4] ? '<span class="g">' + p[4] + ' good</span><br>' : '') + (p[5] ? '<span class="b">' + p[5] + ' bad</span>' : '') + '</span></a>';
@@ -1018,7 +1029,7 @@ INDEX_JS = r"""
     cur = slug; tabs.forEach(function(t){ t.classList.toggle('on', t.dataset.c === slug); });
     var parties = Array.from(new Set(D[slug].people.map(function(p){ return p[2]; }))).filter(Boolean).sort();
     party.innerHTML = '<option value="">All parties</option>' + parties.map(function(p){ return '<option>' + esc(p) + '</option>'; }).join('');
-    who.hidden = slug !== 'mps'; who.value = '';
+    who.hidden = slug !== 'mps' || window.PI_WHO === false; who.value = '';
     document.getElementById('pi-votes').href = D[slug].votes;
     try { history.replaceState(null, '', '#' + slug); } catch (e) {}
     draw();
@@ -1038,7 +1049,7 @@ INDEX_JS = r"""
   // A postcode finds the seat (S1, 25 October 2026): postcodes.io, ONS data.
   var pcSeat = '', PC = /^[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i, pcNote = document.getElementById('pi-pc');
   q.addEventListener('input', function(){ var v = q.value.trim(); pcSeat = ''; if (pcNote) pcNote.innerHTML = '';
-    if (!PC.test(v)) { draw(); return; }
+    if (window.PI_PC === false || !PC.test(v)) { draw(); return; }
     fetch('https://api.postcodes.io/postcodes/' + encodeURIComponent(v)).then(function(r){ return r.json(); }).then(function(j){
       var r = j && j.result; if (!r) { draw(); return; }
       var seat = r.parliamentary_constituency_2024 || r.parliamentary_constituency || '';
@@ -1046,41 +1057,59 @@ INDEX_JS = r"""
       if (pcNote) pcNote.innerHTML = 'Postcode ' + esc(v.toUpperCase()) + ': <a href="/constituencies/' + seat.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.html">' + esc(seat) + ' →</a>';
       draw(); }).catch(draw); });
   var start = (location.hash || '').slice(1);
-  open(D[start] ? start : 'mps');
+  open(D[start] ? start : (D.mps ? 'mps' : tabs[0].dataset.c));
 })();
 """
 
 
-def index_page(chambers, site_dir):
+# Westminster's index (the default); a country's own index passes its own
+# (src/country_politicians.py: Canada, 8 November 2026).
+UK_INDEX = {
+    "base": "/politicians/", "eyebrow": "Politicians", "title": "Politician Profiles",
+    "page_title": "Politician Profiles · CitizenGO staff", "lang": "en-GB",
+    "placeholder": "Find by name, seat or postcode", "constituencies": "/constituencies.html",
+    "votes": "/uk-votes.html", "who": True, "postcode": True, "groups_page": "5ca.html",
+    "foot": "Sitting members only. Each profile carries the member card, their votes on our issues and, for "
+            "Westminster, their debates, questions and early day motions.",
+}
+
+
+def index_page(chambers, site_dir, country=None):
     from src import brand, parties
-    data, groups = {}, (_page_data(os.path.join(site_dir, "5ca.html")).get("groups") or {})
+    c = dict(UK_INDEX, **(country or {}))
+    groups = (_page_data(os.path.join(site_dir, c["groups_page"])).get("groups") or {}) if c.get("groups_page") else {}
+    data = {}
     for ch in chambers:
         # A devolved chamber's photos are thumbnails (data URIs): the index
         # fetches its chamber's pack once (p[6] stays empty) rather than carry
         # them all; Westminster's are links to the Members API, as before.
         devolved = ch["code"] != "uk"
-        data[ch["slug"]] = {"votes": VOTE_PAGE[ch["code"]], "people": [
+        data[ch["slug"]] = {"votes": VOTE_PAGE.get(ch["code"], "/{0}-votes.html".format(ch["code"])), "people": [
             [p["key"], p["name"], p["party"], p["seat"], p["good"], p["bad"], None if devolved else _photo_src(p["photo"])]
             for p in ch["people"]]}
         if devolved and any(p["photo"] for p in ch["people"]):
             data[ch["slug"]]["pack"] = photo_pack(ch["code"])
     tabs = '<nav class="pi-tabs" role="tablist">' + "".join(
         '<button data-c="{0}" role="tab">{1}<em>{2}</em></button>'.format(ch["slug"], e(ch["label"]), len(ch["people"])) for ch in chambers) + '</nav>'
-    bar = ('<div class="pi-bar"><input id="pi-q" type="search" placeholder="Find by name, seat or postcode" aria-label="Find a politician">'
-           '<select id="pi-party" aria-label="Party"></select><select id="pi-who" aria-label="Who"><option value="">Everyone</option>'
+    who = ('<select id="pi-who" aria-label="Who"><option value="">Everyone</option>'
            '<option value="cabinet">Cabinet</option><option value="shadow">Shadow Cabinet</option><option value="ministers">All ministers</option>'
-           '<option value="marginal">Marginal seats</option></select><span class="n" id="pi-n"></span>'
-           '<a class="n" href="/constituencies.html" style="margin-left:auto;color:#2F6FE0">Constituencies →</a></div>'
+           '<option value="marginal">Marginal seats</option></select>') if c["who"] else '<select id="pi-who" aria-label="Who" hidden></select>'
+    bar = ('<div class="pi-bar"><input id="pi-q" type="search" placeholder="' + e(c["placeholder"]) + '" aria-label="Find a politician">'
+           '<select id="pi-party" aria-label="Party"></select>' + who + '<span class="n" id="pi-n"></span>'
+           + ('<a class="n" href="' + e(c["constituencies"]) + '" style="margin-left:auto;color:#2F6FE0">Constituencies →</a>' if c.get("constituencies") else "")
+           + '</div>'
            '<p class="n" id="pi-pc" style="margin:-.4rem 0 .8rem"></p>')
-    page = ("<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\">"
-            "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Politician Profiles · CitizenGO staff</title>"
+    flags = "" if c is UK_INDEX or (c["base"] == UK_INDEX["base"]) else (
+        "\nwindow.PI_BASE = " + js(c["base"]) + ";\nwindow.PI_WHO = " + json.dumps(bool(c["who"])) +
+        ";\nwindow.PI_PC = " + json.dumps(bool(c["postcode"])) + ";")
+    page = ("<!doctype html><html lang=\"" + e(c["lang"]) + "\"><head><meta charset=\"utf-8\">"
+            "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>" + e(c["page_title"]) + "</title>"
             "<link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap\" rel=\"stylesheet\">"
             "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*//*__PARTY_CSS__*/" + INDEX_CSS + "</style></head><body>" +
-            brand.header("Politicians", "Politician Profiles") + tabs + bar + '<div class="pi-grid" id="pi-grid"></div>'
-            '<p class="pi-foot">Sitting members only. Each profile carries the member card, their votes on our issues and, for '
-            'Westminster, their debates, questions and early day motions. <a id="pi-votes" href="/uk-votes.html">Every division on our issues →</a></p>'
-            "<script>/*__PARTY_JS__*/\nwindow.PI_DATA = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) +
-            ";\nwindow.PI_GROUPS = " + json.dumps(groups, separators=(",", ":")) + ";" + INDEX_JS + "</script></body></html>")
+            brand.header(e(c["eyebrow"]), e(c["title"])) + tabs + bar + '<div class="pi-grid" id="pi-grid"></div>'
+            '<p class="pi-foot">' + e(c["foot"]) + ' <a id="pi-votes" href="' + e(c["votes"]) + '">Every division on our issues →</a></p>'
+            "<script>/*__PARTY_JS__*/\nwindow.PI_DATA = " + js(data, ensure_ascii=False, separators=(",", ":")) +
+            ";\nwindow.PI_GROUPS = " + js(groups, separators=(",", ":")) + ";" + flags + INDEX_JS + "</script></body></html>")
     return parties.inject(brand.inject(page))
 
 

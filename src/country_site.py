@@ -250,10 +250,14 @@ def edition(code):
     # menu side bar doesn't follow the UK structure as it should"): Tools, then
     # Parliament & Government (home_page.GOVERNMENT), each page only where the
     # edition has it. The edition's own extras sit beside their UK neighbours.
-    if _has(code, os.path.join("members", "index.html")):
+    if _has(code, "politicians.html"):
+        # The UK's Politician Profiles design (src/country_politicians.py,
+        # 8 November 2026: Canada) replaces the old Markdown profiles' link.
+        tools.insert(1, ("☺", "Politician Profiles", base + "politicians.html", None, False))
+    elif _has(code, os.path.join("members", "index.html")):
         tools.insert(1, ("☺", "Member profiles", base + "members/index.html", None, False))
     if _has(code, "constituencies.html"):        # 28 October 2026 (src/ca_constituencies.py), after profiles as the UK's
-        tools.insert(2 if tools[1][1] == "Member profiles" else 1, ("⌂", "Constituencies", base + "constituencies.html", None, False))
+        tools.insert(2 if tools[1][1] in ("Member profiles", "Politician Profiles") else 1, ("⌂", "Constituencies", base + "constituencies.html", None, False))
     if _has(code, "elections.html"):             # 28 October 2026 (src/country_elections_page.py): the UK's place, before 5CA
         at = next((i for i, t in enumerate(tools) if t[1].startswith("5CA")), len(tools))
         tools.insert(at, ("☑", "Elections", base + "elections.html", None, False))
@@ -334,8 +338,10 @@ def country_active(ed, rest):
         return _tool(ed, "Debate packs")
     if rest.startswith("vote-briefs"):
         return _tool(ed, "Vote briefs")
+    if rest == "politicians.html" or rest.startswith("politicians/"):
+        return _tool(ed, "Politician Profiles")
     if rest.startswith("members/"):
-        return _tool(ed, "Member profiles")
+        return _tool(ed, "Politician Profiles", "Member profiles")
     return None
 
 
