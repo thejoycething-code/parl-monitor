@@ -15,10 +15,10 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## 5CA placement
 
-- abortion (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- abortion (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 20 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 20 months ago; strong (recorded vote, signed reading)).
@@ -65,9 +65,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1045 of 1146 recorded vote(s) (89 absent, 12 present, not voting), 2025-11-05 to 2026-04-17.
+- **Plenary votes** (derived): cast a vote in 1012 of 1112 recorded vote(s) (89 absent, 11 present, not voting), 2025-11-06 to 2026-04-17.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Sejm's records list ABSENT and PRESENT (present, not voting)); the 365 days to 2026-10-22. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Sejm's records list ABSENT and PRESENT (present, not voting)); the 365 days to 2026-11-06. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

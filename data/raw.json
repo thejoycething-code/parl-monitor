@@ -3153,7 +3153,7 @@
       "sha256": "4dc66f1190b2a5b3421f47ed92b6b52cb8a166a0ee711489de6eeae63ecda12c"
     },
     "2026-11-08": {
-      "bytes": 5058559,
+      "bytes": 12839773,
       "feeds": [
         "be-rollcalls",
         "bills",
@@ -3163,15 +3163,25 @@
         "division",
         "edm",
         "hansard",
+        "member-intel",
+        "pl-agenda",
+        "pl-chamber",
+        "pl-govdocs",
+        "pl-ministers",
+        "pl-petitions",
+        "pl-pq-answers",
+        "pl-regional-agenda",
+        "pl-regions",
+        "pl-rollcalls",
         "pq",
         "si",
         "whatson",
         "wms"
       ],
-      "files": 2221,
+      "files": 2723,
       "published_by": "local",
-      "published_utc": "2026-11-08T03:35:32Z",
-      "sha256": "b6e155634517444442249c68eae23cbfff1bc722ec3e122a3426f71b8ec76347"
+      "published_utc": "2026-11-08T04:23:19Z",
+      "sha256": "d8e60d9e95d7b8cd358797425969889646a064f61b78415ccf1e75399d6a3a46"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

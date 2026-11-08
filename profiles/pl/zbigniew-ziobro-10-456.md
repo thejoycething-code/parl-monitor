@@ -20,12 +20,12 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## Party history
 
-- Recorded at votes in the store: PiS (first 13 November 2023, last 22 October 2026).
+- Recorded at votes in the store: PiS (first 13 November 2023, last 6 November 2026).
 
-## Votes on our ground (411)
+## Votes on our ground (420)
 
-Recorded positions (411): “ABSENT” 392, “YES” 10, “NO” 9.
-By area (every vote): abortion: “ABSENT” 25; conversion practices: “ABSENT” 6; sex-based rights: “ABSENT” 13; parental rights and education: “ABSENT” 130, “NO” 1; free speech and civil liberties: “ABSENT” 129, “NO” 6; religious freedom: “ABSENT” 13, “YES” 2; marriage and family: “ABSENT” 123; surrogacy and embryology: “YES” 3, “NO” 2, “ABSENT” 1; organ donation: “ABSENT” 1; watched only: “YES” 5, “ABSENT” 2.
+Recorded positions (420): “ABSENT” 401, “YES” 10, “NO” 9.
+By area (every vote): abortion: “ABSENT” 25; conversion practices: “ABSENT” 6; sex-based rights: “ABSENT” 13; parental rights and education: “ABSENT” 135, “NO” 1; free speech and civil liberties: “ABSENT” 129, “NO” 6; religious freedom: “ABSENT” 13, “YES” 2; marriage and family: “ABSENT” 127; surrogacy and embryology: “YES” 3, “NO” 2, “ABSENT” 1; organ donation: “ABSENT” 1; watched only: “YES” 5, “ABSENT” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 19 vote(s): with their party's majority 19, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0.
 
@@ -33,6 +33,15 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 6 Nov 2026 | ABSENT | PiS (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 18 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Prawo o szkolnictwie wyż…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=68&NrGlosowania=69) · bill's areas | marriage and family, tier 2 |
+| 6 Nov 2026 | ABSENT | PiS (at the vote) | [poprawka 3; on: Pkt. 18 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce oraz niekt…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=68&NrGlosowania=68) · bill's areas | marriage and family, tier 2 |
+| 6 Nov 2026 | ABSENT | PiS (at the vote) | [poprawka 2; on: Pkt. 18 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce oraz niekt…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=68&NrGlosowania=67) · bill's areas | marriage and family, tier 2 |
+| 6 Nov 2026 | ABSENT | PiS (at the vote) | [poprawka 1; on: Pkt. 18 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce oraz niekt…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=68&NrGlosowania=66) · bill's areas | marriage and family, tier 2 |
+| 6 Nov 2026 | ABSENT | PiS (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 5 Sprawozdanie Komisji o rządowym projekcie ustawy zmieniającej ustawę o zmianie ustawy o syste…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=68&NrGlosowania=61) | parental rights and education, tier 2 |
+| 6 Nov 2026 | ABSENT | PiS (at the vote) | [poprawka 2; on: Pkt. 5 Sprawozdanie Komisji o rządowym projekcie ustawy zmieniającej ustawę o zmianie ustawy o systemie oświaty oraz niektó…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=68&NrGlosowania=60) | parental rights and education, tier 2 |
+| 6 Nov 2026 | ABSENT | PiS (at the vote) | [wniosek mniejszości 2; on: Pkt. 5 Sprawozdanie Komisji o rządowym projekcie ustawy zmieniającej ustawę o zmianie ustawy o systemie oświaty…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=68&NrGlosowania=59) | parental rights and education, tier 2 |
+| 6 Nov 2026 | ABSENT | PiS (at the vote) | [wniosek mniejszości 1; on: Pkt. 5 Sprawozdanie Komisji o rządowym projekcie ustawy zmieniającej ustawę o zmianie ustawy o systemie oświaty…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=68&NrGlosowania=58) | parental rights and education, tier 2 |
+| 6 Nov 2026 | ABSENT | PiS (at the vote) | [poprawka 1; on: Pkt. 5 Sprawozdanie Komisji o rządowym projekcie ustawy zmieniającej ustawę o zmianie ustawy o systemie oświaty oraz niektó…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=68&NrGlosowania=57) | parental rights and education, tier 2 |
 | 22 Oct 2026 | ABSENT | PiS (at the vote) | [poprawka 7; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=241) | parental rights and education, tier 2 |
 | 22 Oct 2026 | ABSENT | PiS (at the vote) | [poprawki nr 6 i 8; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=240) | parental rights and education, tier 2 |
 | 22 Oct 2026 | ABSENT | PiS (at the vote) | [poprawka 4; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=239) | parental rights and education, tier 2 |
@@ -44,23 +53,14 @@ The latest 20:
 | 20 Oct 2026 | ABSENT | PiS (at the vote) | [wniosek mniejszości 2; on: Pkt. 3 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu l…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=8) · **watched** | abortion, tier 1 |
 | 20 Oct 2026 | ABSENT | PiS (at the vote) | [wniosek mniejszości 1; on: Pkt. 3 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu l…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=7) · **watched** | abortion, tier 1 |
 | 20 Oct 2026 | ABSENT | PiS (at the vote) | [poprawka 1; on: Pkt. 3 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=6) · **watched** | abortion, tier 1 |
-| 20 Oct 2026 | ABSENT | PiS (at the vote) | [wniosek o odrzucenie w całości projektu.; on: Pkt. 3 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o planowaniu rodzin…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=5) · **watched** | abortion, tier 1 |
-| 20 Oct 2026 | ABSENT | PiS (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 2 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy - Kodeks karny (druki nr 6…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=4) · **watched** · bill's areas | abortion, tier 1 |
-| 20 Oct 2026 | ABSENT | PiS (at the vote) | [wniosek o odrzucenie w całości projektu.; on: Pkt. 2 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy - Kodeks karny (dru…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=3) · **watched** · bill's areas | abortion, tier 1 |
-| 20 Oct 2026 | ABSENT | PiS (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 3 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o planowaniu rodziny, ochr…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=10) · **watched** | abortion, tier 1 |
-| 18 Sep 2026 | ABSENT | PiS (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 14 Sprawozdanie Komisji o poselskim projekcie ustawy o wychowaniu patriotycznym zmieniającej ni…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=65&NrGlosowania=99) | parental rights and education, tier 2 |
-| 18 Sep 2026 | ABSENT | PiS (at the vote) | [wniosek mniejszości 7; on: Pkt. 14 Sprawozdanie Komisji o poselskim projekcie ustawy o wychowaniu patriotycznym zmieniającej niektóre ustaw…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=65&NrGlosowania=98) | parental rights and education, tier 2 |
-| 18 Sep 2026 | ABSENT | PiS (at the vote) | [poprawka 9; on: Pkt. 14 Sprawozdanie Komisji o poselskim projekcie ustawy o wychowaniu patriotycznym zmieniającej niektóre ustawy (druki nr…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=65&NrGlosowania=97) | parental rights and education, tier 2 |
-| 18 Sep 2026 | ABSENT | PiS (at the vote) | [poprawka 6; on: Pkt. 14 Sprawozdanie Komisji o poselskim projekcie ustawy o wychowaniu patriotycznym zmieniającej niektóre ustawy (druki nr…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=65&NrGlosowania=96) | parental rights and education, tier 2 |
-| 18 Sep 2026 | ABSENT | PiS (at the vote) | [poprawka 5; on: Pkt. 14 Sprawozdanie Komisji o poselskim projekcie ustawy o wychowaniu patriotycznym zmieniającej niektóre ustawy (druki nr…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=65&NrGlosowania=95) | parental rights and education, tier 2 |
 
-391 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+400 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 0 of 2513 recorded vote(s) (2513 absent), 2025-11-05 to 2026-10-22.
+- **Plenary votes** (derived): cast a vote in 0 of 2576 recorded vote(s) (2576 absent), 2025-11-06 to 2026-11-06.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Sejm's records list ABSENT and PRESENT (present, not voting)); the 365 days to 2026-10-22. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Sejm's records list ABSENT and PRESENT (present, not voting)); the 365 days to 2026-11-06. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -185,6 +185,17 @@
 "10/3267": "10/3267",
 "10/3268": "10/3268",
 "10/3278": "10/3278",
+"10/3292": "10/3278",
+"10/3292-A": "10/3278",
+"10/3303": "10/3231",
+"10/3303-A": "10/3231",
+"10/3306": "10/3306",
+"10/3309": "10/3309",
+"10/3317": "10/3317",
+"10/3318": "10/3318",
+"10/3319": "10/3319",
+"10/3326": "10/2621",
+"10/3335": "10/3335",
 "10/343": "10/343",
 "10/376": "10/319",
 "10/384": "10/384",
@@ -1733,6 +1744,72 @@
 "term": 10,
 "tier": 2,
 "title": "Rządowy projekt ustawy zmieniającej ustawę o zmianie ustawy o systemie oświaty oraz niektórych innych ustaw oraz ustawę o rynku pracy i służbach zatrudnienia"
+},
+{
+"areas": "[2]",
+"document_type": "projekt ustawy",
+"matched_terms": "[\"hospicj*\"]",
+"number": "3306",
+"process_key": "10/3306",
+"start_date": "2026-10-21",
+"term": 10,
+"tier": 2,
+"title": "Komisyjny projekt ustawy o zmianie ustawy o referendum ogólnokrajowym"
+},
+{
+"areas": "[6]",
+"document_type": "projekt ustawy",
+"matched_terms": "[\"prawo oświatowe\"]",
+"number": "3309",
+"process_key": "10/3309",
+"start_date": "2026-09-04",
+"term": 10,
+"tier": 2,
+"title": "Poselski projekt ustawy o zmianie ustawy - Prawo oświatowe"
+},
+{
+"areas": "[6]",
+"document_type": "wniosek",
+"matched_terms": "[\"Rzecznik* Praw Dziecka\", \"praw* dziecka\"]",
+"number": "3317",
+"process_key": "10/3317",
+"start_date": "2026-09-23",
+"term": 10,
+"tier": 2,
+"title": "Przedstawiony przez grupę senatorów wniosek w sprawie odwołania Moniki Horny-Cieślak ze stanowiska Rzecznika Praw Dziecka"
+},
+{
+"areas": "[6]",
+"document_type": "wniosek",
+"matched_terms": "[\"Rzecznik* Praw Dziecka\", \"praw* dziecka\"]",
+"number": "3318",
+"process_key": "10/3318",
+"start_date": "2026-10-06",
+"term": 10,
+"tier": 2,
+"title": "Poselski wniosek o odwołanie Pani Moniki Horny-Cieślak ze stanowiska Rzecznika Praw Dziecka"
+},
+{
+"areas": "[7]",
+"document_type": "sprawozdanie",
+"matched_terms": "[\"Pegasus*\"]",
+"number": "3319",
+"process_key": "10/3319",
+"start_date": "2026-11-05",
+"term": 10,
+"tier": 2,
+"title": "Sprawozdanie Komisji Śledczej do zbadania legalności, prawidłowości oraz celowości czynności operacyjno-rozpoznawczych podejmowanych m.in. z wykorzystaniem oprogramowania Pegasus przez członków Rady Ministrów, służby specjalne, Policję, organy kontroli skarbowej oraz celno-skarbowej, organy powołane do ścigania przestępstw i prokuraturę w okresie od dnia 16 listopada 2015 r. do dnia 20 listopada 2023 r."
+},
+{
+"areas": "[5, 9]",
+"document_type": "projekt ustawy",
+"matched_terms": "[\"przemoc* domow*\", \"Kodeks* rodzinn*\"]",
+"number": "3335",
+"process_key": "10/3335",
+"start_date": "2026-11-05",
+"term": 10,
+"tier": 2,
+"title": "Rządowy projekt ustawy o zmianie ustawy - Kodeks rodzinny i opiekuńczy oraz niektórych innych ustaw"
 }
 ]
 }
