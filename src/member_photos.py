@@ -366,8 +366,16 @@ def _page_photo(pattern, base="", page_fmt=None, flags=re.I):
             src = "https:" + src
         elif src.startswith("/"):
             src = (base or "{0.scheme}://{0.netloc}".format(urlsplit(page))) + src
-        return src, page
+        return _ascii_url(src), page
     return fn
+
+
+def _ascii_url(url):
+    """A page's image URL as it can be requested: non-ASCII characters
+    percent-encoded as UTF-8, what is already encoded kept (8 November 2026:
+    the House names BlanchetYves-François_BQ.jpg, which failed the request
+    and, as the host's first strike, left www.ourcommons.ca for the run)."""
+    return quote(url, safe=":/?#[]@!$&'()*+,;=%~")
 
 
 OG_IMAGE = r'<meta[^>]+property="og:image"[^>]+content="([^"]+)"'

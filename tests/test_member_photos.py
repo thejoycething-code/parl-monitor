@@ -299,6 +299,17 @@ class FetchTests(Base):
                          ("house-of-commons", self.HOUSE_IMG, self.HOUSE_PAGE))
         self.assertFalse(any("wikidata" in u or "openparliament" in u for u in client.calls))
 
+    def test_a_portrait_named_with_an_accent_is_percent_encoded(self):
+        img = ("https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/"
+               "BlanchetYves-Fran%C3%A7ois_BQ.jpg")
+        client = FakeClient(dict(self.SENATE, **{
+            self.HOUSE_PAGE: '<img src="/Content/Parliamentarians/Images/OfficialMPPhotos/45/'
+                             'BlanchetYves-Fran\u00e7ois_BQ.jpg">', img: JPEG + b"yf"}))
+        got = self.run_country(client, "ca")
+        self.assertEqual(got["fetched"], 2)
+        self.assertIn(img, client.calls)
+        self.assertEqual(mph._ascii_url(img), img)            # already encoded: kept
+
     def test_canadian_house_page_without_portrait_takes_commons_and_a_gap(self):
         # No portrait on the page: the Commons fallback is asked; Wikidata
         # unreadable is a gap for the House and never costs the Senate's photos.
