@@ -111,7 +111,7 @@ def wd_url(cc, chamber=None):
 
 class HeldHostsTests(unittest.TestCase):
     def test_the_hosts_we_must_never_ask(self):
-        for url in ("https://www.ourcommons.ca/Content/x.jpg", "https://www.noscommunes.ca/x",
+        for url in ("https://www.noscommunes.ca/x",
                     "https://www.parl.ca/x", "https://www.aph.gov.au/x",
                     "https://parlinfo.aph.gov.au/x", "https://www.nrsr.sk/web/x"):
             self.assertTrue(mph.held(url), url)
@@ -123,6 +123,8 @@ class HeldHostsTests(unittest.TestCase):
         self.assertEqual(mph.HOST_STRIKE_LIMIT["www.senato.it"], 1)
         self.assertIsNone(mph.held("https://www.nrsr.sk/opendata/x"))
         self.assertIsNone(mph.held("https://sencanada.ca/media/x.jpg"))
+        # 8 November 2026: www.ourcommons.ca answers again; its portraits are asked.
+        self.assertIsNone(mph.held("https://www.ourcommons.ca/Content/x.jpg"))
 
     def test_hcdn_is_the_minis_only(self):
         url = "https://parlamentaria.hcdn.gob.ar/image/1.png"
@@ -133,7 +135,7 @@ class HeldHostsTests(unittest.TestCase):
         client = FakeClient({})
         g = mph._Guarded(client, YesRobots(), __import__("threading").Lock())
         with self.assertRaises(mph.Held):
-            g.get_bytes("https://www.ourcommons.ca/x.jpg", "f", "s")
+            g.get_bytes("https://www.parl.ca/x.jpg", "f", "s")
         self.assertEqual(client.calls, [])
 
     def test_no_usable_route_builds_a_url_on_a_held_host(self):
@@ -185,22 +187,28 @@ class RouteTableTests(unittest.TestCase):
                      ("sk", "narodna-rada-sr"), ("mx", "camara-de-diputados")):
             self.assertIn(want, held)
 
-    def test_canada_house_is_wikimedia_commons_since_22_october(self):
-        # 22 October 2026 (Chris, 'Build all 4'): the House's own portraits stay
-        # unread (ourcommons.ca refuses us); free Commons files, each with its credit.
+    def test_canada_house_is_official_first_commons_after(self):
+        # 8 November 2026 (Chris, "Find and add house portraits for all. Use
+        # Wikimedia and others as the fallback"): the House's own portraits,
+        # then free Commons files, each with its credit.
         house = next(r for r in mph.ROUTES["ca"] if r.rid == "house-of-commons")
-        self.assertTrue(house.usable and house.per_photo and house.index)
-        self.assertEqual(house.licence_class, "attribution")
-        self.assertIn("commons.wikimedia.org", house.terms_url)
+        self.assertTrue(house.usable and house.photo_from_page and not house.fallback)
+        self.assertEqual(house.licence_class, "unclear_used")
+        commons = next(r for r in mph.ROUTES["ca"]
+                       if r.rid == "house-of-commons-wikimedia-commons")
+        self.assertTrue(commons.usable and commons.per_photo and commons.index and commons.fallback)
+        self.assertIn("commons.wikimedia.org", commons.terms_url)
 
     def test_credit_joins_the_fetched_routes(self):
-        self.assertEqual(mph.credit("ca"), "Wikimedia Commons (each photo's author and licence on "
-                         "its card and the photo credits page); Senate of Canada (official "
-                         "portrait; non-commercial use)")
+        commons = next(r for r in mph.ROUTES["ca"]
+                       if r.rid == "house-of-commons-wikimedia-commons")
+        self.assertIn("House of Commons of Canada (official portrait; non-commercial use)",
+                      mph.credit("ca"))
+        self.assertIn("Senate of Canada (official portrait; non-commercial use)", mph.credit("ca"))
         # France's official photos stay unread; since 22 October 2026 its cards
         # can show free Wikimedia Commons photos, each with its own credit.
-        self.assertEqual(mph.credit("fr"), mph.ROUTES["ca"][0].credit)
-        self.assertEqual(mph.credit("sk"), mph.ROUTES["ca"][0].credit)
+        self.assertEqual(mph.credit("fr"), commons.credit)
+        self.assertEqual(mph.credit("sk"), commons.credit)
 
 
 class MatchTests(unittest.TestCase):
@@ -268,19 +276,63 @@ class FetchTests(Base):
         mph.clear_cache()
         self.assertIsNone(mph.photo_url("us", "A000001", self.manifests, self.photos))
 
-    def test_canadian_house_index_failure_is_a_gap_and_ourcommons_never_asked(self):
-        # Since 22 October 2026 the House's members come from Wikimedia Commons
-        # via Wikidata (tests/test_ca_alt_sources.py); Wikidata unreadable is a
-        # gap for the House and never costs the Senate's photos.
-        client = FakeClient({"https://sencanada.ca/en/in-the-chamber/votes/senator/2753/":
-                             '<img src="/media/ab/sen_pho_ringuette_official.jpg?quality=95&amp;'
-                             'width=155">',
-                             "https://sencanada.ca/media/ab/sen_pho_ringuette_official.jpg?"
-                             "quality=95&width=155": JPEG + b"pr"})
+    SENATE = {"https://sencanada.ca/en/in-the-chamber/votes/senator/2753/":
+              '<img src="/media/ab/sen_pho_ringuette_official.jpg?quality=95&amp;width=155">',
+              "https://sencanada.ca/media/ab/sen_pho_ringuette_official.jpg?"
+              "quality=95&width=155": JPEG + b"pr"}
+    HOUSE_PAGE = "https://www.ourcommons.ca/Members/en/123"
+    HOUSE_IMG = ("https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/"
+                 "45/CommonsPat_Lib.jpg")
+
+    def test_canadian_house_official_portrait_first(self):
+        # 8 November 2026: the MP's own page on www.ourcommons.ca (/Members/,
+        # capital M) names the official portrait; Commons is not asked.
+        client = FakeClient(dict(self.SENATE, **{
+            self.HOUSE_PAGE: '<img class="ce-mip-mp-picture visible-lg" '
+                             'src="/Content/Parliamentarians/Images/OfficialMPPhotos/45/'
+                             'CommonsPat_Lib.jpg" alt="Photo">',
+            self.HOUSE_IMG: JPEG + b"pat"}))
+        got = self.run_country(client, "ca")
+        self.assertEqual((got["sitting"], got["fetched"]), (2, 2))
+        row = mph.load_manifest("ca", self.manifests)["members"]["123"]
+        self.assertEqual((row["route"], row["image_url"], row["page_url"]),
+                         ("house-of-commons", self.HOUSE_IMG, self.HOUSE_PAGE))
+        self.assertFalse(any("wikidata" in u or "openparliament" in u for u in client.calls))
+
+    def test_canadian_house_page_without_portrait_takes_commons_and_a_gap(self):
+        # No portrait on the page: the Commons fallback is asked; Wikidata
+        # unreadable is a gap for the House and never costs the Senate's photos.
+        client = FakeClient(dict(self.SENATE, **{self.HOUSE_PAGE: "<p>no picture</p>"}))
         got = self.run_country(client, "ca")
         self.assertEqual((got["sitting"], got["held"], got["fetched"]), (2, 0, 1))
-        self.assertTrue(any(g.startswith("House of Commons: index failed") for g in got["gaps"]))
-        self.assertFalse(any("ourcommons" in u or "openparliament" in u for u in client.calls))
+        self.assertIn(self.HOUSE_PAGE, client.calls)
+        self.assertTrue(any(g.startswith("House of Commons (Wikimedia Commons): index failed")
+                            for g in got["gaps"]), got["gaps"])
+        self.assertFalse(any("openparliament" in u for u in client.calls))
+
+    def test_the_commons_photos_of_the_only_route_are_moved_and_asked_now(self):
+        # The manifest as 22 October 2026 left it: Commons under 'house-of-commons'.
+        os.makedirs(self.manifests, exist_ok=True)
+        with open(mph.manifest_path("ca", self.manifests), "w", encoding="utf-8") as fh:
+            json.dump({"members": {"123": {
+                "name": "Pat Commons", "route": "house-of-commons", "file": "x.jpg",
+                "image_url": "https://upload.wikimedia.org/x.jpg", "fetched": "2026-10-22",
+                "sitting": True, "source_file": "Pat.jpg", "credit": "A, CC0"}},
+                "missing": {"999": {"checked": "2026-10-22", "why": "no photo for this member"}}},
+                fh)
+        m = mph.load_manifest("ca", self.manifests)
+        self.assertEqual(m["members"]["123"]["route"], "house-of-commons-wikimedia-commons")
+        self.assertTrue(m["members"]["123"]["official_due"])
+        self.assertEqual(m["missing"]["999"], {"checked_by": {
+            "house-of-commons-wikimedia-commons": "2026-10-22"}, "why": "no photo for this member"})
+        client = FakeClient(dict(self.SENATE, **{
+            self.HOUSE_PAGE: '<img src="/Content/Parliamentarians/Images/OfficialMPPhotos/45/'
+                             'CommonsPat_Lib.jpg">', self.HOUSE_IMG: JPEG + b"pat"}))
+        self.run_country(client, "ca", today="2026-11-08")         # 17 days on: asked anyway
+        m = mph.load_manifest("ca", self.manifests)
+        self.assertEqual(m["members"]["123"]["route"], "house-of-commons")
+        self.assertNotIn("official_due", m["members"]["123"])
+        self.assertEqual(m["migrated"], ["house-of-commons-wikimedia-commons"])
 
     def test_robots_refusal(self):
         got = self.run_country(FakeClient(self.files()), "us",

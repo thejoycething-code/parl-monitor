@@ -103,9 +103,9 @@ www.senato.it/leg/19/Immagini/Senatori/<8-digit id>.jpg), paced 2.5 s
 (HOST_PACE), and the host is left for the run at its first refusal
 (HOST_STRIKE_LIMIT), Commons then covering the senators.
 
-HOSTS NEVER ASKED (HELD_HOSTS), whatever a route says: www.ourcommons.ca,
-www.noscommunes.ca and www.parl.ca (refusing our IP since 21 October
-2026), aph.gov.au (403),
+HOSTS NEVER ASKED (HELD_HOSTS), whatever a route says: www.noscommunes.ca
+and www.parl.ca (refusing our IP since 21 October 2026; www.ourcommons.ca
+answers again since 8 November 2026 and left the list), aph.gov.au (403),
 www.nrsr.sk outside /opendata/ (the owner's scope, src/robots_guard), and
 the hcdn.gob.ar hosts except on the Mini (AR4: the Mini's scheduled
 monitor only; GITHUB_ACTIONS and a laptop run never ask them).
@@ -167,8 +167,6 @@ HOST_STRIKES = 5            # non-image answers in a row before a host is left f
 # Never requested, by any route, on any machine (22 October 2026). The
 # value is the reason a [gap] line gives.
 HELD_HOSTS = {
-    "www.ourcommons.ca": "www.ourcommons.ca refuses our IP (since 21 October 2026)",
-    "ourcommons.ca": "www.ourcommons.ca refuses our IP (since 21 October 2026)",
     "www.noscommunes.ca": "www.noscommunes.ca refuses our IP (since 21 October 2026)",
     "www.parl.ca": "www.parl.ca refuses our IP (since 21 October 2026)",
     "www.aph.gov.au": "aph.gov.au answers 403",
@@ -186,8 +184,11 @@ HELD_HOSTS = {
 # host is paced at 2.5 s or slower (HOST_PACE) and left for the run at its
 # FIRST refusal or non-image answer (HOST_STRIKE_LIMIT), its senators then
 # taking the Wikimedia Commons fallback.
-HOST_PACE = {"www.senato.it": 2.5}
-HOST_STRIKE_LIMIT = {"www.senato.it": 1}
+# www.ourcommons.ca (8 November 2026), after its refusal of 21 October to
+# early November: paced at 2 s and left for the run at its first refusal or
+# non-image answer, the House's Commons fallback then covering the MPs.
+HOST_PACE = {"www.senato.it": 2.5, "www.ourcommons.ca": 2.0}
+HOST_STRIKE_LIMIT = {"www.senato.it": 1, "www.ourcommons.ca": 1}
 # Asked from the Mac Mini's scheduled run only (AR4), never from GitHub or a laptop.
 MINI_ONLY_HOSTS = ("www.hcdn.gob.ar", "datos.hcdn.gob.ar", "parlamentaria.hcdn.gob.ar",
                    "hcdn.gob.ar")
@@ -401,10 +402,31 @@ def _ca_senate(client, key, name, hint, index):
     return CA_SENATE_PHOTO(client, key, name, page, index)
 
 
-# Canada, House of Commons: Wikimedia Commons photos through Wikidata (22
-# October 2026: Chris, 'Build all 4'). The House's own portraits sit on
-# www.ourcommons.ca, which refuses our IP since 21 October 2026, and are never
-# taken from openparliament.ca or any other copy. Instead each sitting MP's
+# Canada, House of Commons: the House's own official portraits FIRST (8
+# November 2026: Chris, "Find and add house portraits for all. Use Wikimedia
+# and others as the fallback"), the day www.ourcommons.ca answered the Mini
+# again. Each sitting MP's page, www.ourcommons.ca/Members/en/<PersonId> (the
+# store's person_id; /Members/ with a capital M, the paths are case-sensitive
+# since November), names the portrait under
+# /Content/Parliamentarians/Images/OfficialMPPhotos/<parliament>/. Licence
+# class unclear_used (docs/portraits-logos-licences.md: no photo licence, the
+# important notices bar commercial use; used on Chris's instruction, 12
+# October 2026). No copy is taken from openparliament.ca.
+CA_HOUSE_PAGE = "https://www.ourcommons.ca/Members/en/{0}"
+CA_HOUSE_PHOTO = _page_photo(
+    r'src="([^"]*/OfficialMPPhotos/[^"]+?\.(?:jpe?g|png)[^"]*)"')
+
+
+def _ca_house(client, key, name, hint, index):
+    k = str(key)
+    if not re.fullmatch(r"\d{1,7}", k):
+        return None, None
+    return CA_HOUSE_PHOTO(client, key, name, CA_HOUSE_PAGE.format(k), index)
+
+
+# The House's Wikimedia Commons fallback, for the MPs whose page names no
+# portrait (22 October 2026: Chris, 'Build all 4'; the only route while
+# www.ourcommons.ca refused us, 21 October to 8 November 2026). Each sitting MP's
 # Wikidata item (src/ca_wikidata.py: P39 member of the House of Commons of
 # Canada in the 45th Parliament, matched by riding and name, never guessed)
 # names its P18 image on Wikimedia Commons; the Commons API's imageinfo
@@ -855,12 +877,17 @@ UNCLEAR = pt.UNCLEAR_CREDIT
 
 ROUTES = {
     "ca": [
-        # Since 22 October 2026 (Chris, 'Build all 4') from Wikimedia Commons,
-        # each photo under its own free licence (the Commons route above). The
-        # House's official portraits stay unread: www.ourcommons.ca refuses
-        # our IP (since 21 October 2026), and no copy of them is taken from
-        # openparliament.ca or anywhere else.
-        _r("ca", "House of Commons", "45th Parliament", "attribution",
+        # The House's official portraits first (8 November 2026, Chris), its
+        # Wikimedia Commons route the fallback (MIGRATE_RIDS moves the photos
+        # it gave while it was the only route).
+        _r("ca", "House of Commons", "45th Parliament", "unclear_used",
+           "no photo licence published; the House's notices bar commercial use "
+           "(used on Chris's instruction, 12 October 2026)",
+           "https://www.ourcommons.ca/en/important-notices",
+           "House of Commons of Canada (official portrait; non-commercial use)",
+           "SELECT person_id, name, constituency FROM ca_members WHERE sitting = 1 "
+           "AND person_id NOT LIKE 'openparliament:%'", photo_from_page=_ca_house),
+        _r("ca", "House of Commons (Wikimedia Commons)", "45th Parliament", "attribution",
            "free licences only (CC0, public domain, CC BY, CC BY-SA), each photo's own, "
            "from Wikimedia Commons via Wikidata",
            COMMONS_TERMS,
@@ -868,7 +895,7 @@ ROUTES = {
            "credits page)",
            "SELECT person_id, name, constituency FROM ca_members WHERE sitting = 1 "
            "AND person_id NOT LIKE 'openparliament:%'",
-           photo=_ca_commons_photo, index=_ca_commons_index, per_photo=True),
+           photo=_ca_commons_photo, index=_ca_commons_index, per_photo=True, fallback=True),
         _r("ca", "Senate", "45th Parliament", "internal",
            "educational, research, review or news reporting use (Senate IP notice)",
            "https://sencanada.ca/en/intellectual-property/",
@@ -1366,6 +1393,34 @@ def manifest_path(cc, manifest_dir=MANIFEST_DIR):
     return os.path.join(manifest_dir, "{0}.json".format(cc))
 
 
+# A route that became a Commons fallback when an official route took its id
+# ({cc: (old rid, new rid)}). Canada's House, 8 November 2026: until then its
+# only route was Wikimedia Commons under the id 'house-of-commons'.
+MIGRATE_RIDS = {"ca": ("house-of-commons", "house-of-commons-wikimedia-commons")}
+
+
+def migrate_manifest(cc, got):
+    """Move what a former only route recorded to its new fallback id: each
+    Commons photo it gave (a row with a source_file) and each member it found
+    none for (its 'checked' becomes the fallback's 'checked_by'), so the new
+    official route asks every one of them at once."""
+    old, new = MIGRATE_RIDS.get(cc, (None, None))
+    if not old or new in (got.get("migrated") or []):
+        return got                       # once per manifest
+    got["migrated"] = sorted(set(got.get("migrated") or []) | {new})
+    for row in got["members"].values():
+        if row.get("route") == old and row.get("source_file"):
+            row["route"] = new
+            row["official_due"] = True
+    for key, miss in list(got["missing"].items()):
+        if "checked" in miss and new not in (miss.get("checked_by") or {}) \
+                and not got["members"].get(key):
+            by = dict(miss.get("checked_by") or {})
+            by[new] = miss.pop("checked")
+            miss["checked_by"] = dict(sorted(by.items()))
+    return got
+
+
 def load_manifest(cc, manifest_dir=MANIFEST_DIR):
     try:
         with open(manifest_path(cc, manifest_dir), encoding="utf-8") as fh:
@@ -1374,7 +1429,7 @@ def load_manifest(cc, manifest_dir=MANIFEST_DIR):
         got = {}
     got.setdefault("members", {})
     got.setdefault("missing", {})
-    return got
+    return migrate_manifest(cc, got)
 
 
 def save_manifest(cc, manifest, manifest_dir=MANIFEST_DIR):
@@ -1532,6 +1587,8 @@ class Run:
         (as before) and each Commons fallback's in ['checked_by'], so the two
         recheck on their own clocks."""
         prev = manifest["missing"].get(key)
+        if not route.fallback:
+            (manifest["members"].get(key) or {}).pop("official_due", None)
         got = self._fetch_one(cc, route, key, name, hint, index_value, manifest)
         if got not in ("fetched", "skipped") and key in manifest["missing"]:
             if route.fallback:
@@ -1633,6 +1690,10 @@ class Run:
             else miss.get("checked")
         if row and row.get("route") in fallback_rids and row.get("route") != route.rid:
             # An official route over a Commons photo: tried again monthly.
+            # A row migrate_manifest moved (official_due) asks now: the
+            # official route is new and has never tried it.
+            if row.get("official_due"):
+                return True
             last = max(d for d in (tried, row.get("fetched"), "0000-00-00") if d)
             return _days_since(last, self.today) >= RECHECK_MISSING_DAYS
         if row:
