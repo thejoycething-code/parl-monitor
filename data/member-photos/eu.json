@@ -7680,22 +7680,6 @@
    "source_file": "1718282770378 20240612 HANSEN Niels DK 002.jpg",
    "wikidata": "Q64427892"
   },
-  "257034": {
-   "name": "Carmen CRESPO DÍAZ",
-   "route": "european-parliament-wikimedia-commons",
-   "file": "57e1383cf39a702a.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Carmen_Crespo_%28cropped%29.jpg/250px-Carmen_Crespo_%28cropped%29.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Carmen_Crespo_(cropped).jpg",
-   "fetched": "2026-10-24",
-   "bytes": 5029,
-   "sitting": true,
-   "credit": "Junta de Andalucía, CC BY-SA 2.0, via Wikimedia Commons",
-   "licence": "CC BY-SA 2.0",
-   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
-   "author": "Junta de Andalucía",
-   "source_file": "Carmen Crespo (cropped).jpg",
-   "wikidata": "Q5752490"
-  },
   "257035": {
    "name": "Alma EZCURRA ALMANSA",
    "route": "european-parliament-wikimedia-commons",
@@ -11432,6 +11416,12 @@
    "checked": "2026-10-24",
    "why": "robots.txt disallows",
    "image_url": "https://www.europarl.europa.eu/mepphoto/256961.jpg"
+  },
+  "257034": {
+   "why": "no freely licensed photo listed now",
+   "checked_by": {
+    "european-parliament-wikimedia-commons": "2026-11-08"
+   }
   },
   "257076": {
    "checked": "2026-10-24",

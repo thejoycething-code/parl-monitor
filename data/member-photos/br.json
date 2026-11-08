@@ -68,7 +68,7 @@
    "page_url": "https://www.camara.leg.br/deputados/122195",
    "fetched": "2026-10-22",
    "bytes": 4670,
-   "sitting": true
+   "sitting": false
   },
   "camara-122974": {
    "name": "Pedro Lucas Fernandes",
@@ -718,6 +718,16 @@
    "page_url": "https://www.camara.leg.br/deputados/160621",
    "fetched": "2026-10-22",
    "bytes": 4411,
+   "sitting": true
+  },
+  "camara-160629": {
+   "name": "Romero Rodrigues",
+   "route": "camara-dos-deputados-and-senado-federal",
+   "file": "10c552701bd63cc4.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/160629.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/160629",
+   "fetched": "2026-11-08",
+   "bytes": 4231,
    "sitting": true
   },
   "camara-160632": {
