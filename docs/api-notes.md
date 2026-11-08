@@ -1722,3 +1722,13 @@ first live read will be the Mini's US weekly.
   a gap. The 44th Parliament's first session is read when LIMS lists it.
 - **Saskatchewan 30-3.** The Progress of Bills names the 3rd session of the
   30th Legislature; src/ingest/prov_sk.py CURRENT_SESSION is 30-3.
+
+## Ontario Votes and Proceedings, header cell (8 November 2026)
+
+From 28 October 2026 each division's "Ayes/pour (N)" h5 sits in its own
+plain table (`<table class="table"><tbody><tr><td><h5 class="divisionHeader">
+... </h5></td></tr></tbody></table>`) before the `table votesList` of names,
+where before it stood bare. The reader read 0 names for the divisions of 28
+and 29 October and refused them on the tally check; it now steps over the
+closing tags. Read from a GitHub runner (probe-hosts.yml with `grep`, run
+42503245653): ola.org answers it, and the page is one 138 KB line.
