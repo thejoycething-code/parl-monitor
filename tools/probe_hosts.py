@@ -205,6 +205,20 @@ def links(base, body):
     return out
 
 
+def grep_lines(text):
+    """The body's lines for --grep. A page written as one long line (the
+    Ontario Votes and Proceedings, 8 November 2026: 138 KB on line 1239) is
+    cut before each block or row tag, so a match prints its own element
+    instead of the first --grep-chars characters of the whole page."""
+    out = []
+    for line in text.splitlines():
+        if len(line) <= 2000:
+            out.append(line)
+        else:
+            out.extend(p for p in re.split(r"(?=<(?:div|p|h[1-6]|tr|td|th|li|table)\b)", line) if p.strip())
+    return out
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("seeds", nargs="+")
@@ -239,7 +253,7 @@ def main(argv=None):
         final, status, ctype, body = got
         if grep:
             print("  lines of {0} matching {1!r}:".format(final, a.grep))
-            for i, line in enumerate(body.decode("utf-8", "replace").splitlines(), 1):
+            for i, line in enumerate(grep_lines(body.decode("utf-8", "replace")), 1):
                 if grep.search(line):
                     print("    {0}: {1}".format(i, " ".join(line.split())[:a.grep_chars]))
         if status == 200 and "html" in ctype.lower():
