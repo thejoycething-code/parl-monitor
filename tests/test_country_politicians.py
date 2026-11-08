@@ -157,6 +157,16 @@ class Poland(unittest.TestCase):
             shutil.rmtree(site, ignore_errors=True)
 
 
+class ScriptSafety(unittest.TestCase):
+    def test_a_name_cannot_close_the_inline_script(self):
+        import json
+        from src import politicians
+        out = politicians.js({"n": "a</script><!--b"})
+        self.assertNotIn("</", out)
+        self.assertNotIn("<!--", out)
+        self.assertEqual(json.loads(out), {"n": "a</script><!--b"})
+
+
 class NeverCommitted(unittest.TestCase):
     def test_gitignored_and_built_in_the_deploy(self):
         with open(os.path.join(ROOT, ".gitignore"), encoding="utf-8") as handle:

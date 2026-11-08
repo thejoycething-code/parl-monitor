@@ -58,6 +58,13 @@ EVENT_CAP = 300
 HIDDEN = {11}                                       # migration: matched, never shown
 
 
+def js(value, **kw):
+    """JSON for an inline <script>: a '</' in a member's name or a source's
+    text can never close the script (names come from many parliaments'
+    feeds since 8 November 2026)."""
+    return json.dumps(value, **kw).replace("</", "<\\/").replace("<!--", "\\u003c!--")
+
+
 def e(text):
     return html.escape(str(text if text is not None else ""), quote=True)
 
@@ -970,7 +977,7 @@ def profile_page(person, ch):
             "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*/" + PAGE_CSS + "</style>"
             "<!--__MEMBER_CARD__--></head><body>"
             '<div id="pp-card"></div>' + bar + body +
-            "<script>window.PP_CARD = " + json.dumps(card_input(person, ch), ensure_ascii=False) + ";" + PAGE_JS + "</script></body></html>")
+            "<script>window.PP_CARD = " + js(card_input(person, ch), ensure_ascii=False) + ";" + PAGE_JS + "</script></body></html>")
     return brand.inject(page)
 
 
@@ -1093,7 +1100,7 @@ def index_page(chambers, site_dir, country=None):
            + '</div>'
            '<p class="n" id="pi-pc" style="margin:-.4rem 0 .8rem"></p>')
     flags = "" if c is UK_INDEX or (c["base"] == UK_INDEX["base"]) else (
-        "\nwindow.PI_BASE = " + json.dumps(c["base"]) + ";\nwindow.PI_WHO = " + json.dumps(bool(c["who"])) +
+        "\nwindow.PI_BASE = " + js(c["base"]) + ";\nwindow.PI_WHO = " + json.dumps(bool(c["who"])) +
         ";\nwindow.PI_PC = " + json.dumps(bool(c["postcode"])) + ";")
     page = ("<!doctype html><html lang=\"" + e(c["lang"]) + "\"><head><meta charset=\"utf-8\">"
             "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>" + e(c["page_title"]) + "</title>"
@@ -1101,8 +1108,8 @@ def index_page(chambers, site_dir, country=None):
             "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*//*__PARTY_CSS__*/" + INDEX_CSS + "</style></head><body>" +
             brand.header(e(c["eyebrow"]), e(c["title"])) + tabs + bar + '<div class="pi-grid" id="pi-grid"></div>'
             '<p class="pi-foot">' + e(c["foot"]) + ' <a id="pi-votes" href="' + e(c["votes"]) + '">Every division on our issues →</a></p>'
-            "<script>/*__PARTY_JS__*/\nwindow.PI_DATA = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) +
-            ";\nwindow.PI_GROUPS = " + json.dumps(groups, separators=(",", ":")) + ";" + flags + INDEX_JS + "</script></body></html>")
+            "<script>/*__PARTY_JS__*/\nwindow.PI_DATA = " + js(data, ensure_ascii=False, separators=(",", ":")) +
+            ";\nwindow.PI_GROUPS = " + js(groups, separators=(",", ":")) + ";" + flags + INDEX_JS + "</script></body></html>")
     return parties.inject(brand.inject(page))
 
 
