@@ -1,8 +1,10 @@
 #!/bin/bash
-# Biographies for the country Politician Profiles, BY HAND on the Mac Mini
-# (9 November 2026: Chris, "Add a Wikidata pull for other countries"). Not
-# a feed and not scheduled (no plist, no workflow): run it when the rosters
-# change, after an election, or to fill members Wikidata has since added.
+# Biographies for the country Politician Profiles on the Mac Mini (9 November
+# 2026: Chris, "Add a Wikidata pull for other countries"; monthly, the same
+# day). The 5th of each month, 15:00 London
+# (ops/launchd/net.citizengo.parlmonitor.country-bios.plist), to pick up new
+# members and what Wikidata has added since; no GitHub workflow. By hand any
+# time, after an election or a change of members:
 #
 #   ~/runner/parl-monitor/tools/mini_run.sh country-bios
 #   BIOS_ONLY=pl,fr BIOS_LIMIT=20 ~/runner/parl-monitor/tools/mini_run.sh country-bios
