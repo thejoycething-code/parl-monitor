@@ -1,0 +1,15 @@
+name	status	bytes	final_url	note
+yk-robots	200	2027	https://yukonassembly.ca/robots.txt	
+yk-home	200	1419900	https://yukonassembly.ca/	
+yk-hansard	200	128427	https://yukonassembly.ca/travaux-de-lassemblee/hansard	
+yk-members	200	146894	https://yukonassembly.ca/mlas	
+yk-journals	200	204412	https://yukonassembly.ca/house-business/journals	
+yk-bills	200	578855	https://yukonassembly.ca/house-business/progress-bills	
+hoc-fewo-minutes	200	495258	https://www.ourcommons.ca/DocumentViewer/en/45-1/FEWO/meeting-1/minutes	
+hoc-just-minutes	200	484482	https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-10/minutes	
+hoc-committees	200	123742	https://www.ourcommons.ca/Committees/en/Home	
+parl-home	200	2391	https://www.parl.ca/	
+noscommunes	robots-refused	0	-	robots.txt disallows https://www.noscommunes.ca/ErrorPage/Default.aspx?Url=https%3A%2F%2Fwww.noscommunes.ca%2FMembers%2Ffr&StatusCode=404 (redirected from https://www.noscommunes.ca/Members/fr); not fetched
+lop-parlinfo	200	31113	https://lop.parl.ca/sites/ParlInfo/default/en_CA/People/Profile?personId=25446	
+qc-44-1	404	46416	https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/44-1/index.html	robots from saved copy of 2026-11-04
+ns-hansard	200	76643	https://nslegislature.ca/legislative-business/hansard-debates	

@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html>
+
+
+
+
+
+<head>	
+    <meta content="IE=edge,chrome=1" http-equiv="X-UA-Compatible">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta charset="UTF-8">
+	<meta name="format-detection" content="telephone=no">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EZMNMBHGXD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-EZMNMBHGXD');
+</script>
+
+	<!-- Google Tag Manager -->
+	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+	 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+	'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+	})(window,document,'script','dataLayer','GTM-5V5MNW9');</script>
+	<!-- End Google Tag Manager --> <title>Profile</title>
+
+		<!-- Dev Express CSS -->
+<!--
+	<link rel="stylesheet" href="https://cdn3.devexpress.com/jslib/22.1.3/css/dx.light.css">
+ 	<link rel="stylesheet" href="https://cdn3.devexpress.com/jslib/22.1.3/css/dx.light.compact.css">
+-->
+ 	<link rel="stylesheet" href="/staticfiles/lop/assets/css/DexExpress/22.1.3/dx.light.css">
+ 	<link rel="stylesheet" href="/staticfiles/lop/assets/css/DexExpress/22.1.3/dx.light.compact.css">
+	
+	<!-- Latest compiled and minified CSS -->
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css" integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous">	
+	<!-- integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u"  -->
+
+	    <link rel="stylesheet" type="text/css" href="/staticfiles/lop/assets/css/parlinfo_style.css">
+    <link rel="stylesheet" type="text/css" href="/staticfiles/lop/assets/css/parlinfo_header.css">
+    <link rel="stylesheet" type="text/css" href="/staticfiles/lop/assets/css/parlinfo_footer.css">
+    <link rel="stylesheet" type="text/css" href="/staticfiles/lop/assets/css/parlinfo_PageContents.css">
+    <link rel="stylesheet" type="text/css" href="/staticfiles/lop/assets/css/tables.css">
+    <link rel="stylesheet" type="text/css" href="/staticfiles/lop/assets/css/Forms.css">
+    <link rel="stylesheet" type="text/css" href="/staticfiles/lop/assets/css/parlinfo_responsive.css">
+
+    <link rel="stylesheet" type="text/css" href="/staticfiles/lop/assets/css/parlinfo_header_print.css" media="print">
+    <link rel="stylesheet" type="text/css" href="/staticfiles/lop/assets/css/parlinfo_footer_print.css" media="print">
+    <link rel="stylesheet" type="text/css" href="/staticfiles/lop/assets/css/parlinfo_pageContents_print.css" media="print">
+	<link rel="stylesheet" type="text/css" media="screen" href="/Common/Parl/Styles/ce-lop-main.min.css" />
+	<link rel="stylesheet" type="text/css" media="screen" href="/Common/Parl/Styles/ParlWebsite.css" />
+	<link rel="stylesheet" type="text/css" href="/staticfiles/lop/assets/css/parlinfo_mainsearch.css">
+		     
+</head>
+<body>
+		<!-- jQuery needed for DevExtreme -->
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+	 
+	<!-- JSZIP needed for the export feature of the devextreme grid -->
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.7.1/jszip.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/babel-polyfill/7.4.0/polyfill.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.1.1/exceljs.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.2/FileSaver.min.js"></script>	
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.0.0/jspdf.umd.js"></script>
+	
+	<!-- Dev Extreme -->
+	<!--<script type="text/javascript" src="https://cdn3.devexpress.com/jslib/22.1.3/js/dx.all.js"></script>-->
+	<script type="text/javascript" src="/staticfiles/lop/assets/js/DevExpress/22.1.3/dx.all.js"></script>
+    <!-- Localized in French -->
+    <!--script type="text/javascript" src="https://cdn3.devexpress.com/jslib/22.1.3/js/localization/dx.messages.fr.js"></script-->
+	<script type="text/javascript" src="/staticfiles/lop/assets/js/DevExpress/22.1.3/dx.messages.fr.js"></script>
+	
+	<!-- Boot strap -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/js/bootstrap.min.js" integrity="sha384-aJ21OjlMXNL5UyIl/XNwTMqvzeRMZH2w8c5cRVpzpU8Y5bApTppSuUkhZXN0VxHd" crossorigin="anonymous"></script>	
+	<!--  integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa"   -->
+    <script type="text/javascript" src="/staticfiles/lop/assets/js/vfs_fonts.js"></script>
+    <script type="text/javascript" src="/staticfiles/lop/assets/js/CommonFunctions.js"></script>
+
+	
+	
+		
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				
+
+
+
+
+
+
+
+		
+
+<!-- Header - Start -->
+	<div class="LOPHeaderContainer">
+	<!-- Skip to Content -->
+	<a href="#StartofContent" class="ce-lop-skipnav sr-only sr-only-focusable __web-inspector-hide-shortcut__">Skip to main content</a>
+
+	<!--LOP Header English -->
+		<div role="banner" class="ce-lop-header hidden-print">
+				
+			<div class="container">		
+				<a href="http://www.parl.ca" target="_blank" class="ce-lop-btn pull-left">Parliament of Canada</a>
+			
+							
+				<ul class="pull-right">
+					<li role="menuitem"> 
+						<a href="https://visit.parl.ca/sites/Visit/default/en_CA" class="ce-lop-btn-visit">
+							<span class="hidden-xs">Visit Parliament</span>
+							<span class="visible-xs">Visit</span>
+						</a>
+					</li>
+
+					<li role="menuitem"> 
+						<a id="parlwebsite-language-link" href="/sites/ParlInfo/default/fr_CA/Personnes/Profil?personId=25446" class="ce-lop-btn-visit">
+							<span class="hidden-xs">Fran&ccedil;ais</span>
+							<span class="visible-xs">FR</span>
+						</a>
+					</li>
+
+				</ul>
+
+			</div>		
+		</div>
+
+
+		<!-- Parl Navigation -->
+		<nav role="navigation" class="ce-lop-nav hidden-print">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm-12">
+						<ul class="ce-lop-nav-list">
+								<li><a href="https://www.sencanada.ca/en" target="_blank" class="ce-lop-nav-senate-link">Senate</a></li>
+								<li><a href="http://www.ourcommons.ca" target="_blank" class="ce-lop-nav-hoc-link">House of Commons</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</nav>    
+
+
+
+    </div><!-- Google Tag Manager (noscript) -->
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5V5MNW9"
+	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript) --><!-- Header - End -->
+<div id="parlinfo_headerrow2" class="clearfix">    
+	<div class="container">
+  		<h1 class="pull-left"><a href="/sites/ParlInfo/default/en_CA/">Parlinfo</a></h1>
+  	</div>
+</div>
+    
+<div class="clearfix"></div>
+<nav class="navbar navbar-default">
+  <div class="container container-fluid">
+    <div>
+      <ul class="hidden-sm hidden-xs nav navbar-nav parlinfo_defaultfontbs">
+      	<li class="dropdown active"><a class="dropdown-toggle" href="/sites/ParlInfo/default/en_CA/People">People</a>
+          
+          	<ul class="dropdown-menu parlinfo_defaultfontsm">
+						<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/People/governorGeneral">Governors General</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/People/primeMinisters">Prime Ministers of Canada</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/People/PMOLeadership">Leadership of the Prime Minister's Office</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/People/LeadersOfficialOpposition">Leaders of the Official Opposition</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/People/parliamentarians">Parliamentarians</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/People/committeeMembers">Parliamentary Committee Membership</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/People/Salaries">Indemnities, Salaries and Allowances</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/People/senatorsPrimeMinisters">Senators appointed on the advice of the Prime Minister</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/People/Cabinet">Size of Ministries</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/People/OfficersParliament">Officers and Officials of Parliament</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/People/visitors">Visiting Dignitaries</a>
+					                </li>
+					       		</ul>
+					</li>
+          <li class="dropdown "><a class="dropdown-toggle" href="/sites/ParlInfo/default/en_CA/Parliament">Parliament</a>
+          
+          	<ul class="dropdown-menu parlinfo_defaultfontsm">
+						<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/Parliament/Parliaments">Parliaments</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/Parliament/parliamentsSessions">Parliaments and Sessions</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/Parliament/SittingsByYear">Sittings by Calendar Year</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/Parliament/throneSpeech">Speeches from the Throne</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/Parliament/budgets">Budgets</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/Parliament/defeatsElection">Votes in the House of Commons That Led to a Federal Election</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/Parliament/recordedVotes">Recorded Votes in the House of Commons</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/People/OfficersParliament">Officers and Officials of Parliament</a>
+					                </li>
+					       		</ul>
+					</li>
+          <li class="dropdown "><a class="dropdown-toggle" href="/sites/ParlInfo/default/en_CA/Federal">Departments and Committees</a>
+          
+          	<ul class="dropdown-menu parlinfo_defaultfontsm">
+						<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/Federal/areasResponsibility">Departments and Roles 1867 - Today</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/People/committeeMembers">Parliamentary Committee Membership</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/Federal/committeeReports">Select List of Substantive Committee Reports</a>
+					                </li>
+					       		</ul>
+					</li>
+          <li class="dropdown "><a class="dropdown-toggle" href="/sites/ParlInfo/default/en_CA/Parties">Political Parties</a>
+          
+          	<ul class="dropdown-menu parlinfo_defaultfontsm">
+						<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/Parties/politicalPartiesLeaders">Political Parties and Leaders</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/Parties/partyOfficersExecutives"> Officers and Executives of Party Caucuses and Senate Groups</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/Parties/partyStandings">Current Party Standings</a>
+					                </li>
+					       		</ul>
+					</li>
+          <li class="dropdown "><a class="dropdown-toggle" href="/sites/ParlInfo/default/en_CA/legislation">Legislation</a>
+          
+          	<ul class="dropdown-menu parlinfo_defaultfontsm">
+						<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/legislation/TableOfLegislation">Table of Legislation</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/legislation/privateMembersBills">Private Members' Public Bills Passed by Parliament</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/legislation/billsAmendedSenate">Bills Introduced in the House of Commons and Amended by the Senate</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/legislation/senateBillsNotPassed">Senate bills not passed by Senate</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/legislation/royalConsent">Royal Consent to Bills</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/legislation/backToWork">Federal Back-to-Work Legislation</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/legislation/preStudy">Pre-Study of House of Commons Bills by Senate Committees</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/legislation/legalMeasuresDistricts">Legal Measures Governing Changes in Federal Electoral Districts </a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/legislation/otherNoRoyalAssent">Bills Sent to Other House that did not Receive Royal Assent</a>
+					                </li>
+					       		</ul>
+					</li>
+          <li class="dropdown "><a class="dropdown-toggle" href="/sites/ParlInfo/default/en_CA/ElectionsRidings">Elections and Ridings</a>
+          
+          	<ul class="dropdown-menu parlinfo_defaultfontsm">
+						<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/ElectionsRidings/Elections">Elections and Candidates</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/ElectionsRidings/electionsElectedCandidates">Elections and Elected Candidates</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/ElectionsRidings/womenCandidatesOverview">Women Candidates in General Elections - Overview</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/ElectionsRidings/womenCandidates">Women Candidates in General Elections</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/ElectionsRidings/womenVote">Women's Right to Vote in Canada</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/ElectionsRidings/incumbentsRan">Incumbents who did seek re-election at the next General Election</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/ElectionsRidings/IncumentsDidNoSeek">Incumbents who did not seek re-election at the next General Election</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/ElectionsRidings/Ridings">Ridings</a>
+					                </li>
+					       		<li class="dropdown-submenu">
+										<a class="dropdown-toggle" target="_self" href="/sites/ParlInfo/default/en_CA/legislation/legalMeasuresDistricts">Legal Measures Governing Changes in Federal Electoral Districts</a>
+					                </li>
+					       		</ul>
+					</li>
+          </ul>
+	  
+<!-- Mobile MENU -->
+	  <div  class="mobile visible-sm visible-xs" ><a class="hamburger-menu" href="#"><img src="/staticfiles/PublicWebsite/assets/images/Header/icon-mobile-menu.png" /></a></div>	  
+	  <ul class="mobile visible-sm visible-xs nav float-left navbar-nav parlinfo_defaultfontsm">
+		
+      	<li class="mobile-menu-item" style="display:none"><a class="" href="/sites/ParlInfo/default/en_CA/People">People</a></li>
+		  
+          <li class="mobile-menu-item" style="display:none"><a class="" href="/sites/ParlInfo/default/en_CA/Parliament">Parliament</a></li>
+		  
+          <li class="mobile-menu-item" style="display:none"><a class="" href="/sites/ParlInfo/default/en_CA/Federal">Departments and Committees</a></li>
+		  
+          <li class="mobile-menu-item" style="display:none"><a class="" href="/sites/ParlInfo/default/en_CA/Parties">Political Parties</a></li>
+		  
+          <li class="mobile-menu-item" style="display:none"><a class="" href="/sites/ParlInfo/default/en_CA/legislation">Legislation</a></li>
+		  
+          <li class="mobile-menu-item" style="display:none"><a class="" href="/sites/ParlInfo/default/en_CA/ElectionsRidings">Elections and Ridings</a></li>
+		  
+          </ul>	  
+	  
+    </div>
+  </div>
+</nav>
+
+<script type="text/javascript">
+
+			$(document).ready(function () {    			
+				
+				
+				//Toggle Search and Share Bars from the Menubar
+				$('.hamburger-menu').on('click', function () {										
+					$(".mobile-menu-item").slideToggle();
+				});	
+				
+				//prevent click on a with no-link
+				$('a.no-link').on('click', function (e) {										
+					e.preventDefault();
+				});	
+				
+				var link = !!document.querySelector("link[rel='canonical']") ? document.querySelector("link[rel='canonical']") : document.createElement('link');
+				link.setAttribute('rel', 'canonical');
+				link.setAttribute('href', window.location.href);
+				document.head.appendChild(link);
+			});
+		
+</script>		
+
+
+		
+		
+	
+	
+		
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				
+
+
+
+
+
+
+
+		
+
+<div class="breadcrumb_container">
+<ol class="breadcrumb">
+        
+    <li >
+				<a href="/sites/ParlInfo/default/en_CA/">Home</a>
+			</li>
+		<li >
+				<a href="/sites/ParlInfo/default/en_CA/People">People</a>
+			</li>
+		<li class="active">Profile</li>
+			</ol>
+</div>
+<div style="clear:left">&nbsp;</div>
+
+
+		
+		
+	
+
+<div id="parlinfo_contentwrapper_wide">	
+	<div id="parlinfo_middlesection"> 
+		<div class="parlinfo_contentplaceholder">
+			<div class="row">
+				<div class="col-sm-12 col-md-12">
+	
+	
+		
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				
+
+
+
+
+
+
+
+		
+
+<div id="lopi_middlesection"> 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+		<div>
+
+			<div>
+				<link href="https://gitcdn.github.io/bootstrap-toggle/2.2.2/css/bootstrap-toggle.min.css" rel="stylesheet"><script src="https://gitcdn.github.io/bootstrap-toggle/2.2.2/js/bootstrap-toggle.min.js"></script>
+<div class="container">
+<div class="row">
+<div class="tab-content" id="PersonContent">
+<div class="col-md-3 col-sm-4 col-xs-8" id="PersonPic">&nbsp;</div>
+
+<div class="col-md-9 col-sm-8 col-xs-12" id="PersonTitle">&nbsp;</div>
+
+<div class="col-md-6 col-sm-8 col-xs-12" id="PersonInfo">&nbsp;</div>
+
+<div class="col-md-3 hidden-sm hidden-xs" id="PersonLinks">&nbsp;</div>
+
+<div class="col-sm-12 col-xs-12">
+<div style="padding-bottom: 5px; float: right;"><input data-off="Show All" data-on="Hide All" data-toggle="toggle" id="ViewCompleteFile" type="checkbox"></div>
+</div>
+
+<div class="col-sm-12 col-xs-12">
+<div class="panel-group" id="accordion">
+<div class="panel panel-default" id="ContactSection" style="display: none; margin-bottom: 10px;">
+<div class="panel-heading" id="headingTen">
+<h2 class="panel-title"><a data-toggle="collapse" role="button" aria-controls="collapseTen" aria-expanded="false" href="#collapseTen" class="collapsed">Contact Information </a></h2>
+</div>
+
+<div class="panel-collapse collapse" id="collapseTen">
+<div class="panel-body">
+<div id="ContactInfo">&nbsp;</div>
+</div>
+</div>
+</div>
+
+<div class="panel panel-default" id="FederalSection" style="display: none; margin-bottom: 10px;">
+<div class="panel-heading" id="headingTwo">
+<h2 class="panel-title"><a data-toggle="collapse" role="button" aria-controls="collapseTwo" aria-expanded="false" href="#collapseTwo" class="collapsed">Federal Political Experience </a></h2>
+</div>
+
+<div class="panel-collapse collapse" id="collapseTwo">
+<div class="panel-body">
+<div class="row">
+<div class="col-sm-12 col-xs-12">
+<div style="padding-bottom: 5px; float: right;"><input data-off="Parliament View" data-on="Role View" data-toggle="toggle" data-width="200" id="ViewFederalExperience" type="checkbox"></div>
+</div>
+</div>
+
+<div class="gridContainer" id="gridFederalExperienceList">&nbsp;</div>
+
+<div class="gridContainer" id="gridFederalExperience" style="display: none;">&nbsp;</div>
+</div>
+</div>
+</div>
+
+<div class="panel panel-default" id="FederalPublicOfficeSection" style="display: none; margin-bottom: 10px;">
+<div class="panel-heading" id="headingEleven">
+<h2 class="panel-title"><a data-toggle="collapse" role="button" aria-controls="collapseEleven" aria-expanded="false" href="#collapseEleven" class="collapsed">Federal Public Office </a></h2>
+</div>
+
+<div class="panel-collapse collapse" id="collapseEleven">
+<div class="panel-body">
+<div class="gridContainer" id="gridFederalPublicOffice">&nbsp;</div>
+</div>
+</div>
+</div>
+
+<div class="panel panel-default" id="CommitteeMembershipSection" style="display: none; margin-bottom: 10px;">
+<div class="panel-heading" id="headingThree">
+<h2 class="panel-title"><a data-toggle="collapse" role="button" aria-controls="collapseThree" aria-expanded="false" href="#collapseThree" class="collapsed">Committee </a></h2>
+</div>
+
+<div class="panel-collapse collapse" id="collapseThree">
+<div class="panel-body">
+<div class="rounded-info-block">
+<p>Committee membership is shown below by session. All members who served on a committee at any time during a session are listed.</p>
+</div>
+
+<div class="gridContainer" id="gridCommitteeMembership">&nbsp;</div>
+</div>
+</div>
+</div>
+
+<div class="panel panel-default" id="ElectoralHistorySection" style="display: none; margin-bottom: 10px;">
+<div class="panel-heading" id="headingOne">
+<h2 class="panel-title"><a data-toggle="collapse" role="button" aria-controls="collapseOne" aria-expanded="false" href="#collapseOne" class="collapsed">Electoral History </a></h2>
+</div>
+
+<div class="panel-collapse collapse" id="collapseOne">
+<div class="panel-body">
+<div class="gridContainer" id="gridCandidates">&nbsp;</div>
+</div>
+</div>
+</div>
+
+<div class="panel panel-default" id="ProvincialSection" style="display: none; margin-bottom: 10px;">
+<div class="panel-heading" id="headingFour">
+<h2 class="panel-title"><a data-toggle="collapse" role="button" aria-controls="collapseFour" aria-expanded="false" href="#collapseFour" class="collapsed">Provincial / Territorial Experience </a></h2>
+</div>
+
+<div class="panel-collapse collapse" id="collapseFour">
+<div class="panel-body">
+<div class="gridContainer" id="gridProvincialExperience">&nbsp;</div>
+</div>
+</div>
+</div>
+
+<div class="panel panel-default" id="MunicipalSection" style="display: none; margin-bottom: 10px;">
+<div class="panel-heading" id="headingFive">
+<h2 class="panel-title"><a data-toggle="collapse" role="button" aria-controls="collapseFive" aria-expanded="false" href="#collapseFive" class="collapsed">Municipal Experience </a></h2>
+</div>
+
+<div class="panel-collapse collapse" id="collapseFive">
+<div class="panel-body">
+<div class="gridContainer" id="gridMunicipalExperience">&nbsp;</div>
+</div>
+</div>
+</div>
+
+<div class="panel panel-default" id="FamilyTiesSection" style="display: none; margin-bottom: 10px;">
+<div class="panel-heading" id="headingSeven">
+<h2 class="panel-title"><a data-toggle="collapse" role="button" aria-controls="collapseSeven" aria-expanded="false" href="#collapseSeven" class="collapsed">Family Ties in Parliament </a></h2>
+</div>
+
+<div class="panel-collapse collapse" id="collapseSeven">
+<div class="panel-body">
+<div class="gridContainer" id="gridFamily">&nbsp;</div>
+</div>
+</div>
+</div>
+
+<div class="panel panel-default" id="MilitarySection" style="display: none; margin-bottom: 10px;">
+<div class="panel-heading" id="headingSix">
+<h2 class="panel-title"><a data-toggle="collapse" role="button" aria-controls="collapseSix" aria-expanded="false" href="#collapseSix" class="collapsed">Military Service </a></h2>
+</div>
+
+<div class="panel-collapse collapse" id="collapseSix">
+<div class="panel-body">
+<div class="gridContainer" id="gridMilitary">&nbsp;</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="row">
+<div class="col-sm-12 visible-sm visible-xs" id="PersonLinksSmall">&nbsp;</div>
+</div>
+</div>
+<script src="/staticfiles/ParlInfo/assets/scripts/parlinfoGeneral.js"></script><script src="/staticfiles/ParlInfo/assets/scripts/personProfile.js"></script>
+
+			</div>
+
+		</div>
+	
+	
+
+
+
+
+</div>
+
+
+		
+		
+	
+				</div>
+			</div>
+        </div>
+	</div>
+	
+</div>
+	
+		
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				
+
+
+
+
+
+
+
+		
+
+<div id="parlinfo_footer_wrapper">
+<div id="parlinfo_footer_basic">
+<ul class="footerlist">
+					<li>&copy; Library of Parliament</li>
+		<li><a href="/sites/ParlInfo/default/en_CA/SiteInformation/SiteMap" target="_self">PARLINFO Site Map</a></li>
+	       		<li><a href="/sites/PublicWebsite/default/en_CA/ContactUs" target="_self">Contact Us</a></li>
+	       		</ul>
+	</div>
+
+<footer class="ce-lop-footer hidden-print" role="contentinfo">
+	        
+			<div class="ce-lop-footer-top">
+	            <div class="container">
+        	        <div class="row ce-lop-footer-vc">
+                	    <div class="col-md-4 text-center col-md-push-4 ce-lop-footer-emblem">
+							  <img src="/Common/Parl/Images/ce-parl-emblem-e.png" alt="" />
+                	    </div>
+						<div class="col-md-4 col-md-pull-4">
+	                        <ul class="ce-lop-footer-external-links">
+								<li>
+									<a href="https://www.sencanada.ca/en" class="ce-lop-footer-senate-link" target="_blank">Senate</a>
+								</li>
+								<li>
+									<a href="http://www.ourcommons.ca/en" class="ce-lop-footer-hoc-link" target="_blank">House of Commons</a>
+								</li>
+								<li>
+									<a href="https://lop.parl.ca" class="ce-lop-footer-lop-link">Library of Parliament</a>
+								</li>
+								<li>
+									<a id="" class="" title="" href="https://pps.parl.ca/" target="_blank"><span>Parliamentary Protective Service</span></a>
+								</li>
+								<li>
+									<a href="http://jobs-emplois.parl.ca/?Language=E" class="" target="_blank">Employment at Parliament</a>
+								</li>
+                        	</ul>
+                	    </div>
+	<div class="col-md-4 ce-lop-footer-stay-connected">
+						<div class="ce-lop-footer-stay-connected-header">
+						<a href="/sites/PublicWebsite/default/en_CA/About/Social">
+						<p>
+						<b>Stay Connected</b>
+						<br><br>											
+											<img src="/staticfiles/PublicWebsite/assets/images/Footer/icon-connect-twitter.png" alt="Connect with Twitter">											
+											<img src="/staticfiles/PublicWebsite/assets/images/Footer/icon-connect-linkedin.png" alt="Connect with LinkedIn">											
+											<img src="/staticfiles/PublicWebsite/assets/images/Footer/icon-connect-instagram.png" alt="Connect with Instagram">											
+											<img src="/staticfiles/PublicWebsite/assets/images/Footer/icon-connect-facebook5.png" alt="Connect with Facebook">											
+											<img src="/staticfiles/PublicWebsite/assets/images/Footer/icon-connect-youtube.png" alt="Connect with Youtube">											
+											<img src="/staticfiles/PublicWebsite/assets/images/Footer/icon-connect-flickr.png" alt="Connect with Flickr">											
+						</p>
+						</a>
+						</div>
+				</div>
+                	</div>
+        	    </div>
+	        </div>
+        	<div class="ce-lop-footer-bottom">
+	            <div class="container">
+                	<div class="row">
+        	            <div class="col-sm-12 text-center">
+	                        <ul class="ce-lop-footer-bottom-links">
+								<li>
+									<a href="/sites/PublicWebsite/default/en_CA/Notices">Important Notices</a>
+								</li>
+								<li>
+									<a href="/sites/ParlInfo/default/en_CA/SiteInformation/atoz">A to Z Index</a>
+								</li>
+                        	</ul>
+                	    </div>
+        	        </div>
+	            </div>
+        	</div>
+    	</footer></div>
+
+
+
+
+		
+		
+	
+</body>
+</html>
