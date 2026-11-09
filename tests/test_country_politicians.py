@@ -117,7 +117,10 @@ class EveryCountry(unittest.TestCase):
 
     def test_every_shared_vote_page_country_is_built(self):
         from src import country_votes as cv
-        self.assertEqual(cpol.countries(), tuple(cv.COUNTRIES))
+        self.assertEqual(cpol.countries()[:len(cv.COUNTRIES)], tuple(cv.COUNTRIES))
+        # Chris, 9 November 2026: "Do 3" (Germany, Uruguay, Australia, Ireland, the US).
+        for cc in ("de", "uy", "au", "ie", "us"):
+            self.assertIn(cc, cpol.countries())
         self.assertIn("pl", cpol.countries())
         self.assertEqual(cpol.edition_of("cl"), "latam")
         self.assertEqual(cpol.edition_of("pl"), "pl")
@@ -154,6 +157,99 @@ class Poland(unittest.TestCase):
             self.assertEqual(re.findall(r'data-tab="(\w+)"', page), ["overview", "timeline", "votes", "bio"])
             self.assertIn("Projekt ustawy", page)
         finally:
+            shutil.rmtree(site, ignore_errors=True)
+
+
+class OlderPages(unittest.TestCase):
+    """Germany, the US, Ireland and Australia (src/older_vote_pages.py) and
+    Uruguay (a roster, no roll calls) on the UK design (9 November 2026)."""
+
+    def build(self, cc, conn):
+        site = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, site, True)
+        done = cpol.write(site, conn, TODAY, only=(cc,))
+        self.assertTrue(done and all(n > 0 for n in done.values()), done)
+        return site, done
+
+    def test_australia_ireland_us_germany(self):
+        from tests import test_au_votes as tau, test_de_votes as tde, test_ie_votes as tie, test_us_votes as tus
+        from src import country_votes as cv, older_vote_pages as ovp
+        want = {"au": ({"au/mps", "au/senators"}, tau.store), "ie": ({"ie/tds", "ie/senators"}, tie.store),
+                "us": ({"us/representatives", "us/senators"}, tus.store), "de": ({"de/mdbs"}, tde._db)}
+        for cc, (chambers, store) in want.items():
+            site, done = self.build(cc, store())
+            self.assertEqual(set(done), chambers, cc)       # Ireland's committee divisions sit under the Dáil
+            index = read(site, cc, "politicians.html")
+            self.assertIn("/{0}-votes.html".format(cc), index)
+            # The vote page's cards open these profiles.
+            data = ovp.build(store(), cc, TODAY.isoformat())
+            urls = {c.get("pf") for c in data["cards"].values()} - {None}
+            self.assertTrue(urls, cc)
+            for u in urls:
+                self.assertTrue(os.path.exists(os.path.join(site, u.lstrip("/"))), u)
+            self.assertIn("profile: c.pf", cv.render_page(data))
+
+    def test_ireland_votes_count_for_the_whip(self):
+        self.assertEqual(cpol.OWN_SIDE["Tá"], "aye")
+        self.assertEqual(cpol.OWN_SIDE["Nein"], "no")
+
+    def test_uruguay_from_its_roster(self):
+        from tests import test_uy_rollcalls as tuy
+        conn = tuy.store()
+        conn.execute("INSERT INTO uy_members (chamber, name, party, departamento, first_seen, last_seen) VALUES "
+                     "('Cámara de Representantes', 'Ana Pérez', 'Frente Amplio', 'Montevideo', '2025-02-15', '2026-11-01')")
+        site, done = self.build("uy", conn)
+        self.assertEqual(set(done), {"uy/uy-camara-de-representantes"})
+        page = read(site, "latam", "politicians", "uy-camara-de-representantes", cpol.page_name("Ana Pérez") + ".html")
+        self.assertIn("publishes no member-level votes", page)
+        self.assertNotIn("/uy-votes.html", page)
+
+
+class CardLinks(unittest.TestCase):
+    """Chris, 9 November 2026: the vote page's member card opens the new profile."""
+
+    def test_the_vote_page_card_links_the_politician_profile(self):
+        from tests.test_country_votes import pl_conn
+        from src import country_votes as cv
+        data = cv.build(pl_conn(), "pl", TODAY.isoformat())
+        urls = {c.get("pf") for c in data["cards"].values()}
+        self.assertTrue(urls and all(u and u.startswith("/pl/politicians/") for u in urls), urls)
+        site = tempfile.mkdtemp()
+        try:
+            cpol.write(site, pl_conn(), TODAY, only=("pl",))
+            for u in urls:
+                self.assertTrue(os.path.exists(os.path.join(site, u.lstrip("/"))), u)
+        finally:
+            shutil.rmtree(site, ignore_errors=True)
+        self.assertEqual(cpol.profile_url("cl", "Cámara de Diputados", "7"), "/latam/politicians/cl-camara-de-diputados/7.html")
+
+
+class Biography(unittest.TestCase):
+    """Chris, 9 November 2026: "Add a Wikidata pull for other countries"
+    (data/bios-countries.json, src/country_bios.py) fills the Biography tab."""
+
+    def test_the_biography_tab_shows_the_countrys_bio(self):
+        from tests.test_country_votes import pl_conn
+        from src import country_bios
+        keys = [str(k) for k in __import__("src.country_votes", fromlist=["build"]).build(
+            pl_conn(), "pl", TODAY.isoformat())["_keys"]]
+        bio = {"qid": "Q99", "born": "1970-01-02", "place": "Kraków", "edu": ["Jagiellonian University"],
+               "jobs": ["lawyer"], "wiki": "https://pl.wikipedia.org/wiki/X",
+               "summary": {"text": "X jest polskim politykiem.", "title": "X", "url": "https://pl.wikipedia.org/wiki/X"}}
+        load = country_bios.load
+        country_bios.load = lambda path=None: {"pl:" + keys[0]: bio}
+        site = tempfile.mkdtemp()
+        try:
+            cpol.write(site, pl_conn(), TODAY, only=("pl",))
+            found = [os.path.join(dp, f) for dp, _d, fs in os.walk(os.path.join(site, "pl", "politicians"))
+                     for f in fs if f == cpol.page_name(keys[0]) + ".html"]
+            self.assertTrue(found)
+            page = open(found[0], encoding="utf-8").read()
+            self.assertIn("X jest polskim politykiem.", page)
+            self.assertIn("Wikidata (Q99)", page)
+            self.assertIn("Jagiellonian University", page)
+        finally:
+            country_bios.load = load
             shutil.rmtree(site, ignore_errors=True)
 
 

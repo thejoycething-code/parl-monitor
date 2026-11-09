@@ -455,6 +455,17 @@ def _cards(conn, cc, keys, members, today):
     for i, m in enumerate(members):
         if getattr(m, "style", None):
             out.setdefault(str(i), {})["st"] = m.style
+    # The card's profile link is the member's Politician Profile (the UK's
+    # design, src/country_politicians.py; Chris, 9 November 2026), which the
+    # deploy builds for every member this page shows.
+    try:
+        from src import country_politicians as cpol
+        for i, (k, m) in enumerate(zip(keys, members)):
+            url = cpol.profile_url(cc, m.chamber, k)
+            if url and not getattr(m, "stub", False):
+                out.setdefault(str(i), {})["pf"] = url
+    except Exception:                                       # noqa: BLE001
+        pass
     return out
 
 

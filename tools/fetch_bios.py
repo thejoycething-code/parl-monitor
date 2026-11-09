@@ -4,6 +4,8 @@ of each member's English Wikipedia article (Christopher, 23 October 2026:
 
     python3 tools/fetch_bios.py            # all five chambers -> data/bios.json
     python3 tools/fetch_bios.py --limit 20 # a quick sample
+    python3 tools/fetch_bios.py --countries [--only pl,fr]  # every other country
+                                           # -> data/bios-countries.json (src/country_bios.py)
 
 How members are matched to Wikidata, by chamber (never by a guess):
   MPs, peers   P10428, the UK Parliament member id = members.id
@@ -122,7 +124,11 @@ def wiki_summary(url):
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=0, help="Wikipedia summaries to fetch (0: all)")
+    ap.add_argument("--countries", action="store_true", help="the country editions, not the UK (src/country_bios.py)")
+    ap.add_argument("--only", default="", help="with --countries: these country codes, comma separated")
     args = ap.parse_args(argv)
+    if args.countries:
+        return countries(args)
     conn = sqlite3.connect(os.path.join(ROOT, "data", "parl-monitor.db"))
     who = members(conn)
     try:
@@ -175,6 +181,26 @@ def main(argv=None):
     with open(OUT, "w", encoding="utf-8") as handle:
         json.dump(facts, handle, ensure_ascii=False, indent=0, sort_keys=True)
     print("bios: {0} member(s), {1} Wikipedia summary(ies) fetched this run -> {2}".format(len(facts), fetched, OUT))
+    return 0
+
+
+def countries(args):
+    """Every country edition but the UK -> data/bios-countries.json."""
+    sys.path.insert(0, ROOT)
+    from src import country_bios, country_politicians
+    from src.http import HttpClient
+    conn = sqlite3.connect(os.path.join(ROOT, "data", "parl-monitor.db"))
+    only = [c.strip() for c in args.only.split(",") if c.strip()]
+    ccs = [c for c in country_politicians.countries() if not only or c in only]
+    old = country_bios.load()
+    client = HttpClient(os.path.join(ROOT, "data", "raw"))
+    got = country_bios.fetch(client, conn, ccs, old=old, limit=args.limit)
+    # What a run did not reach (a chamber or chunk that failed, a country
+    # refused) keeps what it had: a member's entry is only ever replaced.
+    done = {k.split(":", 1)[0] for k in got}
+    country_bios.save({**old, **got})
+    print("bios (countries): {0} member(s) across {1} country(ies) -> {2}".format(
+        len(got), len(done), country_bios.OUT))
     return 0
 
 

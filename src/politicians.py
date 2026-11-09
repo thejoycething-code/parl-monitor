@@ -705,9 +705,10 @@ def _votes_tab(person, ch):
     empty = "No recorded vote on our issues in the divisions this monitor tracks."
     if person.get("slug") == "mps" and (person.get("party") or "").startswith("Sinn F"):
         empty = "Sinn Féin MPs don't take their seats at Westminster, so they never vote there."
+    empty = ch.get("votes_empty") or empty               # a country with no roll calls (Uruguay)
     body = (filt + cards) if votes else '<p class="pp-empty">' + empty + '</p>'
-    note = ('<p class="pp-note">The divisions, positions and verdicts are the {0} vote page\'s own (<a href="{1}">every division</a>). '
-            '{2}</p>').format(e(ch["parliament"]), VOTE_PAGE.get(ch["code"], "/{0}-votes.html".format(ch["code"])),
+    note = "" if ch.get("votes_empty") else ('<p class="pp-note">The divisions, positions and verdicts are the {0} vote page\'s own (<a href="{1}">every division</a>). '
+            '{2}</p>').format(e(ch["parliament"]), ch.get("votes_page") or VOTE_PAGE.get(ch["code"], "/{0}-votes.html".format(ch["code"])),
                               "* An automatic verdict from our settled positions, not signed off." if person["auto"] else "")
     return ('<section data-pane="votes">' + live_html +
             '<div class="pp-div">The record · {0} vote{1}{2}</div>'.format(len(votes), "" if len(votes) == 1 else "s", ", " + span if span else "") +
@@ -777,7 +778,7 @@ def _bio_tab(person):
             'licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. '
             'Read it there for the full article and its sources.</p>').format(
         e(summ["text"]), e(summ.get("url") or b.get("wiki")), e(summ.get("title") or "")) if summ.get("text") else (
-        '<p class="pp-empty">No English Wikipedia article.</p>' if not b.get("wiki") else "")
+        '<p class="pp-empty">No Wikipedia article.</p>' if not b.get("wiki") else "")
     return ('<section data-pane="bio"><div class="pp-two"><div class="pp-panel"><h3>Biography</h3>{0}</div>'
             '<div class="pp-panel"><h3>Facts</h3>{1}<p class="pp-note">From <a href="https://www.wikidata.org/wiki/{2}" target="_blank" '
             'rel="noopener">Wikidata ({2})</a>, public domain.</p></div></div>{3}</section>').format(
@@ -1084,7 +1085,7 @@ def index_page(chambers, site_dir, country=None):
         # fetches its chamber's pack once (p[6] stays empty) rather than carry
         # them all; Westminster's are links to the Members API, as before.
         devolved = ch["code"] != "uk"
-        data[ch["slug"]] = {"votes": VOTE_PAGE.get(ch["code"], "/{0}-votes.html".format(ch["code"])), "people": [
+        data[ch["slug"]] = {"votes": ch.get("votes_page") or VOTE_PAGE.get(ch["code"], "/{0}-votes.html".format(ch["code"])), "people": [
             [p["key"], p["name"], p["party"], p["seat"], p["good"], p["bad"], None if devolved else _photo_src(p["photo"])]
             for p in ch["people"]]}
         if devolved and any(p["photo"] for p in ch["people"]):

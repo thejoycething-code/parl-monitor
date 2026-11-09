@@ -996,6 +996,17 @@ def _page(cc, today, b, members, divisions, cards, extra):
     }
     data.update(extra)
     data["_keys"] = data.get("ids") or []
+    # Each member card opens the member's Politician Profile (9 November 2026:
+    # Chris, src/country_politicians.py), as on every other country's page.
+    try:
+        from src import country_politicians as cpol
+        cards = data["cards"]
+        for i, key in enumerate(data["_keys"]):
+            row = members[i] if i < len(members) else None
+            if row and not row[5]:
+                cards.setdefault(str(i), {})["pf"] = cpol.profile_url(cc, row[2], key)
+    except Exception:                                       # noqa: BLE001
+        pass
     return data
 
 
