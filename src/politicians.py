@@ -777,7 +777,7 @@ def _bio_tab(person):
             'licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. '
             'Read it there for the full article and its sources.</p>').format(
         e(summ["text"]), e(summ.get("url") or b.get("wiki")), e(summ.get("title") or "")) if summ.get("text") else (
-        '<p class="pp-empty">No English Wikipedia article.</p>' if not b.get("wiki") else "")
+        '<p class="pp-empty">No Wikipedia article.</p>' if not b.get("wiki") else "")
     return ('<section data-pane="bio"><div class="pp-two"><div class="pp-panel"><h3>Biography</h3>{0}</div>'
             '<div class="pp-panel"><h3>Facts</h3>{1}<p class="pp-note">From <a href="https://www.wikidata.org/wiki/{2}" target="_blank" '
             'rel="noopener">Wikidata ({2})</a>, public domain.</p></div></div>{3}</section>').format(

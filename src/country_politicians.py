@@ -257,6 +257,8 @@ def gather(conn, cc, today, site_dir, prefix=False):
         roster = []
     conn.row_factory = sqlite3.Row
     by_key = {m.key: m for m in roster}
+    from src import country_bios
+    bios = country_bios.load()                              # tools/fetch_bios.py --countries (the Mini)
     posts = _posts(conn) if cc == "ca" else {}
     speakers = False
     try:
@@ -343,7 +345,7 @@ def gather(conn, cc, today, site_dir, prefix=False):
                 "facts": _facts(card, posts.get(key), _since(m[6] if m and len(m) > 6 else None)),
                 "chips": card.get("fca") or [], "fca_url": card.get("fcau"),
                 "events": {"debate": debates.get(key, [])}, "said": [],
-                "photo": pol._devolved_photo(cc, key), "bio": None,
+                "photo": pol._devolved_photo(cc, key), "bio": bios.get("{0}:{1}".format(cc, key)),
                 "whip": pol.whip_record(i, rows_of.get(i, []), lines, words, groups, side_of) if i is not None else {"n": 0, "defied": []},
             })
         if not people:

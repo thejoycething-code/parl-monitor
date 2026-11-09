@@ -176,6 +176,35 @@ class CardLinks(unittest.TestCase):
         self.assertEqual(cpol.profile_url("cl", "Cámara de Diputados", "7"), "/latam/politicians/cl-camara-de-diputados/7.html")
 
 
+class Biography(unittest.TestCase):
+    """Chris, 9 November 2026: "Add a Wikidata pull for other countries"
+    (data/bios-countries.json, src/country_bios.py) fills the Biography tab."""
+
+    def test_the_biography_tab_shows_the_countrys_bio(self):
+        from tests.test_country_votes import pl_conn
+        from src import country_bios
+        keys = [str(k) for k in __import__("src.country_votes", fromlist=["build"]).build(
+            pl_conn(), "pl", TODAY.isoformat())["_keys"]]
+        bio = {"qid": "Q99", "born": "1970-01-02", "place": "Kraków", "edu": ["Jagiellonian University"],
+               "jobs": ["lawyer"], "wiki": "https://pl.wikipedia.org/wiki/X",
+               "summary": {"text": "X jest polskim politykiem.", "title": "X", "url": "https://pl.wikipedia.org/wiki/X"}}
+        load = country_bios.load
+        country_bios.load = lambda path=None: {"pl:" + keys[0]: bio}
+        site = tempfile.mkdtemp()
+        try:
+            cpol.write(site, pl_conn(), TODAY, only=("pl",))
+            found = [os.path.join(dp, f) for dp, _d, fs in os.walk(os.path.join(site, "pl", "politicians"))
+                     for f in fs if f == cpol.page_name(keys[0]) + ".html"]
+            self.assertTrue(found)
+            page = open(found[0], encoding="utf-8").read()
+            self.assertIn("X jest polskim politykiem.", page)
+            self.assertIn("Wikidata (Q99)", page)
+            self.assertIn("Jagiellonian University", page)
+        finally:
+            country_bios.load = load
+            shutil.rmtree(site, ignore_errors=True)
+
+
 class WhipAndTabs(unittest.TestCase):
     def test_a_countrys_own_vote_words_count_for_the_whip(self):
         from src import politicians
