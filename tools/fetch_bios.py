@@ -195,10 +195,10 @@ def countries(args):
     old = country_bios.load()
     client = HttpClient(os.path.join(ROOT, "data", "raw"))
     got = country_bios.fetch(client, conn, ccs, old=old, limit=args.limit)
-    # A country whose pull failed this run keeps what it had.
+    # What a run did not reach (a chamber or chunk that failed, a country
+    # refused) keeps what it had: a member's entry is only ever replaced.
     done = {k.split(":", 1)[0] for k in got}
-    kept = {k: v for k, v in old.items() if k.split(":", 1)[0] not in done}
-    country_bios.save({**kept, **got})
+    country_bios.save({**old, **got})
     print("bios (countries): {0} member(s) across {1} country(ies) -> {2}".format(
         len(got), len(done), country_bios.OUT))
     return 0

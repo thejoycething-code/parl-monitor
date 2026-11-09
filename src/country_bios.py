@@ -14,9 +14,11 @@ guess, one item to one member both ways):
     position items, terms and ID property, as read for its photos;
   * Canada's House: src/ca_wikidata.py (the 45th Parliament's MPs, by riding
     and name);
-  * any other country (GENERIC): the holders of the country's legislative
-    positions (a position that is a member of parliament or legislator, for
-    that country), matched by name alone among the store's members, where
+  * any other country (GENERIC), and the members a route left unmatched in
+    the countries above (COUNTRY: a chamber with no route, such as
+    Argentina's Senate): the holders of the country's legislative positions
+    (a position that is a member of parliament or legislator, for that
+    country), matched by name alone among the store's members, where
     exactly one item and one member fit.
 
 Then one request per 150 matched items for the facts: born (date, place),
@@ -52,6 +54,14 @@ GENERIC = {
     "ch": ("Q39", "de,fr,it,en"), "es": ("Q29", "es,en"), "hr": ("Q224", "hr,en"),
     "nl": ("Q55", "nl,en"), "pt": ("Q45", "pt,en"), "pe": ("Q419", "es,en"),
     "ie": ("Q27", "en,ga"), "ca": ("Q16", "en,fr"),
+}
+# The countries with photo routes: their Wikidata item, so the members those
+# routes leave unmatched (a chamber with no route, Argentina's or Uruguay's
+# Senate) still go through the generic match. Languages from the route.
+COUNTRY = {
+    "au": "Q408", "ar": "Q414", "bo": "Q750", "cl": "Q298", "co": "Q739", "do": "Q786", "ec": "Q736",
+    "fr": "Q142", "gt": "Q774", "hn": "Q783", "hu": "Q28", "mx": "Q96", "sk": "Q214", "sv": "Q792",
+    "uy": "Q77", "us": "Q30", "de": "Q183", "it": "Q38", "pl": "Q36",
 }
 # Member of parliament (Q486839) and legislator (Q4175034): a country's
 # chamber seats are subclasses of one of them.
@@ -136,12 +146,22 @@ def configured(only=None):
 
 def roster_members(conn, cc):
     """[(key, name, None, area)] for the store's members of a country (sitting,
-    or not marked gone), for the generic match."""
+    or not marked gone), for the generic match: the member list where the
+    country has one (src/member_profiles.SPECS), else the vote page's own
+    members (Ireland, src/older_vote_pages.py), keyed as its profiles are."""
     import sqlite3
     from src import member_profiles as mp
     conn.row_factory = sqlite3.Row
-    ros = mp.roster(conn, mp.SPECS[cc])
-    return [(m.key, m.name, None, m.region) for m in ros.by_key.values() if not m.stub and m.current is not False]
+    if cc in mp.SPECS:
+        ros = mp.roster(conn, mp.SPECS[cc])
+        return [(m.key, m.name, None, m.region) for m in ros.by_key.values() if not m.stub and m.current is not False]
+    import datetime
+    from src import country_politicians as cpol
+    data = cpol.vote_data(conn, cc, datetime.date.today().isoformat())
+    conn.row_factory = sqlite3.Row
+    keys = data.get("_keys") or []
+    return [(str(keys[i]), m[0], None, m[3]) for i, m in enumerate(data.get("members") or [])
+            if i < len(keys) and not m[5] and m[4] is not False]
 
 
 def match_country(client, conn, cc, log=print):
@@ -166,8 +186,8 @@ def match_country(client, conn, cc, log=print):
                 got.setdefault(str(pid), row.get("qid") or row.get("item", "").rsplit("/", 1)[-1])
         except Exception as exc:                            # noqa: BLE001
             log("  [gap] bios ca House: {0}".format(exc))
-    if cc in GENERIC:
-        country, langs = GENERIC[cc]
+    if cc in GENERIC or cc in COUNTRY:
+        country, langs = GENERIC.get(cc) or (COUNTRY[cc], langs_of(cc))
         try:
             pos = sorted({(b.get("pos") or {}).get("value", "").rsplit("/", 1)[-1]
                           for b in _bindings(client.get_json(url_of(positions_query(country)), FEED,

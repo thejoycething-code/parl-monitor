@@ -120,6 +120,18 @@ class Configured(unittest.TestCase):
         self.assertFalse(ccs & set(cb.UK_CHAMBERS))
         self.assertIn("pl", ccs)
 
+    def test_a_chamber_without_a_route_falls_back_to_the_generic_match(self):
+        # Argentina's Senate has no photo route (review on #576).
+        self.assertIn("ar", cb.COUNTRY)
+        for cc in {r[0] for r in cb.configured()} - {"eu"}:
+            self.assertIn(cc, set(cb.COUNTRY) | set(cb.GENERIC), cc)
+
+    def test_ireland_without_a_member_list_uses_the_vote_page(self):
+        from tests import test_ie_votes as tie
+        got = cb.roster_members(tie.store(), "ie")
+        self.assertTrue(got)
+        self.assertTrue(all(isinstance(k, str) and n for k, n, _x, _a in got))
+
     def test_every_country_has_a_route(self):
         from src import country_politicians as cpol
         routed = {r[0] for r in cb.configured()} | set(cb.GENERIC)
