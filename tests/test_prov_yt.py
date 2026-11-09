@@ -141,6 +141,11 @@ class VotesAndProceedings(unittest.TestCase):
                          ("2026-10-06", "203", "Second Reading"))
         motion = [d for d in divs if d["date"] == "2026-10-14"][0]     # Motion No. 175
         self.assertIsNone(motion["bill_number"])
+        # Motion No. 195 rescinds Bill No. 8's Third Reading, behind a Speaker's
+        # ruling: on the bill, at no stage of it.
+        rescind = [d for d in divs if d["date"] == "2026-11-04"][2]
+        self.assertEqual((rescind["bill_number"], rescind["stage"], rescind["result"]),
+                         ("8", None, "negatived"))
 
     def test_an_amendment_is_said(self):
         self.assertEqual(self.divs[3]["vote_on"], "amendment")

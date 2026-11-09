@@ -235,12 +235,21 @@ _ITEM = re.compile(r"\bMotion No\.\s*\d+\s*[\u2014\u2013-]|\bThe following bill 
 
 
 def _question_on(question):
+    """(bills, stages) the division is on. The clause putting the question
+    first; when it names no bill (an amendment, or a motion about a bill:
+    Motion No. 195, rescinding Bill No. 8's Third Reading), the item since its
+    heading gives the bill. A stage comes from the clause, or from a bill's
+    item, never from a motion's text ("recommitted to Committee of the Whole"
+    is what the motion asks, not where the House is)."""
     clauses = list(_CLAUSE.finditer(question))
     clause = question[clauses[-1].start():] if clauses else question
-    if _BILL.search(clause) or re.search(r"\bMotion No\.", clause):
-        return clause
     items = list(_ITEM.finditer(question))
-    return question[items[-1].start():] if items else question
+    item = question[items[-1].start():] if items else question
+    bills = _BILL.findall(clause) or _BILL.findall(item)
+    stages = _STAGE.findall(clause)
+    if not stages and not re.match(r"Motion No\.", item):
+        stages = _STAGE.findall(item)
+    return bills, stages
 
 
 def parse_vp(text, vocab):
@@ -282,9 +291,7 @@ def parse_vp(text, vocab):
             question = re.sub(r"\s+", " ", " ".join(context)).strip()
             sentence = question.rsplit(". ", 1)[-1]
             results = _RESULT.findall(sentence) or _RESULT.findall(question)
-            about = _question_on(question)
-            stages = _STAGE.findall(about)
-            bills = _BILL.findall(about)
+            bills, stages = _question_on(question)
             per_day[number] = per_day.get(number, 0) + 1
             out.append({
                 "seq": per_day[number], "number": number, "date": date,
