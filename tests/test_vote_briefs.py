@@ -400,10 +400,11 @@ class WiringTests(unittest.TestCase):
         self.assertIn("tools/alert_failure.py", last["run"])
         self.assertIn("SLACK_BOT_TOKEN", last["env"])
 
-    def test_the_mini_holds_every_slot_but_the_senate_cron(self):
+    def test_the_mini_holds_every_slot_and_github_none(self):
         """launchd keeps London time. GitHub's House/Dail/Reps backup crons
-        went on 22 October 2026 (Actions minutes): only the US Senate cron,
-        which has no Mini half, is left."""
+        went on 22 October 2026 (Actions minutes), and the US Senate cron on
+        6 November 2026 (PR #568: the Mini briefs Senate votes from the
+        Congressional Record), so no division watch has a GitHub cron."""
         import plistlib
         for cc in WATCHES:
             with open(os.path.join(ROOT, "ops", "launchd",
@@ -414,7 +415,7 @@ class WiringTests(unittest.TestCase):
             self.assertTrue(plist["StartCalendarInterval"], cc)
             left = [c for c in _crons(self._flow(cc)) if not c.startswith("50 0,3")]
             self.assertEqual(left, [], cc)
-        self.assertEqual(_crons(self._flow("us")), ["50 0,3 * * 2-6"])
+        self.assertEqual(_crons(self._flow("us")), [])
 
     def test_no_slot_collides_with_another_workflow(self):
         mine, others = {}, {}
