@@ -126,6 +126,11 @@ def read_day(ctx, day):
     html = ctx.text(day["url"], "hansard-ns-{0}".format(day["key"]), archive=True)
     if html is None:
         return None, ["the sitting's Hansard page was not fetched"]
+    if "</html>" not in html[-4000:].lower() and not pn.reviewed_complete(PROV, day["url"], html, day["date"]):
+        # A page cut off in transfer still parses into the turns before the
+        # cut: stored as read, the rest of the sitting would never be asked
+        # for again. Unreadable is read again next run (as prov_nl_hansard).
+        return None, ["truncated Hansard (no closing </html>)"]
     turns, slugs = parse_day(html)
     ctx.ns_slugs = slugs
     return turns, []

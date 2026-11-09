@@ -77,6 +77,21 @@ class StoreDay(unittest.TestCase):
         hows = [how for key, how in keys if key]
         self.assertGreater(hows.count("profile link"), 0.9 * len(hows))
 
+    def test_a_truncated_page_is_not_stored_as_read(self):
+        class Ctx:
+            def __init__(self, html):
+                self.html = html
+
+            def text(self, url, slug, archive=True):
+                return self.html
+        day = {"key": "ns-65-1-2026-09-18", "date": "2026-09-18", "url": URL}
+        full = page()
+        turns, problems = h.read_day(Ctx(full), day)
+        self.assertEqual((len(turns), problems), (321, []))
+        turns, problems = h.read_day(Ctx(full[:len(full) // 2]), day)
+        self.assertIsNone(turns)
+        self.assertIn("truncated", problems[0])
+
     def test_an_unknown_slug_falls_back_to_the_name(self):
         conn = roster_conn()
         r = h.SlugResolver(conn, {"LISA LACHANCE": "not-in-the-store"},
