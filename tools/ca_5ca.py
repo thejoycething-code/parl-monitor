@@ -84,9 +84,12 @@ Within the readings, Germany's rule unchanged:
     sits in 0 "neutral (spoke, no stance)" (a question read 0 says nothing).
   * Anything pointing the other way, at any tier, is FLAGGED (MIXED RECORD),
     never averaged.
-A row a reading decides is labelled [SPEECH READING] (Germany labels it "a
-speech": its readings are model scores too, never signed off); Based on
-says "a speech reading (stance pass, not signed off), N weeks ago", and the
+A row a reading decides is labelled [SPEECH READING]; Based on says "a
+speech reading (stance pass, signed off automatically ...), N weeks ago"
+(9 November 2026, Chris: "Score everything and sign off"; until then
+"not signed off"). Each area has its own reading of an item tagged with
+several (tools/ca_stance.reading_for), so a speech on abortion places
+nobody on the surrogacy sheet. The
 sheet's last row counts them. The absence rule caps a reading's ++ as any
 other. Provincial sheets (tools/prov_5ca.py) are unchanged: their speeches
 (prov_speeches) have no stance pass.
@@ -128,12 +131,18 @@ SIGNED = ("vote", "bill")
 # (tools/de_5ca.TIER: a speech 2, a question 0), below every signed act and
 # above an automatic verdict.
 READ_TIER = {"speech": 2, "question": 0}
-READ_LABEL = {"speech": "a speech reading (stance pass, not signed off)",
-              "question": "a written question reading (stance pass, not signed off)"}
+# Signed off automatically since 9 November 2026 (Chris: "Score everything
+# and sign off. This should be automated."): the readings are no longer
+# drafts, though a signed vote or sponsorship reading still outranks them.
+SIGNED_OFF = "signed off automatically (Chris, 9 November 2026)"
+READ_LABEL = {"speech": "a speech reading (stance pass, {0})".format(SIGNED_OFF),
+              "question": "a written question reading (stance pass, {0})".format(SIGNED_OFF)}
 READ_TAG = " [SPEECH READING]"
+READ_LINE = "a reading, " + SIGNED_OFF
 READ_NOTE = ("Rows marked [SPEECH READING] are placed by the stance pass's readings of the "
              "member's own speeches or written questions (tools/ca_stance.py, the free session "
-             "judge), not signed off: only where no signed reading places them.")
+             "judge, one reading per area), " + SIGNED_OFF + ": only where no signed vote or "
+             "sponsorship reading places them.")
 
 
 def load_stance(path=STANCE_PATH, section="divisions"):
@@ -443,7 +452,8 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
         if _in_area(s["areas"], area):
             where = ("COMMITTEE {0}".format(s["committee"] or "?")
                      if (s["forum"] or "floor") == "committee" else "SPEECH")
-            reading = read.get(ca_stance.SPEECH.format(s["speech_id"]))
+            reading = ca_stance.reading_for(read, ca_stance.SPEECH.format(s["speech_id"]),
+                                            area, s["areas"])
             got = ca_stance.tag(reading)
             label = "{0} {1} {2}: \"{3}\"".format(
                 s["date"] or "?", where, (s["subject"] or s["rubric"] or "")[:50],
@@ -452,7 +462,7 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
             if got:
                 r["read"].append((int(reading[0]), s["date"] or "", label, "speech"))
             r["lines"].append("{0} [{1}]".format(
-                label, "{0}; a reading, not signed off".format(got) if got
+                label, "{0}; {1}".format(got, READ_LINE) if got
                 else "activity, not direction"))
     # Written questions (22 October 2026), a member's own words: evidence
     # with the stance pass's reading where read, placing under speeches.
@@ -464,7 +474,8 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
             qs = []
         for q in qs:
             if q["asker_id"] and _in_area(q["areas"], area):
-                reading = read.get(ca_stance.QUESTION.format(q["question_id"]))
+                reading = ca_stance.reading_for(read, ca_stance.QUESTION.format(q["question_id"]),
+                                                area, q["areas"])
                 got = ca_stance.tag(reading)
                 label = "{0} WRITTEN QUESTION {1}: \"{2}\"".format(
                     q["date"] or "?", str(q["question_id"]).split("/")[-1].upper(),
@@ -473,7 +484,7 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
                 if got:
                     r["read"].append((int(reading[0]), q["date"] or "", label, "question"))
                 r["lines"].append("{0} [{1}]".format(
-                    label, "{0}; a reading, not signed off".format(got) if got else "not yet read"))
+                    label, "{0}; {1}".format(got, READ_LINE) if got else "not yet read"))
 
     # The absence rule: the latest DECISIVE signed division -- confirmed, and
     # OUR side scoring +2 (C-62's Nay scores -2, but its Yea only +1, so it is

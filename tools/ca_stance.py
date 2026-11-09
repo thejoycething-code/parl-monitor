@@ -49,6 +49,25 @@ confirmed vote or sponsorship reading places. Such rows are labelled
 (src/member_profiles.py, "## 5CA placement"). tools/ca_5ca.py's docstring
 has the rule in full.
 
+ONE READING PER AREA (9 November 2026). Until then one reading of a
+speech counted on every area the speech was tagged with, so Kelly Block's
+speech for the Sex-Selective Abortion Act, tagged abortion and surrogacy and
+embryology, placed her on the surrogacy sheet. An item on two or more
+positioned areas is now queued once PER AREA, under the ref
+'<ref>@<area>', and the judge is told to judge it on that area only
+(an item that does not speak to the area is a 0). reading_for() takes the
+area's own reading for such an item and never the old whole-item one,
+which no longer places anyone; those items are simply read again.
+
+EVERYTHING, AUTOMATICALLY, SIGNED OFF (9 November 2026; Chris: "Score
+everything and sign off. This should be automated."). Every sitting
+member's and senator's items come first (--sitting-first), then the rest,
+newest first, by jobs/ca-stance-backfill.sh, nightly on the Mini
+(ops/launchd), within its time budget, until the backlog is read; then it
+reads what each week adds. The readings are signed off by that instruction
+(tools/ca_5ca.READ_LABEL), and still rank below a signed vote or
+sponsorship reading.
+
 ONE WRITER AT A TIME on data/parl-monitor.db.
 """
 
@@ -96,6 +115,63 @@ def _areas(raw):
     return [a for a in stance.positioned(areas) if a not in hidden]
 
 
+AREA_REF = "{0}@{1}"
+
+
+def per_area(areas):
+    """True when an item's positioned areas are two or more: it is read once
+    per area (9 November 2026)."""
+    return len(areas) > 1
+
+
+def reading_for(read, ref, area, areas_raw):
+    """The reading that counts for `ref` on `area`: the area's own reading
+    for an item on several positioned areas, else the item's."""
+    areas = _areas(areas_raw)
+    if per_area(areas):
+        return read.get(AREA_REF.format(ref, area))
+    return read.get(ref)
+
+
+_AREA_NAMES = {}
+
+
+def area_name(area):
+    if not _AREA_NAMES:
+        try:
+            from src import intel
+            _AREA_NAMES.update(intel.area_names(os.path.join(ROOT, "config", "taxonomy.yaml")))
+        except Exception:                               # noqa: BLE001 - a name is a courtesy
+            _AREA_NAMES[0] = ""
+    return _AREA_NAMES.get(area) or "area {0}".format(area)
+
+
+def _split(ref, kind, line, areas, text, excerpt, scored, split):
+    """The item's Evidence: one, or (split: the item has several positioned
+    areas) one per area in `areas`, each left out once read."""
+    if not split:
+        return [] if ref in scored else [stance.Evidence(
+            ref=ref, kind=kind, line=line, areas=areas, text=text, excerpt=excerpt)]
+    out = []
+    for a in areas:
+        aref = AREA_REF.format(ref, a)
+        if aref in scored:
+            continue
+        out.append(stance.Evidence(
+            ref=aref, kind=kind, areas=[a], text=text, excerpt=excerpt,
+            line="{0} [JUDGE IT ON AREA {1} ONLY ({2}): a {3} that does not speak to it "
+                 "is 0]".format(line, a, area_name(a), kind)))
+    return out
+
+
+def scored_refs(conn):
+    try:
+        return {r[0] for r in conn.execute(
+            "SELECT ref FROM stance WHERE ref LIKE 'ca-speech:%' OR ref LIKE 'ca-question:%'")}
+    except Exception:                                   # noqa: BLE001 - no stance table
+        return set()
+
+
 def parse_only(text):
     """--only "commons:3,9,10;senate:1,4" -> {"commons": {3, 9, 10}, "senate": {1, 4}}."""
     out = {}
@@ -138,7 +214,7 @@ def seated_names(conn, seated):
     return _SEATED_NAMES[key]
 
 
-def evidence(conn, limit=None, only=None):
+def evidence(conn, limit=None, only=None, sitting_first=False):
     """Unscored Canadian speeches and written questions, newest first, as
     stance.Evidence.
 
@@ -146,21 +222,25 @@ def evidence(conn, limit=None, only=None):
     Canada"): keep only SITTING members' items on those areas in that
     chamber, so a backfill reads first what can fill a 5CA sheet that places
     nobody (jobs/ca-stance-backfill.sh).
-    An item is kept whole (all its areas are read, so it is never read twice);
-    `only` decides which items come in. A written question is the House's."""
+    `only` decides which items come in; an item on several areas is read per
+    area (per_area), each area once. A written question is the House's.
+
+    `sitting_first` (9 November 2026): the sitting members' and senators'
+    items before everyone else's, each group newest first."""
     stance.ensure_table(conn)
-    seated = sitting_ids(conn) if only else None
+    seated = sitting_ids(conn) if (only or sitting_first) else None
+    scored = scored_refs(conn)
     dated = []
     for r in conn.execute(
-            "SELECT s.* FROM ca_speeches s LEFT JOIN stance st "
-            "ON st.ref = 'ca-speech:' || s.speech_id WHERE st.ref IS NULL "
-            "AND s.areas IS NOT NULL AND s.areas != '[]' "
+            "SELECT s.* FROM ca_speeches s WHERE s.areas IS NOT NULL AND s.areas != '[]' "
             "AND (s.person_id IS NOT NULL OR s.speaker_key IS NOT NULL)"):
         areas = _areas(r["areas"])
+        split = per_area(areas)
         if only is not None:
             if r["person_id"] not in seated:
                 continue
             want = only.get("senate" if r["chamber"] == "senate" else "commons", set())
+            areas = [a for a in areas if a in want] if split else areas
             if not want.intersection(areas):
                 continue
         if not areas:
@@ -171,22 +251,24 @@ def evidence(conn, limit=None, only=None):
         line = "{0}{1} in the {2}, {3}: {4}".format(
             (r["speaker"] or "?").split(" (")[0], " ({0})".format(r["party"]) if r["party"] else "",
             where, r["date"] or "?", " ".join((r["subject"] or r["rubric"] or "").split())[:120])
-        dated.append(((r["date"] or "", r["time"] or ""), stance.Evidence(
-            ref=SPEECH.format(r["speech_id"]), kind="speech", line=line, areas=areas,
-            text=r["text"] or "", excerpt=r["excerpt"] or "")))
+        first = bool(seated) and r["person_id"] in seated
+        for ev in _split(SPEECH.format(r["speech_id"]), "speech", line, areas,
+                         r["text"] or "", r["excerpt"] or "", scored, split):
+            dated.append(((r["date"] or "", r["time"] or ""), ev, first))
     try:
         qs = conn.execute(
-            "SELECT q.* FROM ca_questions q LEFT JOIN stance st "
-            "ON st.ref = 'ca-question:' || q.question_id WHERE st.ref IS NULL "
-            "AND q.areas IS NOT NULL AND q.areas != '[]'").fetchall()
+            "SELECT q.* FROM ca_questions q WHERE q.areas IS NOT NULL AND q.areas != '[]'").fetchall()
     except Exception:                                   # noqa: BLE001 - an older store
         qs = []
     for r in qs:
         areas = _areas(r["areas"])
+        split = per_area(areas)
         if only is not None:
             # The asker is a name as printed; the question has no person_id.
+            want = only.get("commons", set())
+            areas = [a for a in areas if a in want] if split else areas
             if ((r["asker"] or "") not in seated_names(conn, seated)
-                    or not only.get("commons", set()).intersection(areas)):
+                    or not want.intersection(areas)):
                 continue
         if not areas:
             continue
@@ -194,12 +276,13 @@ def evidence(conn, limit=None, only=None):
             r["asker"] or "?", " ({0})".format(r["party"]) if r["party"] else "",
             str(r["question_id"]).split("/")[-1].upper(), r["date"] or "?",
             " ".join((r["title"] or "").split())[:120])
-        dated.append(((r["date"] or "", ""), stance.Evidence(
-            ref=QUESTION.format(r["question_id"]), kind="question", line=line, areas=areas,
-            text=r["text"] or "", excerpt=(r["text"] or "")[:400])))
-    dated.sort(key=lambda d: (d[0], d[1].ref), reverse=True)
+        first = bool(seated) and (r["asker"] or "") in seated_names(conn, seated)
+        for ev in _split(QUESTION.format(r["question_id"]), "question", line, areas,
+                         r["text"] or "", (r["text"] or "")[:400], scored, split):
+            dated.append(((r["date"] or "", ""), ev, first))
+    dated.sort(key=lambda d: ((d[2] if sitting_first else False), d[0], d[1].ref), reverse=True)
     out = []
-    for when, ev in dated:
+    for when, ev, _first in dated:
         ev.date = when[0][:10]          # for --pending's weekly count only
         out.append(ev)
     return out[:limit] if limit else out
@@ -223,9 +306,9 @@ def tag(reading):
     return "stance pass {0:+d}{1}".format(int(reading[0]), ": " + why if why else "")
 
 
-def queue_out(conn, path, today, limit, log=print, only=None):
+def queue_out(conn, path, today, limit, log=print, only=None, sitting_first=False):
     """The newest `limit` unscored items, for a Claude Code session."""
-    allev = evidence(conn, only=only)
+    allev = evidence(conn, only=only, sitting_first=sitting_first)
     chosen = allev[:max(0, limit)]
     head = uk_stance_judge.HEADER.replace("# UK stance queue", "# Canadian stance queue")
     blocks = [head.format(today=today, marker=QUEUE_MARKER, system_prompt=SYSTEM_PROMPT_CA.strip())]
@@ -291,19 +374,22 @@ def main(argv=None):
     ap.add_argument("--report", action="store_true", help="the readings so far, offline")
     ap.add_argument("--only", metavar="SPEC", help='sitting members only, these areas per chamber: '
                     '"commons:3,9,10;senate:1,4" (jobs/ca-stance-backfill.sh)')
+    ap.add_argument("--sitting-first", action="store_true",
+                    help="sitting members' and senators' items first (jobs/ca-stance-backfill.sh)")
     args = ap.parse_args(argv)
     only = parse_only(args.only) if args.only else None
     conn = db.init_db(db.connect(args.db))
     try:
         if args.queue_out:
-            queue_out(conn, args.queue_out, args.date, args.limit, only=only)
+            queue_out(conn, args.queue_out, args.date, args.limit, only=only,
+                      sitting_first=args.sitting_first)
             return 0
         if args.queue_in:
             return 1 if queue_in(conn, args.queue_in, args.date, only=only) is None else 0
         if args.report:
             report(conn)
             return 0
-        ev = evidence(conn, only=only)
+        ev = evidence(conn, only=only, sitting_first=args.sitting_first)
         week = (datetime.date.fromisoformat(args.date) - datetime.timedelta(days=7)).isoformat()
         print("ca-stance: {0} unscored ({1} speech(es), {2} question(s)); {3} dated in the last "
               "seven days. Free session judge only: nothing is sent from here.".format(

@@ -146,7 +146,8 @@ CANADA'S 5CA PLACEMENTS (22 October 2026, branch ca-stance-place): the
 <area>.csv, tools/ca_5ca.py, written earlier in the same weekly job) and
 gives each member placed on one a "## 5CA placement" line per area, saying
 which rest on SPEECH READINGS (the stance pass on their own words,
-tools/ca_stance.py, not signed off) and which on AUTOMATIC verdicts; the
+tools/ca_stance.py, signed off automatically since 9 November 2026) and
+which on AUTOMATIC verdicts; the
 index's 5CA column counts them. Matched by name within the sheet's chamber
 (ca_members for the Commons, ca_senators for the Senate), one row to one
 member or nothing.
@@ -1254,8 +1255,8 @@ SPECS = {
                "matched by name within the chamber. A column comes first from votes and bill "
                "sponsorships a named person signed off (config/ca_stance.yaml); where none "
                "places the member, from SPEECH READINGS, the free session judge's reading of "
-               "their own speeches and written questions (tools/ca_stance.py), not signed off, "
-               "marked so; and only then from AUTOMATIC verdicts from our settled positions, "
+               "their own speeches and written questions (tools/ca_stance.py), signed off "
+               "automatically on Chris's instruction (9 November 2026), marked so; and only then from AUTOMATIC verdicts from our settled positions, "
                "at + or - only, marked so.",),
         party_note="The caucus the House of Commons prints for each member on the recorded division "
                    "itself, and for senators the affiliation the Senate's vote page names (its "
@@ -2039,8 +2040,9 @@ def render_placements(meta, p):
         line = "- {0} ({1}): **{2}** ({3})".format(
             md(a["area"]), a["chamber"], md(a["column"]), FCA_WORDS.get(a["column"], "as the sheet gives it"))
         if a.get("speech"):
+            # Canada's readings are signed off automatically (Chris, 9 November 2026).
             line += ": SPEECH READING, placed by the stance pass's reading of their own words, " \
-                    "not signed off"
+                    "signed off automatically"
         elif a.get("automatic"):
             line += ": AUTOMATIC, placed by automatic verdicts from our settled positions only, " \
                     "not signed off"

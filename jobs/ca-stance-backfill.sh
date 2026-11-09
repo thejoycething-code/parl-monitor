@@ -1,31 +1,37 @@
 #!/bin/bash
 # Canada: read sitting members' and senators' own speeches and written
-# questions on the issues whose 5CA sheets place nobody, BY HAND on the Mac
-# Mini, repeatedly until done (7 November 2026: Chris, "ship Canada"). Not a
-# feed and not scheduled (no plist, no workflow).
+# questions onto the 5CA gradient, with the free session judge on the Mac
+# Mini, NIGHTLY until the backlog is read and then whatever each week adds
+# (9 November 2026; Chris: "Score everything and sign off. This should be
+# automated."). Started by hand on 7 November for the empty sheets only.
 #
-#   cd ~ && JOB_TIMEOUT=19800 nohup ~/runner/parl-monitor/tools/mini_run.sh \
-#     ca-stance-backfill >> ~/runner/logs/ca-stance-backfill.log 2>&1 &
+#   launchd: ops/launchd/net.citizengo.parlmonitor.ca-stance-backfill.plist
+#            (23:05 London nightly, JOB_TIMEOUT 5400)
+#   by hand: cd ~ && JOB_TIMEOUT=5400 nohup ~/runner/parl-monitor/tools/mini_run.sh \
+#              ca-stance-backfill >> ~/runner/logs/ca-stance-backfill.log 2>&1 &
 #
-#     CA_SB_ONLY="commons:3,9,10;senate:1,3,4,6,9,10,12"
-#                        which sheets to fill, as tools/ca_stance.py --only
-#                        (the default: the sheets that placed nobody on 7
-#                        November 2026, House gender medicine, marriage and
-#                        family, surrogacy; the Senate's abortion, gender
-#                        medicine, conversion practices, parental rights,
-#                        marriage and family, surrogacy, prostitution)
-#     CA_SB_MAX=400      items offered this run (sessions of 20)
+#     CA_SB_ONLY="commons:3,9,10;senate:1,4"
+#                        only these areas, sitting members only, as
+#                        tools/ca_stance.py --only (unset: EVERY area, the
+#                        sitting members' and senators' items first, then
+#                        everyone else's, each newest first)
+#     CA_SB_CHUNK=60     items per judge call (sessions of 20); the job asks
+#                        for another chunk while its time budget allows
 #     JUDGE_WORKERS=N    sessions at once (tools/session_judge.sh)
 #
-# WHY. Canada has no recorded division on those issues in those chambers
-# since 2010 (one Senate vote, C-16, is not our ground), so no signed reading
-# can place anyone and every row is 0. The members' own words can: the stance
-# pass (tools/ca_stance.py, 22 October 2026: "let speech readings place
-# members like Germany") places a member only where no signed reading does,
-# labelled [SPEECH READING]. The Sunday judge reads 40 a week, newest first,
-# so the 2010-2026 backlog is never reached that way, by design; this job
-# reads the part of it that fills an empty sheet: sitting members only, on
-# those areas only.
+# WHY. Canada's recorded divisions on our ground are few, so most members'
+# direction is in their own words. The stance pass (tools/ca_stance.py)
+# places a member only where no signed vote or sponsorship reading does,
+# labelled [SPEECH READING], one reading per area for an item on several
+# (9 November 2026: a speech on sex-selective abortion had placed Kelly Block
+# on the surrogacy sheet). The readings are signed off automatically by
+# Chris's instruction (tools/ca_5ca.READ_LABEL).
+#
+# TIME. The Mini's lock makes every other job wait behind this one, and a
+# waiter gives up after LOCK_WAIT (2 hours): so the run is short (90
+# minutes) and stops asking for chunks when collector_budget.sh says the
+# 5CA rebuild and the store's publish need the rest. Each chunk is stored as
+# it is read, so a run cut short loses at most one chunk.
 #
 # FREE ONLY: the free session judge (Claude Code on the Mini's plan
 # allowance, tools/session_judge.sh, which removes any API key). Then the
@@ -36,12 +42,33 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Canada stance backfill}"
 export PYTHONUNBUFFERED=1
 
-ONLY="${CA_SB_ONLY:-commons:3,9,10;senate:1,3,4,6,9,10,12}"
+if [ -n "${CA_SB_ONLY:-}" ]; then
+  PICK=(--only "$CA_SB_ONLY")
+else
+  PICK=(--sitting-first)
+fi
+CHUNK="${CA_SB_CHUNK:-60}"
+PROMPT="$(python3 -c 'import sys; sys.path.insert(0, "tools"); import uk_stance_judge as s; print(s.STANCE_PROMPT)')"
 rc=0
-python3 tools/ca_stance.py --only "$ONLY" || rc=1
-SESSION_JUDGE_PROMPT="$(python3 -c 'import sys; sys.path.insert(0, "tools"); import uk_stance_judge as s; print(s.STANCE_PROMPT)')" \
-  bash tools/session_judge.sh tools/ca_stance.py "${CA_SB_MAX:-400}" 20 --only "$ONLY" || rc=1
-python3 tools/ca_stance.py --only "$ONLY" || rc=1
+python3 tools/ca_stance.py "${PICK[@]}" || rc=1
+while :; do
+  left="$(bash tools/collector_budget.sh 100000 "$SECONDS")"
+  # A chunk of 60 takes 10 to 15 minutes (7 November 2026: 344 in 70).
+  if [ "$left" -lt 1200 ]; then
+    echo "  ca-stance: time budget spent; the next run goes on"
+    break
+  fi
+  before="$(python3 tools/ca_stance.py "${PICK[@]}" | sed -n 's/^ca-stance: \([0-9]*\) unscored.*/\1/p')"
+  [ "${before:-0}" -eq 0 ] && { echo "  ca-stance: nothing left to read"; break; }
+  SESSION_JUDGE_PROMPT="$PROMPT" \
+    bash tools/session_judge.sh tools/ca_stance.py "$CHUNK" 20 "${PICK[@]}" || { rc=1; break; }
+  after="$(python3 tools/ca_stance.py "${PICK[@]}" | sed -n 's/^ca-stance: \([0-9]*\) unscored.*/\1/p')"
+  if [ "${after:-0}" -ge "${before:-0}" ]; then
+    echo "  [gap] ca-stance: a chunk read nothing (is claude signed in?); stopping"
+    rc=1
+    break
+  fi
+done
 python3 tools/ca_5ca.py --all || { echo "  [gap] the 5CA sheets failed; last week's stand"; rc=1; }
 
 python3 tools/db_state.py --push || rc=1
