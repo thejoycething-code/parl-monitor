@@ -3195,11 +3195,12 @@
       "sha256": "207ab230471d73d63da848b103b81542433fe43859b479850de2a2908ab9f022"
     },
     "2026-11-09": {
-      "bytes": 2290529,
+      "bytes": 2290648,
       "feeds": [
         "bills",
         "committee",
         "committees",
+        "division",
         "edm",
         "hansard",
         "igov",
@@ -3211,10 +3212,10 @@
         "whatson",
         "wms"
       ],
-      "files": 538,
+      "files": 540,
       "published_by": "local",
-      "published_utc": "2026-11-09T08:45:42Z",
-      "sha256": "07dfccbdf7a304ab18749f984f0d4e318ad91b26594c2c05e2cc301466e6de56"
+      "published_utc": "2026-11-09T19:00:10Z",
+      "sha256": "0e6a7720eba12c232921c279c3f2785d82e7cc4f32754bc53fa8b9f550814c12"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
