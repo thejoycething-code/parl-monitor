@@ -157,6 +157,25 @@ class Poland(unittest.TestCase):
             shutil.rmtree(site, ignore_errors=True)
 
 
+class CardLinks(unittest.TestCase):
+    """Chris, 9 November 2026: the vote page's member card opens the new profile."""
+
+    def test_the_vote_page_card_links_the_politician_profile(self):
+        from tests.test_country_votes import pl_conn
+        from src import country_votes as cv
+        data = cv.build(pl_conn(), "pl", TODAY.isoformat())
+        urls = {c.get("pf") for c in data["cards"].values()}
+        self.assertTrue(urls and all(u and u.startswith("/pl/politicians/") for u in urls), urls)
+        site = tempfile.mkdtemp()
+        try:
+            cpol.write(site, pl_conn(), TODAY, only=("pl",))
+            for u in urls:
+                self.assertTrue(os.path.exists(os.path.join(site, u.lstrip("/"))), u)
+        finally:
+            shutil.rmtree(site, ignore_errors=True)
+        self.assertEqual(cpol.profile_url("cl", "Cámara de Diputados", "7"), "/latam/politicians/cl-camara-de-diputados/7.html")
+
+
 class WhipAndTabs(unittest.TestCase):
     def test_a_countrys_own_vote_words_count_for_the_whip(self):
         from src import politicians

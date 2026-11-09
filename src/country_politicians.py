@@ -223,6 +223,27 @@ def _sitting(data, roster, chamber):
     return {str(keys[p[0]]) for p in latest["p"] if p[0] < len(keys)}
 
 
+def chamber_words(cc, chamber, prefix=None):
+    """(slug, tab label, member title) for a chamber; the slug carries the
+    country in an edition of several countries (Latin America)."""
+    slug, label, title = CHAMBER_WORDS.get((cc, chamber), (_slug(chamber), chamber, "Member, " + chamber))
+    if prefix is None:
+        prefix = edition_of(cc) != cc
+    return ("{0}-{1}".format(cc, slug) if prefix else slug), label, title
+
+
+def page_name(key):
+    return re.sub(r"[^A-Za-z0-9_-]", "-", str(key))
+
+
+def profile_url(cc, chamber, key):
+    """The member's Politician Profile, as write() names it: the vote page's
+    member card links it (src/country_votes._cards, 9 November 2026)."""
+    if not chamber or cc not in countries():
+        return None
+    return "/{0}/politicians/{1}/{2}.html".format(edition_of(cc), chamber_words(cc, chamber)[0], page_name(key))
+
+
 def gather(conn, cc, today, site_dir, prefix=False):
     """[{chamber row, people: [person]}] for one country's chambers."""
     import sqlite3
@@ -282,16 +303,20 @@ def gather(conn, cc, today, site_dir, prefix=False):
         conn.row_factory = sqlite3.Row
     out = []
     for chamber in chambers:
-        slug, label, title = CHAMBER_WORDS.get((cc, chamber), (_slug(chamber), chamber, "Member, " + chamber))
+        slug, label, title = chamber_words(cc, chamber, prefix)
         if prefix:
-            slug, label = "{0}-{1}".format(cc, slug), "{0} · {1}".format(name, label)
+            label = "{0} · {1}".format(name, label)
         own = sum(1 for d in data["divisions"] if (d.get("c") or "") == chamber)
         ch = {"slug": slug, "label": label, "code": cc, "chamber": chamber, "title": title,
               "parliament": chamber, "kinds": ("debate",) if speakers else (),
               "index": "/{0}/politicians.html".format(ed),
               "live": _live(cc, ed, site_dir, LIVE_WORDS.get((cc, slug.split("-", 1)[-1] if prefix else slug)), today)}
         people = []
-        for key in sitting_of[chamber]:
+        # Every member the vote page shows gets a page (its cards link them,
+        # src/country_votes._cards); the index lists the sitting members only.
+        recorded = {keys[i] for i, m in enumerate(data["members"])
+                    if i < len(keys) and m[2] == chamber and not m[5]}
+        for key in sorted(sitting_of[chamber] | recorded):
             i = index_of.get(key)
             m = data["members"][i] if i is not None else None
             r = by_key.get(key)
@@ -310,7 +335,7 @@ def gather(conn, cc, today, site_dir, prefix=False):
             party = (m[1] if m else None) or (r.party if r else "") or ""
             seat = (m[3] if m else None) or (r.region if r else "") or ""
             people.append({
-                "key": key, "slug": slug, "name": shown, "party": party, "seat": seat,
+                "key": key, "slug": slug, "sitting": key in sitting_of[chamber], "name": shown, "party": party, "seat": seat,
                 "colour": parties.info(party)[0] if party else None,
                 "votes": votes, "own": own, "took": len(votes),
                 "good": sum(1 for v in votes if v["v"] == "good"), "bad": sum(1 for v in votes if v["v"] == "bad"),
@@ -369,12 +394,13 @@ def write(site_dir, conn, today=None, only=None):
             folder = os.path.join(site_dir, ed, "politicians", ch["slug"])
             os.makedirs(folder, exist_ok=True)
             for person in ch["people"]:
-                rel = "{0}/politicians/{1}/{2}.html".format(ed, ch["slug"], re.sub(r"[^A-Za-z0-9_-]", "-", person["key"]))
+                rel = "{0}/politicians/{1}/{2}.html".format(ed, ch["slug"], page_name(person["key"]))
                 page = member_cards.inject(pol.profile_page(person, ch))
                 with open(os.path.join(site_dir, rel), "w", encoding="utf-8") as handle:
                     handle.write(home_page.wrap(page, rel))
             done["{0}/{1}".format(ch["code"], ch["slug"])] = len(ch["people"])
         rel = "{0}/politicians.html".format(ed)
         with open(os.path.join(site_dir, rel), "w", encoding="utf-8") as handle:
-            handle.write(home_page.wrap(pol.index_page(chambers, site_dir, index_spec(ed, site_dir)), rel))
+            handle.write(home_page.wrap(pol.index_page([dict(ch, people=[p for p in ch["people"] if p["sitting"]]) for ch in chambers],
+                                                             site_dir, index_spec(ed, site_dir)), rel))
     return done
