@@ -3195,7 +3195,7 @@
       "sha256": "207ab230471d73d63da848b103b81542433fe43859b479850de2a2908ab9f022"
     },
     "2026-11-09": {
-      "bytes": 2290648,
+      "bytes": 2522891,
       "feeds": [
         "bills",
         "committee",
@@ -3205,6 +3205,7 @@
         "hansard",
         "igov",
         "members",
+        "niassembly",
         "pga",
         "scotland",
         "si",
@@ -3212,10 +3213,10 @@
         "whatson",
         "wms"
       ],
-      "files": 540,
+      "files": 546,
       "published_by": "local",
-      "published_utc": "2026-11-09T19:00:10Z",
-      "sha256": "0e6a7720eba12c232921c279c3f2785d82e7cc4f32754bc53fa8b9f550814c12"
+      "published_utc": "2026-11-09T20:30:51Z",
+      "sha256": "4bd1772d30a53135eaa5ec3f779fc109b2a20d3755349c58d720023c8fd615aa"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
