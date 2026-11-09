@@ -252,6 +252,22 @@ def _question_on(question):
     return bills, stages
 
 
+def _stored_question(question, limit=600):
+    """The division's question as stored and classified: its item from the
+    heading (the motion's title and text, or the bill called), and, when that
+    runs long (a Speaker's ruling before the division), the item's opening
+    and the putting clause, never the ruling's tail alone."""
+    items = list(_ITEM.finditer(question))
+    item = question[items[-1].start():] if items else question
+    if len(item) <= limit:
+        return item if items else question[-limit:]
+    amend = item.rfind("in amendment thereto")        # an amendment's own wording
+    clauses = list(_CLAUSE.finditer(item))
+    start = amend if amend >= 0 else (clauses[-1].start() if clauses else len(item) - 200)
+    clause = item[start:][-300:]
+    return item[:limit - len(clause) - 3].rstrip() + " \u2026 " + clause
+
+
 def parse_vp(text, vocab):
     """({day number: date}, [division]) from a record's text. A division:
     {seq (within its day), number (the day's 'No.'), date, yeas, nays,
@@ -298,7 +314,7 @@ def parse_vp(text, vocab):
                 "yeas": yeas, "nays": nays,
                 "yea_labels": pn.split_name_run(yea_lines, vocab),
                 "nay_labels": pn.split_name_run(nay_lines, vocab),
-                "question": question[-600:] or None,
+                "question": _stored_question(question) or None,
                 "result": results[-1].lower() if results else None,
                 "stage": (stages[-1][0] + " Reading" if stages[-1][0] else stages[-1][1])
                 if stages else None,

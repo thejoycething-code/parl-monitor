@@ -146,6 +146,9 @@ class VotesAndProceedings(unittest.TestCase):
         rescind = [d for d in divs if d["date"] == "2026-11-04"][2]
         self.assertEqual((rescind["bill_number"], rescind["stage"], rescind["result"]),
                          ("8", None, "negatived"))
+        self.assertTrue(rescind["question"].startswith("Motion No. 195 \u2014 Rescinding Third Reading"))
+        self.assertNotIn("practice in this House", rescind["question"])
+        self.assertLessEqual(len(rescind["question"]), 600)
 
     def test_an_amendment_is_said(self):
         self.assertEqual(self.divs[3]["vote_on"], "amendment")
