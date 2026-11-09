@@ -282,6 +282,41 @@ def profile_url(cc, chamber, key):
     return "/{0}/politicians/{1}/{2}.html".format(edition_of(cc), chamber_words(cc, chamber)[0], page_name(key))
 
 
+def questions_of(conn, cc, roster):
+    """{member key: [(date, line, url)]}: the country's questions on our
+    ground by asker. The chamber collectors' printed askers are matched by
+    name (src/member_questions.py, 9 November 2026: Chris, "Start doing the
+    name matching"); the countries whose member list reads its own questions
+    (src/member_profiles Spec.questions: Germany, Austria, Slovakia, the EU,
+    Uruguay) through that list's own resolver."""
+    from src import member_profiles as mp, member_questions as mq
+    members = [(m.key, m.name, m.chamber) for m in roster if not m.stub]
+    if cc in mq.COUNTRIES:
+        got, stats = mq.by_member(conn, cc, members)
+        if stats["matched"] or stats["unmatched"]:
+            print("  {0} politicians: questions, {1} asker(s) matched, {2} not{3}".format(
+                cc, stats["matched"], stats["unmatched"],
+                " (e.g. " + "; ".join(stats["names"][:5]) + ")" if stats["names"] else ""))
+        return got
+    spec = mp.SPECS.get(cc)
+    if not spec or not spec.questions or not roster:
+        return {}
+    import sqlite3
+    conn.row_factory = sqlite3.Row
+    ros = mp.Roster(list(roster))
+    out = {}
+    for row in spec.questions(conn, set()):
+        m = ros.resolve(row.get("member_id"), row.get("name"), make_stub=False)
+        if m is None:
+            continue
+        role = row.get("role") or "question"
+        out.setdefault(m.key, []).append((row.get("date") or "", "{0}{1}: {2}".format(
+            role[:1].upper(), role[1:], row.get("title") or ""), row.get("url")))
+    for v in out.values():
+        v.sort(key=lambda x: x[0], reverse=True)
+    return out
+
+
 # The older pages' words for a Yes and a No (src/older_vote_pages.WORDS).
 OWN_SIDE = {"Ja": "aye", "Tá": "aye", "Nein": "no", "Níl": "no"}
 
@@ -308,6 +343,13 @@ def gather(conn, cc, today, site_dir, prefix=False):
         speakers = bool(getattr(importlib.import_module("src.editions.{0}".format(cc)), "DEBATE_SPEAKERS", False))
     except Exception:                                       # noqa: BLE001
         speakers = False
+    questions = {}
+    try:
+        questions = questions_of(conn, cc, roster)
+    except Exception as exc:                                # noqa: BLE001
+        print("  [gap] {0} politicians: no questions ({1})".format(cc, exc))
+    finally:
+        conn.row_factory = sqlite3.Row
     debates = {}
     if speakers:
         try:
@@ -364,7 +406,7 @@ def gather(conn, cc, today, site_dir, prefix=False):
             label = "{0} · {1}".format(name, label)
         own = sum(1 for d in data["divisions"] if (d.get("c") or "") == chamber)
         ch = {"slug": slug, "label": label, "code": cc, "chamber": chamber, "title": title,
-              "parliament": chamber, "kinds": ("debate",) if speakers else (),
+              "parliament": chamber, "kinds": (("debate",) if speakers else ()) + (("pq",) if questions else ()),
               "index": "/{0}/politicians.html".format(ed),
               "votes_page": "/votes-countries.html" if cc in ROSTER_ONLY else None,
               "votes_empty": NO_ROLL_CALLS.get(cc),
@@ -400,7 +442,7 @@ def gather(conn, cc, today, site_dir, prefix=False):
                 "rebels": sum(1 for v in votes if v["reb"]), "auto": any(v["auto"] for v in votes),
                 "facts": _facts(card, posts.get(key), _since(m[6] if m and len(m) > 6 else None)),
                 "chips": card.get("fca") or [], "fca_url": card.get("fcau"),
-                "events": {"debate": debates.get(key, [])}, "said": [],
+                "events": {"debate": debates.get(key, []), "pq": questions.get(key, [])}, "said": [],
                 "photo": pol._devolved_photo(cc, key), "bio": bios.get("{0}:{1}".format(cc, key)),
                 "whip": pol.whip_record(i, rows_of.get(i, []), lines, words, groups, side_of) if i is not None else {"n": 0, "defied": []},
             })
