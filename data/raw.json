@@ -3195,17 +3195,23 @@
       "sha256": "207ab230471d73d63da848b103b81542433fe43859b479850de2a2908ab9f022"
     },
     "2026-11-09": {
-      "bytes": 261455,
+      "bytes": 1302354,
       "feeds": [
         "bills",
+        "committee",
+        "committees",
+        "edm",
+        "hansard",
         "members",
         "scotland",
-        "whatson"
+        "si",
+        "whatson",
+        "wms"
       ],
-      "files": 106,
+      "files": 509,
       "published_by": "local",
-      "published_utc": "2026-11-09T04:08:02Z",
-      "sha256": "87b30686d53f66985721fc68c0a11beb2f0fca3da1bc089fd3c57916b11e9607"
+      "published_utc": "2026-11-09T08:05:24Z",
+      "sha256": "8349437e21ebf8793c94c279b6d2e3a6bf4d957de9f0ddf11c16b44aaf80ee16"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
