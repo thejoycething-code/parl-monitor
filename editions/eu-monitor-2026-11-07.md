@@ -63,6 +63,7 @@
 
 - **Areas:** Free speech, privacy and civil liberties | **Closes:** 2026-12-02 (25 days, open) | **Type:** COMMUNIC
 - The DSA is at the heart of the EU’s commitment to a safer, fairer and more transparent online space. It requires very large online platforms and very large search engines to compile and publicly share information on advertisements they display using a searchable and reliable tool and application programming interfaces. For the effective implementation of advertising repositories to make this information available, the Commission intends to issue technical guidelines in 2028.
+- **Why it matters:** Technical DSA guidance on ad transparency. Background for our online safety work, but the repository rules could shape how campaign adverts are logged and scrutinised on large platforms. (score 1)
 - Respond: https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19419
 
 ## Reference
