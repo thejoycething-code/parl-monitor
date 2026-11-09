@@ -199,6 +199,13 @@ jobs:
         if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
         timeout-minutes: 30
         run: python3 tools/prov_collect.py --prov ns --resume --budget-seconds 900 | tee /tmp/prov-ns.log
+      - name: Yukon
+        # yukonassembly.ca allowlisted the Mac Mini's address only (9 November
+        # 2026): from a runner it answers a Cloudflare challenge, recorded as a
+        # gap and never worked around. Here for parity with jobs/prov-weekly.sh.
+        if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
+        timeout-minutes: 10
+        run: python3 tools/prov_collect.py --prov yt --resume --budget-seconds 300 | tee /tmp/prov-yt.log
       - name: Quebec roster (read again every week)
         # The general election of 5 October 2026: election.html closes the
         # 43rd legislature's terms once it lists the poll, and the 44th
@@ -362,6 +369,9 @@ jobs:
       - name: 5CA sheets, Nova Scotia
         if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
         run: python3 tools/prov_5ca.py --prov ns --all | tee /tmp/prov-5ca-ns.log
+      - name: 5CA sheets, Yukon
+        if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
+        run: python3 tools/prov_5ca.py --prov yt --all | tee /tmp/prov-5ca-yt.log
       - name: 5CA sheets, Quebec
         if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
         run: python3 tools/prov_5ca.py --prov qc --all | tee /tmp/prov-5ca-qc.log

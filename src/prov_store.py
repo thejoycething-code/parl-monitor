@@ -73,7 +73,8 @@ POSITIONS = ("Yea", "Nay", "Abstain")
 # 127 ridings, 30 October 2026). The others are the seats of their last
 # general election. A change of seats is a change here.
 SEATS = {"ab": 87, "bc": 93, "mb": 57, "nb": 49, "nl": 40, "ns": 56, "on": 124,
-         "pe": 27, "qc": 127, "sk": 61}
+         "pe": 27, "qc": 127, "sk": 61,
+         "yt": 21}
 
 SCHEMA = (
     """CREATE TABLE IF NOT EXISTS prov_members (

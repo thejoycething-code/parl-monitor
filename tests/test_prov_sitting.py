@@ -19,7 +19,7 @@ sys.path.insert(0, ROOT)
 from src import db, prov_store as ps  # noqa: E402
 from src.ingest import prov_bc as bc, prov_qc as qc  # noqa: E402
 
-COLLECTED = ("ab", "bc", "mb", "nb", "nl", "ns", "on", "qc", "sk")
+COLLECTED = ("ab", "bc", "mb", "nb", "nl", "ns", "on", "qc", "sk", "yt")
 
 
 def _conn():
@@ -75,6 +75,9 @@ class SeatsCeiling(unittest.TestCase):
 
     def test_pe(self):
         self.check("pe")
+
+    def test_yt(self):
+        self.check("yt")
 
     def test_every_collected_province_has_a_ceiling(self):
         self.assertTrue(set(COLLECTED) <= set(ps.SEATS))

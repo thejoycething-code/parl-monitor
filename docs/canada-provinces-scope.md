@@ -1020,6 +1020,20 @@ To add a rule: measure it on a scratch copy of the store, give it a reason, and 
 
 ### Yukon (yukonassembly.ca): value 3, difficulty 5
 
+**BUILT 9 November 2026 (src/ingest/prov_yt.py), from the Mac Mini only.**
+The Assembly allowlisted the Mini's address (31.51.160.193, tested 30
+October 2026); every other address, GitHub's runners included, still meets
+the Cloudflare challenge, which is never worked around. Roster from /mlas
+(21 members, undated party); divisions from the Journals page's sitting-period
+PDFs (compiled Journals, or the running Votes and Proceedings during a
+sitting), each day split on its page header "No. N - Month D, YYYY" and
+stored as its own sitting. Measured on the 2026 Fall Sitting V&P (5 October
+to 5 November 2026): 19 sitting days, 26 recorded divisions, every one
+passing the tally check. Not built yet: bills, Hansard speeches (one PDF per
+sitting, /sites/default/files/hansard/36-1-NN.pdf), and the 34th and 35th
+Legislatures' backfill (the same Journals page lists them).
+
+
 - **Blocked:** a Cloudflare managed challenge on every path, including robots.txt and the Hansard PDF paths, across four tries in 25 minutes and on alternate hosts.
 - It is the only territory with parties, so it is worth asking (yla@gov.yk.ca) and re-testing from CI.
 - Unverified from search: Hansard PDFs at `/sites/default/files/hansard/35-1-NNN.pdf`, back to 1978.
