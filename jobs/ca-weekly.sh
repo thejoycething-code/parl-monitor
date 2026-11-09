@@ -208,9 +208,11 @@ python3 tools/member_service.py ca \
 # 2026): sencanada.ca only, robots.txt asked at run time. The minutes of SOCI,
 # LCJC, RIDR and SECD meetings (who was present) and the Senators' Attendance
 # register (each sitting day's mark per senator), at most 300 pages and 10
-# minutes a run, one a second; the first runs backfill the session. The House
-# of Commons is not read (its hosts refuse us, #354; it publishes no
-# attendance elsewhere). Before the profiles, which show it. A failure is a
+# minutes a run, one a second; the first runs backfill the session. Then the
+# House of Commons' key committees (9 November 2026): the minutes of each
+# meeting tools/ca_committees.py listed above, at most 150 a run, one a
+# second (who was present; the House's sittings publish no roll). Before
+# the profiles, which show it. A failure is a
 # [gap] line; last week's rows stand.
 python3 tools/country_attendance.py ca --budget-seconds "$(bash tools/collector_budget.sh 600 "$SECONDS")" \
   || echo "  [gap] attendance: ca not fully read; last week's rows kept"

@@ -764,11 +764,21 @@ minutes a run, so the session's backfill spreads over a few weeks).
   `ca_committee_meetings.meeting_key` ('45-1-SOCI-3'). Referrals: studies
   titled "Bill X-N" (a subject-matter pre-study is not a referral).
 
-GAP: the House of Commons. Its hosts (www.ourcommons.ca, www.parl.ca) answer
-403 since 21 October 2026 (#354) and are never worked around; the House's
-committee minutes are on those hosts and the House publishes no member
-attendance on any other official route. A Commons division (`ca_votes`) is a
-vote, not attendance, and gives no participation figure.
+- **House of Commons committees, who was present** (`ca-house-committees`,
+  9 November 2026): www.ourcommons.ca refused us from 21 October 2026
+  (#354, never worked around) and answers the Mini again. The Minutes of
+  Proceedings of each key committee meeting (JUST, HESA, FEWO, ETHI, SECU,
+  HUMA, CHPC, SDIR; the meetings `tools/ca_committees.py` lists in
+  `ca_committee_meetings`, in camera included): "Members of the Committee
+  present", "Acting Members present" (status "..., for <MP replaced>"),
+  "Other Members present". MPs resolve to `ca_members` by a unique full
+  name (sitting MPs first, party breaks a tie), else `aff:<affiliationId>`
+  with the printed name. A register of who was present, as the Senate's.
+  At most 150 minutes pages a run. Joint committees (AMAD, REGS, BILI) are
+  on parl.ca: not read.
+
+The House's own sittings publish no roll. A Commons division (`ca_votes`)
+is a vote, not attendance, and gives no participation figure.
 
 ### 3c. Length of service -- BUILT 11 October 2026 (branch `ukp2-service`)
 

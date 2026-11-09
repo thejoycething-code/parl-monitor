@@ -80,10 +80,13 @@ parliament's own open data, no key, no login, nothing behind a bot check):
       surname: a register of who was present, no absence printed, no
       membership dates stored, so only the meetings attended are counted).
       Referrals: the committee's studies titled "Bill X-N". THE HOUSE OF
-      COMMONS IS A GAP: its hosts (ourcommons.ca, parl.ca) refuse us since 21
-      October 2026 (#354) and are never worked around, and it publishes no
-      member attendance elsewhere; a Commons division is a vote, never read
-      as attendance. Details above fetch_ca.
+      COMMONS' COMMITTEES (9 November 2026, once ourcommons.ca answered the
+      Mini again): each key committee meeting's Minutes of Proceedings
+      ("Members of the Committee present", "Acting Members present, for X",
+      "Other Members present"), a register of who was present, MPs resolved
+      by a unique name against ca_members. The House's own sittings publish
+      no attendance; a Commons division is a vote, never read as attendance.
+      Details above fetch_ca and fetch_ca_house.
   co  Colombia: nothing fetched here; the Cámara's plenary attendance is
       already in the store (co_attendance, tools/co_rollcalls.py, datos.gov.co
       48i3-vuny) and is copied across so that every country renders alike.
@@ -787,12 +790,12 @@ def pt_verify(conn, sittings, marks):
 
 # Canada (22 October 2026) ------------------------------------------------------------------
 #
-# THE SENATE ONLY. The House of Commons' hosts (www.ourcommons.ca, www.parl.ca)
-# refuse us with a 403 since 21 October 2026 (#354), and are never worked
-# around; the House publishes no member attendance anywhere else (its Journals
-# record no roll, its committee minutes are on the refused host). A Commons
-# division is a vote, not attendance, and is never read as one. House
-# attendance is a gap, said in the docstring above and in the handover doc.
+# THE SENATE, AND (since 9 November 2026) THE HOUSE'S COMMITTEES. The House of
+# Commons' hosts refused us with a 403 from 21 October 2026 (#354), never
+# worked around; ourcommons.ca answers again, so its committee minutes are
+# read (fetch_ca_house, below). The House's sittings publish no roll (its
+# Journals record none). A Commons division is a vote, not attendance, and
+# is never read as one.
 #
 # The Senate (sencanada.ca, robots.txt empty on 22 October 2026, asked on
 # every run through src/robots_guard) publishes two attendance records:
@@ -1063,6 +1066,160 @@ def build_ca_meeting(key, acr, meeting, body, lists, senators):
             seen.add(ref)
             marks.append(mark(key, ref, pid, printed, label, 1, 0))
     return s, marks
+
+
+# The House of Commons' committees (9 November 2026). www.ourcommons.ca
+# answers the Mac Mini again (the 403 of 21 October, #354, lifted by 8
+# November), so each key committee meeting's Minutes of Proceedings
+# (/DocumentViewer/en/<P-S>/<ACR>/meeting-<N>/minutes) is read for who was
+# there. The minutes print, in accordion sections:
+#   * "Members of the Committee present": by party, each MP linked by the
+#     House's affiliationId (a seat on a committee, NOT the PersonId);
+#   * "Acting Members present": "A for B (Party)", A sitting in B's seat;
+#   * "Other Members present" / "Associate Members present": MPs who came;
+#   * "In attendance": staff, never members; "Witnesses": never members.
+# A REGISTER OF WHO WAS PRESENT, as the Senate's minutes: no absence is
+# printed. An MP resolves against ca_members by a UNIQUE full name (honorific
+# dropped; sitting MPs first), never guessed: an unresolved MP keeps the
+# printed name under 'aff:<affiliationId>'. Which meetings: the key
+# committees' rows in ca_committee_meetings (tools/ca_committees.py reads the
+# meeting lists, in-camera meetings included: their minutes still list who
+# was there). Joint committees (AMAD, REGS, BILI) are on parl.ca: not read.
+# A minutes page with no attendance section (not published yet) is read
+# again next run.
+
+CA_HOUSE = "https://www.ourcommons.ca"
+CA_HOUSE_MINUTES = CA_HOUSE + "/DocumentViewer/en/{0}/{1}/meeting-{2}/minutes"
+CA_HOUSE_COMMITTEES = ("JUST", "HESA", "FEWO", "ETHI", "SECU", "HUMA", "CHPC", "SDIR")
+CA_HOUSE_MAX_PAGES = 150   # minutes pages a run; the first runs backfill the session
+CA_HOUSE_THROTTLE = 1.0    # seconds between requests, as tools/ca_committees.py keeps
+CA_HOUSE_MEMBER_LABELS = ("members of the committee present",)
+
+_HOC_HEADING = re.compile(r'<div class="accordion-bar[^"]*"[^>]*>\s*([^<]+?)\s*</div>')
+_HOC_MP = re.compile(r'profileredirect\?affiliationId=(\d+)"[^>]*>([^<]*)</a>')
+_HOC_ITEM = re.compile(r'<li>(.*?)</li>|<div class="WitnessListItem">(.*?)</div>', re.S)
+_HOC_PARTY = re.compile(r'<h4[^>]*>([^<]*)</h4>')
+_HOC_TAIL_PARTY = re.compile(r"\(([^()<]+)\)\s*</span>\s*$")
+_HOC_COMMITTEE = re.compile(r'<div class="CommitteeName">(?:<a[^>]*>)?([^<]*)<')
+_HOC_DATE = re.compile(r'class="MeetingNumber">.*?Meeting\s+(\d+).*?'
+                       r'(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day,\s+([A-Z][a-z]+)\s+(\d{1,2}),\s+'
+                       r'(\d{4})', re.S)
+
+
+def parse_hoc_minutes(text):
+    """{committee, number, date, lists: [(label, [{aff, name, party, for_aff,
+    for_name}])]} from a House committee meeting's Minutes of Proceedings.
+    Only the sections that list MPs (a profile link) are kept: staff and
+    witnesses are never members."""
+    import html as _html
+    t = text or ""
+    out = {"committee": None, "number": None, "date": None, "lists": []}
+    hit = _HOC_COMMITTEE.search(t)
+    if hit:
+        out["committee"] = clean(_html.unescape(hit.group(1)))
+    hit = _HOC_DATE.search(t)
+    if hit:
+        out["number"] = int(hit.group(1))
+        out["date"] = _ca_date(hit.group(2), hit.group(3), hit.group(4))
+    heads = list(_HOC_HEADING.finditer(t))
+    for i, h in enumerate(heads):
+        chunk = t[h.end(): heads[i + 1].start() if i + 1 < len(heads) else len(t)]
+        label = clean(_html.unescape(h.group(1)))
+        people = []
+        # The party heading (h4) holds for the <li> items under it.
+        marks = sorted([(m.start(), "party", m) for m in _HOC_PARTY.finditer(chunk)] +
+                       [(m.start(), "item", m) for m in _HOC_ITEM.finditer(chunk)],
+                       key=lambda x: x[0])
+        party = None
+        for _pos, kind, m in marks:
+            if kind == "party":
+                party = clean(_html.unescape(m.group(1))) or None
+                continue
+            body = m.group(1) or m.group(2) or ""
+            mps = _HOC_MP.findall(body)
+            if not mps:
+                continue
+            tail = _HOC_TAIL_PARTY.search(body)
+            p = clean(_html.unescape(tail.group(1))) if tail else party
+            who = {"aff": mps[0][0], "name": clean(_html.unescape(mps[0][1])), "party": p,
+                   "for_aff": None, "for_name": None}
+            if len(mps) > 1 and re.search(r"</a>\s*for\s*<a", body):
+                who["for_aff"], who["for_name"] = mps[1][0], clean(_html.unescape(mps[1][1]))
+            people.append(who)
+        if people:
+            out["lists"].append((label, people))
+    return out
+
+
+def _hoc_fold_name(name):
+    t = re.sub(r"^(?:The\s+)?(?:Right\s+)?(?:Hon\.|Honourable)\s+", "", clean(name or ""), flags=re.I)
+    return re.sub(r"[\s\-\u2011\u2010]+", " ", fold_status(t)).strip()
+
+
+class CaMPs:
+    """ca_members by folded full name. Sitting MPs (seen this session) first;
+    only a UNIQUE match resolves (a shared name is settled by party, if that
+    leaves one), else None: never guessed."""
+
+    def __init__(self, conn, since=None):
+        self.now, self.ever = {}, {}
+        try:
+            rows = conn.execute("SELECT person_id, name, party, last_seen FROM ca_members").fetchall()
+        except sqlite3.Error:
+            rows = []
+        for pid, name, party, last in rows:
+            k = _hoc_fold_name(name)
+            if not k:
+                continue
+            self.ever.setdefault(k, []).append((str(pid), fold_status(party)))
+            if since and (last or "") >= since:
+                self.now.setdefault(k, []).append((str(pid), fold_status(party)))
+
+    def resolve(self, name, party=None):
+        k = _hoc_fold_name(name)
+        for pool in (self.now, self.ever):
+            cands = pool.get(k, [])
+            if len(cands) > 1 and party:
+                cands = [c for c in cands if c[1] == fold_status(party)] or cands
+            if len(cands) == 1:
+                return cands[0][0]
+            if cands:
+                return None
+        return None
+
+
+def build_hoc_meeting(key, acr, parsed, mps, bills=()):
+    """(sitting, [mark]) for one House committee meeting's minutes. An acting
+    member's status names whose seat they took ('Acting Members present, for
+    Anju Dhillon')."""
+    s = sitting(key, "committee", acr.upper(), parsed.get("committee") or acr.upper(),
+                parsed.get("date"), "Committee meeting", roll="present", bill_keys=bills)
+    marks, seen = [], set()
+    for label, people in parsed.get("lists") or ():
+        for p in people:
+            pid = mps.resolve(p["name"], p["party"]) if mps else None
+            ref = pid or "aff:" + p["aff"]
+            if ref in seen:
+                continue
+            seen.add(ref)
+            status = label + (", for " + p["for_name"] if p.get("for_name") else "")
+            marks.append(mark(key, ref, pid, p["name"], status, 1, 0))
+    return s, marks
+
+
+def _hoc_meetings(conn, session, today):
+    """[(acr, number, date)] of the key committees' meetings listed in
+    ca_committee_meetings for `session` ('45-1'), newest first."""
+    parl, sess = (int(x) for x in session.split("-"))
+    try:
+        rows = conn.execute(
+            "SELECT committee, number, date FROM ca_committee_meetings WHERE parliament=? AND "
+            "session=? AND committee IN ({0}) ORDER BY date DESC, number DESC".format(
+                ",".join("?" * len(CA_HOUSE_COMMITTEES))),
+            (parl, sess) + CA_HOUSE_COMMITTEES).fetchall()
+    except sqlite3.Error:
+        return []
+    return [(a, int(n), d) for a, n, d in rows if n is not None and (not d or d <= today)]
 
 
 def fold_status(text):
@@ -1499,9 +1656,61 @@ def fetch_ca(conn, client, today, log=print, budget=None, max_sittings=None, **_
             CA_SESSION, as_of, len(rows), done, short, len(reg_s), len(reg_m), pages[0]))
     note_reg = "{0}, as of {1}; {2} of {3} senators complete".format(
         CA_SESSION, as_of, done, len(rows))
-    return {"ca-senate-committees": (com_s, com_m, list(refs.values()),
-                                     "{0}: {1}".format(CA_SESSION, ", ".join(CA_COMMITTEES))),
-            "ca-senate-register": (list(reg_s.values()), reg_m, None, note_reg)}
+    out = {"ca-senate-committees": (com_s, com_m, list(refs.values()),
+                                    "{0}: {1}".format(CA_SESSION, ", ".join(CA_COMMITTEES))),
+           "ca-senate-register": (list(reg_s.values()), reg_m, None, note_reg)}
+    house = fetch_ca_house(conn, client, today, log=log, deadline=deadline)
+    if house is not None:
+        out["ca-house-committees"] = house
+    return out
+
+
+def fetch_ca_house(conn, client, today, log=print, deadline=None, cap=CA_HOUSE_MAX_PAGES):
+    """The House of Commons' key committees: the minutes of each meeting in
+    ca_committee_meetings not stored yet, newest first, at most `cap` pages.
+    A refused or failing host stops the read with a [gap] line: the meetings
+    read before it are kept, the rest wait for the next run, and the Senate's
+    sources stand. None when no House meeting is listed at all."""
+    import time
+    from src.http import FetchError
+    if hasattr(client, "set_host_throttle"):
+        client.set_host_throttle("www.ourcommons.ca", CA_HOUSE_THROTTLE)
+    listed = _hoc_meetings(conn, CA_SESSION, today)
+    if not listed:
+        log("  ca: no House committee meeting listed in ca_committee_meetings for {0}; "
+            "the House's minutes wait for tools/ca_committees.py".format(CA_SESSION))
+        return None
+    have = stored_keys(conn, "ca", "ca-house-committees")
+    mps = CaMPs(conn, since=CA_SESSION_START)
+    sittings, marks, unresolved, pages, waiting = [], [], set(), 0, 0
+    for acr, number, _date in listed:
+        key = ca_meeting_key(CA_SESSION, acr, number)
+        if key in have:
+            continue
+        if pages >= cap or (deadline and time.monotonic() > deadline):
+            waiting += 1
+            continue
+        pages += 1
+        try:
+            page = client.get_text(CA_HOUSE_MINUTES.format(CA_SESSION, acr, number), FEED,
+                                   "ca-hoc-minutes-" + key, archive=False)
+        except FetchError as exc:
+            log("  [gap] attendance: the House committee minutes failed at {0} ({1}); "
+                "{2} read before it are kept".format(key, str(exc)[:120], len(sittings)))
+            break
+        parsed = parse_hoc_minutes(page)
+        if not parsed["lists"] or (parsed["number"] and parsed["number"] != number):
+            waiting += 1
+            continue                       # not published yet, or another meeting: next run
+        s, m = build_hoc_meeting(key, acr, parsed, mps)
+        unresolved.update(x["name"] for x in m if not x["member_key"])
+        sittings.append(s)
+        marks += m
+    log("  ca: House committees {0}: {1} meeting(s) listed, {2} stored before, {3} new "
+        "read, {4} mark(s), {5} left for later runs{6}".format(
+            CA_SESSION, len(listed), len(have), len(sittings), len(marks), waiting,
+            "; not resolved to an MP: " + ", ".join(sorted(unresolved)) if unresolved else ""))
+    return (sittings, marks, None, "{0}: {1}".format(CA_SESSION, ", ".join(CA_HOUSE_COMMITTEES)))
 
 
 FETCHERS = {"br": fetch_br, "fr": fetch_fr, "cl": fetch_cl, "nl": fetch_nl, "co": fetch_co,
