@@ -12,6 +12,7 @@ import stat
 import subprocess
 import sys
 import tempfile
+import time
 import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -267,6 +268,27 @@ class RunnerTests(unittest.TestCase):
             self.assertEqual(p.returncode, 3, (logged, method))
             self.assertIn("[gap] session judge: claude is not signed in to a claude.ai account", p.stdout)
             self.assertEqual(self.scores() if self._has_scores() else [], [])
+
+    def test_a_sign_in_check_that_hangs_is_a_gap_in_seconds(self):
+        # 9 November 2026: from an SSH login `claude auth status` hung and the
+        # Canada backfill sat silent until its JOB_TIMEOUT killed it.
+        path = os.path.join(self.bin, "claude")
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write("#!/bin/bash\nsleep 30\n")
+        os.chmod(path, os.stat(path).st_mode | stat.S_IEXEC)
+        before = os.path.getmtime(self.db)
+        env = dict(os.environ, CLAUDE_CHECK_TIMEOUT="2", SSH_CONNECTION="fe80::1 22 fe80::2 22",
+                   PATH=":".join([self.bin, os.path.dirname(sys.executable), "/usr/bin", "/bin"]))
+        t0 = time.monotonic()
+        p = subprocess.run(
+            ["bash", os.path.join(ROOT, "tools", "session_judge.sh"), "tools/prov_triage.py",
+             "100", "1", "--db", self.db, "--date", tpm.TODAY],
+            cwd=ROOT, env=env, capture_output=True, text=True, timeout=60)
+        self.assertLess(time.monotonic() - t0, 20)
+        self.assertEqual(p.returncode, 3, p.stdout + p.stderr)
+        self.assertIn("[gap] session judge: claude is not signed in", p.stdout)
+        self.assertIn("SSH login", p.stdout)
+        self.assertEqual(os.path.getmtime(self.db), before)
 
     def _has_scores(self):
         conn = sqlite3.connect(self.db)

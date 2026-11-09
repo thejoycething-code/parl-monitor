@@ -53,7 +53,12 @@ if ! command -v claude >/dev/null 2>&1; then
   echo "[gap] session judge: the claude CLI is not installed here; nothing scored, store untouched"
   exit 3
 fi
-AUTH=$(claude auth status --json 2>/dev/null | python3 -c '
+# Both checks under a time limit (9 November 2026): started from an SSH
+# login, where the macOS keychain is locked, `claude auth status` hung and
+# the Canada backfill sat silent until its 5400s JOB_TIMEOUT killed it, with
+# nothing scored and nothing said. Now it fails in a minute and says why.
+CHECK_S="${CLAUDE_CHECK_TIMEOUT:-60}"
+AUTH=$(perl "$TIMELIMIT" "$CHECK_S" claude auth status --json 2>/dev/null </dev/null | python3 -c '
 import json, sys
 try:
     d = json.load(sys.stdin)
@@ -61,6 +66,7 @@ except ValueError:
     print("unreadable"); sys.exit()
 print("ok" if d.get("loggedIn") and d.get("authMethod") == "claude.ai" else
       "{0}/{1}".format("signed in" if d.get("loggedIn") else "not signed in", d.get("authMethod")))')
+[ "$AUTH" = "unreadable" ] && [ -n "${SSH_CONNECTION:-}" ] && AUTH="unreadable; this is an SSH login, where the keychain is locked: start the job from the Mini's own screen, or run 'security unlock-keychain' first"
 if [ "$AUTH" != "ok" ]; then
   echo "[gap] session judge: claude is not signed in to a claude.ai account ($AUTH); run" \
        "'claude auth login' on the Mini. Nothing scored, store untouched"
@@ -68,7 +74,7 @@ if [ "$AUTH" != "ok" ]; then
 fi
 
 # Flags this claude knows (older builds lack some); the confinement ones are required.
-HELP=$(claude --help 2>&1)
+HELP=$(perl "$TIMELIMIT" "$CHECK_S" claude --help 2>&1 </dev/null)
 FLAGS=(-p --model "$MODEL" --tools Read,Edit --allowedTools Read,Edit --permission-mode acceptEdits
        --strict-mcp-config --no-session-persistence)
 for f in --restricted --permission-prompts; do
