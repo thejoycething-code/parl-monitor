@@ -78,7 +78,10 @@ class SenatorDisplay(unittest.TestCase):
         finally:
             member_cards.fields = real
         self.assertEqual(seen["senator-217516"], "Simons, Paula")
-        self.assertEqual(got, {"0": {"st": "The Honourable"}})
+        self.assertEqual(got["0"]["st"], "The Honourable")
+        self.assertNotIn("st", got.get("1", {}))
+        # Each card also opens the member's Politician Profile (9 November 2026).
+        self.assertEqual(got["0"]["pf"], "/ca/politicians/senators/senator-217516.html")
 
     def test_card_template_prints_the_style(self):
         with open(os.path.join(ROOT, "templates", "member-card.html"), encoding="utf-8") as fh:
