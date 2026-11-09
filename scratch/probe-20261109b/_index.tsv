@@ -1,0 +1,9 @@
+name	status	bytes	final_url	note
+yk-recent	200	1080617	https://yukonassembly.ca/house-business/hansard/recent-hansard-date	
+yk-mla	200	140056	https://yukonassembly.ca/member/brad-cathers	
+yk-mla-export	200	145935	https://yukonassembly.ca/members/export-mla-list	
+yk-vps	200	1144436	https://yukonassembly.ca/sites/default/files/2026-10/vps-2026-fall-sitting.pdf	
+ns-651	200	106182	https://nslegislature.ca/legislative-business/hansard-debates/assembly-65-session-1	
+pi-webapi-25446	500	2410	https://lop.parl.ca/ParlinfoWebAPI/Person/GetPersonWebProfile/25446	fetch failed after 2 attempt(s) for probe-20261109b/pi-webapi-25446: https://lop.parl.ca/ParlinfoWebAPI/Person/GetPersonWebProfile/25446 (HTTP Error 500: Internal Server Error)
+yk-sitting.pdf	200	788425	https://yukonassembly.ca/sites/default/files/hansard/36-1-52.pdf	
+ns-sitting	200	591310	https://nslegislature.ca/legislative-business/hansard-debates/assembly-65-session-1/house_26sep18	
