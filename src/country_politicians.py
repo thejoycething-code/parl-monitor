@@ -63,12 +63,20 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHAMBER_WORDS = {
     ("ca", "House of Commons"): ("mps", "MPs", "Member of Parliament"),
     ("ca", "Senate"): ("senators", "Senators", "Senator"),
+    ("au", "House"): ("mps", "MPs", "Member of the House of Representatives"),
+    ("au", "Senate"): ("senators", "Senators", "Senator"),
+    ("us", "House"): ("representatives", "Representatives", "Representative"),
+    ("us", "Senate"): ("senators", "Senators", "Senator"),
+    ("ie", "Dáil"): ("tds", "TDs", "Teachta Dála"),
+    ("ie", "Seanad"): ("senators", "Senators", "Senator"),
+    ("de", "Bundestag"): ("mdbs", "Members of the Bundestag", "Member of the Bundestag"),
 }
 # The tracker's next step names its chamber first in Canada ("Senate (Order
 # Paper): Second reading of Bill S-240"); elsewhere every live bill of the
 # country shows on each chamber.
 LIVE_WORDS = {("ca", "mps"): ("house",), ("ca", "senators"): ("senate",)}
-SEAT_WORD = {"ca": "riding or province"}
+SEAT_WORD = {"ca": "riding or province", "au": "electorate or state", "us": "state or district",
+             "ie": "constituency", "de": "constituency or state list"}
 
 _BILL = re.compile(r"\b(?:Bill\s+)?([CS]-\d+[A-Z]?)\b")
 
@@ -198,10 +206,32 @@ def edition_of(cc):
     return "latam" if cc in country_site.LATAM else cc
 
 
+# Countries with a roster but no roll calls we can reach (Uruguay: the
+# Parliament's site refuses us): profiles from the roster alone.
+ROSTER_ONLY = ("uy",)
+NO_ROLL_CALLS = {"uy": "Uruguay's Parliament publishes no member-level votes we can reach (its site refuses us), "
+                       "so there is no voting record to show yet."}
+
+
 def countries():
-    """The countries this builds: every vote page on the shared template."""
-    from src import country_votes as cv
-    return tuple(cv.COUNTRIES)
+    """The countries this builds: every vote page on the shared template
+    (src/country_votes.py, and Germany, the US, Ireland and Australia through
+    src/older_vote_pages.py), and the roster-only countries."""
+    from src import country_votes as cv, older_vote_pages as ovp
+    out = list(cv.COUNTRIES)
+    out += [c for c in ovp.ADAPTED + ROSTER_ONLY if c not in out]
+    return tuple(out)
+
+
+def vote_data(conn, cc, today):
+    """The vote page's data for a country, in src/country_votes.build's shape."""
+    from src import country_votes as cv, older_vote_pages as ovp
+    if cc in ovp.ADAPTED:
+        return ovp.build(conn, cc, today)
+    if cc in ROSTER_ONLY:
+        return {"members": [], "_keys": [], "cards": {}, "divisions": [], "words": [], "groups": [],
+                "chambers": []}
+    return cv.build(conn, cc, today)
 
 
 def _slug(text):
@@ -217,8 +247,16 @@ def _sitting(data, roster, chamber):
     if flagged:
         return flagged
     keys = data.get("_keys") or []
+    # The vote page's own flag (Germany, the US, Ireland, Australia: in office).
+    rows = {str(keys[i]) for i, m in enumerate(data.get("members") or [])
+            if i < len(keys) and m[2] == chamber and m[4] is True and not m[5]}
+    if rows:
+        return rows
     latest = next((d for d in data["divisions"] if (d.get("c") or "") == chamber and d.get("p")), None)
     if latest is None:
+        # No roll calls at all (Uruguay): the roster, as it is listed.
+        if not data["divisions"]:
+            return {m.key for m in roster if m.chamber == chamber and m.current is not False and not m.stub}
         return set()
     return {str(keys[p[0]]) for p in latest["p"] if p[0] < len(keys)}
 
@@ -244,12 +282,16 @@ def profile_url(cc, chamber, key):
     return "/{0}/politicians/{1}/{2}.html".format(edition_of(cc), chamber_words(cc, chamber)[0], page_name(key))
 
 
+# The older pages' words for a Yes and a No (src/older_vote_pages.WORDS).
+OWN_SIDE = {"Ja": "aye", "Tá": "aye", "Nein": "no", "Níl": "no"}
+
+
 def gather(conn, cc, today, site_dir, prefix=False):
     """[{chamber row, people: [person]}] for one country's chambers."""
     import sqlite3
     from src import country_votes as cv, member_cards, member_profiles as mp, parties
     today = today.isoformat() if hasattr(today, "isoformat") else str(today)     # the editions take ISO text
-    data = cv.build(conn, cc, today)
+    data = vote_data(conn, cc, today)
     conn.row_factory = sqlite3.Row
     try:
         roster = list(mp.roster(conn, mp.SPECS[cc]).by_key.values())
@@ -285,12 +327,24 @@ def gather(conn, cc, today, site_dir, prefix=False):
     # Each country's own words for a Yes and a No (src/country_votes.side_of:
     # "Za", "Pour", "Yea"), so its whipped votes are found, not only English ones.
     def side_of(word, cc=cc):
-        return {"yea": "aye", "nay": "no"}.get(cv.side_of(cc, word) or "") or pol._SIDE.get(word)
+        return ({"yea": "aye", "nay": "no"}.get(cv.side_of(cc, word) or "") or pol._SIDE.get(word)
+                or OWN_SIDE.get(word))
     lines = pol.party_lines(data, {}, side_of)
     split = bill_and_stage if cc == "ca" else generic_bill_and_stage
-    chambers = list(data.get("chambers") or [])
+    # A committee's divisions belong to its House's profiles (Ireland's
+    # "Dáil committee"), never a tab of their own.
+    def house_of(c):
+        c = c or ""
+        return c[:-len(" committee")] if c.endswith(" committee") else c
+    for d in data["divisions"]:
+        d["c"] = house_of(d.get("c"))
+    chambers = []
+    for c in data.get("chambers") or []:
+        if house_of(c) not in chambers:
+            chambers.append(house_of(c))
     for m in roster:
-        if m.chamber and m.current is True and m.chamber not in chambers:
+        if m.chamber and (m.current is True or (cc in ROSTER_ONLY and m.current is not False)) \
+                and m.chamber not in chambers:
             chambers.append(m.chamber)
     ed = edition_of(cc)
     name = mp.country_name(cc)
@@ -312,6 +366,8 @@ def gather(conn, cc, today, site_dir, prefix=False):
         ch = {"slug": slug, "label": label, "code": cc, "chamber": chamber, "title": title,
               "parliament": chamber, "kinds": ("debate",) if speakers else (),
               "index": "/{0}/politicians.html".format(ed),
+              "votes_page": "/votes-countries.html" if cc in ROSTER_ONLY else None,
+              "votes_empty": NO_ROLL_CALLS.get(cc),
               "live": _live(cc, ed, site_dir, LIVE_WORDS.get((cc, slug.split("-", 1)[-1] if prefix else slug)), today)}
         people = []
         # Every member the vote page shows gets a page (its cards link them,
