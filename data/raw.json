@@ -3195,7 +3195,7 @@
       "sha256": "207ab230471d73d63da848b103b81542433fe43859b479850de2a2908ab9f022"
     },
     "2026-11-09": {
-      "bytes": 5999644,
+      "bytes": 6138429,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -3242,14 +3242,17 @@
         "si",
         "sk-rollcalls",
         "uncal",
+        "us-division-brief",
+        "us-record",
         "us-schedule",
+        "us-senate-record",
         "whatson",
         "wms"
       ],
-      "files": 790,
+      "files": 796,
       "published_by": "local",
-      "published_utc": "2026-11-09T22:09:28Z",
-      "sha256": "c65244b600305f2d825ecb2ce92d104410d3380ff36617fefaab16de656c8137"
+      "published_utc": "2026-11-09T22:40:16Z",
+      "sha256": "c8d27a0eafe83b9ac29d41e0c35c7fa4d281877f9f4c940f9f4982fd31ff0fe5"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
