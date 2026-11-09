@@ -222,6 +222,27 @@ def _take_list(lines, i, tokens):
     return names, total, i
 
 
+CONTEXT_LINES = 60
+# The clause that puts the question ("A debate arising on the motion for
+# Second Reading of Bill No. 203, ...", "The debate continuing on Motion No.
+# 195 and the question being put") and the heading of the item it belongs to
+# (a motion's "Motion No. 160 — ...", a bill's "The following bill was called
+# for ..."). The window above can reach back past the item into earlier ones,
+# so a bill or stage is read only from the clause, or, when the clause names
+# neither a bill nor a motion (an amendment), from the item since its heading.
+_CLAUSE = re.compile(r"(?:\bA debate (?:arising|having started)|\bThe debate continuing)\b", re.I)
+_ITEM = re.compile(r"\bMotion No\.\s*\d+\s*[\u2014\u2013-]|\bThe following bill was called\b", re.I)
+
+
+def _question_on(question):
+    clauses = list(_CLAUSE.finditer(question))
+    clause = question[clauses[-1].start():] if clauses else question
+    if _BILL.search(clause) or re.search(r"\bMotion No\.", clause):
+        return clause
+    items = list(_ITEM.finditer(question))
+    return question[items[-1].start():] if items else question
+
+
 def parse_vp(text, vocab):
     """({day number: date}, [division]) from a record's text. A division:
     {seq (within its day), number (the day's 'No.'), date, yeas, nays,
@@ -261,8 +282,9 @@ def parse_vp(text, vocab):
             question = re.sub(r"\s+", " ", " ".join(context)).strip()
             sentence = question.rsplit(". ", 1)[-1]
             results = _RESULT.findall(sentence) or _RESULT.findall(question)
-            stages = _STAGE.findall(question)
-            bills = _BILL.findall(question)
+            about = _question_on(question)
+            stages = _STAGE.findall(about)
+            bills = _BILL.findall(about)
             per_day[number] = per_day.get(number, 0) + 1
             out.append({
                 "seq": per_day[number], "number": number, "date": date,
@@ -279,8 +301,11 @@ def parse_vp(text, vocab):
             context = []
             continue
         if not pn.is_furniture(line):
+            # Everything since the last division or day header: a Speaker's
+            # ruling between a motion and its division can run past a dozen
+            # lines, and the bill and stage are the latest named.
             context.append(line)
-            context = context[-12:]
+            context = context[-CONTEXT_LINES:]
         i += 1
     return days, out
 

@@ -125,6 +125,23 @@ class VotesAndProceedings(unittest.TestCase):
         self.assertTrue(nil)
         self.assertEqual(nil[0]["nay_labels"], [])
 
+    def test_a_long_ruling_before_the_division_keeps_its_bill(self):
+        # A Speaker's ruling of twenty lines between the bill's call and a
+        # division whose clause does not name the bill: the bill and stage
+        # still come from the item, and an earlier item's never leak in.
+        lines = vp_text().splitlines()
+        at = next(i for i, l in enumerate(lines) if "Second Reading of Bill No. 203" in l)
+        ruling = ["Speaker\u2019s ruling: the Member for Klondike rose on a point of order "
+                  "about remarks made earlier in the debate, line {0}.".format(k) for k in range(20)]
+        lines[at:at + 3] = ruling + ["A debate arising on the motion, and the question being put, "
+                                     "it was agreed to on the following recorded division:"]
+        _days, divs = yt.parse_vp("\n".join(lines), self.base.surname_vocab())
+        first = divs[0]
+        self.assertEqual((first["date"], first["bill_number"], first["stage"]),
+                         ("2026-10-06", "203", "Second Reading"))
+        motion = [d for d in divs if d["date"] == "2026-10-14"][0]     # Motion No. 175
+        self.assertIsNone(motion["bill_number"])
+
     def test_an_amendment_is_said(self):
         self.assertEqual(self.divs[3]["vote_on"], "amendment")
 
