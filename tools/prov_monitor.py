@@ -875,7 +875,7 @@ def render_edition(conn, today, since=None, stance_path=None, sheet_dir=None, no
         div, day = latest(conn, p)
         out.append("- **{0}:** store last read {1}; latest division {2}, latest Hansard day {3}.".format(
             NAMES[p], long_date(seen) if seen else "never", long_date(div) if div else "none",
-            long_date(day) if day else "none (no Hansard reader)" if p in ("ns", "yt") else
+            long_date(day) if day else "none (no Hansard reader)" if p == "yt" else
             long_date(day) if day else "none"))
     n_scored = len(scores)
     out += ["- **Prince Edward Island:** not collected (Radware CAPTCHA on every inner page, from "
@@ -883,7 +883,6 @@ def render_edition(conn, today, since=None, stance_path=None, sheet_dir=None, no
             "- **Bill stages:** Manitoba, Ontario and Saskatchewan bill pages give the store no "
             "dated stages, so their bills show here only through a division; Nova Scotia's are "
             "dated for the bills read since its build.",
-            "- **Nova Scotia** has divisions and bills but no Hansard speeches reader.",
             "- **Yukon** (from 9 November 2026) has its roster and divisions; no bills or "
             "Hansard speeches yet.",
             "- **Fallen bills** are shown the week a province's next session first appears in "

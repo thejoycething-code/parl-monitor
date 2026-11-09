@@ -261,6 +261,12 @@ jobs:
         if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
         timeout-minutes: 15
         run: python3 tools/prov_speeches.py --prov nl --resume --budget-seconds 480 | tee /tmp/prov-sp-nl.log
+      - name: Speeches, Nova Scotia
+        # Built 9 November 2026: every label links the member's profile slug,
+        # the member key. Ten seconds a request (robots.txt Crawl-delay).
+        if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
+        timeout-minutes: 20
+        run: python3 tools/prov_speeches.py --prov ns --resume --budget-seconds 600 | tee /tmp/prov-sp-ns.log
       - name: Speeches, Quebec
         if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
         timeout-minutes: 20
