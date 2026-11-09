@@ -222,7 +222,11 @@ class SecretsTests(unittest.TestCase):
     its DM reported "skipped" because its caller read the file alone."""
 
     def _with_env(self, env, path):
-        saved = {k: os.environ.get(k) for k in ("SLACK_BOT_TOKEN", "SLACK_DM_USER_ID")}
+        # Every key the loader reads, not only Slack's (9 November 2026): the
+        # Mini's ~/runner/env exports CONGRESS_API_KEY and OPENSTATES_API_KEY
+        # since 7 November, which failed these tests at the deploy gate and
+        # printed both keys into the deploy log.
+        saved = {var: os.environ.get(var) for _key, var in publish.ENV_SECRETS}
         for k in saved:
             os.environ.pop(k, None)
         os.environ.update(env)

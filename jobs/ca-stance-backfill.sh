@@ -15,9 +15,14 @@
 #                        tools/ca_stance.py --only (unset: EVERY area, the
 #                        sitting members' and senators' items first, then
 #                        everyone else's, each newest first)
-#     CA_SB_CHUNK=60     items per judge call (sessions of 20); the job asks
+#     CA_SB_CHUNK=240    items per judge call (sessions of 20); the job asks
 #                        for another chunk while its time budget allows
-#     JUDGE_WORKERS=N    sessions at once (tools/session_judge.sh)
+#     JUDGE_WORKERS=12   sessions at once (tools/session_judge.sh). 12 by
+#                        default (9 November 2026: Chris, "Can we run 12
+#                        sessions at once?"), 240 a chunk so each gets 20.
+#                        All 12 draw on the Mini's one plan allowance: when
+#                        it runs out a chunk reads nothing and the job stops
+#                        with a [gap], and the next night goes on.
 #
 # WHY. Canada's recorded divisions on our ground are few, so most members'
 # direction is in their own words. The stance pass (tools/ca_stance.py)
@@ -47,13 +52,15 @@ if [ -n "${CA_SB_ONLY:-}" ]; then
 else
   PICK=(--sitting-first)
 fi
-CHUNK="${CA_SB_CHUNK:-60}"
+CHUNK="${CA_SB_CHUNK:-240}"
+export JUDGE_WORKERS="${JUDGE_WORKERS:-12}"
 PROMPT="$(python3 -c 'import sys; sys.path.insert(0, "tools"); import uk_stance_judge as s; print(s.STANCE_PROMPT)')"
 rc=0
 python3 tools/ca_stance.py "${PICK[@]}" || rc=1
 while :; do
   left="$(bash tools/collector_budget.sh 100000 "$SECONDS")"
-  # A chunk of 60 takes 10 to 15 minutes (7 November 2026: 344 in 70).
+  # A chunk takes 10 to 15 minutes, its sessions side by side (7 November
+  # 2026: 344 items in 70 minutes on one session).
   if [ "$left" -lt 1200 ]; then
     echo "  ca-stance: time budget spent; the next run goes on"
     break
