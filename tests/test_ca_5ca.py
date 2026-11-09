@@ -440,9 +440,9 @@ class SpeechReadingPlacementTests(unittest.TestCase):
         self.assertEqual(r["column"], "++")
         self.assertTrue(r["speech_reading"])
         self.assertIn("[SPEECH READING]", r["decision_maker"])
-        self.assertTrue(r["based_on"].startswith("a speech reading (stance pass, not signed off)"))
+        self.assertTrue(r["based_on"].startswith("a speech reading (stance pass, signed off automatically"))
         self.assertEqual(r["confidence"], "thin (only 1 evidence item on record)")
-        self.assertTrue(any("stance pass +2" in c and "a reading, not signed off" in c
+        self.assertTrue(any("stance pass +2" in c and "a reading, signed off automatically" in c
                             for c in r["comments"]))
 
     def test_an_unread_speech_still_places_nobody(self):

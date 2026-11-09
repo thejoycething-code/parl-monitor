@@ -193,14 +193,73 @@ class OnlyTests(unittest.TestCase):
     def test_only_sitting_members_on_the_named_areas(self):
         only = ca_stance.parse_only("commons:3,9;senate:1")
         got = {e.ref: e.areas for e in ca_stance.evidence(self.conn, only=only)}
-        self.assertEqual(sorted(got), ["ca-question:45-1/q-1", "ca-speech:h3", "ca-speech:s1"])
-        self.assertEqual(sorted(got["ca-speech:h3"]), [2, 3])     # read whole, never twice
+        # 9 November 2026: an item on two areas is read per area, and --only
+        # keeps only the asked-for area's reading of it.
+        self.assertEqual(sorted(got), ["ca-question:45-1/q-1", "ca-speech:h3@3", "ca-speech:s1"])
+        self.assertEqual(got["ca-speech:h3@3"], [3])
 
-    def test_without_only_nothing_changes(self):
-        self.assertEqual(len(ca_stance.evidence(self.conn)), 8)
+    def test_without_only_every_area_of_every_item(self):
+        refs = [e.ref for e in ca_stance.evidence(self.conn)]
+        self.assertEqual(len(refs), 9)                    # h3 twice: @2 and @3
+        self.assertIn("ca-speech:h3@2", refs)
+
+    def test_sitting_first(self):
+        refs = [e.ref for e in ca_stance.evidence(self.conn, sitting_first=True)]
+        self.assertGreater(refs.index("ca-speech:g3"), refs.index("ca-speech:s3"))
+        self.assertGreater(refs.index("ca-speech:x1"), refs.index("ca-speech:h2"))
+
+
+class PerAreaTests(unittest.TestCase):
+    """9 November 2026: Kelly Block's speech for the Sex-Selective Abortion Act,
+    tagged abortion (1) and surrogacy and embryology (10), was read once and
+    placed her on both sheets. Each area now has its own reading."""
+
+    def setUp(self):
+        self.conn = store()
+        self.conn.execute("INSERT INTO ca_members (person_id, name, sitting) VALUES ('1', 'Kelly Block', 1)")
+        speech(self.conn, "kb", "2021-05-28", "Kelly Block", "Sex-Selective Abortion Act", areas=(1, 10))
+
+    def test_one_queue_item_per_area_each_told_its_area(self):
+        evs = ca_stance.evidence(self.conn)
+        self.assertEqual(sorted(e.ref for e in evs), ["ca-speech:kb@1", "ca-speech:kb@10"])
+        ten = next(e for e in evs if e.ref.endswith("@10"))
+        self.assertEqual(ten.areas, [10])
+        self.assertIn("JUDGE IT ON AREA 10 ONLY", ten.line)
+
+    def test_the_old_whole_item_reading_places_nobody_on_either_area(self):
+        read = {"ca-speech:kb": (2, "pro-life"), "ca-speech:kb@1": (2, "pro-life")}
+        self.assertEqual(ca_stance.reading_for(read, "ca-speech:kb", 1, "[1, 10]"), (2, "pro-life"))
+        self.assertIsNone(ca_stance.reading_for(read, "ca-speech:kb", 10, "[1, 10]"))
+        # A single-area item keeps its plain reading.
+        self.assertEqual(ca_stance.reading_for({"ca-speech:z": (1, "")}, "ca-speech:z", 4, "[4]"), (1, ""))
+
+    def test_an_area_read_leaves_only_the_other(self):
+        self.conn.execute("CREATE TABLE IF NOT EXISTS stance (ref TEXT PRIMARY KEY, stance INTEGER, "
+                          "why TEXT, model TEXT, scored_at TEXT)")
+        self.conn.execute("INSERT INTO stance VALUES ('ca-speech:kb@1', 2, 'x', 'm', '2026-11-09')")
+        self.assertEqual([e.ref for e in ca_stance.evidence(self.conn)], ["ca-speech:kb@10"])
+
+    def test_the_sheet_says_signed_off(self):
+        cf = _load("ca_5ca")
+        self.assertIn("signed off automatically", cf.READ_LABEL["speech"])
+        self.assertNotIn("not signed off", cf.READ_LABEL["speech"] + cf.READ_NOTE + cf.READ_LINE)
 
 
 class JobTests(unittest.TestCase):
+    def test_the_nightly_backfill_reads_everything_sitting_first_within_its_budget(self):
+        text = open(os.path.join(ROOT, "jobs", "ca-stance-backfill.sh"), encoding="utf-8").read()
+        self.assertIn("PICK=(--sitting-first)", text)
+        self.assertIn("tools/collector_budget.sh", text)
+        self.assertLess(text.index("session_judge.sh"), text.index("tools/ca_5ca.py --all"))
+        self.assertLess(text.index("tools/ca_5ca.py --all"), text.index("db_state.py --push"))
+        import plistlib
+        with open(os.path.join(ROOT, "ops", "launchd",
+                               "net.citizengo.parlmonitor.ca-stance-backfill.plist"), "rb") as fh:
+            p = plistlib.load(fh)
+        self.assertEqual(p["ProgramArguments"][-1], "ca-stance-backfill")
+        self.assertEqual(int(p["EnvironmentVariables"]["JOB_TIMEOUT"]), 5400)
+
+
     def test_sunday_job_runs_the_stance_pass_on_the_whylines_budget(self):
         text = open(os.path.join(ROOT, "jobs", "editions-session-judge.sh"), encoding="utf-8").read()
         self.assertIn("tools/ca_stance.py", text)
