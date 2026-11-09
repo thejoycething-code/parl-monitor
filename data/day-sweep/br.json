@@ -1,6 +1,6 @@
 {
  "cc": "br",
- "read": "2026-11-07",
+ "read": "2026-11-09",
  "seeded": "2026-10-12",
  "sent": {
   "br|agenda|altera a da lei nº 13.756, de 12 de dezembro de 2018, para destinar percentual d|2026-10-28": "2026-10-22",
@@ -36,8 +36,10 @@
   "br|new|PL 5581/2026": "2026-10-15",
   "br|new|PL 5587/2026": "2026-10-15",
   "br|new|PL 5624/2026": "2026-10-20",
+  "br|new|PL 5795/2026": "2026-11-09",
   "br|question|RIC 2747/2026": "2026-10-15",
   "br|question|RIC 2891/2026": "2026-11-04",
-  "br|question|RIC 2898/2026": "2026-11-05"
+  "br|question|RIC 2898/2026": "2026-11-05",
+  "br|question|RIC 2922/2026": "2026-11-09"
  }
 }
