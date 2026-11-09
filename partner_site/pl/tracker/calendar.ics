@@ -4,78 +4,18 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:pl-10-2212-20261104@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Komisja Nadzwyczajna do spraw zmian w kodyfikacjach\, subcomm: Poselski projekt ustawy o zmianie ustawy - Kodeks karny oraz ustawy - Kodeks wykroczeń
-CATEGORIES:Marriage family
-DESCRIPTION:I czytanie na posiedzeniu Sejmu
-URL:https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2212
-END:VEVENT
-BEGIN:VEVENT
-UID:pl-row-cb5a3cc9f8-20261104@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Date: Rozpatrzenie poselskiego projektu ustawy o zmianie ustawy - Kodeks karny (druk nr 2210) - kontynuacja.
-CATEGORIES:Freedom of religion\,Marriage family
-DESCRIPTION:Sejm codification subcommittee continues examining bills amending the Criminal Code\, including a new offence of persistently obstructing a parent's contact with a child\, which concerns family relations.
-URL:https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=NKK
-END:VEVENT
-BEGIN:VEVENT
-UID:pl-row-0465266509-20261105@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:Date: Informacja na temat roli kultury\, mediów i edukacji kulturalnej w przeciwdziałaniu mowie nienawiści oraz budowaniu odpowiedzialnej debaty publicznej
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Sejm culture committee hears the Culture and Digital ministers on the role of culture\, media and cultural education in countering hate speech\, which bears on speech regulation.
-URL:https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=KSP
-END:VEVENT
-BEGIN:VEVENT
-UID:pl-row-dee2c2eb80-20261105@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:Date: Informacja Ministra Cyfryzacji na temat stanu i odporności infrastruktury naziemnego nadawania programów radiowych oraz telewizyjnych w Polsce\, możliwości rozwoju niezależnych sieci nadawczych DVB-T2\, FM i DAB+
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Sejm culture subcommittee hears the Digital Minister\, the electronic communications regulator and the broadcasting council chair on terrestrial radio and television infrastructure\, competition and security\, which bears on media pluralism.
-URL:https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=KSP
-END:VEVENT
-BEGIN:VEVENT
-UID:pl-row-f2a81c2854-20261105@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:Date: Pierwsze czytanie poselskiego projektu ustawy o zmianie ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta (druk nr 2621)
-CATEGORIES:Assisted dying
-DESCRIPTION:Komisja zdrowia
-URL:https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=ZDR
-END:VEVENT
-BEGIN:VEVENT
-UID:pl-row-a98f7b9a54-20261105@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:Date: Rozpatrzenie Informacji Najwyższej Izby Kontroli o wynikach kontroli „Opieka paliatywna i hospicyjna finansowana ze środków publicznych”
-CATEGORIES:Assisted dying
-DESCRIPTION:Sejm senior policy committee considers a Supreme Audit Office report on publicly funded palliative and hospice care\, which concerns end-of-life care.
-URL:https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=PSN
-END:VEVENT
-BEGIN:VEVENT
-UID:pl-row-7f268a4dc1-20261107@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261107
-DTEND;VALUE=DATE:20261108
-SUMMARY:Closes: Poselski projekt ustawy o zmianie ustawy - Kodeks karny
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Consultation closes on 7 November on a bill amending the Criminal Code to widen liability for using digital techniques\, including artificial intelligence\, to make pornographic content or harm people shown in intimate situations.
-URL:https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3268
+UID:pl-row-b63b6b9164-20261117@parl-monitor
+DTSTAMP:20261109T060000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Date: Pierwsze czytanie poselskiego projektu ustawy o zmianie ustawy - Kodeks karny (druk nr 3268 )
+CATEGORIES:Assisted dying\,Free speech\, privacy and civil liberties
+DESCRIPTION:Plenary\, sitting 69 (3 days\, to 19 nov)\; also on the agenda: sprawozdanie komisji zdrowia o poselskim projekcie ustawy o zmianie ustawy o prawach
+URL:https://www.sejm.gov.pl/sejm10.nsf/porzadek.xsp?posiedzenie=69
 END:VEVENT
 BEGIN:VEVENT
 UID:pl-row-526c03d134-20261129@parl-monitor
-DTSTAMP:20261102T060000Z
+DTSTAMP:20261109T060000Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Closes: Poselski projekt ustawy o zmianie niektórych ustaw w celu likwidacji Funduszu Kościelnego

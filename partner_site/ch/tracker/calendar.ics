@@ -4,78 +4,28 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:ch-row-f724025e8a-20261102@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-SUMMARY:Date: Lernen aus Femiziden: Standardisierte indikatorengestütztes Monitoring und interdisziplinäre Reviews
-CATEGORIES:Sex based rights
-DESCRIPTION:Zurich cantonal monitoring of femicides is violence prevention policy\, not a sex-based rights fight. Background only\, though "femicide" framing is worth tracking if it spreads into sex-based law.
-URL:https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/baef93ec4f4c4de5942fe6d56d780a95-332/1/pdf
+UID:ch-row-7b1bb8d4f6-20261109@parl-monitor
+DTSTAMP:20261109T060000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Date: Jahresberichte und Nachweis der Einhaltung der negativen Zweckbindung der Kirchensteuern der juristischen Personen 2025 der Evangelisch-reformierten Landeskirche
+CATEGORIES:Sex based rights\,Freedom of religion
+DESCRIPTION:Chamber business\, kantonsrat\; also on the agenda: lernen aus femiziden: standardisierte indikatorengestütztes monitoring und
+URL:https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/7e1c50e5db034f7d8ea3991092d4e718-332/1/pdf
 END:VEVENT
 BEGIN:VEVENT
-UID:ch-row-298681cf22-20261102@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-SUMMARY:Big date: Standesinitiative: Konversionsmassnahmen wirksam verbieten (Reduzierte Debatte)
+UID:ch-row-734ec1d89b-20261109@parl-monitor
+DTSTAMP:20261109T060000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Date: Standesinitiative: Konversionsmassnahmen wirksam verbieten (Reduzierte Debatte)
 CATEGORIES:Conversion practices
-DESCRIPTION:The Zurich cantonal council holds a shortened debate on a cantonal initiative calling for an effective ban on conversion practices\, which bears on how such practices are regulated.
-URL:https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/baef93ec4f4c4de5942fe6d56d780a95-332/1/pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:ch-row-80dba18bb0-20261103@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:Date: Interpellation André Wyss (EVP\, Rohr): Ausstieg aus der Prostitution/Sexarbeit und berufliche Neuorientierung
-CATEGORIES:Prostitution\, trafficking and sexual exploitation
-DESCRIPTION:A cantonal interpellation on exit routes from prostitution. Background only: it is a question to the cantonal government\, outside our listed campaign areas\, though it is worth noting for the family and exploitation angle.
-URL:https://ratsinfo.so.ch/sessionen/2
-END:VEVENT
-BEGIN:VEVENT
-UID:ch-row-7911c89229-20261103@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:Date: Petition «Aufforderung zur gesetzlichen Verankerung der vollständigen Freiwilligkeit\, Gleichbehandlung und Kostenfreiheit der E-ID»
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:A Solothurn petition demands that the e-ID stay voluntary and free\, a digital liberty concern that is background only and sits outside our core areas.
-URL:https://ratsinfo.so.ch/sessionen/2
-END:VEVENT
-BEGIN:VEVENT
-UID:ch-row-1866448cf3-20261105@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:Date: Initiative populaire cantonale « Pour une contraception gratuite »
-CATEGORIES:Abortion
-DESCRIPTION:Geneva Grand Council takes up a cantonal popular initiative titled "For free contraception"\, which relates to reproductive health policy.
-URL:https://ge.ch/grandconseil/sessions/seances-odj-lion/115/?session=154
-END:VEVENT
-BEGIN:VEVENT
-UID:ch-row-8004128cd7-20261105@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:Date: Perspektive Berufsbildung: Geschlechtergerechte MINT-Förderung ab Kindergartenbeginn
-CATEGORIES:Sex based rights\,Parental rights education
-DESCRIPTION:The cantonal parliament takes an item on promoting science and technology subjects in a way that is fair to both sexes from the start of kindergarten\, which touches on sex-based rights and schooling.
-URL:https://baselland.talus.ch/de/politik/cdws/sitzung.php?gid=9f426350842b4bd4a7b1b097bebc88a7
-END:VEVENT
-BEGIN:VEVENT
-UID:ch-row-121c616c77-20261105@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:Date: Rapport de la commission de la santé chargée d'étudier la proposition de résolution de Céline Bartolomucci\, Sophie Bobillier\, David Martin\, Emilie Fernandez\, Marjorie de Chastonay\, Julien Nicolet-dit-Félix
-CATEGORIES:Marriage family\,Surrogacy embryology
-DESCRIPTION:Geneva Grand Council considers a health committee report on a resolution asking the Federal Assembly to allow single women access to medically assisted reproduction\, which concerns assisted reproduction and family law.
-URL:https://ge.ch/grandconseil/sessions/seances-odj-lion/115/?session=154
+DESCRIPTION:Debate\, kantonsrat
+URL:https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/7e1c50e5db034f7d8ea3991092d4e718-332/1/pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ch-row-6f6a1a1728-20261111@parl-monitor
-DTSTAMP:20261102T060000Z
+DTSTAMP:20261109T060000Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Date: Gesichtserkennungs-Software für Kantonspolizei und Staatsanwaltschaft
@@ -85,7 +35,7 @@ URL:https://grosserrat.bs.ch/ratsbetrieb/ratsprotokolle
 END:VEVENT
 BEGIN:VEVENT
 UID:ch-row-7b22e70dfb-20261111@parl-monitor
-DTSTAMP:20261102T060000Z
+DTSTAMP:20261109T060000Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Date: Interpellation Rahel Zimmermann\, PS\, Lisa Salamin\, PS\, und Noémie Constantin\, PS: Deepfakes\, pornografische Inhalte und digitale sexualisierte Gewalt im Kanton Wallis 2026.05.137
@@ -95,7 +45,7 @@ URL:https://parlement.vs.ch/app/de/search/parl_session/280737
 END:VEVENT
 BEGIN:VEVENT
 UID:ch-row-96863d88fc-20261112@parl-monitor
-DTSTAMP:20261102T060000Z
+DTSTAMP:20261109T060000Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Date: Motion Marie-Claude Schöpfer-Pfaffen\, neo - Die sozialliberale Mitte\, Caroline Kreuzer-Pfammatter\, neo - Die sozialliberale Mitte\, Philipp Loretan\, neo - Die sozialliberale Mitte\, und Marco Wenger\, neo
@@ -104,8 +54,38 @@ DESCRIPTION:The Valais Grand Council takes a motion from four members of the neo
 URL:https://parlement.vs.ch/app/de/search/parl_session/280737
 END:VEVENT
 BEGIN:VEVENT
+UID:ch-row-4f46fd1a0d-20261118@parl-monitor
+DTSTAMP:20261109T060000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Date: Gesichtserkennungs-Software für Kantonspolizei und Staatsanwaltschaft
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:Chamber business\, grosser rat
+URL:https://grosserrat.bs.ch/ratsbetrieb/ratsprotokolle
+END:VEVENT
+BEGIN:VEVENT
+UID:ch-row-74297e7509-20261118@parl-monitor
+DTSTAMP:20261109T060000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Date: Postulat FDP-Fraktion «Chancen der Individualbesteuerung für eine liberale Steuerreform nutzen»
+CATEGORIES:Marriage family
+DESCRIPTION:Motion\, landrat
+URL:https://www.gl.ch/parlament/landrat/traktandenliste-landrat-.html/238
+END:VEVENT
+BEGIN:VEVENT
+UID:ch-row-3839092168-20261119@parl-monitor
+DTSTAMP:20261109T060000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Date: Perspektive Berufsbildung: Geschlechtergerechte MINT-Förderung ab Kindergartenbeginn
+CATEGORIES:Sex based rights\,Parental rights education
+DESCRIPTION:Chamber business\, landrat\; also on the agenda: verbindlicher deutscherwerb für eltern schulpflichtiger kinder und einschränkung des
+URL:https://baselland.talus.ch/de/politik/cdws/sitzung.php?gid=059a45326f0049909c4044f08e238013
+END:VEVENT
+BEGIN:VEVENT
 UID:ch-row-aaabdda814-20261123@parl-monitor
-DTSTAMP:20261102T060000Z
+DTSTAMP:20261109T060000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Date: Lernen aus Femiziden: standardisiertes\, indikatorengestütztes Monitoring und interdisziplinäre Reviews
@@ -115,7 +95,7 @@ URL:https://www.gr.be.ch/de/start/sessionen/sessionen-auswahl/sessionsdetail.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:ch-row-d67043b8ca-20261130@parl-monitor
-DTSTAMP:20261102T060000Z
+DTSTAMP:20261109T060000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Big date: Gesetzliche Grundlagen für die Zulassung des assistierten Suizids schaffen
@@ -125,7 +105,7 @@ URL:https://www.ratsinfo.sg.ch/sessionen/110
 END:VEVENT
 BEGIN:VEVENT
 UID:ch-row-5600d2c839-20261130@parl-monitor
-DTSTAMP:20261102T060000Z
+DTSTAMP:20261109T060000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Date: Kostenexplosion bei schulergänzender Kinderbetreuung - Überforderung kleiner Schulgemeinden?

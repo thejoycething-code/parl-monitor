@@ -3194,6 +3194,19 @@
       "published_utc": "2026-11-08T14:00:40Z",
       "sha256": "207ab230471d73d63da848b103b81542433fe43859b479850de2a2908ab9f022"
     },
+    "2026-11-09": {
+      "bytes": 261455,
+      "feeds": [
+        "bills",
+        "members",
+        "scotland",
+        "whatson"
+      ],
+      "files": 106,
+      "published_by": "local",
+      "published_utc": "2026-11-09T04:08:02Z",
+      "sha256": "87b30686d53f66985721fc68c0a11beb2f0fca3da1bc089fd3c57916b11e9607"
+    },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
       "feeds": [

@@ -4,113 +4,43 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:be-56-1520-20261104@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Commissie voor Grondwet en Institutionele Vernieuwing (wijzi: Proposition de révision de la Constitution afin d'y consacrer la liberté académique en tant que droit fondamental\, par l'insertion d'un article 25bis.
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:PENDANT CHAMBRE
-URL:https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1520
+UID:be-row-50d8cc512e-20261110@parl-monitor
+DTSTAMP:20261109T060000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Date: Kinderrechten op een kruispunt: de evolutie van de humanitaire crisissen.
+CATEGORIES:Parental rights education
+DESCRIPTION:Commissie voor buitenlandse betrekkingen
+URL:https://www.lachambre.be/emeeting/?organ=comm_K010&status=final&number=1&date=2026-11-10
 END:VEVENT
 BEGIN:VEVENT
-UID:be-row-6d23f1233f-20261103@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:Date: Wetsvoorstel tot wijziging van de wet van 24 juni 2013 betreffende de gemeentelijke administratieve sancties\, teneinde de wetgeving in de strijd tegen seksisme in de openbare ruimte aan te scherpen\, nrs. 403/1 en 2.
-CATEGORIES:Sex based rights
-DESCRIPTION:The Chamber interior committee considers amendments to a bill changing the 2013 law on municipal administrative sanctions to tighten the rules on sexism in public space\, which bears on sex-based rights.
-URL:https://www.lachambre.be/emeeting/?organ=comm_K221&status=final&number=1&date=2026-11-03
+UID:be-row-ab43d787dd-20261110@parl-monitor
+DTSTAMP:20261109T060000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Date: Question orale de Loubna Azghoud à Boris Dilliès\, ministre-président du Gouvernement de la Région de Bruxelles-Capitale\, chargé de la Recherche scientifique\, du Tourisme\, des Relations extérieur es
+CATEGORIES:Prostitution\, trafficking and sexual exploitation
+DESCRIPTION:Questions
+URL:https://weblex.irisnet.be/display_pdf.php?info=convoc_fr&key=35381
 END:VEVENT
 BEGIN:VEVENT
-UID:be-row-a2a40f1506-20261103@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:Date: Samengevoegde vragen:
-CATEGORIES:Marriage family
-DESCRIPTION:The Chamber social affairs committee hears joint questions on how limiting the Flemish growth package to age 23 and reforming family allowances affect the GRAPA benefit\, which bears on family support.
-URL:https://www.lachambre.be/emeeting/?organ=comm_K219&status=final&number=1&date=2026-11-03
+UID:be-row-92ea538a9c-20261110@parl-monitor
+DTSTAMP:20261109T060000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Date: Question orale de M. Eddy Fontaine : Initiatives d'éducation aux réseaux sociaux chez les jeunes et leurs parents
+CATEGORIES:Parental rights education
+DESCRIPTION:Questions
+URL:https://www.pfwb.be/agendas/commissions-permanentes-2026-11-10-001866638
 END:VEVENT
 BEGIN:VEVENT
-UID:be-row-a8befc0d60-20261103@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:Date: Vraag van Rajae Maouane (Ecolo-Groen) over "Het bekladden van een moskee met een hakenkruis" (56018890C)
-CATEGORIES:Freedom of religion\,Prostitution\, trafficking and sexual exploitation
-DESCRIPTION:The Chamber interior committee hears a question from Rajae Maouane about a swastika daubed on a mosque\, which bears on the protection of places of worship.
-URL:https://www.lachambre.be/emeeting/?organ=comm_K221&status=final&number=2&date=2026-11-03
-END:VEVENT
-BEGIN:VEVENT
-UID:be-row-db6bd4b63b-20261103@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:Date: Contrat de gestion 2026-2030 de la Caisse publique wallonne d'allocations familiales (FAMIWAL)
-CATEGORIES:Sex based rights\,Marriage family
-DESCRIPTION:A Walloon parliament committee considers the 2026-2030 management contract of FAMIWAL\, the Walloon public family allowance fund\, which bears on how family benefits are administered.
-URL:https://nautilus.parlement-wallon.be/Archives/2026_2027/ODJC/odjc38.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:be-row-9c5ca4a999-20261103@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:Date: Proposition de décret relatif aux cultes modifiant le Code de la démocratie locale et de la décentralisation et abrogeant des dispositions diverses\, déposée par M. Collignon\, Mme Dejardin\, M. Devin\, Mme De Rodder\,
-CATEGORIES:Freedom of religion
-DESCRIPTION:A Walloon parliament committee takes a bill stage on a draft decree on worship that amends the Code of local democracy and decentralisation\, which bears on the legal framework for religious communities.
-URL:https://nautilus.parlement-wallon.be/Archives/2026_2027/ODJC/odjc36.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:be-row-56047d8cc8-20261103@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:Date: Question orale de Madame Eliane TILLIEUX à Monsieur Pierre-Yves JEHOLET\, Ministre de l'Economie\, de l'Industrie\, de l'Emploi\, de la Formation\, de la Recherche et du Numérique
-CATEGORIES:Sex based rights
-DESCRIPTION:Eliane Tillieux puts an oral question to Minister Pierre-Yves Jeholet in a Walloon parliament committee on the white paper on employment for victims of domestic violence\, which bears on support for victims.
-URL:https://nautilus.parlement-wallon.be/Archives/2026_2027/ODJC/odjc37.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:be-row-a146a70132-20261104@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Date: Wetsvoorstel tot wijziging van diverse bepalingen voor wat betreft het opheffen van de machtigingen van schenkingen aan VZW's\, IVZW's\, stichtingen\, congregaties\, huizen van ziekenverplegende vrouwen\, seminaries
-CATEGORIES:Freedom of religion
-DESCRIPTION:Second reading and votes in a Chamber committee on a bill to end authorisation requirements for donations to bodies including congregations\, seminaries and church schools\, which affects how religious organisations are funded.
-URL:https://www.lachambre.be/emeeting/?organ=comm_K222&status=final&number=1&date=2026-11-04
-END:VEVENT
-BEGIN:VEVENT
-UID:be-row-a7608d9abe-20261104@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Date: Voorstel (François De Smet) tot herziening van de Grondwet\, teneinde er de academische vrijheid als grondrecht in te verankeren via de invoeging van een artikel 25bis\, nr. 1520/1.
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:The Chamber constitution committee appoints a rapporteur and hears an introduction to François De Smet's proposal to add an article 25bis to the Constitution making academic freedom a fundamental right.
-URL:https://www.lachambre.be/emeeting/?organ=comm_K220&status=final&number=1&date=2026-11-04
-END:VEVENT
-BEGIN:VEVENT
-UID:be-row-77bb81686d-20261104@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Big date: Vraag van Irina De Knop (Anders.) over "Het voorontwerp van wet inzake euthanasie bij verworven wilsonbekwaamheid" (56019750C)
-CATEGORIES:Abortion\,Assisted dying\,Sex based rights\,Surrogacy embryology
-DESCRIPTION:The Chamber health committee hears a question from Irina De Knop on the draft bill on euthanasia for people who have lost the capacity to express their wishes\, which bears on assisted dying law.
-URL:https://www.lachambre.be/emeeting/?organ=comm_K224&status=final&number=2&date=2026-11-04
-END:VEVENT
-BEGIN:VEVENT
-UID:be-row-11280cc527-20261104@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Date: Question orale de Monsieur Grégory CHINTINNE à Madame Valérie LESCRENIER\, Ministre du Tourisme\, du Patrimoine et de la Petite enfance
-CATEGORIES:Freedom of religion
-DESCRIPTION:Oral question from Grégory Chintinne to Minister Valérie Lescrenier on the roles and workloads of the Walloon heritage agency regarding religious heritage\, which relates to the upkeep of religious sites.
-URL:https://nautilus.parlement-wallon.be/Archives/2026_2027/ODJC/odjc42.pdf
+UID:be-row-6970ecc6da-20261112@parl-monitor
+DTSTAMP:20261109T060000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Date: Voorstel van resolutie (Sandro Di Nunzio\, Steven Coenegrachts\, Kjell Vander Elst\, Arthur Orlians) betreffende de bescherming van jongeren online zonder socialemediaverbod\, nr. 1871/1.
+CATEGORIES:Parental rights education
+DESCRIPTION:Plenary
+URL:https://www.lachambre.be/emeeting/?organ=plen&status=final&number=1&date=2026-11-12
 END:VEVENT
 END:VCALENDAR

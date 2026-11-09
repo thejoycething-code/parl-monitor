@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
 UID:au-r7553-20261120@parl-monitor
-DTSTAMP:20261102T060000Z
+DTSTAMP:20261109T060000Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Senate committee: Environment and Communications Legislation: Online Safety Amendment (Digital Duty of Care) Bill 2026
@@ -15,7 +15,7 @@ URL:https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search
 END:VEVENT
 BEGIN:VEVENT
 UID:au-row-28839f49de-20261110@parl-monitor
-DTSTAMP:20261102T060000Z
+DTSTAMP:20261109T060000Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Date: Criminal Procedure (Child Protection Restraining Orders) Amendment Bill (No 32) (Minister for Infrastructure and Transport) - second reading
@@ -25,7 +25,7 @@ URL:https://www.parliament.sa.gov.au/
 END:VEVENT
 BEGIN:VEVENT
 UID:au-row-a9380d5587-20261111@parl-monitor
-DTSTAMP:20261102T060000Z
+DTSTAMP:20261109T060000Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Date: Adjourned debate on motion of the Hon. S. L. Game - I. That a Select Committee be established to inquire into and report on young people seeking assistance for gender dysphoria in South Australia and related matters
@@ -35,7 +35,7 @@ URL:https://www.parliament.sa.gov.au/
 END:VEVENT
 BEGIN:VEVENT
 UID:au-row-5882da6cde-20261111@parl-monitor
-DTSTAMP:20261102T060000Z
+DTSTAMP:20261109T060000Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Date: Foster and Kinship Carer Week Adjourned debate on the motion of the Minister for Child Protection - That this House - acknowledges Foster and Kinship Carer Week\; values the commitment and dedication of foster
@@ -45,7 +45,7 @@ URL:https://www.parliament.sa.gov.au/
 END:VEVENT
 BEGIN:VEVENT
 UID:au-row-af9c6d83da-20261120@parl-monitor
-DTSTAMP:20261102T060000Z
+DTSTAMP:20261109T060000Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Date: Report due: Online Safety Amendment (Digital Duty of Care) Bill 2026

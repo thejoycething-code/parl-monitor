@@ -4,73 +4,13 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:eu-row-d092c5c371-20261104@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Date: Exchange of views with the participants of the Youth Forum on Online Safety
+UID:eu-row-f2d7baaa65-20261202@parl-monitor
+DTSTAMP:20261109T060000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Closes: Digital Services Act - Advertising Repository Guidelines
 CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:MEPs hear young people on online safety. A discussion\, not legislation\, but it shows what pressure is building for age checks and content rules that could restrict speech.
-URL:https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/CULT(2026)1104_1
-END:VEVENT
-BEGIN:VEVENT
-UID:eu-row-4f6be4ac64-20261104@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Big date: Petition No 0763/2022by Marie-Josèphe Devillers (F on behalf of CIAMS (Coalition Internationa de la Maternité de Substitution)\, on combating against women and banning surrogacy as reproductive exploitation
-CATEGORIES:Surrogacy embryology
-DESCRIPTION:The Petitions Committee debates a petition to ban surrogacy as reproductive exploitation. It is a rare EU platform on our core surrogacy position\, so brief MEPs and mobilise supporters now.
-URL:https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/PETI(2026)1104_1
-END:VEVENT
-BEGIN:VEVENT
-UID:eu-row-e061875eb2-20261104@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Date: Gender mainstreaming in the European Parliament - annual report 2025
-CATEGORIES:Sex based rights
-DESCRIPTION:The Budgets Committee debates an internal report on gender mainstreaming in Parliament's own work. It shows how gender ideology is embedded in EU institutions\, but it sets no external policy.
-URL:https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/BUDG(2026)1104_1
-END:VEVENT
-BEGIN:VEVENT
-UID:eu-row-e6d6aa487d-20261104@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Date: Public hearing addressing human rights in the Horn of Africa with a focus on gender-based violence(see separate draft programme)
-CATEGORIES:Sex based rights
-DESCRIPTION:A human rights hearing on the Horn of Africa touches gender-based violence. Foreign policy background only\, with no direct bearing on sex-based rights or any CitizenGO campaign area.
-URL:https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/DROI(2026)1104_1
-END:VEVENT
-BEGIN:VEVENT
-UID:eu-row-6730819d41-20261104@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Date: Public hearing on Women in rural areas and the “right to stay” in the context of demographic change: challenges and opportunities
-CATEGORIES:Marriage family
-DESCRIPTION:Committee regi
-URL:https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/REGI(2026)1104_1
-END:VEVENT
-BEGIN:VEVENT
-UID:eu-row-e4ace2ff12-20261104@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Big date: Combating the sexual abuse and sexual exploitation of children and child sexual abuse material and replacing Council Framework Decision 2004/68/JHA (recast)
-CATEGORIES:Parental rights education\,Free speech\, privacy and civil liberties
-DESCRIPTION:LIBE votes on the recast child sexual abuse directive. The text shapes online safety duties and criminal rules\, so check for surveillance or speech overreach before the vote locks in Parliament's position.
-URL:https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/LIBE(2026)1104_1
-END:VEVENT
-BEGIN:VEVENT
-UID:eu-row-11a7cd16f1-20261105@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:Date: Digital and AI opportunities\, challenges for gender equality and gender-based violence including AI-generated contents
-CATEGORIES:Sex based rights
-DESCRIPTION:Committee femm\; also on the agenda: gender mainstreaming in the european parliament - annual report 2025
-URL:https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/FEMM(2026)1104_1
+DESCRIPTION:Feedback closes
+URL:https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19419
 END:VEVENT
 END:VCALENDAR

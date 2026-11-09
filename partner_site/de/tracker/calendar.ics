@@ -4,48 +4,8 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:de-row-c34a0515df-20261104@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Date: Inneres: 48. Sitzung am Mittwoch\, dem 4. November 2026\, 10.30 Uhr - nicht öffentlich
-CATEGORIES:Freedom of religion
-DESCRIPTION:A closed Interior Committee session with an Islamism-related term somewhere in its agenda. No detail is public\, so it is background on security and community cohesion\, not a campaign trigger.
-URL:https://www.bundestag.de/resource/blob/1230148/to048.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:de-row-ffb4d94a29-20261104@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Date: Antrag Fraktion der AfD Schutz des ungeborenen Lebens in Hessen wirksam sichern - Hilfen für Schwangere stärken\, Beratung verfassungskonform ausgestalten - Drucks. 21/5185
-CATEGORIES:Abortion
-DESCRIPTION:Motion\, gesundheits- und familienpolitischer ausschuss\; also on the agenda: dringlicher antrag fraktion bündnis 90/die grünen schwangerschaftskonfliktberatung\; dringlicher entschließungsantrag fraktion der cdu
-URL:https://hessischer-landtag.de/termine/gesundheits-und-familienpolitischer-ausschuss-24-sitzung
-END:VEVENT
-BEGIN:VEVENT
-UID:de-row-f49daa5b35-20261104@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Date: Beratung öffentlicher Eingaben / hier: Beratung und ggf. Beschluss zu Eingaben der Anlage 1 01777/11/19 Erhalt des Hospizes St. Veronika in Thuine 01496/11/19 Öffentliches Bekenntnis der Abgeordneten zu Grundgesetz
-CATEGORIES:Assisted dying
-DESCRIPTION:Petition\, petitions­ausschuss
-URL:https://www.landtag-niedersachsen.de/parlamentsdokumente/tagesordnungen_ausschuesse/19_wp/peta/Einl-059-Si-Wa_am_04.11.2026_Internet.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:de-row-848eeb58fc-20261105@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:Date: TOP 14: Beratung der Beschlussempfehlung und des Berichts des Ausschusses für Bildung\, Familie\, Senioren\, Frauen und Jugend zu dem Antrag der Abgeordneten Kerstin Przygodda\, Martin Reichardt\, Sebastian Maack
-CATEGORIES:Freedom of religion\,Marriage family\,Prostitution\, trafficking and sexual exploitation
-DESCRIPTION:The Bundestag debates a committee recommendation on an AfD motion to prevent forced marriages and child marriages in Germany\, and the same sitting lists an AfD motion on crimes against churches.
-URL:https://www.bundestag.de/resource/blob/473452/Tagesordnung-komplett.pdf
-END:VEVENT
-BEGIN:VEVENT
 UID:de-row-90dd215010-20261110@parl-monitor
-DTSTAMP:20261102T060000Z
+DTSTAMP:20261109T060000Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Date: Drs. 23/3039 Bürgerschaftliches Ersuchen vom 15. Januar 2025: „Für eine Entkriminalisierung von Schwangerschaftsabbrüchen“ - Drs. 22/17542 (Unterrichtung durch die Präsidentin der Bürgerschaft)
@@ -55,7 +15,7 @@ URL:https://www.hamburgische-buergerschaft.de/resource/blob/1102804/012b3f34b3e5
 END:VEVENT
 BEGIN:VEVENT
 UID:de-row-ea99d24fc9-20261110@parl-monitor
-DTSTAMP:20261102T060000Z
+DTSTAMP:20261109T060000Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Date: Drs. 23/3811 Gleichstellungsbeauftragte - ihre Aufgaben und Ressourcen. Wie läuft es in den Dienststellen? (Große Anfrage SPD\, GRÜNE)
@@ -65,7 +25,7 @@ URL:https://www.hamburgische-buergerschaft.de/resource/blob/1102804/012b3f34b3e5
 END:VEVENT
 BEGIN:VEVENT
 UID:de-row-7109aa2ffd-20261111@parl-monitor
-DTSTAMP:20261102T060000Z
+DTSTAMP:20261109T060000Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Date: 3. Fortschrittsbericht zum Landesaktionsplan Istanbul-Konvention
@@ -75,7 +35,7 @@ URL:https://sd.bremische-buergerschaft.de/tops/?__=UGhVM0hpd2NXNFdFcExjZRT62-3sw
 END:VEVENT
 BEGIN:VEVENT
 UID:de-row-f676a8423d-20261111@parl-monitor
-DTSTAMP:20261102T060000Z
+DTSTAMP:20261109T060000Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Date: Schutzräume für Frauen erhalten: Das „Selbstbestimmungsgesetz“ (SBGG) muss aufgehoben und Objektivität im Personenstandswesen gewährleistet werden

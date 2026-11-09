@@ -4,18 +4,8 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:us-row-1f7630c28e-20261104@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Closes: Reforming Federal Reporting and Assessments in Child Welfare
-CATEGORIES:Parental rights education
-DESCRIPTION:A federal rule on child welfare reporting\, open for comment until 4 November. It is administrative and touches foster care data\, not parental rights in education\, so background only.
-URL:https://www.federalregister.gov/documents/2026/10/05/2026-20329/reforming-federal-reporting-and-assessments-in-child-welfare
-END:VEVENT
-BEGIN:VEVENT
 UID:us-row-9ddbe50046-20261201@parl-monitor
-DTSTAMP:20261102T060000Z
+DTSTAMP:20261109T060000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Closes: Federal Scholarship Tax Credit

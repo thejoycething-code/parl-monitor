@@ -4,83 +4,83 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:br-row-967263ad66-20261103@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:Big date: PL 657/2007: Determina que os hospitais estaduais implantem programa de informação e orientação à gestante sobre efeitos e métodos utilizados no aborto\, na hipótese de autorização legal.
-CATEGORIES:Abortion\,Assisted dying\,Sex based rights\,Freedom of religion\,Surrogacy embryology\,Prostitution\, trafficking and sexual exploitation\,14\,15
-DESCRIPTION:São Paulo state assembly plenary takes up a bill requiring state hospitals to give pregnant women information on the effects and methods of abortion where legally authorised\, which concerns abortion policy.
-URL:https://www.al.sp.gov.br/sessao-plenaria/24192/ordem-do-dia
+UID:br-row-5c1744ade3-20261109@parl-monitor
+DTSTAMP:20261109T060000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Date: Moção 266/2026: Repudia o Ministério da Justiça e Segurança Pública que alterou a classificação indicativa do programa Record Kids: Desenhos Bíblicos\, exibido pela Record TV\, de ‘livre
+CATEGORIES:Freedom of religion
+DESCRIPTION:Motion\, plenário
+URL:https://www.al.sp.gov.br/sessao-plenaria/24196/pauta
 END:VEVENT
 BEGIN:VEVENT
-UID:br-row-93b4a1f69e-20261104@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Date: Altera a Lei nº 9.263\, de 12 de janeiro de 1996\, a Lei nº 11.664\, de 29 de abril de 2008\, e a Lei nº 9.656\, de 3 de junho de 1998
-CATEGORIES:Abortion\,Surrogacy embryology
-DESCRIPTION:Brazilian Chamber health committee considers an opinion to approve\, with a substitute text\, a bill guaranteeing egg freezing for women in cancer treatment at risk of losing fertility\, which concerns assisted reproduction policy.
-URL:https://www.camara.leg.br/evento-legislativo/83117
+UID:br-row-815c7fde9e-20261110@parl-monitor
+DTSTAMP:20261109T060000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Date: Dispõe sobre a utilização de recursos digitais computadores\, tablets e telefones celulares\, por terapeutas no ambiente escolar como ferramentas de apoio terapêutico aos estudantes com Transtorno do Espectro Autista.
+CATEGORIES:Parental rights education
+DESCRIPTION:Comissão de defesa dos direitos das pessoas com deficiência
+URL:https://www.camara.leg.br/evento-legislativo/83155
 END:VEVENT
 BEGIN:VEVENT
-UID:br-row-3004f20629-20261104@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Date: Dispõe sobre normas de prevenção\, proteção\, responsabilização civil e educação digital para o enfrentamento à misoginia em aplicações de internet.
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Chamber of Deputies education committee considers the rapporteur's opinion backing\, with a substitute text\, a bill on preventing misogyny on internet applications and on civil liability for it\, which bears on free speech.
-URL:https://www.camara.leg.br/evento-legislativo/82780
+UID:br-row-89f4c16603-20261110@parl-monitor
+DTSTAMP:20261109T060000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Date: Moção 280/2025: Manifesta apoio ao youtuber Felipe Bressanim Pereira pela publicação em seu canal de um vídeo intitulado "Adultização"\, no qual denuncia a sexualização de menores nas redes
+CATEGORIES:Parental rights education
+DESCRIPTION:Motion\, comissão de defesa dos direitos da pessoa humana\, da cidadania\, da participação e das questões sociais
+URL:https://www.al.sp.gov.br/comissao/reuniao/1000007671
 END:VEVENT
 BEGIN:VEVENT
-UID:br-row-24a36def77-20261104@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
+UID:br-row-12bbd8c303-20261110@parl-monitor
+DTSTAMP:20261109T060000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Date: Moção 314/2025: Aplaude a Igreja Universal do Reino de Deus por seus 48 anos de fundação\, em reconhecimento à sua relevante atuação religiosa e social.
+CATEGORIES:Freedom of religion
+DESCRIPTION:Motion\, comissão de educação e cultura
+URL:https://www.al.sp.gov.br/comissao/reuniao/1000007658
+END:VEVENT
+BEGIN:VEVENT
+UID:br-row-d20328beec-20261110@parl-monitor
+DTSTAMP:20261109T060000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Date: PL 1054/2023: Institui a Política Estadual Armário Nunca Mais e cria mecanismos para coibir e prevenir a violência contra a população LGBTQIAP+\, nos termos do Decreto Federal nº 8.727/2016
+CATEGORIES:Abortion\,Sex based rights\,Free speech\, privacy and civil liberties\,Prostitution\, trafficking and sexual exploitation
+DESCRIPTION:Bill stage\, comissão de defesa dos direitos da pessoa humana\, da cidadania\, da participação e das questões sociais\; also on the agenda: pl 1134/2023: proíbe o uso da inteligência artificial para quaisquer conteúdos que\; pl 1139/2023: obriga as plataformas digitais a adotarem medidas de segurança para o\; pl 129/2020: institui o "mês maio laranja"\, dedicado ao enfrentamento do abuso e da and 5 more on our issues
+URL:https://www.al.sp.gov.br/comissao/reuniao/1000007671
+END:VEVENT
+BEGIN:VEVENT
+UID:br-row-ab69b8bff5-20261111@parl-monitor
+DTSTAMP:20261109T060000Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
 SUMMARY:Date: Dá nova redação ao art. 8º da Lei nº 14.620\, de 13 de julho de 2023\, para incluir líderes religiosos com reconhecida atuação comunitária entre os grupos prioritários de atendimento no Programa Minha Casa\, Minha Vida.
 CATEGORIES:Freedom of religion
-DESCRIPTION:Brazilian Chamber committee considers an opinion to approve a bill adding religious leaders with recognised community work to priority groups in the Minha Casa\, Minha Vida housing programme\, which concerns religious communities.
-URL:https://www.camara.leg.br/evento-legislativo/83112
+DESCRIPTION:Comissão de desenvolvimento urbano
+URL:https://www.camara.leg.br/evento-legislativo/83166
 END:VEVENT
 BEGIN:VEVENT
-UID:br-row-20ed0d65bb-20261104@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Date: Altera a Lei nº 14.597\, de 14 de junho de 2023\, Lei Geral do Esporte\, para dispor sobre a prevenção e o enfrentamento ao abuso\, ao assédio e à exploração sexual no esporte.
-CATEGORIES:Prostitution\, trafficking and sexual exploitation
-DESCRIPTION:A sports safeguarding bill against abuse and sexual exploitation\, heading for committee approval. It is child protection rather than trafficking policy\, so it is background for us.
-URL:https://www.camara.leg.br/evento-legislativo/83131
+UID:br-row-cc274461ac-20261111@parl-monitor
+DTSTAMP:20261109T060000Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:Date: Inscreve Xica Manicongo\, a primeira travesti brasileira\, no Livro dos Heróis e Heroínas da Pátria.
+CATEGORIES:Sex based rights\,Free speech\, privacy and civil liberties
+DESCRIPTION:Comissão de cultura\; also on the agenda: autoriza a destinação de recursos oriundos de sites
+URL:https://www.camara.leg.br/evento-legislativo/83167
 END:VEVENT
 BEGIN:VEVENT
-UID:br-row-9d729383b3-20261104@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Date: Moção 128/2024: Repudia a participação do Sr. Cláudio Aparecido da Silva\, Ouvidor das Polícias do Estado de São Paulo\, em um evento com aparente consumo de drogas ilícitas.
-CATEGORIES:Abortion\,15
-DESCRIPTION:São Paulo assembly public security committee considers a motion repudiating the state police ombudsman's attendance at an event with apparent illegal drug use\, which concerns drug policy.
-URL:https://www.al.sp.gov.br/comissao/reuniao/1100000047
-END:VEVENT
-BEGIN:VEVENT
-UID:br-row-0128a87032-20261104@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Date: PL 1682/2023: Institui o "Dia Estadual da Visibilidade Travesti e Transexual"\, incluindo-o no Calendário Oficial do Estado.
-CATEGORIES:Sex based rights
-DESCRIPTION:São Paulo assembly constitution and justice committee considers bills creating a state day for transvestite and transsexual visibility and a day for the LGBT+ Pride Parade\, which concern official recognition of transgender people.
-URL:https://www.al.sp.gov.br/comissao/reuniao/1100000024
-END:VEVENT
-BEGIN:VEVENT
-UID:br-row-ab48e001fd-20261104@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Date: PL 519/2024: Estabelece a aplicação de multa por porte e consumo de drogas ilícitas em ambientes públicos\, no Estado.
-CATEGORIES:15
-DESCRIPTION:São Paulo assembly public security committee takes up a bill to fine people for carrying and using illegal drugs in public places in the state\, which bears on drug penalties.
-URL:https://www.al.sp.gov.br/comissao/reuniao/1100000047
+UID:br-row-1f24bd16f0-20261111@parl-monitor
+DTSTAMP:20261109T060000Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:Date: Altera a da Lei nº 13.756\, de 12 de dezembro de 2018\, para destinar percentual do produto da arrecadação dos operadores da loteria de apostas de quota fixa para o Fundo Nacional de Assistência Social - FNAS.
+CATEGORIES:14
+DESCRIPTION:Comissão de previdência\, assistência social\, infância\, adolescência e família
+URL:https://www.camara.leg.br/evento-legislativo/83181
 END:VEVENT
 END:VCALENDAR

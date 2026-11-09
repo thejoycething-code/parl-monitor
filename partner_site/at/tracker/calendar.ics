@@ -4,33 +4,13 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:at-row-3d6e58eedf-20261103@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:Big date: Antrag der Abgeordneten Ricarda Berger\, Kolleginnen und Kollegen betreffend Mehr Transparenz bei der schulischen Sexualerziehung (1120/A(E))
-CATEGORIES:Parental rights education
-DESCRIPTION:The National Council's education committee takes up a motion by Ricarda Berger and colleagues for more transparency in sex education in schools\, a question of what parents can see of school teaching.
-URL:https://www.parlament.gv.at/dokument/XXVIII/A-BI/1/00942/TO_16839691.html
-END:VEVENT
-BEGIN:VEVENT
-UID:at-row-16c4563cba-20261103@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:Date: Antrag der Abgeordneten Mag. Markus Koza\, Kolleginnen und Kollegen betreffend ein Bundesgesetz\, mit dem das Unterstützungsfondsgesetz - Alleinerziehende geändert wird (1080/A)
+UID:at-row-3ed4e1356b-20261110@parl-monitor
+DTSTAMP:20261109T060000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Date: Selbstständiger Antrag von Abgeordneten: Kindergrundsicherung einführen: Kein Kind soll in Armut aufwachsen müssen
 CATEGORIES:Marriage family
-DESCRIPTION:An opposition motion to amend the single parents' support fund goes to committee. Family policy background only\, with no sign of a lobbying opening on marriage or family structure.
-URL:https://www.parlament.gv.at/dokument/XXVIII/A-AS/1/00917/TO_16952398.html
-END:VEVENT
-BEGIN:VEVENT
-UID:at-row-1ed54f257c-20261104@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Date: Antrag der Abgeordneten Ricarda Berger\, Kolleginnen und Kollegen betreffend Österreichische Familien entlasten statt weiter vertrösten - Elterngeld jetzt! (1143/A(E))
-CATEGORIES:Marriage family
-DESCRIPTION:An opposition motion for a parental allowance goes to the family committee. It is family support policy with little chance of passing\, so it is background for the Austria edition.
-URL:https://www.parlament.gv.at/dokument/XXVIII/A-FA/1/00920/TO_16986861.html
+DESCRIPTION:Motion\, ausschuss für soziales
+URL:https://pallast2.stmk.gv.at/pallast-p/pub/document?ref=fd62adac-892f-4cd7-85d7-6b22eb2ebcec
 END:VEVENT
 END:VCALENDAR

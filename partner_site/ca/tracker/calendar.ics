@@ -4,58 +4,8 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:ca-45-1-S-240-20261103@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:Senate (Order Paper): Second reading of Bill S-240\, An Act t: An Act to amend the Criminal Code (declaration of exception pursuant to subsection 33(1) of the Charter for mandatory minimum sentences for child sexual abuse and exploitation material of
-CATEGORIES:Parental rights education
-DESCRIPTION:First reading in the Senate
-URL:https://www.parl.ca/legisinfo/en/bill/45-1/s-240
-END:VEVENT
-BEGIN:VEVENT
-UID:ca-45-1-S-231-20261103@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:Senate (Order Paper): Resuming debate on the motion of the H: An Act to amend the Criminal Code (medical assistance in dying)
-CATEGORIES:Assisted dying
-DESCRIPTION:First reading in the Senate
-URL:https://www.parl.ca/legisinfo/en/bill/45-1/s-231
-END:VEVENT
-BEGIN:VEVENT
-UID:ca-row-2a60d26e50-20261102@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-SUMMARY:Date: Bill S-235\, An Act respecting the National Strategy to Combat Human Trafficking
-CATEGORIES:Prostitution\, trafficking and sexual exploitation
-DESCRIPTION:The Senate Human Rights committee meets\, partly in camera\, with eight witnesses listed\, on a bill respecting the National Strategy to Combat Human Trafficking\, which bears on anti-trafficking policy.
-URL:https://sencanada.ca/en/committees/RIDR/noticeofmeeting/708165/45-1
-END:VEVENT
-BEGIN:VEVENT
-UID:ca-row-10bcf4b83d-20261103@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:Date: Case of privilege concerning the leak of information relating to the first report of the Special Joint Committee on Medical Assistance in Dying\; Pursuant to rule 12-7\, consideration of possible amendments to the Rules
-CATEGORIES:Assisted dying
-DESCRIPTION:The Senate rules committee considers a case of privilege over a leak of information about the first report of the Special Joint Committee on Medical Assistance in Dying\, and possible amendments to the Rules.
-URL:https://sencanada.ca/en/committees/RPRD/noticeofmeeting/708724/45-1
-END:VEVENT
-BEGIN:VEVENT
-UID:ca-row-21dc23d232-20261103@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:Big date: Resuming debate on the motion of the Honourable Senator Wallin\, seconded by the Honourable Senator Quinn\, for the second reading of Bill S-231\, An Act to amend the Criminal Code. -
-CATEGORIES:Assisted dying\,Parental rights education\,Free speech\, privacy and civil liberties
-DESCRIPTION:Senate debate on second reading of Bill S-231\, which amends the Criminal Code on medical assistance in dying\, may resume\, and the bill bears on the legal rules for assisted dying.
-URL:https://sencanada.ca/en/content/sen/chamber/451/orderpaper/099op_2026-11-03-e
-END:VEVENT
-BEGIN:VEVENT
 UID:ca-doc-aab6e05877-20261218@parl-monitor
-DTSTAMP:20261102T060000Z
+DTSTAMP:20261109T060000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Closes: Public Consultation on Sustainable Development Goals for Canada's 2027 Voluntary National Review

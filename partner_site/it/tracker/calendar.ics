@@ -4,28 +4,38 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:it-row-4e465287b1-20261103@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:Date: In merito alle carenze e sull'attivazione urgente del servizio di procurement per la donazione di organi e tessuti presso presidi periferici e garanzia dell'uniforme applicazione dei LEA sul territorio regionale
-CATEGORIES:Organ donation and transplant ethics
-DESCRIPTION:The Tuscany regional council takes up shortcomings in\, and urgent activation of\, the organ and tissue procurement service at peripheral hospitals\, which bears on organ donation provision across the region.
-URL:https://www.consiglio.regione.toscana.it/default.aspx?nome=odg_seduta
+UID:it-row-15dff390da-20261110@parl-monitor
+DTSTAMP:20261109T060000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Date: Audizioni informali\, nell’ambito dell’esame della proposta di legge C. 2659 Marchetti\, recante “Istituzione e disciplina della figura professionale dell’assistente spirituale nell’ambito della rete per le cure
+CATEGORIES:Assisted dying
+DESCRIPTION:Xii commissione (affari sociali)\; also on the agenda: ore 12.35: rappresentanti della società italiana di psico-oncologia
+URL:https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202611&slGiorno=10&shadow_organo_parlamentare=3512
 END:VEVENT
 BEGIN:VEVENT
-UID:it-row-612e11555d-20261105@parl-monitor
-DTSTAMP:20261102T060000Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:Date: Proposta di Legge n.89/13^ di iniziativa del Consigliere R. MADEO recante: "Disposizioni per il coordinamento della rete regionale di contrasto alla tratta di esseri umani
-CATEGORIES:Prostitution\, trafficking and sexual exploitation
-DESCRIPTION:Calabria regional bill coordinates anti-trafficking services and victim support. Regional and administrative\, and trafficking is outside our core campaign areas\, so background only.
-URL:https://www.consiglioregionale.calabria.it/portale/Istituzione/Commissioni/VisualizzaOdG?Comm=Terza&IdPunti=4525&leg=13&NumSeduta=0&DataSeduta=05/11/2026&OraSeduta=11:00
+UID:it-row-3822a7d19c-20261110@parl-monitor
+DTSTAMP:20261109T060000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Date: Modifiche alla legge 11 febbraio 1992\, n. 157\, recante norme per la protezione della fauna selvatica omeoterma e per il prelievo venatorio
+CATEGORIES:Freedom of religion
+DESCRIPTION:Xiii commissione (agricoltura)
+URL:https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202611&slGiorno=10&shadow_organo_parlamentare=3513
+END:VEVENT
+BEGIN:VEVENT
+UID:it-row-9d08081062-20261112@parl-monitor
+DTSTAMP:20261109T060000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Date: Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso (seguito esame C. 2562 Kelany\, C. 1385 Iezzi e C. 2702 Bordonali - Rel. Kelany) (Non sono previste votazioni)
+CATEGORIES:Freedom of religion
+DESCRIPTION:I commissione (affari costituzionali\, della presidenza del consiglio e interni)
+URL:https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202611&slGiorno=12&shadow_organo_parlamentare=3501
 END:VEVENT
 BEGIN:VEVENT
 UID:it-row-350ed9890d-20261208@parl-monitor
-DTSTAMP:20261102T060000Z
+DTSTAMP:20261109T060000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Closes: PMA PER TUTTE PIÙ DIRITTI PIÙ MAMME
@@ -35,7 +45,7 @@ URL:https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/6800002
 END:VEVENT
 BEGIN:VEVENT
 UID:it-row-0d48cfcb61-20261212@parl-monitor
-DTSTAMP:20261102T060000Z
+DTSTAMP:20261109T060000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Closes: Disposizioni per l’introduzione del congedo paritario obbligatorio tra madre e padre: Per il superamento delle disuguaglianze di genere\, la redistribuzione del lavoro di cura

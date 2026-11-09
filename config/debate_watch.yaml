@@ -180,6 +180,18 @@ watches:
   source: bill
   bill: 4124
   min_speakers: 8
+- date: '2026-11-12'
+  house: Joint
+  term: Draft Conversion Practices Bill (Joint Committee)
+  area: 4
+  note: 'auto: Oral evidence; conversion practices; Conversion Practices Bill'
+  source: auto
+- date: '2026-11-16'
+  house: Lords
+  term: Courts and Tribunals Bill - committee stage (day 2)
+  area: 6
+  note: 'auto: Legislation; Courts and Tribunals Bill'
+  source: auto
 - date: '2026-11-17'
   house: Lords
   term: Health Bill
