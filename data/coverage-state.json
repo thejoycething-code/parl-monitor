@@ -4,10 +4,15 @@
     "reported": "2026-11-05",
     "reported_age": 11
   },
+  "feed:govuk_docs": {
+    "first": "2026-11-09",
+    "reported": "2026-11-09",
+    "reported_age": 15
+  },
   "feed:hu_committees": {
     "first": "2026-11-02",
-    "reported": "2026-11-02",
-    "reported_age": 12
+    "reported": "2026-11-09",
+    "reported_age": 19
   },
   "feed:hu_members": {
     "first": "2026-11-05",
@@ -61,8 +66,8 @@
   },
   "feed:uss_sessions": {
     "first": "2026-11-02",
-    "reported": "2026-11-02",
-    "reported_age": 12
+    "reported": "2026-11-09",
+    "reported_age": 19
   },
   "lost:Hungary weekly:hu_members": {
     "first": "2026-11-04",
