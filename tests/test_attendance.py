@@ -737,6 +737,20 @@ class CanadaHouse(unittest.TestCase):
         self.assertEqual([u for u in again.asked if "ourcommons" in u],
                          ["https://www.ourcommons.ca/DocumentViewer/en/45-1/FEWO/meeting-2/minutes"])
 
+    def test_a_derived_presence_is_not_a_seat(self):
+        # 'ca-committees-derived' rows say "present at meeting N", with no
+        # dates: read as a seat, every meeting the MP is not listed in would
+        # count as an absence.
+        from src import member_intel as mi
+        conn = ca_house_store()
+        mi.ensure(conn)
+        conn.execute("INSERT INTO mi_groups (cc, source, member_key, kind, group_key, group_name, role, last_seen) "
+                     "VALUES ('ca', 'ca-committees-derived', '88660', 'committee', 'FEWO', "
+                     "'Status of Women', 'Member, present at meeting 9 (1 October 2025); derived', '2026-11-09')")
+        att.collect(conn, FakeClient(ca_house_answers()), "ca", CA_TODAY, log=QUIET, max_sittings=500)
+        rows = [r for r in att.summaries(conn, "ca").get("88660", []) if r["body_key"] == "FEWO"]
+        self.assertFalse([r for r in rows if r["since_basis"] == "joined" or r["absent"]])
+
     def test_a_refused_house_keeps_the_senate(self):
         from src.http import FetchError
 

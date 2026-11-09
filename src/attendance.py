@@ -1734,14 +1734,23 @@ def collect(conn, client, cc, today, log=print, years=None, budget=None, max_sit
 
 # --- what the profiles and packs read ---------------------------------------------------------
 
+# member_intel.DERIVED_SOURCES: presences read from evidence, not seats.
+DERIVED_SEATS = ("ca-committees-derived",)
+
+
 def _memberships(conn, cc):
     """{(member_key, body_key): (start, end, role, substitute)} from member
-    intelligence."""
+    intelligence. Seats DERIVED from one meeting's evidence (Canada's
+    'ca-committees-derived': "present at meeting 24 (5 October 2026)", no
+    dates) are a presence, not a seat: read as one, every meeting the member
+    is not listed in would count as an absence. They are left out."""
     out = {}
     try:
         rows = conn.execute("SELECT member_key, group_key, start, end, role FROM mi_groups WHERE cc=? "
-                            "AND kind IN ('committee', 'inquiry') AND member_key IS NOT NULL",
-                            (cc,)).fetchall()
+                            "AND kind IN ('committee', 'inquiry') AND member_key IS NOT NULL "
+                            "AND COALESCE(source, '') NOT IN ({0})".format(
+                                ",".join("?" * len(DERIVED_SEATS))),
+                            (cc,) + DERIVED_SEATS).fetchall()
     except sqlite3.Error:
         return out
     for mk, gk, start, end, role in rows:
