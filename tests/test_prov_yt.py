@@ -361,3 +361,25 @@ class ReviewedTotal(unittest.TestCase):
     def test_without_the_entry_it_stays_untrusted(self):
         votes, ok, note = yt.resolve_division(self.raw(15), self.Stub(), "2023-11-08", 35)
         self.assertFalse(ok)
+
+
+class ThirtyThirdJournals(unittest.TestCase):
+    """Before the 34th Legislature the day's number stands alone above
+    "VOTES AND PROCEEDINGS" and the date (2015); pypdf 6.14 puts a total
+    between two names (backfill, 10 November 2026)."""
+
+    TEXT = ("- 678 - \n \nNo. 200 \nVOTES AND PROCEEDINGS  \nOF THE  \nYUKON LEGISLATIVE ASSEMBLY \n"
+            "First Session 33rd Legislature \nWednesday, April 22, 2015 \n"
+            "The Speaker took the Chair at 1:00 p.m. \n"
+            "A debate arising on Motion No. 926, and the question being put, it was agreed to on the \n"
+            "following recorded division: \nYEA \nPasloski Kent Cathers \n4 Elias \n"
+            "NAY \nHanson White  Barr 3 \n \nMotion No. 942 \n")
+
+    def test_day_and_mid_line_total(self):
+        vocab = {"Pasloski", "Kent", "Cathers", "Elias", "Hanson", "White", "Barr"}
+        days, (d,) = yt.parse_vp(self.TEXT, vocab)
+        self.assertEqual(days, {200: "2015-04-22"})
+        self.assertEqual((d["date"], d["yeas"], d["nays"]), ("2015-04-22", 4, 3))
+        self.assertEqual(d["nay_labels"], ["Hanson", "White", "Barr"])
+        mid = yt.parse_vp(self.TEXT.replace("Hanson White  Barr 3", "Hanson 3 White Barr"), vocab)[1][0]
+        self.assertEqual((mid["nays"], mid["nay_labels"]), (3, ["Hanson", "White", "Barr"]))

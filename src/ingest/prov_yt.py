@@ -313,8 +313,13 @@ def list_sessions(ctx):
 # -- the Votes and Proceedings ----------------------------------------------
 
 _DAY_HEADER = re.compile(r"No\.\s*(\d{1,3})\s*[–—-]\s*([A-Z][a-z]+\.?\s+\d{1,2},\s*\d{4})")
+_OLD_DAY_NO = re.compile(r"^\s*No\.\s*(\d{1,3})\s*$")
+_OLD_DAY_DATE = re.compile(r"(?m)^\s*(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),\s+"
+                           r"([A-Z][a-z]+\.?\s+\d{1,2},\s*\d{4})\s*$")
 _LIST_HEAD = re.compile(r"^\s*(YEA|NAY)S?\s*(\d{1,3})?\s*$")
-_TOTAL_EDGE = re.compile(r"^\s*(\d{1,3})\s+|\s+(\d{1,3})\s*$")
+# The total leads or trails a name line, or (pypdf 6.14, 2015) sits between
+# two of its names: "Hanson White  Barr 6 Stick Tredger Silver".
+_TOTAL_EDGE = re.compile(r"^\s*(\d{1,3})\s+|\s+(\d{1,3})\s*$|\s+(\d{1,3})\s+")
 _RESULT = re.compile(r"\b(agreed to|negatived|defeated|carried)\b", re.I)
 _STAGE = re.compile(r"\b(First|Second|Third) Reading\b|\b(Committee of the Whole)\b")
 _BILL = re.compile(r"\bBill No\.\s*(\d+)\b")
@@ -348,7 +353,7 @@ def _take_list(lines, i, tokens):
         if not pn.is_name_line(rest, tokens):
             break
         if m:
-            total = int(m.group(1) or m.group(2)) if total is None else total
+            total = int(m.group(1) or m.group(2) or m.group(3)) if total is None else total
         names.append(rest)
         i += 1
     return names, total, i
@@ -421,6 +426,17 @@ def parse_vp(text, vocab):
                 days.setdefault(number, d)
             i += 1
             continue
+        old = _OLD_DAY_NO.match(line)
+        if old:
+            # Before the 34th Legislature: "No. 190" on its own line, then
+            # "VOTES AND PROCEEDINGS ... Thursday, April 2, 2015" below it.
+            ahead = "\n".join(lines[i + 1:i + 10])
+            wd = _OLD_DAY_DATE.search(ahead)
+            if "VOTES AND PROCEEDINGS" in ahead and wd and long_date(wd.group(1)):
+                number, date = int(old.group(1)), long_date(wd.group(1))
+                days.setdefault(number, date)
+                i += 1
+                continue
         head = _LIST_HEAD.match(line)
         if head and head.group(1) == "YEA":
             yea_lines, yeas, i = _take_list(lines, i + 1, tokens)
