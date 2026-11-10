@@ -564,6 +564,10 @@ def parse_bio_mandates(page, elections):
     election of that year, dated from election.html; a year that had none is
     skipped, never guessed."""
     text = html_text(page or "")
+    # A sitting member's page (Jean Boulet, 10 November 2026) runs the tab
+    # heading into the first sentence: "... Dépenses Biographie Élu député
+    # de la Coalition avenir Québec dans Trois-Rivières en 2018."
+    text = re.sub(r"Biographie\s*(?=Réélue?\s|Élue?\s)", "Biographie. ", text)
     out, riding = [], None
     # html_text joins <p> elements with no space: "démission.Élu député ..."
     for sentence in re.split(r"(?<=\.)\s*(?=[A-ZÀ-Ý])", text):
@@ -788,7 +792,7 @@ def fetch_roster(ctx):
     # terms do not reach the latest general election gets the mandates
     # printed on their own member page.
     latest = max(elections.values())
-    supplemented = 0
+    supplemented, page_terms = 0, {}
     for key, cur in sorted(current.items()):
         have = terms.get(key, (None, []))[1]
         if any(t["start"] >= latest or t["end"] is None for t in have):
@@ -808,8 +812,16 @@ def fetch_roster(ctx):
             if same_riding(t["riding"], cur[2]):
                 t["riding"] = cur[2]
         m = {"surname": cur[0], "given": cur[1], "name": "{0} {1}".format(cur[1], cur[0])}
-        terms[key] = (terms.get(key, (m, []))[0] or m, have + extra)
+        terms[key] = (terms.get(key, (m, []))[0] or m, have)
+        page_terms[key] = extra
         supplemented += 1
+    # PAGE TERMS ARE THEIR OWN SOURCE (10 November 2026). The block above
+    # once wrote a sitting member's page mandates under 'depcir', so the
+    # first roster read after they left (no longer current, so not
+    # supplemented) replaced them with depcir's rows alone: Jean Boulet
+    # (Trois-Rivieres, CAQ) lost his 2022-2026 term after the general
+    # election of 5 October 2026. They are stored as 'member-page' now,
+    # which a depcir read leaves alone and recheck_page_terms re-reads.
     # THE CURRENT ROSTER DECIDES WHO SITS, FOR EVERYONE (22 October 2026).
     # Before, only the members this read built terms for were set, so a key
     # the read no longer produced kept sitting=1 from an older read: after
@@ -822,12 +834,14 @@ def fetch_roster(ctx):
     for key, (m, ts) in terms.items():
         cur = current.get(key)
         surname, given = (cur[0], cur[1]) if cur else (m["surname"], m["given"])
-        last = max(ts, key=lambda t: t["start"])
+        last = max(ts + page_terms.get(key, []), key=lambda t: t["start"])
         ps.upsert_member(ctx.conn, PROV, key, name="{0} {1}".format(given, surname).strip(),
                          surname=surname, given=given, riding=cur[2] if cur else last["riding"],
                          party=last["party"], sitting=1 if cur else (0 if current else None),
                          page_url=cur[4] if cur else m.get("href"))
         ps.replace_terms(ctx.conn, PROV, key, ts, "depcir")
+        if page_terms.get(key):
+            ps.replace_terms(ctx.conn, PROV, key, page_terms[key], "member-page")
     for key in current:
         if key not in terms:                # a sitting member whose terms the read could not build
             ctx.conn.execute("UPDATE prov_members SET sitting=1 WHERE prov=? AND member_key=?", (PROV, key))
