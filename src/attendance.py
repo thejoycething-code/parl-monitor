@@ -1121,11 +1121,14 @@ CA_HOUSE_MEMBER_LABELS = ("members of the committee present",)
 # representing the Senate", "... representing the House of Commons", "Acting
 # Members from the House of Commons present"). AMAD (medical assistance in
 # dying) is on our ground; BILI is read when ca_committee_meetings lists it.
-# REGS prints its minutes as prose ("Representing the Senate: The Honourable
-# Senators Ross and Woo (2)"): not read here.
+# REGS prints its minutes as prose ("Representing the House of Commons: Sima
+# Acan, Fares Al Soud, the Honourable Kody Blois, ... (8)"): read by
+# parse_regs_minutes (10 November 2026), the House's members only. Its Senate
+# lines name senators by surname alone ("The Honourable Senators Ross and
+# Woo"), which never resolve by full name, so they are left out.
 CA_JOINT = "https://www.parl.ca"
 CA_JOINT_MINUTES = CA_JOINT + "/DocumentViewer/en/{0}/{1}/meeting-{2}/minutes"
-CA_JOINT_COMMITTEES = ("AMAD", "BILI")
+CA_JOINT_COMMITTEES = ("AMAD", "BILI", "REGS")
 
 _HOC_HEADING = re.compile(r'<div class="accordion-bar[^"]*"[^>]*>\s*([^<]+?)\s*</div>')
 _HOC_MP = re.compile(r'profileredirect\?affiliationId=(\d+)"[^>]*>([^<]*)</a>')
@@ -1180,6 +1183,40 @@ def parse_hoc_minutes(text):
             people.append(who)
         if people:
             out["lists"].append((label, people))
+    return out
+
+
+_REGS_DATE = re.compile(r"OTTAWA,\s+(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day,\s+([A-Z][a-z]+)\s+(\d{1,2}),\s+"
+                        r"(\d{4})\s*\((\d+)\)")
+_REGS_HOUSE = re.compile(r"(Representing the House of Commons(?: by videoconference)?|"
+                         r"Acting Members? (?:representing|from) the House of Commons(?: present)?"
+                         r"(?: by videoconference)?)\s*:\s*(.+?)\s*\(\d+\)\.")
+
+
+def parse_regs_minutes(text):
+    """parse_hoc_minutes' shape from the Standing Joint Committee for the
+    Scrutiny of Regulations' prose minutes: "OTTAWA, Monday, May 25, 2026
+    (6)", then "Representing the House of Commons: Sima Acan, Fares Al Soud,
+    the Honourable Kody Blois, ... and Giovanna Mingarelli (8)." (and "... by
+    videoconference"). A name has no profile link: `aff` is the printed name
+    ('name:Sima Acan'), kept as the reference when it does not resolve."""
+    import html as _html
+    t = re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", text or "")
+    t = clean(_html.unescape(re.sub(r"<[^>]+>", " ", t)))
+    out = {"committee": "Standing Joint Committee for the Scrutiny of Regulations", "number": None,
+           "date": None, "lists": []}
+    hit = _REGS_DATE.search(t)
+    if hit:
+        out["date"] = _ca_date(hit.group(1), hit.group(2), hit.group(3))
+        out["number"] = int(hit.group(4))
+    for m in _REGS_HOUSE.finditer(t):
+        names = [n.strip() for part in re.split(r",\s*", m.group(2))
+                 for n in re.split(r"\s+and\s+", part) if n.strip()]
+        names = [re.sub(r"^(?:the\s+)?(?:Right\s+)?Honourable\s+", "", n, flags=re.I) for n in names]
+        people = [{"aff": "name:" + n, "name": n, "party": None, "for_aff": None, "for_name": None}
+                  for n in names]
+        if people:
+            out["lists"].append((m.group(1), people))
     return out
 
 
@@ -1742,7 +1779,7 @@ def fetch_ca_house(conn, client, today, log=print, deadline=None, cap=CA_HOUSE_M
                     "{3} read before it are kept".format(which, key, str(exc)[:120],
                                                          len(sittings) - before))
                 break
-            parsed = parse_hoc_minutes(page)
+            parsed = parse_regs_minutes(page) if acr == "REGS" else parse_hoc_minutes(page)
             if not parsed["lists"] or (parsed["number"] and parsed["number"] != number):
                 waiting += 1
                 continue                       # not published yet, or another meeting: next run
