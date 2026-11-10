@@ -826,6 +826,22 @@ class MemberPagesTests(unittest.TestCase):
             "SELECT source FROM prov_member_terms WHERE member_key='17837'")}
         self.assertEqual(sources, {"depcir", "member-page"})
 
+    def test_a_biography_run_into_its_tab_heading(self):
+        """'Boulet (CAQ)', five divisions of 11 June 2026: Jean Boulet's page
+        (10 November 2026) prints 'Dépenses Biographie Élu député de la
+        Coalition avenir Québec dans Trois-Rivières en 2018. Réélu en 2022.'
+        and the heading hid the first sentence."""
+        url = "https://www.assnat.qc.ca/fr/deputes/boulet-jean-17899/index.html"
+        self.client.gets[url] = ("<a>Projets de loi</a><a>Dépenses</a><h2>Biographie</h2><p>Élu député de "
+                                 "la Coalition avenir Québec dans Trois-Rivières en 2018. Réélu en 2022.</p>"
+                                 "<p>Ministre du Travail du 18 octobre 2018 au 20 octobre 2022.</p>")
+        ps.upsert_member(self.conn, "qc", "17899", name="Jean Boulet", surname="Boulet", given="Jean",
+                         party="CAQ", page_url=url)
+        ps.replace_terms(self.conn, "qc", "17899", [{"legislature": 42, "party": "CAQ", "riding": "Trois-Rivières",
+                                                     "start": "2018-10-01", "end": "2022-10-02"}], "depcir")
+        pages = qc.MemberPages(_ctx(self.client, conn=self.conn), pn.Resolver.from_conn(self.conn, "qc"))
+        self.assertEqual(pages.resolve("Boulet", "2026-06-11")[0], "17899")
+
     def test_an_initial_printed_as_part_of_the_name(self):
         """'H. Plante' (2014) is Marc H. Plante; his given-name initial is M."""
         ps.upsert_member(self.conn, "qc", "15405", name="Marc H. Plante", surname="Plante", given="Marc H.")

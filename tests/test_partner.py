@@ -328,3 +328,13 @@ class VotePagesNavTests(unittest.TestCase):
             html = open(path, encoding="utf-8").read()
             self.assertIn('<a href="/ie-votes.html">Ireland</a>', html)
             self.assertIn("Archive:", html)
+
+
+class LinkAttributeTests(unittest.TestCase):
+    def test_a_quote_in_a_link_destination_cannot_open_an_attribute(self):
+        """Source text (a Hansard excerpt in a profile) printing
+        '[x](/a"onmouseover="alert(1))' stays inside href."""
+        out = partner._inline('[x](/a"onmouseover="alert(1)) [y](/b\'onclick=\'z)')
+        self.assertNotIn('"onmouseover', out)
+        self.assertNotIn("'onclick", out)
+        self.assertIn('<a href="/a&quot;onmouseover=&quot;alert(1">x</a>', out)

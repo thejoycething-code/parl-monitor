@@ -17,7 +17,7 @@
 # already committed for today means another run sent the DM, so it is
 # rewritten, not resent. Nothing else here spends or posts.
 #
-# mini_run: commit editions
+# mini_run: commit editions profiles
 set -o pipefail
 cd "$(dirname "$0")/.."
 # The heartbeat (source_runs, stamped when the store is published) is keyed on the
@@ -79,6 +79,13 @@ python3 tools/prov_5ca.py --prov nl --all || rc=1
 python3 tools/prov_5ca.py --prov ns --all || rc=1
 python3 tools/prov_5ca.py --prov yt --all || rc=1
 python3 tools/prov_5ca.py --prov qc --all || rc=1
+
+# Member profiles (tools/prov_profiles.py, 10 November 2026): one per
+# provincial member with a record on our ground, after the sheets whose
+# placements they show; profiles/ca-prov/, committed. A failure is a gap,
+# never the run's: the store is still published.
+python3 tools/prov_profiles.py \
+  || echo "  [gap] prov-profiles: the provincial profiles failed to render; the store is still published"
 
 # The edition, after the sheets it quotes. Once a day.
 TODAY=$(date +%Y-%m-%d)
