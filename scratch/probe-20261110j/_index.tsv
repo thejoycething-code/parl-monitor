@@ -10,3 +10,14 @@ regs-meetings	200	122141	https://www.parl.ca/Committees/en/REGS/Meetings
 regs-minutes-7.html	robots-refused	0	-	robots.txt disallows https://www.parl.ca/ErrorPage/Default.aspx?Url=https%3a%2f%2fwww.parl.ca%2fDocumentViewer%2fen%2f45-1%2fREGS%2fmeeting-7%2fminutes (redirected from https://www.parl.ca/DocumentViewer/en/45-1/REGS/meeting-7/minutes); not fetched
 nt-home	504	702	https://www.ntassembly.ca/	fetch failed after 1 attempt(s) for probe-20261110j/nt-home: https://www.ntassembly.ca/ (HTTP Error 504: Gateway Timeout)
 nu-home	200	40598	https://assembly.nu.ca/	
+nu-robots.txt	200	1706	https://assembly.nu.ca/robots.txt	
+nu-members	200	45413	https://assembly.nu.ca/members/mla	
+nu-hansard-index	200	82196	https://assembly.nu.ca/hansard	
+nt-home	200	100135	https://www.ntlegislativeassembly.ca/	
+nt-robots.txt	200	2027	https://www.ntlegislativeassembly.ca/robots.txt	
+nt-members	200	110770	https://www.ntlegislativeassembly.ca/members/members-legislative-assembly/members	
+nt-hansard-index	200	169905	https://www.ntlegislativeassembly.ca/documents-proceedings/hansard	
+nt-vp-index	200	121013	https://www.ntlegislativeassembly.ca/documents-proceedings/proceedings	
+nt-hansard-2026-11-06.html	200	89878	https://www.ntlegislativeassembly.ca/hansard/hn261106	
+nu-blues-2026-11-04.pdf	200	661283	https://assembly.nu.ca/sites/default/files/2026-11/20261104_Blues_English.pdf	
+nt-motions-index	200	122158	https://www.ntlegislativeassembly.ca/documents-proceedings/motions	
