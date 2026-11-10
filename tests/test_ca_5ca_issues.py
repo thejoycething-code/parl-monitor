@@ -174,7 +174,7 @@ class Page(Fixture):
                    "sitting MPs carry", "__DATA__", "__WEEK__", "/*__CA_JS__*/"):
             self.assertNotIn(uk, page)
         self.assertIn("Legislative Assembly of Prince Edward Island", page)   # named as not collected
-        self.assertIn("Nunavut", page)
+        self.assertNotIn("Nunavut (", page)                                   # collected since 10 November 2026
         self.assertIn("<title>5CA · Canada · Parliamentary Monitor</title>", page)
         for sort in ('["name", "Name"]', '["party", "Party"]', '["seat", "Province / riding"]', '["place", "Placement"]'):
             self.assertIn(sort, page)

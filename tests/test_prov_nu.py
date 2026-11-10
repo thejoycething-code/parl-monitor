@@ -1,0 +1,145 @@
+"""Nunavut: members from each Hansard's members page, the rare recorded votes
+by surname, speeches (src/ingest/prov_nu.py, src/ingest/prov_nu_hansard.py).
+Fixtures, as prov_fetch.pdf_text reads them: the final Hansard of 4 November
+2003 (1st Assembly, 6th Session: two recorded votes on the Human Rights Act),
+the unedited Blues of 5 November 2026 (7th Assembly, 2nd Session), and the
+first page of the Hansard listing."""
+
+import gzip
+import os
+import sys
+import unittest
+from unittest import mock
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+from src import db, prov_store as ps  # noqa: E402
+from src.ingest import prov_nu as nu  # noqa: E402
+from src.prov_fetch import Context  # noqa: E402
+from tests.test_prov_nt import _Client  # noqa: E402
+
+FIX = os.path.join(ROOT, "tests", "fixtures", "prov")
+URL_2003 = nu.BASE + "/sites/default/files/Hansard_20031104.pdf"
+URL_2026 = nu.BASE + "/sites/default/files/2026-11/20261105_Blues_English_0.pdf"
+
+
+def fxz(name):
+    with gzip.open(os.path.join(FIX, name), "rt", encoding="utf-8") as fh:
+        return fh.read()
+
+
+def text_2003():
+    return fxz("nu_hansard_20031104.txt.gz")
+
+
+def text_2026():
+    return fxz("nu_blues_20261105.txt.gz")
+
+
+class Listing(unittest.TestCase):
+    def test_english_days(self):
+        days = nu.list_days(fxz("nu_hansard_listing_p0.html.gz"))
+        self.assertEqual(days[0], {"date": "2026-11-05", "url": URL_2026, "final": False})
+        self.assertEqual(len({d["date"] for d in days}), len(days))
+        self.assertFalse([d for d in days if "inuktitut" in d["url"].lower()])
+
+    def test_final_hansard_over_the_blues(self):
+        html = ('<a href="/files/20031104_Blues_English.pdf">November 4, 2003</a>'
+                '<a href="/files/Hansard_20031104.pdf">November 4, 2003</a>'
+                '<a href="/files/Hansard_20031104_Inuktitut.pdf">November 4, 2003</a>')
+        (day,) = nu.list_days(html)
+        self.assertEqual((day["date"], day["final"]), ("2003-11-04", True))
+        self.assertTrue(day["url"].endswith("/Hansard_20031104.pdf"))
+
+
+class Cover(unittest.TestCase):
+    def test_2026_members_and_speaker(self):
+        text = text_2026()
+        self.assertEqual(nu.session_of(text), (7, 2))
+        cover = nu.parse_cover(text)
+        self.assertEqual(cover["speaker"]["key"], "david-joanasie")
+        self.assertEqual(len(cover["members"]), 21)            # 22 seats: 21 and the Speaker
+        names = {m["name"] for m in cover["members"]}
+        self.assertIn("Cecile Nelvana Lyall", names)
+        self.assertIn("John Main", names)
+
+    def test_2003_members_and_speaker(self):
+        text = text_2003()
+        self.assertEqual(nu.session_of(text), (1, 6))
+        cover = nu.parse_cover(text)
+        self.assertEqual(cover["speaker"]["key"], "kevin-o-brien")
+        self.assertEqual(len(cover["members"]), 18)
+
+
+class Votes(unittest.TestCase):
+    def setUp(self):
+        self.text = text_2003()
+        self.divs = nu.parse_votes(self.text)
+        self.resolver = nu.SurnameResolver(nu.parse_cover(self.text))
+
+    def test_two_votes_both_tally(self):
+        self.assertEqual([(d["yeas"], d["nays"], d["abstentions"]) for d in self.divs], [(6, 9, 1), (10, 8, 0)])
+        for d in self.divs:
+            votes, ok, note = nu.nt.resolve_division(d, self.resolver)
+            self.assertTrue(ok, (d["seq"], note))
+            self.assertEqual(len(votes), d["yeas"] + d["nays"] + d["abstentions"])
+
+    def test_amendment_and_third_reading(self):
+        amend, third = self.divs
+        self.assertEqual(amend["vote_on"], "amendment")
+        self.assertIn("sexual orientation", amend["question"])
+        self.assertEqual((third["bill_number"], third["stage"]), ("12", "Third Reading"))
+        self.assertIn("Human Rights Act", third["question"])
+
+    def test_2026_sitting_has_none(self):
+        self.assertEqual(nu.parse_votes(text_2026()), [])
+
+    def test_surname_resolution(self):
+        self.assertIsNone(self.resolver.resolve("Mr. Nobody")[0])
+
+
+class Collect(unittest.TestCase):
+    def test_collect_stores_the_day(self):
+        conn = db.init_db(db.connect(":memory:"))
+        listing = '<a href="/sites/default/files/Hansard_20031104.pdf">November 4, 2003</a>'
+        pages = {nu.BASE + "/robots.txt": "User-agent: *\nDisallow: /admin/\n",
+                 nu.LISTING: listing,
+                 URL_2003: b"%PDF-1.7 stand-in: pdf_text is mocked"}
+        ctx = Context(conn, _Client(pages), "nu", since="2003-11-04", until="2003-11-04", log=lambda *a: None)
+        with mock.patch.object(nu, "pdf_text", return_value=text_2003()):
+            stats = nu.collect(ctx)
+        self.assertEqual((stats["days_read"], stats["divisions"], stats["tally_gaps"]), (1, 2, 0), ctx.gaps)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM prov_votes WHERE division_key=?",
+                                      (ps.division_key("nu", 1, 6, "2003-11-04", 2),)).fetchone()[0], 18)
+        # An old sitting does not mark its members as sitting now.
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM prov_members WHERE prov='nu' AND sitting=1")
+                         .fetchone()[0], 0)
+        with mock.patch.object(nu, "pdf_text", return_value=text_2003()):
+            again = nu.collect(Context(conn, _Client(pages), "nu", since="2003-11-04", until="2003-11-04",
+                                       log=lambda *a: None))
+        self.assertEqual(again["days_read"], 0)
+
+
+class Speeches(unittest.TestCase):
+    def test_turns_and_resolution(self):
+        from src import prov_classify as pc, prov_speeches as sp
+        from src.ingest import prov_nu_hansard as h
+        conn = db.init_db(db.connect(":memory:"))
+        pages = {nu.BASE + "/robots.txt": "User-agent: *\nDisallow: /admin/\n",
+                 URL_2026: b"%PDF-1.7 stand-in: pdf_text is mocked"}
+        ctx = Context(conn, _Client(pages), "nu", log=lambda *a: None)
+        day = {"key": "nu-2026-11-05", "date": "2026-11-05", "url": URL_2026, "document": URL_2026}
+        with mock.patch.object(nu, "pdf_text", return_value=text_2026()):
+            turns, problems = h.read_day(ctx, day)
+        self.assertEqual((day["legislature"], day["session"]), (7, 2))
+        main = next(t for t in turns if t["label"] == "Hon. John Main")
+        self.assertEqual(main["hint"], "John Main")
+        self.assertIn("Cecile Nelvana Lyall", {t.get("hint") for t in turns if "Lyall" in t["label"]})
+        self.assertFalse([t for t in turns if t["label"].startswith("Speaker") and t.get("hint")])
+        got = sp.store_day(ctx, day, turns, h.resolver(ctx), pc.load_taxonomy(), pc.load_watchlist("nu"))
+        self.assertEqual(got["members"], got["resolved"], got)
+
+
+if __name__ == "__main__":
+    unittest.main()
