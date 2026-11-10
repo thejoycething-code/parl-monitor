@@ -98,6 +98,46 @@ class Roster(unittest.TestCase):
         self.assertTrue(by["kate-white"]["photo"].startswith("https://yukonassembly.ca/"))
 
 
+
+class PastMembers(unittest.TestCase):
+    def setUp(self):
+        with gzip.open(os.path.join(FIX, "yt_past_members.html.gz"), "rt", encoding="utf-8") as fh:
+            self.html = fh.read()
+
+    def test_each_past_legislature_at_dissolution(self):
+        rows = yt.parse_past_members(self.html)
+        counts = {}
+        for r in rows:
+            counts[r["legislature"]] = counts.get(r["legislature"], 0) + 1
+        self.assertEqual(counts, {35: 19, 34: 19, 33: 19, 32: 17})
+        by = {(r["legislature"], r["key"]): r for r in rows}
+        # A link split mid-name ("Harpe" + "r") is one name; the role is not.
+        self.assertEqual((by[(35, "jeremy-harper")]["name"], by[(35, "jeremy-harper")]["riding"]),
+                         ("Jeremy Harper", "Mayo-Tatchun"))
+        self.assertEqual(by[(35, "ranj-pillai")]["name"], "Ranj Pillai")
+        # Unlinked: the site's slug of the name. Linked: the page's own slug.
+        self.assertEqual(by[(34, "ted-adel")]["party"], "Liberal Party")
+        self.assertIsNone(by[(34, "ted-adel")]["href"])
+        self.assertEqual(by[(32, "liz-hanson")]["name"], "Elizabeth Hanson")
+        self.assertEqual(by[(34, "don-hutton")]["party"], "Independent")
+
+    def test_stored_as_terms_without_touching_the_current_roster(self):
+        conn = _roster_conn()
+        ctx = Context(conn, _Client({yt.PAST_MEMBERS: self.html}), "yt", log=lambda *a: None)
+        self.assertEqual(yt.fetch_past_members(ctx, 35), 19)
+        cathers = conn.execute("SELECT name, sitting FROM prov_members WHERE prov='yt' AND "
+                               "member_key='brad-cathers'").fetchone()
+        self.assertEqual(tuple(cathers), ("Brad Cathers", 1))
+        self.assertEqual(conn.execute("SELECT sitting FROM prov_members WHERE member_key='ranj-pillai'")
+                         .fetchone()[0], 0)
+        res = yt.make_resolver(conn)
+        self.assertEqual(res.resolve("Ms. White", "2025-03-06", 35)[0], "kate-white")
+        self.assertIsNone(res.resolve("Mr. Silver", "2026-10-29", 36)[0])
+        # Read again: the same terms, not a second set.
+        yt.fetch_past_members(ctx, 35)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM prov_member_terms WHERE legislature=35")
+                         .fetchone()[0], 19)
+
 class Bills(unittest.TestCase):
     def test_every_legislature_tab_and_a_bills_newest_row(self):
         bills = yt.parse_bills(bills_page())

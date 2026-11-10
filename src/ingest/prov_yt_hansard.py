@@ -28,7 +28,10 @@ prov_fetch.pdf_text reads in order, one line per printed line:
 WHO SPOKE: the label is the Member's printed name ("Hon. Brad Cathers",
 "Debra-Leigh Reti"), resolved by the vote collector's resolver (unique or
 nothing). Speaker, Chair, Deputy Chair, Clerk and "Some Hon. Members" are
-the chair or the House: counted, not stored. Paragraph breaks are not in the
+the chair or the House: counted, not stored. Until the 36th Legislature
+the label is "Hon. Mr. Clarke" or "Ms. White" and a question is headed
+"Question re: ..."; a titled label carries the full name the day's front
+matter prints (its hint), which settles the 35th's two Clarkes. Paragraph breaks are not in the
 text layer, so a turn is one paragraph.
 """
 
@@ -51,7 +54,7 @@ _FURNITURE = re.compile(r"^\s*(?:=====PAGE|\d{1,5}|\d{1,5}\s+HANSARD\s+.*\d{4}|.
 _CHAIRS = r"(?:Speaker|Deputy Speaker|Chair|Deputy Chair|Clerk|Some Hon\. Members?|All Hon\. Members|Hon\. Members)"
 _LABEL = re.compile(r"^((?:Hon\.\s+)?[A-Z][A-Za-z'’.\-]+(?:\s+[A-Z][A-Za-z'’.\-]+){1,3}|"
                     + _CHAIRS + r"):\s*(.*)$")
-_SUBJECT = re.compile(r"^(?:Question|Statement|Tribute|Motion No\.\s*\d+|Bill No\.\s*\d+|"
+_SUBJECT = re.compile(r"^Question re:\s*\S.*$|^(?:Question|Statement|Tribute|Motion No\.\s*\d+|Bill No\.\s*\d+|"
                       r"Committee of the Whole Motion No\.\s*\d+|Motion|Point of order|Speaker’s ruling)"
                       r"\b.*—\s*.*$|^In (?:recognition|remembrance) of\b.*$")
 _PROC = re.compile(r"^(?:Prayers|Bells|Division|Applause|Visitors introduced|Motion agreed to|"
@@ -64,6 +67,27 @@ _TERMINAL = re.compile(r"[.?!:”\"')\]—]\s*$")
 _FUNCTION_END = re.compile(r"\b(?:of|the|and|in|on|for|to|a|an|with|re)\s*$", re.I)
 _FRONT_END = re.compile(r"^Published under the authority of the Speaker", re.I)
 _ADJOURNED = re.compile(r"^The House adjourned at\b", re.I)
+_TITLED = re.compile(r"^(Hon\.\s+)?(?:Mr|Ms|Mrs|Miss|Dr)\.\s+(.+)$")
+_NAME = r"[A-Z][A-Za-z'’\-]+"
+
+
+def _hint(label, front):
+    """Until the 36th Legislature a Member is printed "Hon. Mr. Clarke" or
+    "Ms. Clarke", and the 35th had two Clarkes. The sitting's own front
+    matter names the cabinet "Hon. Nils Clarke" and the other Members bare
+    ("Yvonne Clarke"), so a titled label takes the one full name the front
+    matter prints with the same surname and the same "Hon." or none."""
+    m = _TITLED.match(label)
+    if not m or not front:
+        return None
+    hon, surname = bool(m.group(1)), re.escape(m.group(2).strip())
+    found = set()
+    for g in re.finditer(r"(Hon\.[ \t]+)?\b(" + _NAME + r")[ \t]+" + surname + r"\b", front):
+        if bool(g.group(1)) == hon and g.group(2) != "Hon":
+            found.add(g.group(2))
+    if len(found) != 1:
+        return None
+    return "{0} {1}".format(found.pop(), m.group(2).strip())
 
 
 def _is_rubric(line):
@@ -137,7 +161,13 @@ def parse_day(text):
         buf.append(line)
         prev, in_subject = line, False
     flush()
-    return sp.turns_from_blocks(blocks)
+    turns = sp.turns_from_blocks(blocks)
+    front = "\n".join(lines[:start])
+    for t in turns:
+        hint = _hint(t["label"], front)
+        if hint:
+            t["hint"] = hint
+    return turns
 
 
 def list_days(ctx, session):

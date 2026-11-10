@@ -1,5 +1,5 @@
-"""Yukon Hansard speeches (src/ingest/prov_yt_hansard.py), from the sitting of
-29 October 2026 (36-1, No. 52) and the Recent Hansard by Date listing, as the
+"""Yukon Hansard speeches (src/ingest/prov_yt_hansard.py), from the sittings of
+29 October 2026 (36-1, No. 52) and 6 March 2025 (35-1, No. 224), and the Recent Hansard by Date listing, as the
 Mac Mini fetched them on 10 November 2026. The PDF's text is the fixture
 (pypdf's reading, as prov_fetch.pdf_text gives it)."""
 import gzip
@@ -61,6 +61,30 @@ class ParseDay(unittest.TestCase):
         self.assertFalse([t for t in self.turns if " ".join(t["paras"]).strip() in ("Agree.", "Disagree.")])
         # "My question is:" inside a speech is not a label.
         self.assertFalse([t for t in self.turns if t["label"].startswith("My ")])
+
+
+class ParseTheThirtyFifth(unittest.TestCase):
+    """The 35th Legislature printed "Hon. Mr. Clarke" and "Ms. White" and
+    "Question re:" headings (No. 224, 6 March 2025)."""
+
+    def setUp(self):
+        self.turns = h.parse_day(gz("yt_hansard_35-1-224.txt.gz"))
+
+    def test_titled_labels_take_the_front_matters_full_name(self):
+        hints = {t["label"]: t.get("hint") for t in self.turns}
+        self.assertEqual(hints["Hon. Mr. Clarke"], "Nils Clarke")
+        self.assertEqual(hints["Mr. Dixon"], "Currie Dixon")
+        self.assertIn("Question re: Economic outlook", {t["subject"] for t in self.turns})
+
+    def test_every_member_turn_resolves_against_the_past_members(self):
+        conn = db.init_db(db.connect(":memory:"))
+        ctx = Context(conn, None, "yt", log=lambda *a: None)
+        ctx.text = lambda url, slug: gz("yt_past_members.html.gz")
+        yt.fetch_past_members(ctx, 35)
+        day = {"key": "yt-35-1-2025-03-06", "date": "2025-03-06", "legislature": 35,
+               "session": 1, "url": URL, "document": URL}
+        t = sp.store_day(ctx, day, self.turns, h.resolver(ctx), pc.load_taxonomy(), pc.load_watchlist("yt"))
+        self.assertEqual((t["members"], t["resolved"], t["status"]), (47, 47, "ok"))
 
 
 class ListAndRead(unittest.TestCase):

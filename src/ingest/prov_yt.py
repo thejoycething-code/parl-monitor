@@ -18,6 +18,14 @@ paths.
     current Legislature only, so its party is stored UNDATED
     (party_dated=0) and never written on a vote as a dated fact; the
     Speaker (Yvonne Clarke) is listed like any Member and does not vote.
+  * PAST MEMBERS (10 November 2026). /members/past-members has a tab per
+    past Legislature (35th back to the 32nd) listing every caucus AT
+    DISSOLUTION: "Hon. Ranj Pillai - Premier / Member for Porter Creek
+    South / Liberal Party". Stored as that Legislature's terms (source
+    'past-members'), so an earlier session's divisions and Hansard resolve.
+    Most former Members have no page; their key is the site's slug of the
+    name. A Member who left before dissolution is not listed, and a vote or
+    speech of theirs stays unresolved (the tally check says so).
   * RECORDS. The Journals page (/house-business/journals) lists, per
     Legislature and session, one PDF per SITTING PERIOD: the compiled
     Journals once a sitting has ended ('2026 Spring Sitting Journals'), the
@@ -62,6 +70,7 @@ PROV = "yt"
 CURRENT_SESSION = "36-1"
 BASE = "https://yukonassembly.ca"
 ROSTER = BASE + "/mlas"
+PAST_MEMBERS = BASE + "/members/past-members"
 JOURNALS = BASE + "/house-business/journals"
 BILLS = BASE + "/house-business/progress-bills"
 
@@ -139,6 +148,84 @@ def fetch_roster(ctx, legislature):
             "start": None, "end": None, "party_dated": 0}], "roster", legislature=legislature)
     ctx.conn.commit()
     ctx.log("  yt roster: {0} member(s)".format(len(rows)))
+    return len(rows)
+
+
+_PAST_TAB = re.compile(r'<div\s+class="tabs--content__item[^"]*"\s*>')
+_PAST_LEG = re.compile(r"dissolution of the\s+(\d+)\s*(?:<sup>)?\s*(?:st|nd|rd|th)", re.I)
+_PAST_ENTRY = re.compile(r"<p>(.*?)</p>", re.S)
+_PAST_SLUG = re.compile(r'href="(?:https?:)?//yukonassembly\.ca/member/([a-z0-9\-]+)"')
+
+
+def _bare(fragment):
+    """Text with tags dropped, not spaced: 'Harpe<a>r' is 'Harper'."""
+    return re.sub(r"\s+", " ", _html.unescape(re.sub(r"<[^>]+>", "", fragment or ""))
+                  .replace("\xa0", " ")).strip()
+
+
+def slug(name):
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
+
+def parse_past_members(html):
+    """[{legislature, key, name, surname, given, riding, party, href}] from
+    /members/past-members: one tab per past Legislature (32nd on), each
+    listing its caucuses AT DISSOLUTION, "Name - role<br>Member for X<br>
+    Party". A Member who left before dissolution is not listed. Former
+    Members have no page of their own, so the key is the site's slug of
+    their name, which is what a page has where one exists (currie-dixon)."""
+    out = []
+    starts = [m.start() for m in _PAST_TAB.finditer(html or "")]
+    for i, s in enumerate(starts):
+        chunk = html[s: starts[i + 1] if i + 1 < len(starts) else len(html)]
+        leg = _PAST_LEG.search(chunk)
+        if not leg:
+            continue
+        for entry in _PAST_ENTRY.findall(chunk):
+            lines = [_bare(x) for x in re.split(r"<br\s*/?>", entry)]
+            if len(lines) < 3 or not lines[1].startswith("Member for"):
+                continue
+            name = _HONORIFIC.sub("", re.split(r"\s+-\s*|\*", lines[0])[0]).strip()
+            parts = name.split()
+            if len(parts) < 2:
+                continue
+            linked = _PAST_SLUG.search(entry)
+            key = linked.group(1) if linked else slug(name)
+            out.append({"legislature": int(leg.group(1)), "key": key, "name": name,
+                        "surname": parts[-1], "given": " ".join(parts[:-1]),
+                        "riding": lines[1][len("Member for"):].strip() or None,
+                        "party": lines[2] or None,
+                        "href": BASE + "/member/" + key if linked else None})
+    return out
+
+
+def fetch_past_members(ctx, legislature=None):
+    """Store past Legislatures' Members (all of them, or one) as terms, so
+    that their divisions and Hansard resolve. A current Member keeps the
+    name and riding the roster gave."""
+    html = ctx.text(PAST_MEMBERS, "past-members")
+    if not html:
+        return 0
+    rows = [r for r in parse_past_members(html)
+            if legislature is None or r["legislature"] == legislature]
+    if not rows:
+        ctx.gap("yt past members: none parsed from {0}".format(PAST_MEMBERS))
+        return 0
+    if ctx.dry_run:
+        return len(rows)
+    known = {k for (k,) in ctx.conn.execute("SELECT member_key FROM prov_members WHERE prov=?", (PROV,))}
+    for r in rows:
+        if r["key"] not in known:
+            ps.upsert_member(ctx.conn, PROV, r["key"], name=r["name"], surname=r["surname"],
+                             given=r["given"], riding=r["riding"], party=r["party"], sitting=0,
+                             page_url=r["href"])
+            known.add(r["key"])
+        ps.replace_terms(ctx.conn, PROV, r["key"], [{
+            "legislature": r["legislature"], "party": r["party"], "riding": r["riding"],
+            "start": None, "end": None, "party_dated": 0}], "past-members",
+            legislature=r["legislature"])
+    ctx.conn.commit()
+    ctx.log("  yt past members: {0} seat(s)".format(len(rows)))
     return len(rows)
 
 
@@ -566,6 +653,8 @@ def collect(ctx, session=CURRENT_SESSION, roster=True, bills=True):
     stats = {}
     if roster and legislature == parse_session(CURRENT_SESSION)[0]:
         stats["members"] = fetch_roster(ctx, legislature)
+    elif roster:
+        stats["members"] = fetch_past_members(ctx, legislature)
     listing = ctx.text(JOURNALS, "journals")
     records = [r for r in list_records(listing or "")
                if r["legislature"] == legislature and r["session"] == sess
