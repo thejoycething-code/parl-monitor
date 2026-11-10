@@ -575,6 +575,7 @@ PAGE_CSS = """
 .pp-bill .bh span { font-size:.74rem; color:#8A9097; }
 .pp-st { display:grid; grid-template-columns:6.5rem minmax(0,1fr) 10rem; gap:.7rem; padding:.55rem .95rem; border-bottom:1px solid #EEF1F6; font-size:.86rem; align-items:center; }
 .pp-st:last-child { border-bottom:0; }
+.pp-st[hidden], .pp-tl[hidden], .pp-tlm[hidden], .pp-bill[hidden] { display:none; }    /* the filters hide rows; display:grid would show them */
 .pp-st .d { font:700 .74rem "Roboto Mono", ui-monospace, monospace; color:#8A9097; }
 .pp-st small { display:block; color:#8A9097; font-size:.74rem; }
 .pp-st small.ctx { color:#5F6670; margin-top:.15rem; }
