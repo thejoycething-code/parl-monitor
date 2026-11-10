@@ -45,8 +45,10 @@ its own (prov_fetch.Robots); every URL this module builds or reads is a path.
     two years ("Cuzzeto") is a reviewed misprint in config/prov_record.yaml.
   * TOTALS ONLY. A dilatory motion's division is printed as "Carried on the
     following division -- Ayes 74, Nays 30" (before 2022: "AYES - 19 NAYS -
-    42", a paragraph of its own under the result) with no names (they are in
-    Hansard, which is not read). Stored as recorded, positions_ok=0 and a
+    42", a paragraph of its own under the result) with no names. Hansard
+    does not name them either: members stand to be counted and the Clerk
+    reads the counts only (re-checked on 24 April 2012, Bill 13's dilatory
+    divisions, 10 November 2026). Stored as recorded, positions_ok=0 and a
     tally_note that says why, so it places nobody; it is not a gap, because
     no re-read of the V&P can ever resolve it.
   * VOICE. "Carried." / "Lost." after a reading of a bill, and the day's
