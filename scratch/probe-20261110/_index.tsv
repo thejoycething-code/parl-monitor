@@ -1,0 +1,15 @@
+name	status	bytes	final_url	note
+yk-bills	200	578854	https://yukonassembly.ca/house-business/progress-bills	
+yk-hansard-index	200	128427	https://yukonassembly.ca/travaux-de-lassemblee/hansard	
+pi-webapi-25446	500	2410	https://lop.parl.ca/ParlinfoWebAPI/Person/GetPersonWebProfile/25446	fetch failed after 1 attempt(s) for probe-20261110/pi-webapi-25446: https://lop.parl.ca/ParlinfoWebAPI/Person/GetPersonWebProfile/25446 (HTTP Error 500: Internal Server Error)
+regs-meetings	200	122141	https://www.parl.ca/Committees/en/REGS/Meetings	
+amad-meetings	200	137542	https://www.parl.ca/Committees/en/AMAD/Meetings	
+bili-meetings	200	103643	https://www.parl.ca/Committees/en/BILI/Meetings	
+pei-home	200	45378	https://www.assembly.pe.ca/	
+yk-hansard-volumes	200	170622	https://yukonassembly.ca/house-business/hansard/hansard-index-and-cumulative-volumes	
+yk-hansard-recent	200	1080616	https://yukonassembly.ca/house-business/hansard/recent-hansard-date	
+yk-sitting-36-1-52.pdf	200	788425	https://yukonassembly.ca/sites/default/files/hansard/36-1-52.pdf	
+yk-bill300.pdf	200	325790	https://yukonassembly.ca/sites/default/files/2026-11/36-1-Bill300-Act-to-Amend-the-Elections-Act-2026_0.pdf	
+regs-minutes-6	200	286460	https://www.parl.ca/DocumentViewer/en/45-1/REGS/meeting-6/minutes	
+amad-minutes-8	200	150576	https://www.parl.ca/DocumentViewer/en/45-1/AMAD/meeting-8/minutes	
+bili-minutes-2	200	236121	https://www.parl.ca/DocumentViewer/en/45-1/BILI/meeting-2/minutes	

@@ -1,0 +1,1539 @@
+<!DOCTYPE html>
+<html  lang="en" dir="ltr" prefix="og: https://ogp.me/ns#">
+  <head>
+    <meta charset="utf-8" />
+<script type="d1e8f55270c1f002f42f8e66-text/javascript">var _paq = _paq || [];(function(){var u=(("https:" == document.location.protocol) ? "https://analytics.gov.yk.ca/" : "https://analytics.gov.yk.ca/");_paq.push(["setSiteId", "39"]);_paq.push(["setTrackerUrl", u+"matomo.php"]);_paq.push(["setDoNotTrack", 1]);if (!window.matomo_search_results_active) {_paq.push(["trackPageView"]);}_paq.push(["setIgnoreClasses", ["no-tracking","colorbox"]]);_paq.push(["enableLinkTracking"]);var d=document,g=d.createElement("script"),s=d.getElementsByTagName("script")[0];g.type="text/javascript";g.defer=true;g.async=true;g.src=u+"matomo.js";s.parentNode.insertBefore(g,s);})();</script>
+<link rel="canonical" href="https://yukonassembly.ca/house-business/hansard/hansard-index-and-cumulative-volumes" />
+<meta name="Generator" content="Drupal 10 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="/themes/yukon/favicon.ico" type="image/vnd.microsoft.icon" />
+<link rel="alternate" hreflang="en" href="https://yukonassembly.ca/house-business/hansard/hansard-index-and-cumulative-volumes" />
+<link rel="alternate" hreflang="fr" href="https://yukonassembly.ca/fr/travaux-de-lassemblee/hansard/index-du-hansard-et-volumes-recapitulatifs" />
+
+    <title>Hansard Index and Cumulative Volumes | Yukon Legislative Assembly</title>
+    <link rel="stylesheet" media="all" href="/core/modules/system/css/components/align.module.css?tnybmb" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/fieldgroup.module.css?tnybmb" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/container-inline.module.css?tnybmb" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/clearfix.module.css?tnybmb" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/details.module.css?tnybmb" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/hidden.module.css?tnybmb" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/item-list.module.css?tnybmb" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/js.module.css?tnybmb" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/nowrap.module.css?tnybmb" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/position-container.module.css?tnybmb" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/reset-appearance.module.css?tnybmb" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/resize.module.css?tnybmb" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-counter.css?tnybmb" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-report-counters.css?tnybmb" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-report-general-info.css?tnybmb" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/tablesort.module.css?tnybmb" />
+<link rel="stylesheet" media="all" href="/core/misc/components/progress.module.css?tnybmb" />
+<link rel="stylesheet" media="all" href="/core/misc/components/ajax-progress.module.css?tnybmb" />
+<link rel="stylesheet" media="all" href="/modules/contrib/webform/css/webform.composite.css?tnybmb" />
+<link rel="stylesheet" media="all" href="/modules/contrib/webform/css/webform.element.details.toggle.css?tnybmb" />
+<link rel="stylesheet" media="all" href="/modules/contrib/webform/css/webform.element.message.css?tnybmb" />
+<link rel="stylesheet" media="all" href="/modules/contrib/webform/css/webform.element.options.css?tnybmb" />
+<link rel="stylesheet" media="all" href="/modules/contrib/webform/css/webform.form.css?tnybmb" />
+<link rel="stylesheet" media="all" href="/modules/contrib/paragraphs/css/paragraphs.unpublished.css?tnybmb" />
+<link rel="stylesheet" media="all" href="/modules/contrib/webform/css/webform.ajax.css?tnybmb" />
+<link rel="stylesheet" media="all" href="https://cdn.jsdelivr.net/npm/entreprise7pro-bootstrap@3.4.8/dist/css/bootstrap.css" integrity="sha256-3p/H8uQndDeQADwalAGPYNGwk6732TJRjYcY05O81og=" crossorigin="anonymous" />
+<link rel="stylesheet" media="all" href="https://cdn.jsdelivr.net/npm/@unicorn-fail/drupal-bootstrap-styles@0.0.2/dist/3.4.0/8.x-3.x/drupal-bootstrap.css" integrity="sha512-j4mdyNbQqqp+6Q/HtootpbGoc2ZX0C/ktbXnauPFEz7A457PB6le79qasOBVcrSrOBtGAm0aVU2SOKFzBl6RhA==" crossorigin="anonymous" />
+<link rel="stylesheet" media="all" href="/themes/yukon/css/style.css?tnybmb" />
+<link rel="stylesheet" media="all" href="/themes/yukon/css/lucidaBright.css?tnybmb" />
+<link rel="stylesheet" media="all" href="//use.fontawesome.com/releases/v5.13.0/css/all.css" />
+<style type="text/css">@font-face {font-family:'Open Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/cyrillic/400/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/math/400/normal.woff2);unicode-range:U+0302-0303,U+0305,U+0307-0308,U+0310,U+0312,U+0315,U+031A,U+0326-0327,U+032C,U+032F-0330,U+0332-0333,U+0338,U+033A,U+0346,U+034D,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+03D1,U+03D5-03D6,U+03F0-03F1,U+03F4-03F5,U+2016-2017,U+2034-2038,U+203C,U+2040,U+2043,U+2047,U+2050,U+2057,U+205F,U+2070-2071,U+2074-208E,U+2090-209C,U+20D0-20DC,U+20E1,U+20E5-20EF,U+2100-2112,U+2114-2115,U+2117-2121,U+2123-214F,U+2190,U+2192,U+2194-21AE,U+21B0-21E5,U+21F1-21F2,U+21F4-2211,U+2213-2214,U+2216-22FF,U+2308-230B,U+2310,U+2319,U+231C-2321,U+2336-237A,U+237C,U+2395,U+239B-23B7,U+23D0,U+23DC-23E1,U+2474-2475,U+25AF,U+25B3,U+25B7,U+25BD,U+25C1,U+25CA,U+25CC,U+25FB,U+266D-266F,U+27C0-27FF,U+2900-2AFF,U+2B0E-2B11,U+2B30-2B4C,U+2BFE,U+3030,U+FF5B,U+FF5D,U+1D400-1D7FF,U+1EE00-1EEFF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/latin/400/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/greek-ext/400/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/symbols/400/normal.woff2);unicode-range:U+0001-000C,U+000E-001F,U+007F-009F,U+20DD-20E0,U+20E2-20E4,U+2150-218F,U+2190,U+2192,U+2194-2199,U+21AF,U+21E6-21F0,U+21F3,U+2218-2219,U+2299,U+22C4-22C6,U+2300-243F,U+2440-244A,U+2460-24FF,U+25A0-27BF,U+2800-28FF,U+2921-2922,U+2981,U+29BF,U+29EB,U+2B00-2BFF,U+4DC0-4DFF,U+FFF9-FFFB,U+10140-1018E,U+10190-1019C,U+101A0,U+101D0-101FD,U+102E0-102FB,U+10E60-10E7E,U+1D2C0-1D2D3,U+1D2E0-1D37F,U+1F000-1F0FF,U+1F100-1F1AD,U+1F1E6-1F1FF,U+1F30D-1F30F,U+1F315,U+1F31C,U+1F31E,U+1F320-1F32C,U+1F336,U+1F378,U+1F37D,U+1F382,U+1F393-1F39F,U+1F3A7-1F3A8,U+1F3AC-1F3AF,U+1F3C2,U+1F3C4-1F3C6,U+1F3CA-1F3CE,U+1F3D4-1F3E0,U+1F3ED,U+1F3F1-1F3F3,U+1F3F5-1F3F7,U+1F408,U+1F415,U+1F41F,U+1F426,U+1F43F,U+1F441-1F442,U+1F444,U+1F446-1F449,U+1F44C-1F44E,U+1F453,U+1F46A,U+1F47D,U+1F4A3,U+1F4B0,U+1F4B3,U+1F4B9,U+1F4BB,U+1F4BF,U+1F4C8-1F4CB,U+1F4D6,U+1F4DA,U+1F4DF,U+1F4E3-1F4E6,U+1F4EA-1F4ED,U+1F4F7,U+1F4F9-1F4FB,U+1F4FD-1F4FE,U+1F503,U+1F507-1F50B,U+1F50D,U+1F512-1F513,U+1F53E-1F54A,U+1F54F-1F5FA,U+1F610,U+1F650-1F67F,U+1F687,U+1F68D,U+1F691,U+1F694,U+1F698,U+1F6AD,U+1F6B2,U+1F6B9-1F6BA,U+1F6BC,U+1F6C6-1F6CF,U+1F6D3-1F6D7,U+1F6E0-1F6EA,U+1F6F0-1F6F3,U+1F6F7-1F6FC,U+1F700-1F7FF,U+1F800-1F80B,U+1F810-1F847,U+1F850-1F859,U+1F860-1F887,U+1F890-1F8AD,U+1F8B0-1F8BB,U+1F8C0-1F8C1,U+1F900-1F90B,U+1F93B,U+1F946,U+1F984,U+1F996,U+1F9E9,U+1FA00-1FA6F,U+1FA70-1FA7C,U+1FA80-1FA89,U+1FA8F-1FAC6,U+1FACE-1FADC,U+1FADF-1FAE9,U+1FAF0-1FAF8,U+1FB00-1FBFF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/greek/400/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/vietnamese/400/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/latin-ext/400/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/hebrew/400/normal.woff2);unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/cyrillic-ext/400/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Open Sans';font-style:italic;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/hebrew/400/italic.woff2);unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F;font-display:swap;}@font-face {font-family:'Open Sans';font-style:italic;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/greek-ext/400/italic.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:italic;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/math/400/italic.woff2);unicode-range:U+0302-0303,U+0305,U+0307-0308,U+0310,U+0312,U+0315,U+031A,U+0326-0327,U+032C,U+032F-0330,U+0332-0333,U+0338,U+033A,U+0346,U+034D,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+03D1,U+03D5-03D6,U+03F0-03F1,U+03F4-03F5,U+2016-2017,U+2034-2038,U+203C,U+2040,U+2043,U+2047,U+2050,U+2057,U+205F,U+2070-2071,U+2074-208E,U+2090-209C,U+20D0-20DC,U+20E1,U+20E5-20EF,U+2100-2112,U+2114-2115,U+2117-2121,U+2123-214F,U+2190,U+2192,U+2194-21AE,U+21B0-21E5,U+21F1-21F2,U+21F4-2211,U+2213-2214,U+2216-22FF,U+2308-230B,U+2310,U+2319,U+231C-2321,U+2336-237A,U+237C,U+2395,U+239B-23B7,U+23D0,U+23DC-23E1,U+2474-2475,U+25AF,U+25B3,U+25B7,U+25BD,U+25C1,U+25CA,U+25CC,U+25FB,U+266D-266F,U+27C0-27FF,U+2900-2AFF,U+2B0E-2B11,U+2B30-2B4C,U+2BFE,U+3030,U+FF5B,U+FF5D,U+1D400-1D7FF,U+1EE00-1EEFF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:italic;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/greek/400/italic.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:italic;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/cyrillic/400/italic.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Open Sans';font-style:italic;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/symbols/400/italic.woff2);unicode-range:U+0001-000C,U+000E-001F,U+007F-009F,U+20DD-20E0,U+20E2-20E4,U+2150-218F,U+2190,U+2192,U+2194-2199,U+21AF,U+21E6-21F0,U+21F3,U+2218-2219,U+2299,U+22C4-22C6,U+2300-243F,U+2440-244A,U+2460-24FF,U+25A0-27BF,U+2800-28FF,U+2921-2922,U+2981,U+29BF,U+29EB,U+2B00-2BFF,U+4DC0-4DFF,U+FFF9-FFFB,U+10140-1018E,U+10190-1019C,U+101A0,U+101D0-101FD,U+102E0-102FB,U+10E60-10E7E,U+1D2C0-1D2D3,U+1D2E0-1D37F,U+1F000-1F0FF,U+1F100-1F1AD,U+1F1E6-1F1FF,U+1F30D-1F30F,U+1F315,U+1F31C,U+1F31E,U+1F320-1F32C,U+1F336,U+1F378,U+1F37D,U+1F382,U+1F393-1F39F,U+1F3A7-1F3A8,U+1F3AC-1F3AF,U+1F3C2,U+1F3C4-1F3C6,U+1F3CA-1F3CE,U+1F3D4-1F3E0,U+1F3ED,U+1F3F1-1F3F3,U+1F3F5-1F3F7,U+1F408,U+1F415,U+1F41F,U+1F426,U+1F43F,U+1F441-1F442,U+1F444,U+1F446-1F449,U+1F44C-1F44E,U+1F453,U+1F46A,U+1F47D,U+1F4A3,U+1F4B0,U+1F4B3,U+1F4B9,U+1F4BB,U+1F4BF,U+1F4C8-1F4CB,U+1F4D6,U+1F4DA,U+1F4DF,U+1F4E3-1F4E6,U+1F4EA-1F4ED,U+1F4F7,U+1F4F9-1F4FB,U+1F4FD-1F4FE,U+1F503,U+1F507-1F50B,U+1F50D,U+1F512-1F513,U+1F53E-1F54A,U+1F54F-1F5FA,U+1F610,U+1F650-1F67F,U+1F687,U+1F68D,U+1F691,U+1F694,U+1F698,U+1F6AD,U+1F6B2,U+1F6B9-1F6BA,U+1F6BC,U+1F6C6-1F6CF,U+1F6D3-1F6D7,U+1F6E0-1F6EA,U+1F6F0-1F6F3,U+1F6F7-1F6FC,U+1F700-1F7FF,U+1F800-1F80B,U+1F810-1F847,U+1F850-1F859,U+1F860-1F887,U+1F890-1F8AD,U+1F8B0-1F8BB,U+1F8C0-1F8C1,U+1F900-1F90B,U+1F93B,U+1F946,U+1F984,U+1F996,U+1F9E9,U+1FA00-1FA6F,U+1FA70-1FA7C,U+1FA80-1FA89,U+1FA8F-1FAC6,U+1FACE-1FADC,U+1FADF-1FAE9,U+1FAF0-1FAF8,U+1FB00-1FBFF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:italic;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/cyrillic-ext/400/italic.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Open Sans';font-style:italic;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/latin/400/italic.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Open Sans';font-style:italic;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/latin-ext/400/italic.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:italic;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/vietnamese/400/italic.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/s/open-sans/5.2.7/math/600/normal.woff2);unicode-range:U+0302-0303,U+0305,U+0307-0308,U+0310,U+0312,U+0315,U+031A,U+0326-0327,U+032C,U+032F-0330,U+0332-0333,U+0338,U+033A,U+0346,U+034D,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+03D1,U+03D5-03D6,U+03F0-03F1,U+03F4-03F5,U+2016-2017,U+2034-2038,U+203C,U+2040,U+2043,U+2047,U+2050,U+2057,U+205F,U+2070-2071,U+2074-208E,U+2090-209C,U+20D0-20DC,U+20E1,U+20E5-20EF,U+2100-2112,U+2114-2115,U+2117-2121,U+2123-214F,U+2190,U+2192,U+2194-21AE,U+21B0-21E5,U+21F1-21F2,U+21F4-2211,U+2213-2214,U+2216-22FF,U+2308-230B,U+2310,U+2319,U+231C-2321,U+2336-237A,U+237C,U+2395,U+239B-23B7,U+23D0,U+23DC-23E1,U+2474-2475,U+25AF,U+25B3,U+25B7,U+25BD,U+25C1,U+25CA,U+25CC,U+25FB,U+266D-266F,U+27C0-27FF,U+2900-2AFF,U+2B0E-2B11,U+2B30-2B4C,U+2BFE,U+3030,U+FF5B,U+FF5D,U+1D400-1D7FF,U+1EE00-1EEFF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/s/open-sans/5.2.7/cyrillic-ext/600/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/s/open-sans/5.2.7/greek-ext/600/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/s/open-sans/5.2.7/greek/600/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/s/open-sans/5.2.7/latin/600/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/s/open-sans/5.2.7/cyrillic/600/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/s/open-sans/5.2.7/latin-ext/600/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/s/open-sans/5.2.7/hebrew/600/normal.woff2);unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/s/open-sans/5.2.7/symbols/600/normal.woff2);unicode-range:U+0001-000C,U+000E-001F,U+007F-009F,U+20DD-20E0,U+20E2-20E4,U+2150-218F,U+2190,U+2192,U+2194-2199,U+21AF,U+21E6-21F0,U+21F3,U+2218-2219,U+2299,U+22C4-22C6,U+2300-243F,U+2440-244A,U+2460-24FF,U+25A0-27BF,U+2800-28FF,U+2921-2922,U+2981,U+29BF,U+29EB,U+2B00-2BFF,U+4DC0-4DFF,U+FFF9-FFFB,U+10140-1018E,U+10190-1019C,U+101A0,U+101D0-101FD,U+102E0-102FB,U+10E60-10E7E,U+1D2C0-1D2D3,U+1D2E0-1D37F,U+1F000-1F0FF,U+1F100-1F1AD,U+1F1E6-1F1FF,U+1F30D-1F30F,U+1F315,U+1F31C,U+1F31E,U+1F320-1F32C,U+1F336,U+1F378,U+1F37D,U+1F382,U+1F393-1F39F,U+1F3A7-1F3A8,U+1F3AC-1F3AF,U+1F3C2,U+1F3C4-1F3C6,U+1F3CA-1F3CE,U+1F3D4-1F3E0,U+1F3ED,U+1F3F1-1F3F3,U+1F3F5-1F3F7,U+1F408,U+1F415,U+1F41F,U+1F426,U+1F43F,U+1F441-1F442,U+1F444,U+1F446-1F449,U+1F44C-1F44E,U+1F453,U+1F46A,U+1F47D,U+1F4A3,U+1F4B0,U+1F4B3,U+1F4B9,U+1F4BB,U+1F4BF,U+1F4C8-1F4CB,U+1F4D6,U+1F4DA,U+1F4DF,U+1F4E3-1F4E6,U+1F4EA-1F4ED,U+1F4F7,U+1F4F9-1F4FB,U+1F4FD-1F4FE,U+1F503,U+1F507-1F50B,U+1F50D,U+1F512-1F513,U+1F53E-1F54A,U+1F54F-1F5FA,U+1F610,U+1F650-1F67F,U+1F687,U+1F68D,U+1F691,U+1F694,U+1F698,U+1F6AD,U+1F6B2,U+1F6B9-1F6BA,U+1F6BC,U+1F6C6-1F6CF,U+1F6D3-1F6D7,U+1F6E0-1F6EA,U+1F6F0-1F6F3,U+1F6F7-1F6FC,U+1F700-1F7FF,U+1F800-1F80B,U+1F810-1F847,U+1F850-1F859,U+1F860-1F887,U+1F890-1F8AD,U+1F8B0-1F8BB,U+1F8C0-1F8C1,U+1F900-1F90B,U+1F93B,U+1F946,U+1F984,U+1F996,U+1F9E9,U+1FA00-1FA6F,U+1FA70-1FA7C,U+1FA80-1FA89,U+1FA8F-1FAC6,U+1FACE-1FADC,U+1FADF-1FAE9,U+1FAF0-1FAF8,U+1FB00-1FBFF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/s/open-sans/5.2.7/vietnamese/600/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/s/open-sans/5.2.7/cyrillic-ext/700/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/s/open-sans/5.2.7/symbols/700/normal.woff2);unicode-range:U+0001-000C,U+000E-001F,U+007F-009F,U+20DD-20E0,U+20E2-20E4,U+2150-218F,U+2190,U+2192,U+2194-2199,U+21AF,U+21E6-21F0,U+21F3,U+2218-2219,U+2299,U+22C4-22C6,U+2300-243F,U+2440-244A,U+2460-24FF,U+25A0-27BF,U+2800-28FF,U+2921-2922,U+2981,U+29BF,U+29EB,U+2B00-2BFF,U+4DC0-4DFF,U+FFF9-FFFB,U+10140-1018E,U+10190-1019C,U+101A0,U+101D0-101FD,U+102E0-102FB,U+10E60-10E7E,U+1D2C0-1D2D3,U+1D2E0-1D37F,U+1F000-1F0FF,U+1F100-1F1AD,U+1F1E6-1F1FF,U+1F30D-1F30F,U+1F315,U+1F31C,U+1F31E,U+1F320-1F32C,U+1F336,U+1F378,U+1F37D,U+1F382,U+1F393-1F39F,U+1F3A7-1F3A8,U+1F3AC-1F3AF,U+1F3C2,U+1F3C4-1F3C6,U+1F3CA-1F3CE,U+1F3D4-1F3E0,U+1F3ED,U+1F3F1-1F3F3,U+1F3F5-1F3F7,U+1F408,U+1F415,U+1F41F,U+1F426,U+1F43F,U+1F441-1F442,U+1F444,U+1F446-1F449,U+1F44C-1F44E,U+1F453,U+1F46A,U+1F47D,U+1F4A3,U+1F4B0,U+1F4B3,U+1F4B9,U+1F4BB,U+1F4BF,U+1F4C8-1F4CB,U+1F4D6,U+1F4DA,U+1F4DF,U+1F4E3-1F4E6,U+1F4EA-1F4ED,U+1F4F7,U+1F4F9-1F4FB,U+1F4FD-1F4FE,U+1F503,U+1F507-1F50B,U+1F50D,U+1F512-1F513,U+1F53E-1F54A,U+1F54F-1F5FA,U+1F610,U+1F650-1F67F,U+1F687,U+1F68D,U+1F691,U+1F694,U+1F698,U+1F6AD,U+1F6B2,U+1F6B9-1F6BA,U+1F6BC,U+1F6C6-1F6CF,U+1F6D3-1F6D7,U+1F6E0-1F6EA,U+1F6F0-1F6F3,U+1F6F7-1F6FC,U+1F700-1F7FF,U+1F800-1F80B,U+1F810-1F847,U+1F850-1F859,U+1F860-1F887,U+1F890-1F8AD,U+1F8B0-1F8BB,U+1F8C0-1F8C1,U+1F900-1F90B,U+1F93B,U+1F946,U+1F984,U+1F996,U+1F9E9,U+1FA00-1FA6F,U+1FA70-1FA7C,U+1FA80-1FA89,U+1FA8F-1FAC6,U+1FACE-1FADC,U+1FADF-1FAE9,U+1FAF0-1FAF8,U+1FB00-1FBFF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/s/open-sans/5.2.7/greek/700/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/s/open-sans/5.2.7/vietnamese/700/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/s/open-sans/5.2.7/latin-ext/700/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/s/open-sans/5.2.7/greek-ext/700/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/s/open-sans/5.2.7/cyrillic/700/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/s/open-sans/5.2.7/hebrew/700/normal.woff2);unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/s/open-sans/5.2.7/math/700/normal.woff2);unicode-range:U+0302-0303,U+0305,U+0307-0308,U+0310,U+0312,U+0315,U+031A,U+0326-0327,U+032C,U+032F-0330,U+0332-0333,U+0338,U+033A,U+0346,U+034D,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+03D1,U+03D5-03D6,U+03F0-03F1,U+03F4-03F5,U+2016-2017,U+2034-2038,U+203C,U+2040,U+2043,U+2047,U+2050,U+2057,U+205F,U+2070-2071,U+2074-208E,U+2090-209C,U+20D0-20DC,U+20E1,U+20E5-20EF,U+2100-2112,U+2114-2115,U+2117-2121,U+2123-214F,U+2190,U+2192,U+2194-21AE,U+21B0-21E5,U+21F1-21F2,U+21F4-2211,U+2213-2214,U+2216-22FF,U+2308-230B,U+2310,U+2319,U+231C-2321,U+2336-237A,U+237C,U+2395,U+239B-23B7,U+23D0,U+23DC-23E1,U+2474-2475,U+25AF,U+25B3,U+25B7,U+25BD,U+25C1,U+25CA,U+25CC,U+25FB,U+266D-266F,U+27C0-27FF,U+2900-2AFF,U+2B0E-2B11,U+2B30-2B4C,U+2BFE,U+3030,U+FF5B,U+FF5D,U+1D400-1D7FF,U+1EE00-1EEFF;font-display:swap;}@font-face {font-family:'Open Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/s/open-sans/5.2.7/latin/700/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}</style>
+
+    
+      </head>
+  <body class="path-node page-node-type-page has-glyphicons">
+        <a href="#main-content" class="visually-hidden focusable skip-link">
+      Skip to main content
+    </a>
+    
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    
+
+
+
+
+
+<!-- start header.html.twig -->
+          <header class="navbar" id="navbar" role="banner">
+        <div class="container-fluid header-container">
+      <div class="navbar-header">
+          <a href="/">
+              <svg id="yukon-logo" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 397.3 209"><style type="text/css">
+    	.st0{fill:#FFFFFF;}
+    	.st1{fill:#5091CD;}
+    	.st2{fill:#DA1A32;}
+    	.st3{fill:#DD971A;}
+    	.st4{fill:#010101;}
+    	.st5{fill:#676767;}</style><path class="st0" d="M104.6,49.6c0-0.8-0.4-0.9-0.4-1.4c-0.1-0.6-0.2-0.8-0.7-1.5c-0.5-0.7-0.4-0.8-0.6-1.9c-0.1-1.1,1-2.7,1.1-4.2
+    	c0.2-1.5-0.4-3.4-0.7-4.7c-0.3-1.4-1.4-2-1.5-2.6c-0.1-0.5,1.2-1.7,1.3-3.2c0.1-1.5-0.6-4.3-2.3-6.3c-1.9-2.3-4.8-1.7-6.3-1.6
+    	c-1.4,0.1-3.1,1.4-3.8,3.3c-0.7,1.9,1.3,3.7,1.1,4.5c-0.2,0.8-2,0.1-2.5,0c-0.5-0.1-2.1-0.1-2.7-0.1c-0.6-0.1-0.9-0.4-1.5-0.6
+    	c-0.6-0.2-1.3-0.3-2-0.2c-0.7,0.1-1.2,0-1.7-0.2c-0.5-0.2-2.6-2.3-3.3-2.8c-0.8-0.4-2.2-1.5-2.7-2c-0.4-0.5-1.4-1.4-2.3-1.7
+    	c-0.4-0.1-0.9-0.2-1.4-0.3l-0.6-0.7l-0.7-0.7L69.7,20l-0.4-0.7L69,18.9h-0.2l-0.2,0.4v0.5l-0.2,0.6v0.6l-0.1,0.2L67.9,21l-0.2-0.5
+    	l-0.5-0.7c0,0-0.1,0.7-0.1,0.7c0,0,0,0.5,0,0.5c0,0,0.1,0.6,0.1,0.6l0.2,0.5l0.4,0.5c-0.3,0.2-0.6,0.4-0.8,0.7
+    	c-0.2,0.3-0.4,0.9-0.8,1.3c-0.6,0.5-2,0.8-2.8,1.3c-0.1,0.1-0.7,0.3-0.7,0.6c0,0.3,0.2,0.6,0.4,0.8c0.2,0.2,0.4,0.7,0.6,1
+    	c0.3,0.4,0.7,0.9,1.2,1c0.3,0.1,0.9,0.1,1.3,0.1c0.5,0,1.5,0.1,1.9,0.8c0.3,0.5,0,0.9,0.4,1.8c0.2,0.6,0.8,1.5,1.9,3.4
+    	c1.3,2.2,2.9,4.9,3.5,5.6c0.4,0.4,0.7,1.5,0.8,1.8c0,0.5-0.2,4.2-0.1,5.5c0,0.7,0.2,1,0.2,1.3c-0.1,0.6-0.7,1.2-0.7,1.4
+    	c0,0.2-0.1,0.4-0.3,0.5c-0.2,0-0.7-0.1-0.9,0.2c-0.2,0.2-0.8,0.6-0.8,0.9c0,0.3,1.1,0.3,1.7,0.3c-0.2,0.4,1.3,0.3,1.3,0.3
+    	c0,0.2,0.6,0.3,1.1,0.3c0.7,0,0.9,0,1.2-0.1c0.6-0.1,0.7-0.5,0.8-1.2c0.3-1.3,0.8-0.7,1.2-2.9c0.2-1.1,0.7-2.8,0.8-3.5
+    	c0.1-0.7,0.1-1.4,0.3-1.8c0.3-0.7,1.1,0.1,4.2-0.3c1.9-0.2,4.7-1.3,5.6-1.9c0.9-0.6,2.3-1.4,3.1-1.2c0.7,0.2,2.3,4.4,3.9,5.8
+    	c1.2,1,1.9,2.6,1.4,3.9c-0.3,0.7-0.1,1.1-0.4,1.2c-0.2,0.1-1.1-0.3-1.8,0.9c-0.1,0.2,0.1,0.4,0.9,0.5c0.8,0.1,2.4-0.1,2.7-0.2
+    	c0.3-0.1,0.8-2,0.9-2.4c0-0.3,0.1-0.6,0.2-1.1c0.7,0.8,0.7,1.7,0.8,2.1c0,0.4,0.1,1.3,0.1,1.3c-0.5-0.1-0.9,0.3-1.3,0.5
+    	c-0.3,0.1-0.7,0.7-0.4,0.8c0.4,0.1,0.9,0,0.9,0c0.1,0.3,1.1,0.2,1.6,0.1c0.5-0.1,1.3-0.2,1.5-0.3c0.2-0.1,0.2-0.6,0.1-1.2
+    	C104.5,51.9,104.6,50.9,104.6,49.6" /><path class="st1" d="M124.1,64.9h-71v52.1c0,0,0,30.4,35.5,41.3c35.6-10.8,35.5-41.3,35.5-41.3L124.1,64.9z" /><path d="M88.6,158.4L88.6,158.4c-18.5-5.7-27.2-16.6-31.3-24.8c-4.4-8.9-4.5-16.6-4.5-16.7V64.7h71.4l0,52.3c0,0.1,0,7.8-4.4,16.7
+    	C115.8,141.8,107.1,152.8,88.6,158.4L88.6,158.4z M53.3,65.1v51.8c0,0.1,0,7.7,4.4,16.5c4,8.1,12.6,19,30.9,24.6
+    	c18.2-5.6,26.9-16.4,30.9-24.6c4.4-8.8,4.4-16.4,4.4-16.5l0-51.8H53.3z" /><path class="st0" d="M83.7,152c0-3.4,1.4-5.2,1.4-8.6c0-3.4-1.4-5.1-1.4-8.5v0c0.1-3.4,1.4-5.2,1.4-8.6c0-3.4-1.4-5.2-1.4-8.7
+    	c0-3.3,1.4-5.1,1.4-8.5c0-3.4-1.4-5.2-1.4-8.6c0-2,0.4-3.4,0.8-5l0.1-0.6h2.6l-0.1,0.7c-0.4,1.5-0.7,2.9-0.7,4.8
+    	c0,3.5,1.4,5.3,1.4,8.7c0,3.4-1.4,5.1-1.4,8.5c0,3.4,1.4,5.2,1.4,8.7c0,3.4-1.4,5.2-1.4,8.6v0c0,3.3,1.4,5.1,1.4,8.5
+    	c0,3.4-1.4,5.3-1.4,8.7c0,1.9,0.3,3.3,0.7,4.8" /><path d="M86.9,157c-0.4-1.4-0.7-2.8-0.7-4.8c0-1.8,0.4-3.1,0.7-4.4c0.4-1.3,0.7-2.6,0.7-4.3c0-1.7-0.3-2.9-0.7-4.2
+    	c-0.3-1.3-0.7-2.6-0.7-4.3c0-1.7,0.4-3,0.7-4.3c0.4-1.3,0.7-2.6,0.7-4.3c0-1.7-0.3-3-0.7-4.3c-0.4-1.3-0.7-2.6-0.7-4.4
+    	c0-1.7,0.4-3,0.7-4.3c0.4-1.3,0.7-2.6,0.7-4.2c0-1.7-0.3-2.9-0.7-4.3c-0.4-1.3-0.7-2.7-0.7-4.4c0-2,0.4-3.4,0.7-4.8l0.1-0.5h-2.2
+    	l-0.1,0.5c-0.4,1.5-0.7,2.9-0.8,4.9c0,1.7,0.3,2.9,0.7,4.2c0.4,1.3,0.7,2.6,0.7,4.4c0,1.7-0.4,3.1-0.7,4.4c-0.3,1.2-0.7,2.5-0.7,4.1
+    	c0,1.7,0.4,3,0.7,4.2c0.4,1.3,0.7,2.7,0.7,4.4c0,1.8-0.4,3.2-0.7,4.5c-0.3,1.2-0.6,2.5-0.7,4.1c0,1.6,0.4,2.9,0.7,4.1
+    	c0.4,1.3,0.7,2.6,0.7,4.4c0,1.7-0.4,3.1-0.7,4.4c-0.4,1.3-0.7,2.6-0.7,4.2l-0.4,0c0-1.7,0.4-3.1,0.7-4.3c0.3-1.3,0.7-2.6,0.7-4.3
+    	c0-1.7-0.3-2.9-0.7-4.2c-0.3-1.3-0.7-2.6-0.7-4.3c0.1-1.7,0.4-2.9,0.7-4.2c0.4-1.4,0.7-2.7,0.7-4.4c0-1.7-0.3-3-0.7-4.3
+    	c-0.3-1.3-0.7-2.6-0.7-4.4c0-1.7,0.4-3,0.7-4.3c0.4-1.3,0.7-2.6,0.7-4.2c0-1.7-0.4-3-0.7-4.3c-0.4-1.3-0.7-2.6-0.7-4.3
+    	c0-2,0.4-3.5,0.8-5l0.2-0.8h3.1l-0.2,1c-0.4,1.4-0.7,2.8-0.7,4.7c0,1.7,0.3,3,0.7,4.3c0.4,1.3,0.7,2.7,0.7,4.4
+    	c0,1.7-0.4,3.1-0.7,4.3c-0.3,1.2-0.7,2.5-0.7,4.1c0,1.7,0.4,3,0.7,4.2c0.4,1.3,0.7,2.7,0.7,4.4c0,1.8-0.4,3.1-0.7,4.4
+    	c-0.3,1.2-0.7,2.5-0.7,4.2c0,1.6,0.4,2.9,0.7,4.2c0.4,1.3,0.7,2.6,0.7,4.4c0,1.7-0.4,3.1-0.7,4.4c-0.4,1.3-0.7,2.6-0.7,4.3
+    	c0,1.9,0.4,3.3,0.7,4.7L86.9,157z" /><path class="st0" d="M89.8,157c-0.4-1.5-0.7-3-0.8-5c0-3.4,1.4-5.2,1.4-8.6c0-3.4-1.4-5.1-1.4-8.5v0c0.1-3.4,1.4-5.2,1.4-8.6
+    	c0-3.4-1.4-5.2-1.4-8.7c0-3.3,1.4-5.1,1.4-8.5c0-3.4-1.4-5.2-1.4-8.6c0-2,0.4-3.4,0.8-5l0.1-0.6h2.6l-0.1,0.7
+    	c-0.4,1.5-0.7,2.9-0.7,4.8c0,3.5,1.4,5.3,1.4,8.7c0,3.4-1.4,5.1-1.4,8.5c0,3.4,1.4,5.2,1.4,8.7c0,3.4-1.4,5.2-1.4,8.6v0
+    	c0,3.3,1.4,5.1,1.4,8.5c0,3.4-1.4,5.3-1.4,8.7" /><path d="M89.6,157.1c-0.4-1.5-0.7-3-0.8-5c0-1.7,0.4-3.1,0.7-4.3c0.3-1.3,0.7-2.6,0.7-4.3c0-1.7-0.3-2.9-0.7-4.2
+    	c-0.3-1.3-0.7-2.6-0.7-4.3c0.1-1.7,0.4-2.9,0.7-4.2c0.4-1.4,0.7-2.7,0.7-4.4c0-1.7-0.3-3-0.7-4.3c-0.3-1.3-0.7-2.6-0.7-4.4
+    	c0-1.7,0.4-3,0.7-4.3c0.4-1.3,0.7-2.6,0.7-4.2c0-1.7-0.4-3-0.7-4.3c-0.4-1.3-0.7-2.6-0.7-4.3c0-2,0.4-3.5,0.8-5l0.2-0.8h3.1l-0.2,1
+    	c-0.4,1.4-0.7,2.8-0.7,4.7c0,1.7,0.3,3,0.7,4.3c0.4,1.3,0.7,2.7,0.7,4.4c0,1.7-0.4,3.1-0.7,4.3c-0.3,1.2-0.7,2.5-0.7,4.1
+    	c0,1.7,0.4,3,0.7,4.2c0.4,1.3,0.7,2.7,0.7,4.4c0,1.8-0.4,3.1-0.7,4.4c-0.3,1.2-0.7,2.5-0.7,4.2c0,1.6,0.4,2.9,0.7,4.2
+    	c0.4,1.3,0.7,2.6,0.7,4.4c0,1.7-0.4,3.1-0.7,4.4c-0.4,1.3-0.7,2.6-0.7,4.3l-0.4,0c0-1.8,0.4-3.1,0.7-4.4c0.4-1.3,0.7-2.6,0.7-4.3
+    	c0-1.7-0.3-2.9-0.7-4.2c-0.3-1.3-0.7-2.6-0.7-4.3c0-1.7,0.4-3,0.7-4.3c0.4-1.3,0.7-2.6,0.7-4.3c0-1.7-0.3-3-0.7-4.3
+    	c-0.3-1.3-0.7-2.6-0.7-4.4c0-1.7,0.4-3,0.7-4.3c0.4-1.3,0.7-2.6,0.7-4.2c0-1.7-0.3-2.9-0.7-4.3c-0.4-1.3-0.7-2.7-0.7-4.4
+    	c0-2,0.4-3.4,0.7-4.8l0.1-0.5h-2.2L90,95.6c-0.4,1.5-0.7,2.9-0.8,4.9c0,1.7,0.3,2.9,0.7,4.2c0.4,1.3,0.7,2.6,0.7,4.4
+    	c0,1.7-0.4,3.1-0.7,4.4c-0.3,1.2-0.7,2.5-0.7,4.1c0,1.7,0.4,3,0.7,4.2c0.4,1.3,0.7,2.7,0.7,4.4c0,1.8-0.4,3.2-0.7,4.5
+    	c-0.3,1.2-0.6,2.5-0.7,4.1c0,1.6,0.4,2.9,0.7,4.1c0.4,1.3,0.7,2.6,0.7,4.4c0,1.7-0.4,3.1-0.7,4.4c-0.4,1.3-0.7,2.6-0.7,4.2
+    	c0,2,0.4,3.5,0.8,4.9L89.6,157.1z" /><rect x="53.1" y="64.9" class="st0" width="71" height="30.1" /><path d="M124.3,95.2H52.9V64.7h71.4V95.2z M53.3,94.7h70.6V65.1H53.3V94.7z" /><rect x="53.1" y="75.3" class="st2" width="71" height="9.2" /><path d="M124.3,84.7H52.9v-9.6h71.4V84.7z M53.3,84.3h70.6v-8.8H53.3V84.3z" /><rect x="84" y="64.9" class="st2" width="9.2" height="30.1" /><path d="M93.4,95.2h-9.6V64.7h9.6V95.2z M84.2,94.7H93V65.1h-8.8V94.7z" /><path class="st1" d="M99.5,79.9c0,6-4.9,10.9-10.9,10.9c-6,0-10.9-4.9-10.9-10.9c0-6,4.9-10.9,10.9-10.9
+    	C94.6,69,99.5,73.9,99.5,79.9" /><path class="st0" d="M90.5,71l-1.9-1.9c0,0,0,0-0.1,0c0,0,0,0-0.1,0L86.7,71v3.3l-1.8,1.8h7.5l-1.8-1.8V71z" /><path class="st0" d="M82.5,71.1c-1.8,1.2-3.2,3-3.9,5h5.8l-1.8-1.8V71.1z" /><path class="st0" d="M98.6,76.2c-0.8-2.1-2.2-3.8-3.9-5v3.2l-1.8,1.8H98.6z" /><path class="st0" d="M90.5,88.9v-3.3l-1.9-1.9l-1.9,1.9v3.3l-1.2,1.2c1,0.3,2.1,0.5,3.2,0.5c1.1,0,2.2-0.2,3.2-0.5L90.5,88.9z" /><path class="st0" d="M82.5,88.7v-3.1l-1.9-1.9l-1.3,1.3C80,86.5,81.1,87.8,82.5,88.7" /><path class="st0" d="M94.7,88.7c1.3-0.9,2.5-2.2,3.3-3.6l-1.3-1.3l-1.9,1.9V88.7z" /><polygon class="st0" points="86.5,78.3 84.6,76.4 82.6,78.3 82.6,81.6 80.8,83.5 88.3,83.5 86.5,81.6 " /><path class="st0" d="M78.5,78.3l-0.4-0.4c-0.1,0.6-0.2,1.3-0.2,2c0,1.2,0.2,2.4,0.6,3.6h1.8l-1.8-1.8V78.3z" /><polygon class="st0" points="94.5,78.3 92.6,76.4 90.7,78.3 90.7,81.6 88.8,83.5 96.4,83.5 94.5,81.6 " /><path class="st0" d="M98.7,83.5c0.4-1.1,0.6-2.3,0.6-3.5c0-0.7-0.1-1.3-0.2-2l-0.4,0.4v3.3l-1.8,1.8H98.7z" /><path d="M99.5,77.5c0,0,0-0.1,0-0.1c0,0,0-0.1,0-0.1c-0.1-0.3-0.2-0.6-0.3-0.9c0,0,0-0.1,0-0.1c0,0,0-0.1,0-0.1
+    	c-0.8-2.2-2.2-4.1-4.1-5.4c0,0-0.1,0-0.1-0.1c0,0-0.1,0-0.1-0.1c-1.8-1.2-3.9-1.9-6.2-1.9c-2.3,0-4.5,0.7-6.2,1.9c0,0-0.1,0-0.1,0.1
+    	c0,0-0.1,0-0.1,0.1c-1.9,1.3-3.3,3.2-4.1,5.4c0,0,0,0.1,0,0.1c0,0,0,0.1,0,0.1c-0.1,0.3-0.2,0.6-0.3,0.9c0,0,0,0.1,0,0.1
+    	c0,0,0,0.1,0,0.1c-0.2,0.8-0.3,1.6-0.3,2.4c0,1.2,0.2,2.4,0.6,3.5c0,0,0,0.1,0,0.1c0,0,0,0.1,0,0.1c0.2,0.5,0.4,1.1,0.7,1.5
+    	c0,0,0,0.1,0.1,0.1c0,0,0,0.1,0.1,0.1c1,1.8,2.6,3.4,4.5,4.4c0.1,0.1,0.2,0.1,0.3,0.1c0.1,0,0.2,0.1,0.3,0.1
+    	c0.3,0.1,0.6,0.3,0.9,0.4c0,0,0.1,0,0.1,0c0,0,0.1,0,0.1,0c0.3,0.1,0.5,0.2,0.8,0.2c0.2,0,0.3,0.1,0.5,0.1c0.2,0,0.4,0.1,0.6,0.1
+    	c0.5,0.1,1.1,0.1,1.7,0.1c0.6,0,1.1,0,1.7-0.1c0.2,0,0.4-0.1,0.6-0.1c0.2,0,0.3-0.1,0.5-0.1c0.3-0.1,0.5-0.1,0.8-0.2
+    	c0,0,0.1,0,0.1,0c0,0,0.1,0,0.1,0c0.3-0.1,0.6-0.2,0.9-0.4c0.1,0,0.2-0.1,0.3-0.1c0.1,0,0.2-0.1,0.3-0.1c1.9-1,3.4-2.5,4.5-4.4
+    	c0,0,0-0.1,0.1-0.1c0,0,0-0.1,0.1-0.1c0.3-0.5,0.5-1,0.7-1.5c0,0,0-0.1,0-0.1c0,0,0-0.1,0-0.1c0.4-1.1,0.6-2.3,0.6-3.5
+    	C99.8,79.1,99.7,78.3,99.5,77.5 M78.1,77.7c0.1-0.4,0.2-0.9,0.4-1.3h5.8h0l-1.9,1.9v3.3l-1.9,1.9l-1.9-1.9v-3.3L78.1,77.7z
+    	 M88.7,69.2l1.9,1.9v3.3l1.8,1.8h-7.5l1.8-1.8V71l1.9-1.9C88.5,69.2,88.6,69.2,88.7,69.2C88.6,69.2,88.6,69.2,88.7,69.2 M90.7,81.6
+    	v-3.3l1.9-1.9l1.9,1.9v3.3l1.8,1.8h-7.5L90.7,81.6z M92.9,76.4h5.8c0.1,0.4,0.3,0.9,0.4,1.3l-0.6,0.6v3.3l-1.9,1.9l-1.9-1.9v-3.3
+    	L92.9,76.4z M90.5,78.3v3.3l-1.9,1.9l-1.9-1.9v-3.3l-1.9-1.9h0h7.5h0L90.5,78.3z M82.6,81.6v-3.3l1.9-1.9l1.9,1.9v3.3l1.8,1.8h-7.5
+    	L82.6,81.6z M98.6,76.2h-5.8l1.8-1.8v-3.2C96.5,72.4,97.9,74.1,98.6,76.2 M94.5,71v3.3l-1.9,1.9l-1.9-1.9V71L89,69.2
+    	C91,69.3,92.9,69.9,94.5,71 M82.7,71c1.6-1.1,3.5-1.7,5.5-1.8L86.4,71v3.3l-1.9,1.9l-1.9-1.9V71z M82.5,71.1v3.2l1.8,1.8h-5.8
+    	C79.3,74.1,80.7,72.4,82.5,71.1 M77.9,79.9c0-0.7,0.1-1.3,0.2-2l0.4,0.4v3.3l1.8,1.8h-1.8C78.1,82.3,77.9,81.2,77.9,79.9 M78.6,83.7
+    	h1.7h0l-1.2,1.2C78.9,84.5,78.7,84.1,78.6,83.7 M82.5,88.7c-1.3-0.9-2.5-2.2-3.3-3.6l1.3-1.3l1.9,1.9V88.7z M82.7,88.9L82.7,88.9
+    	l-0.1-3.3l-1.9-1.9h0h7.5h0l-1.9,1.9v3.3l-1.2,1.2C84.3,89.8,83.5,89.4,82.7,88.9 M88.6,90.6c-1.1,0-2.2-0.2-3.2-0.5l1.2-1.2v-3.3
+    	l1.9-1.9l1.9,1.9v3.3l1.2,1.2C90.7,90.5,89.7,90.6,88.6,90.6 M92,90.1l-1.2-1.2v-3.3l-1.9-1.9h0h7.5h0l-1.9,1.9v3.3l-0.1,0.1
+    	C93.7,89.4,92.8,89.8,92,90.1 M94.7,88.7v-3.1l1.9-1.9l1.3,1.3C97.2,86.5,96.1,87.8,94.7,88.7 M98.1,84.9l-1.2-1.2h0h1.7
+    	C98.5,84.1,98.3,84.5,98.1,84.9 M98.7,83.5h-1.8l1.8-1.8v-3.3l0.4-0.4c0.1,0.6,0.2,1.3,0.2,2C99.3,81.2,99.1,82.3,98.7,83.5" /><path d="M88.6,155l-21.1-52.9l-11.5,28.3l-0.2-0.5c-2.8-7.3-2.9-13-2.9-13V64.7h71.4l0,52.3c0,0.1,0,5.8-2.8,13l-0.2,0.5l-11.6-28.3
+    	L88.6,155z M67.5,101l21.1,52.8l21.1-52.8l11.6,28.3c2.6-6.9,2.6-12.3,2.6-12.4l0-51.8H53.3v51.8c0,0.1,0,5.4,2.6,12.4L67.5,101z" /><path class="st0" d="M88.6,154.4l-21.1-52.9l-11.5,28.3c0.2,0.6,0.5,1.2,0.8,1.8l10.8-26.4l21.1,52.8c0,0,0,0,0,0c0,0,0,0,0,0
+    	l21.1-52.8l10.8,26.4c0.3-0.6,0.5-1.3,0.8-1.9l-11.6-28.3L88.6,154.4z" /><path d="M88.6,158.4L88.6,158.4l-0.2-0.1l0-0.1l-20.9-52.4l-10.8,26.3l-0.2-0.5c-0.3-0.6-0.5-1.2-0.8-1.9l0-0.1l0-0.1L67.5,101
+    	l21.1,52.8l21.1-52.8l11.8,28.8l0,0.1c-0.2,0.6-0.5,1.3-0.8,1.9l-0.2,0.5l-10.8-26.4l-21,52.4L88.6,158.4z M67.5,104.8l21.1,52.8
+    	l21.1-52.8l10.8,26.4c0.2-0.4,0.4-0.9,0.5-1.3l-11.3-27.7L88.6,155l-21.1-52.9l-11.3,27.7c0.2,0.4,0.3,0.9,0.5,1.3L67.5,104.8z" /><path class="st2" d="M88.6,158.2l-21.1-52.8l-10.8,26.4C60.8,141.1,69.6,152.4,88.6,158.2" /><path d="M88.6,158.4C88.6,158.4,88.5,158.4,88.6,158.4c-19.4-5.9-28.2-17.7-32.1-26.6c0-0.1,0-0.1,0-0.2l10.8-26.4
+    	c0-0.1,0.1-0.1,0.2-0.1c0.1,0,0.2,0.1,0.2,0.1l21.1,52.8c0,0.1,0,0.2,0,0.2C88.7,158.4,88.6,158.4,88.6,158.4 M56.9,131.7
+    	c3.9,8.7,12.4,20.2,31.3,26.1l-20.7-51.9L56.9,131.7z" /><path class="st2" d="M88.6,158.2c19-5.8,27.8-17.1,31.9-26.5l-10.8-26.4L88.6,158.2z" /><path d="M88.6,158.4c-0.1,0-0.1,0-0.2-0.1c-0.1-0.1-0.1-0.1,0-0.2l21.1-52.8c0-0.1,0.1-0.1,0.2-0.1h0c0.1,0,0.2,0.1,0.2,0.1
+    	l10.8,26.4c0,0.1,0,0.1,0,0.2C116.8,140.7,108,152.5,88.6,158.4C88.6,158.4,88.6,158.4,88.6,158.4 M109.7,105.9L89,157.9
+    	c18.9-5.9,27.4-17.4,31.3-26.1L109.7,105.9z" /><path class="st3" d="M70.4,118.5c0,1.7-1.4,3.1-3.1,3.1c-1.7,0-3.1-1.4-3.1-3.1s1.4-3.1,3.1-3.1C69,115.4,70.4,116.8,70.4,118.5" /><path d="M67.3,121.8c-1.8,0-3.3-1.5-3.3-3.3c0-1.8,1.5-3.3,3.3-3.3s3.3,1.5,3.3,3.3C70.6,120.3,69.1,121.8,67.3,121.8 M67.3,115.6
+    	c-1.6,0-2.9,1.3-2.9,2.9c0,1.6,1.3,2.9,2.9,2.9s2.9-1.3,2.9-2.9C70.2,116.9,68.9,115.6,67.3,115.6" /><path class="st3" d="M70.4,128.5c0,1.7-1.4,3.1-3.1,3.1c-1.7,0-3.1-1.4-3.1-3.1c0-1.7,1.4-3.1,3.1-3.1
+    	C69,125.4,70.4,126.8,70.4,128.5" /><path d="M67.3,131.8c-1.8,0-3.3-1.5-3.3-3.3c0-1.8,1.5-3.3,3.3-3.3s3.3,1.5,3.3,3.3C70.6,130.4,69.1,131.8,67.3,131.8 M67.3,125.6
+    	c-1.6,0-2.9,1.3-2.9,2.9c0,1.6,1.3,2.9,2.9,2.9s2.9-1.3,2.9-2.9C70.2,126.9,68.9,125.6,67.3,125.6" /><path class="st3" d="M112.9,118.5c0,1.7-1.4,3.1-3.1,3.1c-1.7,0-3.1-1.4-3.1-3.1s1.4-3.1,3.1-3.1
+    	C111.6,115.4,112.9,116.8,112.9,118.5" /><path d="M109.9,121.8c-1.8,0-3.3-1.5-3.3-3.3c0-1.8,1.5-3.3,3.3-3.3c1.8,0,3.3,1.5,3.3,3.3C113.2,120.3,111.7,121.8,109.9,121.8
+    	 M109.9,115.6c-1.6,0-2.9,1.3-2.9,2.9c0,1.6,1.3,2.9,2.9,2.9c1.6,0,2.9-1.3,2.9-2.9C112.7,116.9,111.4,115.6,109.9,115.6" /><path class="st3" d="M112.9,128.5c0,1.7-1.4,3.1-3.1,3.1c-1.7,0-3.1-1.4-3.1-3.1c0-1.7,1.4-3.1,3.1-3.1
+    	C111.6,125.4,112.9,126.8,112.9,128.5" /><path d="M109.9,131.8c-1.8,0-3.3-1.5-3.3-3.3c0-1.8,1.5-3.3,3.3-3.3c1.8,0,3.3,1.5,3.3,3.3C113.2,130.4,111.7,131.8,109.9,131.8
+    	 M109.9,125.6c-1.6,0-2.9,1.3-2.9,2.9c0,1.6,1.3,2.9,2.9,2.9c1.6,0,2.9-1.3,2.9-2.9C112.7,126.9,111.4,125.6,109.9,125.6" /><path class="st0" d="M60.8,60.7c1.8-5.2,6.4-8.5,9-9.7c3.5-1.6,8-1.2,9-1.1c1.1,0.1,3.8-0.8,5.1-0.7c2.5,0.2,5.4-2.2,7.9-2.1
+    	c2.5,0.1,12.2,2.9,16.7,7.1c2.9,2.7,4,5.3,5.1,7.1c-7.9-2.9-24.5-4-28.2-4.1C81.7,57.2,60.8,60.7,60.8,60.7" /><path d="M114.1,61.8l-0.6-0.2c-7.8-2.8-24.2-4-28.2-4.1c0,0-0.1,0-0.2,0c-4.1,0-24.2,3.4-24.4,3.4L60.5,61l0.1-0.3
+    	c1.7-4.9,6-8.3,9.1-9.8c1.6-0.7,4.5-1.5,9.1-1.1l0,0c0.5,0,1.4-0.1,2.3-0.3c1-0.2,2-0.4,2.8-0.4c1.2,0.1,2.6-0.5,3.9-1
+    	c1.3-0.5,2.7-1.1,4-1.1c2.4,0.1,12.2,2.8,16.9,7.2c2.4,2.3,3.6,4.5,4.6,6.2c0.2,0.3,0.4,0.7,0.5,1L114.1,61.8z M85.3,57.1
+    	c0.1,0,0.1,0,0.2,0c3.9,0.1,19.7,1.3,27.8,4c-0.1-0.2-0.2-0.3-0.3-0.5c-0.9-1.7-2.1-3.9-4.5-6.1c-4.5-4.3-14.3-7-16.6-7.1
+    	c-1.2,0-2.6,0.5-3.9,1c-1.4,0.6-2.8,1.1-4.1,1c-0.7,0-1.7,0.2-2.7,0.4c-1,0.2-1.9,0.4-2.5,0.3l0,0c-4.5-0.4-7.3,0.3-8.9,1
+    	c-3,1.4-7,4.6-8.7,9.2C64,59.9,81.4,57.1,85.3,57.1" /><path class="st3" d="M67.3,61.2c-1.4,1.8-6.4,5.3-8.8,2.7c-1-1.2-0.2-3.3,1.4-3.8C62.2,59.3,65.6,61.1,67.3,61.2" /><path d="M60.7,65c-1,0-1.8-0.3-2.4-1c-0.5-0.5-0.6-1.3-0.4-2.1c0.3-0.9,1-1.7,1.8-1.9c1.6-0.5,3.7,0.1,5.4,0.6
+    	c0.8,0.3,1.6,0.5,2.1,0.5l0.3,0l-0.2,0.2C66.4,62.5,63.4,64.9,60.7,65C60.8,65,60.8,65,60.7,65 M61.1,60.1c-0.4,0-0.9,0-1.2,0.2
+    	c-0.8,0.2-1.4,0.9-1.6,1.7c-0.2,0.7-0.1,1.4,0.3,1.8c0.5,0.6,1.3,0.9,2.2,0.9c2.3,0,5-2.1,6.1-3.3c-0.5-0.1-1.2-0.3-1.9-0.5
+    	C63.9,60.5,62.4,60.1,61.1,60.1" /><path class="st3" d="M110.7,59.7c2.1-0.7,8.3-0.9,8.8,2.6c0.2,1.5-1.6,2.9-3.2,2.4C113.9,64,112,60.7,110.7,59.7" /><path d="M116.9,65c-0.2,0-0.5,0-0.7-0.1c-1.6-0.5-3-2.1-4.1-3.5c-0.6-0.7-1.1-1.3-1.5-1.6l-0.2-0.2l0.3-0.1c1.5-0.5,5.3-0.8,7.5,0.5
+    	c0.9,0.5,1.4,1.3,1.5,2.2c0.1,0.7-0.2,1.4-0.9,2C118.3,64.7,117.6,65,116.9,65 M111,59.8c0.4,0.4,0.8,0.9,1.3,1.4
+    	c1.1,1.3,2.4,2.9,4,3.4c0.8,0.2,1.6,0,2.3-0.6c0.6-0.5,0.8-1.1,0.7-1.7c-0.1-0.8-0.6-1.5-1.3-2C116,59.1,112.6,59.3,111,59.8" /><path class="st3" d="M71.9,57.7c1.1-1.7,5.2-4.4,13.1,0.9C77.2,61.1,75.7,59.1,71.9,57.7" /><path d="M78.8,59.9c-2.1,0-3.5-0.6-5-1.3c-0.6-0.3-1.2-0.5-1.9-0.8l-0.2-0.1l0.1-0.2c0.3-0.5,1.5-1.9,4.1-2.2
+    	c2.6-0.3,5.7,0.7,9.2,3.1l0.3,0.2L85,58.7C82.3,59.6,80.3,59.9,78.8,59.9 M72.2,57.6c0.6,0.2,1.2,0.5,1.7,0.7
+    	c2.6,1.1,4.7,2.1,10.7,0.2c-3.3-2.1-6.2-3.1-8.6-2.8C74.1,55.9,72.8,56.8,72.2,57.6" /><path class="st2" d="M81.6,56.6c1.3-1.5,5.8-3.6,12.8,2.6C86.7,60.6,84.9,58.3,81.6,56.6" /><path d="M90.1,59.8c-3.4,0-5.2-1.1-7.1-2.2c-0.5-0.3-1-0.6-1.6-0.9l-0.2-0.1l0.1-0.2c0.4-0.4,1.7-1.7,4.4-1.7
+    	c2.6,0.1,5.6,1.5,8.7,4.2l0.3,0.2l-0.3,0.1C92.7,59.6,91.3,59.8,90.1,59.8 M81.8,56.6c0.5,0.3,0.9,0.5,1.4,0.8
+    	c2.4,1.4,4.7,2.8,10.8,1.7c-3-2.5-5.7-3.9-8.2-3.9C83.9,55.1,82.6,55.8,81.8,56.6" /><path class="st3" d="M91.1,56.7c1.4-1.4,6-3.2,12.6,3.5C95.6,61.1,94.5,58.8,91.1,56.7" /><path d="M100.5,60.6c-4.2,0-5.9-1.2-7.8-2.5c-0.5-0.4-1.1-0.8-1.7-1.2l-0.2-0.1l0.2-0.1c0.4-0.4,1.8-1.6,4.5-1.3
+    	c2.6,0.3,5.4,1.9,8.3,4.8l0.2,0.2l-0.3,0C102.5,60.5,101.4,60.6,100.5,60.6 M91.4,56.7c0.6,0.4,1.1,0.7,1.6,1.1
+    	c2.3,1.6,4.1,3,10.4,2.3c-2.8-2.7-5.4-4.3-7.9-4.5C93.6,55.4,92.1,56,91.4,56.7" /><path class="st2" d="M100.4,57.3c1.5-1.3,6.3-2.7,12.3,4.6C104.4,62.1,103.6,59.7,100.4,57.3" /><path d="M111.9,62.1c-6.1,0-7.9-1.5-10-3.3c-0.5-0.4-1-0.9-1.6-1.3l-0.2-0.1l0.2-0.1c0.4-0.3,1.7-1.3,4-1c1.9,0.2,5,1.3,8.5,5.6
+    	l0.2,0.3l-0.3,0C112.4,62.1,112.1,62.1,111.9,62.1 M100.6,57.3c0.5,0.4,1,0.8,1.5,1.2c2.2,1.8,3.9,3.3,10.2,3.2
+    	c-3.4-4-6.3-5.1-8.1-5.3C102.3,56.3,101.1,57,100.6,57.3" /><path class="st2" d="M62.8,60c0.9-1.8,4.7-5,13.1-0.7C68.4,62.8,66.7,61,62.8,60" /><path d="M68.7,61.5c-1.5,0-2.7-0.4-4-0.8c-0.6-0.2-1.3-0.4-2-0.6l-0.2,0l0.1-0.2c0.2-0.5,1.3-2.1,3.8-2.7c2.6-0.6,5.8,0.1,9.4,2
+    	l0.3,0.2l-0.3,0.1C72.6,61,70.4,61.5,68.7,61.5 M63,59.9c0.7,0.2,1.2,0.3,1.8,0.5c2.7,0.8,4.9,1.5,10.6-1.1C72,57.6,69,57,66.6,57.6
+    	C64.4,58.1,63.4,59.3,63,59.9" /><path class="st0" d="M104.8,49.6c0-0.8-0.4-0.9-0.4-1.4c-0.1-0.6-0.2-0.8-0.7-1.5c-0.5-0.7-0.4-0.8-0.6-1.9c-0.1-1.1,1-2.7,1.1-4.2
+    	c0.2-1.5-0.4-3.4-0.7-4.7c-0.3-1.4-1.4-2-1.5-2.6c-0.1-0.5,1.2-1.7,1.3-3.2c0.1-1.5-0.6-4.3-2.3-6.3c-1.9-2.3-4.8-1.7-6.3-1.6
+    	c-1.4,0.1-3.1,1.4-3.8,3.3c-0.7,1.9,1.3,3.7,1.1,4.5c-0.2,0.8-2,0.1-2.5,0c-0.5-0.1-2.1-0.1-2.7-0.1c-0.6-0.1-0.9-0.4-1.5-0.6
+    	c-0.6-0.2-1.3-0.3-2-0.2c-0.7,0.1-1.2,0-1.7-0.2c-0.5-0.2-2.6-2.3-3.3-2.8c-0.8-0.4-2.2-1.5-2.7-2c-0.4-0.5-1.4-1.4-2.3-1.7
+    	c-0.4-0.1-0.9-0.2-1.4-0.3l-0.6-0.7l-0.7-0.7L69.8,20l-0.4-0.7l-0.3-0.4H69l-0.2,0.4v0.5l-0.2,0.6v0.6l-0.1,0.2L68.1,21l-0.2-0.5
+    	l-0.5-0.7c0,0-0.1,0.7-0.1,0.7c0,0,0,0.5,0,0.5c0,0,0.1,0.6,0.1,0.6l0.2,0.5l0.4,0.5c-0.3,0.2-0.6,0.4-0.8,0.7
+    	c-0.2,0.3-0.4,0.9-0.8,1.3c-0.6,0.5-2,0.8-2.8,1.3c-0.1,0.1-0.7,0.3-0.7,0.6c0,0.3,0.2,0.6,0.4,0.8c0.2,0.2,0.4,0.7,0.6,1
+    	c0.3,0.4,0.7,0.9,1.2,1c0.3,0.1,0.9,0.1,1.3,0.1c0.5,0,1.5,0.1,1.9,0.8c0.3,0.5,0,0.9,0.4,1.8c0.2,0.6,0.8,1.5,1.9,3.4
+    	c1.3,2.2,2.9,4.9,3.5,5.6c0.4,0.4,0.7,1.5,0.8,1.8c0,0.5-0.2,4.2-0.1,5.5c0,0.7,0.2,1,0.2,1.3c-0.1,0.6-0.7,1.2-0.7,1.4
+    	c0,0.2-0.1,0.4-0.3,0.5c-0.2,0-0.7-0.1-0.9,0.2c-0.2,0.2-0.8,0.6-0.8,0.9c0,0.3,1.1,0.3,1.7,0.3c-0.2,0.4,1.3,0.3,1.3,0.3
+    	c0,0.2,0.6,0.3,1.1,0.3c0.7,0,0.9,0,1.2-0.1c0.6-0.1,0.7-0.5,0.8-1.2c0.3-1.3,0.8-0.7,1.2-2.9c0.2-1.1,0.7-2.8,0.8-3.5
+    	c0.1-0.7,0.1-1.4,0.3-1.8c0.3-0.7,1.1,0.1,4.2-0.3c1.9-0.2,4.7-1.3,5.6-1.9c0.9-0.6,2.3-1.4,3.1-1.2c0.7,0.2,2.3,4.4,3.9,5.8
+    	c1.2,1,1.9,2.6,1.4,3.9c-0.3,0.7-0.1,1.1-0.4,1.2c-0.2,0.1-1.1-0.3-1.8,0.9c-0.1,0.2,0.1,0.4,0.9,0.5c0.8,0.1,2.4-0.1,2.7-0.2
+    	c0.3-0.1,0.8-2,0.9-2.4c0-0.3,0.1-0.6,0.2-1.1c0.7,0.8,0.7,1.7,0.8,2.1c0,0.4,0.1,1.3,0.1,1.3c-0.5-0.1-0.9,0.3-1.3,0.5
+    	s-0.7,0.7-0.4,0.8c0.4,0.1,0.9,0,0.9,0c0.1,0.3,1.1,0.2,1.6,0.1c0.5-0.1,1.3-0.2,1.5-0.3c0.2-0.1,0.2-0.6,0.1-1.2
+    	C104.7,51.9,104.8,50.9,104.8,49.6" /><path d="M105.1,52.4c0-0.2,0-0.5,0-0.9c0-0.5,0.1-1.2,0-2c0-0.5-0.2-0.8-0.3-1c-0.1-0.2-0.1-0.3-0.1-0.4c-0.1-0.6-0.3-0.9-0.6-1.5
+    	l-0.2-0.2c-0.4-0.6-0.4-0.6-0.5-1.4c0-0.1,0-0.2,0-0.4c-0.1-0.5,0.2-1.2,0.5-2c0.3-0.7,0.5-1.4,0.6-2.2c0.2-1.3-0.2-2.8-0.5-4.1
+    	c-0.1-0.3-0.1-0.6-0.2-0.8c-0.2-0.9-0.8-1.6-1.1-2c-0.2-0.2-0.3-0.4-0.4-0.5c0-0.1,0.2-0.5,0.4-0.7c0.4-0.6,0.9-1.4,0.9-2.4
+    	c0.1-1.7-0.7-4.6-2.4-6.6c-1.1-1.3-2.5-1.9-4.5-1.9c-0.7,0-1.3,0.1-1.8,0.1c-0.1,0-0.3,0-0.4,0c-1.4,0.2-3.4,1.5-4.2,3.6
+    	c-0.5,1.4,0.2,2.6,0.7,3.5c0.2,0.3,0.4,0.8,0.4,1c0,0-0.1,0.1-0.3,0.1c-0.4,0-0.9-0.1-1.3-0.3c-0.2,0-0.3-0.1-0.4-0.1
+    	c-0.3-0.1-1-0.1-1.6-0.1c-0.4,0-0.9,0-1.1,0c-0.3,0-0.5-0.1-0.7-0.3c-0.2-0.1-0.4-0.2-0.7-0.3c-0.5-0.2-1-0.2-1.6-0.2
+    	c-0.2,0-0.4,0-0.7,0c-0.2,0-0.4,0-0.6,0c-0.3,0-0.6-0.1-0.9-0.2c-0.2-0.1-0.9-0.7-1.5-1.2c-0.7-0.7-1.4-1.3-1.8-1.5
+    	c-0.8-0.4-2.2-1.5-2.6-1.9c-0.1-0.1-1.3-1.4-2.5-1.8c-0.4-0.1-0.7-0.2-1.1-0.3c-0.3-0.3-0.7-0.6-1-0.8c-0.5-0.3-1.1-1-1.4-1.4
+    	c-0.2-0.4-0.4-0.9-0.6-1c-0.6-0.1-0.7,2.2-0.7,2.2c-0.4,0-0.7-1.5-1-1.5c-0.2,0-0.2,0.6-0.3,1.2c-0.1,1,0.1,1.6,0.4,2.1
+    	c-0.2,0.2-0.5,0.4-0.7,0.7c-0.1,0.1-0.2,0.3-0.3,0.5c-0.1,0.3-0.3,0.5-0.5,0.7c-0.3,0.3-0.9,0.5-1.4,0.7c-0.5,0.2-0.9,0.4-1.3,0.6
+    	c0,0,0,0-0.1,0c-0.3,0.2-0.8,0.4-0.8,0.9c0,0.4,0.3,0.9,0.6,1.1c0.1,0.1,0.3,0.4,0.4,0.6c0.1,0.1,0.1,0.2,0.1,0.3
+    	c0.3,0.6,0.9,1,1.5,1.2c0.3,0.1,0.8,0.1,1.2,0.1l0.2,0c0.3,0,1.3,0.1,1.6,0.6c0.1,0.1,0.1,0.3,0.1,0.5c0,0.3,0,0.7,0.2,1.2
+    	c0.2,0.5,0.6,1.2,1.3,2.4c0.2,0.3,0.4,0.7,0.7,1.1c0.2,0.3,0.4,0.6,0.5,0.9c1.3,2.1,2.4,4.1,3,4.7c0.3,0.3,0.6,1.3,0.6,1.5
+    	c0,0.2,0,1.4-0.1,2.4c0,1.2-0.1,2.4-0.1,3c0,0.4,0.1,0.7,0.1,0.9c0,0.1,0.1,0.3,0,0.3c0,0.3-0.3,0.6-0.4,0.9
+    	c-0.1,0.2-0.2,0.4-0.3,0.6l0,0c0,0,0,0.1,0,0.1c0,0-0.1,0-0.1,0c-0.3,0-0.6,0-0.9,0.3c-0.1,0.1-0.1,0.1-0.2,0.2
+    	c-0.3,0.3-0.7,0.6-0.7,1c0,0.6,0.9,0.7,1.8,0.7c0.2,0.2,0.6,0.3,1.3,0.3c0,0,0.1,0,0.1,0c0.2,0.2,0.6,0.3,1.1,0.3c0.1,0,0.2,0,0.3,0
+    	c0.7,0,0.9,0,1.3-0.1c0.8-0.2,1-0.8,1.1-1.5l0-0.1c0.1-0.5,0.2-0.6,0.4-0.8c0.3-0.3,0.6-0.7,0.8-2.1c0.1-0.5,0.3-1.3,0.4-1.9
+    	c0.2-0.7,0.3-1.2,0.3-1.6c0-0.2,0.1-0.5,0.1-0.7c0-0.4,0.1-0.8,0.2-1c0,0,0,0,0,0c0,0,0,0,0,0c0,0,0,0,0.1,0c0.1,0,0.3,0,0.5,0
+    	c0.3,0,0.8,0.1,1.4,0.1c0.6,0,1.2,0,1.8-0.1c2-0.3,4.9-1.3,5.8-2c0.8-0.6,1.9-1.2,2.5-1.2c0.1,0,0.1,0,0.2,0c0.2,0.2,0.8,1.2,1.2,2
+    	c0.8,1.4,1.6,3,2.6,3.8c1.2,1,1.7,2.4,1.2,3.4c-0.2,0.4-0.2,0.7-0.2,0.9c0,0-0.1,0-0.1,0c-0.7,0-1.3,0.4-1.7,1.1
+    	c-0.1,0.2-0.1,0.4,0,0.6c0.2,0.3,0.6,0.5,1.3,0.5c0.1,0,0.3,0,0.5,0c0.7,0,1.7-0.1,2.2-0.2c-0.1,0.2-0.2,0.4-0.2,0.6
+    	c0,0.2,0.1,0.4,0.4,0.5c0.2,0.1,0.4,0.1,0.7,0.1c0.1,0,0.2,0,0.3,0c0.3,0.2,0.6,0.2,1,0.2c0.4,0,0.7,0,0.9-0.1l0.1,0
+    	c0.7-0.1,1.2-0.2,1.5-0.3c0.5-0.2,0.4-0.9,0.4-1.5L105.1,52.4z M69,20.7c0-1,0-1.4,0.1-1.5c0.1-0.1,0.2,0.5,0.3,0.8
+    	c0.1,0.3,0.5,0.8,0.7,1c0.4,0.6,0.7,1.2,0.4,1.7c-0.3,0.5-0.4-0.1-1.1-0.2C69.1,22.5,68.9,21.7,69,20.7 M67.5,20.6
+    	c0.1-0.8,0.2,0.7,0.9,1.4c-0.1,0.1-0.3,0.2-0.4,0.3C67.9,22.3,67.4,21.5,67.5,20.6 M73.8,53L73.8,53c-0.6,0-1.4,0-1.4-0.3
+    	c0-0.3,0.6-0.6,0.8-0.9c0.1-0.1,0.4-0.2,0.6-0.2c0.1,0,0.2,0,0.2,0c0,0,0.1,0,0.1,0c0.2,0,0.2-0.2,0.3-0.5c0-0.2,0.6-0.8,0.7-1.4
+    	c0.1-0.3-0.1-0.6-0.2-1.3c0-1.2,0.2-4.9,0.1-5.5c0-0.2-0.2-0.8-0.4-1.3c0.5,0.3,0.7,0.8,1,1.6l0,0.1c0.2,0.7,0.5,3.6,0.6,4.4
+    	c0.1,0.7,0.1,2.6,0.1,2.8c0,0.1-0.2,0.4-0.3,0.6c-0.2,0.3-0.4,0.6-0.5,0.9c0,0-0.1,0-0.1,0c-0.3,0-0.9-0.1-1.4,0.8
+    	C73.9,52.9,73.9,52.9,73.8,53 M100.3,52.6c-0.3,0.1-1.5,0.2-2.3,0.2c-0.2,0-0.3,0-0.4,0c-0.8-0.1-1-0.3-0.9-0.5
+    	c0.4-0.8,1-0.9,1.3-0.9c0.1,0,0.2,0,0.3,0c0,0,0.1,0,0.1,0c0.2-0.1,0-0.4,0.4-1.2c0.4-0.8,0.2-1.8-0.4-2.7c0.3,0.1,0.5,0.2,0.8,0.3
+    	c0.6,0.2,1.2,0.5,1.6,0.9c0.1,0.1,0.3,0.5,0.3,0.6c0,0,0,0.1,0.1,0.1c0,0.2,0,0.3-0.1,0.5C101.2,50.6,100.7,52.5,100.3,52.6
+    	 M101.6,50.5c0.1,0.3,0.1,0.5,0.1,0.7c0,0.2,0,0.6,0.1,0.9c-0.3,0.1-0.6,0.2-0.7,0.4c0,0,0,0,0,0C101.3,51.9,101.5,51,101.6,50.5
+    	 M104.7,52.5c0,0.6,0.1,1.1-0.1,1.2c-0.2,0.1-1,0.2-1.5,0.3c-0.2,0-0.5,0.1-0.8,0.1c-0.4,0-0.7,0-0.8-0.2c0,0-0.2,0-0.4,0
+    	c-0.2,0-0.4,0-0.5-0.1c-0.2-0.1,0.1-0.6,0.4-0.8c0.3-0.1,0.6-0.5,1.1-0.5c0.1,0,0.1,0,0.2,0c0,0-0.1-0.9-0.1-1.3
+    	c0-0.3-0.1-0.9-0.4-1.5c0,0,0,0,0-0.1c0,0-0.1-0.1-0.1-0.2c-0.2-0.4-0.3-0.7-0.4-0.8c-0.5-0.5-1.2-0.8-1.8-1
+    	c-0.3-0.1-0.6-0.2-0.8-0.4c-0.2-0.1-0.8-0.5-0.9-0.6c0,0,0,0,0,0c-0.1-0.1-0.1-0.1-0.2-0.2c-1.6-1.4-3.2-5.6-3.9-5.8
+    	c-0.1,0-0.2,0-0.3,0c-0.8,0-2,0.7-2.8,1.2c-0.9,0.6-3.7,1.7-5.6,1.9c-0.7,0.1-1.3,0.1-1.8,0.1c-0.9,0-1.5-0.1-1.9-0.1
+    	c-0.3,0-0.4,0.1-0.5,0.3c-0.2,0.3-0.2,1.1-0.3,1.8c-0.1,0.7-0.6,2.4-0.8,3.5c-0.4,2.2-1,1.6-1.2,2.9c-0.1,0.7-0.2,1-0.8,1.2
+    	c-0.3,0.1-0.5,0.1-1.2,0.1c-0.1,0-0.2,0-0.2,0c-0.4,0-0.8-0.1-0.8-0.3c0,0-0.1,0-0.3,0c-0.3,0-0.6,0-0.8-0.1l0,0
+    	c0-0.1,0.1-0.1,0.1-0.1c0.4-0.6,0.7-0.6,1-0.6c0.2,0,0.4,0,0.5-0.2c0.1-0.3,0.3-0.6,0.5-0.9c0.2-0.4,0.4-0.6,0.4-0.8
+    	c0-0.3,0-2.2-0.1-2.9c0-0.4-0.3-3.7-0.6-4.5l0-0.1c-0.3-0.8-0.5-1.5-1.3-1.9c0,0-0.1,0-0.2-0.1c-0.1,0-0.2-0.1-0.2-0.1
+    	c0,0-0.1,0-0.1,0c-0.7-0.8-2.2-3.4-3.4-5.5c-1.1-1.9-1.7-2.8-1.9-3.4c-0.3-0.9-0.1-1.4-0.4-1.8c-0.4-0.7-1.5-0.8-1.9-0.8
+    	c-0.5,0-1,0-1.3-0.1c-0.2-0.1-0.4-0.2-0.6-0.3c0.1,0,0.2,0,0.3,0.1c0.3,0.1,0.6,0,1.2-0.1c0.6-0.1,0.8,0.1,1.2,0.1
+    	c0.4,0,0.6-0.2,0.5-0.3c-0.1-0.2-0.6-0.3-1.4-0.1c-0.8,0.2-1,0.1-1.4,0.1c-0.2,0-0.6-0.1-1.1-0.5c-0.2-0.3-0.4-0.7-0.6-0.9
+    	c0,0,0,0,0,0c-0.1-0.2,0.1-0.6,0.3-0.8c0.2-0.2,0-0.4-0.1-0.6c0,0,0,0,0,0c0.8-0.5,2.2-0.8,2.8-1.3c0.2-0.2,0.4-0.5,0.5-0.7
+    	c1.9-2.8,0.9,0.8,2.4,0.9c2.7,0.3,4,2.2,2,4.2c-1.1,1.1-0.9,2.7-0.4,4.1c0.6,1.4,1,2.5,1.6,3c0,0-0.9-3.4,1.5-5.5
+    	c2.4-2.1,4.7-2.4,4.5-1.5c-0.2,0.9-1.3,2.7-1.9,3.8c-0.6,1.1-1.8,1.1-2.1,1.8c-0.2,0.8-0.3,1.8-0.3,2.1c0,0,3.3-2.9,4.4-2.1
+    	c1.2,0.8-1.4,4-1.9,4.7c-0.4,0.8-0.5,1.7-0.3,2.1c0,0,0.8-1,2.1-0.6c1.4,0.4,1,1.4,1.6,2c0,0,0.1-1.9,1.6-2c1.4-0.1,1,2.2,6.1,0.6
+    	c5.1-1.6,4.1-3.8,5.8-3.3c1.7,0.4,1.1,1.9,2.2,3.6c1.6,2.5,2,3,3.2,3.9c1.2,0.8,2.8,1.5,3.1,2.1c0,0,0.2-1.4-0.6-2.9
+    	c-0.7-1.2-0.3-2.4,0.6-3.9c0.8-1.2,0.8-3.2-0.6-5.2c-0.8-1.1-1.1-2.9-0.4-3.7c0,0-2.1-5.3-4-5.3c-3.2,0,0.4,4.9-3.2,5
+    	c-2.2,0.1-3.5-1.5-4.3-2c0.4,0.1,1.1,0.3,1.6,0.3c0.3,0,0.6-0.1,0.7-0.4c0.2-0.8-1.8-2.6-1.1-4.5c0.7-1.9,2.4-3.2,3.8-3.3
+    	c0.6-0.1,1.3-0.2,2.2-0.2c1.4,0,2.9,0.3,4.1,1.7c1.7,2,2.4,4.8,2.3,6.3c-0.1,1.5-1.5,2.7-1.3,3.2c0.1,0.5,1.2,1.2,1.5,2.6
+    	c0.3,1.4,0.9,3.2,0.7,4.7c-0.2,1.5-1.3,3.1-1.1,4.2c0.1,1.1,0.1,1.2,0.6,1.9c0.5,0.7,0.7,1,0.7,1.5c0,0.6,0.4,0.7,0.4,1.4
+    	C104.8,50.9,104.7,51.9,104.7,52.5" /><path class="st4" d="M61.3,172.9c-0.1,0-0.2,0-0.3,0c-16.5-3.3-31.1-11.6-42.5-24c-0.5-0.5-0.5-1.3-0.1-1.9c0.4-0.6,1.2-0.8,1.9-0.5
+    	c3.8,1.5,7.6,2.7,11.5,3.6c-1.5-3.6-2.8-7.2-3.6-11c-0.2-0.7,0.2-1.4,0.8-1.7c0.6-0.3,1.4-0.2,1.9,0.3c9,9.7,20.6,16.3,33.5,18.9
+    	c0.8,0.2,1.4,1,1.2,1.8l-2.7,13.3c-0.1,0.4-0.3,0.8-0.7,1C62,172.8,61.7,172.9,61.3,172.9" /><path class="st0" d="M64.1,157.8c-13.2-2.7-25.1-9.3-34.2-19.3c-0.1-0.1-0.2-0.1-0.4-0.1c-0.1,0.1-0.2,0.2-0.1,0.3
+    	c1,4.4,2.6,8.8,4.6,12.9c-4.8-0.8-9.5-2.2-14.1-4.1c-0.1-0.1-0.3,0-0.4,0.1c-0.1,0.1-0.1,0.3,0,0.4c11.2,12.2,25.6,20.3,41.8,23.6
+    	c0,0,0,0,0.1,0c0.1,0,0.1,0,0.2,0c0.1,0,0.1-0.1,0.1-0.2l2.7-13.3C64.3,158,64.2,157.8,64.1,157.8" /><path class="st5" d="M62.7,167.6l1.8-9.8c-5,0.7-12.9,0.9-22.4-2.9l0,0.3L62.7,167.6z" /><path class="st4" d="M158.8,147.1c-0.3-0.5-1-0.7-1.5-0.4c-4,1.6-8,2.9-12.1,3.7c1.7-3.7,2.9-7.6,3.8-11.5c0.1-0.6-0.1-1.1-0.6-1.4
+    	c-0.5-0.3-1.1-0.2-1.5,0.3c-9,9.8-20.7,16.4-33.7,19c-0.3,0.1-0.6,0.3-0.8,0.5c-0.2,0.3-0.2,0.6-0.2,0.9c0.9,4.4,1.8,8.9,2.7,13.3
+    	c0.1,0.3,0.3,0.6,0.5,0.8c0.2,0.1,0.4,0.2,0.7,0.2c0.1,0,0.2,0,0.2,0c16.4-3.3,31-11.6,42.3-23.9
+    	C159.1,148.3,159.2,147.6,158.8,147.1" /><path class="st0" d="M113.5,158.1c13.2-2.7,25.2-9.5,34.4-19.4c-1,4.5-2.6,9-4.8,13.4c4.9-0.8,9.8-2.2,14.8-4.2
+    	c-11.1,12-25.6,20.3-41.7,23.5C115.2,166.9,114.4,162.5,113.5,158.1" /><path class="st5" d="M115.3,167.7l20.4-12.7v-0.3c-9.4,3.9-17.4,3.8-22.3,3.2L115.3,167.7z" /><path class="st0" d="M135.6,156l-0.3,0.1c-29.2,14.9-64,14.9-93.2,0l-0.3-0.1L35,169.5l0.3,0.1c16.5,8.4,35,12.8,53.5,12.8
+    	c18.5,0,37-4.4,53.5-12.8l0.3-0.1L135.6,156z" /><path class="st4" d="M136,154.7l-1.2,0.6c-28.8,14.7-63.3,14.7-92.1,0l-1.2-0.6l-7.9,15.5l1.2,0.6c16.6,8.5,35.3,12.9,53.9,12.9
+    	c18.7,0,37.3-4.5,53.9-12.9l1.2-0.6L136,154.7z" /><path class="st0" d="M135.6,156l-0.3,0.1c-29.2,14.9-64,14.9-93.2,0l-0.3-0.1L35,169.5l0.3,0.1c16.5,8.4,35,12.8,53.5,12.8
+    	c18.5,0,37-4.4,53.5-12.8l0.3-0.1L135.6,156z" /><g><path d="M68.9,174l-1.4-3.6c-0.3-0.7-0.5-1.1-0.5-1.2c0,0-0.2-0.1-0.6-0.2l-0.1,0l0.1-0.4l3.3,0.6l-0.1,0.4l-0.1,0
+    		c-0.5-0.1-0.8-0.1-0.9,0c0,0.1,0.1,0.5,0.3,1.1l1.1,3l2.1-2.4c0.4-0.5,0.6-0.8,0.7-0.9c0-0.1-0.2-0.2-0.8-0.3l-0.1,0l0.1-0.4
+    		l2.3,0.4l-0.1,0.4l-0.1,0c-0.4,0-0.6,0-0.7,0c-0.1,0-0.4,0.4-0.9,0.9l-2.5,2.9l-0.4,2.3c-0.1,0.5-0.1,0.8,0,1
+    		c0.1,0.1,0.3,0.2,0.8,0.3l0.1,0l-0.1,0.4l-3.4-0.6l0.1-0.4l0.1,0c0.5,0,0.8,0,0.9-0.1c0.1-0.1,0.2-0.4,0.3-0.9L68.9,174z" /><path d="M74.8,170.4l0-0.4l3.4,0.3l0,0.4l-0.1,0c-0.5,0-0.8,0-0.9,0.1c-0.1,0.1-0.2,0.4-0.2,0.9l-0.3,3.7c-0.1,0.9-0.1,1.5-0.1,1.8
+    		c0,0.3,0.1,0.5,0.3,0.8c0.3,0.5,0.9,0.8,1.6,0.9c0.7,0.1,1.3-0.1,1.7-0.5c0.3-0.2,0.4-0.5,0.5-0.8c0.1-0.3,0.2-0.8,0.2-1.6l0.4-4
+    		c0-0.5,0-0.8,0-1c-0.1-0.1-0.4-0.2-0.8-0.3l-0.1,0l0-0.4l2.8,0.2l0,0.4l-0.1,0c-0.5,0-0.8,0-0.9,0.1c-0.1,0.1-0.2,0.4-0.2,0.9
+    		l-0.3,3.6c-0.1,0.8-0.2,1.4-0.3,1.8c-0.1,0.4-0.3,0.7-0.6,1c-0.6,0.6-1.4,0.8-2.4,0.7c-2.1-0.2-3.1-1.4-2.9-3.7l0.3-3.9
+    		c0-0.5,0-0.8,0-1c-0.1-0.1-0.4-0.2-0.8-0.3L74.8,170.4z" /><path d="M86.1,175.1l0,2.9c0,0.5,0,0.8,0.1,0.9c0.1,0.1,0.3,0.2,0.7,0.2l0.1,0l0,0.4l-3.3,0l0-0.4l0.1,0c0.5,0,0.8-0.1,0.8-0.2
+    		c0.1-0.1,0.1-0.4,0.1-0.9l0-5.6c0-0.5,0-0.8-0.1-0.9c-0.1-0.1-0.4-0.2-0.8-0.2l-0.1,0l0-0.4l3.4,0l0,0.4l-0.1,0
+    		c-0.5,0-0.8,0.1-0.8,0.2c-0.1,0.1-0.1,0.4-0.1,0.9L86.1,175.1l2.6-2.7c0.6-0.6,0.9-1,0.9-1c0-0.1-0.3-0.1-0.8-0.1l-0.1,0l0-0.4
+    		l2.7,0l0,0.4l-0.1,0c-0.5,0-0.7,0.1-0.8,0.1c-0.1,0.1-0.5,0.4-1.1,1l-2.2,2.2l3,3.4c0.5,0.6,0.8,0.9,1,1c0.1,0.1,0.4,0.2,0.8,0.2
+    		l0.1,0l0,0.4l-3.5,0l0-0.4l0.1,0c0.5,0,0.7,0,0.7-0.1c0-0.1-0.2-0.5-0.7-1L86.1,175.1z" /><path d="M97.8,179.4c-1.3,0.1-2.3-0.2-3.1-1c-0.8-0.8-1.2-1.8-1.3-3.2c-0.1-1.4,0.2-2.5,0.8-3.4c0.7-0.9,1.6-1.3,2.9-1.4
+    		c1.3-0.1,2.3,0.2,3.1,1c0.8,0.8,1.2,1.8,1.3,3.2c0.1,1.4-0.2,2.5-0.8,3.4C100,178.8,99,179.3,97.8,179.4z M97.7,179
+    		c0.9-0.1,1.5-0.5,1.9-1.3c0.4-0.8,0.6-1.8,0.5-3.1c-0.1-1.3-0.4-2.3-1-3c-0.5-0.7-1.2-1-2.1-0.9c-0.9,0.1-1.5,0.5-1.9,1.3
+    		c-0.4,0.8-0.6,1.8-0.5,3.1c0.1,1.3,0.4,2.3,1,3C96.2,178.8,96.9,179.1,97.7,179z" /><path d="M110.5,177.7l-6.3-6.3l0.9,5.6c0.1,0.5,0.2,0.8,0.3,0.9c0.1,0.1,0.4,0.1,0.9,0.1l0.1,0l0.1,0.4l-2.7,0.4l-0.1-0.4l0.1,0
+    		c0.5-0.1,0.7-0.2,0.8-0.3c0.1-0.1,0.1-0.4,0-1l-0.9-5.6c-0.1-0.5-0.2-0.8-0.3-0.9c-0.1-0.1-0.4-0.1-0.9-0.1l-0.1,0l-0.1-0.4
+    		l1.9-0.3l5.8,5.9l-0.8-5.1c-0.1-0.5-0.2-0.8-0.3-0.9c-0.1-0.1-0.4-0.1-0.9-0.1l-0.1,0l-0.1-0.4l2.7-0.4l0.1,0.4l-0.1,0
+    		c-0.5,0.1-0.7,0.2-0.8,0.3c-0.1,0.1-0.1,0.4,0,1l1.2,7.2L110.5,177.7z" /></g><g class="logo-en"><path d="M201.5,109.1h-14.8v-0.9l0.3,0c1.1-0.1,1.8-0.2,2-0.5c0.2-0.2,0.3-1,0.3-2.2V92.3c0-1.2-0.1-2-0.3-2.2
+    		c-0.2-0.2-0.9-0.4-2-0.5l-0.3,0v-0.9h8v0.9l-0.3,0c-1.1,0.1-1.8,0.2-2,0.5c-0.2,0.2-0.3,1-0.3,2.2v13.3c0,1.2,0.1,1.9,0.3,2.1
+    		c0.2,0.2,0.9,0.3,2.1,0.3h2.1c1.7,0,2.6-0.1,2.9-0.3c0.2-0.2,0.4-1,0.5-2.3l0-0.3h1.5V109.1z" /><path d="M218.7,109.1h-14.8v-0.9l0.3,0c1.1-0.1,1.8-0.2,2-0.5c0.2-0.2,0.3-1,0.3-2.2V92.3c0-1.2-0.1-2-0.3-2.2
+    		c-0.2-0.2-0.9-0.4-2-0.5l-0.3,0v-0.9h14v3.6h-1.5l0-0.3c-0.1-1.3-0.2-2-0.3-2.1c-0.1-0.1-0.9-0.2-2.2-0.2h-4.5V98l3.7,0
+    		c0.8,0,1.3,0,1.5-0.1c0.2-0.1,0.3-0.5,0.3-1.3l0-0.2h1.1v4.5H215l0-0.2c0-0.7-0.1-1.1-0.3-1.2c-0.2-0.1-0.7-0.2-1.5-0.2h-3.7v6.5
+    		c0,1.1,0.1,1.7,0.4,2c0.3,0.3,0.9,0.4,2,0.4h2.2c1.6,0,2.5-0.1,2.8-0.2c0.2-0.2,0.4-0.9,0.4-2.1l0-0.2h1.5V109.1z" /><path d="M238.8,108.6c-2.6,0.7-4.8,1-6.7,1c-3,0-5.4-1-7.2-2.9c-1.8-2-2.7-4.6-2.7-7.9c0-3.4,0.9-6,2.6-7.9
+    		c1.8-1.9,4.2-2.8,7.4-2.8c1.1,0,2.2,0.1,3.3,0.3c1.1,0.2,2.2,0.4,3.2,0.8v3.7h-1.5l0-0.3c0-0.2,0-0.5,0-0.8c0-0.9-0.4-1.5-1.3-2
+    		c-0.8-0.5-2-0.7-3.5-0.7c-2.3,0-4,0.9-5.2,2.6c-1.2,1.7-1.8,4.2-1.8,7.3c0,3,0.7,5.3,2.1,7c1.4,1.7,3.3,2.5,5.7,2.5
+    		c0.7,0,1.7-0.2,2.9-0.5v-4c0-1.3-0.1-2-0.3-2.2c-0.2-0.2-0.9-0.4-2-0.5l-0.2,0v-0.9h8v0.9l-0.2,0c-1.1,0.1-1.8,0.2-2,0.5
+    		c-0.2,0.2-0.3,1-0.3,2.2V108.6z" /><path d="M251.5,108.3v0.9h-8v-0.9l0.3,0c1.1-0.1,1.8-0.2,2-0.5c0.2-0.2,0.3-1,0.3-2.2V92.3c0-1.2-0.1-2-0.3-2.2
+    		c-0.2-0.2-0.9-0.4-2-0.5l-0.3,0v-0.9h8v0.9l-0.3,0c-1.1,0.1-1.8,0.2-2,0.5c-0.2,0.2-0.3,1-0.3,2.2v13.3c0,1.2,0.1,2,0.3,2.2
+    		c0.2,0.2,0.9,0.4,2,0.5L251.5,108.3z" /><path d="M255.2,108.7v-3.9h1.5l0,0.2c0,0.5,0,0.8,0,1c0,0.7,0.3,1.3,0.9,1.6c1,0.6,2.1,0.9,3.2,0.9c1.2,0,2.2-0.3,2.9-1
+    		c0.7-0.7,1-1.7,1-2.9c0-1-0.2-1.9-0.7-2.5c-0.4-0.6-1.3-1.3-2.6-2l-1.5-0.8c-3.1-1.8-4.7-3.7-4.7-5.8c0-1.6,0.6-2.9,1.7-3.9
+    		c1.1-1,2.5-1.5,4.3-1.5c0.7,0,1.5,0.1,2.4,0.2c0.9,0.1,1.8,0.4,2.8,0.7v3.6h-1.5l0-0.2c0-0.5,0-0.9,0-1.1c0-0.8-0.3-1.3-0.8-1.7
+    		c-0.6-0.4-1.4-0.5-2.6-0.5c-1,0-1.8,0.3-2.4,1c-0.6,0.7-0.9,1.5-0.9,2.6c0,0.9,0.2,1.7,0.6,2.2c0.4,0.6,1.2,1.2,2.3,1.8l1.5,0.8
+    		c2,1.1,3.4,2.1,4.1,3c0.7,0.8,1.1,1.9,1.1,3.2c0,1.7-0.6,3.1-1.9,4.3c-1.3,1.1-2.9,1.7-4.8,1.7c-1.1,0-2.1-0.1-3.1-0.2
+    		C256.9,109.3,256,109,255.2,108.7z" /><path d="M285.7,109.1h-14.8v-0.9l0.3,0c1.1-0.1,1.8-0.2,2-0.5c0.2-0.2,0.3-1,0.3-2.2V92.3c0-1.2-0.1-2-0.3-2.2
+    		c-0.2-0.2-0.9-0.4-2-0.5l-0.3,0v-0.9h8v0.9l-0.3,0c-1.1,0.1-1.8,0.2-2,0.5c-0.2,0.2-0.3,1-0.3,2.2v13.3c0,1.2,0.1,1.9,0.3,2.1
+    		c0.2,0.2,0.9,0.3,2.1,0.3h2.1c1.7,0,2.6-0.1,2.9-0.3c0.2-0.2,0.4-1,0.5-2.3l0-0.3h1.5V109.1z" /><path d="M292.7,102.8l-1.2,2.7c-0.5,1.1-0.7,1.8-0.7,2.1c0,0.4,0.6,0.6,1.8,0.6h0.2v0.9h-5.3v-0.9l0.3,0c0.8,0,1.3-0.1,1.4-0.3
+    		c0.2-0.2,0.5-1,1.2-2.4l7.2-17.2h1l7.2,17.2c0.6,1.2,1,2,1.2,2.2c0.2,0.2,0.7,0.4,1.4,0.4l0.3,0v0.9H301v-0.9h0.2
+    		c1.3,0,1.9-0.2,1.9-0.6c0-0.5-0.2-1.3-0.6-2.2l-1.1-2.7H292.7z M293.1,101.7h7.8l-3.9-9.3L293.1,101.7z" /><path d="M317.9,89.8h-3.3c-0.8,0-1.4,0-2,0.1c-0.4,0.1-0.6,0.4-0.6,1c0,0.5,0,0.9,0,1.2l0,0.3h-1.5v-3.7h17.6v3.7h-1.5l0-0.3
+    		c0-0.3,0-0.7,0-1.2c0-0.6-0.2-1-0.6-1c-0.6-0.1-1.2-0.1-2-0.1h-3.3v15.8c0,1.2,0.1,2,0.3,2.2c0.2,0.3,0.9,0.4,2,0.5l0.6,0v0.9H315
+    		v-0.9l0.6,0c1.1-0.1,1.8-0.2,2-0.5c0.2-0.3,0.3-1,0.3-2.2V89.8z" /><path d="M338.8,108.3v0.9h-8v-0.9l0.3,0c1.1-0.1,1.8-0.2,2-0.5c0.2-0.2,0.3-1,0.3-2.2V92.3c0-1.2-0.1-2-0.3-2.2
+    		c-0.2-0.2-0.9-0.4-2-0.5l-0.3,0v-0.9h8v0.9l-0.3,0c-1.1,0.1-1.8,0.2-2,0.5c-0.2,0.2-0.3,1-0.3,2.2v13.3c0,1.2,0.1,2,0.3,2.2
+    		c0.2,0.2,0.9,0.4,2,0.5L338.8,108.3z" /><path d="M350.5,109.4l-7-17.1c-0.6-1.4-1-2.2-1.2-2.4c-0.2-0.2-0.6-0.3-1.2-0.4l-0.3,0v-0.9h7.4v0.9H348c-1.4,0-2.1,0.2-2.1,0.5
+    		c0,0.1,0.3,0.9,0.8,2.3l5.3,12.9l5-12.9c0.1-0.3,0.2-0.5,0.3-0.7c0.3-0.8,0.4-1.2,0.4-1.5c0-0.4-0.7-0.6-2-0.6h-0.3v-0.9h5.3v0.9
+    		l-0.3,0c-0.6,0-1,0.1-1.2,0.3c-0.1,0.2-0.5,1-1.1,2.4l-6.6,17.1H350.5z" /><path d="M377.4,109.1h-14.8v-0.9l0.3,0c1.1-0.1,1.8-0.2,2-0.5c0.2-0.2,0.3-1,0.3-2.2V92.3c0-1.2-0.1-2-0.3-2.2
+    		c-0.2-0.2-0.9-0.4-2-0.5l-0.3,0v-0.9h14v3.6h-1.5l0-0.3c-0.1-1.3-0.2-2-0.3-2.1c-0.1-0.1-0.9-0.2-2.2-0.2h-4.5V98l3.7,0
+    		c0.8,0,1.3,0,1.5-0.1c0.2-0.1,0.3-0.5,0.3-1.3l0-0.2h1.1v4.5h-1.1l0-0.2c0-0.7-0.1-1.1-0.3-1.2c-0.2-0.1-0.7-0.2-1.5-0.2h-3.7v6.5
+    		c0,1.1,0.1,1.7,0.4,2c0.3,0.3,0.9,0.4,2,0.4h2.2c1.6,0,2.5-0.1,2.8-0.2c0.2-0.2,0.4-0.9,0.4-2.1l0-0.2h1.5V109.1z" /><path d="M191.3,136.8l-1.2,2.7c-0.5,1.1-0.7,1.8-0.7,2.1c0,0.4,0.6,0.6,1.8,0.6h0.2v0.9h-5.3v-0.9l0.3,0c0.8,0,1.3-0.1,1.4-0.3
+    		c0.2-0.2,0.5-1,1.2-2.4l7.2-17.2h1l7.2,17.2c0.6,1.2,1,2,1.2,2.2c0.2,0.2,0.7,0.4,1.4,0.4l0.3,0v0.9h-7.6v-0.9h0.2
+    		c1.3,0,1.9-0.2,1.9-0.6c0-0.5-0.2-1.3-0.6-2.2l-1.1-2.7H191.3z M191.7,135.7h7.8l-3.9-9.3L191.7,135.7z" /><path d="M210.3,142.7v-3.9h1.5l0,0.2c0,0.5,0,0.8,0,1c0,0.7,0.3,1.3,0.9,1.6c1,0.6,2.1,0.9,3.2,0.9c1.2,0,2.2-0.3,2.9-1
+    		c0.7-0.7,1-1.7,1-2.9c0-1-0.2-1.9-0.7-2.5s-1.3-1.3-2.6-2l-1.5-0.8c-3.1-1.8-4.7-3.7-4.7-5.8c0-1.6,0.6-2.9,1.7-3.9
+    		c1.1-1,2.5-1.5,4.3-1.5c0.7,0,1.5,0.1,2.4,0.2c0.9,0.1,1.8,0.4,2.8,0.7v3.6H220l0-0.2c0-0.5,0-0.9,0-1.1c0-0.8-0.3-1.3-0.8-1.7
+    		c-0.6-0.4-1.4-0.5-2.6-0.5c-1,0-1.8,0.3-2.4,1c-0.6,0.7-0.9,1.5-0.9,2.6c0,0.9,0.2,1.7,0.6,2.2c0.4,0.6,1.2,1.2,2.3,1.8l1.5,0.8
+    		c2,1.1,3.4,2.1,4.1,3c0.7,0.8,1.1,1.9,1.1,3.2c0,1.7-0.6,3.1-1.9,4.3c-1.3,1.1-2.9,1.7-4.8,1.7c-1.1,0-2.1-0.1-3.1-0.2
+    		C212,143.3,211.1,143,210.3,142.7z" /><path d="M227,142.7v-3.9h1.5l0,0.2c0,0.5,0,0.8,0,1c0,0.7,0.3,1.3,0.9,1.6c1,0.6,2.1,0.9,3.2,0.9c1.2,0,2.2-0.3,2.9-1
+    		c0.7-0.7,1-1.7,1-2.9c0-1-0.2-1.9-0.7-2.5s-1.3-1.3-2.6-2l-1.5-0.8c-3.1-1.8-4.7-3.7-4.7-5.8c0-1.6,0.6-2.9,1.7-3.9
+    		c1.1-1,2.5-1.5,4.3-1.5c0.7,0,1.5,0.1,2.4,0.2c0.9,0.1,1.8,0.4,2.8,0.7v3.6h-1.5l0-0.2c0-0.5,0-0.9,0-1.1c0-0.8-0.3-1.3-0.8-1.7
+    		c-0.6-0.4-1.4-0.5-2.6-0.5c-1,0-1.8,0.3-2.4,1c-0.6,0.7-0.9,1.5-0.9,2.6c0,0.9,0.2,1.7,0.6,2.2c0.4,0.6,1.2,1.2,2.3,1.8l1.5,0.8
+    		c2,1.1,3.4,2.1,4.1,3c0.7,0.8,1.1,1.9,1.1,3.2c0,1.7-0.6,3.1-1.9,4.3c-1.3,1.1-2.9,1.7-4.8,1.7c-1.1,0-2.1-0.1-3.1-0.2
+    		C228.7,143.3,227.8,143,227,142.7z" /><path d="M257.5,143.1h-14.8v-0.9l0.3,0c1.1-0.1,1.8-0.2,2-0.5c0.2-0.2,0.3-1,0.3-2.2v-13.3c0-1.2-0.1-2-0.3-2.2
+    		c-0.2-0.2-0.9-0.4-2-0.5l-0.3,0v-0.9h14v3.6h-1.5l0-0.3c-0.1-1.3-0.2-2-0.3-2.1c-0.1-0.1-0.9-0.2-2.2-0.2h-4.5v8.2l3.7,0
+    		c0.8,0,1.3,0,1.5-0.1c0.2-0.1,0.3-0.5,0.3-1.3l0-0.2h1.1v4.5h-1.1l0-0.2c0-0.7-0.1-1.1-0.3-1.2c-0.2-0.1-0.7-0.2-1.5-0.2h-3.7v6.5
+    		c0,1.1,0.1,1.7,0.4,2c0.3,0.3,0.9,0.4,2,0.4h2.2c1.6,0,2.5-0.1,2.8-0.2c0.2-0.2,0.4-0.9,0.4-2.1l0-0.2h1.5V143.1z" /><path d="M260.2,123.5v-0.9h5.9l6.1,14.9l6-14.9h5.1v0.9l-0.3,0c-1.1,0.1-1.8,0.2-2,0.5c-0.2,0.2-0.3,1-0.3,2.2v13.3
+    		c0,1.2,0.1,2,0.3,2.2c0.2,0.2,0.9,0.4,2,0.5l0.3,0v0.9h-7.8v-0.9l0.2,0c1.1-0.1,1.8-0.2,2-0.5c0.2-0.2,0.3-1,0.3-2.2v-14.1l-6.4,16
+    		h-1l-6.3-16.2v14.3c0,1.2,0.1,2,0.3,2.2c0.2,0.2,0.9,0.4,2,0.5l0.3,0v0.9h-6.6v-0.9l0.3,0c1.1-0.1,1.8-0.2,2-0.5
+    		c0.2-0.2,0.3-1,0.3-2.2v-13.3c0-1.2-0.1-2-0.3-2.2c-0.2-0.2-0.9-0.4-2-0.5L260.2,123.5z" /><path d="M295.4,132.5c1.7,0.3,3,0.9,4,1.9c1,1,1.4,2.2,1.4,3.6c0,1.7-0.6,3-1.7,3.9c-1.1,0.8-2.9,1.3-5.2,1.3H286v-0.9l0.3,0
+    		c1.1-0.1,1.8-0.2,2-0.5c0.2-0.2,0.3-1,0.3-2.2v-13.3c0-1.2-0.1-2-0.3-2.2c-0.2-0.2-0.9-0.4-2-0.5l-0.3,0v-0.9h8.3
+    		c1.9,0,3.3,0.4,4.2,1.2c1,0.8,1.5,1.9,1.5,3.4c0,1.2-0.4,2.2-1.1,3.1C298,131.2,296.9,132,295.4,132.5z M291.4,132.1h0.8
+    		c1.6,0,2.8-0.4,3.6-1.1c0.8-0.8,1.2-1.9,1.2-3.4c0-1.4-0.4-2.4-1.1-3c-0.7-0.6-2-0.9-3.8-0.9h-0.7V132.1z M291.4,133v6.6
+    		c0,1.4,0.1,2.2,0.3,2.3c0.4,0.2,1.1,0.4,1.9,0.4c1.2,0,2.2-0.4,2.9-1.1c0.8-0.8,1.1-1.8,1.1-3C297.8,134.7,295.7,133,291.4,133z" /><path d="M319.5,143.1h-14.8v-0.9l0.3,0c1.1-0.1,1.8-0.2,2-0.5c0.2-0.2,0.3-1,0.3-2.2v-13.3c0-1.2-0.1-2-0.3-2.2
+    		c-0.2-0.2-0.9-0.4-2-0.5l-0.3,0v-0.9h8v0.9l-0.3,0c-1.1,0.1-1.8,0.2-2,0.5c-0.2,0.2-0.3,1-0.3,2.2v13.3c0,1.2,0.1,1.9,0.3,2.1
+    		c0.2,0.2,0.9,0.3,2.1,0.3h2.1c1.7,0,2.6-0.1,2.9-0.3c0.2-0.2,0.4-1,0.5-2.3l0-0.3h1.5V143.1z" /><path d="M329.3,134.1l-4.7-7.7c-1-1.6-1.5-2.5-1.6-2.6c-0.1-0.1-0.6-0.2-1.4-0.2l-0.3,0v-0.9h7.9v0.9h-0.3c-1.3,0-2,0.2-2,0.4
+    		c0,0.3,0.4,1,1.1,2.4l3.8,6.5l4-6.4c0.8-1.3,1.2-2.1,1.2-2.4c0-0.3-0.6-0.5-1.9-0.5h-0.2v-0.9h5.5v0.9l-0.3,0
+    		c-0.9,0.1-1.4,0.1-1.6,0.3c-0.1,0.1-0.7,1-1.7,2.5l-4.8,7.7v5.5c0,1.3,0.1,2,0.3,2.2c0.2,0.2,0.9,0.4,2,0.5l0.3,0v0.9h-8v-0.9
+    		l0.2,0c1.1-0.1,1.8-0.2,2-0.5c0.2-0.2,0.3-1,0.3-2.2V134.1z" /></g><g class="logo-en"><g><path class="st4" d="M194.8,65.7l-5.1-8.2c-0.6-1-1-1.6-1.1-1.8c-0.4-0.8-0.9-1.3-1.5-1.3l-0.8-0.1l-0.3,0v-1.4h9.8v1.4h-0.2
+    			l-0.8,0c-0.7,0-1,0.2-1,0.5c0,0.3,0.4,1.2,1.3,2.6l3.8,6.3l3.9-6.3c0.9-1.4,1.3-2.2,1.3-2.6c0-0.4-0.5-0.6-1.5-0.6h-0.3v-1.4h6.2
+    			v1.4l-0.3,0l-0.7,0.1c-0.6,0.1-1.1,0.4-1.4,1l-1.3,2.1l-5.2,8.2V71l0.1,1.5c0,0.6,0.1,1,0.3,1.2c0.2,0.1,0.8,0.3,1.8,0.3l0.3,0
+    			v1.4h-9.6V74l0.3,0c1-0.1,1.6-0.2,1.8-0.3c0.2-0.1,0.3-0.5,0.3-1.2l0.1-1.5V65.7z" /><path class="st4" d="M222.9,75.4v-3.1c-1.4,2.3-3.3,3.5-5.7,3.5c-1.5,0-2.7-0.5-3.5-1.4c-0.8-0.9-1.3-2.2-1.3-3.9v-7.4l-0.1-1.5
+    			c0-0.6-0.1-1-0.3-1.2c-0.2-0.1-0.8-0.2-1.8-0.3l-0.3,0v-1.4h6.9V70c0,2,0.7,3.1,2.1,3.1c1.4,0,2.7-0.8,3.9-2.5v-7.5l-0.1-1.5
+    			c0-0.6-0.1-1-0.3-1.2c-0.2-0.1-0.8-0.2-1.8-0.3l-0.3,0v-1.4h6.9V71l0.1,1.5c0,0.6,0.1,1,0.3,1.2c0.2,0.1,0.8,0.3,1.8,0.3l0.3,0
+    			v1.4H222.9z" /><path class="st4" d="M239.2,67.4V71l0.1,1.5c0,0.6,0.1,1,0.3,1.2c0.2,0.2,0.7,0.3,1.4,0.3l0.3,0v1.4h-9V74l0.3,0
+    			c1-0.1,1.5-0.2,1.8-0.3c0.2-0.1,0.3-0.5,0.3-1.2l0.1-1.5V55.8l-0.1-1.5c0-0.6-0.1-1-0.3-1.2c-0.2-0.1-0.8-0.2-1.8-0.3l-0.3,0v-1.4
+    			h6.9v15h0.8l3.7-3.4c1.4-1.3,2.1-2.1,2.1-2.5c0-0.2-0.2-0.3-0.7-0.3l-0.6,0h-0.3v-1.4h6.6v1.4l-0.3,0c-0.8,0.1-1.4,0.1-1.6,0.2
+    			c-0.3,0.1-0.7,0.4-1.3,0.9l-2,1.8l-2.2,2.1l4.6,5.8l1.4,1.6c0.5,0.5,0.9,0.9,1.1,1c0.3,0.1,0.8,0.2,1.4,0.3l0.3,0v1.4h-6.7l-5.6-8
+    			H239.2z" /><path class="st4" d="M263.2,75.8c-2.6,0-4.7-0.8-6.2-2.4c-1.5-1.6-2.3-3.7-2.3-6.4c0-2.7,0.8-4.8,2.3-6.4c1.5-1.6,3.7-2.3,6.4-2.3
+    			c2.7,0,4.8,0.8,6.3,2.3c1.5,1.6,2.3,3.7,2.3,6.4c0,2.7-0.8,4.9-2.3,6.4C268.1,75,266,75.8,263.2,75.8z M263.3,74.2
+    			c2.5,0,3.8-2.4,3.8-7.2c0-4.7-1.2-7.1-3.7-7.1c-2.5,0-3.7,2.4-3.7,7.1C259.6,71.8,260.9,74.2,263.3,74.2z" /><path class="st4" d="M281.9,61.9c1.4-2.3,3.3-3.5,5.7-3.5c1.5,0,2.7,0.5,3.5,1.4c0.8,0.9,1.3,2.2,1.3,3.9V71l0.1,1.5
+    			c0,0.6,0.1,1,0.3,1.2c0.2,0.1,0.8,0.3,1.8,0.3l0.3,0v1.4h-9.4V74l0.3,0c1-0.1,1.6-0.2,1.8-0.3c0.2-0.1,0.3-0.5,0.3-1.2l0.1-1.5
+    			v-6.9c0-1.2-0.1-2-0.4-2.4c-0.3-0.4-0.8-0.6-1.6-0.6c-1.4,0-2.7,0.8-4,2.5V71l0.1,1.5c0,0.6,0.1,1,0.3,1.2
+    			c0.2,0.1,0.8,0.3,1.8,0.3l0.3,0v1.4H275V74l0.3,0c1-0.1,1.5-0.2,1.8-0.3c0.2-0.1,0.3-0.5,0.3-1.2l0.1-1.5v-7.9l-0.1-1.5
+    			c0-0.6-0.1-1-0.3-1.2c-0.2-0.1-0.8-0.2-1.8-0.3l-0.3,0v-1.4h6.9V61.9z" /></g></g><g class="logo-fr"><path d="M181.1,65.6l-1.2,2.7c-0.5,1.1-0.7,1.8-0.7,2.1c0,0.4,0.6,0.6,1.8,0.6h0.2v0.9h-5.3v-0.9l0.3,0c0.8,0,1.3-0.1,1.4-0.3
+    		c0.2-0.2,0.5-1,1.2-2.4l7.2-17.2h1l7.2,17.2c0.6,1.2,1,2,1.2,2.2c0.2,0.2,0.7,0.4,1.4,0.4l0.3,0v0.9h-7.6v-0.9h0.2
+    		c1.3,0,1.9-0.2,1.9-0.6c0-0.5-0.2-1.3-0.6-2.2l-1.1-2.7H181.1z M181.6,64.5h7.8l-3.9-9.3L181.6,64.5z" /><path d="M200.1,71.5v-3.9h1.5l0,0.2c0,0.5,0,0.8,0,1c0,0.7,0.3,1.3,0.9,1.6c1,0.6,2.1,0.9,3.2,0.9c1.2,0,2.2-0.3,2.9-1
+    		c0.7-0.7,1-1.7,1-2.9c0-1-0.2-1.9-0.7-2.5s-1.3-1.3-2.6-2l-1.5-0.8c-3.1-1.8-4.7-3.7-4.7-5.8c0-1.6,0.6-2.9,1.7-3.9
+    		c1.1-1,2.5-1.5,4.3-1.5c0.7,0,1.5,0.1,2.4,0.2c0.9,0.1,1.8,0.4,2.8,0.7v3.6h-1.5l0-0.2c0-0.5,0-0.9,0-1.1c0-0.8-0.3-1.3-0.8-1.7
+    		c-0.6-0.4-1.4-0.5-2.6-0.5c-1,0-1.8,0.3-2.4,1c-0.6,0.7-0.9,1.5-0.9,2.6c0,0.9,0.2,1.7,0.6,2.2c0.4,0.6,1.2,1.2,2.3,1.8l1.5,0.8
+    		c2,1.1,3.4,2.1,4.1,3c0.7,0.8,1.1,1.9,1.1,3.2c0,1.7-0.6,3.1-1.9,4.3c-1.3,1.1-2.9,1.7-4.8,1.7c-1.1,0-2.1-0.1-3.1-0.2
+    		C201.8,72.1,200.9,71.8,200.1,71.5z" /><path d="M216.8,71.5v-3.9h1.5l0,0.2c0,0.5,0,0.8,0,1c0,0.7,0.3,1.3,0.9,1.6c1,0.6,2.1,0.9,3.2,0.9c1.2,0,2.2-0.3,2.9-1
+    		c0.7-0.7,1-1.7,1-2.9c0-1-0.2-1.9-0.7-2.5c-0.4-0.6-1.3-1.3-2.6-2l-1.5-0.8c-3.1-1.8-4.7-3.7-4.7-5.8c0-1.6,0.6-2.9,1.7-3.9
+    		c1.1-1,2.5-1.5,4.3-1.5c0.7,0,1.5,0.1,2.4,0.2c0.9,0.1,1.8,0.4,2.8,0.7v3.6h-1.5l0-0.2c0-0.5,0-0.9,0-1.1c0-0.8-0.3-1.3-0.8-1.7
+    		c-0.6-0.4-1.4-0.5-2.6-0.5c-1,0-1.8,0.3-2.4,1c-0.6,0.7-0.9,1.5-0.9,2.6c0,0.9,0.2,1.7,0.6,2.2c0.4,0.6,1.2,1.2,2.3,1.8l1.5,0.8
+    		c2,1.1,3.4,2.1,4.1,3c0.7,0.8,1.1,1.9,1.1,3.2c0,1.7-0.6,3.1-1.9,4.3c-1.3,1.1-2.9,1.7-4.8,1.7c-1.1,0-2.1-0.1-3.1-0.2
+    		C218.5,72.1,217.7,71.8,216.8,71.5z" /><path d="M247.3,71.9h-14.8v-0.9l0.3,0c1.1-0.1,1.8-0.2,2-0.5c0.2-0.2,0.3-1,0.3-2.2V55c0-1.2-0.1-2-0.3-2.2c-0.2-0.2-0.9-0.4-2-0.5
+    		l-0.3,0v-0.9h14V55H245l0-0.3c-0.1-1.3-0.2-2-0.3-2.1c-0.1-0.1-0.9-0.2-2.2-0.2H238v8.2l3.7,0c0.8,0,1.3,0,1.5-0.1
+    		c0.2-0.1,0.3-0.5,0.3-1.3l0-0.2h1.1v4.5h-1.1l0-0.2c0-0.7-0.1-1.1-0.3-1.2c-0.2-0.1-0.7-0.2-1.5-0.2H238v6.5c0,1.1,0.1,1.7,0.4,2
+    		c0.3,0.3,0.9,0.4,2,0.4h2.2c1.6,0,2.5-0.1,2.8-0.2c0.2-0.2,0.4-0.9,0.4-2.1l0-0.2h1.5V71.9z" /><path d="M250,52.3v-0.9h5.9l6.1,14.9l6-14.9h5.1v0.9l-0.3,0c-1.1,0.1-1.8,0.2-2,0.5c-0.2,0.2-0.3,1-0.3,2.2v13.3
+    		c0,1.2,0.1,2,0.3,2.2c0.2,0.2,0.9,0.4,2,0.5l0.3,0v0.9h-7.8v-0.9l0.2,0c1.1-0.1,1.8-0.2,2-0.5c0.2-0.2,0.3-1,0.3-2.2V54.3l-6.4,16
+    		h-1l-6.3-16.2v14.3c0,1.2,0.1,2,0.3,2.2c0.2,0.2,0.9,0.4,2,0.5l0.3,0v0.9H250v-0.9l0.3,0c1.1-0.1,1.8-0.2,2-0.5
+    		c0.2-0.2,0.3-1,0.3-2.2V55c0-1.2-0.1-2-0.3-2.2c-0.2-0.2-0.9-0.4-2-0.5L250,52.3z" /><path d="M285.2,61.3c1.7,0.3,3,0.9,4,1.9c1,1,1.4,2.2,1.4,3.6c0,1.7-0.6,3-1.7,3.9c-1.1,0.8-2.9,1.3-5.2,1.3h-7.9v-0.9l0.3,0
+    		c1.1-0.1,1.8-0.2,2-0.5c0.2-0.2,0.3-1,0.3-2.2V55c0-1.2-0.1-2-0.3-2.2c-0.2-0.2-0.9-0.4-2-0.5l-0.3,0v-0.9h8.3
+    		c1.9,0,3.3,0.4,4.2,1.2c1,0.8,1.5,1.9,1.5,3.4c0,1.2-0.4,2.2-1.1,3.1C287.9,60,286.7,60.8,285.2,61.3z M281.2,60.9h0.8
+    		c1.6,0,2.8-0.4,3.6-1.1c0.8-0.8,1.2-1.9,1.2-3.4c0-1.4-0.4-2.4-1.1-3c-0.7-0.6-2-0.9-3.8-0.9h-0.7V60.9z M281.2,61.8v6.6
+    		c0,1.4,0.1,2.2,0.3,2.3c0.4,0.2,1.1,0.4,1.9,0.4c1.2,0,2.2-0.4,2.9-1.1c0.8-0.8,1.1-1.8,1.1-3C287.6,63.5,285.5,61.8,281.2,61.8z" /><path d="M309.3,71.9h-14.8v-0.9l0.3,0c1.1-0.1,1.8-0.2,2-0.5c0.2-0.2,0.3-1,0.3-2.2V55c0-1.2-0.1-2-0.3-2.2c-0.2-0.2-0.9-0.4-2-0.5
+    		l-0.3,0v-0.9h8v0.9l-0.3,0c-1.1,0.1-1.8,0.2-2,0.5c-0.2,0.2-0.3,1-0.3,2.2v13.3c0,1.2,0.1,1.9,0.3,2.1c0.2,0.2,0.9,0.3,2.1,0.3h2.1
+    		c1.7,0,2.6-0.1,2.9-0.3c0.2-0.2,0.4-1,0.5-2.3l0-0.3h1.5V71.9z" /><path d="M326.4,71.9h-14.8v-0.9l0.3,0c1.1-0.1,1.8-0.2,2-0.5c0.2-0.2,0.3-1,0.3-2.2V55c0-1.2-0.1-2-0.3-2.2c-0.2-0.2-0.9-0.4-2-0.5
+    		l-0.3,0v-0.9h14V55h-1.5l0-0.3c-0.1-1.3-0.2-2-0.3-2.1c-0.1-0.1-0.9-0.2-2.2-0.2h-4.5v8.2l3.7,0c0.8,0,1.3,0,1.5-0.1
+    		c0.2-0.1,0.3-0.5,0.3-1.3l0-0.2h1.1v4.5h-1.1l0-0.2c0-0.7-0.1-1.1-0.3-1.2c-0.2-0.1-0.7-0.2-1.5-0.2h-3.7v6.5c0,1.1,0.1,1.7,0.4,2
+    		c0.3,0.3,0.9,0.4,2,0.4h2.2c1.6,0,2.5-0.1,2.8-0.2c0.2-0.2,0.4-0.9,0.4-2.1l0-0.2h1.5V71.9z M319.8,45.7h3.2l-4.9,4.1h-1.3
+    		L319.8,45.7z" /><path d="M343.9,71.9h-14.8v-0.9l0.3,0c1.1-0.1,1.8-0.2,2-0.5c0.2-0.2,0.3-1,0.3-2.2V55c0-1.2-0.1-2-0.3-2.2c-0.2-0.2-0.9-0.4-2-0.5
+    		l-0.3,0v-0.9h14V55h-1.5l0-0.3c-0.1-1.3-0.2-2-0.3-2.1c-0.1-0.1-0.9-0.2-2.2-0.2h-4.5v8.2l3.7,0c0.8,0,1.3,0,1.5-0.1
+    		c0.2-0.1,0.3-0.5,0.3-1.3l0-0.2h1.1v4.5h-1.1l0-0.2c0-0.7-0.1-1.1-0.3-1.2c-0.2-0.1-0.7-0.2-1.5-0.2h-3.7v6.5c0,1.1,0.1,1.7,0.4,2
+    		c0.3,0.3,0.9,0.4,2,0.4h2.2c1.6,0,2.5-0.1,2.8-0.2c0.2-0.2,0.4-0.9,0.4-2.1l0-0.2h1.5V71.9z" /><path d="M191.3,105.9h-14.8v-0.9l0.3,0c1.1-0.1,1.8-0.2,2-0.5c0.2-0.2,0.3-1,0.3-2.2V89c0-1.2-0.1-2-0.3-2.2
+    		c-0.2-0.2-0.9-0.4-2-0.5l-0.3,0v-0.9h8v0.9l-0.3,0c-1.1,0.1-1.8,0.2-2,0.5c-0.2,0.2-0.3,1-0.3,2.2v13.3c0,1.2,0.1,1.9,0.3,2.1
+    		c0.2,0.2,0.9,0.3,2.1,0.3h2.1c1.7,0,2.6-0.1,2.9-0.3c0.2-0.2,0.4-1,0.5-2.3l0-0.3h1.5V105.9z" /><path d="M208.5,105.9h-14.8v-0.9l0.3,0c1.1-0.1,1.8-0.2,2-0.5c0.2-0.2,0.3-1,0.3-2.2V89c0-1.2-0.1-2-0.3-2.2
+    		c-0.2-0.2-0.9-0.4-2-0.5l-0.3,0v-0.9h14V89h-1.5l0-0.3c-0.1-1.3-0.2-2-0.3-2.1c-0.1-0.1-0.9-0.2-2.2-0.2h-4.5v8.2l3.7,0
+    		c0.8,0,1.3,0,1.5-0.1c0.2-0.1,0.3-0.5,0.3-1.3l0-0.2h1.1v4.5h-1.1l0-0.2c0-0.7-0.1-1.1-0.3-1.2c-0.2-0.1-0.7-0.2-1.5-0.2h-3.7v6.5
+    		c0,1.1,0.1,1.7,0.4,2c0.3,0.3,0.9,0.4,2,0.4h2.2c1.6,0,2.5-0.1,2.8-0.2c0.2-0.2,0.4-0.9,0.4-2.1l0-0.2h1.5V105.9z" /><path d="M228.6,105.4c-2.6,0.7-4.8,1-6.7,1c-3,0-5.4-1-7.2-2.9c-1.8-2-2.7-4.6-2.7-7.9c0-3.4,0.9-6,2.6-7.9
+    		c1.8-1.9,4.2-2.8,7.4-2.8c1.1,0,2.2,0.1,3.3,0.3c1.1,0.2,2.2,0.4,3.2,0.8v3.7H227l0-0.3c0-0.2,0-0.5,0-0.8c0-0.9-0.4-1.5-1.3-2
+    		c-0.8-0.5-2-0.7-3.5-0.7c-2.3,0-4,0.9-5.2,2.6c-1.2,1.7-1.8,4.2-1.8,7.3c0,3,0.7,5.3,2.1,7c1.4,1.7,3.3,2.5,5.7,2.5
+    		c0.7,0,1.7-0.2,2.9-0.5v-4c0-1.3-0.1-2-0.3-2.2c-0.2-0.2-0.9-0.4-2-0.5l-0.2,0v-0.9h8v0.9l-0.2,0c-1.1,0.1-1.8,0.2-2,0.5
+    		c-0.2,0.2-0.3,1-0.3,2.2V105.4z" /><path d="M241.4,105.1v0.9h-8v-0.9l0.3,0c1.1-0.1,1.8-0.2,2-0.5c0.2-0.2,0.3-1,0.3-2.2V89c0-1.2-0.1-2-0.3-2.2
+    		c-0.2-0.2-0.9-0.4-2-0.5l-0.3,0v-0.9h8v0.9l-0.3,0c-1.1,0.1-1.8,0.2-2,0.5c-0.2,0.2-0.3,1-0.3,2.2v13.3c0,1.2,0.1,2,0.3,2.2
+    		c0.2,0.2,0.9,0.4,2,0.5L241.4,105.1z" /><path d="M245,105.5v-3.9h1.5l0,0.2c0,0.5,0,0.8,0,1c0,0.7,0.3,1.3,0.9,1.6c1,0.6,2.1,0.9,3.2,0.9c1.2,0,2.2-0.3,2.9-1
+    		c0.7-0.7,1-1.7,1-2.9c0-1-0.2-1.9-0.7-2.5c-0.4-0.6-1.3-1.3-2.6-2l-1.5-0.8c-3.1-1.8-4.7-3.7-4.7-5.8c0-1.6,0.6-2.9,1.7-3.9
+    		c1.1-1,2.5-1.5,4.3-1.5c0.7,0,1.5,0.1,2.4,0.2c0.9,0.1,1.8,0.4,2.8,0.7v3.6h-1.5l0-0.2c0-0.5,0-0.9,0-1.1c0-0.8-0.3-1.3-0.8-1.7
+    		c-0.6-0.4-1.4-0.5-2.6-0.5c-1,0-1.8,0.3-2.4,1c-0.6,0.7-0.9,1.5-0.9,2.6c0,0.9,0.2,1.7,0.6,2.2c0.4,0.6,1.2,1.2,2.3,1.8l1.5,0.8
+    		c2,1.1,3.4,2.1,4.1,3c0.7,0.8,1.1,1.9,1.1,3.2c0,1.7-0.6,3.1-1.9,4.3c-1.3,1.1-2.9,1.7-4.8,1.7c-1.1,0-2.1-0.1-3.1-0.2
+    		C246.7,106,245.8,105.8,245,105.5z" /><path d="M275.5,105.9h-14.8v-0.9l0.3,0c1.1-0.1,1.8-0.2,2-0.5c0.2-0.2,0.3-1,0.3-2.2V89c0-1.2-0.1-2-0.3-2.2
+    		c-0.2-0.2-0.9-0.4-2-0.5l-0.3,0v-0.9h8v0.9l-0.3,0c-1.1,0.1-1.8,0.2-2,0.5c-0.2,0.2-0.3,1-0.3,2.2v13.3c0,1.2,0.1,1.9,0.3,2.1
+    		c0.2,0.2,0.9,0.3,2.1,0.3h2.1c1.7,0,2.6-0.1,2.9-0.3c0.2-0.2,0.4-1,0.5-2.3l0-0.3h1.5V105.9z" /><path d="M282.5,99.6l-1.2,2.7c-0.5,1.1-0.7,1.8-0.7,2.1c0,0.4,0.6,0.6,1.8,0.6h0.2v0.9h-5.3v-0.9l0.3,0c0.8,0,1.3-0.1,1.4-0.3
+    		c0.2-0.2,0.5-1,1.2-2.4l7.2-17.2h1l7.2,17.2c0.6,1.2,1,2,1.2,2.2c0.2,0.2,0.7,0.4,1.4,0.4l0.3,0v0.9h-7.6v-0.9h0.2
+    		c1.3,0,1.9-0.2,1.9-0.6c0-0.5-0.2-1.3-0.6-2.2l-1.1-2.7H282.5z M283,98.5h7.8l-3.9-9.3L283,98.5z" /><path d="M307.8,86.6h-3.3c-0.8,0-1.4,0-2,0.1c-0.4,0.1-0.6,0.4-0.6,1c0,0.5,0,0.9,0,1.2l0,0.3h-1.5v-3.7H318v3.7h-1.5l0-0.3
+    		c0-0.3,0-0.7,0-1.2c0-0.6-0.2-1-0.6-1c-0.6-0.1-1.2-0.1-2-0.1h-3.3v15.8c0,1.2,0.1,2,0.3,2.2c0.2,0.3,0.9,0.4,2,0.5l0.6,0v0.9h-8.7
+    		v-0.9l0.6,0c1.1-0.1,1.8-0.2,2-0.5c0.2-0.3,0.3-1,0.3-2.2V86.6z" /><path d="M328.6,105.1v0.9h-8v-0.9l0.3,0c1.1-0.1,1.8-0.2,2-0.5c0.2-0.2,0.3-1,0.3-2.2V89c0-1.2-0.1-2-0.3-2.2
+    		c-0.2-0.2-0.9-0.4-2-0.5l-0.3,0v-0.9h8v0.9l-0.3,0c-1.1,0.1-1.8,0.2-2,0.5c-0.2,0.2-0.3,1-0.3,2.2v13.3c0,1.2,0.1,2,0.3,2.2
+    		c0.2,0.2,0.9,0.4,2,0.5L328.6,105.1z" /><path d="M340.3,106.2l-7-17.1c-0.6-1.4-1-2.2-1.2-2.4c-0.2-0.2-0.6-0.3-1.2-0.4l-0.3,0v-0.9h7.4v0.9h-0.3c-1.4,0-2.1,0.2-2.1,0.5
+    		c0,0.1,0.3,0.9,0.8,2.3l5.3,12.9l5-12.9c0.1-0.3,0.2-0.5,0.3-0.7c0.3-0.8,0.4-1.2,0.4-1.5c0-0.4-0.7-0.6-2-0.6h-0.3v-0.9h5.3v0.9
+    		l-0.3,0c-0.6,0-1,0.1-1.2,0.3c-0.1,0.2-0.5,1-1.1,2.4l-6.6,17.1H340.3z" /><path d="M367.2,105.9h-14.8v-0.9l0.3,0c1.1-0.1,1.8-0.2,2-0.5c0.2-0.2,0.3-1,0.3-2.2V89c0-1.2-0.1-2-0.3-2.2
+    		c-0.2-0.2-0.9-0.4-2-0.5l-0.3,0v-0.9h14V89h-1.5l0-0.3c-0.1-1.3-0.2-2-0.3-2.1c-0.1-0.1-0.9-0.2-2.2-0.2h-4.5v8.2l3.7,0
+    		c0.8,0,1.3,0,1.5-0.1c0.2-0.1,0.3-0.5,0.3-1.3l0-0.2h1.1v4.5h-1.1l0-0.2c0-0.7-0.1-1.1-0.3-1.2c-0.2-0.1-0.7-0.2-1.5-0.2h-3.7v6.5
+    		c0,1.1,0.1,1.7,0.4,2c0.3,0.3,0.9,0.4,2,0.4h2.2c1.6,0,2.5-0.1,2.8-0.2c0.2-0.2,0.4-0.9,0.4-2.1l0-0.2h1.5V105.9z" /></g><g class="logo-fr"><g><path class="st4" d="M188.9,139.6v-3.1c-1.2,2.3-3.1,3.5-5.6,3.5c-1.9,0-3.5-0.7-4.6-2.2c-1.1-1.5-1.7-3.5-1.7-6.1
+    			c0-2.8,0.6-5,1.9-6.6c1.3-1.7,3-2.5,5.2-2.5c1.9,0,3.5,0.7,4.8,2.1v-4.6l-0.1-1.5c0-0.6-0.1-1-0.3-1.2c-0.2-0.1-0.8-0.2-1.8-0.3
+    			l-0.3,0v-1.4h6.9v19.6l0.1,1.5c0,0.6,0.1,1,0.3,1.2c0.2,0.1,0.8,0.3,1.8,0.3l0.3,0v1.4H188.9z M188.9,126.3
+    			c-1.2-1.1-2.3-1.6-3.4-1.6c-2.5,0-3.8,2.2-3.8,6.5c0,3.9,1.1,5.9,3.3,5.9c1.3,0,2.6-0.7,3.8-2.2V126.3z" /><path class="st4" d="M210.7,139.6v-3.1c-1.4,2.3-3.3,3.5-5.7,3.5c-1.5,0-2.7-0.5-3.5-1.4c-0.8-0.9-1.3-2.2-1.3-3.9v-7.4l-0.1-1.5
+    			c0-0.6-0.1-1-0.3-1.2c-0.2-0.1-0.8-0.2-1.8-0.3l-0.3,0V123h6.9v11.3c0,2,0.7,3.1,2.1,3.1c1.4,0,2.7-0.8,3.9-2.5v-7.5l-0.1-1.5
+    			c0-0.6-0.1-1-0.3-1.2c-0.2-0.1-0.8-0.2-1.8-0.3l-0.3,0V123h6.9v12.3l0.1,1.5c0,0.6,0.1,1,0.3,1.2c0.2,0.1,0.8,0.3,1.8,0.3l0.3,0
+    			v1.4H210.7z" /><path class="st4" d="M239.6,129.9l-5.1-8.2c-0.6-1-1-1.6-1.1-1.8c-0.4-0.8-0.9-1.3-1.5-1.3l-0.8-0.1l-0.3,0v-1.4h9.8v1.4h-0.2
+    			l-0.8,0c-0.7,0-1,0.2-1,0.5c0,0.3,0.4,1.2,1.3,2.6l3.8,6.3l3.9-6.3c0.9-1.4,1.3-2.2,1.3-2.6c0-0.4-0.5-0.6-1.5-0.6H247v-1.4h6.2
+    			v1.4l-0.3,0l-0.7,0.1c-0.6,0.1-1.1,0.4-1.4,1l-1.3,2.1l-5.2,8.2v5.3l0.1,1.5c0,0.6,0.1,1,0.3,1.2c0.2,0.1,0.8,0.3,1.8,0.3l0.3,0
+    			v1.4h-9.6v-1.4l0.3,0c1-0.1,1.6-0.2,1.8-0.3c0.2-0.1,0.3-0.5,0.3-1.2l0.1-1.5V129.9z" /><path class="st4" d="M267.7,139.6v-3.1c-1.4,2.3-3.3,3.5-5.7,3.5c-1.5,0-2.7-0.5-3.5-1.4c-0.8-0.9-1.3-2.2-1.3-3.9v-7.4l-0.1-1.5
+    			c0-0.6-0.1-1-0.3-1.2c-0.2-0.1-0.8-0.2-1.8-0.3l-0.3,0V123h6.9v11.3c0,2,0.7,3.1,2.1,3.1c1.4,0,2.7-0.8,3.9-2.5v-7.5l-0.1-1.5
+    			c0-0.6-0.1-1-0.3-1.2c-0.2-0.1-0.8-0.2-1.8-0.3l-0.3,0V123h6.9v12.3l0.1,1.5c0,0.6,0.1,1,0.3,1.2c0.2,0.1,0.8,0.3,1.8,0.3l0.3,0
+    			v1.4H267.7z" /><path class="st4" d="M284,131.6v3.6l0.1,1.5c0,0.6,0.1,1,0.3,1.2c0.2,0.2,0.7,0.3,1.4,0.3l0.3,0v1.4h-9v-1.4l0.3,0
+    			c1-0.1,1.5-0.2,1.8-0.3c0.2-0.1,0.3-0.5,0.3-1.2l0.1-1.5v-15.2l-0.1-1.5c0-0.6-0.1-1-0.3-1.2c-0.2-0.1-0.8-0.2-1.8-0.3l-0.3,0
+    			v-1.4h6.9v15h0.8l3.7-3.4c1.4-1.3,2.1-2.1,2.1-2.5c0-0.2-0.2-0.3-0.7-0.3l-0.6,0h-0.3V123h6.6v1.4l-0.3,0
+    			c-0.8,0.1-1.4,0.1-1.6,0.2c-0.3,0.1-0.7,0.4-1.3,0.9l-2,1.8l-2.2,2.1l4.6,5.8l1.4,1.6c0.5,0.5,0.9,0.9,1.1,1
+    			c0.3,0.1,0.8,0.2,1.4,0.3l0.3,0v1.4h-6.7l-5.6-8H284z" /><path class="st4" d="M308,140c-2.6,0-4.7-0.8-6.2-2.4c-1.5-1.6-2.3-3.7-2.3-6.4c0-2.7,0.8-4.8,2.3-6.4c1.5-1.6,3.7-2.3,6.4-2.3
+    			c2.7,0,4.8,0.8,6.3,2.3c1.5,1.6,2.3,3.7,2.3,6.4c0,2.7-0.8,4.9-2.3,6.4C312.9,139.2,310.8,140,308,140z M308.1,138.4
+    			c2.5,0,3.8-2.4,3.8-7.2c0-4.7-1.2-7.1-3.7-7.1c-2.5,0-3.7,2.4-3.7,7.1C304.5,136.1,305.7,138.4,308.1,138.4z" /><path class="st4" d="M326.7,126.1c1.4-2.3,3.3-3.5,5.7-3.5c1.5,0,2.7,0.5,3.5,1.4c0.8,0.9,1.3,2.2,1.3,3.9v7.4l0.1,1.5
+    			c0,0.6,0.1,1,0.3,1.2c0.2,0.1,0.8,0.3,1.8,0.3l0.3,0v1.4h-9.4v-1.4l0.3,0c1-0.1,1.6-0.2,1.8-0.3c0.2-0.1,0.3-0.5,0.3-1.2l0.1-1.5
+    			v-6.9c0-1.2-0.1-2-0.4-2.4c-0.3-0.4-0.8-0.6-1.6-0.6c-1.4,0-2.7,0.8-4,2.5v7.4l0.1,1.5c0,0.6,0.1,1,0.3,1.2
+    			c0.2,0.1,0.8,0.3,1.8,0.3l0.3,0v1.4h-9.4v-1.4l0.3,0c1-0.1,1.5-0.2,1.8-0.3c0.2-0.1,0.3-0.5,0.3-1.2l0.1-1.5v-7.9l-0.1-1.5
+    			c0-0.6-0.1-1-0.3-1.2c-0.2-0.1-0.8-0.2-1.8-0.3l-0.3,0V123h6.9V126.1z" /></g></g></svg>
+            </a>
+                          <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-collapse">
+            <span class="sr-only">Toggle navigation</span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
+              </div>
+
+                                                      <div class="header-right">
+                    <div class="header-right--contact">
+                        <a href="/contact">Contact</a>
+                    </div>
+                    <div class="region region-header">
+    <section class="language-switcher-language-url block block-language block-language-blocklanguage-interface clearfix" id="block-languageswitcher" role="navigation" data-block-plugin-id="language_block:language_interface">
+  
+    
+
+      <ul class="links"><li hreflang="en" data-drupal-link-system-path="node/69" class="en is-active" aria-current="page"><a href="/house-business/hansard/hansard-index-and-cumulative-volumes" class="language-link is-active" hreflang="en" data-drupal-link-system-path="node/69" aria-current="page">English</a></li><li hreflang="fr" data-drupal-link-system-path="node/69" class="fr"><a href="/fr/travaux-de-lassemblee/hansard/index-du-hansard-et-volumes-recapitulatifs" class="language-link" hreflang="fr" data-drupal-link-system-path="node/69">Français</a></li></ul>
+  </section>
+
+
+  </div>
+
+                  <div class="header-right--social">
+                      <a href="https://www.facebook.com/yukonlegislativeassembly/" name="facebook link" target="_blank">
+                        <svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                            <g id="Symbols" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                                <g id="header-right--social-fb" transform="translate(-1255.000000, -20.000000)" fill="#4368B1">
+                                    <g id="Group-4" transform="translate(1255.000000, 20.000000)">
+                                        <g id="Social-media-/-Facebook">
+                                            <path d="M18.6471902,0 L1.09647752,0 C0.490940241,0 -1.37061404e-05,0.490953947 -1.37061404e-05,1.09649123 L-1.37061404e-05,18.654057 C0.00752467105,19.2542489 0.496285636,19.7368421 1.09647752,19.7368421 L10.5537144,19.7368421 L10.5537144,12.1038925 L7.97970121,12.1038925 L7.97970121,9.11732456 L10.5427495,9.11732456 L10.5427495,6.92434211 C10.5427495,4.375 12.099767,2.98656798 14.3804687,2.98656798 C15.1482867,2.98355263 15.9155565,3.02288925 16.6789885,3.10444079 L16.6789885,5.76343202 L15.0986705,5.76343202 C13.8651179,5.76343202 13.626631,6.35142544 13.626631,7.21354167 L13.626631,9.11732456 L16.5844161,9.11732456 L16.2006442,12.1038925 L13.626631,12.1038925 L13.626631,19.7368421 L18.6471902,19.7368421 C19.2475192,19.7331414 19.7331277,19.2473958 19.7368284,18.6472039 L19.7368284,1.09649123 C19.7368284,0.493558114 19.2499863,0.00370065789 18.6471902,0" id="Fill-1"></path>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </svg>
+                      </a>
+                      <a href="https://twitter.com/yukonassembly" name="twitter link" target="_blank">
+                        <svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                            <g id="Symbols" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                                <g id="header-right--social-tw" transform="translate(-1285.000000, -20.000000)">
+                                    <g id="Group-4" transform="translate(1255.000000, 20.000000)">
+                                        <g id="Social-media-/-Twitter" transform="translate(30.000000, 0.000000)">
+                                            <g id="Group-5">
+                                                <path d="M17.2697368,19.7368421 L2.46710526,19.7368421 C1.10457785,19.7368421 0,18.6322643 0,17.2697368 L0,2.46710526 C0,1.10457785 1.10457785,0 2.46710526,0 L17.2697368,0 C18.6322643,0 19.7368421,1.10457785 19.7368421,2.46710526 L19.7368421,17.2697368 C19.7368421,18.6322643 18.6322643,19.7368421 17.2697368,19.7368421" id="Fill-1" fill="#439BD5"></path>
+                                                <path d="M7.58007127,14.8810718 C12.2350877,14.8810718 14.7808662,11.024438 14.7808662,7.68027686 C14.7808662,7.57062774 14.7786732,7.46152686 14.773602,7.35311129 C15.2677083,6.99592928 15.6972588,6.55020559 16.0362116,6.04266721 C15.5826754,6.24414748 15.0947368,6.37997533 14.5828125,6.44110471 C15.1052906,6.12791941 15.5064693,5.63203125 15.695614,5.04115954 C15.2065789,5.33104441 14.6650493,5.54184485 14.0887061,5.65533169 C13.6268092,5.16355537 12.9690515,4.85585252 12.2413925,4.85585252 C10.8436404,4.85585252 9.71014254,5.98921327 9.71014254,7.38641721 C9.71014254,7.58515625 9.73234649,7.77813871 9.77579496,7.96358279 C7.67245066,7.85777138 5.80718202,6.85064419 4.55923794,5.31925713 C4.34172149,5.6932977 4.21644737,6.12791941 4.21644737,6.59132401 C4.21644737,7.46933936 4.66326754,8.24455866 5.34268092,8.69795779 C4.92752193,8.68521107 4.53744518,8.57103893 4.1964364,8.38134594 C4.19588816,8.39189967 4.19588816,8.4024534 4.19588816,8.41355537 C4.19588816,9.63943257 5.06842105,10.662733 6.22631579,10.894778 C6.01373355,10.9526179 5.79004934,10.9837308 5.55910088,10.9837308 C5.39613487,10.9837308 5.23755482,10.9676946 5.08336075,10.9380894 C5.40559211,11.9435718 6.33980263,12.6753427 7.44766996,12.6960389 C6.58130482,13.374767 5.49015899,13.7793723 4.30444079,13.7793723 C4.1002193,13.7793723 3.89873904,13.767585 3.70068531,13.7442845 C4.8207511,14.4620751 6.15052083,14.8810718 7.58007127,14.8810718" id="Fill-3" fill="#FEFEFE"></path>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </svg>
+                      </a>
+                  </div>
+                    <div class="region region-search">
+    <section class="search-api-page-block-form-site-wide-search search-api-page-block-form search-form search-block-form container-inline block block-search-api-page block-search-api-page-form-block clearfix" data-drupal-selector="search-api-page-block-form-site-wide-search" id="block-searchapipagesearchblockform" data-block-plugin-id="search_api_page_form_block">
+  
+    
+
+      <form action="/house-business/hansard/hansard-index-and-cumulative-volumes" method="post" id="search-api-page-block-form-site-wide-search" accept-charset="UTF-8">
+  <div class="form-item js-form-item form-type-search js-form-type-search form-item-keys js-form-item-keys form-no-label form-group">
+      <label for="edit-keys" class="control-label sr-only">Search</label>
+  
+  
+  <input title="Enter the terms you wish to search for." data-drupal-selector="edit-keys" class="form-search form-control" placeholder="Search" type="search" id="edit-keys" name="keys" value="" size="15" maxlength="128" data-toggle="tooltip" />
+
+  
+  
+  </div>
+<input autocomplete="off" data-drupal-selector="form-ohlcgsmt5-lfktveejydxtr0-f8el0m3ob09so6gzhs" type="hidden" name="form_build_id" value="form-oHlcgsmt5-LFkTVeEjYdXTr0_F8EL0m3ob09sO6Gzhs" /><input data-drupal-selector="edit-search-api-page-block-form-site-wide-search" type="hidden" name="form_id" value="search_api_page_block_form_site_wide_search" /><div data-drupal-selector="edit-actions" class="form-actions form-group js-form-wrapper form-wrapper" id="edit-actions"><button class="search-form__submit button js-form-submit form-submit btn-primary btn icon-before" data-drupal-selector="edit-submit" type="submit" id="edit-submit" name="op" value="Search"><span class="icon glyphicon glyphicon-search" aria-hidden="true"></span>
+Search</button></div>
+
+</form>
+
+  </section>
+
+
+  </div>
+
+                </div>
+                          
+                                      <div id="navbar-collapse" class="navbar-collapse collapse">
+                  <div class="region region-navigation-collapsible">
+    <nav role="navigation" aria-labelledby="block-yukon-main-menu-menu" id="block-yukon-main-menu" data-block-plugin-id="system_menu_block:main">
+            
+  <h2 class="visually-hidden" id="block-yukon-main-menu-menu">Main navigation</h2>
+  
+
+        
+      <ul class="menu menu--main nav navbar-nav">
+                      <li class="expanded dropdown active active-trail first">
+                                                                    <a href="/house-business" title="The House Business section holds transcripts and coverage, chamber proceedings, tabled documents and rules and procedures." class="dropdown-toggle active-trail" data-toggle="dropdown" data-drupal-link-system-path="node/13">House Business <span class="caret"></span></a>
+                        <ul class="dropdown-menu">
+                      <li class="first">
+                                        <a href="/house-business/coverage-proceedings" data-drupal-link-system-path="node/19">Coverage of Proceedings</a>
+              </li>
+                      <li>
+                                        <a href="/house-business/projected-order-business" title="The Projected Order of Business lists items of business expected to be taken up on that day in the order that they are likely to be called for debate." data-drupal-link-system-path="node/30">Projected Order of Business</a>
+              </li>
+                      <li>
+                                        <a href="/house-business/calendar" data-drupal-link-system-path="node/18">Calendar</a>
+              </li>
+                      <li>
+                                        <a href="/house-business/order-paper" title="Download the current Order Paper." data-drupal-link-system-path="node/35">Order Paper</a>
+              </li>
+                      <li>
+                                        <a href="/house-business/motions-other-government-motions-motions-paper" title="Liste actuelle des motions à télécharger." data-drupal-link-system-path="node/31">Motions</a>
+              </li>
+                      <li>
+                                        <a href="/house-business/progress-bills" data-drupal-link-system-path="node/36">Progress of Bills</a>
+              </li>
+                      <li class="expanded dropdown active active-trail">
+                                        <a href="/travaux-de-lassemblee/hansard" title="The official substantially verbatim transcript of what is said in the Legislative Assembly." class="active-trail" data-drupal-link-system-path="node/58">Hansard</a>
+                        <ul class="dropdown-menu">
+                      <li class="first">
+                                        <a href="/house-business/hansard/hansard-search" data-drupal-link-system-path="house-business/hansard/hansard-search">Hansard Search</a>
+              </li>
+                      <li class="active active-trail">
+                                        <a href="/house-business/hansard/hansard-index-and-cumulative-volumes" class="active-trail is-active" data-drupal-link-system-path="node/69" aria-current="page">Hansard Index and Cumulative Volumes</a>
+              </li>
+                      <li class="last">
+                                        <a href="/house-business/hansard/recent-hansard-date" data-drupal-link-system-path="node/2271">Recent Hansard by Date</a>
+              </li>
+        </ul>
+  
+              </li>
+                      <li>
+                                        <a href="/house-business/tabled-documents" data-drupal-link-system-path="node/2420">Tabled Documents</a>
+              </li>
+                      <li>
+                                        <a href="/house-business/reports-legislative-assembly" title="Reports from the Clerk on the absence of Members, and reports on subsistence, travel and accommodations of Members of the Yukon Legislative Assembly." data-drupal-link-system-path="node/27">Reports of the Legislative Assembly</a>
+              </li>
+                      <li>
+                                        <a href="/house-business/journals" title="Journals of the Yukon Legislative Assembly" data-drupal-link-system-path="node/51">Journals</a>
+              </li>
+                      <li class="last">
+                                        <a href="/house-business/standing-orders" title="The Standing Orders are the rules by which the Legislative Assembly operates." data-drupal-link-system-path="node/17">Standing Orders</a>
+              </li>
+        </ul>
+  
+              </li>
+                      <li class="expanded dropdown">
+                                                                    <a href="/mlas" class="dropdown-toggle" data-toggle="dropdown" data-drupal-link-system-path="node/14">Members <span class="caret"></span></a>
+                        <ul class="dropdown-menu">
+                      <li class="first">
+                                        <a href="/mlas" data-drupal-link-system-path="node/14">Members of the Legislative Assembly</a>
+              </li>
+                      <li>
+                                        <a href="/members/speaker" data-drupal-link-system-path="node/28">Speaker</a>
+              </li>
+                      <li>
+                                        <a href="/members/speakers-legislative-assembly" data-drupal-link-system-path="node/54">Speakers of the Legislative Assembly</a>
+              </li>
+                      <li>
+                                        <a href="/members/past-members" data-drupal-link-system-path="node/53">Past Members</a>
+              </li>
+                      <li class="last">
+                                        <a href="/members/export-mla-list" data-drupal-link-system-path="node/1237">Export MLA List</a>
+              </li>
+        </ul>
+  
+              </li>
+                      <li class="expanded dropdown">
+                                                                    <a href="/committees" class="dropdown-toggle" data-toggle="dropdown" data-drupal-link-system-path="node/12">Committees <span class="caret"></span></a>
+                        <ul class="dropdown-menu">
+                      <li class="first">
+                                        <a href="/committees/msb" data-drupal-link-system-path="node/20">Members&#039; Services Board</a>
+              </li>
+                      <li>
+                                        <a href="/comite-reglements-elections-privileges" data-drupal-link-system-path="node/57">Standing Committee on Rules, Elections and Privileges</a>
+              </li>
+                      <li>
+                                        <a href="/committees/pac" data-drupal-link-system-path="node/59">Standing Committee on Public Accounts</a>
+              </li>
+                      <li>
+                                        <a href="/committees/si" data-drupal-link-system-path="node/56">Standing Committee on Statutory Instruments</a>
+              </li>
+                      <li>
+                                        <a href="/committees/abc" data-drupal-link-system-path="node/55">Standing Committee on Appointments to Major Government Boards and Committees</a>
+              </li>
+                      <li class="expanded dropdown last">
+                                        <a href="/committees/special-and-select-committees" data-drupal-link-system-path="node/60">Special and Select Committees</a>
+                        <ul class="dropdown-menu">
+                      <li class="first">
+                                        <a href="/SPEC-EF" data-drupal-link-system-path="node/4014">Special Committee on Electoral Financing</a>
+              </li>
+                      <li>
+                                        <a href="/SCYCA" data-drupal-link-system-path="node/2879">Special Committee on the Yukon Citizens’ Assembly on Electoral Reform</a>
+              </li>
+                      <li>
+                                        <a href="/committees/special-and-select-committees/special-committee-electoral-reform" data-drupal-link-system-path="node/2381">Special Committee on Electoral Reform</a>
+              </li>
+                      <li>
+                                        <a href="/committees/special-and-select-committees/SCCEL" data-drupal-link-system-path="node/2329">Special Committee on Civil Emergency Legislation</a>
+              </li>
+                      <li>
+                                        <a href="/scl-24" data-drupal-link-system-path="node/2275">Select Committee of the Legislature</a>
+              </li>
+                      <li>
+                                        <a href="/sccd-27" data-drupal-link-system-path="node/2277">Select Committee on Constitutional Development</a>
+              </li>
+                      <li>
+                                        <a href="/scrr-26" data-drupal-link-system-path="node/2276">Select Committee on Renewable Resources</a>
+              </li>
+                      <li>
+                                        <a href="/committees/special-and-select-committees/special-committee-land-claims-and-self" data-drupal-link-system-path="node/2278">Special Committee on Land Claims and Self-Government</a>
+              </li>
+                      <li>
+                                        <a href="/committees/rbhf-33" data-drupal-link-system-path="node/68">Select Committee Regarding the Risks and Benefits of Hydraulic Fracturing</a>
+              </li>
+                      <li>
+                                        <a href="/committees/asl-32" data-drupal-link-system-path="node/61">Select Committee on Anti-smoking Legislation</a>
+              </li>
+                      <li>
+                                        <a href="/committees/lra-32" data-drupal-link-system-path="node/66">Select Committee on Bill 108, Legislative Renewal Act</a>
+              </li>
+                      <li>
+                                        <a href="/committees/schr-32" data-drupal-link-system-path="node/62">Select Committee on Human Rights</a>
+              </li>
+                      <li>
+                                        <a href="/committees/wbp" data-drupal-link-system-path="node/67">Select Committee on Whistle-blower Protection</a>
+              </li>
+                      <li>
+                                        <a href="/committees/lta-32" data-drupal-link-system-path="node/64">Select Committee on the Landlord and Tenant Act</a>
+              </li>
+                      <li>
+                                        <a href="/committees/sov-32" data-drupal-link-system-path="node/65">Select Committee on the Safe Operation and Use of Off-road Vehicles</a>
+              </li>
+                      <li class="last">
+                                        <a href="/committees/scfp-24" data-drupal-link-system-path="node/2212">Special Committee on Food Prices</a>
+              </li>
+        </ul>
+  
+              </li>
+        </ul>
+  
+              </li>
+                      <li class="expanded dropdown last">
+                                                                    <a href="/resources" class="dropdown-toggle" data-toggle="dropdown" data-drupal-link-system-path="node/2">Resources <span class="caret"></span></a>
+                        <ul class="dropdown-menu">
+                      <li class="expanded dropdown first">
+                                        <a href="/resources/about-assembly" title="Information sheets, procedural handbooks, guidelines and historical resources on the Yukon Legislative Assembly." data-drupal-link-system-path="node/3">About the Assembly</a>
+                        <ul class="dropdown-menu">
+                      <li class="first last">
+                                        <a href="/resources/about-assembly/working-legislative-assembly" data-drupal-link-system-path="node/2279">Working at the Legislative Assembly</a>
+              </li>
+        </ul>
+  
+              </li>
+                      <li>
+                                        <a href="/resources/members-salaries-and-benefits" title="Indemnities, expense allowance and salaries of Members of the Yukon Legislative Assembly." data-drupal-link-system-path="node/9">Members&#039; Pay</a>
+              </li>
+                      <li>
+                                        <a href="/resources/public-gallery-rules-order" title="Information on visiting the Public Gallery of the Yukon Legislative Assembly." data-drupal-link-system-path="node/10">Public Gallery Rules of Order</a>
+              </li>
+                      <li>
+                                        <a href="/resources/independent-officers-yukon-legislative-assembly" title="Independent officers are appointed by order of the Legislative Assembly and are responsible to the Legislative Assembly." data-drupal-link-system-path="node/11">House Officers</a>
+              </li>
+                      <li class="last">
+                                        <a href="/resources/submit-website-feedback" data-drupal-link-system-path="node/24">Submit website feedback</a>
+              </li>
+        </ul>
+  
+              </li>
+        </ul>
+  
+
+  </nav>
+
+  </div>
+
+              </div>
+            
+
+        </div>
+    </header>
+  <!-- end header.html.twig -->
+
+
+
+    
+  <div role="main" class="main-container container-fluid js-quickedit-main-content">
+    <div class="row">
+
+
+                              <aside class="col-md-4 hidden-xs hidden-sm" role="complementary">
+              <div class="region region-sidebar-first">
+    <nav role="navigation" aria-labelledby="block-mainnavigation-menu" id="block-mainnavigation" data-block-plugin-id="system_menu_block:main">
+            
+  <h2 class="visually-hidden" id="block-mainnavigation-menu">Main navigation</h2>
+  
+
+        
+      <ul class="menu menu--main nav navbar-nav">
+                      <li class="expanded dropdown active active-trail first">
+                                                                    <a href="/house-business" title="The House Business section holds transcripts and coverage, chamber proceedings, tabled documents and rules and procedures." class="dropdown-toggle active-trail" data-toggle="dropdown" data-drupal-link-system-path="node/13">House Business <span class="caret"></span></a>
+                        <ul class="dropdown-menu">
+                      <li class="first">
+                                        <a href="/house-business/coverage-proceedings" data-drupal-link-system-path="node/19">Coverage of Proceedings</a>
+              </li>
+                      <li>
+                                        <a href="/house-business/projected-order-business" title="The Projected Order of Business lists items of business expected to be taken up on that day in the order that they are likely to be called for debate." data-drupal-link-system-path="node/30">Projected Order of Business</a>
+              </li>
+                      <li>
+                                        <a href="/house-business/calendar" data-drupal-link-system-path="node/18">Calendar</a>
+              </li>
+                      <li>
+                                        <a href="/house-business/order-paper" title="Download the current Order Paper." data-drupal-link-system-path="node/35">Order Paper</a>
+              </li>
+                      <li>
+                                        <a href="/house-business/motions-other-government-motions-motions-paper" title="Liste actuelle des motions à télécharger." data-drupal-link-system-path="node/31">Motions</a>
+              </li>
+                      <li>
+                                        <a href="/house-business/progress-bills" data-drupal-link-system-path="node/36">Progress of Bills</a>
+              </li>
+                      <li class="expanded dropdown active active-trail">
+                                        <a href="/travaux-de-lassemblee/hansard" title="The official substantially verbatim transcript of what is said in the Legislative Assembly." class="active-trail" data-drupal-link-system-path="node/58">Hansard</a>
+                        <ul class="dropdown-menu">
+                      <li class="first">
+                                        <a href="/house-business/hansard/hansard-search" data-drupal-link-system-path="house-business/hansard/hansard-search">Hansard Search</a>
+              </li>
+                      <li class="active active-trail">
+                                        <a href="/house-business/hansard/hansard-index-and-cumulative-volumes" class="active-trail is-active" data-drupal-link-system-path="node/69" aria-current="page">Hansard Index and Cumulative Volumes</a>
+              </li>
+                      <li class="last">
+                                        <a href="/house-business/hansard/recent-hansard-date" data-drupal-link-system-path="node/2271">Recent Hansard by Date</a>
+              </li>
+        </ul>
+  
+              </li>
+                      <li>
+                                        <a href="/house-business/tabled-documents" data-drupal-link-system-path="node/2420">Tabled Documents</a>
+              </li>
+                      <li>
+                                        <a href="/house-business/reports-legislative-assembly" title="Reports from the Clerk on the absence of Members, and reports on subsistence, travel and accommodations of Members of the Yukon Legislative Assembly." data-drupal-link-system-path="node/27">Reports of the Legislative Assembly</a>
+              </li>
+                      <li>
+                                        <a href="/house-business/journals" title="Journals of the Yukon Legislative Assembly" data-drupal-link-system-path="node/51">Journals</a>
+              </li>
+                      <li class="last">
+                                        <a href="/house-business/standing-orders" title="The Standing Orders are the rules by which the Legislative Assembly operates." data-drupal-link-system-path="node/17">Standing Orders</a>
+              </li>
+        </ul>
+  
+              </li>
+                      <li class="expanded dropdown">
+                                                                    <a href="/mlas" class="dropdown-toggle" data-toggle="dropdown" data-drupal-link-system-path="node/14">Members <span class="caret"></span></a>
+                        <ul class="dropdown-menu">
+                      <li class="first">
+                                        <a href="/mlas" data-drupal-link-system-path="node/14">Members of the Legislative Assembly</a>
+              </li>
+                      <li>
+                                        <a href="/members/speaker" data-drupal-link-system-path="node/28">Speaker</a>
+              </li>
+                      <li>
+                                        <a href="/members/speakers-legislative-assembly" data-drupal-link-system-path="node/54">Speakers of the Legislative Assembly</a>
+              </li>
+                      <li>
+                                        <a href="/members/past-members" data-drupal-link-system-path="node/53">Past Members</a>
+              </li>
+                      <li class="last">
+                                        <a href="/members/export-mla-list" data-drupal-link-system-path="node/1237">Export MLA List</a>
+              </li>
+        </ul>
+  
+              </li>
+                      <li class="expanded dropdown">
+                                                                    <a href="/committees" class="dropdown-toggle" data-toggle="dropdown" data-drupal-link-system-path="node/12">Committees <span class="caret"></span></a>
+                        <ul class="dropdown-menu">
+                      <li class="first">
+                                        <a href="/committees/msb" data-drupal-link-system-path="node/20">Members&#039; Services Board</a>
+              </li>
+                      <li>
+                                        <a href="/comite-reglements-elections-privileges" data-drupal-link-system-path="node/57">Standing Committee on Rules, Elections and Privileges</a>
+              </li>
+                      <li>
+                                        <a href="/committees/pac" data-drupal-link-system-path="node/59">Standing Committee on Public Accounts</a>
+              </li>
+                      <li>
+                                        <a href="/committees/si" data-drupal-link-system-path="node/56">Standing Committee on Statutory Instruments</a>
+              </li>
+                      <li>
+                                        <a href="/committees/abc" data-drupal-link-system-path="node/55">Standing Committee on Appointments to Major Government Boards and Committees</a>
+              </li>
+                      <li class="expanded dropdown last">
+                                        <a href="/committees/special-and-select-committees" data-drupal-link-system-path="node/60">Special and Select Committees</a>
+                        <ul class="dropdown-menu">
+                      <li class="first">
+                                        <a href="/SPEC-EF" data-drupal-link-system-path="node/4014">Special Committee on Electoral Financing</a>
+              </li>
+                      <li>
+                                        <a href="/SCYCA" data-drupal-link-system-path="node/2879">Special Committee on the Yukon Citizens’ Assembly on Electoral Reform</a>
+              </li>
+                      <li>
+                                        <a href="/committees/special-and-select-committees/special-committee-electoral-reform" data-drupal-link-system-path="node/2381">Special Committee on Electoral Reform</a>
+              </li>
+                      <li>
+                                        <a href="/committees/special-and-select-committees/SCCEL" data-drupal-link-system-path="node/2329">Special Committee on Civil Emergency Legislation</a>
+              </li>
+                      <li>
+                                        <a href="/scl-24" data-drupal-link-system-path="node/2275">Select Committee of the Legislature</a>
+              </li>
+                      <li>
+                                        <a href="/sccd-27" data-drupal-link-system-path="node/2277">Select Committee on Constitutional Development</a>
+              </li>
+                      <li>
+                                        <a href="/scrr-26" data-drupal-link-system-path="node/2276">Select Committee on Renewable Resources</a>
+              </li>
+                      <li>
+                                        <a href="/committees/special-and-select-committees/special-committee-land-claims-and-self" data-drupal-link-system-path="node/2278">Special Committee on Land Claims and Self-Government</a>
+              </li>
+                      <li>
+                                        <a href="/committees/rbhf-33" data-drupal-link-system-path="node/68">Select Committee Regarding the Risks and Benefits of Hydraulic Fracturing</a>
+              </li>
+                      <li>
+                                        <a href="/committees/asl-32" data-drupal-link-system-path="node/61">Select Committee on Anti-smoking Legislation</a>
+              </li>
+                      <li>
+                                        <a href="/committees/lra-32" data-drupal-link-system-path="node/66">Select Committee on Bill 108, Legislative Renewal Act</a>
+              </li>
+                      <li>
+                                        <a href="/committees/schr-32" data-drupal-link-system-path="node/62">Select Committee on Human Rights</a>
+              </li>
+                      <li>
+                                        <a href="/committees/wbp" data-drupal-link-system-path="node/67">Select Committee on Whistle-blower Protection</a>
+              </li>
+                      <li>
+                                        <a href="/committees/lta-32" data-drupal-link-system-path="node/64">Select Committee on the Landlord and Tenant Act</a>
+              </li>
+                      <li>
+                                        <a href="/committees/sov-32" data-drupal-link-system-path="node/65">Select Committee on the Safe Operation and Use of Off-road Vehicles</a>
+              </li>
+                      <li class="last">
+                                        <a href="/committees/scfp-24" data-drupal-link-system-path="node/2212">Special Committee on Food Prices</a>
+              </li>
+        </ul>
+  
+              </li>
+        </ul>
+  
+              </li>
+                      <li class="expanded dropdown last">
+                                                                    <a href="/resources" class="dropdown-toggle" data-toggle="dropdown" data-drupal-link-system-path="node/2">Resources <span class="caret"></span></a>
+                        <ul class="dropdown-menu">
+                      <li class="expanded dropdown first">
+                                        <a href="/resources/about-assembly" title="Information sheets, procedural handbooks, guidelines and historical resources on the Yukon Legislative Assembly." data-drupal-link-system-path="node/3">About the Assembly</a>
+                        <ul class="dropdown-menu">
+                      <li class="first last">
+                                        <a href="/resources/about-assembly/working-legislative-assembly" data-drupal-link-system-path="node/2279">Working at the Legislative Assembly</a>
+              </li>
+        </ul>
+  
+              </li>
+                      <li>
+                                        <a href="/resources/members-salaries-and-benefits" title="Indemnities, expense allowance and salaries of Members of the Yukon Legislative Assembly." data-drupal-link-system-path="node/9">Members&#039; Pay</a>
+              </li>
+                      <li>
+                                        <a href="/resources/public-gallery-rules-order" title="Information on visiting the Public Gallery of the Yukon Legislative Assembly." data-drupal-link-system-path="node/10">Public Gallery Rules of Order</a>
+              </li>
+                      <li>
+                                        <a href="/resources/independent-officers-yukon-legislative-assembly" title="Independent officers are appointed by order of the Legislative Assembly and are responsible to the Legislative Assembly." data-drupal-link-system-path="node/11">House Officers</a>
+              </li>
+                      <li class="last">
+                                        <a href="/resources/submit-website-feedback" data-drupal-link-system-path="node/24">Submit website feedback</a>
+              </li>
+        </ul>
+  
+              </li>
+        </ul>
+  
+
+  </nav>
+
+  </div>
+
+          </aside>
+              
+                  <section class="col-md-8">
+
+                                      <div class="highlighted">  <div class="region region-highlighted">
+    <div data-drupal-messages-fallback class="hidden"></div>
+
+  </div>
+</div>
+                  
+                
+                          <a id="main-content"></a>
+            <div class="region region-content">
+        <ol class="breadcrumb">
+          <li >
+                  <a href="/">Home</a>
+              </li>
+          <li >
+                  <a href="/house-business">House Business</a>
+              </li>
+          <li  class="active">
+                  Hansard Index and Cumulative Volumes
+              </li>
+      </ol>
+
+    <h1 class="page-header">
+<span>Hansard Index and Cumulative Volumes</span>
+</h1>
+
+<nav role="navigation" aria-labelledby="block-mainnavigation-2-menu" id="block-mainnavigation-2" data-block-plugin-id="system_menu_block:main">
+            
+  <h2 class="visually-hidden" id="block-mainnavigation-2-menu">Third Level Menu Tabs</h2>
+  
+
+        
+      <ul class="menu menu--main nav navbar-nav">
+                      <li class="first">
+                                        <a href="/house-business/hansard/hansard-search" data-drupal-link-system-path="house-business/hansard/hansard-search">Hansard Search</a>
+              </li>
+                      <li class="active active-trail">
+                                        <a href="/house-business/hansard/hansard-index-and-cumulative-volumes" class="active-trail is-active" data-drupal-link-system-path="node/69" aria-current="page">Hansard Index and Cumulative Volumes</a>
+              </li>
+                      <li class="last">
+                                        <a href="/house-business/hansard/recent-hansard-date" data-drupal-link-system-path="node/2271">Recent Hansard by Date</a>
+              </li>
+        </ul>
+  
+
+  </nav>
+  <article class="page full clearfix">
+
+  <div class="content">
+    
+          
+  <div class="paragraph paragraph--type--tabbed-content paragraph--view-mode--default">
+          
+
+
+<div class="tabs--wrapper">
+    <div class="tabs--select">
+        <div class="tabs--select__wrapper">
+            <select>
+                                  <option value="tab-155-1">36th Legislative Assembly</option>
+                                  <option value="tab-155-2">35th Legislative Assembly</option>
+                                  <option value="tab-155-3">34th Legislative Assembly</option>
+                                  <option value="tab-155-4">33rd Legislative Assembly</option>
+                                  <option value="tab-155-5">32nd Legislative Assembly</option>
+                                  <option value="tab-155-6">31st Legislative Assembly</option>
+                            </select>
+            <span class="select-arrow">&nbsp;</span>
+        </div>
+    </div>
+    <div class="tabs--content">
+                  <div  class="tabs--content__item hidden tab-155-1 loop-1">  <div class="paragraph paragraph--type--tabbed-item paragraph--view-mode--default">
+    
+        
+            <div class="field field--name-field-tabbed-content field--type-text-long field--label-hidden field--item"><h2>First Session</h2>
+<div class="table-responsive"><table class="table" style="width:709px;" data-wrap-id="table-id-gbucb">
+<tbody>
+<tr data-wrap-id="table-row-ppoll">
+<td style="width:108px;" data-wrap-id="table-cell-aolfq"><strong>Sitting</strong></td>
+<td style="width:274px;" data-wrap-id="table-cell-cpznm"><strong>Dates</strong></td>
+<td style="width:303px;" data-wrap-id="table-cell-npqud"><strong>Index | Cumulative Volumes</strong></td>
+</tr>
+<tr>
+<td>2026 Spring</td>
+<td>March 19, 2026 to May 11, 2026</td>
+<td><a href="//yukonassembly.ca/sites/default/files/2026-09/36-1-hansard-index-2026-spring.pdf">Index</a> | Volume 2 and Volume 3</td>
+</tr>
+<tr>
+<td style="width:108px;" data-wrap-id="table-cell-wuoed">2025 Fall</td>
+<td style="width:274px;" data-wrap-id="table-cell-icaos">December 8, 2025 to December 18, 2025</td>
+<td style="width:303px;" data-wrap-id="table-cell-gjbnx"><a href="//yukonassembly.ca/sites/default/files/2026-09/36-1-hansard-index-2025-fall.pdf">Index</a> | Volume 1</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+      
+                
+        
+        
+          
+      </div>
+</div>
+
+                  <div  class="tabs--content__item hidden tab-155-2 loop-2">  <div class="paragraph paragraph--type--tabbed-item paragraph--view-mode--default">
+    
+        
+            <div class="field field--name-field-tabbed-content field--type-text-long field--label-hidden field--item"><h2>First Session</h2>
+<div class="table-responsive"><table class="table" style="width:709px;" data-wrap-id="table-id-gbucb">
+<tbody>
+<tr data-wrap-id="table-row-ppoll">
+<td style="width:108px;" data-wrap-id="table-cell-aolfq"><strong>Sitting</strong></td>
+<td style="width:274px;" data-wrap-id="table-cell-cpznm"><strong>Dates</strong></td>
+<td style="width:303px;" data-wrap-id="table-cell-npqud"><strong>Index | Cumulative Volumes</strong></td>
+</tr>
+<tr>
+<td>2025 Spring</td>
+<td>March 6, 2025 to May 1, 2025</td>
+<td><a href="//yukonassembly.ca/sites/default/files/2025-10/35-1-Hansard-Index-Spring2025.pdf">Index</a> | <a href="//yukonassembly.ca/sites/default/files/2025-10/35-1-Hansard-Volume16-Spring2025.pdf">Volume 16</a> and <a href="//yukonassembly.ca/sites/default/files/2025-10/35-1-Hansard-Volume17-Spring2025.pdf">Volume 17</a></td>
+</tr>
+<tr>
+<td style="width:108px;" data-wrap-id="table-cell-wuoed">2024 Fall</td>
+<td style="width:274px;" data-wrap-id="table-cell-icaos">October 2, 2024 to November 21, 2024</td>
+<td style="width:303px;" data-wrap-id="table-cell-gjbnx"><a href="//yukonassembly.ca/sites/default/files/2025-03/35-1-hansard-index-fall2024.pdf">Index</a> | <a href="//yukonassembly.ca/sites/default/files/2025-03/35-1-Hansard-Volume14-Fall2024.pdf">Volume 14</a> and <a href="//yukonassembly.ca/sites/default/files/2025-03/35-1-Hansard-Volume15-Fall2024.pdf">Volume 15</a></td>
+</tr>
+<tr>
+<td style="width:108px;" data-wrap-id="table-cell-wuoed">2024 Spring</td>
+<td style="width:274px;" data-wrap-id="table-cell-icaos">March 7 to May 2, 2024</td>
+<td style="width:303px;" data-wrap-id="table-cell-gjbnx"><a href="//yukonassembly.ca/sites/default/files/2024-10/35-1-hansard-index-2024-spring.pdf">Index</a>&nbsp;| <a href="//yukonassembly.ca/sites/default/files/2024-10/35-1-hansard-volume12-spring2024.pdf">Volume 12</a> and <a href="//yukonassembly.ca/sites/default/files/2024-10/35-1-hansard-volume13-spring2024.pdf">Volume 13</a></td>
+</tr>
+<tr>
+<td style="width:108px;" data-wrap-id="table-cell-wuoed">2023 Fall</td>
+<td style="width:274px;" data-wrap-id="table-cell-icaos">October 4 to November 23, 2023</td>
+<td style="width:303px;" data-wrap-id="table-cell-gjbnx"><a href="//yukonassembly.ca/document/8532" data-entity-type="media" data-entity-uuid="3b941e90-4346-4709-9c52-c388458db650" data-entity-substitution="media_file_redirect">Index</a>&nbsp;<strong>|&nbsp;</strong><a href="//yukonassembly.ca/document/8540" title="Fall 2023 Hansard Volume 10" data-entity-type="media" data-entity-uuid="a6418519-3de0-44ef-b863-f3909ef651ec" data-entity-substitution="media_file_redirect">Volume 10</a> and <a href="//yukonassembly.ca/document/8541" title="Fall 2023 Hansard Volume 11" data-entity-type="media" data-entity-uuid="c4f771ce-0ef0-4046-ba0d-8ba04f992e6e" data-entity-substitution="media_file_redirect">Volume 11</a></td>
+</tr>
+<tr>
+<td style="width:108px;" data-wrap-id="table-cell-wuoed">2023 Spring and<br>2023 Special</td>
+<td style="width:274px;" data-wrap-id="table-cell-icaos">March 2 to April 27, 2023<br>and June 13, 2023</td>
+<td style="width:303px;" data-wrap-id="table-cell-gjbnx"><a href="//yukonassembly.ca/sites/default/files/2023-08/Spring_2023_Hansard_Index_2.pdf">Index</a>&nbsp;<strong>|&nbsp;</strong><a href="//yukonassembly.ca/sites/default/files/2023-08/Hansard_Spring_2023_Volume_8_0.pdf">Volume 8</a>&nbsp;and <a href="//yukonassembly.ca/sites/default/files/2023-08/Hansard_Spring_2023_Volume_9.pdf">Volume 9</a></td>
+</tr>
+<tr>
+<td style="width:108px;" data-wrap-id="table-cell-wuoed">2022 Fall</td>
+<td style="width:274px;" data-wrap-id="table-cell-icaos">October 6 to November 24, 2022</td>
+<td style="width:303px;" data-wrap-id="table-cell-gjbnx"><a href="//yukonassembly.ca/document/7944" data-entity-type="media" data-entity-uuid="6095943c-ae8b-4b6b-91cf-05d4adc66fad" data-entity-substitution="media_file_redirect">Index</a>&nbsp;<strong>|&nbsp;</strong><a href="//yukonassembly.ca/document/7945" data-entity-type="media" data-entity-uuid="87cd8b94-9b31-4766-8460-2f906236b919" data-entity-substitution="media_file_redirect">Volume 6</a>&nbsp;and <a href="//yukonassembly.ca/document/7946" data-entity-type="media" data-entity-uuid="fb7c0c45-5473-4566-aadd-135aa87ef877" data-entity-substitution="media_file_redirect">Volume 7</a></td>
+</tr>
+<tr>
+<td style="width:108px;" data-wrap-id="table-cell-wuoed">2022 Spring</td>
+<td style="width:274px;" data-wrap-id="table-cell-icaos">March 3 to April 28, 2022</td>
+<td style="width:303px;" data-wrap-id="table-cell-gjbnx"><a href="//yukonassembly.ca/document/7687" title="Spring-2022-Hansard-Index" data-entity-type="media" data-entity-uuid="d1e968e2-43c6-4e9c-bf2e-8de11dd1c4e5" data-entity-substitution="media_file_redirect">Index</a>&nbsp;<strong>|&nbsp;</strong><a href="//yukonassembly.ca/document/7565" data-entity-type="media" data-entity-uuid="f1dd43e7-fc52-4ff4-a9a3-6983219eece7" data-entity-substitution="media_file_redirect">Volume 4</a>&nbsp;and <a href="//yukonassembly.ca/document/7566" data-entity-type="media" data-entity-uuid="c9b72d67-a515-405d-a69f-a69d20e99453" data-entity-substitution="media_file_redirect">Volume 5</a></td>
+</tr>
+<tr>
+<td style="width:108px;" data-wrap-id="table-cell-wuoed">2021 Fall</td>
+<td style="width:274px;" data-wrap-id="table-cell-icaos">October 7 to December 2, 2021</td>
+<td style="width:303px;" data-wrap-id="table-cell-gjbnx"><a href="//yukonassembly.ca/document/7185" data-entity-type="media" data-entity-uuid="353dc520-85f4-4ac6-bf88-372715a52304" data-entity-substitution="media_file_redirect">Index</a>&nbsp;<strong>| </strong><a href="//yukonassembly.ca/document/7206" data-entity-type="media" data-entity-uuid="7f874136-df69-48b2-8b10-fde0f4704e8a" data-entity-substitution="media_file_redirect">Volume 2</a> and <a href="//yukonassembly.ca/document/7205" data-entity-type="media" data-entity-uuid="2930788e-b137-47da-b4c4-b85c97bfc6b3" data-entity-substitution="media_file_redirect">Volume 3</a></td>
+</tr>
+<tr>
+<td style="width:108px;" data-wrap-id="table-cell-wuoed">2021 Special</td>
+<td style="width:274px;" data-wrap-id="table-cell-icaos">May 11 to 31, 2021</td>
+<td style="width:303px;" data-wrap-id="table-cell-gjbnx"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/2021%20Special%20Sitting%20Index.pdf" data-entity-type="file" data-entity-uuid="03b31aaf-45e3-4e8d-8dce-aa8884dd1d73">Index</a>&nbsp;<strong>| </strong><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/Hansard%20Volume%20-%20Special%20Sitting%202021.pdf" data-entity-type="file" data-entity-uuid="77db9886-2d2d-42a2-97ab-ca76c89d4ce1">Volume 1</a></td>
+</tr>
+<tr>
+<td style="width:108px;" data-wrap-id="table-cell-wuoed">&nbsp;</td>
+<td style="width:274px;" data-wrap-id="table-cell-icaos">&nbsp;</td>
+<td style="width:303px;" data-wrap-id="table-cell-gjbnx">&nbsp;</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+      
+                
+        
+        
+          
+      </div>
+</div>
+
+                  <div  class="tabs--content__item hidden tab-155-3 loop-3">  <div class="paragraph paragraph--type--tabbed-item paragraph--view-mode--default">
+    
+        
+            <div class="field field--name-field-tabbed-content field--type-text-long field--label-hidden field--item"><h2>Third Session</h2>
+<div class="table-responsive"><table class="table" style="width:709px;" data-wrap-id="table-id-gbucb">
+<tbody>
+<tr data-wrap-id="table-row-ppoll">
+<td style="width:108px;" data-wrap-id="table-cell-aolfq"><strong>Sitting</strong></td>
+<td style="width:274px;" data-wrap-id="table-cell-cpznm"><strong>Dates</strong></td>
+<td style="width:303px;" data-wrap-id="table-cell-npqud"><strong>Index | Cumulative Volumes</strong></td>
+</tr>
+<tr>
+<td style="width:108px;" data-wrap-id="table-cell-wuoed">Spring 2021</td>
+<td style="width:274px;" data-wrap-id="table-cell-icaos">March 4, 2021&nbsp;- March 11, 2021</td>
+<td style="width:303px;" data-wrap-id="table-cell-gjbnx"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/Spring%202021%20Index_0.pdf" data-entity-type="file" data-entity-uuid="c00a757c-bc40-40c6-b105-44e01031349a">Index</a>&nbsp;| <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/34-3-hansard-volume16-fall2020-spring2021_0.pdf" data-entity-type="file" data-entity-uuid="b36496fc-4883-4c29-a4bc-3cdf2a1c7709">Volume 16</a><br><em>Note: In Volume 16, the Spring 2021&nbsp;Index starts&nbsp;after page 2544</em>&nbsp;</td>
+</tr>
+<tr>
+<td style="width:108px;" data-wrap-id="table-cell-wuoed">Fall 2020</td>
+<td style="width:274px;" data-wrap-id="table-cell-icaos">October 1, 2020 - December 22, 2020</td>
+<td style="width:303px;" data-wrap-id="table-cell-gjbnx"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/Fall%202020%20Hansard%20Index_1.pdf" data-entity-type="file" data-entity-uuid="0f5af338-c8ec-4cb5-a0a4-f7f6630fcf10">Index</a>&nbsp;| <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/34-3-hansard-volume14-fall2020.pdf" data-entity-type="file" data-entity-uuid="ae4ee204-a898-4433-ae9b-5325642820d2">Volume 14</a><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/34-3-hansard-volume15-fall2020.pdf" data-entity-type="file" data-entity-uuid="1af9842b-d0ee-4ec2-bf50-ab05f8d287fb">Volume 15</a><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/34-3-hansard-volume16-fall2020-spring2021.pdf" data-entity-type="file" data-entity-uuid="4cc19220-f956-4fec-83c9-aaab18753551">Volume 16</a></td>
+</tr>
+<tr>
+<td style="width:108px;" data-wrap-id="table-cell-wuoed">Spring 2020</td>
+<td style="width:274px;" data-wrap-id="table-cell-icaos">March 5, 2020 - March 19, 2020</td>
+<td style="width:303px;" data-wrap-id="table-cell-gjbnx"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/Spring%202020%20Index%20to%20Hansard.pdf" data-entity-type="file" data-entity-uuid="a988a21b-4469-42f0-85aa-cf9440738868">Index</a> | <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/Spring%202020%20Hansard%20Volume%2013.pdf" data-entity-type="file" data-entity-uuid="54da5a27-6043-4a9e-a478-848aec19c945">Volume 13</a></td>
+</tr>
+<tr data-wrap-id="table-row-dquoe">
+<td style="width:108px;" data-wrap-id="table-cell-wuoed">Fall 2019</td>
+<td style="width:274px;" data-wrap-id="table-cell-icaos">October 3 - November 27, 2019</td>
+<td style="width:303px;" data-wrap-id="table-cell-gjbnx"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/34-3-hansard-index-Fall2019.pdf" data-entity-type="file" data-entity-uuid="063e3ec1-a4e0-4d01-9454-959791b88661">Index</a>&nbsp;| <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/34-3-hansard-volume11-Fall2019.pdf" data-entity-type="file" data-entity-uuid="49b5eaa3-4124-4793-b94a-37aae1329157">Volume 11</a>&nbsp;and <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/34-3-hansard-volume12-Fall2019.pdf" data-entity-type="file" data-entity-uuid="669bd775-e008-4831-8314-6d5789720819">Volume 12</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Second Session</h2>
+<div class="table-responsive"><table class="table" style="width:710px;" data-wrap-id="table-id-gbucb">
+<tbody>
+<tr data-wrap-id="table-row-ppoll">
+<td style="width:110px;" data-wrap-id="table-cell-aolfq"><strong>Sitting</strong></td>
+<td style="width:271px;" data-wrap-id="table-cell-cpznm"><strong>Dates</strong></td>
+<td style="width:305px;" data-wrap-id="table-cell-npqud"><strong>Index | Cumulative Volumes</strong></td>
+</tr>
+<tr data-wrap-id="table-row-dquoe">
+<td style="width:110px;" data-wrap-id="table-cell-wuoed">Spring 2019</td>
+<td style="width:271px;" data-wrap-id="table-cell-icaos">March 7 - April 30, 2019</td>
+<td style="width:305px;" data-wrap-id="table-cell-gjbnx"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/34-2-hansard-index-spring2019_0.pdf" data-entity-type="file" data-entity-uuid="044eb678-85b3-4f15-9023-22e81b8ccda4">Index</a>&nbsp;| <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/34-2-hansard-volume9-spring2019_0.pdf" data-entity-type="file" data-entity-uuid="c99deab6-c649-4e7b-a12e-0ba8d97f0f1e">Volume 9</a> and <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/34-2-hansard-volume10-spring2019_0.pdf" data-entity-type="file" data-entity-uuid="2cf83c6c-28e5-4a33-8596-4539eb14bfe2">Volume 10</a></td>
+</tr>
+<tr data-wrap-id="table-row-rwbpd">
+<td style="width:110px;" data-wrap-id="table-cell-qojtm">Fall 2018</td>
+<td style="width:271px;" data-wrap-id="table-cell-sceih">October 1 - November 22, 2018</td>
+<td style="width:305px;" data-wrap-id="table-cell-pfwfv"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/34-2-hansard-index-fall2018.pdf" data-entity-type="file" data-entity-uuid="05f4367f-4b90-4a0e-8f39-0b1d484e8cfd">Index</a> | <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/34-2-hansard-volume7-fall2018.pdf" data-entity-type="file" data-entity-uuid="3a8d968c-3ecd-426d-9a4c-884383da1c91">Volume 7</a> and <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/hansard_volume8_fall2018.pdf" data-entity-type="file" data-entity-uuid="0e14644c-5c10-44f6-acad-39345dcf9e7c">Volume 8</a></td>
+</tr>
+<tr data-wrap-id="table-row-numpw">
+<td style="width:110px;" data-wrap-id="table-cell-ntjjt">Spring 2018</td>
+<td style="width:271px;" data-wrap-id="table-cell-ommhz">March 1 - April 24, 2018</td>
+<td style="width:305px;" data-wrap-id="table-cell-vjsls"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/34-2-hansard-index-spring2018.pdf" data-entity-type="file" data-entity-uuid="c0ffa4fe-a384-41f2-9c4a-62b3e1c07839">Index</a> | <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/34-2-hansard-volume5-spring2018.pdf" data-entity-type="file" data-entity-uuid="966e65aa-133e-4d4f-880d-0cae8908cf8c">Volume 5</a> and <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/34-2-hansard-volume6-spring2018.pdf" data-entity-type="file" data-entity-uuid="9fd2cf0d-c062-4568-80a3-4246e686cb18">Volume 6</a></td>
+</tr>
+<tr data-wrap-id="table-row-zkevf">
+<td style="width:110px;" data-wrap-id="table-cell-ewcdm">Fall 2017</td>
+<td style="width:271px;" data-wrap-id="table-cell-uwtmg">October 3 - November 27, 2017</td>
+<td style="width:305px;" data-wrap-id="table-cell-lktwt"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/34-2-hansard-index-fall2017.pdf" data-entity-type="file" data-entity-uuid="c6acdc30-7c78-43f1-8b86-1b1177c7cbc0">Index</a> | <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/34-2-hansard-volume3-fall2017.pdf" data-entity-type="file" data-entity-uuid="fdec118a-dea5-4798-9391-8858ba525606">Volume 3</a> and <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/34-2-hansard-volume4-fall2017.pdf" data-entity-type="file" data-entity-uuid="cd8254f4-dadb-45ef-b7ea-4350bbae8ff7">Volume 4</a></td>
+</tr>
+<tr data-wrap-id="table-row-bkjtc">
+<td style="width:110px;" data-wrap-id="table-cell-gcscu">Spring 2017</td>
+<td style="width:271px;" data-wrap-id="table-cell-stpvh">April 20 - June 13, 2017</td>
+<td style="width:305px;" data-wrap-id="table-cell-vebmd"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/34-2-hansard-index-spring2017.pdf" data-entity-type="file" data-entity-uuid="51874a4d-fc1f-4912-bbec-0c5ad86a7b82">Index</a> | <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/34-2-hansard-volume1-spring2017.pdf" data-entity-type="file" data-entity-uuid="5f08ae9d-13d3-4634-bdf8-8da786940360">Volume 1</a> and <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/34-2-hansard-volume2-spring2017.pdf" data-entity-type="file" data-entity-uuid="ce1158ed-9b6c-4a61-9cc3-e7ccacb72ef4">Volume 2</a><br><em>Note: Volume 1 includes January 2017 Special Sitting</em></td>
+</tr>
+</tbody>
+</table></div>
+<h2>First Session</h2>
+<div class="table-responsive"><table class="table" style="width:712px;" data-wrap-id="table-id-pbicu">
+<tbody>
+<tr data-wrap-id="table-row-qosix">
+<td style="width:111px;" data-wrap-id="table-cell-gqlvq"><strong>Sitting</strong></td>
+<td style="width:270px;" data-wrap-id="table-cell-zljyi"><strong>Dates</strong></td>
+<td style="width:307px;" data-wrap-id="table-cell-ugdrl"><strong>Index | Cumulative Volumes</strong></td>
+</tr>
+<tr data-wrap-id="table-row-fmvia">
+<td style="width:111px;" data-wrap-id="table-cell-hrscq">Special 2017</td>
+<td style="width:270px;" data-wrap-id="table-cell-fqlmg">January 12, 2017</td>
+<td style="width:307px;" data-wrap-id="table-cell-xidlu"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/34-1-hansard-index-special2017.pdf" data-entity-type="file" data-entity-uuid="47ae52fa-5c8b-41b2-8b2a-fe09d046ffc1">Index</a> | <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/34-1-hansard-volume1-special2017.pdf" data-entity-type="file" data-entity-uuid="86493d1a-5974-4ee4-ab20-d0851bafb4a8">Volume 1</a></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+      
+                
+        
+        
+          
+      </div>
+</div>
+
+                  <div  class="tabs--content__item hidden tab-155-4 loop-4">  <div class="paragraph paragraph--type--tabbed-item paragraph--view-mode--default">
+    
+        
+            <div class="field field--name-field-tabbed-content field--type-text-long field--label-hidden field--item"><h2>First Session</h2>
+<div class="table-responsive"><table class="table" style="width:815px;" data-wrap-id="table-id-cofnk">
+<tbody>
+<tr data-wrap-id="table-row-tslhk">
+<td style="width:216px;" data-wrap-id="table-cell-ssubs"><strong>Sitting</strong></td>
+<td style="width:301px;" data-wrap-id="table-cell-rrlza"><strong>Dates</strong></td>
+<td style="width:276px;" data-wrap-id="table-cell-cjntw"><strong>Index | Cumulative Volumes</strong></td>
+</tr>
+<tr data-wrap-id="table-row-kafmb">
+<td style="width:216px;" data-wrap-id="table-cell-slnyg">Fall 2011</td>
+<td style="width:301px;" data-wrap-id="table-cell-qxleu">December 1 - December 15, 2011</td>
+<td style="width:276px;" data-wrap-id="table-cell-fzwbt"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/33-1-hansard-index-fall2011.pdf" target="_blank" rel="noopener noreferrer" data-entity-type="file" data-entity-uuid="d13aada9-2256-4a81-ba1d-678208aadcb4" data-gc-link="http://www.legassembly.gov.yk.ca/pdf/hi_fall2011.pdf">Index</a></td>
+</tr>
+<tr data-wrap-id="table-row-iatax">
+<td style="width:216px;" data-wrap-id="table-cell-gfapy">Spring 2012</td>
+<td style="width:301px;" data-wrap-id="table-cell-rebtv">March 15 - May 10, 2012</td>
+<td style="width:276px;" data-wrap-id="table-cell-zumee"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/33-1-hansard-index-spring2012.pdf" target="_blank" rel="noopener noreferrer" data-entity-type="file" data-entity-uuid="82f7a3c9-b8a7-4cf3-82b0-45908b59fb3c" data-gc-link="http://www.legassembly.gov.yk.ca/pdf/hi_spr2012.pdf">Index</a></td>
+</tr>
+<tr data-wrap-id="table-row-xcivy">
+<td style="width:216px;" data-wrap-id="table-cell-eoddw">Fall 2012</td>
+<td style="width:301px;" data-wrap-id="table-cell-lzvdr">October 25 - December 13, 2012</td>
+<td style="width:276px;" data-wrap-id="table-cell-dilmn"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/33-1-hansard-index-fall2012.pdf" target="_blank" rel="noopener noreferrer" data-entity-type="file" data-entity-uuid="9e2ebbb8-c9b5-4d7d-8fd7-4160dea6352c" data-gc-link="http://www.legassembly.gov.yk.ca/pdf/hi_fall2012.pdf">Index</a></td>
+</tr>
+<tr data-wrap-id="table-row-kqkre">
+<td style="width:216px;" data-wrap-id="table-cell-xqvmq">Spring 2013</td>
+<td style="width:301px;" data-wrap-id="table-cell-hkijw">March 21 - May 16, 2013</td>
+<td style="width:276px;" data-wrap-id="table-cell-doqlx"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/33-1-hansard-index-spring2013.pdf" target="_blank" rel="noopener noreferrer" data-entity-type="file" data-entity-uuid="a7648e9a-ff2f-42b7-84c5-f75395d884a2" data-gc-link="http://www.legassembly.gov.yk.ca/pdf/hi_spring2013.pdf">Index</a></td>
+</tr>
+<tr data-wrap-id="table-row-nwzqj">
+<td style="width:216px;" data-wrap-id="table-cell-ephpd">Fall 2013</td>
+<td style="width:301px;" data-wrap-id="table-cell-czixi">October 31 - December 19, 2013</td>
+<td style="width:276px;" data-wrap-id="table-cell-epjnw"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/33-1-hansard-index-fall2013.pdf" data-entity-type="file" data-entity-uuid="84b0a18c-2001-467f-a32f-7d509f95fb40">Index</a> | <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/33-1-hansard-volume8-fall2013.pdf" data-entity-type="file" data-entity-uuid="37f3e125-9591-43c2-8834-2abc842097c5">Volume 8</a> and <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/33-1-hansard-volume9-fall2013.pdf" data-entity-type="file" data-entity-uuid="afeab62a-d4eb-4347-8cba-4c6df9f9d3fd">Volume 9</a></td>
+</tr>
+<tr data-wrap-id="table-row-toati">
+<td style="width:216px;" data-wrap-id="table-cell-cwutp">Spring 2014</td>
+<td style="width:301px;" data-wrap-id="table-cell-fsqqa">March 25 - May 15, 2014</td>
+<td style="width:276px;" data-wrap-id="table-cell-aonbn"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/33-1-hansard-index-spring2014.pdf" data-entity-type="file" data-entity-uuid="e0932123-bd5c-4bd0-bf7f-95076ee0fbc7">Index</a> | <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/33-1-hansard-volume10-spring2014.pdf" data-entity-type="file" data-entity-uuid="50a74eac-fe06-4d36-9a50-d9a997f06227">Volume 10</a> and <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/33-1-hansard-volume11-spring2014.pdf" data-entity-type="file" data-entity-uuid="14d9d7f4-84e3-462b-ac1b-b0be15d97f47">Volume 11</a></td>
+</tr>
+<tr data-wrap-id="table-row-pxqyf">
+<td style="width:216px;" data-wrap-id="table-cell-larrk">Fall 2014</td>
+<td style="width:301px;" data-wrap-id="table-cell-fgrjs">October 23 - December 18, 2014</td>
+<td style="width:276px;" data-wrap-id="table-cell-kqnpu"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/33-1-hansard-index-fall2014.pdf" data-entity-type="file" data-entity-uuid="e4a1ec58-29a8-4805-9df4-34af03ad2de4">Index</a> | <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/33-1-hansard-volume12-fall2014.pdf" data-entity-type="file" data-entity-uuid="9bee330c-ffa4-4687-bb30-07080a4de034">Volume 12</a> and <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/33-1-hansard-volume13-fall2014.pdf" data-entity-type="file" data-entity-uuid="8463d567-2d4f-4167-8e66-a354497876a6">Volume 13</a></td>
+</tr>
+<tr data-wrap-id="table-row-qfabs">
+<td style="width:216px;" data-wrap-id="table-cell-scero">Spring 2015</td>
+<td style="width:301px;" data-wrap-id="table-cell-gspqm">April 2 - May 28, 2015</td>
+<td style="width:276px;" data-wrap-id="table-cell-rvwyy"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/33-1-hansard-index-spring2015.pdf" data-entity-type="file" data-entity-uuid="a71a21e4-4886-4805-b1ac-1e48d72ecb7e">Index</a> | <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/33-1-hansard-volume14-spring2015.pdf" data-entity-type="file" data-entity-uuid="7b6a7a2d-1fbf-4a93-8422-3e2fc8dbfb87">Volume 14</a> and <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/33-1-hansard-volume15-spring2015.pdf" data-entity-type="file" data-entity-uuid="e1406cf1-2b86-4370-9353-a0083f131dc6">Volume 15</a></td>
+</tr>
+<tr data-wrap-id="table-row-mkwvv">
+<td style="width:216px;" data-wrap-id="table-cell-gvfbv">Fall 2015</td>
+<td style="width:301px;" data-wrap-id="table-cell-utyph">October 22 - December 15, 2015</td>
+<td style="width:276px;" data-wrap-id="table-cell-ekzns"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/33-1-hansard-index-fall2015.pdf" data-entity-type="file" data-entity-uuid="4e96fb11-f6ca-4131-bf9c-22c4faf19730">Index</a> | <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/33-1-hansard-volume16-fall2015.pdf" data-entity-type="file" data-entity-uuid="ba71a6b8-e36d-409b-9578-6bd6cfe3e1b4">Volume 16</a> and <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/33-1-hansard-volume17-fall2015.pdf" data-entity-type="file" data-entity-uuid="1bf44927-3597-447c-8950-de01d8c0ada5">Volume 17</a></td>
+</tr>
+<tr data-wrap-id="table-row-ysqdi">
+<td style="width:216px;" data-wrap-id="table-cell-ryokh">Spring 2016</td>
+<td style="width:301px;" data-wrap-id="table-cell-qrfxw">April 7, 2016 - May 26, 2016</td>
+<td style="width:276px;" data-wrap-id="table-cell-vdfju"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/33-1-hansard-index-spring2016.pdf" data-entity-type="file" data-entity-uuid="1c7defd6-6908-43ad-8c19-e904bb3ad22f">Index</a> | <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/33-1-hansard-volume18-spring2016.pdf" data-entity-type="file" data-entity-uuid="c4dd3698-4252-4df4-aa87-19352e1d38cb">Volume 18</a> and <a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/33-1-hansard-volume19-spring2016.pdf" data-entity-type="file" data-entity-uuid="8edf7823-74c4-4069-8ceb-d9e3a7eccb22">Volume 19</a></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+      
+                
+        
+        
+          
+      </div>
+</div>
+
+                  <div  class="tabs--content__item hidden tab-155-5 loop-5">  <div class="paragraph paragraph--type--tabbed-item paragraph--view-mode--default">
+    
+        
+            <div class="field field--name-field-tabbed-content field--type-text-long field--label-hidden field--item"><h2>First Session</h2>
+<div class="table-responsive"><table class="table" style="width:799px;" data-wrap-id="table-id-cyril">
+<tbody>
+<tr data-wrap-id="table-row-luduo">
+<td style="width:206px;" data-wrap-id="table-cell-aphym"><strong>Sitting</strong></td>
+<td style="width:297px;" data-wrap-id="table-cell-gctxj"><strong>Dates</strong></td>
+<td style="width:274px;" data-wrap-id="table-cell-jiktw"><strong>Index</strong></td>
+</tr>
+<tr data-wrap-id="table-row-dsxko">
+<td style="width:206px;" data-wrap-id="table-cell-rxnwr">Fall 2006</td>
+<td style="width:297px;" data-wrap-id="table-cell-zzfia">November 23 - December 13, 2006</td>
+<td style="width:274px;" data-wrap-id="table-cell-cxnpn"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/32-1-hansard-index-fall2006.pdf" target="_blank" rel="noopener noreferrer" data-entity-type="file" data-entity-uuid="f818e4dc-2eae-471c-acdd-1a3dfb68cbd8" data-gc-link="http://www.legassembly.gov.yk.ca/pdf/hi_fall2006.pdf">Index</a></td>
+</tr>
+<tr data-wrap-id="table-row-xbzqa">
+<td style="width:206px;" data-wrap-id="table-cell-ijbln">Spring 2007</td>
+<td style="width:297px;" data-wrap-id="table-cell-otpyl">April 19 - June 14, 2007</td>
+<td style="width:274px;" data-wrap-id="table-cell-tkner"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/32-1-hansard-index-fall2007.pdf" target="_blank" rel="noopener noreferrer" data-entity-type="file" data-entity-uuid="b9d5e17f-3812-4553-8823-3c3017ee0d62" data-gc-link="http://www.legassembly.gov.yk.ca/pdf/hi_spring2007.pdf">Index</a></td>
+</tr>
+<tr data-wrap-id="table-row-azjta">
+<td style="width:206px;" data-wrap-id="table-cell-tvpdm">Fall 2007</td>
+<td style="width:297px;" data-wrap-id="table-cell-mbuxf">October 25 - December 13, 2007</td>
+<td style="width:274px;" data-wrap-id="table-cell-piokf"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/32-1-hansard-index-fall2007_0.pdf" target="_blank" rel="noopener noreferrer" data-entity-type="file" data-entity-uuid="9840acf6-1e17-429c-a99a-3af69375e699" data-gc-link="http://www.legassembly.gov.yk.ca/pdf/hi_fall2007.pdf">Index</a></td>
+</tr>
+<tr data-wrap-id="table-row-murni">
+<td style="width:206px;" data-wrap-id="table-cell-auskh">Spring 2008</td>
+<td style="width:297px;" data-wrap-id="table-cell-erwhe">March 20 - May 15, 2008</td>
+<td style="width:274px;" data-wrap-id="table-cell-gzjhg"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/32-1-hansard-index-spring2008.pdf" target="_blank" rel="noopener noreferrer" data-entity-type="file" data-entity-uuid="9770717f-3063-41e4-9c45-de8a3d7636e5" data-gc-link="http://www.legassembly.gov.yk.ca/pdf/hi_spring2008.pdf">Index</a></td>
+</tr>
+<tr data-wrap-id="table-row-ytvtd">
+<td style="width:206px;" data-wrap-id="table-cell-uirzb">Fall 2008</td>
+<td style="width:297px;" data-wrap-id="table-cell-uadne">October 23 - December 15, 2008</td>
+<td style="width:274px;" data-wrap-id="table-cell-zajup"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/32-1-hansard-index-fall2008.pdf" target="_blank" rel="noopener noreferrer" data-entity-type="file" data-entity-uuid="1a1a7ceb-6260-47bf-bb6e-305aa21ab5b3" data-gc-link="http://www.legassembly.gov.yk.ca/pdf/hi_fall2008.pdf">Index</a></td>
+</tr>
+<tr data-wrap-id="table-row-qwnga">
+<td style="width:206px;" data-wrap-id="table-cell-xkaic">Spring 2009</td>
+<td style="width:297px;" data-wrap-id="table-cell-vkovp">March 19 - May 14 and June 12, 2009</td>
+<td style="width:274px;" data-wrap-id="table-cell-hplid"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/32-1-hansard-index-spring2009.pdf" target="_blank" rel="noopener noreferrer" data-entity-type="file" data-entity-uuid="7339de70-a48a-4d5c-b11d-d39d8dc28db7" data-gc-link="http://www.legassembly.gov.yk.ca/pdf/hi_spring2009.pdf">Index</a></td>
+</tr>
+<tr data-wrap-id="table-row-zirky">
+<td style="width:206px;" data-wrap-id="table-cell-rxobx">Fall 2009</td>
+<td style="width:297px;" data-wrap-id="table-cell-qrxpz">October 29 - December 17, 2009</td>
+<td style="width:274px;" data-wrap-id="table-cell-cfbfx"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/32-1-hansard-index-fall2009.pdf" target="_blank" rel="noopener noreferrer" data-entity-type="file" data-entity-uuid="75acc624-560e-4803-8113-938b5caacc0e" data-gc-link="http://www.legassembly.gov.yk.ca/pdf/hi_fall2009.pdf">Index</a></td>
+</tr>
+<tr data-wrap-id="table-row-guhkt">
+<td style="width:206px;" data-wrap-id="table-cell-tcbyq">Spring 2010</td>
+<td style="width:297px;" data-wrap-id="table-cell-gnfjn">March 25 - May 20, 2010</td>
+<td style="width:274px;" data-wrap-id="table-cell-bnomq"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/32-1-hansard-index-spring2010.pdf" target="_blank" rel="noopener noreferrer" data-entity-type="file" data-entity-uuid="474faa77-057c-4a9f-82b6-087fe4d950a2" data-gc-link="http://www.legassembly.gov.yk.ca/pdf/hi_spring2010.pdf">Index</a></td>
+</tr>
+<tr data-wrap-id="table-row-zgaum">
+<td style="width:206px;" data-wrap-id="table-cell-brqsu">Fall 2010</td>
+<td style="width:297px;" data-wrap-id="table-cell-lwvst">September 21 - November 9, 2010</td>
+<td style="width:274px;" data-wrap-id="table-cell-bxhvg"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/32-1-hansard-index-fall2010.pdf" target="_blank" rel="noopener noreferrer" data-entity-type="file" data-entity-uuid="2ac54ed4-6f4f-4207-9be5-456ee33a5b7e" data-gc-link="http://www.legassembly.gov.yk.ca/pdf/hi_fall2010.pdf">Index</a></td>
+</tr>
+<tr data-wrap-id="table-row-ewowy">
+<td style="width:206px;" data-wrap-id="table-cell-cuzji">Spring 2011</td>
+<td style="width:297px;" data-wrap-id="table-cell-nuxcv">February 3 - March 28, 2011</td>
+<td style="width:274px;" data-wrap-id="table-cell-pcqsu"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/32-1-hansard-index-spring2011.pdf" target="_blank" rel="noopener noreferrer" data-entity-type="file" data-entity-uuid="d84f3ff6-c57d-427a-b4fd-b8e314791cd4" data-gc-link="http://www.legassembly.gov.yk.ca/pdf/hi_spring2011.pdf">Index</a></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+      
+                
+        
+        
+          
+      </div>
+</div>
+
+                  <div  class="tabs--content__item hidden tab-155-6 loop-6">  <div class="paragraph paragraph--type--tabbed-item paragraph--view-mode--default">
+    
+        
+            <div class="field field--name-field-tabbed-content field--type-text-long field--label-hidden field--item"><h2>First Session</h2>
+<div class="table-responsive"><table class="table" style="width:800px;" data-wrap-id="table-id-uwdxk">
+<tbody>
+<tr data-wrap-id="table-row-ykiuw">
+<td style="width:204px;" data-wrap-id="table-cell-rhpxj"><strong>Sitting</strong></td>
+<td style="width:294px;" data-wrap-id="table-cell-nqxvs"><strong>Dates</strong></td>
+<td style="width:280px;" data-wrap-id="table-cell-vrzda"><strong>Index</strong></td>
+</tr>
+<tr data-wrap-id="table-row-xvbal">
+<td style="width:204px;" data-wrap-id="table-cell-xrzpo">Spring 2005</td>
+<td style="width:294px;" data-wrap-id="table-cell-jdlww">March 24 - May 17, 2005</td>
+<td style="width:280px;" data-wrap-id="table-cell-nywlj"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/31-1-hansard-index-spring2005.pdf" target="_blank" rel="noopener noreferrer" data-entity-type="file" data-entity-uuid="d4da540b-a67b-43e0-a8f5-72936b43063a" data-gc-link="http://www.legassembly.gov.yk.ca/pdf/hi_spring2005.pdf">Index</a></td>
+</tr>
+<tr data-wrap-id="table-row-vawxu">
+<td style="width:204px;" data-wrap-id="table-cell-psvup">Fall 2005</td>
+<td style="width:294px;" data-wrap-id="table-cell-stsns">October 27 - December 19. 2005</td>
+<td style="width:280px;" data-wrap-id="table-cell-mmakf"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/31-1-hansard-index-fall2005.pdf" target="_blank" rel="noopener noreferrer" data-entity-type="file" data-entity-uuid="8091c798-0dcd-409d-9d9e-21c44329015e" data-gc-link="http://www.legassembly.gov.yk.ca/pdf/hi_fall2005.pdf">Index</a></td>
+</tr>
+<tr data-wrap-id="table-row-frvbz">
+<td style="width:204px;" data-wrap-id="table-cell-kxggb">Spring 2006</td>
+<td style="width:294px;" data-wrap-id="table-cell-vsfou">March 30 - May 24, 2006</td>
+<td style="width:280px;" data-wrap-id="table-cell-pzgzp"><a class="file file--mime-application-pdf file--application-pdf" href="//yukonassembly.ca/sites/default/files/inline-files/31-1-hansard-index-spring2006.pdf" target="_blank" rel="noopener noreferrer" data-entity-type="file" data-entity-uuid="a14ca761-fb13-4508-bdba-87e6baf9ad72" data-gc-link="http://www.legassembly.gov.yk.ca/pdf/hi_spring2006.pdf">Index</a></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+      
+                
+        
+        
+          
+      </div>
+</div>
+
+            </div>
+</div>
+
+
+
+
+      </div>
+
+    
+
+  </div>
+
+</article>
+
+<section id="block-webform" data-block-plugin-id="webform_block" class="block block-webform block-webform-block clearfix">
+  
+    
+
+      <div id="webform-submission-feedback-form-node-69-form-ajax-content" tabindex="-1"><div id="webform-submission-feedback-form-node-69-form-ajax" class="webform-ajax-form-wrapper" data-effect="none" data-progress-type="throbber"><form class="webform-submission-form webform-submission-add-form webform-submission-feedback-form-form webform-submission-feedback-form-add-form webform-submission-feedback-form-node-69-form webform-submission-feedback-form-node-69-add-form js-webform-details-toggle webform-details-toggle" data-drupal-selector="webform-submission-feedback-form-node-69-add-form" action="/house-business/hansard/hansard-index-and-cumulative-volumes" method="post" id="webform-submission-feedback-form-node-69-add-form" accept-charset="UTF-8">
+  
+  <input data-drupal-selector="edit-page-url" type="hidden" name="page_url" value="https://yukonassembly.ca/house-business/hansard/hansard-index-and-cumulative-volumes" /><input data-drupal-selector="edit-page-title" type="hidden" name="page_title" value="Hansard Index and Cumulative Volumes" /><div class="js-webform-type-radios webform-type-radios form-item js-form-item form-type-radios js-form-type-radios form-item-was-page-helpful js-form-item-was-page-helpful form-group">
+      <label for="edit-was-page-helpful" class="control-label js-form-required form-required">Was this page helpful?</label>
+  
+  
+  <div id="edit-was-page-helpful" class="js-webform-radios webform-options-display-one-column"><div class="js-webform-type-radio webform-type-radio form-item js-form-item form-type-radio js-form-type-radio form-item-was-page-helpful js-form-item-was-page-helpful radio">
+  
+  
+  
+
+      <label for="edit-was-page-helpful-yes" class="control-label option"><input data-drupal-selector="edit-was-page-helpful-yes" class="form-radio" type="radio" id="edit-was-page-helpful-yes" name="was_page_helpful" value="yes" /><i class="far fa-thumbs-up"></i><span class="label-text">Yes</span></label>
+  
+  
+  </div>
+<div class="js-webform-type-radio webform-type-radio form-item js-form-item form-type-radio js-form-type-radio form-item-was-page-helpful js-form-item-was-page-helpful radio">
+  
+  
+  
+
+      <label for="edit-was-page-helpful-no" class="control-label option"><input data-drupal-selector="edit-was-page-helpful-no" class="form-radio" type="radio" id="edit-was-page-helpful-no" name="was_page_helpful" value="no" /><i class="far fa-thumbs-down"></i><span class="label-text">No</span></label>
+  
+  
+  </div>
+</div>
+
+
+  
+  
+  </div>
+<div class="js-webform-states-hidden js-webform-type-textarea webform-type-textarea form-item js-form-item form-type-textarea js-form-type-textarea form-item-how-page-helped js-form-item-how-page-helped form-group">
+      <label for="edit-how-page-helped" class="control-label">How did this page help you?</label>
+  
+  
+  <div class="form-textarea-wrapper">
+  <textarea data-drupal-selector="edit-how-page-helped" class="form-textarea form-control resize-vertical" data-drupal-states="{&quot;visible&quot;:{&quot;.webform-submission-feedback-form-node-69-add-form :input[name=\u0022was_page_helpful\u0022]&quot;:{&quot;value&quot;:&quot;yes&quot;}},&quot;required&quot;:{&quot;.webform-submission-feedback-form-node-69-add-form :input[name=\u0022was_page_helpful\u0022]&quot;:{&quot;value&quot;:&quot;yes&quot;}}}" id="edit-how-page-helped" name="how_page_helped" rows="5" cols="60"></textarea>
+</div>
+
+
+  
+  
+  </div>
+<div class="js-webform-states-hidden js-webform-type-textarea webform-type-textarea form-item js-form-item form-type-textarea js-form-type-textarea form-item-how-page-can-improve js-form-item-how-page-can-improve form-group">
+      <label for="edit-how-page-can-improve" class="control-label">How can we improve this page?</label>
+  
+  
+  <div class="form-textarea-wrapper">
+  <textarea data-drupal-selector="edit-how-page-can-improve" class="form-textarea form-control resize-vertical" data-drupal-states="{&quot;visible&quot;:{&quot;.webform-submission-feedback-form-node-69-add-form :input[name=\u0022was_page_helpful\u0022]&quot;:{&quot;value&quot;:&quot;no&quot;}},&quot;required&quot;:{&quot;.webform-submission-feedback-form-node-69-add-form :input[name=\u0022was_page_helpful\u0022]&quot;:{&quot;value&quot;:&quot;no&quot;}}}" id="edit-how-page-can-improve" name="how_page_can_improve" rows="5" cols="60"></textarea>
+</div>
+
+
+  
+  
+  </div>
+<div class="js-webform-states-hidden form-actions webform-actions form-group js-form-wrapper form-wrapper" data-drupal-selector="edit-actions" data-drupal-states="{&quot;visible&quot;:[{&quot;.webform-submission-feedback-form-node-69-add-form :input[name=\u0022was_page_helpful\u0022]&quot;:{&quot;value&quot;:&quot;yes&quot;}},&quot;or&quot;,{&quot;.webform-submission-feedback-form-node-69-add-form :input[name=\u0022was_page_helpful\u0022]&quot;:{&quot;value&quot;:&quot;no&quot;}}]}" id="edit-actions--2"><button class="webform-button--submit button button--primary js-form-submit form-submit btn-primary btn" data-drupal-selector="edit-actions-submit" data-disable-refocus="true" type="submit" id="edit-actions-submit" name="op" value="Submit">Submit</button>
+</div>
+<input autocomplete="off" data-drupal-selector="form-t0vvcjwavqhxrdni-yzepluhv56d0-86gdjerq621ro" type="hidden" name="form_build_id" value="form-T0vVcjWaVQhXrdni_YZEPluhV56D0_86gdjerq621Ro" /><input data-drupal-selector="edit-webform-submission-feedback-form-node-69-add-form" type="hidden" name="form_id" value="webform_submission_feedback_form_node_69_add_form" />
+
+  
+</form>
+</div></div>
+  </section>
+
+
+  </div>
+
+              </section>
+
+    </div>
+  </div>
+
+
+
+<!-- start footer.html.twig -->
+<footer class="footer" role="contentinfo">
+    <div class="container-fluid">
+        <div class="footer-row">
+            <div class="footer-row--left">
+                  <div class="region region-footer-left">
+    <section id="block-footercontent" data-block-plugin-id="block_content:db6f8e52-1f2b-4e82-99a0-a1be90b62c5e" class="block block-block-content block-block-contentdb6f8e52-1f2b-4e82-99a0-a1be90b62c5e clearfix">
+  
+    
+
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"><p><a href="//yukonassembly.ca/copyright-yukon-legislative-assembly">© Yukon Legislative Assembly</a>&nbsp;|&nbsp;<a href="//yukonassembly.ca/privacy-statement">Privacy Statement</a>&nbsp;|&nbsp;<a href="//yukonassembly.ca/disclaimer">Disclaimer</a>&nbsp;| <a href="//yukonassembly.ca/news">News</a> |&nbsp;<a href="//yukonassembly.ca/resources/submit-website-feedback">Submit website feedback</a></p>
+</div>
+      
+  </section>
+
+
+  </div>
+
+            </div>
+            <div class="footer-row--right">
+                  <div class="region region-footer-right">
+    <section id="block-footercontentright" data-block-plugin-id="block_content:50f7ea3c-20bd-4d4b-9e9e-b6ced28290b8" class="block block-block-content block-block-content50f7ea3c-20bd-4d4b-9e9e-b6ced28290b8 clearfix">
+  
+    
+
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"><p>Yukon Legislative Assembly<br>
+2071 Second Avenue, Whitehorse, Yukon&nbsp;<br>
+Box 2703, Whitehorse, Yukon Canada Y1A 2C6&nbsp;<br>
+<a href="/cdn-cgi/l/email-protection#e69f8a87a6818990c89f8dc88587"><span class="__cf_email__" data-cfemail="bcc5d0ddfcdbd3ca92c5d792dfdd">[email&#160;protected]</span></a>&nbsp;| 867-667-5498</p>
+</div>
+      
+  </section>
+
+
+  </div>
+
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- end footer.html.twig -->
+
+  </div>
+
+    
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/69","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"matomo":{"disableCookies":false,"trackColorbox":false,"trackMailto":true},"ajaxPageState":{"libraries":"eJyFkEsOwjAMRC8UJUeqnNYUQxKHeAL09vxhUVWsxnrzLEuOqjA0qiF-pqE2HqQI3BcFqCZIdaM2DlLArVDyh1PntvidtuwyQbOGV7hKjeb74t7C1Hq9uz_ie6k9JrE9T85AEIOMX_FHnC0GziGSsbtwfNwJ7_R0oOsKjpqrmmCtc-LMBX5ikCTzRuf_EnSe07aW2Yzm7V4rRIut-ue_ln7UEkDRbuF5l_A","theme":"yukon","theme_token":null},"ajaxTrustedUrl":{"form_action_p_pvdeGsVG5zNF_XLGPTvYSKCf43t8qZYSwcfZl2uzM":true,"\/house-business\/hansard\/hansard-index-and-cumulative-volumes?ajax_form=1":true},"bootstrap":{"forms_has_error_value_toggle":1,"modal_animation":1,"modal_backdrop":"true","modal_focus_input":1,"modal_keyboard":1,"modal_select_text":1,"modal_show":1,"modal_size":"","tooltip_enabled":1,"tooltip_animation":1,"tooltip_container":"body","tooltip_delay":"0","tooltip_html":0,"tooltip_placement":"auto left","tooltip_selector":"","tooltip_trigger":"hover"},"ajax":{"edit-actions-submit":{"callback":"::submitAjaxForm","event":"click","effect":"none","speed":500,"progress":{"type":"throbber","message":""},"disable-refocus":true,"url":"\/house-business\/hansard\/hansard-index-and-cumulative-volumes?ajax_form=1","httpMethod":"POST","dialogType":"ajax","submit":{"_triggering_element_name":"op","_triggering_element_value":"Submit"}}},"statistics":{"data":{"nid":"69"},"url":"\/core\/modules\/statistics\/statistics.php"},"user":{"uid":0,"permissionsHash":"55324932e5d6d70d2e7fa31af8c937a99655a3681e4f2e02a15612f2d0498a1d"}}</script>
+<script src="/core/assets/vendor/jquery/jquery.min.js?v=3.7.1" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/core/assets/vendor/underscore/underscore-min.js?v=1.13.8" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/core/assets/vendor/once/once.min.js?v=1.0.1" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/core/misc/drupalSettingsLoader.js?v=10.6.14" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/core/misc/drupal.js?v=10.6.14" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/core/misc/drupal.init.js?v=10.6.14" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/themes/contrib/bootstrap/js/bootstrap-pre-init.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="https://cdn.jsdelivr.net/npm/entreprise7pro-bootstrap@3.4.8/dist/js/bootstrap.js" integrity="sha256-DSHWUwfs+dyvqNBAlaN3fBLYhXtZgMDSoNiXIPCv+E4=" crossorigin="anonymous" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/themes/yukon/js/dataTables.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/themes/yukon/js/dataTables.bootstrap.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/themes/yukon/js/dataTables.responsive.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/themes/yukon/js/responsive.bootstrap.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/themes/yukon/js/scripts.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/themes/contrib/bootstrap/js/drupal.bootstrap.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/themes/contrib/bootstrap/js/attributes.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/themes/contrib/bootstrap/js/theme.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/themes/contrib/bootstrap/js/tooltip.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/core/misc/jquery.form.js?v=4.3.0" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/modules/contrib/matomo/js/matomo.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/core/modules/statistics/statistics.js?v=10.6.14" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/core/misc/progress.js?v=10.6.14" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/themes/contrib/bootstrap/js/misc/progress.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/core/misc/debounce.js?v=10.6.14" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/core/misc/announce.js?v=10.6.14" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/core/misc/message.js?v=10.6.14" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/themes/contrib/bootstrap/js/misc/message.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/core/misc/ajax.js?v=10.6.14" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/themes/contrib/bootstrap/js/misc/ajax.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/modules/contrib/webform/js/webform.scroll.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/modules/contrib/webform/js/webform.ajax.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/modules/contrib/webform/js/webform.element.details.save.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/modules/contrib/webform/js/webform.element.details.toggle.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/modules/contrib/webform/js/webform.element.message.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/modules/contrib/webform/js/webform.element.options.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/core/misc/form.js?v=10.6.14" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/themes/contrib/bootstrap/js/misc/form.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/modules/contrib/webform/js/webform.behaviors.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/core/misc/states.js?v=10.6.14" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/themes/contrib/bootstrap/js/misc/states.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/modules/contrib/webform/js/webform.states.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/modules/contrib/webform/js/webform.form.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+<script src="/themes/yukon/js/tabs.js?tnybmb" type="d1e8f55270c1f002f42f8e66-text/javascript"></script>
+
+
+  <script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="d1e8f55270c1f002f42f8e66-|49" defer></script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"151bef4f75d34f15ae58b2219fa986cf","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
