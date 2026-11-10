@@ -679,14 +679,22 @@ def ca_house_store():
                      (("45-1-JUST-10", "JUST", 45, 1, 10, "2025-10-28"),
                       ("45-1-FEWO-1", "FEWO", 45, 1, 1, "2025-06-16"),
                       ("45-1-FEWO-2", "FEWO", 45, 1, 2, "2025-06-18"),
-                      ("45-1-AMAD-3", "AMAD", 45, 1, 3, "2025-06-18")))
+                      ("45-1-AMAD-8", "AMAD", 45, 1, 8, "2026-06-09")))
+    conn.executemany("INSERT INTO ca_members (person_id, name, party, last_seen) VALUES (?,?,?,?)",
+                     (("111", "Greg Fergus", "Liberal", "2026-11-01"),
+                      ("112", "Marilyn Gladu", "Conservative", "2026-11-01")))
+    conn.executemany("INSERT INTO ca_senators (person_id, name, province) VALUES (?,?,?)",
+                     (("S1", "Dalphond, Pierre J.", "Quebec"), ("S2", "Martin, Yonah", "British Columbia"),
+                      ("S3", "Martin, Elizabeth", "Ontario")))
     return conn
 
 
 def ca_house_answers():
     return [("/JUST/meeting-10/minutes", text("ca_hoc_minutes_just_10.html")),
             ("/FEWO/meeting-1/minutes", text("ca_hoc_minutes_fewo_1.html")),
-            ("/FEWO/meeting-2/minutes", "<html>Minutes not yet published</html>")] + ca_answers()
+            ("/FEWO/meeting-2/minutes", "<html>Minutes not yet published</html>"),
+            ("www.parl.ca/DocumentViewer/en/45-1/AMAD/meeting-8/minutes",
+             text("ca_joint_minutes_amad_8.html"))] + ca_answers()
 
 
 class CanadaHouse(unittest.TestCase):
@@ -722,8 +730,17 @@ class CanadaHouse(unittest.TestCase):
         conn = ca_house_store()
         client = FakeClient(ca_house_answers())
         done = att.collect(conn, client, "ca", CA_TODAY, log=QUIET, max_sittings=500)
-        self.assertEqual(done["ca-house-committees"], (2, 12 + 9))
-        self.assertFalse([u for u in client.asked if "AMAD" in u])   # joint: on parl.ca
+        self.assertEqual(done["ca-house-committees"], (3, 12 + 9 + 16))
+        # The joint committee is asked of www.parl.ca, never of the House's host.
+        self.assertEqual([u for u in client.asked if "AMAD" in u],
+                         ["https://www.parl.ca/DocumentViewer/en/45-1/AMAD/meeting-8/minutes"])
+        amad = dict(conn.execute("SELECT member_ref, status FROM att_marks WHERE "
+                                 "sitting_key='45-1-AMAD-8'").fetchall())
+        # Senators resolve by full name against the senators, MPs against the MPs.
+        self.assertEqual(amad["S1"], "Members of the Committee present representing the Senate")
+        self.assertEqual(amad["S2"], "Members of the Committee present representing the Senate")
+        self.assertEqual(amad["111"], "Members of the Committee present representing the House of Commons")
+        self.assertEqual(amad["112"], "Acting Members from the House of Commons present, for Annie Koutrakis")
         st = dict(conn.execute("SELECT member_ref, status FROM att_marks WHERE "
                                "sitting_key='45-1-JUST-10'").fetchall())
         self.assertEqual(st["88849"], "Acting Members present, for Anju Dhillon")
@@ -763,7 +780,7 @@ class CanadaHouse(unittest.TestCase):
         conn = ca_house_store()
         done = att.collect(conn, Refusing(ca_house_answers()), "ca", CA_TODAY, log=QUIET,
                            max_sittings=500)
-        self.assertEqual(done["ca-house-committees"], (0, 0))
+        self.assertEqual(done["ca-house-committees"], (1, 16))     # the joint committee, on www.parl.ca
         self.assertEqual(done["ca-senate-register"][0], 10)
 
 

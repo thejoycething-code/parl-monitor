@@ -8,7 +8,7 @@
 #     nohup ~/runner/parl-monitor/tools/mini_run.sh prov-backfill \
 #     >> ~/runner/logs/prov-backfill.log 2>&1 &
 #
-#     PROVINCES       space-separated: ab sk bc mb on nb nl qc ns (required)
+#     PROVINCES       space-separated: ab sk bc mb on nb nl qc ns yt (required)
 #     SINCE           votes backfill from this date (default 2010-01-01)
 #     SPEECHES_SINCE  Hansard SPEECHES from this date instead of votes
 #     MINUTES         one clock shared by the provinces (default 280; no cap

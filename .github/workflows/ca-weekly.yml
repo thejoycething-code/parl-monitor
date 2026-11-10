@@ -441,10 +441,11 @@ jobs:
         run: |
           python3 tools/member_intel.py ca | tee /tmp/ca-member-intel.log \
             || echo "  [gap] member-intel: ca not fully read; last week's rows kept" | tee -a /tmp/ca-member-intel.log
-      - name: ParlInfo (Library of Parliament), one profile request
+      - name: ParlInfo (Library of Parliament) profiles
         # tools/ca_parlinfo.py, as jobs/ca-weekly.sh runs it (22 October 2026:
-        # Chris, 'Build all 4'): Wikidata's ParlInfo ids, then one profile
-        # request; Cloudflare's bot check is a [gap], never worked around.
+        # Chris, 'Build all 4'): Wikidata's ParlInfo ids, one profile page as
+        # the gate (a bot check is a [gap], never worked around), then up to
+        # 100 due MPs from its web API within seven minutes (10 November 2026).
         if: always() && steps.fetch.outcome == 'success'
         run: |
           python3 tools/ca_parlinfo.py | tee /tmp/ca-parlinfo.log \

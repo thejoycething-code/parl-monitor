@@ -54,10 +54,23 @@ class _Client:
         return page if isinstance(page, bytes) else page.encode()
 
 
+def bills_page():
+    with gzip.open(os.path.join(FIX, "yt_progress_bills.html.gz"), "rt", encoding="utf-8") as fh:
+        return fh.read()
+
+
 def _pages():
-    return {"https://yukonassembly.ca/robots.txt": fx("yt_robots.txt"),
-            yt.ROSTER: fx("yt_mlas.html"), yt.JOURNALS: fx("yt_journals.html"),
-            VP_URL: b"%PDF-1.7 stand-in: pdf_text is mocked"}
+    pages = {"https://yukonassembly.ca/robots.txt": fx("yt_robots.txt"),
+             yt.ROSTER: fx("yt_mlas.html"), yt.JOURNALS: fx("yt_journals.html"),
+             yt.BILLS: bills_page(), VP_URL: b"%PDF-1.7 stand-in: pdf_text is mocked"}
+    for b in yt.parse_bills(bills_page()):
+        if (b["legislature"], b["session"]) == (36, 1) and b["href"]:
+            pages[b["href"]] = b"%PDF-1.7 bill stand-in"
+    return pages
+
+
+def _pdf_text(raw):
+    return vp_text() if b"pdf_text is mocked" in raw else "An Act to amend the Elections Act."
 
 
 def _roster_conn():
@@ -83,6 +96,69 @@ class Roster(unittest.TestCase):
         self.assertEqual(by["debra-leigh-reti"]["party"], "Yukon Liberal Party")
         self.assertEqual(sum(r["party"] == "New Democratic Party" for r in rows), 6)
         self.assertTrue(by["kate-white"]["photo"].startswith("https://yukonassembly.ca/"))
+
+
+
+class PastMembers(unittest.TestCase):
+    def setUp(self):
+        with gzip.open(os.path.join(FIX, "yt_past_members.html.gz"), "rt", encoding="utf-8") as fh:
+            self.html = fh.read()
+
+    def test_each_past_legislature_at_dissolution(self):
+        rows = yt.parse_past_members(self.html)
+        counts = {}
+        for r in rows:
+            counts[r["legislature"]] = counts.get(r["legislature"], 0) + 1
+        self.assertEqual(counts, {35: 19, 34: 19, 33: 19, 32: 17})
+        by = {(r["legislature"], r["key"]): r for r in rows}
+        # A link split mid-name ("Harpe" + "r") is one name; the role is not.
+        self.assertEqual((by[(35, "jeremy-harper")]["name"], by[(35, "jeremy-harper")]["riding"]),
+                         ("Jeremy Harper", "Mayo-Tatchun"))
+        self.assertEqual(by[(35, "ranj-pillai")]["name"], "Ranj Pillai")
+        # Unlinked: the site's slug of the name. Linked: the page's own slug.
+        self.assertEqual(by[(34, "ted-adel")]["party"], "Liberal Party")
+        self.assertIsNone(by[(34, "ted-adel")]["href"])
+        self.assertEqual(by[(32, "liz-hanson")]["name"], "Elizabeth Hanson")
+        self.assertEqual(by[(34, "don-hutton")]["party"], "Independent")
+
+    def test_stored_as_terms_without_touching_the_current_roster(self):
+        conn = _roster_conn()
+        ctx = Context(conn, _Client({yt.PAST_MEMBERS: self.html}), "yt", log=lambda *a: None)
+        self.assertEqual(yt.fetch_past_members(ctx, 35), 19)
+        cathers = conn.execute("SELECT name, sitting FROM prov_members WHERE prov='yt' AND "
+                               "member_key='brad-cathers'").fetchone()
+        self.assertEqual(tuple(cathers), ("Brad Cathers", 1))
+        self.assertEqual(conn.execute("SELECT sitting FROM prov_members WHERE member_key='ranj-pillai'")
+                         .fetchone()[0], 0)
+        res = yt.make_resolver(conn)
+        self.assertEqual(res.resolve("Ms. White", "2025-03-06", 35)[0], "kate-white")
+        self.assertIsNone(res.resolve("Mr. Silver", "2026-10-29", 36)[0])
+        # Read again: the same terms, not a second set.
+        yt.fetch_past_members(ctx, 35)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM prov_member_terms WHERE legislature=35")
+                         .fetchone()[0], 19)
+
+class Bills(unittest.TestCase):
+    def test_every_legislature_tab_and_a_bills_newest_row(self):
+        bills = yt.parse_bills(bills_page())
+        self.assertEqual(len(bills), 428)
+        self.assertEqual({(b["legislature"], b["session"]) for b in bills},
+                         {(36, 1), (35, 1), (34, 3), (34, 2), (34, 1), (33, 1), (32, 1), (31, 1)})
+        by = {(b["legislature"], b["number"]): b for b in bills}
+        tenancy = by[(36, "8")]
+        self.assertEqual((tenancy["sponsor"], tenancy["government"], tenancy["stages"][-1]),
+                         ("Bellmore", True, {"stage": "Royal Assent", "date": "2026-11-05"}))
+        self.assertTrue(tenancy["href"].startswith("https://yukonassembly.ca/sites/default/files/"))
+        self.assertEqual(by[(36, "300")]["government"], False)          # Reti's elections bill
+        self.assertEqual([s["stage"] for s in by[(36, "11")]["stages"]], ["First Reading", "Second Reading"])
+
+    def test_older_tables_two_digit_dates_either_way_round(self):
+        bills = yt.parse_bills(bills_page())
+        by = {(b["legislature"], b["number"]): b for b in bills}
+        self.assertEqual(by[(33, "62")]["stages"][0], {"stage": "First Reading", "date": "2013-11-06"})
+        for b in bills:
+            dates = [s["date"] for s in b["stages"]]
+            self.assertEqual(dates, sorted(dates), (b["legislature"], b["number"]))
 
 
 class Journals(unittest.TestCase):
@@ -159,10 +235,14 @@ class Collect(unittest.TestCase):
         conn = db.init_db(db.connect(":memory:"))
         client = _Client(_pages())
         ctx = Context(conn, client, "yt", since="2026-10-01", log=lambda *a: None)
-        with mock.patch.object(yt, "pdf_text", return_value=vp_text()):
+        with mock.patch.object(yt, "pdf_text", side_effect=_pdf_text):
             stats = yt.collect(ctx)
         self.assertEqual(stats["members"], 21)
         self.assertEqual(stats["records_listed"], 1)
+        self.assertEqual((stats["bills"], stats["bill_texts"]), (19, 11))
+        self.assertEqual(tuple(conn.execute("SELECT latest_stage, royal_assent FROM prov_bills WHERE "
+                                      "bill_key=?", (ps.bill_key("yt", 36, 1, "8"),)).fetchone()),
+                         ("Royal Assent", "2026-11-05"))
         self.assertEqual((stats["days_read"], stats["divisions"], stats["tally_gaps"]), (19, 26, 0))
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM prov_divisions WHERE prov='yt' "
                                       "AND positions_ok=1").fetchone()[0], 26)
@@ -172,7 +252,7 @@ class Collect(unittest.TestCase):
         self.assertFalse(ctx.gaps)
         # The running V&P read again next week: nothing already read is stored again.
         ctx2 = Context(conn, _Client(_pages()), "yt", since="2026-10-01", log=lambda *a: None)
-        with mock.patch.object(yt, "pdf_text", return_value=vp_text()):
+        with mock.patch.object(yt, "pdf_text", side_effect=_pdf_text):
             again = yt.collect(ctx2, roster=False)
         self.assertEqual((again["days_read"], again["divisions"]), (0, 0))
 

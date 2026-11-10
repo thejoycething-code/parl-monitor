@@ -18,6 +18,14 @@ paths.
     current Legislature only, so its party is stored UNDATED
     (party_dated=0) and never written on a vote as a dated fact; the
     Speaker (Yvonne Clarke) is listed like any Member and does not vote.
+  * PAST MEMBERS (10 November 2026). /members/past-members has a tab per
+    past Legislature (35th back to the 32nd) listing every caucus AT
+    DISSOLUTION: "Hon. Ranj Pillai - Premier / Member for Porter Creek
+    South / Liberal Party". Stored as that Legislature's terms (source
+    'past-members'), so an earlier session's divisions and Hansard resolve.
+    Most former Members have no page; their key is the site's slug of the
+    name. A Member who left before dissolution is not listed, and a vote or
+    speech of theirs stays unresolved (the tally check says so).
   * RECORDS. The Journals page (/house-business/journals) lists, per
     Legislature and session, one PDF per SITTING PERIOD: the compiled
     Journals once a sitting has ended ('2026 Spring Sitting Journals'), the
@@ -38,9 +46,14 @@ paths.
     check. Surnames resolve against the roster (prov_names: unique or
     nothing).
 
-Bills and Hansard speeches are not read yet: a division is classified on the
-record's own words (the bill's number and title are printed in them) and the
-watchlist.
+  * BILLS (10 November 2026). /house-business/progress-bills is one page
+    with a tab per Legislature and session, from the 36th back to the 31st
+    (2002), each holding a Progress of Bills table per sitting, newest
+    first, "as of" the end of that sitting: No., title (linking the bill's
+    PDF as introduced), a mark, the sponsor's surname, then the dates of
+    First Reading, Second Reading, Reported by Committee, Third Reading and
+    Assent. A bill's newest row is its status. There is no bill page: the
+    PDF is the text, read for the bills a window touches (or watched).
 """
 
 from __future__ import annotations
@@ -57,7 +70,9 @@ PROV = "yt"
 CURRENT_SESSION = "36-1"
 BASE = "https://yukonassembly.ca"
 ROSTER = BASE + "/mlas"
+PAST_MEMBERS = BASE + "/members/past-members"
 JOURNALS = BASE + "/house-business/journals"
+BILLS = BASE + "/house-business/progress-bills"
 
 ORDINALS = {"first": 1, "second": 2, "third": 3, "fourth": 4, "fifth": 5, "sixth": 6,
             "seventh": 7, "eighth": 8, "ninth": 9, "tenth": 10}
@@ -133,6 +148,84 @@ def fetch_roster(ctx, legislature):
             "start": None, "end": None, "party_dated": 0}], "roster", legislature=legislature)
     ctx.conn.commit()
     ctx.log("  yt roster: {0} member(s)".format(len(rows)))
+    return len(rows)
+
+
+_PAST_TAB = re.compile(r'<div\s+class="tabs--content__item[^"]*"\s*>')
+_PAST_LEG = re.compile(r"dissolution of the\s+(\d+)\s*(?:<sup>)?\s*(?:st|nd|rd|th)", re.I)
+_PAST_ENTRY = re.compile(r"<p>(.*?)</p>", re.S)
+_PAST_SLUG = re.compile(r'href="(?:https?:)?//yukonassembly\.ca/member/([a-z0-9\-]+)"')
+
+
+def _bare(fragment):
+    """Text with tags dropped, not spaced: 'Harpe<a>r' is 'Harper'."""
+    return re.sub(r"\s+", " ", _html.unescape(re.sub(r"<[^>]+>", "", fragment or ""))
+                  .replace("\xa0", " ")).strip()
+
+
+def slug(name):
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
+
+def parse_past_members(html):
+    """[{legislature, key, name, surname, given, riding, party, href}] from
+    /members/past-members: one tab per past Legislature (32nd on), each
+    listing its caucuses AT DISSOLUTION, "Name - role<br>Member for X<br>
+    Party". A Member who left before dissolution is not listed. Former
+    Members have no page of their own, so the key is the site's slug of
+    their name, which is what a page has where one exists (currie-dixon)."""
+    out = []
+    starts = [m.start() for m in _PAST_TAB.finditer(html or "")]
+    for i, s in enumerate(starts):
+        chunk = html[s: starts[i + 1] if i + 1 < len(starts) else len(html)]
+        leg = _PAST_LEG.search(chunk)
+        if not leg:
+            continue
+        for entry in _PAST_ENTRY.findall(chunk):
+            lines = [_bare(x) for x in re.split(r"<br\s*/?>", entry)]
+            if len(lines) < 3 or not lines[1].startswith("Member for"):
+                continue
+            name = _HONORIFIC.sub("", re.split(r"\s+-\s*|\*", lines[0])[0]).strip()
+            parts = name.split()
+            if len(parts) < 2:
+                continue
+            linked = _PAST_SLUG.search(entry)
+            key = linked.group(1) if linked else slug(name)
+            out.append({"legislature": int(leg.group(1)), "key": key, "name": name,
+                        "surname": parts[-1], "given": " ".join(parts[:-1]),
+                        "riding": lines[1][len("Member for"):].strip() or None,
+                        "party": lines[2] or None,
+                        "href": BASE + "/member/" + key if linked else None})
+    return out
+
+
+def fetch_past_members(ctx, legislature=None):
+    """Store past Legislatures' Members (all of them, or one) as terms, so
+    that their divisions and Hansard resolve. A current Member keeps the
+    name and riding the roster gave."""
+    html = ctx.text(PAST_MEMBERS, "past-members")
+    if not html:
+        return 0
+    rows = [r for r in parse_past_members(html)
+            if legislature is None or r["legislature"] == legislature]
+    if not rows:
+        ctx.gap("yt past members: none parsed from {0}".format(PAST_MEMBERS))
+        return 0
+    if ctx.dry_run:
+        return len(rows)
+    known = {k for (k,) in ctx.conn.execute("SELECT member_key FROM prov_members WHERE prov=?", (PROV,))}
+    for r in rows:
+        if r["key"] not in known:
+            ps.upsert_member(ctx.conn, PROV, r["key"], name=r["name"], surname=r["surname"],
+                             given=r["given"], riding=r["riding"], party=r["party"], sitting=0,
+                             page_url=r["href"])
+            known.add(r["key"])
+        ps.replace_terms(ctx.conn, PROV, r["key"], [{
+            "legislature": r["legislature"], "party": r["party"], "riding": r["riding"],
+            "start": None, "end": None, "party_dated": 0}], "past-members",
+            legislature=r["legislature"])
+    ctx.conn.commit()
+    ctx.log("  yt past members: {0} seat(s)".format(len(rows)))
     return len(rows)
 
 
@@ -402,6 +495,153 @@ def read_record(ctx, record, resolver, wl, vocab):
     return stored, divs, gaps
 
 
+# -- bills ------------------------------------------------------------------
+
+_BILL_STAGES = (("first reading", "First Reading"), ("second reading", "Second Reading"),
+                ("reported by committee", "Reported by Committee"),
+                ("third reading", "Third Reading"), ("assent", "Royal Assent"))
+_TAB_OPTION = re.compile(r'<option value="(tab-[\w-]+)">([^<]+)</option>')
+_TAB_ITEM = re.compile(r'<div\s+class="tabs--content__item[^"]*\b(tab-\d+-\d+)\b[^"]*"\s*>')
+_TAB_SESSION = re.compile(r"(\d{1,2})(?:st|nd|rd|th)\s+Legislature\s*[-\u2013\u2014]\s*([A-Za-z]+)\s+Session",
+                          re.I)
+
+
+def _cell_text(cell):
+    return re.sub(r"\s+", " ", _html.unescape(re.sub(r"<[^>]+>", " ", cell))).replace("\xa0", " ").strip()
+
+
+def _bill_date(text, order="dmy"):
+    """'October 6, 2026'; or an older table's two-digit date, '06-11-13',
+    which some tables print day-month-year and others year-month-day
+    ('11-12-01' is 1 December 2011): `order` says which (_short_order)."""
+    d = long_date(text)
+    if d:
+        return d
+    m = re.match(r"^\s*(\d{1,2})-(\d{1,2})-(\d{1,2})\s*$", text or "")
+    if not m:
+        return None
+    a, b, c = (int(x) for x in m.groups())
+    day, month, year = (a, b, c) if order == "dmy" else (c, b, a)
+    try:
+        return datetime.date(2000 + year, month, day).isoformat()
+    except ValueError:
+        return None
+
+
+def _short_order(cells, years):
+    """'dmy' or 'ymd' for one table's two-digit dates: the reading that puts
+    more of them inside the session's years (its tab's '(2006-2011)'), and,
+    on a tie, keeps each row's dates in order."""
+    def score(order):
+        n = 0
+        for row in cells:
+            ds = [d for d in (_bill_date(x, order) for x in row) if d]
+            n += sum(1 for d in ds if not years or years[0] <= int(d[:4]) <= years[1])
+            n += 1 if ds == sorted(ds) else 0
+        return n
+    return "ymd" if score("ymd") > score("dmy") else "dmy"
+
+
+def parse_bills(html):
+    """[{legislature, session, number, title, href, sponsor, government,
+    stages: [{stage, date}]}] from the Progress of Bills page: every tab,
+    each bill once, from its newest sitting's row."""
+    t = html or ""
+    labels = {k: _html.unescape(v).replace("\xa0", " ") for k, v in _TAB_OPTION.findall(t)}
+    items = list(_TAB_ITEM.finditer(t))
+    out, seen = [], set()
+    for i, m in enumerate(items):
+        hit = _TAB_SESSION.search(labels.get(m.group(1), ""))
+        if not hit or hit.group(2).lower() not in ORDINALS:
+            continue
+        leg, sess = int(hit.group(1)), ORDINALS[hit.group(2).lower()]
+        span = re.search(r"\((\d{4})\s*[-\u2013]\s*(\d{4})\)", labels.get(m.group(1), ""))
+        years = (int(span.group(1)), int(span.group(2))) if span else None
+        chunk = t[m.end(): items[i + 1].start() if i + 1 < len(items) else len(t)]
+        for table in re.findall(r"(?is)<table\b.*?</table>", chunk):
+            rows = re.findall(r"(?is)<tr[^>]*>(.*?)</tr>", table)
+            cols, government = None, True
+            order = _short_order([[_cell_text(c) for c in re.findall(r"(?is)<td[^>]*>(.*?)</td>", r)][4:]
+                                  for r in rows], years)
+            for row in rows:
+                cells = re.findall(r"(?is)<td[^>]*>(.*?)</td>", row)
+                texts = [_cell_text(c) for c in cells]
+                low = [x.lower() for x in texts]
+                if low and low[0] == "no." and "title" in low:
+                    cols = low
+                    continue
+                if len(cells) == 1:
+                    if "other than government" in low[0]:
+                        government = False
+                    elif "government bills" in low[0]:
+                        government = True
+                    continue
+                if not cols or len(cells) < len(cols) or not re.match(r"^\d{1,4}$", texts[0]):
+                    continue
+                number = str(int(texts[0]))
+                if (leg, sess, number) in seen:
+                    continue
+                seen.add((leg, sess, number))
+                link = re.search(r'href="([^"]+\.pdf)"', cells[cols.index("title")], re.I)
+                stages = []
+                for col, name in _BILL_STAGES:
+                    if col in cols:
+                        d = _bill_date(texts[cols.index(col)], order)
+                        if d and years and not years[0] <= int(d[:4]) <= years[1]:
+                            d = None               # a misprint ('0-12-15'): not a date of this session
+                        if d:
+                            stages.append({"stage": name, "date": d})
+                out.append({"legislature": leg, "session": sess, "number": number,
+                            "title": texts[cols.index("title")] or None,
+                            "href": urljoin(BASE + "/", "https:" + link.group(1)
+                                            if link.group(1).startswith("//") else link.group(1))
+                            if link else None,
+                            "sponsor": texts[cols.index("member")] if "member" in cols else None,
+                            "government": government, "stages": stages})
+    return out
+
+
+def fetch_bills(ctx, legislature, session, wl):
+    html = ctx.text(BILLS, "progress-bills")
+    items = [b for b in parse_bills(html or "") if (b["legislature"], b["session"]) == (legislature, session)]
+    if html and not items:
+        ctx.gap("yt bills {0}-{1}: no bills parsed from {2}".format(legislature, session, BILLS))
+    if ctx.dry_run:
+        return {"bills": len(items)}
+    texts = 0
+    windowed = bool(ctx.since or ctx.until)
+    for it in items:
+        key = ps.bill_key(PROV, legislature, session, it["number"])
+        record = {"bill_key": key, "prov": PROV, "legislature": legislature, "session": session,
+                  "number": it["number"], "title_en": it["title"], "sponsor": it["sponsor"],
+                  "is_government": 1 if it["government"] else 0, "stages": it["stages"],
+                  "page_url": BILLS, "text_url": it["href"],
+                  "latest_stage": it["stages"][-1]["stage"] if it["stages"] else None,
+                  "royal_assent": next((s["date"] for s in it["stages"] if s["stage"] == "Royal Assent"),
+                                       None)}
+        have = ctx.conn.execute("SELECT text_read FROM prov_bills WHERE bill_key=?", (key,)).fetchone()
+        wanted = (not windowed or any(ctx.in_window(s["date"]) for s in it["stages"])
+                  or pc.watched_bill(PROV, key) is not None)
+        body = None
+        if it["href"] and wanted and not (have and have[0] and not ctx.refresh) and not ctx.stop():
+            raw = ctx.bytes(it["href"], "bill-{0}-{1}-{2}".format(legislature, session, it["number"]))
+            if raw is not None:
+                try:
+                    body = pdf_text(raw)
+                except Unreadable as exc:
+                    ctx.gap("yt bill {0}: {1}".format(key, exc))
+        if body is None and have and have[0]:
+            ps.store_bill(ctx.conn, dict(record, text_read=0, areas=None))
+            continue
+        texts += 1 if body else 0
+        res = pc.classify(ctx.tax, wl, PROV, title=it["title"], texts=[body] if body else [], bill_key=key)
+        ps.store_bill(ctx.conn, dict(record, text_read=1 if body else 0, areas=res.areas,
+                                     matched_terms=res.terms, tier=res.tier, excerpt=res.excerpt))
+    ctx.conn.commit()
+    ctx.log("  yt bills {0}-{1}: {2} listed, {3} text(s) read".format(legislature, session, len(items), texts))
+    return {"bills": len(items), "bill_texts": texts}
+
+
 def make_resolver(conn, record=None):
     return pn.Resolver.from_conn(conn, PROV).with_record(PROV, record)
 
@@ -413,6 +653,8 @@ def collect(ctx, session=CURRENT_SESSION, roster=True, bills=True):
     stats = {}
     if roster and legislature == parse_session(CURRENT_SESSION)[0]:
         stats["members"] = fetch_roster(ctx, legislature)
+    elif roster:
+        stats["members"] = fetch_past_members(ctx, legislature)
     listing = ctx.text(JOURNALS, "journals")
     records = [r for r in list_records(listing or "")
                if r["legislature"] == legislature and r["session"] == sess
@@ -423,6 +665,8 @@ def collect(ctx, session=CURRENT_SESSION, roster=True, bills=True):
     stats["records_listed"] = len(records)
     if ctx.dry_run:
         return stats
+    if bills:
+        stats.update(fetch_bills(ctx, legislature, sess, wl))
     base = make_resolver(ctx.conn)
     resolver = pn.Aliased(base, pn.load_aliases(PROV), base=base)
     vocab = base.surname_vocab()

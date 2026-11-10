@@ -271,6 +271,13 @@ jobs:
         if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
         timeout-minutes: 20
         run: python3 tools/prov_speeches.py --prov qc --resume --budget-seconds 600 | tee /tmp/prov-sp-qc.log
+      - name: Speeches, Yukon
+        # Built 10 November 2026: the printed Hansard PDF, one per sitting.
+        # yukonassembly.ca answers the Mac Mini only; here it meets a
+        # challenge and says so as a gap.
+        if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
+        timeout-minutes: 20
+        run: python3 tools/prov_speeches.py --prov yt --resume --budget-seconds 600 | tee /tmp/prov-sp-yt.log
       # Forward regional agendas (16 October 2026), as jobs/prov-weekly.sh runs
       # them: order papers, calendars and committee notices into
       # regional_agenda for the countdown, at most five minutes, never fatal.
