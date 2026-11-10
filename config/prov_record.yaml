@@ -174,6 +174,19 @@ provinces:
           motion for Second Reading of Bill 9, Public Sector Compensation
           Transparency Act": the right title under the wrong number. Stored
           under Bill 5; tally_note keeps "the record names Bill 9".
+    added_members:
+      - division: ab-28-1-2013-05-13-2
+        position: Nay
+        member: "0828"
+        document: https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_28/session_1/20130513_1200_01_vp.pdf
+        record: Alberta Hansard, 13 May 2013 evening, p. 2342
+        quoted: "Against the motion: Anderson Blakeman Smith Anglin Donovan Swann Barnes Hale Towle Bikman Mason Wilson Bilous Notley Totals: For - 36 Against - 14"
+        why: >-
+          The hoist amendment at second reading of Bill 22 (Aboriginal
+          Consultation Levy Act). The V&P prints "Against the motion: 14" over
+          thirteen names; the Hansard's division list of the same vote prints
+          fourteen, with Wilson (Jeff Wilson, Calgary-Shaw), and the same
+          totals (read 10 November 2026).
   "bc":
     other_surnames:
       - member: "13"
