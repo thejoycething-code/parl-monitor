@@ -1973,6 +1973,22 @@ provinces:
           Bill No. 122, 9 May 2023. The Minutes print "Ritchie" twice under
           NAYS — 10; Hansard reads her once and the Clerk announces 10.
   "yt":
+    other_surnames:
+      - member: jeanie-mclean
+        surname: "Dendys"
+        document: https://yukonassembly.ca/member/jeanie-mclean
+        verified_against: >-
+          The Assembly's past-members page lists "Hon. Jeanie McLean, Member
+          for Mountainview, Liberal Party" at the dissolution of the 34th
+          Legislature and no Dendys; the Yukon Liberal Party's page is headed
+          "Hon. Jeanie McLean (formerly Dendys), Mountainview MLA", and
+          Wikipedia's article Jeanie_Dendys redirects to Jeanie McLean,
+          MLA for Mountainview since 2016. The 34th Legislature's division
+          lists print "Dendys" (170 times, 2017-2021) and no other member of
+          that name ever sat.
+        why: >-
+          The 10 November 2026 backfill left 170 Yukon divisions of the 34th
+          Legislature untrusted on the one unresolved label "Dendys".
     hansard_totals:
       - division: yt-35-1-2023-11-08-1
         position: Yea

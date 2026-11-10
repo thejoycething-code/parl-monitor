@@ -119,6 +119,14 @@ def parse_cover(text):
         return {"speaker": None, "members": []}
     end = t.find("Officers", start)
     region = t[start:end if end > 0 else start + 6000]
+    # Until 2019 the page prints the Speaker, then the Officers and the
+    # Assembly's address, and the Members AFTER them (5 March 2010 to 28
+    # May 2019): read on past the address, to the table of contents.
+    site = re.search(r"www\.assembly\.nu\.ca[^\n]*\n", t[end:end + 2000]) if end > 0 else None
+    if site:
+        toc = t.find("Table of Contents", end)
+        tail = t[end + site.end(): toc if toc > 0 else end + site.end() + 8000]
+        region += "\n" + tail
     out, speaker = [], None
     sp_at = re.search(r"\bSpeaker[ \t]*\n[ \t]*(?:Hon\.[ \t]+)?([A-Z][A-Za-z'’\-]+(?:[ \t]+[A-Z][A-Za-z'’\-]+){1,3})",
                       region)

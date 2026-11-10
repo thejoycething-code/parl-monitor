@@ -111,7 +111,7 @@ def listed_days(ctx, since, until):
 
 # -- one day's Hansard ------------------------------------------------------------
 
-_SESSION = re.compile(r"(\d+)(?:st|nd|rd|th)\s+Session\b.*?(\d+)(?:st|nd|rd|th)\s+Assembly", re.I | re.S)
+_SESSION = re.compile(r"(\d+)\s?(?:st|nd|rd|th)\s+Session\b.*?(\d+)\s?(?:st|nd|rd|th)\s+Assembly", re.I | re.S)
 _TITLE = re.compile(r"^(Hon\.|Mr\.|Ms\.|Mrs\.|Miss|Dr\.)\s+(.*)$")
 _FRONT_END = re.compile(r"^(?:_{5,}|Officers\b)")
 
@@ -131,9 +131,45 @@ def riding_key(riding):
     return re.sub(r"[^a-z]", "", pn.fold(riding or ""))
 
 
+_RUN_ENTRY = re.compile(r"\b(?:Hon\.|Mr\.|Ms\.|Mrs\.|Miss|Dr\.)\s+([A-Z][A-Za-z'’.\-]+(?:\s+[A-Z][A-Za-z'’.\-]+){0,3})"
+                        r"\s*\(([A-Z][^()]{1,60})\)")
+
+
+def _member(full, riding):
+    full = re.sub(r"\s+", " ", full).strip()
+    words = full.split()
+    return {"key": slug(full), "name": full, "given": words[0],
+            "surname": " ".join(words[1:]) or words[0], "riding": re.sub(r"\s+", " ", riding).strip()}
+
+
+def _run_together_cover(text):
+    """The members page as pypdf 6.14 reads some 2018-2020 PDFs: the whole
+    page on a few lines, "Speaker Hon. Jackson Lafferty (Monfwi)  ____
+    Hon. Glen Abernethy (Great Slave) Government House Leader ...  Mr. Tom
+    Beaulieu (Tu Nedhe-Wiilideh)  ...  ____ Officers ...". The Speaker
+    before the first rule, the Members between it and the Officers."""
+    t = text or ""
+    at = t.find("Members of the Legislative Assembly")
+    if at < 0:
+        return {"speaker": None, "members": []}
+    end = t.find("Officers", at)
+    page = t[at:end if end > 0 else at + 8000]
+    rule = re.search(r"_{5,}", page)
+    if not rule:
+        return {"speaker": None, "members": []}
+    sp = _RUN_ENTRY.search(page[:rule.start()])
+    out = [_member(m.group(1), m.group(2)) for m in _RUN_ENTRY.finditer(page, rule.end())]
+    return {"speaker": _member(sp.group(1), sp.group(2)) if sp else None, "members": out}
+
+
 def parse_cover(text):
     """{'speaker': member or None, 'members': [member]} from the members page
     of a day's Hansard: member = {key, name, given, surname, riding}."""
+    cover = _line_cover(text)
+    return cover if cover["members"] else _run_together_cover(text)
+
+
+def _line_cover(text):
     lines = [l.strip() for l in (text or "").splitlines()]
     try:
         start = next(i for i, l in enumerate(lines) if l.startswith("Members of the Legislative Assembly"))
@@ -273,11 +309,21 @@ def _side(call):
     return out
 
 
+# Where the sitting starts: "YELLOWKNIFE, NORTHWEST TERRITORIES", or the
+# town of a sitting held outside the capital ("INUVIK, ...", 28 August 2023).
+_BODY_START = re.compile(r"\b[A-Z][A-Z .'’\-]{2,30},\s+NORTHWEST TERRITORIES\b")
+
+
+def _body_start(text, missing=0):
+    m = _BODY_START.search(text or "")
+    return m.start() if m else missing
+
+
 def recorded_votes_called(text):
     """How many RECORDED VOTE headings the body prints: more than parse_votes
     reads makes the sitting a gap, never a day read in full."""
     text = _unpaged(text)
-    start = max(text.find("YELLOWKNIFE, NORTHWEST TERRITORIES"), 0)
+    start = _body_start(text)
     heads = [m.start() for m in _HEAD.finditer(text, start)]
     results = [m.start() for m in _results(text, start)]
     # The heading is printed again over the second side's list: a heading
@@ -339,7 +385,7 @@ def parse_votes(text):
     out = []
     # The body starts at the day's dateline; the front matter's table of
     # contents lists every "RECORDED VOTE" too.
-    body_start = text.find("YELLOWKNIFE, NORTHWEST TERRITORIES")
+    body_start = _body_start(text, -1)
     pos = max(body_start, 0)
     for res in _results(text, pos):
         head = _HEAD.search(text, pos, res.start())
