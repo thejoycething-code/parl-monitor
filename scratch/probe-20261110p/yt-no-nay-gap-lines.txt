@@ -1,0 +1,10 @@
+yt-34-2-2017-10-11-1: tally check failed (no NAY list after the YEA list; no printed totals); positions not trusted
+yt-34-2-2017-10-18-2: tally check failed (no NAY list after the YEA list; no printed totals); positions not trusted
+yt-34-2-2017-10-23-1: tally check failed (no NAY list after the YEA list; no printed totals); positions not trusted
+yt-34-2-2018-03-07-1: tally check failed (no NAY list after the YEA list; no printed totals); positions not trusted
+yt-34-2-2018-04-11-2: tally check failed (no NAY list after the YEA list; no printed totals); positions not trusted
+yt-34-2-2018-10-10-2: tally check failed (no NAY list after the YEA list; no printed totals); positions not trusted
+yt-34-2-2018-10-10-3: tally check failed (no NAY list after the YEA list; no printed totals); positions not trusted
+yt-34-2-2018-10-24-2: tally check failed (no NAY list after the YEA list; no printed totals); positions not trusted
+yt-34-2-2019-04-17-1: tally check failed (no NAY list after the YEA list; no printed totals); positions not trusted
+yt-34-3-2019-10-23-1: tally check failed (no NAY list after the YEA list; no printed totals); positions not trusted

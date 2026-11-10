@@ -1,0 +1,13 @@
+yt https://yukonassembly.ca/sites/default/files/inline-files/Journals-32-1-2010-03-25-2010-05-20.pdf: no sitting day header ('No. N - Month D, YYYY') parsed
+yt https://yukonassembly.ca/sites/default/files/inline-files/Journals-32-1-2010-09-21-2010-11-09.pdf: no sitting day header ('No. N - Month D, YYYY') parsed
+yt https://yukonassembly.ca/sites/default/files/inline-files/Journals-32-1-2011-02-03-2011-03-28.pdf: no sitting day header ('No. N - Month D, YYYY') parsed
+yt https://yukonassembly.ca/sites/default/files/inline-files/Journals-33-1-2011-12-01-2011-12-15.pdf: no sitting day header ('No. N - Month D, YYYY') parsed
+yt https://yukonassembly.ca/sites/default/files/inline-files/Journals-33-1-2012-03-15-2012-05-10.pdf: no sitting day header ('No. N - Month D, YYYY') parsed
+yt https://yukonassembly.ca/sites/default/files/inline-files/Journals-33-1-2012-10-25-2012-12-13.pdf: no sitting day header ('No. N - Month D, YYYY') parsed
+yt https://yukonassembly.ca/sites/default/files/inline-files/Journals-33-1-2013-03-21-2013-05-16.pdf: no sitting day header ('No. N - Month D, YYYY') parsed
+yt https://yukonassembly.ca/sites/default/files/inline-files/Journals-33-1-2013-10-31-2013-12-19.pdf: no sitting day header ('No. N - Month D, YYYY') parsed
+yt https://yukonassembly.ca/sites/default/files/inline-files/Journals-33-1-2014-03-25-2014-05-15.pdf: no sitting day header ('No. N - Month D, YYYY') parsed
+yt https://yukonassembly.ca/sites/default/files/inline-files/Journals-33-1-2014-10-23-2014-12-18.pdf: no sitting day header ('No. N - Month D, YYYY') parsed
+yt https://yukonassembly.ca/sites/default/files/inline-files/Journals-33-1-2015-04-02-2015-05-28.pdf: no sitting day header ('No. N - Month D, YYYY') parsed
+yt https://yukonassembly.ca/sites/default/files/inline-files/Journals-33-1-2015-10-22-2015-12-15.pdf: no sitting day header ('No. N - Month D, YYYY') parsed
+yt https://yukonassembly.ca/sites/default/files/inline-files/Journals-33-1-2016-04-07-2016-05-26.pdf: no sitting day header ('No. N - Month D, YYYY') parsed

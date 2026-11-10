@@ -1,0 +1,6 @@
+file	gap_line_or_note
+nt-2016-02-22.pdf	nt 2016-02-22: 1 recorded vote(s) called, 0 read
+nt-2025-03-06.pdf	nt 2025-03-06: 1 recorded vote(s) called, 0 read
+nt-2020-06-09.pdf	nt-19-2-2020-06-09-1: tally check failed (Yea: 17 name(s) read, 18 printed); positions not trusted
+yt-Journals-34-2-2017-10-03-2017-11-27.pdf	fetched once (200, 1173419 bytes) from https://yukonassembly.ca/sites/default/files/inline-files/Journals-34-2-2017-10-03-2017-11-27.pdf; divisions yt-34-2-2017-10-11-1 (No.35), yt-34-2-2017-10-18-2 (No.39), yt-34-2-2017-10-23-1 (No.41)
+yt-Journals-33-1-2015-04-02-2015-05-28.pdf	from commit 682313ce6 (round k, fetched 10 Nov); failed in job 2: yt https://yukonassembly.ca/sites/default/files/inline-files/Journals-33-1-2015-04-02-2015-05-28.pdf: no sitting day header ('No. N - Month D, YYYY')
