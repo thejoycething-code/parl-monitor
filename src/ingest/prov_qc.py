@@ -1936,6 +1936,13 @@ def resolve_division(body_vote, annex_vote, resolver, date, legislature=None, re
                 if frm in counts:
                     counts[to] = counts.pop(frm)
             annex_vote = dict(annex_vote, counts=counts)
+        regrouped, why = reviewed.group_position(division_key, labels, lambda l: split_label(l)[1])
+        notes.extend(why)
+        if regrouped is not labels:
+            labels = regrouped
+            counts = dict(annex_vote.get("counts") or {})
+            counts.update({p: len(n) for p, n in labels.items() if n})
+            annex_vote = dict(annex_vote, counts={p: n for p, n in counts.items() if labels.get(p)})
     if reviewed is not None and division_key and printed:
         for position in ps.POSITIONS:
             total, why = reviewed.total(division_key, position, printed.get(position))

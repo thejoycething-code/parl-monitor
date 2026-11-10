@@ -890,3 +890,41 @@ class Backfill2010ReadTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class _TermResolver:
+    """A resolver stub: every label resolves to its slug; every member holds a term."""
+    def resolve(self, label, date, legislature, document=None):
+        return label.lower().replace("mr. ", "").replace(" ", "-"), "test"
+
+    def term_for(self, member, date, legislature=None):
+        return {"member_key": member}
+
+    def party_at(self, member, date, legislature=None):
+        return None
+
+
+class ReviewedFloorTests(unittest.TestCase):
+    """Votes withdrawn or taken on the floor (untrusted-division review, 10 November 2026)."""
+
+    def test_withdrawn_vote_struck(self):
+        rev = pn.ReviewedDivisions.load("nl")
+        d = {"yeas": 39, "nays": 3, "yea_labels": ["Mr. A%d" % k for k in range(39)] + ["Mr. Davis"],
+             "nay_labels": ["Ms Michael", "Mr. Murphy", "Ms Rogers"], "bill_number": None}
+        got, notes = nl.apply_reviewed(d, rev, "nl-47-3-2015-01-22-1")
+        self.assertEqual(len(got["yea_labels"]), 39)
+        self.assertNotIn("Mr. Davis", got["yea_labels"])
+        self.assertTrue(any("struck" in n for n in notes), notes)
+        # Not on another division.
+        got, _ = nl.apply_reviewed(d, rev, "nl-47-3-2015-01-22-2")
+        self.assertIn("Mr. Davis", got["yea_labels"])
+
+    def test_late_votes_added(self):
+        rev = pn.ReviewedDivisions.load("nl")
+        raw = {"yeas": 15, "nays": 24, "yea_labels": ["Mr. Y%d" % k for k in range(15)],
+               "nay_labels": ["Mr. N%d" % k for k in range(21)]}
+        votes, ok, note = nl.resolve_division(raw, _TermResolver(), "2021-06-14", 50, reviewed=rev,
+                                              division_key="nl-50-1-2021-06-14-1")
+        self.assertTrue(ok, note)
+        nays = {v["member_key"] for v in votes if v["position"] == "Nay"}
+        self.assertTrue({"eddie-joyce", "paul-lane", "perry-trimper"} <= nays)

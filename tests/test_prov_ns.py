@@ -864,3 +864,50 @@ class CollectTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class LayoutFixTests(unittest.TestCase):
+    """Layouts met in the untrusted-division review (10 November 2026)."""
+
+    @staticmethod
+    def page(body, count):
+        return ("<div><p>[The Clerk calls the roll.]</p>" + body +
+                "<p>THE CLERK &raquo; : " + count + "</p>"
+                "<p>THE SPEAKER &laquo; &raquo; : The motion is carried.</p></div>")
+
+    def test_column_head_alone(self):
+        # 15 October 2014: "YEAS" over a one-column list, no NAYS head.
+        body = "<p>YEAS</p>" + "".join("<p>Mr. Name%s</p>" % c for c in "ABC")
+        (d,), _ = ns.parse_hansard(self.page(body, "For, 3. Against, 0."))
+        self.assertEqual(d["yea_labels"], ["Mr. NameA", "Mr. NameB", "Mr. NameC"])
+        self.assertEqual(d["nay_labels"], [])
+
+    def test_blockquote_lines(self):
+        # 6 April 2023: header and paired lines as blockquotes, the rest <p>.
+        body = ("<blockquote><b>  YEAS     NAYS</b></blockquote><blockquote>&nbsp; </blockquote>"
+                "<blockquote>  Hon. Brad Johns  Susan  Leblanc</blockquote>"
+                "<blockquote>  Hon. Pat Dunn</blockquote><p>  Hon. Brian Wong</p>")
+        (d,), _ = ns.parse_hansard(self.page(body, "For, 3. Against, 1."))
+        self.assertEqual(d["yea_labels"], ["Hon. Brad Johns", "Hon. Pat Dunn", "Hon. Brian Wong"])
+        self.assertEqual(d["nay_labels"], ["Susan Leblanc"])
+        self.assertIsNone(d["problem"])
+
+    def test_shorter_column_printed_twice(self):
+        # 24 October 2023: the NAYS column runs on with its names again.
+        body = ("<p>YEAS NAYS</p>"
+                "<p>Hon. Brad Johns Hon. Patricia Arab</p>"
+                "<p>Hon. Tory Rushton Elizabeth Smith-McCrossin</p>"
+                "<p>Hon. Kim Masland Hon. Patricia Arab</p>"
+                "<p>John A. MacDonald Elizabeth McCrossin</p>"
+                "<p>Chris Palmer</p>")
+        (d,), _ = ns.parse_hansard(self.page(body, "For, 5. Against, 2."))
+        self.assertEqual(d["yea_labels"], ["Hon. Brad Johns", "Hon. Tory Rushton", "Hon. Kim Masland",
+                                           "John A. MacDonald", "Chris Palmer"])
+        self.assertEqual(d["nay_labels"], ["Hon. Patricia Arab", "Elizabeth Smith-McCrossin"])
+        self.assertIn("printed twice", d["note"])
+
+    def test_short_list_stays_short(self):
+        # A list a name short of the count is not padded or reshuffled.
+        body = "<p>YEAS NAYS</p><p>Mr. Aa Mr. Bb</p><p>Mr. Cc</p>"
+        (d,), _ = ns.parse_hansard(self.page(body, "For, 3. Against, 1."))
+        self.assertEqual(len(d["yea_labels"]), 2)

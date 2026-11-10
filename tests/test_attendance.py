@@ -786,3 +786,26 @@ class CanadaHouse(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RegsMinutes(unittest.TestCase):
+    """The Scrutiny of Regulations committee's prose minutes (meeting 6, 25
+    May 2026, 45-1), read for the House's members only."""
+
+    PAGE = ("<div><p>MINUTES OF PROCEEDINGS</p><p>OTTAWA, Monday, May 25, 2026<br/>(6)</p>"
+            "<p>[<em>English</em>]</p><p>Pursuant to the order of the Senate ...</p>"
+            "<p><b>Representing the Senate:</b> The Honourable Senators Ross and Woo (2).</p>"
+            "<p><b>Representing the House of Commons:</b> Sima Acan, Fares Al Soud, the Honourable "
+            "Kody Blois, Scot Davidson and Giovanna Mingarelli (5).</p>"
+            "<p><b>Representing the House of Commons by videoconference:</b> Claude DeBellefeuille "
+            "and the Honourable Nathaniel Erskine-Smith (2).</p>"
+            "<p><b>Participating in the meeting:</b> Tanya Dupuis, General Counsel.</p></div>")
+
+    def test_house_members_read(self):
+        p = att.parse_regs_minutes(self.PAGE)
+        self.assertEqual((p["date"], p["number"]), ("2026-05-25", 6))
+        names = [x["name"] for _label, people in p["lists"] for x in people]
+        self.assertEqual(names, ["Sima Acan", "Fares Al Soud", "Kody Blois", "Scot Davidson",
+                                 "Giovanna Mingarelli", "Claude DeBellefeuille", "Nathaniel Erskine-Smith"])
+        self.assertNotIn("Ross", " ".join(names))           # senators by surname: left out
+        self.assertIn("REGS", att.CA_JOINT_COMMITTEES)

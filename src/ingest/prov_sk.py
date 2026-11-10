@@ -530,9 +530,16 @@ def resolver_for(conn, base=None, aliases=None):
     return pn.Aliased(base, pn.load_aliases(PROV) if aliases is None else aliases, base=base)
 
 
-def resolve_division(raw, resolver, date, legislature, document=None):
+def resolve_division(raw, resolver, date, legislature, document=None, reviewed=None, division_key=None):
+    """Votes resolved and the tally verdict. With `reviewed` and the
+    division's key, a name the Minutes print over their own count that the
+    Hansard roll does not read is struck (struck_labels,
+    config/prov_record.yaml) before the tally runs."""
+    lists, notes = {"Yea": raw["yea_labels"], "Nay": raw["nay_labels"]}, []
+    if reviewed is not None and division_key:
+        lists, notes = reviewed.strike(division_key, lists, {"Yea": raw["yeas"], "Nay": raw["nays"]})
     votes = []
-    for position, labels in (("Yea", raw["yea_labels"]), ("Nay", raw["nay_labels"])):
+    for position, labels in (("Yea", lists["Yea"]), ("Nay", lists["Nay"])):
         for k, label in enumerate(labels, 1):
             key, how = resolver.resolve(label, date, legislature, document=document)
             votes.append({"position": position, "ordinal": k, "raw_label": label, "member_key": key,
@@ -541,6 +548,7 @@ def resolve_division(raw, resolver, date, legislature, document=None):
     ok, note = ps.tally({"Yea": raw["yeas"], "Nay": raw["nays"]}, votes)
     if raw.get("problem"):
         ok, note = False, "; ".join(x for x in (raw["problem"], note) if x)
+    note = "; ".join(x for x in [note] + notes if x) or None
     return votes, ok, note
 
 
@@ -614,14 +622,18 @@ def read_sitting(ctx, rec, wl):
                                  "matched_terms": res.terms, "tier": res.tier, "excerpt": res.excerpt})
     gaps = 0
     kept = set()
+    reviewed = getattr(ctx, "sk_reviewed", None)
+    if reviewed is None:
+        reviewed = ctx.sk_reviewed = pn.ReviewedDivisions.load(PROV)
     for d in divisions:
-        votes, ok, note = resolve_division(d, resolver, date, leg, document=url)
+        seq = "{0}.{1}".format(part, d["seq"]) if part else d["seq"]
+        dkey = ps.division_key(PROV, leg, sess, date, seq)
+        votes, ok, note = resolve_division(d, resolver, date, leg, document=url, reviewed=reviewed,
+                                           division_key=dkey)
         bkey = ps.bill_key(PROV, leg, sess, d["bill_number"]) if d["bill_number"] else None
         b_areas, b_terms, b_tier = ps.bill_areas(ctx.conn, bkey)
         res = pc.classify(ctx.tax, wl, PROV, texts=[d["question"]], bill_key=bkey,
                           inherit=pc.Result(b_areas, b_terms, b_tier) if b_areas else None)
-        seq = "{0}.{1}".format(part, d["seq"]) if part else d["seq"]
-        dkey = ps.division_key(PROV, leg, sess, date, seq)
         kept.add(dkey)
         if not ok:
             gaps += 1

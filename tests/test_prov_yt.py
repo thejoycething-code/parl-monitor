@@ -291,3 +291,48 @@ class Collect(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class OlderJournals(unittest.TestCase):
+    """10 November 2026: before the 34th the page lists bare links; the file
+    name carries legislature, session and dates. The '-Motions' twin and
+    the territorial council before the 25th are not read."""
+
+    HTML = ('<a href="//yukonassembly.ca/sites/default/files/inline-files/Journals-33-1-2015-04-02-2015-05-28.pdf">x</a>'
+            '<a href="//yukonassembly.ca/sites/default/files/inline-files/Journals-33-1-2015-04-02-2015-05-28-Motions.pdf">x</a>'
+            '<a href="//yukonassembly.ca/sites/default/files/inline-files/Journals-28-2-1996-02-15-1996-04-26.pdf">x</a>'
+            '<a href="//yukonassembly.ca/sites/default/files/inline-files/Journals-18-2-1959-11-18-1959-12-11.pdf">x</a>')
+
+    def test_periods_from_file_names(self):
+        recs = yt.list_records(self.HTML)
+        self.assertEqual([(r["legislature"], r["session"], r["first"], r["last"]) for r in recs],
+                         [(33, 1, "2015-04-02", "2015-05-28"), (28, 2, "1996-02-15", "1996-04-26")])
+        self.assertTrue(recs[0]["url"].startswith("https://yukonassembly.ca/"))
+
+
+class ReviewedTotal(unittest.TestCase):
+    """8 November 2023, Motion No. 821: the Journals print YEA 15 over eleven
+    names; the Hansard poll and the Clerk say 11 yea, seven nay."""
+
+    class Stub:
+        def resolve(self, label, date, legislature, document=None):
+            return "k" + label, "stub"
+
+        def party_at(self, key, date, legislature):
+            return None
+
+    def raw(self, yeas):
+        return {"yeas": yeas, "nays": 7, "yea_labels": ["Y{0}".format(i) for i in range(11)],
+                "nay_labels": ["N{0}".format(i) for i in range(7)], "problem": None}
+
+    def test_the_hansard_count_replaces_the_misprint(self):
+        raw = self.raw(15)
+        votes, ok, note = yt.resolve_division(raw, self.Stub(), "2023-11-08", 35,
+                                              reviewed=pn.ReviewedDivisions.load("yt"),
+                                              division_key="yt-35-1-2023-11-08-1")
+        self.assertTrue(ok, note)
+        self.assertEqual(raw["yeas"], 11)
+
+    def test_without_the_entry_it_stays_untrusted(self):
+        votes, ok, note = yt.resolve_division(self.raw(15), self.Stub(), "2023-11-08", 35)
+        self.assertFalse(ok)

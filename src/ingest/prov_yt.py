@@ -252,6 +252,12 @@ _RECORD_ROW = re.compile(
     r'<td>\s*<a href="([^"]+\.pdf)"[^>]*>(.*?)</a>', re.S | re.I)
 
 
+# The 25th Legislature (1982) is the first elected on party lines whose
+# Journals the page lists; the territorial council before it is not read.
+OLDEST_LEGISLATURE = 25
+_OLD_FILE = re.compile(r'href="([^"]*/Journals-(\d+)-(\d+)-(\d{4}-\d{2}-\d{2})-(\d{4}-\d{2}-\d{2})\.pdf)"', re.I)
+
+
 def list_records(html):
     """[{legislature, session, first, last, url, label}] from the Journals
     page: every sitting period's PDF under a Legislature tab and a session
@@ -275,6 +281,22 @@ def list_records(html):
             out.append({"legislature": int(leg.group(1)), "session": sess, "first": first,
                         "last": last, "url": urljoin(BASE + "/", _html.unescape(m.group(3))),
                         "label": _plain(m.group(4))})
+    # Before the 34th Legislature (10 November 2026: back to the 28th, 1992)
+    # the tabs list each sitting period's Journals as a bare link whose file
+    # name carries it all: Journals-33-1-2015-04-02-2015-05-28.pdf (and a
+    # "-Motions" twin, the motions index, which records no division). The
+    # same file-name reading also finds sitting periods of the 34th and 35th
+    # that the table rows above miss (a row in another layout): 2019 Fall,
+    # 2023 Spring, 2024 Fall and 2025 Spring.
+    have = {r["url"] for r in out}
+    for m in _OLD_FILE.finditer(html or ""):
+        url = urljoin(BASE + "/", _html.unescape(m.group(1)))
+        if url in have or int(m.group(2)) < OLDEST_LEGISLATURE:
+            continue
+        have.add(url)
+        out.append({"legislature": int(m.group(2)), "session": int(m.group(3)), "first": m.group(4),
+                    "last": m.group(5), "url": url,
+                    "label": "Journals {0}-{1}, {2} to {3}".format(m.group(2), m.group(3), m.group(4), m.group(5))})
     return out
 
 
@@ -441,7 +463,18 @@ def parse_vp(text, vocab):
     return days, out
 
 
-def resolve_division(raw, resolver, date, legislature, document=None):
+def resolve_division(raw, resolver, date, legislature, document=None, reviewed=None, division_key=None):
+    """Votes resolved and the tally verdict. With `reviewed` and the
+    division's key, a printed total the Hansard poll shows to be a misprint
+    is replaced (hansard_totals with `replaces:`, config/prov_record.yaml)
+    in `raw` itself, so the division is stored with the corrected total."""
+    notes = []
+    if reviewed is not None and division_key:
+        for position, field in (("Yea", "yeas"), ("Nay", "nays")):
+            total, why = reviewed.total(division_key, position, raw.get(field))
+            raw[field] = total
+            if why:
+                notes.append(why)
     votes = []
     for position, labels in (("Yea", raw["yea_labels"]), ("Nay", raw["nay_labels"])):
         for k, label in enumerate(labels, 1):
@@ -452,6 +485,7 @@ def resolve_division(raw, resolver, date, legislature, document=None):
     ok, note = ps.tally({"Yea": raw["yeas"], "Nay": raw["nays"]}, votes)
     if raw.get("problem"):
         ok, note = False, "; ".join(x for x in (raw["problem"], note) if x)
+    note = "; ".join(x for x in [note] + notes if x) or None
     return votes, ok, note
 
 
@@ -476,6 +510,7 @@ def read_record(ctx, record, resolver, wl, vocab):
         ctx.gap("yt {0}: no sitting day header ('No. N - Month D, YYYY') parsed".format(url))
         return 0, 0, 1
     stored = divs = gaps = 0
+    reviewed = pn.ReviewedDivisions.load(PROV)
     for number, date in sorted(days.items()):
         if not ctx.in_window(date):
             continue
@@ -486,7 +521,8 @@ def read_record(ctx, record, resolver, wl, vocab):
         for d in (x for x in divisions if x["number"] == number):
             n_day += 1
             dkey = ps.division_key(PROV, leg, sess, date, d["seq"])
-            votes, ok, note = resolve_division(d, resolver, date, leg, document=url)
+            votes, ok, note = resolve_division(d, resolver, date, leg, document=url, reviewed=reviewed,
+                                               division_key=dkey)
             bkey = ps.bill_key(PROV, leg, sess, d["bill_number"]) if d["bill_number"] else None
             res = pc.classify(ctx.tax, wl, PROV, texts=[d["question"]], bill_key=bkey)
             if not ok:

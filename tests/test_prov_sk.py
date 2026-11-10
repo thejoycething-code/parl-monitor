@@ -675,3 +675,36 @@ class BillCollectTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class StruckLabelTests(unittest.TestCase):
+    """31 October 2019: the Minutes print Vermette among ten NDP yeas; the
+    Hansard roll reads ten without him (struck_labels)."""
+
+    class Stub:
+        def resolve(self, label, date, legislature, document=None):
+            return "k" + label, "stub"
+
+        def party_at(self, key, date, legislature):
+            return None
+
+    YEAS = ["Meili", "Chartier", "Vermette", "Wotherspoon", "Sarauer", "McCall", "Forbes", "Beck", "Sproule",
+            "Pedersen", "Rancourt"]
+
+    def raw(self, yeas):
+        return {"yeas": 10, "nays": 1, "yea_labels": yeas, "nay_labels": ["Moe"], "problem": None}
+
+    def test_the_extra_name_is_struck(self):
+        votes, ok, note = sk.resolve_division(self.raw(self.YEAS), self.Stub(), "2019-10-31", 28,
+                                              reviewed=pn.ReviewedDivisions.load("sk"),
+                                              division_key="sk-28-4-2019-10-31-1")
+        self.assertTrue(ok, note)
+        self.assertNotIn("Vermette", [v["raw_label"] for v in votes])
+
+    def test_a_list_that_matches_its_count_is_left_alone(self):
+        ten = [y for y in self.YEAS if y != "Pedersen"]
+        votes, ok, note = sk.resolve_division(self.raw(ten), self.Stub(), "2019-10-31", 28,
+                                              reviewed=pn.ReviewedDivisions.load("sk"),
+                                              division_key="sk-28-4-2019-10-31-1")
+        self.assertIn("Vermette", [v["raw_label"] for v in votes])
+        self.assertIn("not used", note)

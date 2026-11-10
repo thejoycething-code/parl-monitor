@@ -93,7 +93,9 @@ PROVINCES = (("ab", "Alberta", "Legislative Assembly of Alberta"),
              ("nb", "New Brunswick", "Legislative Assembly of New Brunswick"),
              ("nl", "Newfoundland and Labrador", "House of Assembly of Newfoundland and Labrador"),
              ("ns", "Nova Scotia", "Nova Scotia House of Assembly"),
-             ("yt", "Yukon", "Yukon Legislative Assembly"))
+             ("yt", "Yukon", "Yukon Legislative Assembly"),
+             ("nt", "Northwest Territories", "Legislative Assembly of the Northwest Territories"),
+             ("nu", "Nunavut", "Legislative Assembly of Nunavut"))
 NAMES = {p: n for p, n, _ in PROVINCES}
 CHAMBER = {p: c for p, _, c in PROVINCES}
 

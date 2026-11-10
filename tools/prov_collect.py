@@ -91,6 +91,8 @@ MODULES = {
     "qc": "src.ingest.prov_qc",
     "ns": "src.ingest.prov_ns",
     "yt": "src.ingest.prov_yt",
+    "nt": "src.ingest.prov_nt",
+    "nu": "src.ingest.prov_nu",
 }
 NOT_BUILT = {p: "not built yet (docs/canada-provinces-scope.md, build order)"
              for p in prov_store.PROVINCES if p not in MODULES}
