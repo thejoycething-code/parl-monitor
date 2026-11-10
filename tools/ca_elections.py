@@ -208,8 +208,12 @@ def _window_start(m):
 def parse_underway(page):
     """A "by-elections now under way" release -> {poll_date, seats: [{district, province}]}; None otherwise."""
     text = plain(page)
-    m = re.search(r"by-elections? will be held on (?:[A-Za-z]+, )?([A-Za-z]+ \d{1,2}, \d{4}),? in the electoral "
-                  r"districts? of (.+?) to fill", text, re.I)
+    # "in the electoral districts of A (Ontario) and B (Quebec) to fill ...",
+    # or, from 1 November 2026, "in the ridings (electoral districts) of
+    # A (Ontario) , ... and F (Saskatchewan) . Elections Canada will ...".
+    m = re.search(r"by-elections? will be held on (?:[A-Za-z]+, )?([A-Za-z]+ \d{1,2}, \d{4}),? in the "
+                  r"(?:electoral districts?|ridings? \(electoral districts?\)) of (.+?\))\s*(?:to fill|\.)",
+                  text, re.I)
     if not m:
         return None
     return {"poll_date": long_date(m.group(1)),

@@ -103,6 +103,16 @@ class Parsers(unittest.TestCase):
         # the commented-out Halifax cancellation is not a by-election
         self.assertFalse(any(r["number"] == "12005" for r in idx))
 
+    def test_underway_in_the_ridings_wording(self):
+        # elections.ca, 1 November 2026: "in the ridings (electoral districts) of
+        # ... (Saskatchewan) ." with no "to fill"; six seats in one release.
+        u = ce.parse_underway(fx("underway_nov0126.html"))
+        self.assertEqual(u["poll_date"], "2026-12-07")
+        self.assertEqual([(x["district"], x["province"]) for x in u["seats"]],
+                         [("Brantford–Brant South", "Ontario"), ("Laurier–Sainte-Marie", "Quebec"),
+                          ("Rosemont–La Petite-Patrie", "Quebec"), ("Saint-Hyacinthe–Bagot–Acton", "Quebec"),
+                          ("Scarborough North", "Ontario"), ("Yorkton–Melville", "Saskatchewan")])
+
     def test_results(self):
         self.assertIn(ce.EC + "/res/rep/off/ovr_2026/home.html", ce.parse_ovr_index(fx("ovr_index.html")))
         self.assertEqual(ce.parse_ovr_home(fx("ovr_2026_home.html")), ("2026-04-13", "64/data_donnees/table_tableau12.csv", True))
