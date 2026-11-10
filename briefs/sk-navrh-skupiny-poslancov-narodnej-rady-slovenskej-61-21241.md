@@ -33,15 +33,15 @@ Freedom
 
 ### 🔒 Background / Context
 
-What: Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k politickým útokom a nenávistným prejavom proti verejnému ochrancovi práv (tlač 1397). Who: [CAMPAIGNER: who brought it]. The decision lies with the Národná rada. Where it stands: Not yet voted; the sitting last sat on 2026-10-16 and may have closed (last recorded event: 2026-10-21). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k politickým útokom a nenávistným prejavom proti verejnému ochrancovi práv (tlač 1397). Who: [CAMPAIGNER: who brought it]. The decision lies with the Národná rada. Where it stands: Not yet voted; the sitting last sat on 2026-11-06 and may have closed (last recorded event: 2026-11-10). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 138 with us, 4 against, 52 undecided or with no record (Národná rada). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 146 with us, 5 against, 43 undecided or with no record (Národná rada). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k politickým útokom a nenávistným prejavom proti verejnému ochrancovi práv (tlač 1397). (61-21241)
 - Who: [CAMPAIGNER: who brought it]; Národná rada
-- Stage: Not yet voted; the sitting last sat on 2026-10-16 and may have closed (2026-10-21)
+- Stage: Not yet voted; the sitting last sat on 2026-11-06 and may have closed (2026-11-10)
 - Next date: none published
-- 5CA summary: 138 with us, 4 against, 52 undecided or with no record (Národná rada).
+- 5CA summary: 146 with us, 5 against, 43 undecided or with no record (Národná rada).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -91,13 +91,13 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 94; all
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 138 with us, 4 against, 52 undecided or with no record (Národná rada).
+1. **Vote arithmetic:** 146 with us, 5 against, 43 undecided or with no record (Národná rada).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
 ### 🔒 What is happening that we are responding to?
 
-2026-10-21: Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k..., stage 'Not yet voted; the sitting last sat on 2026-10-16 and may have closed'.
+2026-11-10: Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k..., stage 'Not yet voted; the sitting last sat on 2026-11-06 and may have closed'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Národná rada): ++ x96  + x42  0 x52  - x0  -- x4. Targets (Y): 94. The sheet is beside this file: sk-navrh-skupiny-poslancov-narodnej-rady-slovenskej-61-21241-5ca.csv.
+Five Column Analysis (Národná rada): ++ x96  + x50  0 x43  - x1  -- x4. Targets (Y): 94. The sheet is beside this file: sk-navrh-skupiny-poslancov-narodnej-rady-slovenskej-61-21241-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -162,12 +162,12 @@ Left blank at build time (rulebook cell 35).
 
 - Tier: B (open parliamentary data, the SK store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `61-21241`, https://www.nrsr.sk/web/Default.aspx?sid=schodze/program&CisSchodze=61, areas 7 (free speech and civil liberties), 8 (religious freedom).
-- Store takeaway: Plenary, 61. schôdza (open since 2026-09-15), Wed 21 Oct; 9/1397
-- Key dates: introduced 2026-10-21; last recorded event 2026-10-21; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Store takeaway: Plenary, 61. schôdza (open since 2026-09-15), Tue 10 Nov; 9/1397
+- Key dates: introduced 2026-11-10; last recorded event 2026-11-10; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-26; delivery 2026-11-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `61-21241`. Add a `bill_directions` line (direction with/against, why) to config/sk_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc sk --confirm-direction 61-21241 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: nrsr religious freedom, from CONFIRMED readings only. Readings for area 8: 3 signed, 3 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
+- 5CA: nrsr religious freedom, from CONFIRMED readings only. Readings for area 8: 6 signed, 26 unsigned; 1 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Slovak.
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -176,3 +176,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-21 tools/country_briefs.py drafted every cell
+- 2026-11-10 tools/country_briefs.py refreshed by the builder

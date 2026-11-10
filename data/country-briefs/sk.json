@@ -1,13 +1,14 @@
 {
  "sk-navrh-poslancov-narodnej-rady-slovenskej-republi-61-21126": {
   "changelog": [
-   "2026-10-21 tools/country_briefs.py drafted every cell"
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-11-10 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "4dc2d7d70d9cac717c110957902643f55517e2522640845b587da8aab38c0cf6",
+  "content": "646d79d6ee9990c18a6ffc553d06cd3405bfac5621053c3d021b5a596b2dff0f",
   "generated": "2026-10-21",
   "key": "61-21126",
   "ready": false,
-  "sha": "df110c1899c7a10cebdd3ca2fca084b7d951d5eeb965c4efd8cb27959e9bd2ec",
+  "sha": "a9bb37d46336bf9ad85549f25caa3fa906be383c2ea81863267a2a648f134255",
   "title": "Návrh poslancov Národnej rady Slovenskej republiky Beáty JURÍK, Zuzany ŠTEVULOVEJ, Lucie PLAVÁKOVEJ a Ondreja PROSTREDNÍKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine v znení neskorších predpisov a ktorým sa mení a dopĺňa zákon č. 461/2003 Z. z. o sociálnom poistení v znení neskorších predpisov (tlač 1528) - prvé čítanie."
  },
  "sk-navrh-poslancov-narodnej-rady-slovenskej-republi-9-1252": {
@@ -39,15 +40,27 @@
   "sha": "a2bec1ebd3c1ba6170bf99fb1b26d84658ae9094ed63d876912801d137863131",
   "title": "Návrh poslancov Národnej rady Slovenskej republiky Beáty JURÍK, Zuzany ŠTEVULOVEJ, Lucie PLAVÁKOVEJ a Ondreja PROSTREDNÍKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine v znení neskorších predpisov a ktorým sa mení a dopĺňa zákon č. 461/2003 Z. z. o sociálnom poistení v znení neskorších predpisov"
  },
+ "sk-navrh-poslankyn-narodnej-rady-slovenskej-republi-9-1576": {
+  "changelog": [
+   "2026-11-10 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "2f5bc667571efb640f8f43759101cffc12eaf2296265462c675ba703a88ed215",
+  "generated": "2026-11-10",
+  "key": "9/1576",
+  "ready": false,
+  "sha": "b285e1a7a0bfab41b23caa5a6669e8c108f054a97712c8d555359489fd6a767d",
+  "title": "Návrh poslankýň Národnej rady Slovenskej republiky Lucie PLAVÁKOVEJ, Simony PETRÍK a Veroniky VESLÁROVEJ na vydanie zákona, ktorým sa dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v znení neskorších predpisov"
+ },
  "sk-navrh-poslankyne-narodnej-rady-slovenskej-republ-61-21249": {
   "changelog": [
-   "2026-10-21 tools/country_briefs.py drafted every cell"
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-11-10 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "7fb96712e338b4012ead6fce79d545956958762d584246510ef16a4e912a5169",
+  "content": "f6a7a4a438ff0e0e3233132b87bb55d8d498a0c02bdd422015dbc88def629514",
   "generated": "2026-10-21",
   "key": "61-21249",
   "ready": false,
-  "sha": "b260f47b676a25eb2f7ebff2fdebb23dc7792747262878067913d9441624c6f8",
+  "sha": "33cba8b29fb49033bf30eb756e307777ae1849e3c710d09d7153202cb157d424",
   "title": "Návrh poslankyne Národnej rady Slovenskej republiky Jany BITTÓ CIGÁNIKOVEJ na prijatie uznesenia Národnej rady Slovenskej republiky k potrebe otvorenia rokovaní so Svätou stolicou o úprave Zmluvy medzi Slovenskou republikou a Svätou stolicou (tlač 1363)."
  },
  "sk-navrh-poslankyne-narodnej-rady-slovenskej-republ-9-1254": {
@@ -67,13 +80,14 @@
  },
  "sk-navrh-skupiny-poslancov-narodnej-rady-slovenskej-61-21241": {
   "changelog": [
-   "2026-10-21 tools/country_briefs.py drafted every cell"
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-11-10 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "4d3e199ac35bc57e54e1ca05bd8e7aa264b35b6898ef2c109598cdc492af5f21",
+  "content": "9f90616fc0523488d1467669713a92b54eecf92c661216019bfc1b6bd2973a32",
   "generated": "2026-10-21",
   "key": "61-21241",
   "ready": false,
-  "sha": "131f5f2d371285105519e2d392208a7d42da1450bbfb8e605645c1f323966104",
+  "sha": "de74f0d8117a962bca941e2926d0519269a6827b9c42ac64721404a4e5c0f358",
   "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k politickým útokom a nenávistným prejavom proti verejnému ochrancovi práv (tlač 1397)."
  }
 }

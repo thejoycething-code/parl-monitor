@@ -3255,25 +3255,32 @@
       "sha256": "c8d27a0eafe83b9ac29d41e0c35c7fa4d281877f9f4c940f9f4982fd31ff0fe5"
     },
     "2026-11-10": {
-      "bytes": 244232155,
+      "bytes": 245569300,
       "feeds": [
         "bills",
         "committee",
         "committees",
         "edm",
         "hansard",
+        "member-service",
         "prov-yt-speeches",
         "si",
+        "sk-agenda",
+        "sk-govdocs",
+        "sk-petitions",
+        "sk-pq-answers",
+        "sk-rollcalls",
+        "sk-slovlex",
         "us-division-brief",
         "us-record",
         "us-senate-record",
         "whatson",
         "wms"
       ],
-      "files": 735,
+      "files": 953,
       "published_by": "local",
-      "published_utc": "2026-11-10T02:10:19Z",
-      "sha256": "58b0c253fa9cefe2c526ccd86b7b083acf6e555ad23a235bccc46561efcab2b0"
+      "published_utc": "2026-11-10T02:24:40Z",
+      "sha256": "eb7fb7e5fa770610dfce8f89d510b922ffc4a740bd9fbb302febc32088c9332f"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

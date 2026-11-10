@@ -1,645 +1,645 @@
 # Slovakia: member profiles
 
-Store read 3 November 2026. 636 member(s) listed (sitting, or with a record), 595 with a record on our ground (a profile each); 1401 vote(s) on our ground in the store.
+Store read 10 November 2026. 636 member(s) listed (sitting, or with a record), 595 with a record on our ground (a profile each); 1401 vote(s) on our ground in the store.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
 |---|---|---|---|---|---|---|---|---|
-| [Abrhan, Pavol](abrhan-pavol-226.md) | KDH | Národná rada | Nitriansky |  | 135 |  |  |  |
-| [Adamčík, Eduard](adamcik-eduard-957.md) | MOST - HÍD | Národná rada | Košický |  | 183 |  |  |  |
-| [Andreánsky, Ladislav](andreansky-ladislav-872.md) | SMER - SD | Národná rada | Žilinský kraj |  | 269 |  |  |  |
-| [Andrejuvová, Anna](andrejuvova-anna-995.md) | OĽANO | Národná rada | Bratislavský |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Andruskó, Imre](andrusko-imre-644.md) | SMK - MKP | Národná rada | Nitriansky |  | 7 |  | 4 |  |
-| Angyalová, Edita | SMER - SD | Národná rada | Bratislavský |  |  |  |  |  |
-| [Antal, Marek](antal-marek-1099.md) | SaS | Národná rada | Košický |  | 14 |  |  |  |
-| [Antal, Peter](antal-peter-981.md) | MOST - HÍD | Národná rada | Banskobystrický |  | 175 |  |  |  |
-| [Antošová, Eva](antosova-eva-229.md) | SNS | Národná rada | Nitriansky |  | 183 |  |  |  |
-| [Aštaryová, Zuzana](astaryova-zuzana-833.md) | - | Národná rada | Trenčiansky |  | 24 |  |  |  |
-| [Babič, Ján](babic-jan-735.md) | SMER - SD | Národná rada | Košický |  | 105 |  |  |  |
-| [Bačík, Branislav](bacik-branislav-723.md) | SMER - SD | Národná rada | Žilinský |  | 7 |  |  |  |
-| [Bagačka, Michal](bagacka-michal-875.md) | - | Národná rada | Banskobystrický kraj |  | 230 |  |  |  |
+| [Abrhan, Pavol](abrhan-pavol-226.md) | KDH | Národná rada | Nitriansky | in the source: term 3, 4, 5, 6 | 135 |  |  |  |
+| [Adamčík, Eduard](adamcik-eduard-957.md) | MOST - HÍD | Národná rada | Košický | in the source: term 7 | 183 |  |  |  |
+| [Andreánsky, Ladislav](andreansky-ladislav-872.md) | SMER - SD | Národná rada | Žilinský kraj | in the source: term 6, 7 | 269 |  |  |  |
+| [Andrejuvová, Anna](andrejuvova-anna-995.md) | OĽANO | Národná rada | Bratislavský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Andruskó, Imre](andrusko-imre-644.md) | SMK - MKP | Národná rada | Nitriansky | in the source: term 4 | 7 |  | 4 |  |
+| Angyalová, Edita | SMER - SD | Národná rada | Bratislavský | in the source: term 3, 4 |  |  |  |  |
+| [Antal, Marek](antal-marek-1099.md) | SaS | Národná rada | Košický | in the source: term 8 | 14 |  |  |  |
+| [Antal, Peter](antal-peter-981.md) | MOST - HÍD | Národná rada | Banskobystrický | in the source: term 7 | 175 |  |  |  |
+| [Antošová, Eva](antosova-eva-229.md) | SNS | Národná rada | Nitriansky | in the source: term 3, 7 | 183 |  |  |  |
+| [Aštaryová, Zuzana](astaryova-zuzana-833.md) | - | Národná rada | Trenčiansky | in the source: term 5 | 24 |  |  |  |
+| [Babič, Ján](babic-jan-735.md) | SMER - SD | Národná rada | Košický | in the source: term 4, 5, 6 | 105 |  |  |  |
+| [Bačík, Branislav](bacik-branislav-723.md) | SMER - SD | Národná rada | Žilinský | in the source: term 4, 5 | 7 |  |  |  |
+| [Bagačka, Michal](bagacka-michal-875.md) | - | Národná rada | Banskobystrický kraj | in the source: term 6, 7 | 230 |  |  |  |
 | [Bajo Holečková, Martina](bajo-holeckova-martina-1180.md) | SaS | Národná rada | Nitriansky | in the source: term 9 | 778 |  |  | 6 area(s) |
-| [Baláž, Radovan](balaz-radovan-938.md) | SNS | Národná rada | Banskobystrický |  | 183 |  |  |  |
+| [Baláž, Radovan](balaz-radovan-938.md) | SNS | Národná rada | Banskobystrický | in the source: term 7 | 183 |  |  |  |
 | [Baláž, Vladimír](balaz-vladimir-871.md) | SMER - SD | Národná rada | Banskobystrický | in the source: term 6, 7, 8, 9 | 1209 |  |  | 5 area(s) |
-| [Balódi, Ladislav](balodi-ladislav-987.md) | MOST - HÍD | Národná rada | Trnavský |  | 92 |  |  |  |
-| [Baránik, Alojz](baranik-alojz-967.md) | SaS | Národná rada | Bratislavský |  | 330 |  |  |  |
-| [Bárdos, Gyula](bardos-gyula-11.md) | SMK - MKP | Národná rada | Bratislavský |  | 7 |  |  |  |
+| [Balódi, Ladislav](balodi-ladislav-987.md) | MOST - HÍD | Národná rada | Trnavský | in the source: term 7 | 92 |  |  |  |
+| [Baránik, Alojz](baranik-alojz-967.md) | SaS | Národná rada | Bratislavský | in the source: term 7, 8 | 330 |  |  |  |
+| [Bárdos, Gyula](bardos-gyula-11.md) | SMK - MKP | Národná rada | Bratislavský | in the source: term 1, 2, 3, 4 | 7 |  |  |  |
 | [Bartek, Michal](bartek-michal-1207.md) | HLAS - SD | Národná rada | Trenčiansky | in the source: term 9 | 778 |  |  | 5 area(s) |
 | [Baška, Jaroslav](baska-jaroslav-233.md) | SMER - SD | Národná rada | Trenčiansky | in the source: term 3, 4, 5, 6, 7, 8, 9 | 1236 |  |  | 5 area(s) |
-| [Bastrnák, Tibor](bastrnak-tibor-232.md) | MOST - HÍD | Národná rada | Nitriansky |  | 318 |  | 1 |  |
-| [Bauer, Rudolf](bauer-rudolf-13.md) | - | Národná rada | Košický |  | 7 |  |  |  |
-| [Beblavý, Miroslav](beblavy-miroslav-758.md) | - | Národná rada | Bratislavský |  | 311 |  |  |  |
+| [Bastrnák, Tibor](bastrnak-tibor-232.md) | MOST - HÍD | Národná rada | Nitriansky | in the source: term 3, 4, 5, 6, 7 | 318 |  | 1 |  |
+| [Bauer, Rudolf](bauer-rudolf-13.md) | - | Národná rada | Košický | in the source: term 2, 4 | 7 |  |  |  |
+| [Beblavý, Miroslav](beblavy-miroslav-758.md) | - | Národná rada | Bratislavský | in the source: term 5, 6, 7 | 311 |  |  |  |
 | [Becík, Branislav](becik-branislav-1187.md) | HLAS - SD | Národná rada | Nitriansky | in the source: term 9 | 778 |  |  | 5 area(s) |
-| [Belásová, Milada](belasova-milada-645.md) | SNS | Národná rada | Trenčiansky |  | 7 |  |  |  |
-| [Belousovová, Anna](belousovova-anna-86.md) | - | Národná rada | Žilinský |  | 31 |  |  |  |
-| [Beluský, Martin](belusky-martin-919.md) | - | Národná rada | Trnavský |  | 330 |  |  |  |
-| [Benčík, Ján](bencik-jan-996.md) | SaS | Národná rada | Žilinský |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Berényi, József](berenyi-jozsef-235.md) | SMK - MKP | Národná rada | Trnavský |  | 7 |  |  |  |
-| [Bernaťák, Tibor](bernatak-tibor-936.md) | SNS | Národná rada | Bratislavský |  | 183 |  |  |  |
+| [Belásová, Milada](belasova-milada-645.md) | SNS | Národná rada | Trenčiansky | in the source: term 4 | 7 |  |  |  |
+| [Belousovová, Anna](belousovova-anna-86.md) | - | Národná rada | Žilinský | in the source: term 2, 4, 5 | 31 |  |  |  |
+| [Beluský, Martin](belusky-martin-919.md) | - | Národná rada | Trnavský | in the source: term 7, 8 | 330 |  |  |  |
+| [Benčík, Ján](bencik-jan-996.md) | SaS | Národná rada | Žilinský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Berényi, József](berenyi-jozsef-235.md) | SMK - MKP | Národná rada | Trnavský | in the source: term 3, 4 | 7 |  |  |  |
+| [Bernaťák, Tibor](bernatak-tibor-936.md) | SNS | Národná rada | Bratislavský | in the source: term 7 | 183 |  |  |  |
 | [Bihariová, Irena](bihariova-irena-1119.md) | PS | Národná rada | Trnavský | in the source: term 9 | 778 |  |  | 5 area(s) |
-| Binder, Ondrej | - | Národná rada | Banskobystrický |  |  |  |  |  |
-| [Biró, Ágnes](biro-agnes-646.md) | SMK - MKP | Národná rada | Nitriansky |  | 7 |  |  |  |
+| Binder, Ondrej | - | Národná rada | Banskobystrický | in the source: term 7 |  |  |  |  |
+| [Biró, Ágnes](biro-agnes-646.md) | SMK - MKP | Národná rada | Nitriansky | in the source: term 4 | 7 |  |  |  |
 | [Bittó Cigániková, Jana](bitto-ciganikova-jana-976.md) | - | Národná rada | Bratislavský | in the source: term 7, 8, 9 | 1108 |  |  | 5 area(s) |
 | [Blaha, Ľuboš](blaha-lubos-885.md) | - | Národná rada | Bratislavský | in the source: term 6, 7, 8, 9 | 894 |  |  | 1 area(s) (1 auto) |
-| [Blahová, Natália](blahova-natalia-777.md) | - | Národná rada | Trnavský |  | 207 |  |  |  |
+| [Blahová, Natália](blahova-natalia-777.md) | - | Národná rada | Trnavský | in the source: term 5, 7 | 207 |  |  |  |
 | [Blanár, Juraj](blanar-juraj-238.md) | - | Národná rada | Žilinský | in the source: term 3, 5, 6, 7, 8, 9 | 458 |  |  | 1 area(s) (1 auto) |
 | [Blcháč, Ján](blchac-jan-997.md) | HLAS - SD | Národná rada | Žilinský | in the source: term 8, 9 | 925 |  |  | 5 area(s) |
-| [Bobík, Jozef](bobik-jozef-902.md) | KDH | Národná rada | Košický |  | 57 |  |  |  |
-| [Bobrík, Anton](bobrik-anton-736.md) | SMER - SD | Národná rada | Trnavský |  | 7 |  |  |  |
-| [Borguľa, Martin](borgula-martin-998.md) | - | Národná rada | Bratislavský |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Brisudová, Martina](brisudova-martina-999.md) | OĽANO | Národná rada | Banskobystrický |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Brixi, Otto](brixi-otto-869.md) | SMER - SD | Národná rada | Košický kraj |  | 104 |  |  |  |
-| [Brocka, Július](brocka-julius-21.md) | KDH | Národná rada | Trnavský |  | 135 |  |  |  |
-| [Bublavý, Dušan](bublavy-dusan-778.md) | SMER - SD | Národná rada | Trenčiansky |  | 311 |  |  |  |
-| [Bubnár, Jozef](bubnar-jozef-1000.md) | - | Národná rada | Nitriansky |  | 24 |  |  |  |
-| [Buček, Jozef](bucek-jozef-242.md) | SMER - SD | Národná rada | Košický |  | 207 |  |  |  |
-| [Budaj, Ján](budaj-jan-22.md) | - | Národná rada | Bratislavský |  | 199 |  |  |  |
-| [Bugár, Béla](bugar-bela-23.md) | MOST - HÍD | Národná rada | Trnavský |  | 318 |  |  |  |
-| [Burian, Jozef](burian-jozef-243.md) | SMER - SD | Národná rada | Košický |  | 214 |  |  |  |
+| [Bobík, Jozef](bobik-jozef-902.md) | KDH | Národná rada | Košický | in the source: term 6 | 57 |  |  |  |
+| [Bobrík, Anton](bobrik-anton-736.md) | SMER - SD | Národná rada | Trnavský | in the source: term 4 | 7 |  |  |  |
+| [Borguľa, Martin](borgula-martin-998.md) | - | Národná rada | Bratislavský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Brisudová, Martina](brisudova-martina-999.md) | OĽANO | Národná rada | Banskobystrický | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Brixi, Otto](brixi-otto-869.md) | SMER - SD | Národná rada | Košický kraj | in the source: term 6 | 104 |  |  |  |
+| [Brocka, Július](brocka-julius-21.md) | KDH | Národná rada | Trnavský | in the source: term 1, 2, 3, 4, 5, 6 | 135 |  |  |  |
+| [Bublavý, Dušan](bublavy-dusan-778.md) | SMER - SD | Národná rada | Trenčiansky | in the source: term 5, 6, 7 | 311 |  |  |  |
+| [Bubnár, Jozef](bubnar-jozef-1000.md) | - | Národná rada | Nitriansky | in the source: term 8 | 24 |  |  |  |
+| [Buček, Jozef](bucek-jozef-242.md) | SMER - SD | Národná rada | Košický | in the source: term 3, 4, 5, 6, 7 | 207 |  |  |  |
+| [Budaj, Ján](budaj-jan-22.md) | - | Národná rada | Bratislavský | in the source: term 2, 7, 8 | 199 |  |  |  |
+| [Bugár, Béla](bugar-bela-23.md) | MOST - HÍD | Národná rada | Trnavský | in the source: term 1, 2, 3, 4, 5, 6, 7 | 318 |  |  |  |
+| [Burian, Jozef](burian-jozef-243.md) | SMER - SD | Národná rada | Košický | in the source: term 3, 4, 5, 6, 7 | 214 |  |  |  |
 | [Bužo, Lukáš](buzo-lukas-1144.md) | SLOVENSKO | Národná rada | Prešovský | in the source: term 9 | 778 |  |  | 6 area(s) |
-| [Cabaj, Tibor](cabaj-tibor-24.md) | ĽS - HZDS | Národná rada | Nitriansky |  | 7 |  |  |  |
-| [Čaplovič, Dušan](caplovic-dusan-244.md) | SMER - SD | Národná rada | Bratislavský |  | 262 |  | 1 |  |
+| [Cabaj, Tibor](cabaj-tibor-24.md) | ĽS - HZDS | Národná rada | Nitriansky | in the source: term 1, 2, 3, 4 | 7 |  |  |  |
+| [Čaplovič, Dušan](caplovic-dusan-244.md) | SMER - SD | Národná rada | Bratislavský | in the source: term 3, 4, 5, 6, 7 | 262 |  | 1 |  |
 | [Čaučík, Marián](caucik-marian-1179.md) | KDH | Národná rada | Bratislavský | in the source: term 9 | 778 |  |  | 6 area(s) |
 | [Čavojová, Marcela](cavojova-marcela-1160.md) | SMER - SD | Národná rada | Nitriansky | in the source: term 9 | 778 |  |  | 5 area(s) |
-| [Čech, Ján](cech-jan-648.md) | SMER - SD | Národná rada | Bratislavský |  | 7 |  |  |  |
+| [Čech, Ján](cech-jan-648.md) | SMER - SD | Národná rada | Bratislavský | in the source: term 4 | 7 |  |  |  |
 | [Cech, Jozef](cech-jozef-1195.md) | HLAS - SD | Národná rada | Žilinský | in the source: term 9 | 778 |  |  | 5 area(s) |
-| [Čekovský, Kristián](cekovsky-kristian-1080.md) | - | Národná rada | Trnavský |  | 147 |  |  |  |
+| [Čekovský, Kristián](cekovsky-kristian-1080.md) | - | Národná rada | Trnavský | in the source: term 8 | 147 |  |  |  |
 | [Čellár, Miroslav](cellar-miroslav-1203.md) | HLAS - SD | Národná rada | Banskobystrický | in the source: term 9 | 778 |  |  | 5 area(s) |
-| [Čepák, Rastislav](cepak-rastislav-887.md) | SMER - SD | Národná rada | Trenčiansky kraj |  | 104 |  |  |  |
-| [Čepček, Martin](cepcek-martin-1003.md) | - | Národná rada | Nitriansky |  | 147 |  | 3 | 1 area(s) (1 auto) |
-| [Červeňáková, Elena](cervenakova-elena-984.md) | - | Národná rada | Košický |  | 106 |  |  |  |
-| [Chaban, Ivan](chaban-ivan-789.md) | - | Národná rada | Žilinský |  | 24 |  |  |  |
-| [Chelemendik, Sergej](chelemendik-sergej-662.md) | SNS | Národná rada | Bratislavský |  | 7 |  |  |  |
-| [Chmel, Rudolf](chmel-rudolf-266.md) | MOST-HÍD | Národná rada | Bratislavský |  | 104 |  |  |  |
-| [Chmelár, Marián](chmelar-marian-993.md) | ĽS Naše Slovensko | Národná rada | Bratislavský |  | 38 |  |  |  |
+| [Čepák, Rastislav](cepak-rastislav-887.md) | SMER - SD | Národná rada | Trenčiansky kraj | in the source: term 6 | 104 |  |  |  |
+| [Čepček, Martin](cepcek-martin-1003.md) | - | Národná rada | Nitriansky | in the source: term 8 | 147 |  | 3 | 1 area(s) (1 auto) |
+| [Červeňáková, Elena](cervenakova-elena-984.md) | - | Národná rada | Košický | in the source: term 7 | 106 |  |  |  |
+| [Chaban, Ivan](chaban-ivan-789.md) | - | Národná rada | Žilinský | in the source: term 5 | 24 |  |  |  |
+| [Chelemendik, Sergej](chelemendik-sergej-662.md) | SNS | Národná rada | Bratislavský | in the source: term 4 | 7 |  |  |  |
+| [Chmel, Rudolf](chmel-rudolf-266.md) | MOST-HÍD | Národná rada | Bratislavský | in the source: term 1, 3, 5, 6 | 104 |  |  |  |
+| [Chmelár, Marián](chmelar-marian-993.md) | ĽS Naše Slovensko | Národná rada | Bratislavský | in the source: term 7 | 38 |  |  |  |
 | [Choma, Igor](choma-igor-790.md) | - | Národná rada | Žilinský | in the source: term 5, 6, 7, 9 | 311 |  |  |  |
-| Chovanec, Miroslav | SMER - SD | Národná rada | Trenčiansky |  |  |  |  |  |
-| Chovanec, Rastislav | - | Národná rada |  |  |  |  |  |  |
-| [Chrbet, Ján](chrbet-jan-739.md) | SNS | Národná rada | Banskobystrický |  | 7 |  |  |  |
-| [Chren, Martin](chren-martin-791.md) | - | Národná rada | Bratislavský |  | 114 |  |  |  |
-| [Chudík, Peter](chudik-peter-219.md) | - | Národná rada | Prešovský |  | 175 |  |  |  |
-| [Cibulková, Katarína](cibulkova-katarina-647.md) | - | Národná rada | Trnavský |  | 31 |  |  |  |
-| [Cicoň, Antonín](cicon-antonin-893.md) | - | Národná rada | Košický kraj |  | 64 |  |  |  |
-| [Číž, Miroslav](ciz-miroslav-246.md) | - | Národná rada | Banskobystrický |  | 280 |  |  |  |
-| [Cmorej, Peter](cmorej-peter-1001.md) | SaS | Národná rada | Bratislavský |  | 147 |  |  |  |
-| [Csáky, Pál](csaky-pal-170.md) | SMK - MKP | Národná rada |  |  | 7 |  |  |  |
-| [Cséfalvayová, Katarína](csefalvayova-katarina-960.md) | - | Národná rada | Trnavský |  | 183 |  |  |  |
-| [Cseh, Peter](cseh-peter-1101.md) | - | Národná rada | Trnavský |  | 40 |  |  | 1 area(s) (1 auto) |
-| [Csicsai, Gabriel](csicsai-gabriel-882.md) | - | Národná rada | Trnavský kraj |  | 112 |  |  |  |
-| [Damborská, Marta](damborska-marta-649.md) | SNS | Národná rada | Nitriansky |  | 7 |  |  |  |
-| [Daniš, Zoltán](danis-zoltan-897.md) | SMER - SD | Národná rada | Nitriansky kraj |  | 104 |  |  |  |
-| [Danko, Andrej](danko-andrej-929.md) | SNS | Národná rada | Bratislavský | in the source: term 7, 9 | 961 |  |  | 5 area(s) |
+| Chovanec, Miroslav | SMER - SD | Národná rada | Trenčiansky | in the source: term 3, 4 |  |  |  |  |
+| Chovanec, Rastislav | - | Národná rada |  | in the source: term 7 |  |  |  |  |
+| [Chrbet, Ján](chrbet-jan-739.md) | SNS | Národná rada | Banskobystrický | in the source: term 4 | 7 |  |  |  |
+| [Chren, Martin](chren-martin-791.md) | - | Národná rada | Bratislavský | in the source: term 5, 6 | 114 |  |  |  |
+| [Chudík, Peter](chudik-peter-219.md) | - | Národná rada | Prešovský | in the source: term 2, 7 | 175 |  |  |  |
+| [Cibulková, Katarína](cibulkova-katarina-647.md) | - | Národná rada | Trnavský | in the source: term 4, 5 | 31 |  |  |  |
+| [Cicoň, Antonín](cicon-antonin-893.md) | - | Národná rada | Košický kraj | in the source: term 6 | 64 |  |  |  |
+| [Číž, Miroslav](ciz-miroslav-246.md) | - | Národná rada | Banskobystrický | in the source: term 3, 4, 5, 6, 7 | 280 |  |  |  |
+| [Cmorej, Peter](cmorej-peter-1001.md) | SaS | Národná rada | Bratislavský | in the source: term 8 | 147 |  |  |  |
+| [Csáky, Pál](csaky-pal-170.md) | SMK - MKP | Národná rada |  | in the source: term 1, 2, 3, 4 | 7 |  |  |  |
+| [Cséfalvayová, Katarína](csefalvayova-katarina-960.md) | - | Národná rada | Trnavský | in the source: term 7 | 183 |  |  |  |
+| [Cseh, Peter](cseh-peter-1101.md) | - | Národná rada | Trnavský | in the source: term 8 | 40 |  |  | 1 area(s) (1 auto) |
+| [Csicsai, Gabriel](csicsai-gabriel-882.md) | - | Národná rada | Trnavský kraj | in the source: term 6, 7 | 112 |  |  |  |
+| [Damborská, Marta](damborska-marta-649.md) | SNS | Národná rada | Nitriansky | in the source: term 4 | 7 |  |  |  |
+| [Daniš, Zoltán](danis-zoltan-897.md) | SMER - SD | Národná rada | Nitriansky kraj | in the source: term 6 | 104 |  |  |  |
+| [Danko, Andrej](danko-andrej-929.md) | SNS | Národná rada | Bratislavský | in the source: term 7, 9 | 961 |  |  | 6 area(s) (1 speech) |
 | [Dej, Dávid](dej-david-1140.md) | PS | Národná rada | Bratislavský | in the source: term 9 | 778 |  |  | 7 area(s) (1 speech) |
 | [Demečko, Dávid](demecko-david-1216.md) | HLAS - SD | Národná rada | Košický | in the source: term 9 | 342 |  |  | 5 area(s) |
-| [Demian, Jaroslav](demian-jaroslav-749.md) | SMER - SD | Národná rada | Banskobystrický |  | 111 |  |  |  |
-| [Devínsky, Ferdinand](devinsky-ferdinand-250.md) | SDKÚ - DS | Národná rada | Bratislavský |  | 7 |  |  |  |
-| [Dobeš, Peter](dobes-peter-1004.md) | OĽANO | Národná rada | Žilinský |  | 147 |  |  | 1 area(s) (1 auto) |
+| [Demian, Jaroslav](demian-jaroslav-749.md) | SMER - SD | Národná rada | Banskobystrický | in the source: term 4, 6 | 111 |  |  |  |
+| [Devínsky, Ferdinand](devinsky-ferdinand-250.md) | SDKÚ - DS | Národná rada | Bratislavský | in the source: term 3, 4 | 7 |  |  |  |
+| [Dobeš, Peter](dobes-peter-1004.md) | OĽANO | Národná rada | Žilinský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
 | Dolinková, Zuzana | - | Národná rada | Bratislavský | in the source: term 9 |  |  |  |  |
 | [Dostál, Ondrej](dostal-ondrej-779.md) | SaS | Národná rada | Bratislavský | in the source: term 5, 7, 8, 9 | 1129 |  | 2 | 7 area(s) (1 speech) |
-| [Drábiková, Lucia](drabikova-lucia-1005.md) | OĽANO | Národná rada | Trnavský |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Drdul, Dominik](drdul-dominik-1006.md) | OĽANO | Národná rada | Trnavský |  | 147 |  |  | 1 area(s) (1 auto) |
+| [Drábiková, Lucia](drabikova-lucia-1005.md) | OĽANO | Národná rada | Trnavský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Drdul, Dominik](drdul-dominik-1006.md) | OĽANO | Národná rada | Trnavský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
 | [Droba, Juraj](droba-juraj-780.md) | - | Národná rada | Bratislavský | in the source: term 5, 6, 7, 8, 9 | 205 |  |  |  |
-| [Drobný, Stanislav](drobny-stanislav-951.md) | ĽS Naše Slovensko | Národná rada | Trnavský |  | 183 |  |  |  |
-| Drozd, Slavomír | - | Národná rada | Bratislavský |  |  |  |  |  |
+| [Drobný, Stanislav](drobny-stanislav-951.md) | ĽS Naše Slovensko | Národná rada | Trnavský | in the source: term 7 | 183 |  |  |  |
+| Drozd, Slavomír | - | Národná rada | Bratislavský | in the source: term 6 |  |  |  |  |
 | Drucker, Tomáš | - | Národná rada | Bratislavský | in the source: term 9 |  |  |  |  |
-| [Dubačová, Viera](dubacova-viera-911.md) | - | Národná rada | Banskobystrický |  | 183 |  |  |  |
+| [Dubačová, Viera](dubacova-viera-911.md) | - | Národná rada | Banskobystrický | in the source: term 7 | 183 |  |  |  |
 | [Dubéci, Martin](dubeci-martin-1133.md) | PS | Národná rada | Košický | in the source: term 9 | 778 |  |  | 6 area(s) |
-| [Dubovcová, Jana](dubovcova-jana-781.md) | - | Národná rada |  |  | 24 |  |  |  |
+| [Dubovcová, Jana](dubovcova-jana-781.md) | - | Národná rada |  | in the source: term 5 | 24 |  |  |  |
 | [Dubovický, Richard](dubovicky-richard-1213.md) | PS | Národná rada | Prešovský | in the source: term 9 | 751 |  |  | 6 area(s) |
-| [Dubravay, Peter](dubravay-peter-650.md) | SNS | Národná rada | Žilinský |  | 7 |  |  |  |
-| [Duchoň, Daniel](duchon-daniel-876.md) | SMER - SD | Národná rada | Bratislavský kraj |  | 104 |  |  |  |
-| [Ďuračka, Jozef](duracka-jozef-651.md) | SNS | Národná rada | Trnavský |  | 7 |  |  |  |
-| [Duray, Miklós](duray-miklos-33.md) | SMK - MKP | Národná rada | Bratislavský |  | 7 |  |  |  |
-| [Ďurica, Ondrej](durica-ondrej-1007.md) | - | Národná rada | Nitriansky |  | 147 |  |  |  |
-| [Ďuriš Nicholsonová, Lucia](duris-nicholsonova-lucia-812.md) | - | Národná rada | Bratislavský |  | 249 |  |  |  |
-| [Ďurkovský, Andrej](durkovsky-andrej-782.md) | - | Národná rada | Bratislavský |  | 24 |  |  |  |
-| [Ďurovčík, Emil](durovcik-emil-973.md) | SMER - SD | Národná rada | Košický |  | 183 |  |  |  |
+| [Dubravay, Peter](dubravay-peter-650.md) | SNS | Národná rada | Žilinský | in the source: term 4 | 7 |  |  |  |
+| [Duchoň, Daniel](duchon-daniel-876.md) | SMER - SD | Národná rada | Bratislavský kraj | in the source: term 6 | 104 |  |  |  |
+| [Ďuračka, Jozef](duracka-jozef-651.md) | SNS | Národná rada | Trnavský | in the source: term 4 | 7 |  |  |  |
+| [Duray, Miklós](duray-miklos-33.md) | SMK - MKP | Národná rada | Bratislavský | in the source: term 1, 2, 3, 4 | 7 |  |  |  |
+| [Ďurica, Ondrej](durica-ondrej-1007.md) | - | Národná rada | Nitriansky | in the source: term 8 | 147 |  |  |  |
+| [Ďuriš Nicholsonová, Lucia](duris-nicholsonova-lucia-812.md) | - | Národná rada | Bratislavský | in the source: term 5, 6, 7, 8 | 249 |  |  |  |
+| [Ďurkovský, Andrej](durkovsky-andrej-782.md) | - | Národná rada | Bratislavský | in the source: term 5 | 24 |  |  |  |
+| [Ďurovčík, Emil](durovcik-emil-973.md) | SMER - SD | Národná rada | Košický | in the source: term 7 | 183 |  |  |  |
 | [Dušenka, Igor](dusenka-igor-1221.md) | SLOVENSKO | Národná rada | Bratislavský | in the source: term 9 | 113 |  |  | 1 area(s) |
 | [Dvořák, Oskar](dvorak-oskar-1123.md) | PS | Národná rada | Bratislavský | in the source: term 9 | 778 |  |  | 6 area(s) |
-| [Džurina, Pavol](dzurina-pavol-652.md) | ĽS - HZDS | Národná rada | Košický |  | 7 |  |  |  |
-| [Dzurinda, Mikuláš](dzurinda-mikulas-171.md) | - | Národná rada | Bratislavský |  | 111 |  |  |  |
+| [Džurina, Pavol](dzurina-pavol-652.md) | ĽS - HZDS | Národná rada | Košický | in the source: term 4 | 7 |  |  |  |
+| [Dzurinda, Mikuláš](dzurinda-mikulas-171.md) | - | Národná rada | Bratislavský | in the source: term 1, 2, 3, 4, 6 | 111 |  |  |  |
 | [Eliáš, Richard](elias-richard-1172.md) | HLAS - SD | Národná rada | Prešovský | in the source: term 9 | 778 |  |  | 5 area(s) |
-| [Érsek, Árpád](ersek-arpad-851.md) | - | Národná rada | Trnavský |  | 104 |  |  |  |
+| [Érsek, Árpád](ersek-arpad-851.md) | - | Národná rada | Trnavský | in the source: term 5, 6, 7 | 104 |  |  |  |
 | [Faič, Vladimír](faic-vladimir-36.md) | SMER - SD | Národná rada | Nitriansky | in the source: term 2, 4, 5, 6, 7, 8, 9 | 1243 |  |  | 6 area(s) |
-| [Farkas, Iván](farkas-ivan-255.md) | SMK - MKP | Národná rada | Nitriansky |  | 7 |  |  |  |
+| [Farkas, Iván](farkas-ivan-255.md) | SMK - MKP | Národná rada | Nitriansky | in the source: term 3, 4 | 7 |  |  |  |
 | [Farkašovský, Karol](farkasovsky-karol-931.md) | SNS | Národná rada | Bratislavský | in the source: term 7, 9 | 961 |  |  | 6 area(s) (1 speech) |
-| [Fecko, Martin](fecko-martin-783.md) | OĽANO | Národná rada |  |  | 434 |  |  | 1 area(s) (1 auto) |
-| [Federič, Igor](federic-igor-256.md) | SMER - SD | Národná rada | Bratislavský |  | 104 |  |  |  |
-| [Fedor, Martin](fedor-martin-653.md) | - | Národná rada | Trenčiansky |  | 318 |  | 1 |  |
+| [Fecko, Martin](fecko-martin-783.md) | OĽANO | Národná rada |  | in the source: term 5, 6, 7, 8 | 434 |  |  | 1 area(s) (1 auto) |
+| [Federič, Igor](federic-igor-256.md) | SMER - SD | Národná rada | Bratislavský | in the source: term 3, 4, 5, 6, 7 | 104 |  |  |  |
+| [Fedor, Martin](fedor-martin-653.md) | - | Národná rada | Trenčiansky | in the source: term 4, 5, 6, 7 | 318 |  | 1 |  |
 | [Ferenčák, Ján](ferencak-jan-1008.md) | - | Národná rada | Prešovský | in the source: term 8, 9 | 925 |  |  | 5 area(s) |
-| Ferencz, Vojtech | - | Národná rada | Košický |  |  |  |  |  |
+| Ferencz, Vojtech | - | Národná rada | Košický | in the source: term 7 |  |  |  |  |
 | [Fico, Robert](fico-robert-40.md) | - | Národná rada | Bratislavský | in the source: term 1, 2, 3, 4, 5, 6, 7, 8, 9 | 263 |  |  | 1 area(s) (1 auto) |
-| [Figeľ, Ján](figel-jan-184.md) | KDH | Národná rada | Bratislavský |  | 104 |  |  |  |
-| [Fitz, Peter](fitz-peter-888.md) | SMER - SD | Národná rada | Bratislavský kraj |  | 112 |  |  |  |
-| [Foltin, Roman](foltin-roman-1102.md) | - | Národná rada | Bratislavský |  | 96 |  |  |  |
-| [Fořt, Stanislav](fort-stanislav-784.md) | - | Národná rada | Bratislavský |  | 24 |  |  |  |
-| [Frešo, Pavol](freso-pavol-654.md) | - | Národná rada | Bratislavský |  | 111 |  |  |  |
-| [Fronc, Martin](fronc-martin-196.md) | KDH | Národná rada | Žilinský |  | 135 |  |  |  |
-| [Gabániová, Darina](gabaniova-darina-257.md) | SMER - SD | Národná rada | Bratislavský |  | 218 |  |  |  |
-| [Gaborčáková, Soňa](gaborcakova-sona-914.md) | - | Národná rada | Prešovský |  | 183 |  | 1 |  |
-| [Gabura, Peter](gabura-peter-655.md) | - | Národná rada | Bratislavský |  | 7 |  |  |  |
-| [Gajdošík, Jakub](gajdosik-jakub-754.md) | SNS | Národná rada | Banskobystrický |  | 7 |  |  |  |
-| [Gál, Gábor](gal-gabor-258.md) | - | Národná rada | Trnavský |  | 226 |  |  |  |
-| [Gaľa, Milan](gala-milan-43.md) | - | Národná rada | Prešovský |  | 24 |  |  |  |
-| [Galbavý, Tomáš](galbavy-tomas-44.md) | - | Národná rada | Nitriansky |  | 31 |  |  |  |
+| [Figeľ, Ján](figel-jan-184.md) | KDH | Národná rada | Bratislavský | in the source: term 1, 2, 3, 5, 6 | 104 |  |  |  |
+| [Fitz, Peter](fitz-peter-888.md) | SMER - SD | Národná rada | Bratislavský kraj | in the source: term 6, 7 | 112 |  |  |  |
+| [Foltin, Roman](foltin-roman-1102.md) | - | Národná rada | Bratislavský | in the source: term 8 | 96 |  |  |  |
+| [Fořt, Stanislav](fort-stanislav-784.md) | - | Národná rada | Bratislavský | in the source: term 5 | 24 |  |  |  |
+| [Frešo, Pavol](freso-pavol-654.md) | - | Národná rada | Bratislavský | in the source: term 4, 6 | 111 |  |  |  |
+| [Fronc, Martin](fronc-martin-196.md) | KDH | Národná rada | Žilinský | in the source: term 2, 3, 4, 5, 6 | 135 |  |  |  |
+| [Gabániová, Darina](gabaniova-darina-257.md) | SMER - SD | Národná rada | Bratislavský | in the source: term 3, 4, 5, 6, 7 | 218 |  |  |  |
+| [Gaborčáková, Soňa](gaborcakova-sona-914.md) | - | Národná rada | Prešovský | in the source: term 7 | 183 |  | 1 |  |
+| [Gabura, Peter](gabura-peter-655.md) | - | Národná rada | Bratislavský | in the source: term 4 | 7 |  |  |  |
+| [Gajdošík, Jakub](gajdosik-jakub-754.md) | SNS | Národná rada | Banskobystrický | in the source: term 4 | 7 |  |  |  |
+| [Gál, Gábor](gal-gabor-258.md) | - | Národná rada | Trnavský | in the source: term 3, 4, 5, 6, 7 | 226 |  |  |  |
+| [Gaľa, Milan](gala-milan-43.md) | - | Národná rada | Prešovský | in the source: term 1, 2, 3, 5 | 24 |  |  |  |
+| [Galbavý, Tomáš](galbavy-tomas-44.md) | - | Národná rada | Nitriansky | in the source: term 2, 3, 4, 5 | 31 |  |  |  |
 | [Galek, Karol](galek-karol-966.md) | SaS | Národná rada | Prešovský | in the source: term 7, 8, 9 | 552 |  |  | 6 area(s) |
 | [Galis, Dušan](galis-dusan-656.md) | SMER - SD | Národná rada | Bratislavský | in the source: term 4, 5, 6, 7, 8, 9 | 1243 |  |  | 5 area(s) |
 | [Galko, Ľubomír](galko-lubomir-785.md) | - | Národná rada | Bratislavský | in the source: term 5, 6, 7, 9 | 1069 |  |  | 5 area(s) |
 | [Garaj, Milan](garaj-milan-1198.md) | - | Národná rada | Nitriansky | in the source: term 9 | 777 |  |  | 5 area(s) |
 | [Gašpar, Tibor](gaspar-tibor-1154.md) | SMER - SD | Národná rada | Nitriansky | in the source: term 9 | 778 |  |  | 5 area(s) |
 | [Gašparovič, Štefan](gasparovic-stefan-892.md) | HLAS - SD | Národná rada | Bratislavský kraj | in the source: term 6, 9 | 882 |  |  | 5 area(s) |
-| [Gaži, Peter](gazi-peter-896.md) | SMER - SD | Národná rada | Prešovský kraj |  | 96 |  |  |  |
+| [Gaži, Peter](gazi-peter-896.md) | SMER - SD | Národná rada | Prešovský kraj | in the source: term 6 | 96 |  |  |  |
 | [Gažovičová, Tina](gazovicova-tina-1126.md) | PS | Národná rada | Bratislavský | in the source: term 9 | 778 |  | 1 | 6 area(s) |
-| [Géci, Milan](geci-milan-752.md) | SMER - SD | Národná rada | Košický |  | 111 |  |  |  |
+| [Géci, Milan](geci-milan-752.md) | SMER - SD | Národná rada | Košický | in the source: term 4, 6 | 111 |  |  |  |
 | Gedra, Juraj | - | Národná rada | Bratislavský | in the source: term 9 |  |  |  |  |
-| [Gibalová, Monika](gibalova-monika-657.md) | KDH | Národná rada | Prešovský |  | 135 |  | 1 |  |
-| [Glenda, Tibor](glenda-tibor-658.md) | SMER - SD | Národná rada | Nitriansky |  | 318 |  |  |  |
+| [Gibalová, Monika](gibalova-monika-657.md) | KDH | Národná rada | Prešovský | in the source: term 4, 5, 6 | 135 |  | 1 |  |
+| [Glenda, Tibor](glenda-tibor-658.md) | SMER - SD | Národná rada | Nitriansky | in the source: term 4, 5, 6, 7 | 318 |  |  |  |
 | [Glück, Richard](gluck-richard-1214.md) | SMER - SD | Národná rada | Košický | in the source: term 9 | 751 |  |  | 5 area(s) |
-| [Glváč, Martin](glvac-martin-659.md) | SMER - SD | Národná rada | Bratislavský |  | 207 |  |  |  |
-| [Goga, Ľudovít](goga-ludovit-927.md) | SME RODINA | Národná rada | Bratislavský |  | 330 |  |  | 1 area(s) (1 auto) |
+| [Glváč, Martin](glvac-martin-659.md) | SMER - SD | Národná rada | Bratislavský | in the source: term 4, 5, 6, 7 | 207 |  |  |  |
+| [Goga, Ľudovít](goga-ludovit-927.md) | SME RODINA | Národná rada | Bratislavský | in the source: term 7, 8 | 330 |  |  | 1 area(s) (1 auto) |
 | [Goga, Pavol](goga-pavol-738.md) | SMER - SD | Národná rada | Nitriansky | in the source: term 4, 5, 6, 7, 8, 9 | 1096 |  |  | 5 area(s) |
-| [Golian, Ján](golian-jan-708.md) | - | Národná rada | Banskobystrický |  | 31 |  |  |  |
-| [Grausová, Natália](grausova-natalia-948.md) | ĽS Naše Slovensko | Národná rada | Bratislavský |  | 183 |  |  |  |
-| [Grečková, Lea](greckova-lea-737.md) | SMER - SD | Národná rada | Košický |  | 111 |  |  |  |
+| [Golian, Ján](golian-jan-708.md) | - | Národná rada | Banskobystrický | in the source: term 4, 5 | 31 |  |  |  |
+| [Grausová, Natália](grausova-natalia-948.md) | ĽS Naše Slovensko | Národná rada | Bratislavský | in the source: term 7 | 183 |  |  |  |
+| [Grečková, Lea](greckova-lea-737.md) | SMER - SD | Národná rada | Košický | in the source: term 4, 5, 6 | 111 |  |  |  |
 | [Gregorová, Gréta](gregorova-greta-1222.md) | PS | Národná rada | Bratislavský | in the source: term 9 | 113 |  | 1 | 2 area(s) (1 speech) |
 | [Grendel, Gábor](grendel-gabor-910.md) | SLOVENSKO | Národná rada | Bratislavský | in the source: term 7, 8, 9 | 1108 |  |  | 6 area(s) |
 | [Gröhling, Branislav](grohling-branislav-971.md) | SaS | Národná rada | Bratislavský | in the source: term 7, 8, 9 | 1012 |  |  | 6 area(s) |
-| [Gyimesi, György](gyimesi-gyorgy-1091.md) | - | Národná rada | Košický |  | 131 |  |  | 1 area(s) (1 auto) |
-| Gyurovszky, László | SMK - MKP | Národná rada | Nitriansky |  |  |  |  |  |
+| [Gyimesi, György](gyimesi-gyorgy-1091.md) | - | Národná rada | Košický | in the source: term 8 | 131 |  |  | 1 area(s) (1 auto) |
+| Gyurovszky, László | SMK - MKP | Národná rada | Nitriansky | in the source: term 2, 3, 4 |  |  |  |  |
 | [Habánik, Jozef](habanik-jozef-1009.md) | SMER - SD | Národná rada | Trenčiansky | in the source: term 8, 9 | 925 |  | 1 | 5 area(s) |
 | [Hajko, Jozef](hajko-jozef-1181.md) | - | Národná rada | Bratislavský | in the source: term 9 | 717 |  |  | 6 area(s) |
-| [Hajšelová, Petra](hajselova-petra-1010.md) | SME RODINA | Národná rada | Trenčiansky |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Halák, Róbert](halak-robert-1011.md) | - | Národná rada | Bratislavský |  | 147 |  |  | 1 area(s) (1 auto) |
-| Halás, František | SDKÚ - DS | Národná rada | Nitriansky |  |  |  |  |  |
-| [Halecký, Jozef](halecky-jozef-660.md) | ĽS - HZDS | Národná rada | Prešovský |  | 7 |  |  |  |
-| [Halgašová, Jarmila](halgasova-jarmila-1084.md) | SaS | Národná rada | Bratislavský |  | 147 |  |  |  |
-| [Haľko, Marián](halko-marian-724.md) | ĽS - HZDS | Národná rada | Prešovský |  | 7 |  |  |  |
-| [Halúz, Milan](haluz-milan-886.md) | SMER - SD | Národná rada | Nitriansky kraj |  | 104 |  |  |  |
+| [Hajšelová, Petra](hajselova-petra-1010.md) | SME RODINA | Národná rada | Trenčiansky | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Halák, Róbert](halak-robert-1011.md) | - | Národná rada | Bratislavský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| Halás, František | SDKÚ - DS | Národná rada | Nitriansky | in the source: term 4 |  |  |  |  |
+| [Halecký, Jozef](halecky-jozef-660.md) | ĽS - HZDS | Národná rada | Prešovský | in the source: term 4 | 7 |  |  |  |
+| [Halgašová, Jarmila](halgasova-jarmila-1084.md) | SaS | Národná rada | Bratislavský | in the source: term 8 | 147 |  |  |  |
+| [Haľko, Marián](halko-marian-724.md) | ĽS - HZDS | Národná rada | Prešovský | in the source: term 4 | 7 |  |  |  |
+| [Halúz, Milan](haluz-milan-886.md) | SMER - SD | Národná rada | Nitriansky kraj | in the source: term 6 | 104 |  |  |  |
 | [Hambálek, Augustín](hambalek-augustin-874.md) | SMER - SD | Národná rada | Trnavský | in the source: term 6, 7, 8, 9 | 1200 |  |  | 5 area(s) |
 | [Hanuliaková, Jana](hanuliakova-jana-1129.md) | PS | Národná rada | Trnavský | in the source: term 9 | 778 |  |  | 6 area(s) |
 | [Hargaš, Ján](hargas-jan-1142.md) | PS | Národná rada | Bratislavský | in the source: term 9 | 778 |  |  | 6 area(s) |
-| [Harman, Ivan](harman-ivan-856.md) | - | Národná rada | Žilinský |  | 13 |  |  |  |
-| [Hatráková, Katarína](hatrakova-katarina-1012.md) | - | Národná rada | Bratislavský |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Hattas, Marek](hattas-marek-1013.md) | SaS | Národná rada | Nitriansky |  | 147 |  |  |  |
+| [Harman, Ivan](harman-ivan-856.md) | - | Národná rada | Žilinský | in the source: term 5 | 13 |  |  |  |
+| [Hatráková, Katarína](hatrakova-katarina-1012.md) | - | Národná rada | Bratislavský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Hattas, Marek](hattas-marek-1013.md) | SaS | Národná rada | Nitriansky | in the source: term 8 | 147 |  |  |  |
 | [Hazucha, Ivan](hazucha-ivan-1192.md) | SMER - SD | Národná rada | Banskobystrický | in the source: term 9 | 778 |  |  | 6 area(s) |
-| [Heger, Eduard](heger-eduard-909.md) | - | Národná rada | Bratislavský |  | 199 |  |  |  |
+| [Heger, Eduard](heger-eduard-909.md) | - | Národná rada | Bratislavský | in the source: term 7, 8 | 199 |  |  |  |
 | [Hellebrandt, Tomáš](hellebrandt-tomas-1136.md) | - | Národná rada | Žilinský | in the source: term 9 | 25 |  |  |  |
-| [Herák, Ján](herak-jan-1014.md) | - | Národná rada | Trenčiansky |  | 17 |  |  |  |
-| [Hladký, Pavol](hladky-pavol-786.md) | - | Národná rada | Trenčiansky |  | 24 |  |  |  |
+| [Herák, Ján](herak-jan-1014.md) | - | Národná rada | Trenčiansky | in the source: term 8 | 17 |  |  |  |
+| [Hladký, Pavol](hladky-pavol-786.md) | - | Národná rada | Trenčiansky | in the source: term 5 | 24 |  |  |  |
 | [Hlina, Alojz](hlina-alojz-859.md) | SaS | Národná rada | Bratislavský kraj | in the source: term 6, 9 | 882 |  | 1 | 5 area(s) |
-| [Hlinka, Jozef](hlinka-jozef-1096.md) | - | Národná rada | Bratislavský |  | 130 |  |  | 1 area(s) (1 auto) |
-| [Holeva, Viliam](holeva-viliam-884.md) | SMER - SD | Národná rada | Prešovský kraj |  | 104 |  |  |  |
-| [Holúbek, Rastislav](holubek-rastislav-925.md) | - | Národná rada | Bratislavský |  | 183 |  |  |  |
-| [Holý, Štefan](holy-stefan-1015.md) | SME RODINA | Národná rada | Trnavský |  | 16 |  |  |  |
-| [Homoľa, Kamil](homola-kamil-787.md) | - | Národná rada | Bratislavský |  | 24 |  |  |  |
+| [Hlinka, Jozef](hlinka-jozef-1096.md) | - | Národná rada | Bratislavský | in the source: term 8 | 130 |  |  | 1 area(s) (1 auto) |
+| [Holeva, Viliam](holeva-viliam-884.md) | SMER - SD | Národná rada | Prešovský kraj | in the source: term 6 | 104 |  |  |  |
+| [Holúbek, Rastislav](holubek-rastislav-925.md) | - | Národná rada | Bratislavský | in the source: term 7 | 183 |  |  |  |
+| [Holý, Štefan](holy-stefan-1015.md) | SME RODINA | Národná rada | Trnavský | in the source: term 8 | 16 |  |  |  |
+| [Homoľa, Kamil](homola-kamil-787.md) | - | Národná rada | Bratislavský | in the source: term 5 | 24 |  |  |  |
 | [Horecký, Ján](horecky-jan-1183.md) | KDH | Národná rada | Bratislavský | in the source: term 9 | 778 |  |  | 7 area(s) (1 speech) |
-| [Hort, Milan](hort-milan-54.md) | - | Národná rada | Trenčiansky |  | 31 |  |  |  |
+| [Hort, Milan](hort-milan-54.md) | - | Národná rada | Trenčiansky | in the source: term 2, 3, 4, 5 | 31 |  |  |  |
 | [Horváth, Ján](horvath-jan-1219.md) | SMER - SD | Národná rada | Trnavský | in the source: term 9 | 318 |  |  | 5 area(s) |
-| [Horváth, Juraj](horvath-juraj-661.md) | SMER - SD | Národná rada | Bratislavský |  | 7 |  |  |  |
-| [Horváth, Zoltán](horvath-zoltan-264.md) | - | Národná rada | Trnavský |  | 31 |  |  |  |
-| [Horváthová, Eva](horvathova-eva-860.md) | OĽANO | Národná rada | Bratislavský kraj |  | 251 |  |  | 1 area(s) (1 auto) |
-| [Hradecký, Boris](hradecky-boris-742.md) | SMER - SD | Národná rada | Bratislavský |  | 7 |  |  |  |
-| [Hraško, Igor](hrasko-igor-868.md) | OĽaNO | Národná rada | Žilinský kraj |  | 104 |  |  |  |
-| [Hreha, Štefan](hreha-stefan-890.md) | SMER - SD | Národná rada | Prešovský kraj |  | 104 |  |  |  |
-| [Hrnčiar, Andrej](hrnciar-andrej-881.md) | MOST - HÍD | Národná rada | Žilinský kraj |  | 228 |  |  |  |
-| [Hrnko, Anton](hrnko-anton-382.md) | SNS | Národná rada | Bratislavský |  | 183 |  |  |  |
+| [Horváth, Juraj](horvath-juraj-661.md) | SMER - SD | Národná rada | Bratislavský | in the source: term 4 | 7 |  |  |  |
+| [Horváth, Zoltán](horvath-zoltan-264.md) | - | Národná rada | Trnavský | in the source: term 3, 4, 5 | 31 |  |  |  |
+| [Horváthová, Eva](horvathova-eva-860.md) | OĽANO | Národná rada | Bratislavský kraj | in the source: term 6, 8 | 251 |  |  | 1 area(s) (1 auto) |
+| [Hradecký, Boris](hradecky-boris-742.md) | SMER - SD | Národná rada | Bratislavský | in the source: term 4 | 7 |  |  |  |
+| [Hraško, Igor](hrasko-igor-868.md) | OĽaNO | Národná rada | Žilinský kraj | in the source: term 6 | 104 |  |  |  |
+| [Hreha, Štefan](hreha-stefan-890.md) | SMER - SD | Národná rada | Prešovský kraj | in the source: term 6 | 104 |  |  |  |
+| [Hrnčiar, Andrej](hrnciar-andrej-881.md) | MOST - HÍD | Národná rada | Žilinský kraj | in the source: term 6, 7 | 228 |  |  |  |
+| [Hrnko, Anton](hrnko-anton-382.md) | SNS | Národná rada | Bratislavský | in the source: term 1, 7 | 183 |  |  |  |
 | [Hrubý, Ján](hruby-jan-1202.md) | HLAS - SD | Národná rada | Trnavský | in the source: term 9 | 222 |  |  | 4 area(s) |
-| [Hrušovský, Pavol](hrusovsky-pavol-55.md) | KDH | Národná rada | Nitriansky |  | 135 |  |  |  |
-| [Huba, Mikuláš](huba-mikulas-384.md) | - | Národná rada | Bratislavský kraj |  | 104 |  |  |  |
-| [Hudacký, Ján](hudacky-jan-788.md) | KDH | Národná rada | Prešovský |  | 104 |  |  |  |
-| [Hudecová, Eva](hudecova-eva-1097.md) | - | Národná rada | Nitriansky |  | 131 |  |  | 1 area(s) (1 auto) |
-| [Hufková, Eva](hufkova-eva-895.md) | SMER - SD | Národná rada | Žilinský kraj |  | 104 |  |  |  |
+| [Hrušovský, Pavol](hrusovsky-pavol-55.md) | KDH | Národná rada | Nitriansky | in the source: term 1, 2, 3, 4, 5, 6 | 135 |  |  |  |
+| [Huba, Mikuláš](huba-mikulas-384.md) | - | Národná rada | Bratislavský kraj | in the source: term 6 | 104 |  |  |  |
+| [Hudacký, Ján](hudacky-jan-788.md) | KDH | Národná rada | Prešovský | in the source: term 5, 6 | 104 |  |  |  |
+| [Hudecová, Eva](hudecova-eva-1097.md) | - | Národná rada | Nitriansky | in the source: term 8 | 131 |  |  | 1 area(s) (1 auto) |
+| [Hufková, Eva](hufkova-eva-895.md) | SMER - SD | Národná rada | Žilinský kraj | in the source: term 6 | 104 |  |  |  |
 | [Huliak, Rudolf](huliak-rudolf-1148.md) | - | Národná rada | Banskobystrický | in the source: term 9 | 556 |  |  | 2 area(s) |
-| [Hus, Igor](hus-igor-1016.md) | OĽANO | Národná rada | Žilinský |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Ivan, Miroslav](ivan-miroslav-968.md) | - | Národná rada | Banskobystrický |  | 183 |  |  |  |
-| [Ivančo, Jaroslav](ivanco-jaroslav-636.md) | SDKÚ - DS | Národná rada | Prešovský |  | 7 |  |  |  |
-| [Izák, Jaroslav](izak-jaroslav-746.md) | SNS | Národná rada | Trenčín |  | 7 |  |  |  |
-| [Jahnátek, Ľubomír](jahnatek-lubomir-792.md) | - | Národná rada |  |  | 83 |  |  |  |
-| [Jakab, Elemér](jakab-elemer-710.md) | MOST - HÍD | Národná rada | Košický |  | 311 |  |  |  |
+| [Hus, Igor](hus-igor-1016.md) | OĽANO | Národná rada | Žilinský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Ivan, Miroslav](ivan-miroslav-968.md) | - | Národná rada | Banskobystrický | in the source: term 7 | 183 |  |  |  |
+| [Ivančo, Jaroslav](ivanco-jaroslav-636.md) | SDKÚ - DS | Národná rada | Prešovský | in the source: term 3, 4, 5 | 7 |  |  |  |
+| [Izák, Jaroslav](izak-jaroslav-746.md) | SNS | Národná rada | Trenčín | in the source: term 4 | 7 |  |  |  |
+| [Jahnátek, Ľubomír](jahnatek-lubomir-792.md) | - | Národná rada |  | in the source: term 5, 6, 7 | 83 |  |  |  |
+| [Jakab, Elemér](jakab-elemer-710.md) | MOST - HÍD | Národná rada | Košický | in the source: term 4, 5, 6, 7 | 311 |  |  |  |
 | [Jakab, Július](jakab-julius-1188.md) | SLOVENSKO | Národná rada | Žilinský | in the source: term 9 | 778 |  |  | 6 area(s) |
 | [Janas, Karol](janas-karol-1169.md) | HLAS - SD | Národná rada | Trenčiansky | in the source: term 9 | 778 |  |  | 5 area(s) |
 | [Janckulík, Igor](janckulik-igor-961.md) | KDH | Národná rada | Žilinský | in the source: term 7, 9 | 961 |  |  | 6 area(s) |
-| [Jančula, Tibor](jancula-tibor-978.md) | SNS | Národná rada | Bratislavský |  | 183 |  |  |  |
-| [Janíková, Mária](janikova-maria-818.md) | - | Národná rada | Trenčiansky |  | 286 |  |  |  |
-| [Janiš, Stanislav](janis-stanislav-269.md) | - | Národná rada | Žilinský |  | 31 |  |  |  |
-| Jankovská, Monika | - | Národná rada | Trenčiansky |  |  |  |  |  |
-| [Jánoš, Vladimír](janos-vladimir-663.md) | - | Národná rada | Trenčiansky |  | 94 |  |  |  |
-| Jánošík, Vladimír | - | Národná rada | Prešovský |  |  |  |  |  |
+| [Jančula, Tibor](jancula-tibor-978.md) | SNS | Národná rada | Bratislavský | in the source: term 7 | 183 |  |  |  |
+| [Janíková, Mária](janikova-maria-818.md) | - | Národná rada | Trenčiansky | in the source: term 5, 6, 7, 8 | 286 |  |  |  |
+| [Janiš, Stanislav](janis-stanislav-269.md) | - | Národná rada | Žilinský | in the source: term 3, 4, 5 | 31 |  |  |  |
+| Jankovská, Monika | - | Národná rada | Trenčiansky | in the source: term 7 |  |  |  |  |
+| [Jánoš, Vladimír](janos-vladimir-663.md) | - | Národná rada | Trenčiansky | in the source: term 4, 5, 6 | 94 |  |  |  |
+| Jánošík, Vladimír | - | Národná rada | Prešovský | in the source: term 8 |  |  |  |  |
 | [Jarjabek, Dušan](jarjabek-dusan-61.md) | SMER - SD | Národná rada | Bratislavský | in the source: term 2, 3, 4, 5, 6, 7, 8, 9 | 1243 |  |  | 6 area(s) |
-| [Jasaň, Viliam](jasan-viliam-721.md) | SMER - SD | Národná rada | Bratislavský |  | 135 |  |  |  |
+| [Jasaň, Viliam](jasan-viliam-721.md) | SMER - SD | Národná rada | Bratislavský | in the source: term 4, 5, 6 | 135 |  |  |  |
 | [Jaurová, Zora](jaurova-zora-1121.md) | PS | Národná rada | Bratislavský | in the source: term 9 | 778 |  | 2 | 7 area(s) (1 speech) |
 | [Ježík, Jozef](jezik-jozef-891.md) | SMER - SD | Národná rada | Banskobystrický | in the source: term 6, 7, 9 | 1065 |  |  | 5 area(s) |
-| Ježovica, Milan | SDKÚ - DS | Národná rada | Bratislavský |  |  |  |  |  |
-| [Jílek, Rastislav](jilek-rastislav-1106.md) | - | Národná rada | Košický |  | 24 |  |  |  |
-| [Juhász, György](juhasz-gyorgy-637.md) | SMK - MKP | Národná rada | Nitriansky |  | 7 |  |  |  |
-| [Jurčík, Ľudovít](jurcik-ludovit-794.md) | - | Národná rada | Bratislavský |  | 24 |  |  |  |
-| [Jureňa, Miroslav](jurena-miroslav-664.md) | ĽS - HZDS | Národná rada | Trnavský |  | 7 |  |  |  |
+| Ježovica, Milan | SDKÚ - DS | Národná rada | Bratislavský | in the source: term 5 |  |  |  |  |
+| [Jílek, Rastislav](jilek-rastislav-1106.md) | - | Národná rada | Košický | in the source: term 8 | 24 |  |  |  |
+| [Juhász, György](juhasz-gyorgy-637.md) | SMK - MKP | Národná rada | Nitriansky | in the source: term 3, 4 | 7 |  |  |  |
+| [Jurčík, Ľudovít](jurcik-ludovit-794.md) | - | Národná rada | Bratislavský | in the source: term 5 | 24 |  |  |  |
+| [Jureňa, Miroslav](jurena-miroslav-664.md) | ĽS - HZDS | Národná rada | Trnavský | in the source: term 4 | 7 |  |  |  |
 | [Jurík, Beáta](jurik-beata-1128.md) | PS | Národná rada | Banskobystrický | in the source: term 9 | 778 |  | 2 | 6 area(s) |
 | [Jurinová, Erika](jurinova-erika-795.md) | - | Národná rada | Žilinský | in the source: term 5, 6, 7, 9 | 205 |  | 4 |  |
-| [Jurzyca, Eugen](jurzyca-eugen-796.md) | - | Národná rada |  |  | 202 |  |  |  |
+| [Jurzyca, Eugen](jurzyca-eugen-796.md) | - | Národná rada |  | in the source: term 5, 6, 7 | 202 |  |  |  |
 | [Kačmár, Jozef](kacmar-jozef-1218.md) | SMER - SD | Národná rada | Prešovský | in the source: term 9 | 318 |  |  | 6 area(s) |
-| [Kadúc, Miroslav](kaduc-miroslav-864.md) | - | Národná rada | Trnavský kraj |  | 104 |  |  |  |
-| [Kahanec, Stanislav](kahanec-stanislav-635.md) | KDH | Národná rada | Prešovský |  | 7 |  |  |  |
+| [Kadúc, Miroslav](kaduc-miroslav-864.md) | - | Národná rada | Trnavský kraj | in the source: term 6 | 104 |  |  |  |
+| [Kahanec, Stanislav](kahanec-stanislav-635.md) | KDH | Národná rada | Prešovský | in the source: term 3, 4 | 7 |  |  |  |
 | [Kaliňák, Erik](kalinak-erik-1153.md) | - | Národná rada | Bratislavský | in the source: term 9 | 460 |  |  |  |
 | Kaliňák, Michal | - | Národná rada | Prešovský | in the source: term 9 |  |  |  |  |
 | [Kaliňák, Robert](kalinak-robert-271.md) | - | Národná rada | Bratislavský | in the source: term 3, 4, 5, 6, 7, 9 | 54 |  |  |  |
-| [Kalist, Peter](kalist-peter-797.md) | - | Národná rada | Košický |  | 24 |  |  |  |
+| [Kalist, Peter](kalist-peter-797.md) | - | Národná rada | Košický | in the source: term 5 | 24 |  |  |  |
 | [Kalivoda, Peter](kalivoda-peter-1170.md) | HLAS - SD | Národná rada | Bratislavský | in the source: term 9 | 778 |  |  | 5 area(s) |
 | [Kalmárová, Viera](kalmarova-viera-1137.md) | - | Národná rada | Trnavský | in the source: term 9 | 665 |  |  | 6 area(s) |
 | [Kamenický, Ladislav](kamenicky-ladislav-880.md) | - | Národná rada | Bratislavský | in the source: term 6, 7, 8, 9 | 383 |  |  | 1 area(s) (1 auto) |
-| [Kaník, Ľudovít](kanik-ludovit-798.md) | - | Národná rada | Banskobystrický |  | 128 |  |  |  |
-| [Kanuščák, Jozef](kanuscak-jozef-1113.md) | - | Národná rada | Prešovský |  | 3 |  |  |  |
+| [Kaník, Ľudovít](kanik-ludovit-798.md) | - | Národná rada | Banskobystrický | in the source: term 5, 6 | 128 |  |  |  |
+| [Kanuščák, Jozef](kanuscak-jozef-1113.md) | - | Národná rada | Prešovský | in the source: term 8 | 3 |  |  |  |
 | [Kapuš, Michal](kapus-michal-1205.md) | SMER - SD | Národná rada | Trenčiansky | in the source: term 9 | 778 |  |  | 6 area(s) |
-| Karaba, Ľubomír | SDKÚ - DS | Národná rada | Trenčiansky |  |  |  |  |  |
-| [Karahuta, Jaroslav](karahuta-jaroslav-1017.md) | SME RODINA | Národná rada | Prešovský |  | 147 |  |  | 1 area(s) (1 auto) |
+| Karaba, Ľubomír | SDKÚ - DS | Národná rada | Trenčiansky | in the source: term 4 |  |  |  |  |
+| [Karahuta, Jaroslav](karahuta-jaroslav-1017.md) | SME RODINA | Národná rada | Prešovský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
 | [Karas, Daniel](karas-daniel-1158.md) | SMER - SD | Národná rada | Banskobystrický | in the source: term 9 | 778 |  |  | 5 area(s) |
-| [Kaščáková, Renáta](kascakova-renata-964.md) | - | Národná rada | Trenčiansky |  | 183 |  |  |  |
-| [Kašper, Igor](kasper-igor-1018.md) | SME RODINA | Národná rada | Banskobystrický |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Kavecká, Monika](kavecka-monika-1020.md) | OĽANO | Národná rada | Žilinský |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Kazda, Radovan](kazda-radovan-1104.md) | - | Národná rada | Bratislavský |  | 96 |  |  |  |
-| [Kažimír, Peter](kazimir-peter-665.md) | - | Národná rada | Bratislavský |  | 24 |  |  |  |
-| [Kecskés, Ján](kecskes-jan-953.md) | ĽS Naše Slovensko | Národná rada | Nitriansky |  | 183 |  |  |  |
-| [Kerekréti, Ján](kerekreti-jan-1021.md) | OĽANO | Národná rada | Bratislavský |  | 147 |  |  | 1 area(s) (1 auto) |
+| [Kaščáková, Renáta](kascakova-renata-964.md) | - | Národná rada | Trenčiansky | in the source: term 7 | 183 |  |  |  |
+| [Kašper, Igor](kasper-igor-1018.md) | SME RODINA | Národná rada | Banskobystrický | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Kavecká, Monika](kavecka-monika-1020.md) | OĽANO | Národná rada | Žilinský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Kazda, Radovan](kazda-radovan-1104.md) | - | Národná rada | Bratislavský | in the source: term 8 | 96 |  |  |  |
+| [Kažimír, Peter](kazimir-peter-665.md) | - | Národná rada | Bratislavský | in the source: term 4, 5, 6, 7 | 24 |  |  |  |
+| [Kecskés, Ján](kecskes-jan-953.md) | ĽS Naše Slovensko | Národná rada | Nitriansky | in the source: term 7 | 183 |  |  |  |
+| [Kerekréti, Ján](kerekreti-jan-1021.md) | OĽANO | Národná rada | Bratislavský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
 | [Kéry, Marián](kery-marian-873.md) | SMER - SD | Národná rada | Nitriansky kraj | in the source: term 6, 7, 8, 9 | 1212 |  |  | 6 area(s) |
-| Kiska, Andrej | - | Národná rada | Prešovský |  |  |  |  |  |
+| Kiska, Andrej | - | Národná rada | Prešovský | in the source: term 8 |  |  |  |  |
 | [Kišš, Štefan](kiss-stefan-1125.md) | PS | Národná rada | Bratislavský | in the source: term 9 | 778 |  |  | 6 area(s) |
-| [Kiššová, Jana](kissova-jana-799.md) | - | Národná rada |  |  | 264 |  |  |  |
+| [Kiššová, Jana](kissova-jana-799.md) | - | Národná rada |  | in the source: term 5, 6, 7 | 264 |  |  |  |
 | [Kleinert, Dana](kleinert-dana-1139.md) | PS | Národná rada | Bratislavský | in the source: term 9 | 778 |  | 1 | 7 area(s) (2 speech) |
-| [Klus, Martin](klus-martin-963.md) | - | Národná rada | Banskobystrický |  | 234 |  | 2 | 1 area(s) (1 auto) |
+| [Klus, Martin](klus-martin-963.md) | - | Národná rada | Banskobystrický | in the source: term 7, 8 | 234 |  | 2 | 1 area(s) (1 auto) |
 | [Kmec, Peter](kmec-peter-1023.md) | - | Národná rada | Bratislavský | in the source: term 8, 9 | 218 |  |  | 1 area(s) |
-| [Kmec, Stanislav](kmec-stanislav-933.md) | SNS | Národná rada | Žilinský |  | 183 |  |  |  |
-| [Kočiš, Eduard](kocis-eduard-1024.md) | - | Národná rada | Prešovský |  | 147 |  |  | 1 area(s) (1 auto) |
+| [Kmec, Stanislav](kmec-stanislav-933.md) | SNS | Národná rada | Žilinský | in the source: term 7 | 183 |  |  |  |
+| [Kočiš, Eduard](kocis-eduard-1024.md) | - | Národná rada | Prešovský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
 | [Kolejáková, Monika](kolejakova-monika-1224.md) | KDH | Národná rada | Nitriansky | in the source: term 9 | 75 |  |  | 1 area(s) |
-| [Kolesár, Juraj](kolesar-juraj-946.md) | - | Národná rada | Košický |  | 183 |  |  |  |
-| [Kolesík, Andrej](kolesik-andrej-800.md) | SMER - SD | Národná rada | Bratislavský |  | 128 |  |  |  |
+| [Kolesár, Juraj](kolesar-juraj-946.md) | - | Národná rada | Košický | in the source: term 7 | 183 |  |  |  |
+| [Kolesík, Andrej](kolesik-andrej-800.md) | SMER - SD | Národná rada | Bratislavský | in the source: term 5, 6 | 128 |  |  |  |
 | [Kolíková, Mária](kolikova-maria-1025.md) | SaS | Národná rada | Bratislavský | in the source: term 8, 9 | 829 |  |  | 7 area(s) (1 speech) |
-| [Kollár, Boris](kollar-boris-917.md) | SME RODINA | Národná rada | Bratislavský |  | 330 |  | 1 | 1 area(s) (1 auto) |
-| [Kollár, Jozef](kollar-jozef-801.md) | - | Národná rada | Bratislavský |  | 128 |  |  |  |
-| [Kollár, Miroslav](kollar-miroslav-1026.md) | - | Národná rada | Trnavský |  | 147 |  |  |  |
-| [Kondrót, Maroš](kondrot-maros-275.md) | SMER - SD | Národná rada | Bratislavský |  | 465 |  |  | 1 area(s) (1 auto) |
-| [Korba, Anton](korba-anton-666.md) | - | Národná rada | Prešovský |  | 7 |  |  |  |
-| Korček, Tomáš | SDKÚ - DS | Národná rada | Bratislavský |  |  |  |  |  |
+| [Kollár, Boris](kollar-boris-917.md) | SME RODINA | Národná rada | Bratislavský | in the source: term 7, 8 | 330 |  | 1 | 1 area(s) (1 auto) |
+| [Kollár, Jozef](kollar-jozef-801.md) | - | Národná rada | Bratislavský | in the source: term 5, 6 | 128 |  |  |  |
+| [Kollár, Miroslav](kollar-miroslav-1026.md) | - | Národná rada | Trnavský | in the source: term 8 | 147 |  |  |  |
+| [Kondrót, Maroš](kondrot-maros-275.md) | SMER - SD | Národná rada | Bratislavský | in the source: term 3, 4, 5, 6, 7, 8 | 465 |  |  | 1 area(s) (1 auto) |
+| [Korba, Anton](korba-anton-666.md) | - | Národná rada | Prešovský | in the source: term 4 | 7 |  |  |  |
+| Korček, Tomáš | SDKÚ - DS | Národná rada | Bratislavský | in the source: term 4 |  |  |  |  |
 | [Kosová, Ingrid](kosova-ingrid-1124.md) | PS | Národná rada | Banskobystrický | in the source: term 9 | 778 |  |  | 5 area(s) |
-| Košút, Peter | SDKÚ - DS | Národná rada | Žilinský |  |  |  |  |  |
-| [Košútová, Magda](kosutova-magda-720.md) | SMER - SD | Národná rada | Trenčiansky |  | 135 |  |  |  |
-| [Köteles, László](koteles-laszlo-71.md) | SMK - MKP | Národná rada | Košický |  | 7 |  |  |  |
-| [Kotian, Miroslav](kotian-miroslav-72.md) | ĽS - HZDS | Národná rada | Trenčiansky |  | 7 |  |  |  |
+| Košút, Peter | SDKÚ - DS | Národná rada | Žilinský | in the source: term 4 |  |  |  |  |
+| [Košútová, Magda](kosutova-magda-720.md) | SMER - SD | Národná rada | Trenčiansky | in the source: term 4, 5, 6 | 135 |  |  |  |
+| [Köteles, László](koteles-laszlo-71.md) | SMK - MKP | Národná rada | Košický | in the source: term 1, 2, 3, 4 | 7 |  |  |  |
+| [Kotian, Miroslav](kotian-miroslav-72.md) | ĽS - HZDS | Národná rada | Trenčiansky | in the source: term 2, 4 | 7 |  |  |  |
 | [Kotlár, Peter](kotlar-peter-1151.md) | SNS | Národná rada | Žilinský | in the source: term 9 | 778 |  |  | 5 area(s) |
-| [Kotleba, Marek](kotleba-marek-1027.md) | - | Národná rada | Banskobystrický |  | 147 |  |  |  |
-| [Kotleba, Marian](kotleba-marian-944.md) | - | Národná rada | Banskobystrický |  | 276 |  |  |  |
-| [Kotleba, Martin](kotleba-martin-949.md) | ĽS Naše Slovensko | Národná rada | Banskobystrický |  | 183 |  |  |  |
+| [Kotleba, Marek](kotleba-marek-1027.md) | - | Národná rada | Banskobystrický | in the source: term 8 | 147 |  |  |  |
+| [Kotleba, Marian](kotleba-marian-944.md) | - | Národná rada | Banskobystrický | in the source: term 7, 8 | 276 |  |  |  |
+| [Kotleba, Martin](kotleba-martin-949.md) | ĽS Naše Slovensko | Národná rada | Banskobystrický | in the source: term 7 | 183 |  |  |  |
 | [Kováč, Milan](kovac-milan-1227.md) | SNS | Národná rada | Žilinský | in the source: term 9 | 12 |  |  | 1 area(s) |
-| [Kovačócy, Marián](kovacocy-marian-731.md) | SMER - SD | Národná rada | Trnavský |  | 135 |  |  |  |
-| Kovács, István | SMK - MKP | Národná rada | Banskobystrický |  |  |  |  |  |
-| [Kovarčík, Ján](kovarcik-jan-276.md) | ĽS - HZDS | Národná rada | Nitriansky |  | 7 |  |  |  |
-| [Kozarec, Sebastián](kozarec-sebastian-1093.md) | - | Národná rada | Trnavský |  | 124 |  |  | 1 area(s) (1 auto) |
-| [Kozelová, Monika](kozelova-monika-1028.md) | - | Národná rada | Bratislavský |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Krajcer, Daniel](krajcer-daniel-802.md) | - | Národná rada | Bratislavský |  | 104 |  |  |  |
+| [Kovačócy, Marián](kovacocy-marian-731.md) | SMER - SD | Národná rada | Trnavský | in the source: term 4, 5, 6 | 135 |  |  |  |
+| Kovács, István | SMK - MKP | Národná rada | Banskobystrický | in the source: term 4 |  |  |  |  |
+| [Kovarčík, Ján](kovarcik-jan-276.md) | ĽS - HZDS | Národná rada | Nitriansky | in the source: term 3, 4 | 7 |  |  |  |
+| [Kozarec, Sebastián](kozarec-sebastian-1093.md) | - | Národná rada | Trnavský | in the source: term 8 | 124 |  |  | 1 area(s) (1 auto) |
+| [Kozelová, Monika](kozelova-monika-1028.md) | - | Národná rada | Bratislavský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Krajcer, Daniel](krajcer-daniel-802.md) | - | Národná rada | Bratislavský | in the source: term 5, 6 | 104 |  |  |  |
 | [Krajčí, Marek](krajci-marek-907.md) | SLOVENSKO | Národná rada | Bratislavský | in the source: term 7, 8, 9 | 1096 |  |  | 6 area(s) |
-| [Krajčír, Ľuboš](krajcir-lubos-1029.md) | SME RODINA | Národná rada | Bratislavský |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Krajkovič, Mikuláš](krajkovic-mikulas-726.md) | SMER - SD | Národná rada | Prešovský |  | 318 |  |  |  |
-| [Krajniak, Milan](krajniak-milan-920.md) | SME RODINA | Národná rada | Bratislavský |  | 200 |  |  |  |
+| [Krajčír, Ľuboš](krajcir-lubos-1029.md) | SME RODINA | Národná rada | Bratislavský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Krajkovič, Mikuláš](krajkovic-mikulas-726.md) | SMER - SD | Národná rada | Prešovský | in the source: term 4, 5, 6, 7 | 318 |  |  |  |
+| [Krajniak, Milan](krajniak-milan-920.md) | SME RODINA | Národná rada | Bratislavský | in the source: term 7, 8 | 200 |  |  |  |
 | [Kramplová, Dagmar](kramplova-dagmar-1210.md) | SNS | Národná rada | Bratislavský | in the source: term 9 | 778 |  |  | 6 area(s) (1 speech) |
-| [Kramplová, Zdenka](kramplova-zdenka-667.md) | ĽS - HZDS | Národná rada | Bratislavský |  | 7 |  |  |  |
+| [Kramplová, Zdenka](kramplova-zdenka-667.md) | ĽS - HZDS | Národná rada | Bratislavský | in the source: term 4 | 7 |  |  |  |
 | [Krátky, Rastislav](kratky-rastislav-1190.md) | KDH | Národná rada | Banskobystrický | in the source: term 9 | 778 |  |  | 6 area(s) |
-| [Kremský, Peter](kremsky-peter-1030.md) | OĽANO | Národná rada | Bratislavský |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Kresák, Peter](kresak-peter-77.md) | - | Národná rada | Bratislavský |  | 183 |  |  |  |
-| [Krištúfková, Petra](kristufkova-petra-922.md) | SME RODINA | Národná rada | Bratislavský |  | 330 |  |  | 1 area(s) (1 auto) |
-| [Krnáč, Kamil](krnac-kamil-829.md) | - | Národná rada | Banskobystrický |  | 24 |  |  |  |
-| [Krošlák, Ján](kroslak-jan-1031.md) | - | Národná rada | Bratislavský |  | 147 |  |  | 1 area(s) (1 auto) |
+| [Kremský, Peter](kremsky-peter-1030.md) | OĽANO | Národná rada | Bratislavský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Kresák, Peter](kresak-peter-77.md) | - | Národná rada | Bratislavský | in the source: term 2, 7 | 183 |  |  |  |
+| [Krištúfková, Petra](kristufkova-petra-922.md) | SME RODINA | Národná rada | Bratislavský | in the source: term 7, 8 | 330 |  |  | 1 area(s) (1 auto) |
+| [Krnáč, Kamil](krnac-kamil-829.md) | - | Národná rada | Banskobystrický | in the source: term 5 | 24 |  |  |  |
+| [Krošlák, Ján](kroslak-jan-1031.md) | - | Národná rada | Bratislavský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
 | [Krúpa, Juraj](krupa-juraj-1032.md) | SaS | Národná rada | Bratislavský | in the source: term 8, 9 | 925 |  |  | 6 area(s) |
-| [Krupa, Peter](krupa-peter-955.md) | - | Národná rada | Trenčiansky |  | 330 |  |  |  |
+| [Krupa, Peter](krupa-peter-955.md) | - | Národná rada | Trenčiansky | in the source: term 7, 8 | 330 |  |  |  |
 | [Kubánek, Stanislav](kubanek-stanislav-668.md) | SMER - SD | Národná rada | Prešovský | in the source: term 4, 5, 6, 7, 8, 9 | 1243 |  |  | 5 area(s) |
-| [Kubovič, Pavol](kubovic-pavol-277.md) | - | Národná rada | Bratislavský |  | 31 |  |  |  |
-| [Kučera, Karol](kucera-karol-1033.md) | OĽANO | Národná rada | Bratislavský |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Kučerová, Viera](kucerova-viera-889.md) | SMER - SD | Národná rada | Trnavský |  | 104 |  |  |  |
-| [Kuciaňová, Magdaléna](kucianova-magdalena-935.md) | SNS | Národná rada | Trnavský |  | 183 |  |  |  |
+| [Kubovič, Pavol](kubovic-pavol-277.md) | - | Národná rada | Bratislavský | in the source: term 3, 4, 5 | 31 |  |  |  |
+| [Kučera, Karol](kucera-karol-1033.md) | OĽANO | Národná rada | Bratislavský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Kučerová, Viera](kucerova-viera-889.md) | SMER - SD | Národná rada | Trnavský | in the source: term 6 | 104 |  |  |  |
+| [Kuciaňová, Magdaléna](kucianova-magdalena-935.md) | SNS | Národná rada | Trnavský | in the source: term 7 | 183 |  |  |  |
 | [Kuffa, Filip](kuffa-filip-1034.md) | - | Národná rada | Prešovský | in the source: term 8, 9 | 147 |  |  | 1 area(s) (1 auto) |
 | [Kuffa, Štefan](kuffa-stefan-858.md) | - | Národná rada | Prešovský kraj | in the source: term 6, 8, 9 | 251 |  | 1 | 1 area(s) (1 auto) |
-| Kukan, Eduard | SDKÚ - DS | Národná rada | Bratislavský |  |  |  |  |  |
-| [Kuriak, Milan](kuriak-milan-1035.md) | OĽANO | Národná rada | Žilinský |  | 147 |  | 1 | 1 area(s) (1 auto) |
+| Kukan, Eduard | SDKÚ - DS | Národná rada | Bratislavský | in the source: term 1, 2, 3, 4 |  |  |  |  |
+| [Kuriak, Milan](kuriak-milan-1035.md) | OĽANO | Národná rada | Žilinský | in the source: term 8 | 147 |  | 1 | 1 area(s) (1 auto) |
 | Kurilovská, Lucia | HLAS - SD | Národná rada | Bratislavský | in the source: term 9 |  |  |  |  |
-| [Kuruc, Martin](kuruc-martin-669.md) | - | Národná rada | Bratislavský |  | 7 |  |  |  |
-| [Kužma, Štefan](kuzma-stefan-670.md) | - | Národná rada | Prešovský |  | 31 |  |  |  |
-| [Kvasnička, Marián](kvasnicka-marian-839.md) | - | Národná rada | Trenčiansky |  | 128 |  | 2 |  |
+| [Kuruc, Martin](kuruc-martin-669.md) | - | Národná rada | Bratislavský | in the source: term 4 | 7 |  |  |  |
+| [Kužma, Štefan](kuzma-stefan-670.md) | - | Národná rada | Prešovský | in the source: term 4, 5 | 31 |  |  |  |
+| [Kvasnička, Marián](kvasnicka-marian-839.md) | - | Národná rada | Trenčiansky | in the source: term 5, 6 | 128 |  | 2 |  |
 | [Kvorka, Ján](kvorka-jan-671.md) | SMER - SD | Národná rada | Žilinský | in the source: term 4, 5, 7, 8, 9 | 968 |  |  | 5 area(s) |
-| [Kyselica, Lukáš](kyselica-lukas-1036.md) | OĽANO | Národná rada | Nitriansky |  | 142 |  |  | 1 area(s) (1 auto) |
+| [Kyselica, Lukáš](kyselica-lukas-1036.md) | OĽANO | Národná rada | Nitriansky | in the source: term 8 | 142 |  |  | 1 area(s) (1 auto) |
 | [Lackovič, Marek](lackovic-marek-1189.md) | PS | Národná rada | Trnavský | in the source: term 9 | 778 |  |  | 5 area(s) |
-| Lajčák, Miroslav | - | Národná rada | Bratislavský |  |  |  |  |  |
-| [Laššáková, Jana](lassakova-jana-278.md) | - | Národná rada | Banskobystrický |  | 212 |  |  |  |
+| Lajčák, Miroslav | - | Národná rada | Bratislavský | in the source: term 7 |  |  |  |  |
+| [Laššáková, Jana](lassakova-jana-278.md) | - | Národná rada | Banskobystrický | in the source: term 3, 4, 5, 6, 7 | 212 |  |  |  |
 | [Laššáková, Ľubica](lassakova-lubica-1081.md) | HLAS - SD | Národná rada | Banskobystrický | in the source: term 8, 9 | 925 |  |  | 5 area(s) |
-| [Laurenčík, Milan](laurencik-milan-847.md) | - | Národná rada | Žilinský |  | 303 |  |  |  |
-| [Lazár, Ladislav](lazar-ladislav-803.md) | - | Národná rada | Košický |  | 24 |  |  |  |
-| [Lebocký, Tibor](lebocky-tibor-729.md) | SMER - SD | Národná rada | Banskobystrický |  | 111 |  |  |  |
+| [Laurenčík, Milan](laurencik-milan-847.md) | - | Národná rada | Žilinský | in the source: term 5, 7, 8 | 303 |  |  |  |
+| [Lazár, Ladislav](lazar-ladislav-803.md) | - | Národná rada | Košický | in the source: term 5 | 24 |  |  |  |
+| [Lebocký, Tibor](lebocky-tibor-729.md) | SMER - SD | Národná rada | Banskobystrický | in the source: term 4, 6 | 111 |  |  |  |
 | [Ledecký, Vladimír](ledecky-vladimir-1037.md) | SaS | Národná rada | Prešovský | in the source: term 8, 9 | 915 |  |  | 6 area(s) |
-| [Lehotský, Tomáš](lehotsky-tomas-1085.md) | SaS | Národná rada | Prešovský |  | 147 |  |  |  |
-| [Leščáková, Viera](lescakova-viera-1105.md) | - | Národná rada | Prešovský |  | 24 |  |  |  |
+| [Lehotský, Tomáš](lehotsky-tomas-1085.md) | SaS | Národná rada | Prešovský | in the source: term 8 | 147 |  |  |  |
+| [Leščáková, Viera](lescakova-viera-1105.md) | - | Národná rada | Prešovský | in the source: term 8 | 24 |  |  |  |
 | [Lešo, Boleslav](leso-boleslav-1200.md) | SMER - SD | Národná rada | Košický | in the source: term 9 | 778 |  |  | 5 area(s) |
-| [Letanovská, Andrea](letanovska-andrea-1108.md) | - | Národná rada | Bratislavský |  | 10 |  |  |  |
-| [Liba, Peter](liba-peter-1038.md) | OĽANO | Národná rada | Košický |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Linhart, Patrick](linhart-patrick-1039.md) | - | Národná rada | Košický |  | 147 |  |  |  |
-| [Lipšic, Daniel](lipsic-daniel-280.md) | - | Národná rada | Bratislavský |  | 122 |  |  |  |
-| [Líška, Jozef](liska-jozef-725.md) | SNS | Národná rada | Banskobystrický |  | 7 |  |  |  |
-| [Liška, Juraj](liska-juraj-281.md) | - | Národná rada | Trenčiansky |  | 7 |  |  |  |
-| [Lišková, Iveta](liskova-iveta-804.md) | SMER - SD | Národná rada | Bratislavský |  | 128 |  |  |  |
+| [Letanovská, Andrea](letanovska-andrea-1108.md) | - | Národná rada | Bratislavský | in the source: term 8 | 10 |  |  |  |
+| [Liba, Peter](liba-peter-1038.md) | OĽANO | Národná rada | Košický | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Linhart, Patrick](linhart-patrick-1039.md) | - | Národná rada | Košický | in the source: term 8 | 147 |  |  |  |
+| [Lipšic, Daniel](lipsic-daniel-280.md) | - | Národná rada | Bratislavský | in the source: term 3, 4, 5, 6, 7 | 122 |  |  |  |
+| [Líška, Jozef](liska-jozef-725.md) | SNS | Národná rada | Banskobystrický | in the source: term 4 | 7 |  |  |  |
+| [Liška, Juraj](liska-juraj-281.md) | - | Národná rada | Trenčiansky | in the source: term 3, 4 | 7 |  |  |  |
+| [Lišková, Iveta](liskova-iveta-804.md) | SMER - SD | Národná rada | Bratislavský | in the source: term 5, 6 | 128 |  |  |  |
 | [Lučanský, Adam](lucansky-adam-1199.md) | SNS | Národná rada | Žilinský | in the source: term 9 | 778 |  |  | 5 area(s) |
-| [Luciak, Michal](luciak-michal-1040.md) | - | Národná rada | Bratislavský |  | 112 |  |  |  |
-| [Lukáč, Jozef](lukac-jozef-912.md) | SME RODINA | Národná rada | Prešovský |  | 330 |  |  | 1 area(s) (1 auto) |
-| [Lukáč, Vincent](lukac-vincent-805.md) | - | Národná rada | Košický |  | 24 |  |  |  |
+| [Luciak, Michal](luciak-michal-1040.md) | - | Národná rada | Bratislavský | in the source: term 8 | 112 |  |  |  |
+| [Lukáč, Jozef](lukac-jozef-912.md) | SME RODINA | Národná rada | Prešovský | in the source: term 7, 8 | 330 |  |  | 1 area(s) (1 auto) |
+| [Lukáč, Vincent](lukac-vincent-805.md) | - | Národná rada | Košický | in the source: term 5 | 24 |  |  |  |
 | [Lukša, Michal](luksa-michal-733.md) | SMER - SD | Národná rada | Prešovský | in the source: term 4, 6, 9 | 889 |  |  | 5 area(s) |
 | [Ľupták, Pavel](luptak-pavel-1152.md) | - | Národná rada | Žilinský | in the source: term 9 | 778 |  |  | 5 area(s) |
 | [Luščíková, Darina](luscikova-darina-1134.md) | PS | Národná rada | Prešovský | in the source: term 9 | 778 |  |  | 6 area(s) |
 | [Macášek, Vladimír](macasek-vladimir-1223.md) | SMER - SD | Národná rada | Žilinský | in the source: term 9 | 83 |  |  | 1 area(s) |
-| [Macháčková, Katarína](machackova-katarina-958.md) | - | Národná rada | Trenčiansky |  | 183 |  |  |  |
+| [Macháčková, Katarína](machackova-katarina-958.md) | - | Národná rada | Trenčiansky | in the source: term 7 | 183 |  |  |  |
 | [Mačicová, Zdenka](macicova-zdenka-1211.md) | HLAS - SD | Národná rada | Trnavský | in the source: term 9 | 778 |  |  | 5 area(s) |
-| [Maďarič, Marek](madaric-marek-672.md) | - | Národná rada | Bratislavský |  | 117 |  |  |  |
-| [Madej, Róbert](madej-robert-310.md) | SMER - SD | Národná rada | Bratislavský |  | 318 |  |  |  |
-| [Majer, Ľuboš](majer-lubos-845.md) | - | Národná rada | Bratislavský |  | 14 |  |  |  |
+| [Maďarič, Marek](madaric-marek-672.md) | - | Národná rada | Bratislavský | in the source: term 4, 5, 6, 7 | 117 |  |  |  |
+| [Madej, Róbert](madej-robert-310.md) | SMER - SD | Národná rada | Bratislavský | in the source: term 3, 4, 5, 6, 7 | 318 |  |  |  |
+| [Majer, Ľuboš](majer-lubos-845.md) | - | Národná rada | Bratislavský | in the source: term 5 | 14 |  |  |  |
 | [Majerský, František](majersky-frantisek-1184.md) | KDH | Národná rada | Prešovský | in the source: term 9 | 778 |  |  | 6 area(s) |
 | [Majerský, Milan](majersky-milan-1178.md) | KDH | Národná rada | Prešovský | in the source: term 9 | 778 |  |  | 6 area(s) |
-| [Majorová Garstková, Jana](majorova-garstkova-jana-1041.md) | OĽANO | Národná rada | Prešovský |  | 147 |  |  | 1 area(s) (1 auto) |
+| [Majorová Garstková, Jana](majorova-garstkova-jana-1041.md) | OĽANO | Národná rada | Prešovský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
 | [Malatinec, Roman](malatinec-roman-1173.md) | - | Národná rada | Banskobystrický | in the source: term 9 | 778 |  |  | 5 area(s) |
-| [Mamojka, Mojmír](mamojka-mojmir-673.md) | SMER - SD | Národná rada | Bratislavský |  | 135 |  |  |  |
-| [Marček, Peter](marcek-peter-921.md) | - | Národná rada | Bratislavský |  | 183 |  |  |  |
-| [Marcinčin, Anton](marcincin-anton-806.md) | - | Národná rada | Bratislavský |  | 24 |  |  |  |
-| [Marcinčin, Radovan](marcincin-radovan-1089.md) | OĽANO | Národná rada | Košický |  | 147 |  |  | 1 area(s) (1 auto) |
+| [Mamojka, Mojmír](mamojka-mojmir-673.md) | SMER - SD | Národná rada | Bratislavský | in the source: term 4, 5, 6 | 135 |  |  |  |
+| [Marček, Peter](marcek-peter-921.md) | - | Národná rada | Bratislavský | in the source: term 7 | 183 |  |  |  |
+| [Marcinčin, Anton](marcincin-anton-806.md) | - | Národná rada | Bratislavský | in the source: term 5 | 24 |  |  |  |
+| [Marcinčin, Radovan](marcincin-radovan-1089.md) | OĽANO | Národná rada | Košický | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
 | [Marcinková, Vladimíra](marcinkova-vladimira-1042.md) | SaS | Národná rada | Prešovský | in the source: term 8, 9 | 925 |  | 1 | 6 area(s) |
-| [Markovič, Peter](markovic-peter-674.md) | - | Národná rada | Žilinský |  | 31 |  |  |  |
-| [Marosz, Ján](marosz-jan-982.md) | OĽANO | Národná rada | Žilinský |  | 172 |  |  |  |
-| [Martinák, Ľuboš](martinak-lubos-675.md) | SMER - SD | Národná rada | Prešovský |  | 241 |  |  |  |
-| [Martvoň, Anton](martvon-anton-883.md) | SMER - SD | Národná rada | Žilinský kraj |  | 104 |  |  |  |
-| Masácová, Petra | SDKÚ - DS | Národná rada | Bratislavský |  |  |  |  |  |
-| [Matej, Ondrej](matej-ondrej-807.md) | - | Národná rada | Prešovský |  | 24 |  |  |  |
-| [Matejička, Vladimír](matejicka-vladimir-676.md) | SMER - SD | Národná rada | Nitriansky |  | 318 |  |  |  |
+| [Markovič, Peter](markovic-peter-674.md) | - | Národná rada | Žilinský | in the source: term 4, 5 | 31 |  |  |  |
+| [Marosz, Ján](marosz-jan-982.md) | OĽANO | Národná rada | Žilinský | in the source: term 7 | 172 |  |  |  |
+| [Martinák, Ľuboš](martinak-lubos-675.md) | SMER - SD | Národná rada | Prešovský | in the source: term 4, 5, 6, 7 | 241 |  |  |  |
+| [Martvoň, Anton](martvon-anton-883.md) | SMER - SD | Národná rada | Žilinský kraj | in the source: term 6 | 104 |  |  |  |
+| Masácová, Petra | SDKÚ - DS | Národná rada | Bratislavský | in the source: term 3, 4 |  |  |  |  |
+| [Matej, Ondrej](matej-ondrej-807.md) | - | Národná rada | Prešovský | in the source: term 5 | 24 |  |  |  |
+| [Matejička, Vladimír](matejicka-vladimir-676.md) | SMER - SD | Národná rada | Nitriansky | in the source: term 4, 5, 6, 7 | 318 |  |  |  |
 | [Matejičková, Zuzana](matejickova-zuzana-1159.md) | SMER - SD | Národná rada | Nitriansky | in the source: term 9 | 778 |  |  | 5 area(s) |
 | [Matovič, Igor](matovic-igor-808.md) | SLOVENSKO | Národná rada | Trnavský | in the source: term 5, 6, 7, 8, 9 | 1131 |  |  | 6 area(s) |
 | [Mažgút, Ján](mazgut-jan-1156.md) | SMER - SD | Národná rada | Bratislavský | in the source: term 9 | 778 |  |  | 6 area(s) |
-| [Mazurek, Milan](mazurek-milan-975.md) | - | Národná rada | Prešovský |  | 292 |  |  | 1 area(s) (1 auto) |
-| [Mazúrová, Viera](mazurova-viera-734.md) | SMER - SD | Národná rada | Žilinský |  | 111 |  |  |  |
-| [Mečiar, Vladimír](meciar-vladimir-169.md) | ĽS - HZDS | Národná rada | Bratislavský |  | 7 |  |  |  |
-| [Medvecký, Andrej](medvecky-andrej-952.md) | - | Národná rada | Žilinský |  | 147 |  |  |  |
+| [Mazurek, Milan](mazurek-milan-975.md) | - | Národná rada | Prešovský | in the source: term 7, 8 | 292 |  |  | 1 area(s) (1 auto) |
+| [Mazúrová, Viera](mazurova-viera-734.md) | SMER - SD | Národná rada | Žilinský | in the source: term 4, 6 | 111 |  |  |  |
+| [Mečiar, Vladimír](meciar-vladimir-169.md) | ĽS - HZDS | Národná rada | Bratislavský | in the source: term 1, 2, 3, 4 | 7 |  |  |  |
+| [Medvecký, Andrej](medvecky-andrej-952.md) | - | Národná rada | Žilinský | in the source: term 7, 8 | 147 |  |  |  |
 | [Mego, Jaroslav](mego-jaroslav-1204.md) | SMER - SD | Národná rada | Trenčiansky | in the source: term 9 | 778 |  |  | 5 area(s) |
 | Melicher, Igor | - | Národná rada | Banskobystrický | in the source: term 9 |  |  |  |  |
 | [Mesterová, Zuzana](mesterova-zuzana-1130.md) | PS | Národná rada | Košický | in the source: term 9 | 778 |  |  | 6 area(s) |
-| [Mezenská, Helena](mezenska-helena-865.md) | OĽaNO | Národná rada | Prešovský kraj |  | 104 |  |  |  |
-| [Micheľ, Ľuboš](michel-lubos-677.md) | - | Národná rada | Prešovský |  | 7 |  |  |  |
+| [Mezenská, Helena](mezenska-helena-865.md) | OĽaNO | Národná rada | Prešovský kraj | in the source: term 6 | 104 |  |  |  |
+| [Micheľ, Ľuboš](michel-lubos-677.md) | - | Národná rada | Prešovský | in the source: term 4 | 7 |  |  |  |
 | [Michelko, Roman](michelko-roman-1149.md) | SNS | Národná rada | Bratislavský | in the source: term 9 | 778 |  |  | 5 area(s) |
-| [Mičovský, Ján](micovsky-jan-863.md) | - | Národná rada | Prešovský kraj |  | 236 |  | 1 | 1 area(s) (1 auto) |
-| [Mierna, Anna](mierna-anna-1043.md) | - | Národná rada | Trnavský |  | 147 |  |  | 1 area(s) (1 auto) |
+| [Mičovský, Ján](micovsky-jan-863.md) | - | Národná rada | Prešovský kraj | in the source: term 6, 8 | 236 |  | 1 | 1 area(s) (1 auto) |
+| [Mierna, Anna](mierna-anna-1043.md) | - | Národná rada | Trnavský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
 | [Migaľ, Samuel](migal-samuel-1201.md) | - | Národná rada | Prešovský | in the source: term 9 | 556 |  |  | 1 area(s) |
-| [Mihál, Jozef](mihal-jozef-809.md) | - | Národná rada | Bratislavský |  | 287 |  |  |  |
-| [Mihalik, Marcel](mihalik-marcel-1044.md) | OĽANO | Národná rada | Trnavský |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Mikloš, Ivan](miklos-ivan-314.md) | - | Národná rada | Bratislavský |  | 111 |  |  |  |
-| [Miklós, László](miklos-laszlo-313.md) | SMK - MKP | Národná rada | Banskobystrický |  | 7 |  |  |  |
+| [Mihál, Jozef](mihal-jozef-809.md) | - | Národná rada | Bratislavský | in the source: term 5, 6, 7 | 287 |  |  |  |
+| [Mihalik, Marcel](mihalik-marcel-1044.md) | OĽANO | Národná rada | Trnavský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Mikloš, Ivan](miklos-ivan-314.md) | - | Národná rada | Bratislavský | in the source: term 3, 4, 5, 6 | 111 |  |  |  |
+| [Miklós, László](miklos-laszlo-313.md) | SMK - MKP | Národná rada | Banskobystrický | in the source: term 3, 4 | 7 |  |  |  |
 | [Mikloško, František](miklosko-frantisek-92.md) | KDH | Národná rada | Bratislavský | in the source: term 1, 2, 3, 4, 9 | 785 |  |  | 3 area(s) |
-| [Mikloško, Jozef](miklosko-jozef-424.md) | KDH | Národná rada | Bratislavský kraj |  | 104 |  | 1 |  |
-| [Mikolaj, Ján](mikolaj-jan-315.md) | - | Národná rada | Žilinský |  | 24 |  |  |  |
-| Mikovčáková, Danica | - | Národná rada | Banskobystrický |  |  |  |  |  |
+| [Mikloško, Jozef](miklosko-jozef-424.md) | KDH | Národná rada | Bratislavský kraj | in the source: term 6 | 104 |  | 1 |  |
+| [Mikolaj, Ján](mikolaj-jan-315.md) | - | Národná rada | Žilinský | in the source: term 3, 4, 5 | 24 |  |  |  |
+| Mikovčáková, Danica | - | Národná rada | Banskobystrický | in the source: term 8 |  |  |  |  |
 | [Mikulec, Roman](mikulec-roman-1046.md) | SLOVENSKO | Národná rada | Bratislavský | in the source: term 8, 9 | 794 |  |  | 5 area(s) |
-| [Mikuš, Jozef](mikus-jozef-317.md) | KDH | Národná rada | Banskobystrický |  | 135 |  |  |  |
-| [Mikuš, Tibor](mikus-tibor-318.md) | - | Národná rada | Trnavský |  | 7 |  |  |  |
-| [Milanová, Natália](milanova-natalia-985.md) | OĽANO | Národná rada | Bratislavský |  | 106 |  |  |  |
-| [Minárik, Pavol](minarik-pavol-319.md) | - | Národná rada | Bratislavský |  | 7 |  |  |  |
-| [Miškov, Juraj](miskov-juraj-810.md) | - | Národná rada | Bratislavský |  | 104 |  |  |  |
-| [Miššík, Peter](missik-peter-320.md) | SDKÚ - DS | Národná rada | Nitriansky |  | 7 |  |  |  |
-| [Mitterpák, Marek](mitterpak-marek-990.md) | SMER - SD | Národná rada | Košický |  | 38 |  |  |  |
-| [Mizík, Stanislav](mizik-stanislav-954.md) | - | Národná rada | Banskobystrický |  | 330 |  |  |  |
-| [Mojš, Milan](mojs-milan-678.md) | SMER - SD | Národná rada | Žilinský |  | 252 |  |  |  |
-| [Mora, Ján](mora-jan-980.md) | - | Národná rada | Banskobystrický |  | 183 |  |  |  |
+| [Mikuš, Jozef](mikus-jozef-317.md) | KDH | Národná rada | Banskobystrický | in the source: term 3, 4, 5, 6 | 135 |  |  |  |
+| [Mikuš, Tibor](mikus-tibor-318.md) | - | Národná rada | Trnavský | in the source: term 3, 4 | 7 |  |  |  |
+| [Milanová, Natália](milanova-natalia-985.md) | OĽANO | Národná rada | Bratislavský | in the source: term 7 | 106 |  |  |  |
+| [Minárik, Pavol](minarik-pavol-319.md) | - | Národná rada | Bratislavský | in the source: term 3, 4 | 7 |  |  |  |
+| [Miškov, Juraj](miskov-juraj-810.md) | - | Národná rada | Bratislavský | in the source: term 5, 6 | 104 |  |  |  |
+| [Miššík, Peter](missik-peter-320.md) | SDKÚ - DS | Národná rada | Nitriansky | in the source: term 3, 4 | 7 |  |  |  |
+| [Mitterpák, Marek](mitterpak-marek-990.md) | SMER - SD | Národná rada | Košický | in the source: term 7 | 38 |  |  |  |
+| [Mizík, Stanislav](mizik-stanislav-954.md) | - | Národná rada | Banskobystrický | in the source: term 7, 8 | 330 |  |  |  |
+| [Mojš, Milan](mojs-milan-678.md) | SMER - SD | Národná rada | Žilinský | in the source: term 4, 5, 6, 7 | 252 |  |  |  |
+| [Mora, Ján](mora-jan-980.md) | - | Národná rada | Banskobystrický | in the source: term 7 | 183 |  |  |  |
 | [Moško, Michal](mosko-michal-1174.md) | - | Národná rada | Trenčiansky | in the source: term 9 | 436 |  |  |  |
-| [Müllerová, Emília](mullerova-emilia-730.md) | SMER - SD | Národná rada | Banskobystrický |  | 111 |  |  |  |
+| [Müllerová, Emília](mullerova-emilia-730.md) | SMER - SD | Národná rada | Banskobystrický | in the source: term 4, 5, 6 | 111 |  |  |  |
 | [Muňko, Dušan](munko-dusan-322.md) | SNS | Národná rada | Bratislavský | in the source: term 3, 4, 5, 6, 7, 8, 9 | 1236 |  |  | 5 area(s) |
-| [Muránsky, Peter](muransky-peter-94.md) | KDH | Národná rada | Banskobystrický |  | 128 |  |  |  |
-| [Mušková, Ľudmila](muskova-ludmila-95.md) | ĽS - HZDS | Národná rada | Žilinský |  | 7 |  |  |  |
-| [Nachtmannová, Oľga](nachtmannova-olga-679.md) | - | Národná rada | Bratislavský |  | 129 |  |  |  |
-| [Naď, Jaroslav](nad-jaroslav-1047.md) | - | Národná rada | Bratislavský |  | 16 |  |  |  |
-| [Nagy, József](nagy-jozsef-811.md) | - | Národná rada | Trnavský |  | 47 |  |  |  |
-| [Nagy, László A.](nagy-laszlo-a-96.md) | - | Národná rada | Bratislavský |  | 31 |  |  |  |
+| [Muránsky, Peter](muransky-peter-94.md) | KDH | Národná rada | Banskobystrický | in the source: term 2, 3, 5, 6 | 128 |  |  |  |
+| [Mušková, Ľudmila](muskova-ludmila-95.md) | ĽS - HZDS | Národná rada | Žilinský | in the source: term 1, 2, 3, 4 | 7 |  |  |  |
+| [Nachtmannová, Oľga](nachtmannova-olga-679.md) | - | Národná rada | Bratislavský | in the source: term 4, 5, 6, 7 | 129 |  |  |  |
+| [Naď, Jaroslav](nad-jaroslav-1047.md) | - | Národná rada | Bratislavský | in the source: term 8 | 16 |  |  |  |
+| [Nagy, József](nagy-jozsef-811.md) | - | Národná rada | Trnavský | in the source: term 5, 6 | 47 |  |  |  |
+| [Nagy, László A.](nagy-laszlo-a-96.md) | - | Národná rada | Bratislavský | in the source: term 1, 2, 3, 4, 5 | 31 |  |  |  |
 | [Náhlik, Peter](nahlik-peter-899.md) | HLAS - SD | Národná rada | Trnavský | in the source: term 6, 7, 9 | 1047 |  |  | 5 area(s) |
-| [Ňarjaš, Erik](narjas-erik-1048.md) | - | Národná rada | Košický |  | 147 |  |  |  |
+| [Ňarjaš, Erik](narjas-erik-1048.md) | - | Národná rada | Košický | in the source: term 8 | 147 |  |  |  |
 | [Nash, Natália](nash-natalia-1212.md) | PS | Národná rada | Bratislavský | in the source: term 9 | 778 |  |  | 7 area(s) (1 speech) |
-| [Nedoba, Jakub](nedoba-jakub-992.md) | - | Národná rada | Bratislavský |  | 38 |  |  |  |
-| [Nehézová, Jana](nehezova-jana-956.md) | - | Národná rada | Banskobystrický |  | 183 |  |  |  |
-| [Nemec, Richard](nemec-richard-1092.md) | - | Národná rada | Bratislavský |  | 107 |  |  | 1 area(s) (1 auto) |
+| [Nedoba, Jakub](nedoba-jakub-992.md) | - | Národná rada | Bratislavský | in the source: term 7 | 38 |  |  |  |
+| [Nehézová, Jana](nehezova-jana-956.md) | - | Národná rada | Banskobystrický | in the source: term 7 | 183 |  |  |  |
+| [Nemec, Richard](nemec-richard-1092.md) | - | Národná rada | Bratislavský | in the source: term 8 | 107 |  |  | 1 area(s) (1 auto) |
 | [Nemky, Martin](nemky-martin-974.md) | - | Národná rada | Nitriansky | in the source: term 7, 8, 9 | 355 |  |  |  |
 | [Nováková, Alena](novakova-alena-1196.md) | HLAS - SD | Národná rada | Prešovský | in the source: term 9 | 778 |  |  | 5 area(s) |
-| [Novotný, Viliam](novotny-viliam-326.md) | - | Národná rada | Košický |  | 135 |  |  |  |
-| [Obrimčák, Peter](obrimcak-peter-718.md) | SMER - SD | Národná rada | Prešovský |  | 7 |  |  |  |
-| [Ondruš, Branislav](ondrus-branislav-814.md) | - | Národná rada |  |  | 24 |  |  |  |
-| [Oravec, Ján](oravec-jan-1049.md) | SaS | Národná rada | Trnavský |  | 51 |  |  |  |
-| [Oravec, Richard](oravec-richard-827.md) | - | Národná rada | Bratislavský |  | 24 |  |  |  |
-| [Osuský, Peter](osusky-peter-100.md) | SaS | Národná rada | Bratislavský |  | 458 |  |  | 1 area(s) (1 auto) |
-| [Pado, Martin](pado-martin-680.md) | - | Národná rada | Košický |  | 31 |  |  |  |
+| [Novotný, Viliam](novotny-viliam-326.md) | - | Národná rada | Košický | in the source: term 3, 4, 5, 6 | 135 |  |  |  |
+| [Obrimčák, Peter](obrimcak-peter-718.md) | SMER - SD | Národná rada | Prešovský | in the source: term 4 | 7 |  |  |  |
+| [Ondruš, Branislav](ondrus-branislav-814.md) | - | Národná rada |  | in the source: term 5, 6, 7, 8 | 24 |  |  |  |
+| [Oravec, Ján](oravec-jan-1049.md) | SaS | Národná rada | Trnavský | in the source: term 8 | 51 |  |  |  |
+| [Oravec, Richard](oravec-richard-827.md) | - | Národná rada | Bratislavský | in the source: term 5 | 24 |  |  |  |
+| [Osuský, Peter](osusky-peter-100.md) | SaS | Národná rada | Bratislavský | in the source: term 2, 5, 6, 7, 8 | 458 |  |  | 1 area(s) (1 auto) |
+| [Pado, Martin](pado-martin-680.md) | - | Národná rada | Košický | in the source: term 4, 5 | 31 |  |  |  |
 | [Paľa, Gabriel](pala-gabriel-1225.md) | KDH | Národná rada | Prešovský | in the source: term 9 | 61 |  |  | 1 area(s) (1 speech) |
-| [Palko, Vladimír](palko-vladimir-102.md) | - | Národná rada | Bratislavský |  | 7 |  |  |  |
-| [Pamula, Peter](pamula-peter-937.md) | SNS | Národná rada | Košický |  | 183 |  |  |  |
-| [Panáček, Milan](panacek-milan-870.md) | SMER - SD | Národná rada | Trenčiansky kraj |  | 287 |  |  |  |
-| [Paška, Jaroslav](paska-jaroslav-103.md) | SNS | Národná rada | Bratislavský |  | 183 |  |  |  |
-| [Paška, Pavol](paska-pavol-286.md) | - | Národná rada | Košický |  | 86 |  |  |  |
-| [Pásztor, István](pasztor-istvan-337.md) | SMK - MKP | Národná rada | Košický |  | 7 |  |  |  |
-| [Pataky, Ján](pataky-jan-327.md) | SDKÚ - DS | Národná rada | Prešovský |  | 7 |  |  |  |
-| [Pavelka, Radoslav](pavelka-radoslav-986.md) | - | Národná rada | Nitriansky |  | 106 |  |  |  |
-| [Pavlis, Pavol](pavlis-pavol-681.md) | - | Národná rada | Bratislavský |  | 82 |  |  |  |
-| [Pavlovičová, Svetlana](pavlovicova-svetlana-878.md) | SMER - SD | Národná rada | Prešovský kraj |  | 104 |  |  |  |
-| [Pčolinská, Adriana](pcolinska-adriana-928.md) | SME RODINA | Národná rada | Bratislavský |  | 330 |  |  | 1 area(s) (1 auto) |
-| [Pčolinský, Peter](pcolinsky-peter-923.md) | SME RODINA | Národná rada | Prešovský |  | 330 |  |  | 1 area(s) (1 auto) |
+| [Palko, Vladimír](palko-vladimir-102.md) | - | Národná rada | Bratislavský | in the source: term 2, 3, 4 | 7 |  |  |  |
+| [Pamula, Peter](pamula-peter-937.md) | SNS | Národná rada | Košický | in the source: term 7 | 183 |  |  |  |
+| [Panáček, Milan](panacek-milan-870.md) | SMER - SD | Národná rada | Trenčiansky kraj | in the source: term 6, 7 | 287 |  |  |  |
+| [Paška, Jaroslav](paska-jaroslav-103.md) | SNS | Národná rada | Bratislavský | in the source: term 2, 4, 7 | 183 |  |  |  |
+| [Paška, Pavol](paska-pavol-286.md) | - | Národná rada | Košický | in the source: term 3, 4, 5, 6 | 86 |  |  |  |
+| [Pásztor, István](pasztor-istvan-337.md) | SMK - MKP | Národná rada | Košický | in the source: term 1, 3, 4 | 7 |  |  |  |
+| [Pataky, Ján](pataky-jan-327.md) | SDKÚ - DS | Národná rada | Prešovský | in the source: term 3, 4 | 7 |  |  |  |
+| [Pavelka, Radoslav](pavelka-radoslav-986.md) | - | Národná rada | Nitriansky | in the source: term 7 | 106 |  |  |  |
+| [Pavlis, Pavol](pavlis-pavol-681.md) | - | Národná rada | Bratislavský | in the source: term 4, 5, 6, 7 | 82 |  |  |  |
+| [Pavlovičová, Svetlana](pavlovicova-svetlana-878.md) | SMER - SD | Národná rada | Prešovský kraj | in the source: term 6 | 104 |  |  |  |
+| [Pčolinská, Adriana](pcolinska-adriana-928.md) | SME RODINA | Národná rada | Bratislavský | in the source: term 7, 8 | 330 |  |  | 1 area(s) (1 auto) |
+| [Pčolinský, Peter](pcolinsky-peter-923.md) | SME RODINA | Národná rada | Prešovský | in the source: term 7, 8 | 330 |  |  | 1 area(s) (1 auto) |
 | Pekár, Martin | - | Národná rada | Trnavský | in the source: term 9 |  |  |  |  |
 | [Pellegrini, Peter](pellegrini-peter-682.md) | - | Národná rada | Banskobystrický | in the source: term 4, 5, 6, 7, 8, 9 | 663 |  |  |  |
-| [Péter, Monika](peter-monika-1050.md) | SME RODINA | Národná rada | Košický |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Petrák, Ľubomír](petrak-lubomir-683.md) | - | Národná rada | Bratislavský |  | 330 |  |  |  |
-| [Petráš, Vladislav](petras-vladislav-894.md) | SMER - SD | Národná rada | Trenčiansky kraj |  | 104 |  |  |  |
+| [Péter, Monika](peter-monika-1050.md) | SME RODINA | Národná rada | Košický | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Petrák, Ľubomír](petrak-lubomir-683.md) | - | Národná rada | Bratislavský | in the source: term 4, 5, 6, 7, 8 | 330 |  |  |  |
+| [Petráš, Vladislav](petras-vladislav-894.md) | SMER - SD | Národná rada | Trenčiansky kraj | in the source: term 6 | 104 |  |  |  |
 | [Petrík, Simona](petrik-simona-962.md) | PS | Národná rada | Bratislavský | in the source: term 7, 9 | 961 |  | 15 | 6 area(s) |
 | [Petro, František](petro-frantisek-900.md) | SMER - SD | Národná rada | Košický | in the source: term 6, 9 | 876 |  |  | 5 area(s) |
-| [Pfundtner, Edita](pfundtner-edita-843.md) | - | Národná rada | Bratislavský |  | 186 |  |  |  |
-| [Pivková, Alexandra](pivkova-alexandra-1100.md) | - | Národná rada | Banskobystrický |  | 96 |  |  |  |
+| [Pfundtner, Edita](pfundtner-edita-843.md) | - | Národná rada | Bratislavský | in the source: term 5, 6, 7 | 186 |  |  |  |
+| [Pivková, Alexandra](pivkova-alexandra-1100.md) | - | Národná rada | Banskobystrický | in the source: term 8 | 96 |  |  |  |
 | [Plaváková, Lucia](plavakova-lucia-1116.md) | PS | Národná rada | Bratislavský | in the source: term 9 | 778 |  | 1 | 6 area(s) |
-| [Pleštinská, Zita](plestinska-zita-1051.md) | OĽANO | Národná rada | Prešovský |  | 147 |  |  | 1 area(s) (1 auto) |
+| [Pleštinská, Zita](plestinska-zita-1051.md) | OĽANO | Národná rada | Prešovský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
 | [Plevíková, Zuzana](plevikova-zuzana-1194.md) | SMER - SD | Národná rada | Trenčiansky | in the source: term 9 | 778 |  |  | 5 area(s) |
-| [Počiatek, Ján](pociatek-jan-684.md) | - | Národná rada | Bratislavský |  | 24 |  |  |  |
+| [Počiatek, Ján](pociatek-jan-684.md) | - | Národná rada | Bratislavský | in the source: term 4, 5, 6, 7 | 24 |  |  |  |
 | [Podmanický, Ján](podmanicky-jan-685.md) | SMER - SD | Národná rada | Žilinský | in the source: term 4, 5, 6, 7, 8, 9 | 1243 |  |  | 6 area(s) |
-| Pogány, Erzébet | SMK - MKP | Národná rada | Trnavský |  |  |  |  |  |
-| [Poliačik, Martin](poliacik-martin-759.md) | - | Národná rada | Bratislavský |  | 311 |  |  |  |
+| Pogány, Erzébet | SMK - MKP | Národná rada | Trnavský | in the source: term 4 |  |  |  |  |
+| [Poliačik, Martin](poliacik-martin-759.md) | - | Národná rada | Bratislavský | in the source: term 5, 6, 7 | 311 |  |  |  |
 | [Pollák, Peter](pollak-peter-1088.md) | SLOVENSKO | Národná rada | Prešovský | in the source: term 8, 9 | 925 |  |  |  |
-| [Pollák, Peter](pollak-peter-866.md) | OĽaNO | Národná rada | Prešovský kraj |  | 104 |  |  |  |
-| Pomothy, László | SMK - MKP | Národná rada | Trnavský |  |  |  |  |  |
-| [Potocký, Milan](potocky-milan-1053.md) | OĽANO | Národná rada | Košický |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Přidal, Alojz](pridal-alojz-287.md) | KDH | Národná rada | Trnavský |  | 128 |  |  |  |
-| [Procházka, Radoslav](prochazka-radoslav-760.md) | - | Národná rada | Bratislavský |  | 87 |  |  |  |
+| [Pollák, Peter](pollak-peter-866.md) | OĽaNO | Národná rada | Prešovský kraj | in the source: term 6 | 104 |  |  |  |
+| Pomothy, László | SMK - MKP | Národná rada | Trnavský | in the source: term 4 |  |  |  |  |
+| [Potocký, Milan](potocky-milan-1053.md) | OĽANO | Národná rada | Košický | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Přidal, Alojz](pridal-alojz-287.md) | KDH | Národná rada | Trnavský | in the source: term 3, 5, 6 | 128 |  |  |  |
+| [Procházka, Radoslav](prochazka-radoslav-760.md) | - | Národná rada | Bratislavský | in the source: term 5, 6, 7 | 87 |  |  |  |
 | [Pročko, Jozef](procko-jozef-1054.md) | SLOVENSKO | Národná rada | Banskobystrický | in the source: term 8, 9 | 925 |  |  | 7 area(s) (1 speech) |
-| [Prokopovič, Pavol](prokopovic-pavol-108.md) | SDKÚ - DS | Národná rada | Prešovský |  | 7 |  |  |  |
+| [Prokopovič, Pavol](prokopovic-pavol-108.md) | SDKÚ - DS | Národná rada | Prešovský | in the source: term 2, 3, 4 | 7 |  |  |  |
 | [Prostredník, Ondrej](prostrednik-ondrej-1131.md) | PS | Národná rada | Bratislavský | in the source: term 9 | 778 |  |  | 6 area(s) |
 | [Puci, Róbert](puci-robert-879.md) | HLAS - SD | Národná rada | Košický kraj | in the source: term 6, 7, 8, 9 | 1212 |  |  | 5 area(s) |
-| [Pučík, Rudolf](pucik-rudolf-686.md) | - | Národná rada | Bratislavský |  | 31 |  |  |  |
+| [Pučík, Rudolf](pucik-rudolf-686.md) | - | Národná rada | Bratislavský | in the source: term 4, 5 | 31 |  |  |  |
 | [Puškárová, Paula](puskarova-paula-1208.md) | HLAS - SD | Národná rada | Bratislavský | in the source: term 9 | 778 |  |  | 5 area(s) |
 | [Radačovský, Miroslav](radacovsky-miroslav-1220.md) | - | Národná rada | Košický | in the source: term 9 | 210 |  |  | 5 area(s) |
-| Radičová, Iveta | SDKÚ - DS | Národná rada | Bratislavský |  |  |  |  |  |
-| [Radošovský, Marián](radosovsky-marian-849.md) | KDH | Národná rada | Nitriansky |  | 83 |  |  |  |
-| [Rafaj, Rafael](rafaj-rafael-688.md) | - | Národná rada | Bratislavský |  | 31 |  |  |  |
-| [Rajtár, Jozef](rajtar-jozef-965.md) | - | Národná rada | Bratislavský |  | 183 |  |  |  |
+| Radičová, Iveta | SDKÚ - DS | Národná rada | Bratislavský | in the source: term 4, 5 |  |  |  |  |
+| [Radošovský, Marián](radosovsky-marian-849.md) | KDH | Národná rada | Nitriansky | in the source: term 5, 6 | 83 |  |  |  |
+| [Rafaj, Rafael](rafaj-rafael-688.md) | - | Národná rada | Bratislavský | in the source: term 4, 5 | 31 |  |  |  |
+| [Rajtár, Jozef](rajtar-jozef-965.md) | - | Národná rada | Bratislavský | in the source: term 7 | 183 |  |  |  |
 | [Raši, Richard](rasi-richard-761.md) | HLAS - SD | Národná rada | Košický | in the source: term 5, 6, 7, 8, 9 | 588 |  |  | 4 area(s) |
-| [Rehák, Milan](rehak-milan-110.md) | ĽS - HZDS | Národná rada | Trenčiansky |  | 7 |  |  |  |
-| [Remiášová, Anna](remiasova-anna-1055.md) | - | Národná rada | Bratislavský |  | 147 |  |  | 1 area(s) (1 auto) |
+| [Rehák, Milan](rehak-milan-110.md) | ĽS - HZDS | Národná rada | Trenčiansky | in the source: term 2, 3, 4 | 7 |  |  |  |
+| [Remiášová, Anna](remiasova-anna-1055.md) | - | Národná rada | Bratislavský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
 | [Remišová, Veronika](remisova-veronika-905.md) | SLOVENSKO | Národná rada | Bratislavský | in the source: term 7, 8, 9 | 977 |  | 1 | 5 area(s) (2 speech) |
-| [Riapošová, Bibiána](riaposova-bibiana-813.md) | SMER - SD | Národná rada | Bratislavský |  | 128 |  |  |  |
+| [Riapošová, Bibiána](riaposova-bibiana-813.md) | SMER - SD | Národná rada | Bratislavský | in the source: term 5, 6 | 128 |  |  |  |
 | [Richter, Ján](richter-jan-689.md) | SMER - SD | Národná rada | Nitriansky | in the source: term 4, 5, 6, 7, 8, 9 | 956 |  |  | 5 area(s) |
-| [Ridoško, Jaroslav](ridosko-jaroslav-932.md) | - | Národná rada | Trenčiansky |  | 91 |  |  |  |
-| [Ritomská, Mária](ritomska-maria-867.md) | - | Národná rada | Bratislavský kraj |  | 104 |  | 1 |  |
-| [Rošková, Ľubica](roskova-lubica-719.md) | SMER - SD | Národná rada | Košický |  | 135 |  |  |  |
-| [Rosová, Tatiana](rosova-tatiana-693.md) | - | Národná rada | Bratislavský |  | 31 |  |  |  |
-| [Rusnák, Ján](rusnak-jan-112.md) | SDKÚ - DS | Národná rada |  |  | 7 |  |  |  |
-| [Rydlo, Jozef](rydlo-jozef-694.md) | SNS | Národná rada | Trenčiansky |  | 7 |  |  |  |
+| [Ridoško, Jaroslav](ridosko-jaroslav-932.md) | - | Národná rada | Trenčiansky | in the source: term 7 | 91 |  |  |  |
+| [Ritomská, Mária](ritomska-maria-867.md) | - | Národná rada | Bratislavský kraj | in the source: term 6 | 104 |  | 1 |  |
+| [Rošková, Ľubica](roskova-lubica-719.md) | SMER - SD | Národná rada | Košický | in the source: term 4, 5, 6 | 135 |  |  |  |
+| [Rosová, Tatiana](rosova-tatiana-693.md) | - | Národná rada | Bratislavský | in the source: term 4, 5 | 31 |  |  |  |
+| [Rusnák, Ján](rusnak-jan-112.md) | SDKÚ - DS | Národná rada |  | in the source: term 2, 3, 4 | 7 |  |  |  |
+| [Rydlo, Jozef](rydlo-jozef-694.md) | SNS | Národná rada | Trenčiansky | in the source: term 4 | 7 |  |  |  |
 | [Sabo, Michal](sabo-michal-1120.md) | PS | Národná rada | Bratislavský | in the source: term 9 | 778 |  |  | 6 area(s) |
-| [Sabolová, Mária](sabolova-maria-115.md) | KDH | Národná rada | Košický |  | 31 |  | 1 |  |
+| [Sabolová, Mária](sabolova-maria-115.md) | KDH | Národná rada | Košický | in the source: term 1, 2, 3, 4, 5 | 31 |  | 1 |  |
 | [Saková, Denisa](sakova-denisa-941.md) | - | Národná rada | Bratislavský | in the source: term 7, 8, 9 | 147 |  |  |  |
 | [Šalitroš, Radomír](salitros-radomir-1175.md) | - | Národná rada | Košický | in the source: term 9 | 556 |  |  | 1 area(s) |
 | [Saloň, Marián](salon-marian-762.md) | SMER - SD | Národná rada | Prešovský | in the source: term 5, 6, 7, 8, 9 | 949 |  |  | 5 area(s) |
-| [Sániová, Beata](saniova-beata-695.md) | ĽS - HZDS | Národná rada | Žilinský |  | 7 |  | 1 |  |
-| [Sárközy, Irén](sarkozy-iren-979.md) | MOST - HÍD | Národná rada | Trnavský |  | 183 |  |  |  |
-| [Sárközy, Klára](sarkozy-klara-116.md) | SMK - MKP | Národná rada | Trnavský |  | 7 |  |  |  |
-| [Šaško, Ivan](sasko-ivan-701.md) | SNS | Národná rada | Žilinský |  | 7 |  |  |  |
+| [Sániová, Beata](saniova-beata-695.md) | ĽS - HZDS | Národná rada | Žilinský | in the source: term 4 | 7 |  | 1 |  |
+| [Sárközy, Irén](sarkozy-iren-979.md) | MOST - HÍD | Národná rada | Trnavský | in the source: term 7 | 183 |  |  |  |
+| [Sárközy, Klára](sarkozy-klara-116.md) | SMK - MKP | Národná rada | Trnavský | in the source: term 2, 3, 4 | 7 |  |  |  |
+| [Šaško, Ivan](sasko-ivan-701.md) | SNS | Národná rada | Žilinský | in the source: term 4, 5 | 7 |  |  |  |
 | Šaško, Kamil | - | Národná rada | Bratislavský | in the source: term 9 |  |  |  |  |
-| [Schlosár, Rastislav](schlosar-rastislav-945.md) | - | Národná rada | Banskobystrický |  | 330 |  |  |  |
-| [Šebej, František](sebej-frantisek-127.md) | - | Národná rada | Bratislavský |  | 219 |  |  |  |
-| [Šebová, Zuzana](sebova-zuzana-924.md) | SME RODINA | Národná rada | Nitriansky |  | 330 |  |  | 1 area(s) (1 auto) |
-| [Šedivcová, Viera](sedivcova-viera-898.md) | SMER - SD | Národná rada | Banskobystrický kraj |  | 104 |  |  |  |
+| [Schlosár, Rastislav](schlosar-rastislav-945.md) | - | Národná rada | Banskobystrický | in the source: term 7, 8 | 330 |  |  |  |
+| [Šebej, František](sebej-frantisek-127.md) | - | Národná rada | Bratislavský | in the source: term 2, 5, 6, 7 | 219 |  |  |  |
+| [Šebová, Zuzana](sebova-zuzana-924.md) | SME RODINA | Národná rada | Nitriansky | in the source: term 7, 8 | 330 |  |  | 1 area(s) (1 auto) |
+| [Šedivcová, Viera](sedivcova-viera-898.md) | SMER - SD | Národná rada | Banskobystrický kraj | in the source: term 6 | 104 |  |  |  |
 | [Sedlák, Justín](sedlak-justin-1163.md) | SMER - SD | Národná rada | Bratislavský | in the source: term 9 | 778 |  |  | 5 area(s) |
-| [Šefčík, Marek](sefcik-marek-1090.md) | OĽANO | Národná rada | Trnavský |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Šeliga, Juraj](seliga-juraj-1062.md) | - | Národná rada | Žilinský |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Senko, Ján](senko-jan-696.md) | SMER - SD | Národná rada | Banskobystrický |  | 318 |  |  |  |
+| [Šefčík, Marek](sefcik-marek-1090.md) | OĽANO | Národná rada | Trnavský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Šeliga, Juraj](seliga-juraj-1062.md) | - | Národná rada | Žilinský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Senko, Ján](senko-jan-696.md) | SMER - SD | Národná rada | Banskobystrický | in the source: term 4, 5, 6, 7 | 318 |  |  |  |
 | [Ševčík, Ivan](sevcik-ivan-1150.md) | - | Národná rada | Trenčiansky | in the source: term 9 | 778 |  |  | 5 area(s) |
-| [Shahzad, Silvia](shahzad-silvia-915.md) | OĽANO | Národná rada | Trenčiansky |  | 183 |  |  |  |
-| [Šíbl, Jaromír](sibl-jaromir-1063.md) | - | Národná rada | Bratislavský |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Sidor, Igor](sidor-igor-763.md) | - | Národná rada | Košický |  | 24 |  |  |  |
+| [Shahzad, Silvia](shahzad-silvia-915.md) | OĽANO | Národná rada | Trenčiansky | in the source: term 7 | 183 |  |  |  |
+| [Šíbl, Jaromír](sibl-jaromir-1063.md) | - | Národná rada | Bratislavský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Sidor, Igor](sidor-igor-763.md) | - | Národná rada | Košický | in the source: term 5 | 24 |  |  |  |
 | [Šimečka, Michal](simecka-michal-1114.md) | PS | Národná rada | Bratislavský | in the source: term 9 | 778 |  |  | 6 area(s) |
 | [Šimko, Igor](simko-igor-1177.md) | HLAS - SD | Národná rada | Košický | in the source: term 9 | 778 |  |  | 5 area(s) |
-| [Šimko, Jozef](simko-jozef-1064.md) | SME RODINA | Národná rada | Banskobystrický |  | 147 |  |  |  |
-| [Šimko, Jozef](simko-jozef-291.md) | KDH | Národná rada | Prešovský |  | 7 |  |  |  |
+| [Šimko, Jozef](simko-jozef-1064.md) | SME RODINA | Národná rada | Banskobystrický | in the source: term 8 | 147 |  |  |  |
+| [Šimko, Jozef](simko-jozef-291.md) | KDH | Národná rada | Prešovský | in the source: term 3, 4 | 7 |  |  |  |
 | [Šimkovičová, Martina](simkovicova-martina-918.md) | - | Národná rada | Bratislavský | in the source: term 7, 9 | 183 |  |  |  |
-| [Simon, Zsolt](simon-zsolt-697.md) | - | Národná rada | Banskobystrický |  | 294 |  |  |  |
+| [Simon, Zsolt](simon-zsolt-697.md) | - | Národná rada | Banskobystrický | in the source: term 4, 5, 6, 7 | 294 |  |  |  |
 | [Šipoš, Michal](sipos-michal-1065.md) | SLOVENSKO | Národná rada | Prešovský | in the source: term 8, 9 | 925 |  |  | 6 area(s) |
-| [Šípošová, Janka](siposova-janka-903.md) | OĽaNO | Národná rada | Bratislavský |  | 57 |  |  |  |
+| [Šípošová, Janka](siposova-janka-903.md) | OĽaNO | Národná rada | Bratislavský | in the source: term 6 | 57 |  |  |  |
 | [Sitkár, Andrej](sitkar-andrej-1191.md) | SMER - SD | Národná rada | Košický | in the source: term 9 | 778 |  |  | 5 area(s) |
 | [Škopová, Anežka](skopova-anezka-1146.md) | SLOVENSKO | Národná rada | Prešovský | in the source: term 9 | 778 |  |  | 6 area(s) |
 | [Škripek, Branislav](skripek-branislav-862.md) | KDH | Národná rada | Nitriansky | in the source: term 6, 9 | 825 |  |  | 6 area(s) |
-| Slabý, Ján | SNS | Národná rada | Košický |  |  |  |  |  |
-| [Slafkovský, Alexander](slafkovsky-alexander-204.md) | SDKÚ - DS | Národná rada | Žilinský |  | 18 |  |  |  |
-| [Sloboda, Radovan](sloboda-radovan-1103.md) | - | Národná rada | Banskobystrický |  | 96 |  |  |  |
-| [Sloboda, Vladimír](sloboda-vladimir-970.md) | - | Národná rada | Bratislavský |  | 183 |  |  |  |
-| [Slota, Ján](slota-jan-123.md) | - | Národná rada | Žilinský |  | 31 |  |  |  |
+| Slabý, Ján | SNS | Národná rada | Košický | in the source: term 4 |  |  |  |  |
+| [Slafkovský, Alexander](slafkovsky-alexander-204.md) | SDKÚ - DS | Národná rada | Žilinský | in the source: term 2, 4, 5 | 18 |  |  |  |
+| [Sloboda, Radovan](sloboda-radovan-1103.md) | - | Národná rada | Banskobystrický | in the source: term 8 | 96 |  |  |  |
+| [Sloboda, Vladimír](sloboda-vladimir-970.md) | - | Národná rada | Bratislavský | in the source: term 7 | 183 |  |  |  |
+| [Slota, Ján](slota-jan-123.md) | - | Národná rada | Žilinský | in the source: term 1, 2, 4, 5 | 31 |  |  |  |
 | [Slyško, Peter](slysko-peter-1197.md) | - | Národná rada | Žilinský | in the source: term 9 | 707 |  |  | 5 area(s) |
 | Smatana, Jozef | - | Národná rada | Trenčiansky | in the source: term 9 |  |  |  |  |
 | [Šmilňák, Martin](smilnak-martin-1185.md) | - | Národná rada | Prešovský | in the source: term 9 | 703 |  |  | 6 area(s) |
-| [Smolíková, Eva](smolikova-eva-972.md) | SNS | Národná rada | Nitriansky |  | 183 |  |  |  |
-| Smolková, Monika | SMER - SD | Národná rada | Košický |  |  |  |  |  |
-| [Soboňa, Juraj](sobona-juraj-988.md) | SNS | Národná rada | Nitriansky |  | 92 |  |  |  |
-| [Šofranko, Mária](sofranko-maria-1066.md) | OĽANO | Národná rada | Košický |  | 144 |  |  | 1 area(s) (1 auto) |
+| [Smolíková, Eva](smolikova-eva-972.md) | SNS | Národná rada | Nitriansky | in the source: term 7 | 183 |  |  |  |
+| Smolková, Monika | SMER - SD | Národná rada | Košický | in the source: term 4 |  |  |  |  |
+| [Soboňa, Juraj](sobona-juraj-988.md) | SNS | Národná rada | Nitriansky | in the source: term 7 | 92 |  |  |  |
+| [Šofranko, Mária](sofranko-maria-1066.md) | OĽANO | Národná rada | Košický | in the source: term 8 | 144 |  |  | 1 area(s) (1 auto) |
 | [Sokol, Peter](sokol-peter-1206.md) | SMER - SD | Národná rada | Prešovský | in the source: term 9 | 778 |  |  | 5 area(s) |
-| Sokol, Rudolf | SDKÚ - DS | Národná rada | Košický |  |  |  |  |  |
-| [Sólymos, László](solymos-laszlo-765.md) | - | Národná rada |  |  | 128 |  |  |  |
-| [Somogyi, Szilárd](somogyi-szilard-764.md) | - | Národná rada | Trnavský |  | 24 |  |  |  |
-| [Sopko, Miroslav](sopko-miroslav-916.md) | OĽANO | Národná rada | Košický |  | 183 |  |  |  |
-| [Špánik, Milan](spanik-milan-994.md) | - | Národná rada | Trenčiansky |  | 38 |  |  |  |
+| Sokol, Rudolf | SDKÚ - DS | Národná rada | Košický | in the source: term 4 |  |  |  |  |
+| [Sólymos, László](solymos-laszlo-765.md) | - | Národná rada |  | in the source: term 5, 6, 7 | 128 |  |  |  |
+| [Somogyi, Szilárd](somogyi-szilard-764.md) | - | Národná rada | Trnavský | in the source: term 5 | 24 |  |  |  |
+| [Sopko, Miroslav](sopko-miroslav-916.md) | OĽANO | Národná rada | Košický | in the source: term 7 | 183 |  |  |  |
+| [Špánik, Milan](spanik-milan-994.md) | - | Národná rada | Trenčiansky | in the source: term 7 | 38 |  |  |  |
 | [Spišiak, Jaroslav](spisiak-jaroslav-1117.md) | PS | Národná rada | Trnavský | in the source: term 9 | 778 |  |  | 6 area(s) |
 | [Šrobová, Veronika](srobova-veronika-1143.md) | PS | Národná rada | Žilinský | in the source: term 9 | 778 |  |  | 5 area(s) |
 | [Stachura, Peter](stachura-peter-1182.md) | KDH | Národná rada | Bratislavský | in the source: term 9 | 778 |  |  | 6 area(s) |
-| [Stančík, Andrej](stancik-andrej-1056.md) | - | Národná rada | Trnavský |  | 109 |  |  |  |
-| [Stanko, Július](stanko-julius-837.md) | - | Národná rada | Košický |  | 24 |  |  |  |
-| [Štarchoň, Peter](starchon-peter-926.md) | SME RODINA | Národná rada | Nitriansky |  | 183 |  |  |  |
-| [Štefanec, Ivan](stefanec-ivan-702.md) | - | Národná rada | Bratislavský |  | 78 |  |  |  |
-| [Štefanov, Igor](stefanov-igor-768.md) | - | Národná rada | Žilinský |  | 24 |  |  |  |
+| [Stančík, Andrej](stancik-andrej-1056.md) | - | Národná rada | Trnavský | in the source: term 8 | 109 |  |  |  |
+| [Stanko, Július](stanko-julius-837.md) | - | Národná rada | Košický | in the source: term 5 | 24 |  |  |  |
+| [Štarchoň, Peter](starchon-peter-926.md) | SME RODINA | Národná rada | Nitriansky | in the source: term 7 | 183 |  |  |  |
+| [Štefanec, Ivan](stefanec-ivan-702.md) | - | Národná rada | Bratislavský | in the source: term 4, 5, 6 | 78 |  |  |  |
+| [Štefanov, Igor](stefanov-igor-768.md) | - | Národná rada | Žilinský | in the source: term 5 | 24 |  |  |  |
 | [Štefunko, Ivan](stefunko-ivan-1127.md) | PS | Národná rada | Bratislavský | in the source: term 9 | 778 |  |  | 6 area(s) |
 | [Števulová, Zuzana](stevulova-zuzana-1132.md) | PS | Národná rada | Bratislavský | in the source: term 9 | 778 |  |  | 6 area(s) (1 speech) |
-| Štofko, Juraj | SMER - SD | Národná rada | Bratislavský |  |  |  |  |  |
+| Štofko, Juraj | SMER - SD | Národná rada | Bratislavský | in the source: term 5 |  |  |  |  |
 | [Stohlová, Tamara](stohlova-tamara-1118.md) | PS | Národná rada | Bratislavský | in the source: term 9 | 778 |  |  | 6 area(s) |
 | [Stredák, Anton](stredak-anton-1058.md) | SMER - SD | Národná rada | Nitriansky | in the source: term 8, 9 | 925 |  |  | 5 area(s) |
-| [Stromček, Viktor](stromcek-viktor-766.md) | - | Národná rada | Bratislavský |  | 24 |  |  |  |
+| [Stromček, Viktor](stromcek-viktor-766.md) | - | Národná rada | Bratislavský | in the source: term 5, 6, 7 | 24 |  |  |  |
 | [Stuška, Michal](stuska-michal-1161.md) | SMER - SD | Národná rada | Bratislavský | in the source: term 9 | 778 |  |  | 5 area(s) |
 | [Šuca, Peter](suca-peter-769.md) | SMER - SD | Národná rada |  | in the source: term 5, 6, 7, 8, 9 | 1236 |  |  | 5 area(s) |
-| [Suchánek, Alan](suchanek-alan-906.md) | - | Národná rada | Trnavský |  | 183 |  |  |  |
-| [Šudík, Tomáš](sudik-tomas-1067.md) | OĽANO | Národná rada | Prešovský |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Suja, Jaroslav](suja-jaroslav-835.md) | - | Národná rada | Banskobystrický |  | 20 |  |  |  |
-| [Suja, Miroslav](suja-miroslav-1083.md) | - | Národná rada | Banskobystrický |  | 147 |  |  | 1 area(s) (1 auto) |
-| Šulaj, Igor | SMER - SD | Národná rada | Banskobystrický |  |  |  |  |  |
-| [Sulanová, Magdaléna](sulanova-magdalena-1059.md) | - | Národná rada | Bratislavský |  | 147 |  |  |  |
+| [Suchánek, Alan](suchanek-alan-906.md) | - | Národná rada | Trnavský | in the source: term 7 | 183 |  |  |  |
+| [Šudík, Tomáš](sudik-tomas-1067.md) | OĽANO | Národná rada | Prešovský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Suja, Jaroslav](suja-jaroslav-835.md) | - | Národná rada | Banskobystrický | in the source: term 5 | 20 |  |  |  |
+| [Suja, Miroslav](suja-miroslav-1083.md) | - | Národná rada | Banskobystrický | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| Šulaj, Igor | SMER - SD | Národná rada | Banskobystrický | in the source: term 3, 4 |  |  |  |  |
+| [Sulanová, Magdaléna](sulanova-magdalena-1059.md) | - | Národná rada | Bratislavský | in the source: term 8 | 147 |  |  |  |
 | [Sulík, Richard](sulik-richard-767.md) | - | Národná rada | Bratislavský | in the source: term 5, 6, 7, 8, 9 | 582 |  |  |  |
 | [Susko, Boris](susko-boris-877.md) | - | Národná rada | Bratislavský kraj | in the source: term 6, 8, 9 | 251 |  |  | 1 area(s) (1 auto) |
 | [Šutaj Eštok, Matúš](sutaj-estok-matus-1069.md) | - | Národná rada | Bratislavský | in the source: term 8, 9 | 147 |  |  |  |
-| [Šuteková, Miriam](sutekova-miriam-1107.md) | - | Národná rada | Žilinský |  | 128 |  |  |  |
-| [Švantner, Dušan](svantner-dusan-134.md) | - | Národná rada | Banskobystrický |  | 24 |  |  |  |
-| [Švejna, Ivan](svejna-ivan-770.md) | - | Národná rada | Bratislavský |  | 128 |  |  |  |
-| [Švidroň, Valentín](svidron-valentin-703.md) | SNS | Národná rada | Košický |  | 7 |  |  |  |
-| [Švihura, Richard](svihura-richard-771.md) | - | Národná rada | Prešovský |  | 24 |  |  |  |
+| [Šuteková, Miriam](sutekova-miriam-1107.md) | - | Národná rada | Žilinský | in the source: term 8 | 128 |  |  |  |
+| [Švantner, Dušan](svantner-dusan-134.md) | - | Národná rada | Banskobystrický | in the source: term 2, 4, 5 | 24 |  |  |  |
+| [Švejna, Ivan](svejna-ivan-770.md) | - | Národná rada | Bratislavský | in the source: term 5, 6, 7 | 128 |  |  |  |
+| [Švidroň, Valentín](svidron-valentin-703.md) | SNS | Národná rada | Košický | in the source: term 4 | 7 |  |  |  |
+| [Švihura, Richard](svihura-richard-771.md) | - | Národná rada | Prešovský | in the source: term 5 | 24 |  |  |  |
 | [Svoboda, Zdenko](svoboda-zdenko-1087.md) | HLAS - SD | Národná rada | Nitriansky | in the source: term 8, 9 | 778 |  |  | 5 area(s) |
-| [Svrček, Miloš](svrcek-milos-1060.md) | SME RODINA | Národná rada | Košický |  | 147 |  | 1 | 1 area(s) (1 auto) |
+| [Svrček, Miloš](svrcek-milos-1060.md) | SME RODINA | Národná rada | Košický | in the source: term 8 | 147 |  | 1 | 1 area(s) (1 auto) |
 | [Szabóová, Andrea](szaboova-andrea-1217.md) | HLAS - SD | Národná rada | Bratislavský | in the source: term 9 | 342 |  |  | 5 area(s) |
 | [Szalay, Tomáš](szalay-tomas-1147.md) | SaS | Národná rada | Bratislavský | in the source: term 9 | 778 |  |  | 6 area(s) |
-| [Szigeti, János](szigeti-janos-338.md) | SMK - MKP | Národná rada | Nitriansky |  | 7 |  |  |  |
-| [Szigeti, László](szigeti-laszlo-197.md) | SMK - MKP | Národná rada | Nitriansky |  | 7 |  |  |  |
-| [Szögedi, Anna](szogedi-anna-700.md) | SMK - MKP | Národná rada | Banskobystrický |  | 7 |  |  |  |
-| [Szőllős, Ján](szollos-jan-1061.md) | OĽANO | Národná rada | Bratislavský |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Tabák, Romana](tabak-romana-1070.md) | - | Národná rada | Bratislavský |  | 147 |  |  | 1 area(s) (1 auto) |
+| [Szigeti, János](szigeti-janos-338.md) | SMK - MKP | Národná rada | Nitriansky | in the source: term 3, 4 | 7 |  |  |  |
+| [Szigeti, László](szigeti-laszlo-197.md) | SMK - MKP | Národná rada | Nitriansky | in the source: term 1, 2, 3, 4 | 7 |  |  |  |
+| [Szögedi, Anna](szogedi-anna-700.md) | SMK - MKP | Národná rada | Banskobystrický | in the source: term 4 | 7 |  |  |  |
+| [Szőllős, Ján](szollos-jan-1061.md) | OĽANO | Národná rada | Bratislavský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Tabák, Romana](tabak-romana-1070.md) | - | Národná rada | Bratislavský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
 | [Takáč, Richard](takac-richard-1071.md) | - | Národná rada | Trenčiansky | in the source: term 8, 9 | 147 |  |  | 1 area(s) (1 auto) |
 | [Tankó, Viliam](tanko-viliam-1145.md) | PS | Národná rada | Trnavský | in the source: term 9 | 778 |  |  | 6 area(s) |
 | [Taraba, Tomáš](taraba-tomas-1072.md) | - | Národná rada | Bratislavský | in the source: term 8, 9 | 148 |  |  |  |
-| [Tarčák, Jozef](tarcak-jozef-136.md) | ĽS - HZDS | Národná rada | Žilinský |  | 7 |  |  |  |
+| [Tarčák, Jozef](tarcak-jozef-136.md) | ĽS - HZDS | Národná rada | Žilinský | in the source: term 1, 2, 4 | 7 |  |  |  |
 | [Tittel, Dušan](tittel-dusan-930.md) | HLAS - SD | Národná rada | Bratislavský | in the source: term 7, 9 | 961 |  |  | 5 area(s) |
-| [Tkáčová, Jarmila](tkacova-jarmila-304.md) | - | Národná rada | Košický |  | 31 |  |  |  |
-| [Tomanová, Viera](tomanova-viera-704.md) | - | Národná rada | Bratislavský |  | 128 |  |  |  |
+| [Tkáčová, Jarmila](tkacova-jarmila-304.md) | - | Národná rada | Košický | in the source: term 3, 4, 5 | 31 |  |  |  |
+| [Tomanová, Viera](tomanova-viera-704.md) | - | Národná rada | Bratislavský | in the source: term 4, 5, 6 | 128 |  |  |  |
 | [Tomáš, Erik](tomas-erik-940.md) | - | Národná rada | Bratislavský | in the source: term 7, 8, 9 | 322 |  |  |  |
-| [Tomčo, Štefan](tomco-stefan-831.md) | - | Národná rada | Košický |  | 24 |  |  |  |
-| [Tóth, Tibor](toth-tibor-306.md) | - | Národná rada | Nitriansky |  | 24 |  |  |  |
-| [Tóth, Vojtech](toth-vojtech-1094.md) | - | Národná rada | Košický |  | 122 |  |  | 1 area(s) (1 auto) |
-| [Tóthová, Katarína](tothova-katarina-141.md) | ĽS - HZDS | Národná rada | Bratislavský |  | 7 |  | 1 |  |
+| [Tomčo, Štefan](tomco-stefan-831.md) | - | Národná rada | Košický | in the source: term 5 | 24 |  |  |  |
+| [Tóth, Tibor](toth-tibor-306.md) | - | Národná rada | Nitriansky | in the source: term 3, 5 | 24 |  |  |  |
+| [Tóth, Vojtech](toth-vojtech-1094.md) | - | Národná rada | Košický | in the source: term 8 | 122 |  |  | 1 area(s) (1 auto) |
+| [Tóthová, Katarína](tothova-katarina-141.md) | ĽS - HZDS | Národná rada | Bratislavský | in the source: term 1, 2, 3, 4 | 7 |  | 1 |  |
 | [Truban, Michal](truban-michal-1115.md) | PS | Národná rada | Bratislavský | in the source: term 9 | 778 |  |  | 6 area(s) |
 | [Turčanová, Andrea](turcanova-andrea-1186.md) | KDH | Národná rada | Prešovský | in the source: term 9 | 778 |  |  | 6 area(s) |
-| [Uhliarik, Ivan](uhliarik-ivan-772.md) | KDH | Národná rada | Trnavský |  | 104 |  |  |  |
-| [Uhrík, Milan](uhrik-milan-947.md) | - | Národná rada | Nitriansky |  | 145 |  |  |  |
-| [Urban, Miroslav](urban-miroslav-1073.md) | - | Národná rada | Žilinský |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Urbáni, Milan](urbani-milan-307.md) | ĽS - HZDS | Národná rada | Banskobystrický |  | 7 |  |  |  |
-| Urbanovič, Rudolf | - | Národná rada | Žilinský |  |  |  |  |  |
+| [Uhliarik, Ivan](uhliarik-ivan-772.md) | KDH | Národná rada | Trnavský | in the source: term 5, 6 | 104 |  |  |  |
+| [Uhrík, Milan](uhrik-milan-947.md) | - | Národná rada | Nitriansky | in the source: term 7 | 145 |  |  |  |
+| [Urban, Miroslav](urban-miroslav-1073.md) | - | Národná rada | Žilinský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Urbáni, Milan](urbani-milan-307.md) | ĽS - HZDS | Národná rada | Banskobystrický | in the source: term 3, 4 | 7 |  |  |  |
+| Urbanovič, Rudolf | - | Národná rada | Žilinský | in the source: term 7 |  |  |  |  |
 | [Valášek, Tomáš](valasek-tomas-1075.md) | PS | Národná rada | Bratislavský | in the source: term 8, 9 | 925 |  |  | 6 area(s) |
 | [Válek, Igor](valek-igor-1193.md) | SMER - SD | Národná rada | Trnavský | in the source: term 9 | 778 |  |  | 5 area(s) |
 | [Valocký, Jozef](valocky-jozef-705.md) | SMER - SD | Národná rada | Trnavský | in the source: term 4, 5, 6, 7, 8, 9 | 1243 |  |  | 5 area(s) |
 | [Vaľová, Jana](valova-jana-732.md) | - | Národná rada | Prešovský | in the source: term 4, 5, 6, 7, 8, 9 | 1160 |  |  | 6 area(s) |
 | [Vančo, Branislav](vanco-branislav-1135.md) | PS | Národná rada | Žilinský | in the source: term 9 | 778 |  |  | 6 area(s) |
-| [Vaňová, Jarmila](vanova-jarmila-1076.md) | - | Národná rada | Košický |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Varga, Ivan](varga-ivan-309.md) | SMER - SD | Národná rada | Trnavský |  | 135 |  |  |  |
-| [Vargovčák, Marek](vargovcak-marek-825.md) | - | Národná rada | Košický |  | 24 |  |  |  |
-| [Vášáryová, Magdaléna](vasaryova-magdalena-706.md) | - | Národná rada | Bratislavský |  | 135 |  |  |  |
+| [Vaňová, Jarmila](vanova-jarmila-1076.md) | - | Národná rada | Košický | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Varga, Ivan](varga-ivan-309.md) | SMER - SD | Národná rada | Trnavský | in the source: term 3, 4, 5, 6 | 135 |  |  |  |
+| [Vargovčák, Marek](vargovcak-marek-825.md) | - | Národná rada | Košický | in the source: term 5 | 24 |  |  |  |
+| [Vášáryová, Magdaléna](vasaryova-magdalena-706.md) | - | Národná rada | Bratislavský | in the source: term 4, 5, 6 | 135 |  |  |  |
 | [Vašečka, Richard](vasecka-richard-861.md) | - | Národná rada | Žilinský | in the source: term 6, 7, 8, 9 | 1212 |  | 1 | 7 area(s) (1 speech) |
-| [Vavrek, Štefan](vavrek-stefan-989.md) | MOST - HÍD | Národná rada | Banskobystrický |  | 80 |  |  |  |
+| [Vavrek, Štefan](vavrek-stefan-989.md) | MOST - HÍD | Národná rada | Banskobystrický | in the source: term 7 | 80 |  |  |  |
 | [Vážny, Ľubomír](vazny-lubomir-293.md) | SMER - SD | Národná rada | Banskobystrický | in the source: term 3, 4, 5, 6, 7, 8, 9 | 1138 |  |  | 5 area(s) |
-| [Verešová, Anna](veresova-anna-913.md) | - | Národná rada | Žilinský |  | 183 |  | 3 |  |
+| [Verešová, Anna](veresova-anna-913.md) | - | Národná rada | Žilinský | in the source: term 7 | 183 |  | 3 |  |
 | [Veslárová, Veronika](veslarova-veronika-1141.md) | PS | Národná rada | Bratislavský | in the source: term 9 | 778 |  |  | 6 area(s) |
-| [Vestenický, Emil](vestenicky-emil-707.md) | SNS | Národná rada | Trenčiansky |  | 7 |  |  |  |
-| Veteška, Viliam | ĽS - HZDS | Národná rada | Trenčiansky |  |  |  |  |  |
-| [Vetrák, Milan](vetrak-milan-1078.md) | OĽANO | Národná rada | Bratislavský |  | 147 |  |  | 1 area(s) (1 auto) |
+| [Vestenický, Emil](vestenicky-emil-707.md) | SNS | Národná rada | Trenčiansky | in the source: term 4 | 7 |  |  |  |
+| Veteška, Viliam | ĽS - HZDS | Národná rada | Trenčiansky | in the source: term 3, 4 |  |  |  |  |
+| [Vetrák, Milan](vetrak-milan-1078.md) | OĽANO | Národná rada | Bratislavský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
 | [Viskupič, Jozef](viskupic-jozef-773.md) | SaS | Národná rada | Trnavský | in the source: term 5, 6, 7, 9 | 205 |  |  |  |
 | [Viskupič, Marián](viskupic-marian-991.md) | SaS | Národná rada | Trnavský | in the source: term 7, 8, 9 | 963 |  |  | 6 area(s) |
-| [Vitteková, Anna](vittekova-anna-774.md) | SMER - SD | Národná rada |  |  | 128 |  |  |  |
+| [Vitteková, Anna](vittekova-anna-774.md) | SMER - SD | Národná rada |  | in the source: term 5, 6 | 128 |  |  |  |
 | [Vlček, Erik](vlcek-erik-1176.md) | HLAS - SD | Národná rada | Nitriansky | in the source: term 9 | 778 |  |  | 5 area(s) |
-| [Vons, Peter](vons-peter-1079.md) | OĽANO | Národná rada | Žilinský |  | 147 |  |  | 1 area(s) (1 auto) |
-| [Vorobelová, Slavěna](vorobelova-slavena-1112.md) | - | Národná rada | Prešovský |  | 54 |  | 1 |  |
-| [Vörös, Péter](voros-peter-841.md) | MOST - HÍD | Národná rada | Nitriansky |  | 264 |  | 1 |  |
+| [Vons, Peter](vons-peter-1079.md) | OĽANO | Národná rada | Žilinský | in the source: term 8 | 147 |  |  | 1 area(s) (1 auto) |
+| [Vorobelová, Slavěna](vorobelova-slavena-1112.md) | - | Národná rada | Prešovský | in the source: term 8 | 54 |  | 1 |  |
+| [Vörös, Péter](voros-peter-841.md) | MOST - HÍD | Národná rada | Nitriansky | in the source: term 5, 6, 7 | 264 |  | 1 |  |
 | Wiezik, Michal | - | Národná rada | Banskobystrický | in the source: term 9 |  |  |  |  |
 | [Záborská, Anna](zaborska-anna-147.md) | - | Národná rada | Trenčiansky | in the source: term 2, 3, 8, 9 | 812 |  |  | 6 area(s) |
 | [Zahorčák, Viliam](zahorcak-viliam-1019.md) | SMER - SD | Národná rada | Košický | in the source: term 8, 9 | 925 |  |  | 5 area(s) |
-| [Záhumenský, Marian](zahumensky-marian-643.md) | SMER - SD | Národná rada | Nitriansky |  | 135 |  |  |  |
-| [Zajac, Pavol](zajac-pavol-857.md) | KDH | Národná rada | Prešovský kraj |  | 104 |  |  |  |
-| [Zajac, Peter](zajac-peter-148.md) | - | Národná rada | Bratislavský |  | 24 |  |  |  |
-| [Zajačik, Vladimír](zajacik-vladimir-1095.md) | - | Národná rada | Košický |  | 131 |  |  |  |
-| Zala, Boris | SMER - SD | Národná rada | Bratislavský |  |  |  |  |  |
-| [Žarnay, Oto](zarnay-oto-908.md) | - | Národná rada | Košický |  | 183 |  |  |  |
-| [Želiezka, Ľubomír](zeliezka-lubomir-775.md) | SMER - SD | Národná rada | Trenčiansky |  | 311 |  |  |  |
-| [Zelník, Štefan](zelnik-stefan-149.md) | SNS | Národná rada | Žilinský |  | 214 |  |  |  |
-| [Zemanová, Anna](zemanova-anna-969.md) | SaS | Národná rada | Bratislavský |  | 330 |  |  |  |
-| [Žiak, Miroslav](ziak-miroslav-1098.md) | - | Národná rada | Trenčiansky |  | 96 |  |  |  |
+| [Záhumenský, Marian](zahumensky-marian-643.md) | SMER - SD | Národná rada | Nitriansky | in the source: term 3, 4, 5, 6 | 135 |  |  |  |
+| [Zajac, Pavol](zajac-pavol-857.md) | KDH | Národná rada | Prešovský kraj | in the source: term 6 | 104 |  |  |  |
+| [Zajac, Peter](zajac-peter-148.md) | - | Národná rada | Bratislavský | in the source: term 2, 5 | 24 |  |  |  |
+| [Zajačik, Vladimír](zajacik-vladimir-1095.md) | - | Národná rada | Košický | in the source: term 8 | 131 |  |  |  |
+| Zala, Boris | SMER - SD | Národná rada | Bratislavský | in the source: term 1, 3, 4 |  |  |  |  |
+| [Žarnay, Oto](zarnay-oto-908.md) | - | Národná rada | Košický | in the source: term 7 | 183 |  |  |  |
+| [Želiezka, Ľubomír](zeliezka-lubomir-775.md) | SMER - SD | Národná rada | Trenčiansky | in the source: term 5, 6, 7 | 311 |  |  |  |
+| [Zelník, Štefan](zelnik-stefan-149.md) | SNS | Národná rada | Žilinský | in the source: term 2, 4, 5, 7 | 214 |  |  |  |
+| [Zemanová, Anna](zemanova-anna-969.md) | SaS | Národná rada | Bratislavský | in the source: term 7, 8 | 330 |  |  |  |
+| [Žiak, Miroslav](ziak-miroslav-1098.md) | - | Národná rada | Trenčiansky | in the source: term 8 | 96 |  |  |  |
 | [Žiga, Peter](ziga-peter-691.md) | HLAS - SD | Národná rada | Košický | in the source: term 4, 5, 6, 7, 8, 9 | 949 |  |  | 5 area(s) |
-| [Zimenová, Zuzana](zimenova-zuzana-983.md) | SaS | Národná rada | Trnavský |  | 165 |  |  |  |
-| [Žitňanská, Jana](zitnanska-jana-776.md) | - | Národná rada | Bratislavský |  | 218 |  |  | 1 area(s) (1 auto) |
-| [Žitňanská, Lucia](zitnanska-lucia-692.md) | - | Národná rada | Bratislavský |  | 203 |  |  |  |
-| [Zmajkovičová, Renáta](zmajkovicova-renata-297.md) | SMER - SD | Národná rada | Trnavský |  | 135 |  |  |  |
-| [Zvarová Bašistová, Alena](zvarova-basistova-alena-959.md) | SNS | Národná rada | Košický |  | 183 |  |  |  |
-| [Zvonár, Ján](zvonar-jan-690.md) | SMER - SD | Národná rada | Bratislavský |  | 7 |  |  |  |
+| [Zimenová, Zuzana](zimenova-zuzana-983.md) | SaS | Národná rada | Trnavský | in the source: term 7 | 165 |  |  |  |
+| [Žitňanská, Jana](zitnanska-jana-776.md) | - | Národná rada | Bratislavský | in the source: term 5, 6, 8 | 218 |  |  | 1 area(s) (1 auto) |
+| [Žitňanská, Lucia](zitnanska-lucia-692.md) | - | Národná rada | Bratislavský | in the source: term 4, 5, 6, 7 | 203 |  |  |  |
+| [Zmajkovičová, Renáta](zmajkovicova-renata-297.md) | SMER - SD | Národná rada | Trnavský | in the source: term 3, 4, 5, 6 | 135 |  |  |  |
+| [Zvarová Bašistová, Alena](zvarova-basistova-alena-959.md) | SNS | Národná rada | Košický | in the source: term 7 | 183 |  |  |  |
+| [Zvonár, Ján](zvonar-jan-690.md) | SMER - SD | Národná rada | Bratislavský | in the source: term 4, 5 | 7 |  |  |  |
 
 ## Votes against their party's majority on our ground
 
@@ -958,5 +958,5 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 - Positions on votes from 2010 to 2024 that the Národná rada's own pages were not read for: Vladimír Müller, National Council of Slovak Republic Parliamentary Voting Dataset (2002 - 2024), Zenodo, doi:10.5281/zenodo.18818472, CC BY 4.0, each vote stored only where its totals agree with the Národná rada's open data. Speeches of 2010 to 2023: SVKCorp, Michal Mochtak, Zenodo doi:10.5281/zenodo.7020474, CC BY 4.0, and SloPal (NaiveNeuron), CC BY 4.0.
 - 5CA placement: the country's 5CA sheets (data/5ca/sk-5ca-*.csv, src/country5ca.py), from votes a named person signed off; where none places the member, from SPEECH READINGS, the free session judge's reading of their own speeches and questions (src/stance_pass.py), and then from AUTOMATIC verdicts, neither signed off.
 - Party line: no whip line is published here, so it is DERIVED from each roll call (src/party_line.py): the side most of the party's members who voted Yes or No took, for parties of three or more on that vote, ties left out, members with no group line never counted; only where the party is the party at the vote. 'Against their party's majority' marks a recorded Yes or No the other way; a free vote or an allowed split looks the same.
-- Length of service: the parliament's own record of each member's periods (src/member_service.py; sk-terms read 12 October 2026: which electoral terms each member sat in (terms 1 to 9; the source gives no seat dates)). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
+- Length of service: the parliament's own record of each member's periods (src/member_service.py; sk-terms read 10 November 2026: which electoral terms each member sat in (terms 1 to 9; the source gives no seat dates)). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

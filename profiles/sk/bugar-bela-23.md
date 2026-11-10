@@ -9,7 +9,8 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (sk-terms, 12 October 2026: which electoral terms each member sat in (terms 1 to 9; the source gives no seat dates)): nothing is said about this member's service.
+- **Terms in the source:** term 1, MOST-HÍD; term 2, MOST-HÍD; term 3, MOST-HÍD; term 4, MOST-HÍD; term 5, MOST-HÍD; term 6, MOST-HÍD; term 7, MOST - HÍD (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** which electoral terms each member sat in (terms 1 to 9; the source gives no seat dates). Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
