@@ -127,6 +127,8 @@ class StoreSideTests(unittest.TestCase):
             CREATE INDEX t_s ON t (s);
             INSERT INTO t VALUES (1, 5, 1.5, 'a', x'00ff'), (2, 'not a number', 2, 'b' || char(0) || 'c', NULL);
             CREATE TABLE _private (a);
+            CREATE TABLE api_spend (a);
+            CREATE TABLE looker_campaigns (a);
         """)
         c.commit()
         c.close()
@@ -136,7 +138,8 @@ class StoreSideTests(unittest.TestCase):
         with self.assertRaises(sqlite3.OperationalError):
             self.store.execute("INSERT INTO t (id) VALUES (3)")
 
-    def test_tables_skip_underscored_names(self):
+    def test_tables_skip_underscored_and_hidden_names(self):
+        # api_spend and looker_campaigns stay in the store but never reach the MCP.
         self.assertEqual(mcp_sync.store_tables(self.store), ["t"])
 
     def test_a_column_keeps_its_type_only_when_every_value_fits(self):

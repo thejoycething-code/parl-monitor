@@ -61,6 +61,12 @@ LOAD_SUFFIX = "__load"
 # Bookkeeping tables live in pm beside the copies; a store table can never be
 # named like them (SQLite names starting with an underscore are not used).
 OWN = ("_tables", "_sync_runs", "_fiveca", "_profiles", "_editions")
+# Store tables the MCP never sees (Chris, 10 November 2026). They stay in the
+# store for the jobs that use them; a table added here is dropped from pm at
+# the next sync, like one the store no longer has.
+#   api_spend         the pipeline's own ledger of paid AI calls
+#   looker_campaigns  CitizenGO's campaign results from Looker (make_briefs.py)
+HIDDEN = ("api_spend", "looker_campaigns")
 PLACEMENTS = ("++", "+", "0", "-", "--")
 CSV_FIELD_LIMIT = 50 * 1024 * 1024
 
@@ -79,7 +85,7 @@ def q(name):
 def store_tables(conn):
     return [r[0] for r in conn.execute(
         "SELECT name FROM sqlite_master WHERE type = 'table' AND name NOT LIKE 'sqlite_%' "
-        "AND name NOT LIKE '\\_%' ESCAPE '\\' ORDER BY name")]
+        "AND name NOT LIKE '\\_%' ESCAPE '\\' ORDER BY name") if r[0] not in HIDDEN]
 
 
 def fingerprint(conn, table):
