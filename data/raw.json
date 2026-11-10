@@ -2383,7 +2383,7 @@
       "sha256": "4d32f99bce4a95fde0d7a85b4dc34a87b356fcb35a3386028091cb4328717d06"
     },
     "2026-10-30": {
-      "bytes": 333981918,
+      "bytes": 333937611,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
@@ -2476,8 +2476,8 @@
       ],
       "files": 3248,
       "published_by": "local",
-      "published_utc": "2026-11-10T05:27:37Z",
-      "sha256": "79d2df79fd59275676e102e2c894a0b7133e9d50574b0b2f57e9f9a795bcfbd7"
+      "published_utc": "2026-11-10T05:44:18Z",
+      "sha256": "48f1abbe7b7caa64f32c437f9c0ebb8e105f459d1a07d14b3a9fc31c2ba7d0d7"
     },
     "2026-10-31": {
       "bytes": 171151771,
@@ -2728,7 +2728,7 @@
       "sha256": "1176d02ffc2548f47d431b8f5c1c576838a9d1adc6e5d8ec8684118a4573d891"
     },
     "2026-11-03": {
-      "bytes": 40933570,
+      "bytes": 40994748,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
@@ -2805,8 +2805,8 @@
       ],
       "files": 3968,
       "published_by": "local",
-      "published_utc": "2026-11-10T05:27:37Z",
-      "sha256": "5706eb0b5f48328ad40416657706523b40448d19e42079ba006ccf0ca597337d"
+      "published_utc": "2026-11-10T05:44:18Z",
+      "sha256": "4ff0f030e510bdf3f60315f1f39932c7aba29b65abfe235c3eb639f5c9b2d3ad"
     },
     "2026-11-04": {
       "bytes": 21493845,
