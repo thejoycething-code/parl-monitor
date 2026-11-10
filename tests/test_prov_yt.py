@@ -99,6 +99,38 @@ class Roster(unittest.TestCase):
 
 
 
+class ThirtyFifthLists(unittest.TestCase):
+    """The 35th Legislature's V&P lists (May 2021 on, from the Mini's store
+    on 10 November 2026): 'Clarke, N.' and 'Clarke, Y.' (two Clarkes), the
+    two-word 'Van Bibber', and a heading under the NAYs ('SPEAKER'S
+    STATEMENT', 'CASTING VOTE') that is not a name."""
+
+    def setUp(self):
+        with gzip.open(os.path.join(FIX, "yt_past_members.html.gz"), "rt", encoding="utf-8") as fh:
+            html = fh.read()
+        self.conn = db.init_db(db.connect(":memory:"))
+        ctx = Context(self.conn, _Client({yt.PAST_MEMBERS: html}), "yt", log=lambda *a: None)
+        yt.fetch_past_members(ctx, 35)
+        self.res = yt.make_resolver(self.conn)
+
+    def test_initialled_and_two_word_surnames_are_one_label_each(self):
+        vocab = self.res.surname_vocab()
+        yea = pn.split_name_run(["Silver Clarke, N. White", "McPhee McLean Blake"], vocab)
+        nay = pn.split_name_run(["Dixon Cathers Istchenko", "Clarke, Y. Van Bibber"], vocab)
+        self.assertEqual(yea, ["Silver", "Clarke, N.", "White", "McPhee", "McLean", "Blake"])
+        self.assertEqual(nay, ["Dixon", "Cathers", "Istchenko", "Clarke, Y.", "Van Bibber"])
+        keys = [self.res.resolve(l, "2021-05-13", 35)[0] for l in yea + nay]
+        self.assertEqual(keys[1], "nils-clarke")
+        self.assertEqual(keys[-2:], ["yvonne-clarke", "geraldine-van-bibber"])
+        self.assertTrue(all(keys))
+
+    def test_a_heading_ends_the_list(self):
+        tokens = pn.vocab_tokens(self.res.surname_vocab())
+        lines = ["Dixon Cathers", "7", "CASTING VOTE", "The Speaker voted"]
+        names, total, _i = yt._take_list(lines, 0, tokens)
+        self.assertEqual((names, total), (["Dixon Cathers"], 7))
+
+
 class PastMembers(unittest.TestCase):
     def setUp(self):
         with gzip.open(os.path.join(FIX, "yt_past_members.html.gz"), "rt", encoding="utf-8") as fh:
