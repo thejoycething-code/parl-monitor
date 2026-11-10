@@ -1398,3 +1398,59 @@ class TardifByExclusionTests(unittest.TestCase):
                                                  division_key="qc-42-2-2022-02-09-225")
         self.assertFalse(ok)
         self.assertIsNone(votes[1]["member_key"])
+
+
+class ConsentedVoteTests(unittest.TestCase):
+    """11 June 2026, vote no. 60 (Bill 10): announced 102 Pour, then the
+    House consented to record the member for l'Acadie's "pour"; the annex
+    lists 103 and the reviewed total follows it."""
+
+    KEY = "qc-43-3-2026-06-11-60"
+
+    def test_the_consented_vote_replaces_the_announced_total(self):
+        total, note = pn.ReviewedDivisions.load("qc").total(self.KEY, "Yea", 102)
+        self.assertEqual(total, 103)
+        self.assertIn("replaces the record's printed 102", note)
+
+    def test_a_reprinted_body_is_left_alone(self):
+        total, note = pn.ReviewedDivisions.load("qc").total(self.KEY, "Yea", 103)
+        self.assertEqual(total, 103)
+        self.assertIn("not used", note)
+
+
+class GroupPositionTests(unittest.TestCase):
+    """10 December 2021, vote no. 185 (Bill 5): the annex prints all 116
+    under POUR; the Journal records PLQ, QS and PQ contre (group vote)."""
+
+    KEY = "qc-42-2-2021-12-10-185"
+
+    class Stub:
+        def resolve(self, name, date, legislature=None, document=None, lazy=True):
+            return "k" + name, "stub"
+
+    def annex(self, extra_plq=0):
+        caq = ["M{0} (CAQ)".format(i) for i in range(72)] + ["Ouellette (IND)"]
+        opp = ["P{0} (PLQ)".format(i) for i in range(27 + extra_plq)] + \
+              ["Q{0} (QS)".format(i) for i in range(10)] + ["R{0} (PQ)".format(i) for i in range(6)]
+        names = caq + opp
+        return {"heading": "Sur la motion de M. Girard", "labels": {"Yea": names}, "counts": {"Yea": len(names)}}
+
+    def body(self):
+        return {"number": "185", "totals": {"Yea": 73, "Nay": 43, "Abstain": 0}}
+
+    def test_the_groups_the_journal_records_against_are_moved(self):
+        votes, ok, note, _ = qc.resolve_division(self.body(), self.annex(), self.Stub(), "2021-12-10", 42,
+                                                 reviewed=pn.ReviewedDivisions.load("qc"), division_key=self.KEY)
+        self.assertTrue(ok, note)
+        nay = [v["raw_label"] for v in votes if v["position"] == "Nay"]
+        self.assertEqual(len(nay), 43)
+        self.assertNotIn("Ouellette (IND)", nay)
+        self.assertIn("PLQ/PQ/QS as Nay", note)
+
+    def test_nothing_moves_when_the_count_differs(self):
+        votes, ok, note, _ = qc.resolve_division(self.body(), self.annex(extra_plq=1), self.Stub(), "2021-12-10",
+                                                 42, reviewed=pn.ReviewedDivisions.load("qc"),
+                                                 division_key=self.KEY)
+        self.assertFalse(ok)
+        self.assertIn("reviewed group position not used", note)
+        self.assertFalse([v for v in votes if v["position"] == "Nay"])

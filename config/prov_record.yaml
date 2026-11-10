@@ -1479,6 +1479,28 @@ provinces:
           The second vote of the day, printed "Identique au vote n° 404" in
           the annex; the Journal's second roll call reads the same 20 CAQ
           members as abstaining and proclaims 89-0-20.
+    # group_positions (10 November 2026): a group vote (order of 14
+    # September 2021) whose annex prints the whole House under one heading;
+    # the groups the Journal records on the other side are moved, by printed
+    # party, while exactly `count` of their names stand under the heading.
+    group_positions:
+      - division: qc-42-2-2021-12-10-185
+        printed_position: Yea
+        position: Nay
+        groups: [PLQ, QS, PQ]
+        count: 43
+        document: https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_179429&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz
+        hansard: https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/42-2/journal-debats/20211210/315257.html
+        quoted: "M. Caire : Pour. Le Vice-Président (M. Picard) : Mme la députée de Vaudreuil? Mme Nichols : Contre. Le Vice-Président (M. Picard) : M. le député de Jean-Lesage? M. Zanetti : Contre. Le Vice-Président (M. Picard) : M. le leader du troisième groupe d'opposition? M. Ouellet : Contre. ... M. Caire : Oui. M. le député de Chomedey a indiqué vouloir voter pour."
+        why: >-
+          Vote no. 185 is the adoption of Bill 5 (fiscal measures of the
+          25 March 2021 budget). The PV body prints "Pour : 73 Contre : 43
+          Abstention : 0", as for the report stage (no. 184) just before;
+          the annex prints all 116 members under POUR. The Journal records
+          the group votes: CAQ and the member for Chomedey pour, the
+          Liberals (PLQ), Québec solidaire and the Parti québécois contre,
+          which is the 73-43 of the body and the same split the annex
+          prints for no. 184.
     bill_corrections:
       - division: qc-42-2-2021-11-30-116
         printed_bill: "192"
@@ -1534,6 +1556,21 @@ provinces:
         hansard: https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/43-1/journal-debats/20240926/389187.html
         quoted: "Le Secrétaire : Pour : 32 Contre : 72 Abstentions : 1"
         why: "The same division and announcement as the Yea entry above."
+      - division: qc-43-3-2026-06-11-60
+        position: Yea
+        total: 103
+        replaces: 102
+        document: https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_222293&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz
+        hansard: https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/43-3/journal-debats/20260611/437307.html
+        quoted: "M. Tanguay : ... nous aimerions, de consentement, pouvoir enregistrer le vote «pour» du collègue de l'Acadie quant à l'adoption finale du projet de loi n° 10 qui a eu lieu un peu plus tôt. Le Vice-Président (M. Benjamin) : Consentement? Consentement."
+        why: >-
+          Vote no. 60 is the final adoption of Bill 10 (ticket resale). The
+          Secretary General announced "Pour : 102 Contre : 1 Abstentions : 1"
+          and the PV body prints the same; the annex lists 103 Pour, Morin
+          (PLQ) among them. Later that sitting the House consented to record
+          the "pour" vote of the member for l'Acadie on this adoption, so the
+          annex's 103 is the corrected count and the body keeps the figure
+          announced before it (checked 10 November 2026).
     # Bare surnames the annex prints while a homonym sits, settled by the
     # Journal des debats roll call of the SAME division (the Secretary reads
     # every member by surname and riding before the electronic vote of

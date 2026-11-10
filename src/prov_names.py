@@ -493,6 +493,12 @@ _DIVISION_FACT_FIELDS = {
     # moved to the position the proclaimed result and the Journal show.
     "list_positions": ("division", "printed_position", "position", "count", "document", "hansard",
                        "quoted", "why"),
+    # 10 November 2026: during Quebec's group votes (14 September 2021
+    # order) the leaders answer for their groups; where the annex prints the
+    # whole House under one heading, the members of the groups the Journal
+    # records on the other side are moved there, by printed party.
+    "group_positions": ("division", "printed_position", "position", "groups", "count", "document",
+                        "hansard", "quoted", "why"),
 }
 REVIEWED = "reviewed, config/prov_record.yaml"
 
@@ -561,6 +567,30 @@ class ReviewedDivisions:
             return a["position"], "the record prints these {0} under {1}; Hansard reads them as {2} " \
                                   "({3!r}; {4})".format(count, printed_position, a["position"], quoted, REVIEWED)
         return printed_position, None
+
+    def group_position(self, division_key, labels, party):
+        """(labels, notes): `labels` with the members of reviewed GROUPS moved
+        from the printed position to the one the Journal records, for ONE
+        division. `party(label)` is the party as printed. Applied only while
+        exactly `count` printed names of those groups stand under
+        `printed_position`; otherwise nothing moves and the note says so."""
+        notes = []
+        for a in self.facts(division_key).get("group_positions", []):
+            frm, to, groups = a["printed_position"], a["position"], set(a["groups"])
+            names = list(labels.get(frm) or [])
+            moving = [n for n in names if party(n) in groups]
+            if len(moving) != int(a["count"]) or labels.get(to):
+                notes.append("reviewed group position not used: the record prints {0} name(s) of {1} under "
+                             "{2}, not {3}".format(len(moving), "/".join(sorted(groups)), frm, a["count"]))
+                continue
+            quoted = " ".join(str(a["quoted"]).split())
+            labels = dict(labels)
+            labels[frm] = [n for n in names if party(n) not in groups]
+            labels[to] = moving
+            notes.append("the record prints all under {0}; the Journal records {1} as {2}, so their {3} "
+                         "member(s) are moved ({4!r}; {5})".format(frm, "/".join(sorted(groups)), to,
+                                                                   len(moving), quoted, REVIEWED))
+        return labels, notes
 
     def bill(self, division_key, printed):
         """(number, note): the reviewed bill for a division whose record
