@@ -71,6 +71,7 @@ READERS = {
     "nb": "src.ingest.prov_nb_hansard",
     "ns": "src.ingest.prov_ns_hansard",
     "yt": "src.ingest.prov_yt_hansard",
+    "nt": "src.ingest.prov_nt_hansard",
 }
 NOT_BUILT = {}
 # The step heartbeat (tools/coverage.py AWAITING_FIRST_RUN): stamped into

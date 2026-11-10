@@ -1,0 +1,171 @@
+"""Northwest Territories: members from the Hansard cover, recorded votes by
+constituency (src/ingest/prov_nt.py). Fixture: the unedited Hansard of 6
+November 2026 (1st Session, Day 109, 20th Assembly), as prov_fetch.pdf_text
+reads it, and the first page of the Hansard listing."""
+
+import gzip
+import os
+import sys
+import unittest
+from unittest import mock
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+from src import db, prov_store as ps  # noqa: E402
+from src.http import FetchError  # noqa: E402
+from src.ingest import prov_nt as nt  # noqa: E402
+from src.prov_fetch import Context  # noqa: E402
+
+FIX = os.path.join(ROOT, "tests", "fixtures", "prov")
+DAY_URL = nt.BASE + "/sites/default/files/hansard/2026-11/109HN261106.pdf"
+
+
+def fxz(name):
+    with gzip.open(os.path.join(FIX, name), "rt", encoding="utf-8") as fh:
+        return fh.read()
+
+
+def day_text():
+    return fxz("nt_hansard_261106.txt.gz")
+
+
+class _Client:
+    user_agent = "CitizenGO-ParlMonitor/1.0 (contact: test)"
+    throttle = 1.1
+
+    def __init__(self, pages):
+        self.pages, self.asked, self.host_throttles = pages, [], {}
+
+    def set_host_throttle(self, host, seconds):
+        self.host_throttles[host] = max(seconds, self.host_throttles.get(host, 0))
+
+    def get_text(self, url, feed, slug, archive=True, fallback_encoding=None):
+        self.asked.append(url)
+        if url not in self.pages:
+            raise FetchError(url, feed, slug, 1, "HTTP Error 404: Not Found")
+        return self.pages[url]
+
+    def get_bytes(self, url, feed, slug, archive=True):
+        self.asked.append(url)
+        if url not in self.pages:
+            raise FetchError(url, feed, slug, 1, "HTTP Error 404: Not Found")
+        page = self.pages[url]
+        return page if isinstance(page, bytes) else page.encode()
+
+
+class Listing(unittest.TestCase):
+    def test_days_and_pdfs(self):
+        days = nt.list_days(fxz("nt_hansard_listing_p0.html.gz"))
+        self.assertEqual(len(days), 50)
+        self.assertEqual(days[0], {"date": "2026-11-06", "url": DAY_URL})
+
+
+class Cover(unittest.TestCase):
+    def test_members_and_speaker(self):
+        text = day_text()
+        self.assertEqual(nt.session_of(text), (20, 1))
+        cover = nt.parse_cover(text)
+        self.assertEqual(cover["speaker"]["key"], "shane-thompson")
+        self.assertEqual(len(cover["members"]), 17)       # 19 seats, one vacant: 17 and the Speaker
+        by_key = {m["key"]: m for m in cover["members"]}
+        # A name over two lines, and a constituency whose ')' the PDF drops.
+        self.assertEqual(by_key["jane-weyallon-armstrong"]["riding"], "Monfwi")
+        self.assertEqual(by_key["sheryl-yakeleya"]["riding"], "Dehcho")
+        self.assertEqual(by_key["r-j-simpson"]["riding"], "Hay River North")
+
+    def test_constituency_spelling(self):
+        r = nt.CoverResolver(nt.parse_cover(day_text()))
+        self.assertEqual(r.resolve("Deh Cho")[0], "sheryl-yakeleya")
+        self.assertEqual(r.resolve("Tu Nedhe -Wiilideh")[0], "richard-edjericon")
+        self.assertEqual(r.resolve("Yellowkni fe South")[0], "caroline-wawzonek")
+        self.assertIsNone(r.resolve("Nowhere")[0])
+
+
+class Votes(unittest.TestCase):
+    def setUp(self):
+        self.text = day_text()
+        self.divs = nt.parse_votes(self.text)
+        self.resolver = nt.CoverResolver(nt.parse_cover(self.text))
+
+    def test_six_divisions_all_tally(self):
+        self.assertEqual([(d["yeas"], d["nays"], d["abstentions"]) for d in self.divs],
+                         [(17, 0, 0), (16, 0, 0), (8, 0, 6), (9, 0, 6), (9, 0, 6), (16, 0, 0)])
+        for d in self.divs:
+            votes, ok, note = nt.resolve_division(d, self.resolver)
+            self.assertTrue(ok, (d["seq"], note))
+
+    def test_one_list_for_opposed_and_abstaining(self):
+        # "All those opposed, please stand. All those abstaining, please
+        # stand." then ONE list: the result gives zero opposed, 6 abstaining.
+        d = self.divs[2]
+        votes, ok, _ = nt.resolve_division(d, self.resolver)
+        abst = {v["member_key"] for v in votes if v["position"] == "Abstain"}
+        self.assertIn("caroline-wawzonek", abst)
+        self.assertEqual(len(abst), 6)
+        self.assertEqual(d["question"], "MOTION 98-20(1): NORTHWEST TERRITORIES DOMESTIC ENERGY PRODUCTION "
+                                        "AND USE IN THE NORTHWEST TERRITORIES")
+
+    def test_bill_and_stage(self):
+        self.assertEqual((self.divs[4]["bill_number"], self.divs[4]["stage"]), ("66", "Second Reading"))
+        self.assertEqual((self.divs[5]["bill_number"], self.divs[5]["stage"]), ("67", "Third Reading"))
+        self.assertIn("FERTILITY", self.divs[3]["question"])
+        self.assertIn("WHEREAS", self.divs[3]["motion_text"])
+
+    def test_both_sides_one_list_is_a_gap(self):
+        text = ("YELLOWKNIFE, NORTHWEST TERRITORIES\nMR. SPEAKER: All those in favour, please stand.\n"
+                "RECORDED VOTE\nCLERK OF THE HOUSE (Mr. Glen Rutland): The Member for Sahtu.\n"
+                "MR. SPEAKER: All those opposed, please stand. All those abstaining, please stand.\n"
+                "CLERK OF THE HOUSE (Mr. Glen Rutland): The Member for Monfwi. The Member for Frame Lake.\n"
+                "MR. SPEAKER: The results of the recorded vote: 1 in favour, 1 opposed, 1 abstaining.")
+        (d,) = nt.parse_votes(text)
+        self.assertIn("both", d["problem"])
+
+
+class Collect(unittest.TestCase):
+    def test_collect_stores_the_day(self):
+        conn = db.init_db(db.connect(":memory:"))
+        pages = {nt.BASE + "/robots.txt": "User-agent: *\nDisallow: /admin\n",
+                 nt.LISTING: fxz("nt_hansard_listing_p0.html.gz"),
+                 DAY_URL: b"%PDF-1.7 stand-in: pdf_text is mocked"}
+        ctx = Context(conn, _Client(pages), "nt", since="2026-11-06", until="2026-11-06", log=lambda *a: None)
+        with mock.patch.object(nt, "pdf_text", return_value=day_text()):
+            stats = nt.collect(ctx)
+        self.assertEqual((stats["days_read"], stats["divisions"], stats["tally_gaps"]), (1, 6, 0), ctx.gaps)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM prov_members WHERE prov='nt' AND sitting=1")
+                         .fetchone()[0], 18)
+        self.assertEqual(conn.execute("SELECT position FROM prov_votes WHERE division_key=? AND member_key=?",
+                                      (ps.division_key("nt", 20, 1, "2026-11-06", 3), "kieron-testart"))
+                         .fetchone()[0], "Yea")
+        self.assertIsNone(ps.sitting_over_seats(conn, "nt"))
+        with mock.patch.object(nt, "pdf_text", return_value=day_text()):
+            again = nt.collect(Context(conn, _Client(pages), "nt", since="2026-11-06", until="2026-11-06",
+                                       log=lambda *a: None))
+        self.assertEqual(again["days_read"], 0)
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+
+class Speeches(unittest.TestCase):
+    def test_turns_and_resolution(self):
+        from src import prov_classify as pc, prov_speeches as sp
+        from src.ingest import prov_nt_hansard as h
+        conn = db.init_db(db.connect(":memory:"))
+        pages = {nt.BASE + "/robots.txt": "User-agent: *\nDisallow: /admin\n",
+                 DAY_URL: b"%PDF-1.7 stand-in: pdf_text is mocked"}
+        ctx = Context(conn, _Client(pages), "nt", log=lambda *a: None)
+        day = {"key": "nt-2026-11-06", "date": "2026-11-06", "url": DAY_URL, "document": DAY_URL}
+        with mock.patch.object(nt, "pdf_text", return_value=day_text()):
+            turns, problems = h.read_day(ctx, day)
+        self.assertEqual((day["legislature"], day["session"]), (20, 1))
+        labels = [t["label"] for t in turns]
+        self.assertIn("MR. HAWKINS", labels)
+        self.assertNotIn("CLERK OF THE HOUSE", " ".join(labels))
+        hawkins = next(t for t in turns if t["label"] == "MR. HAWKINS")
+        self.assertEqual(hawkins["hint"], "Robert Hawkins")
+        got = sp.store_day(ctx, day, turns, h.resolver(ctx), pc.load_taxonomy(), pc.load_watchlist("nt"))
+        self.assertEqual(got["members"], got["resolved"], got)
+        subjects = {t["subject"] for t in turns if t["subject"]}
+        self.assertIn("MOTION 100-20(1): MEDICAL TRAVEL COVERAGE FOR FERTILITY TREATMENTS", subjects)

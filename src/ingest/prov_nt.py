@@ -1,0 +1,438 @@
+"""Northwest Territories Legislative Assembly: members and recorded votes.
+
+Driven by tools/prov_collect.py --prov nt (10 November 2026). Scope:
+docs/canada-provinces-scope.md (Northwest Territories). Christopher skipped
+NWT and Nunavut on 2 October 2026 and asked on 10 November 2026 to "build
+the current gaps", which named them.
+
+A CONSENSUS LEGISLATURE. There are no parties: every member is elected as an
+independent and Cabinet is chosen by the whole House. Party is stored empty,
+never guessed; recorded votes are called by CONSTITUENCY, never by name.
+
+THE SOURCE. /documents-proceedings/hansard lists every sitting day, newest
+first, 50 a page (?page=N), each with its Hansard PDF linked as "Download the
+PDF document for Friday, November 6, 2026" (2023 on: /sites/default/files/
+hansard/<yyyy-mm>/<day>HN<yymmdd>.pdf; earlier: /sites/default/files/legacy/
+hn<yymmdd>.pdf). File names are taken from the listing, never built. The
+Votes and Proceedings are scans with no text layer, so the Hansard is the
+record of a vote.
+
+  * THE DAY'S MEMBERS. Page 2 of every Hansard prints the members of the
+    Assembly that day, a name over its constituency: "Hon. Caitlin
+    Cleveland / (Kam Lake)", "Mrs. Jane Weyallon / Armstrong / (Monfwi)".
+    That list is the day's roster: the member_key is the slug of the name,
+    the term the Assembly the cover names ("1st Session Day 109 20th
+    Assembly"). The Speaker is printed above the line and does not vote.
+  * DIVISIONS. "RECORDED VOTE", then the Clerk reading "The Member for
+    Range Lake. The Member for Monfwi. ..." for those in favour, then the
+    Speaker calling those opposed and those abstaining, each answered by
+    the Clerk's list, and the result: "Results of the vote: 17 in favour,
+    zero opposed, zero abstentions" (worded several ways). When the Speaker
+    calls the opposed and the abstaining together and the Clerk reads ONE
+    list, it belongs to the side the result gives members; with members on
+    both sides and one list, the division is a gap. A constituency resolves
+    against the same day's cover (spaces, dashes and case ignored: the
+    Clerk's "Deh Cho" is the cover's "Dehcho"); the printed result is the
+    tally check.
+  * BILLS. Not collected yet: a division names its bill from the Hansard
+    ("BILL 59: ...", "Bill 66 has been read a second time").
+"""
+
+from __future__ import annotations
+
+import datetime
+import re
+from urllib.parse import urljoin
+
+from src import prov_classify as pc, prov_names as pn, prov_store as ps
+from src.prov_fetch import Unreadable, pdf_text
+
+PROV = "nt"
+CURRENT_SESSION = "20-1"
+DATE_DRIVEN = True
+DEFAULT_WINDOW_DAYS = 60
+BASE = "https://www.ntlegislativeassembly.ca"
+LISTING = BASE + "/documents-proceedings/hansard"
+MAX_LISTING_PAGES = 60
+
+MONTHS = ("january", "february", "march", "april", "may", "june", "july", "august",
+          "september", "october", "november", "december")
+ORDINAL = re.compile(r"(\d+)(?:st|nd|rd|th)")
+
+
+def parse_session(code):
+    leg, sess = str(code).split("-")
+    return int(leg), int(sess)
+
+
+def long_date(text):
+    m = re.search(r"([A-Za-z]+)\s+(\d{1,2}),\s*(\d{4})", text or "")
+    if not m or m.group(1).lower() not in MONTHS:
+        return None
+    return datetime.date(int(m.group(3)), MONTHS.index(m.group(1).lower()) + 1, int(m.group(2))).isoformat()
+
+
+# -- the listing --------------------------------------------------------------
+
+_DAY_LINK = re.compile(r'href="([^"]+\.pdf)"[^>]*aria-label="Download the PDF document for ([^"]+)"', re.I)
+
+
+def list_days(html):
+    """[{date, url}] from one listing page, in page order (newest first)."""
+    out, seen = [], set()
+    for href, label in _DAY_LINK.findall(html or ""):
+        date = long_date(label)
+        url = urljoin(BASE, href)
+        if date and url not in seen:
+            seen.add(url)
+            out.append({"date": date, "url": url})
+    return out
+
+
+def listed_days(ctx, since, until):
+    """Every listed day in [since, until], oldest first: pages are read
+    until one ends before `since`."""
+    found = []
+    for page in range(MAX_LISTING_PAGES):
+        url = LISTING + ("?page={0}".format(page) if page else "")
+        html = ctx.text(url, "hansard-listing-{0}".format(page))
+        if html is None:
+            break
+        rows = list_days(html)
+        if not rows:
+            if page == 0:
+                ctx.gap("nt Hansard: no sitting day parsed from {0}".format(url))
+            break
+        found += [r for r in rows if since <= r["date"] <= until]
+        if min(r["date"] for r in rows) < since:
+            break
+    return sorted(found, key=lambda r: (r["date"], r["url"]))
+
+
+# -- one day's Hansard ------------------------------------------------------------
+
+_SESSION = re.compile(r"(\d+)(?:st|nd|rd|th)\s+Session\b.*?(\d+)(?:st|nd|rd|th)\s+Assembly", re.I | re.S)
+_TITLE = re.compile(r"^(Hon\.|Mr\.|Ms\.|Mrs\.|Miss|Dr\.)\s+(.*)$")
+_FRONT_END = re.compile(r"^(?:_{5,}|Officers\b)")
+
+
+def session_of(text):
+    m = _SESSION.search((text or "")[:600])
+    return (int(m.group(2)), int(m.group(1))) if m else (None, None)
+
+
+def slug(name):
+    return re.sub(r"[^a-z0-9]+", "-", pn.fold(name)).strip("-")
+
+
+def riding_key(riding):
+    """'Deh Cho', 'Dehcho', 'Tu Nedhe -Wiilideh', 'Yellowkni fe South' all
+    folded to letters only."""
+    return re.sub(r"[^a-z]", "", pn.fold(riding or ""))
+
+
+def parse_cover(text):
+    """{'speaker': member or None, 'members': [member]} from the members page
+    of a day's Hansard: member = {key, name, given, surname, riding}."""
+    lines = [l.strip() for l in (text or "").splitlines()]
+    try:
+        start = next(i for i, l in enumerate(lines) if l.startswith("Members of the Legislative Assembly"))
+    except StopIteration:
+        return {"speaker": None, "members": []}
+    out, speaker, rule_seen = [], None, False
+    i = start + 1
+    while i < len(lines):
+        line = lines[i]
+        if _FRONT_END.match(line):
+            if rule_seen or line.startswith("Officers"):
+                if line.startswith("Officers") or out:
+                    break
+            rule_seen = True
+            i += 1
+            continue
+        m = _TITLE.match(line)
+        if not m:
+            i += 1
+            continue
+        name = [m.group(2).strip()]
+        j = i + 1
+        while j < len(lines) and lines[j] and not lines[j].startswith("(") and not _TITLE.match(lines[j]) \
+                and len(name) < 3 and re.fullmatch(r"[A-Z][A-Za-z'’.\-]+(?:\s+[A-Z][A-Za-z'’.\-]+)*", lines[j]):
+            name.append(lines[j])
+            j += 1
+        if j >= len(lines) or not lines[j].startswith("("):
+            i += 1
+            continue
+        riding = lines[j].strip("() ")
+        full = re.sub(r"\s+", " ", " ".join(name)).strip()
+        words = full.split()
+        member = {"key": slug(full), "name": full, "given": words[0],
+                  "surname": " ".join(words[1:]) or words[0], "riding": riding}
+        if not rule_seen and speaker is None:
+            speaker = member
+        else:
+            out.append(member)
+        i = j + 1
+    return {"speaker": speaker, "members": out}
+
+
+_WORDS = {"zero": 0, "nil": 0, "none": 0, "no": 0, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5,
+          "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "eleven": 11, "twelve": 12,
+          "thirteen": 13, "fourteen": 14, "fifteen": 15, "sixteen": 16, "seventeen": 17,
+          "eighteen": 18, "nineteen": 19}
+
+
+def count_value(word):
+    w = (word or "").strip().lower()
+    return int(w) if w.isdigit() else _WORDS.get(w)
+
+
+_N = r"(\d{1,2}|[a-z]+)"
+_RESULT = re.compile(r"results?\s+of\s+the\s+(?:recorded\s+)?vote\s*(?:are|is|:|,)?\s*" + _N +
+                     r"\s+(?:in\s+favou?r|for|yeas?)\s*,\s*" + _N + r"\s+(?:opposed|against|nays?)\s*,?\s*"
+                     r"(?:and\s+)?" + _N + r"\s+(?:abstention|abstain|abstaining|abstained)", re.I)
+_HEAD = re.compile(r"RECORDED\s+VOTE")
+_CLERK = re.compile(r"(?:DEPUTY\s+|LAW\s+)?CLERK(?:\s+OF\s+THE\s+(?:HOUSE|COMMITTEE))?\s*(?:\([^)]*\))?\s*:")
+_MEMBER = re.compile(r"The\s+Member\s+(?:for|from)\s+(?:the\s+)?([A-Z][^.]{1,40}?)\s*\.")
+_LABEL = re.compile(r"(?:\b(?:MR|MS|MRS|HON)\.\s+[A-Z][A-Za-z'’.\-]*(?:\s+[A-Z][A-Za-z'’.\-]*){0,3}|"
+                    r"\bCHAIRPERSON\s*\([^)]*\)|\bSOME\s+HON\.\s+MEMBERS)\s*:")
+_HEADING = re.compile(r"(?m)^\s*((?:COMMITTEE\s+)?MOTION\S*\s+\d+-\d+\(\d\)|BILL\s+\d+)\s*:")
+_RUBRIC_STAGE = re.compile(r"(SECOND|THIRD)\s+READING\s+OF\s+BILLS")
+_TAIL_STAGE = re.compile(r"Bill\s+(\d+)\s+has\s+(?:been\s+read\s+a|had)\s+(second|third)\s+(?:time|reading)", re.I)
+
+
+def _flat(text):
+    return re.sub(r"\s+", " ", text or "").strip()
+
+
+def _side(call):
+    """The side(s) a Speaker's call asks to stand: a set of positions."""
+    c = call.lower()
+    out = set()
+    if "favour" in c or "favor" in c:
+        out.add("Yea")
+    if "opposed" in c or "against" in c:
+        out.add("Nay")
+    if "abstain" in c:
+        out.add("Abstain")
+    return out
+
+
+def parse_votes(text):
+    """[division] from one day's Hansard text: {seq, yeas, nays, abstentions,
+    yea_labels, nay_labels, abs_labels, question, result, stage, bill_number,
+    vote_on, problem}. Labels are constituencies as the Clerk reads them."""
+    text = text or ""
+    out = []
+    # The body starts at the day's dateline; the front matter's table of
+    # contents lists every "RECORDED VOTE" too.
+    body_start = text.find("YELLOWKNIFE, NORTHWEST TERRITORIES")
+    pos = max(body_start, 0)
+    for res in _RESULT.finditer(text, pos):
+        head = _HEAD.search(text, pos, res.start())
+        if not head:
+            pos = res.end()
+            continue
+        # The call before the first list (it stands before RECORDED VOTE).
+        start = max(text.rfind("MR. SPEAKER", pos, head.start()), text.rfind("CHAIRPERSON", pos, head.start()),
+                    head.start() - 400, pos)
+        window = text[start:res.start()]
+        lists, problem = {"Yea": [], "Nay": [], "Abstain": []}, None
+        cursor = 0
+        pending = []
+        while True:
+            clerk = _CLERK.search(window, cursor)
+            if not clerk:
+                break
+            call = window[cursor:clerk.start()]
+            sides = _side(call) or (pending[-1] if pending else set())
+            nxt = _LABEL.search(window, clerk.end())
+            body = window[clerk.end():nxt.start() if nxt else len(window)]
+            names = [_flat(m) for m in _MEMBER.findall(_flat(body))]
+            cursor = clerk.end() + len(body)
+            pending.append(sides)
+            if not names:
+                continue
+            lists.setdefault("_order", []).append((sides, names))
+        printed = {"Yea": count_value(res.group(1)), "Nay": count_value(res.group(2)),
+                   "Abstain": count_value(res.group(3))}
+        for sides, names in lists.pop("_order", []):
+            if len(sides) == 1:
+                lists[next(iter(sides))] += names
+                continue
+            live = [s for s in ("Nay", "Abstain") if s in sides and printed.get(s)]
+            if len(live) == 1:
+                lists[live[0]] += names
+            elif not live:
+                problem = "a list read for a call the result gives no members"
+            else:
+                problem = "one list read for those opposed and abstaining, and the result gives members both"
+        if None in printed.values():
+            problem = problem or "the result {0!r} could not be read".format(_flat(res.group(0)))
+        # Back to the previous division (a debate can run 20 pages), never
+        # into the front matter's table of contents.
+        before = text[max(pos, head.start() - 60000):head.start()]
+        heads = list(_HEADING.finditer(before))
+        heading = motion = None
+        if heads:
+            h = heads[-1]
+            heading = _flat(before[h.start():h.start() + 260].split("\n\n")[0])
+            heading = re.split(r"\s(?:MR|MS|MRS|HON)\.\s", heading)[0]
+            cut = re.search(r",?\s*(?:CARRIED|DEFEATED|DEEMED READ)\b", heading)
+            heading = (heading[:cut.start()] if cut else heading).strip(" ,")
+            motion = _flat(before[h.start():h.start() + 3000])
+        tail = text[res.end():res.end() + 400]
+        bill = stage = None
+        t = _TAIL_STAGE.search(tail)
+        if t:
+            bill, stage = t.group(1), t.group(2).title() + " Reading"
+        elif heading and heading.upper().startswith("BILL"):
+            bill = re.match(r"BILL\s+(\d+)", heading, re.I).group(1)
+            rub = list(_RUBRIC_STAGE.finditer(before))
+            stage = rub[-1].group(1).title() + " Reading" if rub else None
+        result = re.search(r"\b(carried|defeated|lost|negatived)\b", tail[:200], re.I)
+        out.append({
+            "seq": len(out) + 1,
+            "yeas": printed["Yea"], "nays": printed["Nay"], "abstentions": printed["Abstain"],
+            "yea_labels": lists["Yea"], "nay_labels": lists["Nay"], "abs_labels": lists["Abstain"],
+            "question": heading, "motion_text": motion, "result": result.group(1).lower() if result else None,
+            "stage": stage, "bill_number": bill,
+            "vote_on": "amendment" if re.search(r"\bamendment\b", before[-1500:], re.I) else "motion",
+            "problem": problem})
+        pos = res.end()
+    return out
+
+
+class CoverResolver:
+    """Constituency -> member on ONE day, from that day's cover."""
+
+    def __init__(self, cover):
+        self.by_riding = {}
+        for m in cover["members"]:
+            self.by_riding.setdefault(riding_key(m["riding"]), []).append(m["key"])
+
+    def resolve(self, label):
+        keys = self.by_riding.get(riding_key(label), [])
+        if len(keys) == 1:
+            return keys[0], "constituency (the day's cover)"
+        return None, "unknown: no member for {0!r} on the day's cover".format(label) if not keys \
+            else "ambiguous: {0}".format(", ".join(keys))
+
+
+def resolve_division(raw, cover_resolver):
+    votes = []
+    for position, labels in (("Yea", raw["yea_labels"]), ("Nay", raw["nay_labels"]),
+                             ("Abstain", raw["abs_labels"])):
+        for k, label in enumerate(labels, 1):
+            key, how = cover_resolver.resolve(label)
+            votes.append({"position": position, "ordinal": k, "raw_label": label, "member_key": key,
+                          "how": how, "party_at_vote": None})
+    ok, note = ps.tally({"Yea": raw["yeas"], "Nay": raw["nays"], "Abstain": raw["abstentions"]}, votes)
+    if raw.get("problem"):
+        ok, note = False, "; ".join(x for x in (raw["problem"], note) if x)
+    return votes, ok, note
+
+
+def store_cover(ctx, cover, legislature, current):
+    """The day's members as that Assembly's terms (source 'hansard-cover');
+    on the newest day read of the current Assembly, they are the sitting
+    members."""
+    people = ([cover["speaker"]] if cover["speaker"] else []) + cover["members"]
+    if current:
+        ctx.conn.execute("UPDATE prov_members SET sitting=0 WHERE prov=?", (PROV,))
+    for m in people:
+        ps.upsert_member(ctx.conn, PROV, m["key"], name=m["name"], surname=m["surname"], given=m["given"],
+                         riding=m["riding"], party=None, sitting=1 if current else None)
+        ps.replace_terms(ctx.conn, PROV, m["key"], [{
+            "legislature": legislature, "party": None, "riding": m["riding"],
+            "start": None, "end": None, "party_dated": 0}], "hansard-cover", legislature=legislature)
+    return len(people)
+
+
+def fetch_day(ctx, day):
+    """(text, cover, legislature, session) or raises Unreadable; None if not fetched."""
+    raw = ctx.bytes(day["url"], "hansard-nt-{0}".format(day["date"]), archive=True)
+    if raw is None:
+        return None
+    text = pdf_text(raw)
+    if not re.search(r"The House adjourned at\b", text):
+        raise Unreadable("the Hansard PDF ends before the House adjourned")
+    leg, sess = session_of(text)
+    if leg is None:
+        raise Unreadable("no 'Nth Session ... Nth Assembly' on the cover")
+    cover = parse_cover(text)
+    if not cover["members"]:
+        raise Unreadable("no members list on the Hansard's members page")
+    return text, cover, leg, sess
+
+
+def read_day(ctx, day, wl, newest, want=None):
+    """Store one day's members and divisions. Returns (divisions, gaps);
+    a day of another session than `want` is left alone."""
+    try:
+        got = fetch_day(ctx, day)
+    except Unreadable as exc:
+        ctx.gap("nt {0}: {1}".format(day["url"], exc))
+        return 0, 1
+    if got is None:
+        return 0, 1
+    text, cover, leg, sess = got
+    if want and (leg, sess) != want:
+        return 0, 0
+    store_cover(ctx, cover, leg, current=(day["date"] == newest
+                                          and (leg, sess)[0] == parse_session(CURRENT_SESSION)[0]))
+    resolver = CoverResolver(cover)
+    gaps = 0
+    divisions = parse_votes(text)
+    for d in divisions:
+        dkey = ps.division_key(PROV, leg, sess, day["date"], d["seq"])
+        votes, ok, note = resolve_division(d, resolver)
+        bkey = ps.bill_key(PROV, leg, sess, d["bill_number"]) if d["bill_number"] else None
+        # The heading and the motion as moved: a heading alone ("MEDICAL
+        # TRAVEL COVERAGE FOR FERTILITY TREATMENTS") says too little.
+        res = pc.classify(ctx.tax, wl, PROV, texts=[d["question"] or "", d.get("motion_text") or ""],
+                          bill_key=bkey)
+        if not ok:
+            gaps += 1
+            ctx.gap("{0}: tally check failed ({1}); positions not trusted".format(dkey, note))
+        ps.store_division(ctx.conn, {
+            "division_key": dkey, "prov": PROV, "legislature": leg, "session": sess,
+            "date": day["date"], "seq": d["seq"], "kind": "recorded", "question": d["question"],
+            "vote_on": d["vote_on"], "bill_key": bkey, "also_bill_keys": [],
+            "stage": d["stage"], "result": d["result"],
+            "yeas": d["yeas"], "nays": d["nays"], "abstentions": d["abstentions"],
+            "source_url": day["url"], "areas": res.areas, "matched_terms": res.terms, "tier": res.tier,
+            "excerpt": res.excerpt, "positions_ok": 1 if ok else 0, "tally_note": note, "votes": votes})
+    ps.store_sitting(ctx.conn, PROV, ps.sitting_key(PROV, leg, sess, day["date"]), day["date"], day["url"],
+                     divisions=len(divisions), status="gap" if gaps else "ok")
+    ctx.conn.commit()
+    return len(divisions), gaps
+
+
+def collect(ctx, session=None, roster=True, bills=True):
+    """The window is --since/--until (default: the last 60 days); --session
+    keeps only the days whose cover names that Assembly and session."""
+    ctx.tax = pc.load_taxonomy()
+    wl = pc.load_watchlist(PROV)
+    until = ctx.until or datetime.date.today().isoformat()
+    since = ctx.since or (datetime.date.fromisoformat(until)
+                          - datetime.timedelta(days=DEFAULT_WINDOW_DAYS)).isoformat()
+    want = parse_session(session) if session else None
+    days = listed_days(ctx, since, until)
+    stats = {"days_listed": len(days)}
+    if ctx.dry_run:
+        return stats
+    newest = days[-1]["date"] if days else None
+    read = divs = gaps = 0
+    for day in days:
+        if not ctx.refresh and ps.sitting_done(ctx.conn, day["url"]):
+            continue
+        if ctx.stop():
+            break
+        ctx.records_read += 1
+        n, g = read_day(ctx, day, wl, newest, want)
+        read += 1
+        divs += n
+        gaps += g
+    stats.update({"days_read": read, "divisions": divs, "tally_gaps": gaps})
+    return stats

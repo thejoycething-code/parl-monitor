@@ -111,13 +111,14 @@ LEGISLATURES = {
            "constituency"),
     "yt": ("Yukon Legislative Assembly", "MLAs", "Member of the Legislative Assembly (MLA)",
            "electoral district"),
+    "nt": ("Legislative Assembly of the Northwest Territories", "MLAs", "Member of the Legislative Assembly (MLA)",
+           "electoral district"),
 }
 PROVINCE = {"ab": "Alberta", "bc": "British Columbia", "mb": "Manitoba", "nb": "New Brunswick",
             "nl": "Newfoundland and Labrador", "ns": "Nova Scotia", "on": "Ontario", "qc": "Quebec",
-            "sk": "Saskatchewan", "yt": "Yukon"}
+            "sk": "Saskatchewan", "yt": "Yukon", "nt": "Northwest Territories"}
 NOT_COLLECTED = (
     ("Legislative Assembly of Prince Edward Island", "its site answers with a CAPTCHA, which we never get round"),
-    ("Legislative Assembly of the Northwest Territories", "a consensus legislature with no parties: skipped by decision"),
     ("Legislative Assembly of Nunavut", "a consensus legislature with no parties: skipped by decision"),
 )
 
@@ -207,6 +208,10 @@ PARTY_NAMES = {
         "New Democratic Party": ("Yukon New Democratic Party", "NDP", "#F37021"),
         "Yukon Liberal Party": ("Yukon Liberal Party", "Lib", "#D71920"),
         "Independent": ("Independent", "Ind", "#DCDCDC"),
+    },
+    # A consensus legislature: every member sits without a party.
+    "nt": {
+        None: ("No party (consensus government)", "NP", "#5B6770"),
     },
 }
 
