@@ -652,7 +652,7 @@ function ppRender(me, db) {
   show(tabs.some(function(t){ return t.dataset.tab === start; }) ? start : 'overview');
   var card = document.getElementById('pp-card');
   if (card && window.memberCard) card.innerHTML = memberCard(window.PP_CARD || {});
-  var filt = document.querySelector('.pp-filt');
+  var filt = document.querySelector('[data-pane="votes"] .pp-filt');       // not the Timeline's (#pp-tlf), which comes first
   if (filt) filt.addEventListener('click', function(ev){ var b = ev.target.closest('button[data-f]'); if (!b) return;
     [].forEach.call(filt.querySelectorAll('button'), function(x){ x.classList.toggle('on', x === b); });
     var f = b.dataset.f;
