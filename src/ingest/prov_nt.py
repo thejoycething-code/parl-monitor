@@ -188,21 +188,72 @@ def count_value(word):
 
 
 _N = r"(\d{1,2}|[a-z]+)"
-_RESULT = re.compile(r"results?\s+of\s+the\s+(?:recorded\s+)?vote\s*(?:are|is)?\s*[:,]?\s*" + _N +
-                     r"\s+(?:in\s+favou?r|for|yeas?)\s*,\s*" + _N + r"\s+(?:opposed|against|nays?)\s*,?\s*"
-                     r"(?:and\s+)?" + _N + r"\s+(?:abstention|abstain|abstaining|abstained)", re.I)
+# "The results of the recorded vote are: 15 in favour, zero opposed, and zero
+# abstentions", and the Speaker's shorter "Thank you. 16 in favour. Zero
+# opposed. Zero abstentions." (24 October 2024): the three counts in order.
+_RESULT = re.compile(r"(?:results?\s+of\s+the\s+(?:recorded\s+)?vote\s*(?:are|is)?\s*[:,]?\s*)?\b" + _N +
+                     r"\s+(?:in\s+favou?r|for|yeas?)\s*[,.;]?\s*" + _N +
+                     r"\s+(?:opposed|against|nays?)\s*[,.;]?\s*(?:and\s+)?" + _N +
+                     r"\s+(?:abstention|abstain|abstaining|abstained)", re.I)
+# "Colleagues, all those in favour, nine. Zero opposed. Six abstentions."
+# (30 October 2025): the count after "in favour".
+_RESULT_AFTER = re.compile(r"\bin\s+favou?r\s*[,:]\s*" + _N + r"\s*[.,;]\s*" + _N +
+                           r"\s+(?:opposed|against)\s*[.,;]?\s*(?:and\s+)?" + _N +
+                           r"\s+(?:abstention|abstain|abstaining|abstained)", re.I)
+# "Colleagues, the results are 11 in favour, three opposed. Motion has been
+# moved. Bill 32 has had third reading. Oh, and zero abstentions." (3 June
+# 2026): the abstentions a few sentences on, with no other count between.
+_RESULT_LATE = re.compile(r"\bresults?\s+(?:are|is)\s*[:,]?\s*" + _N + r"\s+(?:in\s+favou?r|for)\s*[,.;]?\s*" + _N +
+                          r"\s+(?:opposed|against)\b(?:(?!\bin\s+favou?r\b|RECORDED\s+VOTE)[^:]){0,200}?\b" + _N +
+                          r"\s+(?:abstention|abstain|abstaining|abstained)", re.I)
+
+
+_PAGE_BREAK = re.compile(r"\n[ \t]*=====PAGE[ \t]*\n(?:[ \t]*\n|[^\n]*NORTHWEST TERRITORIES HANSARD[^\n]*\n|"
+                         r"[ \t]*(?:[ivx]{1,4}|\d{1,4})[ \t]*\n)*")
+
+
+def _unpaged(text):
+    """The text without page breaks and running heads: a result or a list
+    the page breaks in two ("16 in favour, / Page 3116 ... / zero opposed",
+    30 October 2025) reads as one."""
+    return _PAGE_BREAK.sub("\n", text or "")
+
+
+def _results(text, pos=0):
+    """The spoken results from pos on, in order, in either form."""
+    found = sorted(list(_RESULT.finditer(text, pos)) + list(_RESULT_AFTER.finditer(text, pos)) +
+                   list(_RESULT_LATE.finditer(text, pos)),
+                   key=lambda m: m.start())
+    out = []
+    for m in found:
+        if not out or m.start() >= out[-1].end():
+            out.append(m)
+    return out
 _HEAD = re.compile(r"RECORDED\s+VOTE")
-_CLERK = re.compile(r"(?:DEPUTY\s+|LAW\s+)?CLERK(?:\s+OF\s+THE\s+(?:HOUSE|COMMITTEE))?\s*(?:\([^)]*\))?\s*:")
+_CLERK = re.compile(r"(?:DEPUTY\s+|LAW\s+)?C\s?L\s?E\s?R\s?K(?:\s+OF\s+THE\s+(?:H\s?O\s?U\s?S\s?E|COMMITTEE))?\s*(?:\([^)]*\))?\s*:")
 # "The Member for Sahtu." each in its own sentence (2023 on), or "the Member
 # for Sahtu, the Member for ..." one list (2019, 2022); pypdf may split a word
 # ("Member f or").
-_MEMBER = re.compile(r"[Tt]he\s+Member\s+(?:f\s?or|f\s?rom)\s+(?:the\s+)?([A-Z][^.,]{1,40}?)\s*[.,]")
+_MEMBER = re.compile(r"(?:[Tt]he\s+)?[Mm]ember\s+(?:f\s?or|f\s?rom)\s+(?:the\s+)?([A-Z][^.,]{1,40}?)"
+                     r"\s*(?:[.,;]|--|(?=\s(?:has|is|indicat\w*|confirm\w*)\b))")
 _LABEL = re.compile(r"(?:\b(?:MR|MS|MRS|HON)\.\s+[A-Z][A-Za-z'’.\-]*(?:\s+[A-Z][A-Za-z'’.\-]*){0,3}|"
-                    r"\bCHAIRPERSON\s*\([^)]*\)|\bSOME\s+HON\.\s+MEMBERS)\s*:")
+                    r"\b(?:DEPUTY\s+)?(?:SPEAKER|CHAIRPERSON)\s*\([^)]*\)|\bSOME\s+HON\.\s+MEMBERS)\s*:")
 _HEADING = re.compile(r"(?m)^\s*((?:COMMITTEE\s+)?MOTION\S*\s+\d+-\d+\(\d\)|BILL\s+\d+)\s*:")
 _RUBRIC_STAGE = re.compile(r"(SECOND|THIRD)\s+READING\s+OF\s+BILLS")
 _TAIL_STAGE = re.compile(r"Bill\s+(\d+)\s+has\s+(?:been\s+read\s+a|had|received\s+its)\s+(second|third)\s+"
                          r"(?:time|reading)", re.I)
+
+
+# Before about 2015 the Clerk read surnames: "Mr. Ramsay, Mrs. Groenewegen,
+# ... Mr. McLeod, Deh Cho; Mr. McLeod, Inuvik Twin Lakes" (24 March 2010),
+# the constituency only where a surname is shared. Stored as "Mr. McLeod
+# (Deh Cho)" and resolved by surname against the day's cover.
+_SURNAME = re.compile(r"\b(Mr|Mrs|Ms|Miss|Dr|Hon)\.\s+((?:Mc|Mac)?[A-Z][A-Za-z'’\-]+(?:\s+[A-Z][A-Za-z'’\-]+)?)"
+                      r"(?:\s*,\s*(?!(?:Mr|Mrs|Ms|Miss|Dr|Hon)\.)([A-Z][A-Za-z'’\- ]{2,40}?))?\s*(?=[;,.]|$)")
+
+
+def _by_surname(body):
+    return ["{0}. {1}{2}".format(h, n, " ({0})".format(_flat(r)) if r else "") for h, n, r in _SURNAME.findall(body)]
 
 
 def _flat(text):
@@ -213,7 +264,7 @@ def _side(call):
     """The side(s) a Speaker's call asks to stand: a set of positions."""
     c = call.lower()
     out = set()
-    if "favour" in c or "favor" in c:
+    if "favour" in c or "favor" in c or "flavour" in c:    # "All those in flavour" (9 March 2018)
         out.add("Yea")
     if "opposed" in c or "against" in c:
         out.add("Nay")
@@ -225,33 +276,78 @@ def _side(call):
 def recorded_votes_called(text):
     """How many RECORDED VOTE headings the body prints: more than parse_votes
     reads makes the sitting a gap, never a day read in full."""
-    text = text or ""
+    text = _unpaged(text)
     start = max(text.find("YELLOWKNIFE, NORTHWEST TERRITORIES"), 0)
     heads = [m.start() for m in _HEAD.finditer(text, start)]
-    results = [m.start() for m in _RESULT.finditer(text, start)]
+    results = [m.start() for m in _results(text, start)]
     # The heading is printed again over the second side's list: a heading
     # starts a new vote only when a result was read since the one before.
     return sum(1 for i, h in enumerate(heads)
                if i == 0 or any(heads[i - 1] < r < h for r in results))
 
 
+_REPLY_YEA = re.compile(r"\b(?:in\s+favou?r|yes|yea)\b", re.I)
+_REPLY_NAY = re.compile(r"\b(?:opposed|against|no|nay)\b", re.I)
+_REPLY_ABS = re.compile(r"\babstain\w*", re.I)
+_CALLED = re.compile(r"Member\s+(?:f\s?or|f\s?rom)\s+(?:the\s+)?([A-Z][A-Za-z'’\- ]{1,40}?)"
+                     r"(?=\s*(?:[.,;]|--|\s(?:has|is|indicat\w*|confirm\w*)\b|$))([^.]{0,80})")
+
+
+def _reply_side(text):
+    t = text or ""
+    sides = [s for s, rx in (("Abstain", _REPLY_ABS), ("Nay", _REPLY_NAY), ("Yea", _REPLY_YEA)) if rx.search(t)]
+    return sides[0] if len(sides) == 1 else None
+
+
+def _roll_call(window):
+    """{side: [constituency]} when the Clerk called each member in turn and
+    each answered ("The Member for Frame Lake." / "MR. O'REILLY: Thank you.
+    In favour."), as in the virtual sittings of 2020 to 2023 and some since;
+    the Clerk may give the answer himself ("The Member for Nunakput has
+    indicated he is in favour"). None when the window is not such a roll
+    call (fewer than three members answering for themselves)."""
+    marks = sorted([(m.start(), m.end(), "clerk") for m in _CLERK.finditer(window)] +
+                   [(m.start(), m.end(), "member") for m in _LABEL.finditer(window)
+                    if not re.match(r"(?:(?:MR|MS|MRS)\.\s+|DEPUTY\s+)?(?:SPEAKER|CHAIRPERSON)|SOME\s+HON",
+                                    m.group(0))])
+    lists, pending, answers = {"Yea": [], "Nay": [], "Abstain": []}, None, 0
+    for i, (a, b, kind) in enumerate(marks):
+        end = marks[i + 1][0] if i + 1 < len(marks) else len(window)
+        body = _flat(window[b:end])
+        if kind == "clerk":
+            pending = None
+            for riding, rest in _CALLED.findall(body):
+                side = _reply_side(rest)
+                if side:
+                    lists[side].append(_flat(riding))
+                else:
+                    pending = _flat(riding)
+        elif pending and len(body) < 120:
+            side = _reply_side(body)
+            if side:
+                lists[side].append(pending)
+                answers += 1
+            pending = None
+    return lists if answers >= 3 else None
+
+
 def parse_votes(text):
     """[division] from one day's Hansard text: {seq, yeas, nays, abstentions,
     yea_labels, nay_labels, abs_labels, question, result, stage, bill_number,
     vote_on, problem}. Labels are constituencies as the Clerk reads them."""
-    text = text or ""
+    text = _unpaged(text)
     out = []
     # The body starts at the day's dateline; the front matter's table of
     # contents lists every "RECORDED VOTE" too.
     body_start = text.find("YELLOWKNIFE, NORTHWEST TERRITORIES")
     pos = max(body_start, 0)
-    for res in _RESULT.finditer(text, pos):
+    for res in _results(text, pos):
         head = _HEAD.search(text, pos, res.start())
         if not head:
             pos = res.end()
             continue
         # The call before the first list (it stands before RECORDED VOTE).
-        start = max(text.rfind("MR. SPEAKER", pos, head.start()), text.rfind("CHAIRPERSON", pos, head.start()),
+        start = max(text.rfind("SPEAKER", pos, head.start()), text.rfind("CHAIRPERSON", pos, head.start()),
                     head.start() - 400, pos)
         window = text[start:res.start()]
         lists, problem = {"Yea": [], "Nay": [], "Abstain": []}, None
@@ -262,10 +358,16 @@ def parse_votes(text):
             if not clerk:
                 break
             call = window[cursor:clerk.start()]
+            # Only the chair's own words since the last speaker: a Minister
+            # who said "we will be abstaining" just before is no call
+            # (9 March 2018).
+            spoke = list(_LABEL.finditer(call))
+            if spoke:
+                call = call[spoke[-1].start():]
             sides = _side(call) or (pending[-1] if pending else set())
             nxt = _LABEL.search(window, clerk.end())
             body = window[clerk.end():nxt.start() if nxt else len(window)]
-            names = [_flat(m) for m in _MEMBER.findall(_flat(body))]
+            names = [_flat(m) for m in _MEMBER.findall(_flat(body))] or _by_surname(_flat(body))
             cursor = clerk.end() + len(body)
             pending.append(sides)
             if not names:
@@ -273,6 +375,9 @@ def parse_votes(text):
             lists.setdefault("_order", []).append((sides, names))
         printed = {"Yea": count_value(res.group(1)), "Nay": count_value(res.group(2)),
                    "Abstain": count_value(res.group(3))}
+        called = _roll_call(window)
+        if called:
+            lists = called                    # a member-by-member roll call: each answer is the side
         for sides, names in lists.pop("_order", []):
             if len(sides) == 1:
                 lists[next(iter(sides))] += names
@@ -320,6 +425,17 @@ def parse_votes(text):
     return out
 
 
+def _edits(a, b):
+    """Levenshtein distance."""
+    prev = list(range(len(b) + 1))
+    for i, x in enumerate(a, 1):
+        cur = [i]
+        for j, y in enumerate(b, 1):
+            cur.append(min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (x != y)))
+        prev = cur
+    return prev[-1]
+
+
 def _one_letter(a, b):
     """True when a and b differ by one substituted, added or dropped letter."""
     if a == b or abs(len(a) - len(b)) > 1 or min(len(a), len(b)) < 5:
@@ -334,11 +450,25 @@ class CoverResolver:
     """Constituency -> member on ONE day, from that day's cover."""
 
     def __init__(self, cover):
-        self.by_riding = {}
+        self.by_riding, self.by_surname = {}, {}
         for m in cover["members"]:
             self.by_riding.setdefault(riding_key(m["riding"]), []).append(m["key"])
+            # the last word: the cover prints "Robert C. McLeod"
+            last = (m.get("name") or "").split()[-1:] or [""]
+            self.by_surname.setdefault(riding_key(last[0]), []).append((m["key"], riding_key(m["riding"])))
 
     def resolve(self, label):
+        sur = re.match(r"^(?:Mr|Mrs|Ms|Miss|Dr|Hon)\.\s+(.+?)(?:\s+\((.+)\))?$", label or "")
+        if sur:
+            # A surname the Clerk read (before about 2015), with the
+            # constituency where two members share it.
+            hits = self.by_surname.get(riding_key(sur.group(1)), [])
+            if sur.group(2):
+                hits = [h for h in hits if h[1] == riding_key(sur.group(2))]
+            if len(hits) == 1:
+                return hits[0][0], "surname (the day's cover)"
+            return None, ("ambiguous: {0}".format(", ".join(h[0] for h in hits)) if hits
+                          else "unknown: no member {0!r} on the day's cover".format(label))
         want = riding_key(label)
         keys = self.by_riding.get(want, [])
         if len(keys) == 1:
@@ -350,6 +480,22 @@ class CoverResolver:
             near = [k for r, k in self.by_riding.items() if len(k) == 1 and _one_letter(r, want)]
             if len(near) == 1:
                 return near[0][0], "constituency (the day's cover, one letter misprinted)"
+            # A misheard constituency ("Nunavut" for Nunakput, 3 June 2026):
+            # the ONE constituency on the cover with the same first four
+            # letters, two edits away at most. "Hay River sore" matches both
+            # Hay Rivers and stays unresolved.
+            near = [k for r, k in self.by_riding.items()
+                    if len(k) == 1 and len(want) >= 6 and r[:4] == want[:4] and _edits(r, want) <= 2]
+            if len(near) == 1:
+                return near[0][0], "constituency (the day's cover, misheard by the transcript)"
+            # A word dropped ("Inuvik Lakes" for Inuvik Twin Lakes, 9 March
+            # 2018): the ONE constituency whose name holds every word given.
+            words = [riding_key(w) for w in label.split() if riding_key(w)]
+            gap = re.compile("[a-z]*".join(map(re.escape, words)))
+            near = [k for r, k in self.by_riding.items()
+                    if len(k) == 1 and len(words) >= 2 and r != want and gap.fullmatch(r)]
+            if len(near) == 1:
+                return near[0][0], "constituency (the day's cover, a word dropped)"
         return None, "unknown: no member for {0!r} on the day's cover".format(label) if not keys \
             else "ambiguous: {0}".format(", ".join(keys))
 

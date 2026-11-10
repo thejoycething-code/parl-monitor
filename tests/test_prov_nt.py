@@ -203,5 +203,90 @@ class OlderLayouts(unittest.TestCase):
 
     def test_a_vote_called_but_not_read_is_counted(self):
         self.assertEqual(nt.recorded_votes_called(day_text()), len(nt.parse_votes(day_text())))
-        unread = self.TEXT.replace("results of\nthe recorded vote are", "outcome was")
+        unread = self.TEXT.replace("3 in favour, zero opposed,\nand zero abstentions", "a majority")
         self.assertEqual((nt.recorded_votes_called(unread), len(nt.parse_votes(unread))), (1, 0))
+
+
+class SpokenForms(unittest.TestCase):
+    """The other ways the Hansard prints a recorded vote, from the 2010 to
+    2026 sittings the backfill read (10 November 2026)."""
+
+    COVER = {"speaker": None, "members": [
+        {"key": "a", "name": "Frederick Blake", "riding": "Mackenzie Delta"},
+        {"key": "b", "name": "Lesa Semmler", "riding": "Inuvik Twin Lakes"},
+        {"key": "c", "name": "Diane Archie", "riding": "Inuvik Boot Lake"},
+        {"key": "d", "name": "Robert C. McLeod", "riding": "Yellowknife South"},
+        {"key": "e", "name": "Jackie Jacobson", "riding": "Nunakput"}]}
+
+    def day(self, body, result="The results of the recorded vote: 3 in favour, zero opposed, 2 abstentions."):
+        return ("YELLOWKNIFE, NORTHWEST TERRITORIES\nBILL 9: AN ACT, THIRD READING\n"
+                "MR. SPEAKER: The Member has requested a recorded vote.\nRECORDED VOTE\n" + body +
+                "\nMR. SPEAKER: " + result + " The motion is carried.\n---Carried\n")
+
+    LISTS = ("MR. SPEAKER: All those in favour, please rise.\n"
+             "CLERK OF THE HOUSE (Mr. Mercer): The Member for Mackenzie Delta, the member for Inuvik "
+             "Twin Lakes, the Member for Nunakput.\n"
+             "MR. SPEAKER: All those opposed, please stand. All those abstaining, please rise.\n"
+             "DEPUTY CL ERK OF THE HO USE (Ms. Kay): The Member for Inuvik Boot Lake, the Member for "
+             "Yellowknife South.\n")
+
+    def read(self, text):
+        (d,) = nt.parse_votes(text)
+        votes, ok, note = nt.resolve_division(d, nt.CoverResolver(self.COVER))
+        self.assertTrue(ok, note)
+        return d, {v["member_key"]: v["position"] for v in votes}
+
+    def test_split_labels_and_lower_case_member(self):
+        d, got = self.read(self.day(self.LISTS))
+        self.assertEqual(got, {"a": "Yea", "b": "Yea", "e": "Yea", "c": "Abstain", "d": "Abstain"})
+
+    def test_counts_after_in_favour(self):
+        d, _ = self.read(self.day(self.LISTS, "Colleagues, all those in favour, three. Zero opposed. Two abstentions."))
+        self.assertEqual((d["yeas"], d["nays"], d["abstentions"]), (3, 0, 2))
+
+    def test_abstentions_a_few_sentences_on(self):
+        d, _ = self.read(self.day(self.LISTS, "Colleagues, the results are three in favour, zero opposed. "
+                                              "Bill 9 has had third reading. Oh, and two abstentions."))
+        self.assertEqual((d["yeas"], d["nays"], d["abstentions"]), (3, 0, 2))
+
+    def test_result_split_by_a_page_break(self):
+        text = self.day(self.LISTS, "The results of the recorded vote: 3 in favour,\n=====PAGE\n"
+                                    "Page 3116 NORTHWEST TERRITORIES HANSARD March 9, 2018\n"
+                                    "zero opposed, 2 abstentions.")
+        d, _ = self.read(text)
+        self.assertEqual((d["yeas"], d["abstentions"]), (3, 2))
+
+    def test_a_ministers_abstaining_is_no_call(self):
+        body = self.LISTS.replace("MR. SPEAKER: All those in favour",
+                                  "HON. ROBERT C. MCLEOD: We will be abstaining.\nMR. SPEAKER: All those in favour")
+        _, got = self.read(self.day(body))
+        self.assertEqual(got["a"], "Yea")
+
+    def test_flavour_and_a_dropped_word(self):
+        body = (self.LISTS.replace("in favour", "in flavour")
+                .replace("the member for Inuvik Twin Lakes", "the Member for Inuvik Lakes"))
+        _, got = self.read(self.day(body))
+        self.assertEqual(got["b"], "Yea")
+
+    def test_a_misheard_constituency(self):
+        res = nt.CoverResolver(self.COVER)
+        self.assertEqual(res.resolve("Nunavut")[0], "e")
+
+    def test_roll_call(self):
+        body = ("SPEAKER (HON. SHANE THOMPSON): All those in favour.\n"
+                "CLERK OF THE HOUSE (Mr. Rutland): The Member for Mackenzie Delta.\nMR. BLAKE: In favour.\n"
+                "CLERK OF THE HOUSE (Mr. Rutland): The Member for Inuvik Twin Lakes.\nMS. SEMMLER: In favour.\n"
+                "CLERK OF THE HOUSE (Mr. Rutland): Mr. Speaker, the Member for Nunakput has indicated he is "
+                "in favour. The Member for Inuvik Boot Lake.\nHON. DIANE ARCHIE: Abstain.\n"
+                "CLERK OF THE HOUSE (Mr. Rutland): The Member for Yellowknife South.\n"
+                "HON. ROBERT C. MCLEOD: Abstaining.\n")
+        _, got = self.read(self.day(body))
+        self.assertEqual(got, {"a": "Yea", "b": "Yea", "e": "Yea", "c": "Abstain", "d": "Abstain"})
+
+    def test_surnames_before_2015(self):
+        body = ("MR. SPEAKER: All those in favour, please rise.\n"
+                "CLERK OF THE HOUSE (Mr. Mercer): Mr. Blake, Ms. Semmler, Mr. Jacobson.\n"
+                "MR. SPEAKER: All those opposed, please stand. All those abstaining, please rise.\n"
+                "CLERK OF THE HOUSE (Mr. Mercer): Ms. Archie, Mr. McLeod.\n")
+        _, got = self.read(self.day(body))
+        self.assertEqual(got, {"a": "Yea", "b": "Yea", "e": "Yea", "c": "Abstain", "d": "Abstain"})
