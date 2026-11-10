@@ -31,6 +31,12 @@ CH = {"slug": "mps", "label": "MPs", "code": "uk", "chamber": "Commons", "title"
       "parliament": "House of Commons", "people": [PERSON], "live": [("2026-11-27", "Hospice Funding Bill", "Second Reading", None, ["Assisted dying"])]}
 
 
+def full(person, ch):
+    """A profile page as the browser shows it: the chamber's vote list filled in."""
+    vdb = {}
+    return politicians.expand(politicians.profile_page(person, ch, vdb), vdb)
+
+
 class Profiles(unittest.TestCase):
     def test_a_stage_is_never_a_bill_of_its_own(self):
         self.assertEqual(politicians.bill_and_stage("Courts and Tribunals Bill Report Stage: Amendment 18"),
@@ -49,7 +55,7 @@ class Profiles(unittest.TestCase):
         self.assertNotIn("+22", page)
 
     def test_tabs_and_the_votes_tab_keeps_the_old_structure(self):
-        page = politicians.profile_page(PERSON, CH)
+        page = full(PERSON, CH)
         self.assertEqual(re.findall(r'data-tab="(\w+)"', page), ["overview", "timeline", "votes", "debate", "pq", "edm", "bio"])
         self.assertLess(page.index("Live now"), page.index("The record"))
         self.assertIn("<b>Terminally Ill Adults (End of Life) Bill</b>", page)
@@ -178,7 +184,7 @@ class RestoredDetail(unittest.TestCase):
     def test_votes_show_margin_tally_whip_context_and_outcome(self):
         v = dict(PERSON["votes"][0], res="Rejected", y=270, n=286, whip="Free vote", ctx="The vote on the principle.",
                  status="DEFEATED at Second Reading.")
-        page = politicians.profile_page(dict(PERSON, votes=[v]), CH)
+        page = full(dict(PERSON, votes=[v]), CH)
         self.assertIn("Rejected by 16 · 270 to 286 · Free vote", page)
         self.assertIn("The vote on the principle.", page)
         self.assertIn('<p class="pp-out">DEFEATED at Second Reading.</p>', page)
@@ -225,7 +231,7 @@ class RestoredDetailRoundTwo(unittest.TestCase):
         self.assertIn("Office: 81 Main Street, Dungiven", mla["lines"])
 
     def test_quotes_sit_under_their_bill(self):
-        page = politicians.profile_page(PERSON, CH)
+        page = full(PERSON, CH)
         votes = page.split('data-pane="votes"')[1]
         self.assertIn('<div class="pp-bq">“A quote.”', votes)
 
@@ -344,3 +350,91 @@ class Constituencies(unittest.TestCase):
         self.assertEqual(story["chart"]["el"], ["1955", "1959", "2024"])           # stops at the two-member 1945
         self.assertEqual(story["runs"][0], ["Independent", "2024", "2024", "Independent"])
         self.assertEqual(story["runs"][1], ["Labour", "1955", "1959", "Labour"])
+
+
+class OneVoteListPerChamber(unittest.TestCase):
+    """Chris, 10 November 2026: "Go ahead with A and C". The staff site had
+    reached 2.5 GB, 1.8 GB of it Politician Profiles that printed every vote's
+    title twice on every member's page; now a chamber has one vote list
+    (votes.js) and a page carries only how its member voted."""
+
+    VOTES = [
+        dict(PERSON["votes"][0], res="Rejected", y=270, n=286, whip="Free vote", ctx="The vote on the <principle> & more.",
+             status="DEFEATED at Second Reading.", u="https://votes.test/1?a=1&b=2"),
+        dict(PERSON["votes"][0], stage="Report Stage: Amendment 3", word="Aye", v="bad", reb=True, auto=True, d="2026-09-11"),
+        dict(PERSON["votes"][1], word="No (teller)", party="", d=None),
+        dict(PERSON["votes"][1], bill="O'Brien's \"Bill\"", stage="Second Reading", word="Content", v="good", d="2025-01-31",
+             res="Agreed", y=10, n=2, whip=None),
+    ]
+
+    def test_the_browser_draws_what_python_draws(self):
+        import json
+        import shutil
+        import subprocess
+        node = shutil.which("node")
+        if not node:
+            self.skipTest("node is not installed")
+        person = dict(PERSON, votes=self.VOTES)
+        vdb = {}
+        page = politicians.profile_page(person, CH, vdb)
+        me = json.loads(re.search(r"window\.PP_ME = (.*?);</script>", page, re.S).group(1))
+        want = list(politicians.render(me, vdb))
+        fn = politicians.PAGE_JS[politicians.PAGE_JS.index("function ppRender"):politicians.PAGE_JS.index("(function(){ var me")]
+        script = fn + "\nprocess.stdout.write(JSON.stringify(ppRender(" + json.dumps(me) + ", " + json.dumps(vdb) + ")));"
+        got = json.loads(subprocess.run([node, "-e", script], capture_output=True, text=True, check=True).stdout)
+        self.assertEqual(got, want)
+        self.assertIn("Rejected by 16 · 270 to 286 · Free vote", want[0])
+        self.assertIn("The vote on the &lt;principle&gt; &amp; more.", want[0])
+        self.assertIn('class="pp-v bad">Aye · against us*', want[0])
+        self.assertIn("against their group&#x27;s majority", politicians.e(politicians.REBEL))
+        self.assertIn("O&#x27;Brien&#x27;s &quot;Bill&quot;", want[0])
+        self.assertIn('<div class="pp-tlm" data-m>Undated</div>', want[1])
+        self.assertLess(want[1].index("September 2026"), want[1].index("January 2025"))
+
+    def test_the_page_carries_no_vote_titles_and_the_list_is_shared(self):
+        a = dict(PERSON, key="1", votes=self.VOTES)
+        b = dict(PERSON, key="2", votes=self.VOTES[:2])
+        vdb = {}
+        pa, pb = politicians.profile_page(a, CH, vdb), politicians.profile_page(b, CH, vdb)
+        self.assertEqual(len(vdb), 4)                                   # one entry a vote, however many members cast it
+        data = pa[pa.index("window.PP_ME"):]
+        self.assertNotIn("Report Stage: Amendment 3", data)
+        self.assertIn('<script src="votes.js"></script>', pa)
+        self.assertIn(politicians.VOTES_SLOT, pa)
+        self.assertIn(politicians.TIMELINE_SLOT, pb)
+        self.assertTrue(politicians.votes_script(vdb).startswith("/* The chamber's votes"))
+
+    def test_the_timeline_matches_the_old_one(self):
+        person = dict(PERSON, votes=self.VOTES)
+        page = full(person, CH)
+        rows = re.findall(r'<div class="pp-tl" data-k="(\w+)"><span class="d">([^<]*)</span>',
+                          page.split('data-pane="timeline"')[1].split("</section>")[0])
+        old = [(k, politicians.e(politicians._day(d))) for d, k, *_r in politicians.timeline(person, CH)]
+        self.assertEqual(rows, old)
+
+
+class SharedAssets(unittest.TestCase):
+    def test_shared_blocks_move_to_assets_and_a_pages_own_stay(self):
+        import tempfile
+        from tools import wrap_site
+        site = tempfile.mkdtemp()
+        self.addCleanup(__import__("shutil").rmtree, site, True)
+        folder = os.path.join(site, "pl", "politicians", "sejm")
+        os.makedirs(folder)
+        css, js = "body{color:red}" + " " * 500, "console.log(1);" + " " * 500
+        for i in range(25):
+            with open(os.path.join(folder, "{0}.html".format(i)), "w", encoding="utf-8") as handle:
+                handle.write("<html><head><style>{0}</style></head><body><script>window.PP_ME = {1};{2}</script>"
+                             "<script>{3}</script></body></html>".format(css, i, " " * 500, js))
+        with open(os.path.join(site, "other.html"), "w", encoding="utf-8") as handle:
+            handle.write("<style>{0}</style>".format(css))
+        self.assertEqual(wrap_site.externalise(site), (25, 2))
+        page = open(os.path.join(folder, "3.html"), encoding="utf-8").read()
+        self.assertNotIn(css, page)
+        self.assertNotIn(js, page)
+        self.assertIn("window.PP_ME = 3;", page)                        # the page's own data stays
+        self.assertLess(page.index('<link rel="stylesheet" href="/assets/'), page.index('<script src="/assets/'))
+        self.assertEqual(sorted(os.listdir(os.path.join(site, "assets"))),
+                         sorted([wrap_site._digest(css) + ".css", wrap_site._digest(js) + ".js"]))
+        self.assertIn(css, open(os.path.join(site, "other.html"), encoding="utf-8").read())   # other pages untouched
+        self.assertEqual(wrap_site.externalise(site), (0, 0))           # a second run changes nothing

@@ -515,7 +515,8 @@ def _refresh(page, path):
     page = page[:m.start()] + fresh + page[m.end():]
     # A page wrapped before the footer links (25 October 2026) has the old
     # sidebar styles: the new footer gets its own rules so it never runs together.
-    if "text-underline-offset:2px; padding:0 !important" not in page and "</head>" in page:
+    # A page whose styles moved to /assets/ (tools/wrap_site.externalise) has them there.
+    if "text-underline-offset:2px; padding:0 !important" not in page and "data-cgo-ext" not in page and "</head>" in page:
         page = page.replace("</head>", "<style>" + FOOT_CSS + "</style></head>", 1)
     return page
 

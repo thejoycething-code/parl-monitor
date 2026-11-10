@@ -14,6 +14,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import country_politicians as cpol  # noqa: E402
+from src import politicians as pol  # noqa: E402
 from src import country_site, db  # noqa: E402
 
 TODAY = datetime.date(2026, 11, 8)
@@ -85,7 +86,7 @@ class Pages(unittest.TestCase):
         self.assertEqual(re.findall(r'data-c="(\w+)"', index), ["mps", "senators"])
         self.assertIn('window.PI_BASE = "/ca/politicians/"', index)
         self.assertNotIn("Constituencies →", index)                     # this site has no Canada constituencies page
-        page = read(self.site, "ca", "politicians", "mps", "105774.html")
+        page = pol.read_page(os.path.join(self.site, "ca", "politicians", "mps", "105774.html"))
         self.assertEqual(re.findall(r'data-tab="(\w+)"', page), ["overview", "timeline", "votes", "debate", "bio"])
         self.assertIn("<b>Bill C-218, An Act to amend the Criminal Code (medical assistance in dying)</b>", page)
         self.assertIn("/ca-votes.html", page)
@@ -93,7 +94,7 @@ class Pages(unittest.TestCase):
         self.assertIn('"back": "/ca/politicians.html#mps"', page)
         lam = read(self.site, "ca", "politicians", "mps", "30552.html")
         self.assertIn("Parliamentary Secretary to the Leader of the Government", lam)
-        sen = read(self.site, "ca", "politicians", "senators", "senator-2813.html")
+        sen = pol.read_page(os.path.join(self.site, "ca", "politicians", "senators", "senator-2813.html"))
         self.assertIn("Yonah Martin", sen)
         self.assertIn("Third Reading", sen)
         self.assertFalse(os.path.exists(os.path.join(self.site, "ca", "politicians", "mps", "1.html")))
@@ -152,8 +153,8 @@ class Poland(unittest.TestCase):
             self.assertIn('window.PI_BASE = "/pl/politicians/"', index)
             self.assertIn("/pl-votes.html", index)
             slug = next(iter(done)).split("/", 1)[1]
-            pages = os.listdir(os.path.join(site, "pl", "politicians", slug))
-            page = read(site, "pl", "politicians", slug, pages[0])
+            pages = sorted(n for n in os.listdir(os.path.join(site, "pl", "politicians", slug)) if n.endswith(".html"))
+            page = pol.read_page(os.path.join(site, "pl", "politicians", slug, pages[0]))
             self.assertEqual(re.findall(r'data-tab="(\w+)"', page), ["overview", "timeline", "votes", "bio"])
             self.assertIn("Projekt ustawy", page)
         finally:
