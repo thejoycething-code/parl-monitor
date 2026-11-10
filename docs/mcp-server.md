@@ -156,4 +156,10 @@ a scratch database with `setup.sql` applied, never at the live project.
 - A table whose SQLite primary key holds duplicates or NULLs is copied
   without the key, and the log says so.
 - `pm_auth_failures` keeps 30 days; the sync prunes it.
+- Every tool answer is framed as quoted data: a notice, then the text between
+  `<<monitor-data TAG>>` markers with a random tag per answer, so quoted text
+  cannot fake the end marker (Carlo, 10 November 2026). The server's
+  instructions to Claude say the same. Not a guarantee against a malicious
+  speech or bill, so the connector stays read-only and is not paired with
+  connectors that write in automations.
 - Votes and speech records are never pruned (Chris, 22 October 2026).
