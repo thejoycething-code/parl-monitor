@@ -16,8 +16,10 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 - Assisted dying (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
+- Parental rights education (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 3 years ago; thin (only 1 evidence item on record)).
+- Prostitution, trafficking and sexual exploitation (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 12 years ago; neutral (spoke, no stance)).
 - Sex based rights (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv).
+- From the sheets (data/5ca/ca-5ca-*.csv): 2 of these 6 rest on speech readings.
 
 ## Party history
 
@@ -57,12 +59,13 @@ The latest 20:
 
 24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (66)
+## Debates on our ground they spoke in (67)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 5 Nov 2026 | [Criminal Code - Bill to Amend - Second Reading - Debate Postponed (Bill S-240)](https://sencanada.ca/en/content/sen/chamber/451/debates/101db_2026-11-05-e) | Senate | 1 | parental rights and education |
 | 20 Oct 2026 | [Criminal Code - Bill to Amend - Second Reading - Debate Continued (Bill S-231)](https://sencanada.ca/en/content/sen/chamber/451/debates/093db_2026-10-20-e) | Senate | 1 | assisted dying |
 | 17 Jun 2026 | [Medical Assistance in Dying - First Report of Special Joint Committee Tabled](https://sencanada.ca/en/content/sen/chamber/451/debates/085db_2026-06-17-e) | Senate | 1 | assisted dying |
 | 11 Jun 2026 | [Medical Assistance in Dying - Motion for Concurrence Adopted](https://sencanada.ca/en/content/sen/chamber/451/debates/082db_2026-06-11-e) | Senate | 1 | assisted dying |
@@ -82,9 +85,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 18 Apr 2024 | [Rules, Procedures and the Rights of Parliament - Motion to Amend the Rules of the Senate - Debate Adjourned](https://sencanada.ca/en/content/sen/chamber/441/debates/194db_2024-04-18-e) | Senate | 1 | assisted dying |
 | 29 Feb 2024 | [Criminal Code - Bill to Amend - Third Reading (Bill C-62)](https://sencanada.ca/en/content/sen/chamber/441/debates/184db_2024-02-29-e) | Senate | 1 | assisted dying |
 | 26 Feb 2024 | [Criminal Code - Bill to Amend - Second Reading (Bill C-62)](https://sencanada.ca/en/content/sen/chamber/441/debates/181db_2024-02-26-e) | Senate | 4 | assisted dying |
-| 14 Feb 2024 | [Criminal Code - Consideration of Subject Matter in Committee of the Whole (Bill C-62)](https://sencanada.ca/en/content/sen/chamber/441/debates/179db_2024-02-14-e) | Senate | 4 | assisted dying |
 
-46 earlier debate(s) are in the store.
+47 earlier debate(s) are in the store.
 
 ## Committees and groups (5)
 
@@ -121,8 +123,9 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 79 of 86 sitting(s) (2 excused or with a reason given), 2025-05-26 to 2026-06-18.
-- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 8 of 45 sitting(s), 2025-10-01 to 2026-10-22.
+- **Plenary**: present at 81 of 88 sitting(s) (2 excused or with a reason given), 2025-05-26 to 2026-09-29.
+- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 10 of 47 sitting(s), 2025-10-01 to 2026-10-29.
+- **Special Joint Committee on Medical Assistance in Dying (AMAD)**: attended 6 sitting(s) as a member (absences not recorded), 2026-03-10 to 2026-06-09.
 - **The Standing Senate Committee on Human Rights**: attended 3 sitting(s) as a member (absences not recorded), 2026-05-25 to 2026-06-01.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 1 sitting(s) as a member (absences not recorded), 2026-06-17 to 2026-06-17.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 1 sitting(s) as a member (absences not recorded), 2026-02-23 to 2026-02-23.

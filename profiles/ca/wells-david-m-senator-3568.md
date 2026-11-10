@@ -13,11 +13,13 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
+- Abortion (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 4 years ago; neutral (spoke, no stance)).
 - Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
+- Parental rights education (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 months ago; neutral (spoke, no stance)).
 - Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv).
+- From the sheets (data/5ca/ca-5ca-*.csv): 2 of these 6 rest on speech readings.
 
 ## Party history
 
@@ -57,12 +59,13 @@ The latest 20:
 
 24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (8)
+## Debates on our ground they spoke in (9)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 3 Nov 2026 | [Living Donor Recognition Medal Bill - Third Reading (Bill C-234)](https://sencanada.ca/en/content/sen/chamber/451/debates/099db_2026-11-03-e) | Senate | 1 | organ donation |
 | 4 Jun 2026 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-9)](https://sencanada.ca/en/content/sen/chamber/451/debates/079db_2026-06-04-e) | Senate | 1 | free speech and civil liberties, religious freedom |
 | 28 May 2026 | [Living Donor Recognition Medal Bill - Second Reading - Debate Adjourned (Bill C-234)](https://sencanada.ca/en/content/sen/chamber/451/debates/076db_2026-05-28-e) | Senate | 1 | organ donation |
 | 30 Apr 2026 | [Criminal Code - Bill to Amend - Second Reading (Bill C-9)](https://sencanada.ca/en/content/sen/chamber/451/debates/070db_2026-04-30-e) | Senate | 1 | free speech and civil liberties, religious freedom |

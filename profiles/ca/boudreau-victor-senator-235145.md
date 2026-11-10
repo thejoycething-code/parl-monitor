@@ -37,12 +37,13 @@ Every vote:
 | 4 Jun 2026 | Nay | Independent Senators Group (at the vote) | [Combatting Hate Act - C-9 - Third Reading - Amendment (Sen. Martin); on: An Act to amend the Criminal Code (hate propaganda, hate crime and…](https://sencanada.ca/en/in-the-chamber/votes/details/700344/45-1) · **watched** · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 3 Jun 2026 | Nay | Independent Senators Group (at the vote) | [Combatting Hate Act - C-9 - RIDR No. 3 - Report on bill with amendments and observations - Adoption of Committee Report; on: An Act to amen…](https://sencanada.ca/en/in-the-chamber/votes/details/699935/45-1) · **watched** · **against their party's majority** (derived from the roll call) · their vote meant: against adopting the report (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 
-## Debates on our ground they spoke in (2)
+## Debates on our ground they spoke in (3)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 3 Nov 2026 | [Living Donor Recognition Medal Bill - Third Reading (Bill C-234)](https://sencanada.ca/en/content/sen/chamber/451/debates/099db_2026-11-03-e) | Senate | 1 | organ donation |
 | 2 Jun 2026 | [Living Donor Recognition Medal Bill - Second Reading (Bill C-234)](https://sencanada.ca/en/content/sen/chamber/451/debates/077db_2026-06-02-e) | Senate | 1 | organ donation |
 | 10 Jun 2025 | [Speech from the Throne - Motion for Address in Reply - Debate Continued](https://sencanada.ca/en/content/sen/chamber/451/debates/008db_2025-06-10-e) | Senate | 1 | assisted dying, organ donation |
 
@@ -56,7 +57,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 ## Attendance
 
 - **Plenary**: present at 81 of 88 sitting(s) (6 excused or with a reason given), 2025-05-26 to 2026-09-29.
-- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 37 sitting(s) as a member (absences not recorded), 2025-10-09 to 2026-10-22.
+- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 38 sitting(s) as a member (absences not recorded), 2025-10-09 to 2026-10-28.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 1 sitting(s) as a member (absences not recorded), 2026-10-26 to 2026-10-26.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

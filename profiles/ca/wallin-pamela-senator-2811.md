@@ -13,10 +13,11 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
+- Abortion (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 8 months ago; thin (only 1 evidence item on record)).
 - Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv).
+- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
@@ -84,6 +85,12 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 22 Nov 2022 | [Statutory Review - Medical Assistance in Dying](https://www.parl.ca/DocumentViewer/en/44-1/AMAD/meeting-28/evidence) | House of Commons committee AMAD | 3 | assisted dying |
 
 63 earlier debate(s) are in the store.
+
+## Attendance
+
+- **Special Joint Committee on Medical Assistance in Dying (AMAD)**: attended 5 sitting(s) as a member (absences not recorded), 2026-03-10 to 2026-06-09.
+
+Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 
 ## Notes
 

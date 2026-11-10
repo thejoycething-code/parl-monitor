@@ -31,8 +31,8 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 9 Feb 2011 | Nay | Independent Conservative (at the vote) | [3rd reading and adoption of Bill C-389, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender exp…](https://www.ourcommons.ca/members/en/votes/40/3/165) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
-| 16 Nov 2010 | Yea | Independent Conservative (at the vote) | [Bill C-22, An Act respecting the mandatory reporting of Internet child pornography by persons who provide an Internet service (report stage…](https://www.ourcommons.ca/members/en/votes/40/3/128) | free speech and civil liberties, tier 2 |
+| 9 Feb 2011 | Nay | Independent Conservative (at the vote) | [3rd reading and adoption of Bill C-389, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender exp…](https://www.ourcommons.ca/Members/en/votes/40/3/165) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
+| 16 Nov 2010 | Yea | Independent Conservative (at the vote) | [Bill C-22, An Act respecting the mandatory reporting of Internet child pornography by persons who provide an Internet service (report stage…](https://www.ourcommons.ca/Members/en/votes/40/3/128) | free speech and civil liberties, tier 2 |
 
 ## Notes
 

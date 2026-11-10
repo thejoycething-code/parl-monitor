@@ -31,8 +31,8 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 23 May 2018 | Yea | Independent (at the vote) | [Private Members' Business M-168 (Net neutrality)](https://www.ourcommons.ca/members/en/votes/42/1/674) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt private member's motion M-168 (Net neutrality) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 1 Dec 2016 | Nay | NDP (at the vote) | [Opposition Motion (Cuba)](https://www.ourcommons.ca/members/en/votes/42/1/161) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 23 May 2018 | Yea | Independent (at the vote) | [Private Members' Business M-168 (Net neutrality)](https://www.ourcommons.ca/Members/en/votes/42/1/674) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt private member's motion M-168 (Net neutrality) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 1 Dec 2016 | Nay | NDP (at the vote) | [Opposition Motion (Cuba)](https://www.ourcommons.ca/Members/en/votes/42/1/161) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
 ## Notes
 

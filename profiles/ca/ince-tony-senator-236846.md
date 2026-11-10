@@ -13,7 +13,9 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ca-5ca-*.csv).
+- Free speech, privacy and civil liberties (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 months ago; thin (only 1 evidence item on record)).
+- Freedom of religion (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 months ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/ca-5ca-*.csv): 2 of these 2 rest on speech readings.
 
 ## Party history
 

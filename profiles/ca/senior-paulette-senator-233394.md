@@ -13,9 +13,12 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
+- Abortion (Senate): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 2 weeks ago; thin (only 1 evidence item on record)).
 - Free speech, privacy and civil liberties (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv).
+- Parental rights education (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 2 weeks ago; neutral (spoke, no stance)).
+- Sex based rights (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 2 weeks ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/ca-5ca-*.csv): 3 of these 5 rest on speech readings.
 
 ## Party history
 
@@ -75,11 +78,12 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 45 of 45 sitting(s), 2025-10-01 to 2026-10-22.
-- **The Standing Senate Committee on Human Rights**: attended 23 of 24 sitting(s), 2025-10-20 to 2026-10-26.
+- **Plenary**: present at 44 of 45 sitting(s) (1 excused or with a reason given), 2025-05-26 to 2025-12-11.
+- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 47 of 47 sitting(s), 2025-10-01 to 2026-10-29.
+- **The Standing Senate Committee on Human Rights**: attended 24 of 25 sitting(s), 2025-10-20 to 2026-11-02.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 1 sitting(s) (not a member), 2026-02-23 to 2026-02-23.
 
-Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
+Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 
 ## Notes
 

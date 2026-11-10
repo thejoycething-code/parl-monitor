@@ -78,6 +78,12 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 2 Jun 2015 | [Criminal Code - Bill to Amend - Second Reading - Debate Continued (Bill S-225)](https://sencanada.ca/en/content/sen/chamber/412/debates/146db_2015-06-02-e) | Senate | 1 | assisted dying |
 | 7 Feb 2012 | [Human Rights in Iran - Inquiry - Debate Adjourned](https://sencanada.ca/en/content/sen/chamber/411/debates/048db_2012-02-07-e) | Senate | 1 | free speech and civil liberties |
 
+## Attendance
+
+- **Plenary**: present at 16 of 16 sitting(s), 2025-05-26 to 2025-06-26.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
+
 ## Notes
 
 - Party: The caucus the House of Commons prints for each member on the recorded division itself, and for senators the affiliation the Senate's vote page names (its recognized group by its full name): party at the vote. Paired members place nobody.

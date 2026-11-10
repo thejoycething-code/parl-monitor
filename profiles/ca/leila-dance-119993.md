@@ -32,7 +32,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 31 Oct 2024 | Yea | NDP (at the vote) | [Second report of the Special Joint Committee on Medical Assistance in Dying](https://www.ourcommons.ca/members/en/votes/44/1/874) · **against us** (confirmed reading) · their vote meant: to concur in (adopt) the second report of the Special Joint Committee on Medical Assistance in Dying (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 31 Oct 2024 | Yea | NDP (at the vote) | [Second report of the Special Joint Committee on Medical Assistance in Dying](https://www.ourcommons.ca/Members/en/votes/44/1/874) · **against us** (confirmed reading) · their vote meant: to concur in (adopt) the second report of the Special Joint Committee on Medical Assistance in Dying (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
 ## Debates on our ground they spoke in (1)
 

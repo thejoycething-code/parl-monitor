@@ -15,8 +15,13 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 - Assisted dying (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
+- Freedom of religion (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 5 months ago; consistent (17 items)).
+- Marriage family (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 months ago; neutral (spoke, no stance)).
+- Parental rights education (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 12 years ago; thin (only 1 evidence item on record)).
+- Prostitution, trafficking and sexual exploitation (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 months ago; consistent (2 items)).
 - Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv).
+- Surrogacy embryology (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 months ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/ca-5ca-*.csv): 5 of these 8 rest on speech readings.
 
 ## Party history
 
@@ -56,12 +61,13 @@ The latest 20:
 
 24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (54)
+## Debates on our ground they spoke in (55)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 26 Oct 2026 | [Bill S-235, An Act respecting the National Strategy to Combat Human Trafficking; Examine and report on the impact of artificial intelligenc…](https://sencanada.ca/en/content/sen/committee/451/ridr/28ev-57903-e) | Senate committee RIDR | 1 | organ donation |
 | 28 May 2026 | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places)](https://sencanada.ca/en/content/sen/committee/451/ridr/21ev-57736-e) | Senate committee RIDR | 9 | free speech and civil liberties, religious freedom |
 | 26 May 2026 | [National Strategy to Combat Human Trafficking Bill - Second Reading (Bill S-235)](https://sencanada.ca/en/content/sen/chamber/451/debates/074db_2026-05-26-e) | Senate | 1 | marriage and family, surrogacy and embryology, prostitution and trafficking |
 | 25 May 2026 | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places)](https://sencanada.ca/en/content/sen/committee/451/ridr/20ev-57708-e) | Senate committee RIDR | 15 | free speech and civil liberties, religious freedom |
@@ -81,9 +87,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 22 Mar 2023 | [National Framework for Fetal Alcohol Spectrum Disorder Bill - Second Reading - Debate Continued (Bill S-253)](https://sencanada.ca/en/content/sen/chamber/441/debates/107db_2023-03-22-e) | Senate | 1 | free speech and civil liberties |
 | 8 Dec 2022 | [National Revenue - Review of Systemic Bias](https://sencanada.ca/en/content/sen/chamber/441/debates/090db_2022-12-08-e) | Senate | 2 | free speech and civil liberties |
 | 6 Oct 2022 | [Criminal Code - Bill to Amend - Third Reading (Bill S-224)](https://sencanada.ca/en/content/sen/chamber/441/debates/068db_2022-10-06-e) | Senate | 1 | prostitution and trafficking |
-| 4 Oct 2022 | [Question of Privilege - Speaker’s Ruling Reserved](https://sencanada.ca/en/content/sen/chamber/441/debates/066db_2022-10-04-e) | Senate | 1 | free speech and civil liberties |
 
-34 earlier debate(s) are in the store.
+35 earlier debate(s) are in the store.
 
 ## Committees and groups (15)
 

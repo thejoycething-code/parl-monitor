@@ -13,11 +13,13 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
+- Abortion (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 8 months ago; neutral (spoke, no stance)).
 - Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv).
+- Surrogacy embryology (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 5 years ago; consistent (2 items)).
+- From the sheets (data/5ca/ca-5ca-*.csv): 2 of these 6 rest on speech readings.
 
 ## Party history
 
@@ -106,8 +108,8 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 79 of 86 sitting(s) (2 excused or with a reason given), 2025-05-26 to 2026-06-18.
-- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 5 of 45 sitting(s), 2025-10-01 to 2026-10-22.
+- **Plenary**: present at 81 of 88 sitting(s) (2 excused or with a reason given), 2025-05-26 to 2026-09-29.
+- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 6 of 47 sitting(s), 2025-10-01 to 2026-10-29.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 8 sitting(s) as a member (absences not recorded), 2026-02-12 to 2026-06-16.
 - **The Standing Senate Committee on Human Rights**: attended 1 sitting(s) as a member (absences not recorded), 2026-06-01 to 2026-06-01.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 1 sitting(s) (not a member), 2026-02-09 to 2026-02-09.

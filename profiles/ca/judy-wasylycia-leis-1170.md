@@ -32,7 +32,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 21 Apr 2010 | Nay | NDP (at the vote) | [2nd reading of Bill C-384, An Act to amend the Criminal Code (right to die with dignity); on: An Act to amend the Criminal Code (right to d…](https://www.ourcommons.ca/members/en/votes/40/3/34) · **with us** (confirmed reading) | assisted dying, tier 2 |
+| 21 Apr 2010 | Nay | NDP (at the vote) | [2nd reading of Bill C-384, An Act to amend the Criminal Code (right to die with dignity); on: An Act to amend the Criminal Code (right to d…](https://www.ourcommons.ca/Members/en/votes/40/3/34) · **with us** (confirmed reading) | assisted dying, tier 2 |
 
 ## Notes
 

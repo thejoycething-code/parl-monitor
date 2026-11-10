@@ -13,7 +13,9 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ca-5ca-*.csv).
+- Abortion (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 months ago; neutral (spoke, no stance)).
+- Free speech, privacy and civil liberties (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 months ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/ca-5ca-*.csv): 2 of these 2 rest on speech readings.
 
 ## Party history
 
@@ -53,7 +55,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 ## Attendance
 
 - **Plenary**: present at 85 of 88 sitting(s) (3 excused or with a reason given), 2025-05-26 to 2026-09-29.
-- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 37 of 45 sitting(s), 2025-10-01 to 2026-10-22.
+- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 37 of 47 sitting(s), 2025-10-01 to 2026-10-29.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 16 of 25 sitting(s), 2025-10-20 to 2026-10-26.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 1 sitting(s) as a member (absences not recorded), 2026-06-15 to 2026-06-15.
 

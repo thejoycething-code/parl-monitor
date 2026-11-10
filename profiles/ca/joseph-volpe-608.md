@@ -33,9 +33,9 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 8 Dec 2010 | Yea | Liberal (at the vote) | [Concurrence at report stage of Bill C-389, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender…](https://www.ourcommons.ca/members/en/votes/40/3/141) · **watched** · **against us** (confirmed reading) · their vote meant: to approve Bill C-389 (gender identity and gender expression) at report stage, as amended so far, so it goes to third reading (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
-| 16 Nov 2010 | Nay | Liberal (at the vote) | [Bill C-22, An Act respecting the mandatory reporting of Internet child pornography by persons who provide an Internet service (report stage…](https://www.ourcommons.ca/members/en/votes/40/3/128) | free speech and civil liberties, tier 2 |
-| 21 Apr 2010 | Nay | Liberal (at the vote) | [2nd reading of Bill C-384, An Act to amend the Criminal Code (right to die with dignity); on: An Act to amend the Criminal Code (right to d…](https://www.ourcommons.ca/members/en/votes/40/3/34) · **with us** (confirmed reading) | assisted dying, tier 2 |
+| 8 Dec 2010 | Yea | Liberal (at the vote) | [Concurrence at report stage of Bill C-389, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender…](https://www.ourcommons.ca/Members/en/votes/40/3/141) · **watched** · **against us** (confirmed reading) · their vote meant: to approve Bill C-389 (gender identity and gender expression) at report stage, as amended so far, so it goes to third reading (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
+| 16 Nov 2010 | Nay | Liberal (at the vote) | [Bill C-22, An Act respecting the mandatory reporting of Internet child pornography by persons who provide an Internet service (report stage…](https://www.ourcommons.ca/Members/en/votes/40/3/128) | free speech and civil liberties, tier 2 |
+| 21 Apr 2010 | Nay | Liberal (at the vote) | [2nd reading of Bill C-384, An Act to amend the Criminal Code (right to die with dignity); on: An Act to amend the Criminal Code (right to d…](https://www.ourcommons.ca/Members/en/votes/40/3/34) · **with us** (confirmed reading) | assisted dying, tier 2 |
 
 ## Debates on our ground they spoke in (1)
 

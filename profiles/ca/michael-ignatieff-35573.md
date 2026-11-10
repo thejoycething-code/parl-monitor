@@ -32,8 +32,8 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 9 Feb 2011 | Yea | Liberal (at the vote) | [3rd reading and adoption of Bill C-389, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender exp…](https://www.ourcommons.ca/members/en/votes/40/3/165) · **watched** · **against us** (confirmed reading) · their vote meant: to pass Bill C-389 (gender identity and gender expression) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
-| 8 Dec 2010 | Yea | Liberal (at the vote) | [Concurrence at report stage of Bill C-389, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender…](https://www.ourcommons.ca/members/en/votes/40/3/141) · **watched** · **against us** (confirmed reading) · their vote meant: to approve Bill C-389 (gender identity and gender expression) at report stage, as amended so far, so it goes to third reading (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
+| 9 Feb 2011 | Yea | Liberal (at the vote) | [3rd reading and adoption of Bill C-389, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender exp…](https://www.ourcommons.ca/Members/en/votes/40/3/165) · **watched** · **against us** (confirmed reading) · their vote meant: to pass Bill C-389 (gender identity and gender expression) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
+| 8 Dec 2010 | Yea | Liberal (at the vote) | [Concurrence at report stage of Bill C-389, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender…](https://www.ourcommons.ca/Members/en/votes/40/3/141) · **watched** · **against us** (confirmed reading) · their vote meant: to approve Bill C-389 (gender identity and gender expression) at report stage, as amended so far, so it goes to third reading (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 
 ## Debates on our ground they spoke in (2)
 

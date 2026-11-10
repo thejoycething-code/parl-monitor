@@ -14,7 +14,7 @@
 | Urgency | Non-Urgent |
 | List | EN CA |
 | Sub-List |  |
-| Notes | Drafted with brief builder, see Builder tab · NOT READY: awaiting sign-off |
+| Notes | Drafted with brief builder, see Builder tab · Launch by 2026-10-30 · NOT READY: awaiting sign-off |
 | Approval Date |  |
 
 ## General information
@@ -29,18 +29,18 @@ Life
 
 ### ✏️ Main Purposes
 
-[CAMPAIGNER: no decision date in the record: confirm the purpose]
+Political Impact: a named deciding body and a key date in the record.
 
 ### 🔒 Background / Context
 
-What: An Act to amend the Criminal Code (medical assistance in dying). Who: [CAMPAIGNER: who brought it]. The decision lies with the Parliament of Canada. Where it stands: At second reading in the Senate (last recorded event: 2025-06-12). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: An Act to amend the Criminal Code (medical assistance in dying). Who: [CAMPAIGNER: who brought it]. The decision lies with the Parliament of Canada. Where it stands: At second reading in the Senate (last recorded event: 2025-06-12). What's next: on the agenda of the Parliament of Canada on 2026-11-17. Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: An Act to amend the Criminal Code (medical assistance in dying) (45-1/S-231)
 - Who: [CAMPAIGNER: who brought it]; Parliament of Canada
 - Stage: At second reading in the Senate (2025-06-12)
-- Next date: none published
+- Next date: 2026-11-17
 - 5CA summary: In this edition's own 5CA sheets (data/5ca/ca-5ca-*.csv, signed readings only); not copied into this brief.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
@@ -50,7 +50,7 @@ Path to victory: [CAMPAIGNER: the realistic routes to victory, in order]
 
 ### ✏️ Estimated date for Delivering Signatures
 
-2026-11-16 (estimate: launch plus 21 days; the record publishes no key date)
+2026-11-13 (two working days before 2026-11-17)
 Method:
 1. emails to the MPs and senators during the campaign, one per signature
 2. on the delivery date, each member receives the number of signatures from their own constituency
@@ -58,11 +58,11 @@ Method:
 
 ### ✏️ Ideas for eventual Offline Actions
 
-1. **Handover.** A photographed delivery of the signatures at the Parliament of Canada on 2026-11-16. Cost: €. Owner: Media Campaigner.
-2. **Constituency letters.** Supporters write to their own MPs and senators in the week before 2026-11-16. Cost: €. Owner: Media Campaigner.
+1. **Handover.** A photographed delivery of the signatures at the Parliament of Canada on 2026-11-13. Cost: €. Owner: Media Campaigner.
+2. **Constituency letters.** Supporters write to their own MPs and senators in the week before 2026-11-13. Cost: €. Owner: Media Campaigner.
 3. **Press conference.** With allied experts on the day of the handover, in front of the Parliament of Canada. Cost: €€. Owner: Media Campaigner.
-4. **Geo-targeted ads.** In the constituencies of the undecided members, in the last two weeks before 2026-11-16. Cost: €€. Owner: Media Campaigner.
-5. **Vigil.** Near the Parliament of Canada on the eve of 2026-11-16, where it fits the list. Cost: €. Owner: Media Campaigner.
+4. **Geo-targeted ads.** In the constituencies of the undecided members, in the last two weeks before 2026-11-13. Cost: €€. Owner: Media Campaigner.
+5. **Vigil.** Near the Parliament of Canada on the eve of 2026-11-13, where it fits the list. Cost: €. Owner: Media Campaigner.
 
 ### 🔒 Petitions related TIM project (Targeting Inactive Members)
 
@@ -110,7 +110,10 @@ All members of the Parliament of Canada (MPs and senators).
 
 ### ✏️ Why is it urgent that we take action now?
 
-[CAMPAIGNER: why act now: the record publishes no date, and no deadline may be invented]
+1. **Launch (At second reading in the Senate).** The Parliament of Canada takes it up in 3 weeks.
+2. **Mid-campaign.** 11 days left before the Parliament of Canada decides.
+3. **Final week.** One week before the Parliament of Canada decides.
+4. **Final 48 hours.** Two days before the vote.
 
 ### ✏️ Describe a bad outcome if we do not win this campaign:
 
@@ -162,13 +165,13 @@ Left blank at build time (rulebook cell 35).
 - Subject: WATCHED `45-1/S-231`, https://www.parl.ca/legisinfo/en/bill/45-1/s-231, areas 2 (assisted dying).
 - Watchlist note: Senate MAID bill. Matched already; listed as flagship.
 - Store takeaway: Senate Public Bill S-231; sponsor Pamela Wallin
-- Key dates: introduced 2025-06-12; last recorded event 2025-06-12; next none in the store (no Urgent proposed: news-only dates never trigger it).
-- Launch window: earliest 2026-10-26; delivery 2026-11-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
+- Key dates: introduced 2025-06-12; last recorded event 2025-06-12; next 2026-11-17 (official agenda, 27 days away).
+- Launch window: earliest 2026-10-26, latest 2026-10-30; delivery 2026-11-13. Working days skip weekends only; the country's public holidays are not checked. Tight window: launch by 2026-10-30.
 - SIGN-OFF: no bill direction on file for `45-1/S-231`. Add a `bill_directions` line (direction with/against, why) to config/ca_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc ca --confirm-direction 45-1/S-231 --by NAME`.
 - 5CA: In this edition's own 5CA sheets (data/5ca/ca-5ca-*.csv, signed readings only); not copied into this brief.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in English (Canadian spelling).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
-- Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
+- Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
 
 Changelog:
 
@@ -178,3 +181,4 @@ Changelog:
 - 2026-10-27 tools/country_briefs.py refreshed by the builder
 - 2026-10-29 tools/country_briefs.py refreshed by the builder
 - 2026-11-03 tools/country_briefs.py refreshed by the builder
+- 2026-11-10 tools/country_briefs.py refreshed by the builder

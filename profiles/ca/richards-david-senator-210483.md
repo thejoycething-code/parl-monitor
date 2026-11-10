@@ -68,7 +68,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 ## Attendance
 
-- **Plenary**: present at 16 of 16 sitting(s), 2025-05-26 to 2025-06-26.
+- **Plenary**: present at 19 of 19 sitting(s), 2025-05-26 to 2025-09-25.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

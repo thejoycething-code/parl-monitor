@@ -71,8 +71,8 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 43 of 86 sitting(s) (42 excused or with a reason given), 2025-05-26 to 2026-06-18.
-- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 2 of 56 sitting(s), 2025-09-24 to 2026-10-22.
+- **Plenary**: present at 43 of 88 sitting(s) (44 excused or with a reason given), 2025-05-26 to 2026-09-29.
+- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 2 of 58 sitting(s), 2025-09-24 to 2026-10-29.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 
