@@ -1,0 +1,3 @@
+yt-past-members.html: /members/past-members as fetched on the Mini on 10 Nov 2026 (round k, commit 682313ce6, 144,766 bytes). One page, no pager. The Yukon vote reader archives nothing, so there is no job-2 copy.
+yt-progress-bills.html: /house-business/progress-bills as fetched on 9 Nov 2026 (commit ae7d3b6e8, scratch/probe-20261109/yk-bills, 578,855 bytes). The reader asks this same single URL for every session; the 18 'no bills parsed' gaps (25-1 ... 33-1) all come from this page, with the older Legislatures in its tabs (option values tab-83-2 ... tab-83-8).
+nu/nt PDFs: gunzipped from data/raw/2026-11-10/prov-<p>_hansard-<p>-<date>.json.gz (job 2's archive); pdfs.tsv gives each one's gap line.
