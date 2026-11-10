@@ -104,6 +104,17 @@ def long_date(text):
 _ROSTER_ROW = re.compile(
     r'<div class="views-row">\s*<a href="(/member/[^"]+?)\s*">\s*(?:<img src="([^"]*)">)?\s*'
     r'<h3>\s*(.*?)\s*</h3>\s*<h5>(.*?)</h5>\s*<p><strong>(.*?)</strong></p>\s*<p>(.*?)</p>', re.S)
+_PARTICLES = {"van", "von", "de", "del", "der", "la", "le", "st.", "mac"}
+
+
+def _split_name(bare):
+    """(given, surname): 'Geraldine Van Bibber' -> ('Geraldine', 'Van Bibber')."""
+    parts = bare.split()
+    if len(parts) >= 3 and parts[-2].lower() in _PARTICLES:
+        return " ".join(parts[:-2]) or None, " ".join(parts[-2:])
+    return " ".join(parts[:-1]) or None, (parts[-1] if parts else None)
+
+
 _HONORIFIC = re.compile(r"^(?:Hon\.|Honourable|Mr\.|Ms\.|Mrs\.|Dr\.)\s+", re.I)
 
 
@@ -117,10 +128,9 @@ def parse_roster(html):
     for href, photo, name, _role, riding, party in _ROSTER_ROW.findall(html or ""):
         printed = _plain(name)
         bare = _HONORIFIC.sub("", printed)
-        parts = bare.split()
-        surname = parts[-1] if parts else None
+        given, surname = _split_name(bare)
         out.append({"key": href.rsplit("/", 1)[-1].strip(), "name": bare,
-                    "surname": surname, "given": " ".join(parts[:-1]) or None,
+                    "surname": surname, "given": given,
                     "riding": _plain(riding) or None, "party": _plain(party) or None,
                     "photo": photo or None, "href": urljoin(BASE, href.strip())})
     return out
@@ -186,13 +196,13 @@ def parse_past_members(html):
             if len(lines) < 3 or not lines[1].startswith("Member for"):
                 continue
             name = _HONORIFIC.sub("", re.split(r"\s+-\s*|\*", lines[0])[0]).strip()
-            parts = name.split()
-            if len(parts) < 2:
+            if len(name.split()) < 2:
                 continue
+            given, surname = _split_name(name)
             linked = _PAST_SLUG.search(entry)
             key = linked.group(1) if linked else slug(name)
             out.append({"legislature": int(leg.group(1)), "key": key, "name": name,
-                        "surname": parts[-1], "given": " ".join(parts[:-1]),
+                        "surname": surname, "given": given,
                         "riding": lines[1][len("Member for"):].strip() or None,
                         "party": lines[2] or None,
                         "href": BASE + "/member/" + key if linked else None})
@@ -215,7 +225,10 @@ def fetch_past_members(ctx, legislature=None):
         return len(rows)
     known = {k for (k,) in ctx.conn.execute("SELECT member_key FROM prov_members WHERE prov=?", (PROV,))}
     for r in rows:
-        if r["key"] not in known:
+        if r["key"] in known:                      # the roster's name stands; the
+            ps.upsert_member(ctx.conn, PROV, r["key"], surname=r["surname"],   # split is shared
+                             given=r["given"])
+        else:
             ps.upsert_member(ctx.conn, PROV, r["key"], name=r["name"], surname=r["surname"],
                              given=r["given"], riding=r["riding"], party=r["party"], sitting=0,
                              page_url=r["href"])
@@ -283,6 +296,8 @@ _TOTAL_EDGE = re.compile(r"^\s*(\d{1,3})\s+|\s+(\d{1,3})\s*$")
 _RESULT = re.compile(r"\b(agreed to|negatived|defeated|carried)\b", re.I)
 _STAGE = re.compile(r"\b(First|Second|Third) Reading\b|\b(Committee of the Whole)\b")
 _BILL = re.compile(r"\bBill No\.\s*(\d+)\b")
+# A heading after a list ("SPEAKER'S STATEMENT", "CASTING VOTE") ends it.
+_CAPS_HEAD = re.compile(r"^[A-Z][A-Z'’]+(?:\s+[A-Z][A-Z'’]+)+\s*$")
 
 
 def _take_list(lines, i, tokens):
@@ -300,7 +315,7 @@ def _take_list(lines, i, tokens):
         if not s or pn.is_furniture(raw) or _DAY_HEADER.search(s):
             i += 1
             continue
-        if _LIST_HEAD.match(s):
+        if _LIST_HEAD.match(s) or _CAPS_HEAD.match(s):
             break
         m = _TOTAL_EDGE.search(s)
         rest = s

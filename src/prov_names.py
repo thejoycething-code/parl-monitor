@@ -837,6 +837,11 @@ def split_name_run(lines, vocab):
             if tuple(fold(c).rstrip("*") for c in chunk) in vocab:
                 take = k
                 break
+        # 'Clarke, N.': a surname, its comma and the initial that tells two
+        # members of one surname apart (Yukon's 35th) are one label.
+        if parts[i + take - 1].endswith(",") and i + take < len(parts) \
+                and re.fullmatch(r"(?:[A-Z]\.)+", parts[i + take]):
+            take += 1
         labels.append(" ".join(parts[i:i + take]))
         i += take
     return labels
