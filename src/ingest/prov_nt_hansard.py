@@ -43,7 +43,9 @@ LANGUAGE = "en"
 CURRENT_SESSION = base.CURRENT_SESSION
 DATE_DRIVEN = True
 
-_START = re.compile(r"^YELLOWKNIFE,\s+NORTHWEST TERRITORIES\s*$")
+# "YELLOWKNIFE, NORTHWEST TERRITORIES", or another town's ("INUVIK, ...",
+# 28 August 2023).
+_START = re.compile(r"^[A-Z][A-Z .'’\-]{2,30},\s+NORTHWEST TERRITORIES\s*$")
 _END = re.compile(r"^The House adjourned at\b")
 _FURNITURE = re.compile(r"^(?:=====PAGE|Page\s+\d+\s+NORTHWEST TERRITORIES HANSARD.*|"
                         r".*NORTHWEST TERRITORIES HANSARD\s+Page\s+\d+|\d{1,4})$")
@@ -75,9 +77,32 @@ def _rubric(line):
     return _RUBRIC.get(pn.fold(line).replace("'", "").replace("’", "").strip())
 
 
+# pypdf 6.14 (the Mini's) reads some 2018-2020 PDFs a page to a line, with
+# two spaces where a line ended: speakers, rubrics and the sitting's start
+# and end then sit mid-line.
+_RUN_BREAKS = re.compile(
+    r"(?<!SOME)(?<!\bAN)\s(?=(?:MR|MS|MRS|MISS|DR|HON)\.\s+" + _TOKEN + r"(?:\s+" + _TOKEN + r"){0,3}\s*:)"
+    r"|(?<!MR\.)(?<!MADAM)(?<!DEPUTY)\s(?=(?:MR\.\s+|MADAM\s+)?(?:DEPUTY\s+)?SPEAKER\s*(?:\([^)]*\))?\s*:)"
+    r"|(?<!DEPUTY)\s(?=(?:DEPUTY\s+)?CHAIRPERSON\s*(?:\([^)]*\))?\s*:)"
+    r"|(?<!DEPUTY)(?<!LAW)\s(?=(?:DEPUTY\s+|LAW\s+)?CLERK\b[^:]{0,60}:)"
+    r"|\s(?=SOME\s+HON\.\s+MEMBERS?\s*:|AN\s+HON\.\s+MEMBER\s*:)"
+    r"|\s(?=The House adjourned at\b)|\s(?=---)"
+    r"|(?<=NORTHWEST TERRITORIES)\s(?=[A-Z][a-z]+day,)")
+
+
+def _unrun(text):
+    """The text with its lines back when pypdf ran them together; as it is
+    otherwise."""
+    lines = (text or "").splitlines()
+    if not lines or max(len(l) for l in lines) < 2000:
+        return text or ""
+    text = re.sub(r"[ \t]{2,}", "\n", text)
+    return _RUN_BREAKS.sub("\n", text)
+
+
 def parse_day(text):
     """[turn] from one sitting's text."""
-    lines = [l.strip() for l in (text or "").splitlines()]
+    lines = [l.strip() for l in _unrun(text).splitlines()]
     start = next((i + 1 for i, l in enumerate(lines) if _START.match(l)), None)
     if start is None:
         return []

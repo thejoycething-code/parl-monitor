@@ -267,8 +267,24 @@ class VotesAndProceedings(unittest.TestCase):
         self.assertNotIn("practice in this House", rescind["question"])
         self.assertLessEqual(len(rescind["question"]), 600)
 
+    def test_paired_members_are_no_vote(self):
+        # The pairs of December 2020 follow the NAY list under "PAIRED".
+        lines = vp_text().splitlines()
+        at = next(i for i, l in enumerate(lines) if _LIST_HEAD_NAY(l))
+        end = at + 1
+        while end < len(lines) and lines[end].strip() and not lines[end].strip().startswith("The "):
+            end += 1
+        lines[end:end] = ["PAIRED", "Mr. Kent", "Ms. McPhee"]
+        _days, divs = yt.parse_vp("\n".join(lines), self.base.surname_vocab())
+        self.assertNotIn("PAIRED", divs[0]["nay_labels"])
+        self.assertFalse([l for l in divs[0]["nay_labels"] if "Kent" in l])
+
     def test_an_amendment_is_said(self):
         self.assertEqual(self.divs[3]["vote_on"], "amendment")
+
+
+def _LIST_HEAD_NAY(line):
+    return yt._LIST_HEAD.match(line) and yt._LIST_HEAD.match(line).group(1) == "NAY"
 
 
 class Collect(unittest.TestCase):

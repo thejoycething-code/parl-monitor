@@ -296,3 +296,40 @@ class SpacedOrdinal(unittest.TestCase):
     def test_17_th_assembly(self):
         # The 2012 to 2015 covers: "2nd Session Day 1 17 th Assembly".
         self.assertEqual(nt.session_of("NORTHWEST TERRITORIES\n2nd Session Day 1 17 th Assembly\nHANSARD"), (17, 2))
+
+
+class RunTogether(unittest.TestCase):
+    """pypdf 6.14 (the Mini's) reads some 2018-2020 PDFs a page to a line."""
+
+    COVER = ("NORTHWEST TERRITORIES  LEGISLATIVE ASSEMBLY    3rd Session Day 27 18th Assembly   HANSARD\n"
+             "=====PAGE\n \nLegislative Assembly of the Northwest Territories Members of the Legislative "
+             "Assembly Speaker Hon. Jackson Lafferty (Monfwi)  ______________  Hon. Glen Abernethy (Great "
+             "Slave) Government House Leader Minister of Health  Mr. Tom Beaulieu (Tu Nedhe-Wiilideh)  "
+             "Mr. R.J. Simpson (Hay River North)  ______________ Officers Clerk of the Legislative Assembly "
+             "Mr. Tim Mercer  Deputy Clerk Ms. Sarah KayCommittee Clerks Ms. Jennifer Franki-Smith (trainee)\n")
+
+    def test_cover(self):
+        cover = nt.parse_cover(self.COVER)
+        self.assertEqual(cover["speaker"]["key"], "jackson-lafferty")
+        self.assertEqual([(m["key"], m["riding"]) for m in cover["members"]],
+                         [("glen-abernethy", "Great Slave"), ("tom-beaulieu", "Tu Nedhe-Wiilideh"),
+                          ("r-j-simpson", "Hay River North")])
+
+    def test_speeches(self):
+        from src.ingest import prov_nt_hansard as h
+        body = ("YELLOWKNIFE, NORTHWEST TERRITORIES Thursday, March 15, 2018 Members Present Hon. Glen "
+                "Abernethy   The House met at 1:31 p.m. Prayer MR. DAVID BLACK: [English translation not "
+                "provided.]  SPEAKER (Hon. Jackson Lafferty): Good afternoon, Members. " + "x " * 1000 +
+                " MR. SPEAKER: Masi. DEPUTY CLERK OF THE HOUSE (Ms. Kay): Orders of the day. "
+                "SOME HON. MEMBERS: Agreed.  ---Applause  The House adjourned at 4:02 p.m.\n")
+        labels = [t["label"] for t in h.parse_day(body)]
+        self.assertEqual(labels[:2], ["MR. DAVID BLACK", "SPEAKER (Hon. Jackson Lafferty)"])
+        self.assertIn("MR. SPEAKER", labels)
+        self.assertIn("SOME HON. MEMBERS", labels)
+
+    def test_a_sitting_outside_yellowknife(self):
+        from src.ingest import prov_nt_hansard as h
+        body = ("INUVIK, NORTHWEST TERRITORIES\nMonday, August 28, 2023\nThe House met at 1:30 p.m.\n"
+                "SPEAKER ( Hon. Frederick Blake Jr.) :\nMembers, this sitting is in Inuvik.\n"
+                "The House adjourned at 3:00 p.m.\n")
+        self.assertEqual(len(h.parse_day(body)), 1)

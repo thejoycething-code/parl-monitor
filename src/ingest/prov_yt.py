@@ -319,7 +319,9 @@ _RESULT = re.compile(r"\b(agreed to|negatived|defeated|carried)\b", re.I)
 _STAGE = re.compile(r"\b(First|Second|Third) Reading\b|\b(Committee of the Whole)\b")
 _BILL = re.compile(r"\bBill No\.\s*(\d+)\b")
 # A heading after a list ("SPEAKER'S STATEMENT", "CASTING VOTE") ends it.
-_CAPS_HEAD = re.compile(r"^[A-Z][A-Z'’]+(?:\s+[A-Z][A-Z'’]+)+\s*$")
+# "PAIRED" (the pairs of the 2020 sittings, 8 and 22 December 2020) ends it
+# too: a pair is no vote.
+_CAPS_HEAD = re.compile(r"^(?:[A-Z][A-Z'’]+(?:\s+[A-Z][A-Z'’]+)+|PAIR(?:ED|S))\s*:?\s*$")
 
 
 def _take_list(lines, i, tokens):
