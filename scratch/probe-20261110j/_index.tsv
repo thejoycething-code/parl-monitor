@@ -1,0 +1,12 @@
+name	status	bytes	url	note
+qc-2026-06-11-journal-debats.html	200	548868	https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/43-3/journal-debats/20260611/437307.html	
+qc-2026-06-11-proces-verbal.pdf	200	394496	https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_222293&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz	
+qc-2021-12-10-journal-debats.html	200	381875	https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/42-2/journal-debats/20211210/315257.html	
+qc-2021-12-10-proces-verbal.pdf	200	518015	https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_179429&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz	
+yt-journals-35-1-2023-10-04-2023-11-23.pdf	200	1112516	https://yukonassembly.ca/sites/default/files/2024-01/Journals-35-1-2023-10-04-2023-11-23.pdf	
+yt-journals-index	200	204412	https://yukonassembly.ca/house-business/journals	
+on-hansard-2012-04-24.html	200	315302	https://www.ola.org/en/legislative-business/house-documents/parliament-40/session-1/2012-04-24/hansard	
+regs-meetings	200	122141	https://www.parl.ca/Committees/en/REGS/Meetings	
+regs-minutes-7.html	robots-refused	0	-	robots.txt disallows https://www.parl.ca/ErrorPage/Default.aspx?Url=https%3a%2f%2fwww.parl.ca%2fDocumentViewer%2fen%2f45-1%2fREGS%2fmeeting-7%2fminutes (redirected from https://www.parl.ca/DocumentViewer/en/45-1/REGS/meeting-7/minutes); not fetched
+nt-home	504	702	https://www.ntassembly.ca/	fetch failed after 1 attempt(s) for probe-20261110j/nt-home: https://www.ntassembly.ca/ (HTTP Error 504: Gateway Timeout)
+nu-home	200	40598	https://assembly.nu.ca/	
