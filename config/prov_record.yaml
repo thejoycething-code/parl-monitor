@@ -1879,3 +1879,19 @@ provinces:
           The second division of 5 May 2025 prints "Barrett Kropf" among the yeas. It was the
           division's only unresolved label (Christopher, 9 Oct 2026: "Something else must need
           doing to cover gaps").
+  "yt":
+    hansard_totals:
+      - division: yt-35-1-2023-11-08-1
+        position: Yea
+        total: 11
+        replaces: 15
+        document: https://yukonassembly.ca/sites/default/files/2024-01/Journals-35-1-2023-10-04-2023-11-23.pdf
+        hansard: https://yukonassembly.ca/sites/default/files/hansard/35-1-155.pdf
+        quoted: "Clerk: Mr. Speaker, the results are 11 yea, seven nay. Speaker: The yeas have it. I declare the motion carried. Motion No. 821 agreed to"
+        why: >-
+          Motion No. 821 (COVID-19 support loan repayment), 8 November 2023.
+          The Journals print "YEA ... 15" over eleven names (Dixon, McLeod,
+          White, Kent, Van Bibber, Blake, Clarke Y., Hassard, Tredger,
+          Cathers, Istchenko); 15 and 7 would be 22 votes in a House of 19.
+          The Hansard poll reads the same eleven "Agree" and the Clerk
+          announces 11 yea, seven nay.

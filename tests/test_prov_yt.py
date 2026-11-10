@@ -308,3 +308,31 @@ class OlderJournals(unittest.TestCase):
         self.assertEqual([(r["legislature"], r["session"], r["first"], r["last"]) for r in recs],
                          [(33, 1, "2015-04-02", "2015-05-28"), (28, 2, "1996-02-15", "1996-04-26")])
         self.assertTrue(recs[0]["url"].startswith("https://yukonassembly.ca/"))
+
+
+class ReviewedTotal(unittest.TestCase):
+    """8 November 2023, Motion No. 821: the Journals print YEA 15 over eleven
+    names; the Hansard poll and the Clerk say 11 yea, seven nay."""
+
+    class Stub:
+        def resolve(self, label, date, legislature, document=None):
+            return "k" + label, "stub"
+
+        def party_at(self, key, date, legislature):
+            return None
+
+    def raw(self, yeas):
+        return {"yeas": yeas, "nays": 7, "yea_labels": ["Y{0}".format(i) for i in range(11)],
+                "nay_labels": ["N{0}".format(i) for i in range(7)], "problem": None}
+
+    def test_the_hansard_count_replaces_the_misprint(self):
+        raw = self.raw(15)
+        votes, ok, note = yt.resolve_division(raw, self.Stub(), "2023-11-08", 35,
+                                              reviewed=pn.ReviewedDivisions.load("yt"),
+                                              division_key="yt-35-1-2023-11-08-1")
+        self.assertTrue(ok, note)
+        self.assertEqual(raw["yeas"], 11)
+
+    def test_without_the_entry_it_stays_untrusted(self):
+        votes, ok, note = yt.resolve_division(self.raw(15), self.Stub(), "2023-11-08", 35)
+        self.assertFalse(ok)

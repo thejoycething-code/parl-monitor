@@ -463,7 +463,18 @@ def parse_vp(text, vocab):
     return days, out
 
 
-def resolve_division(raw, resolver, date, legislature, document=None):
+def resolve_division(raw, resolver, date, legislature, document=None, reviewed=None, division_key=None):
+    """Votes resolved and the tally verdict. With `reviewed` and the
+    division's key, a printed total the Hansard poll shows to be a misprint
+    is replaced (hansard_totals with `replaces:`, config/prov_record.yaml)
+    in `raw` itself, so the division is stored with the corrected total."""
+    notes = []
+    if reviewed is not None and division_key:
+        for position, field in (("Yea", "yeas"), ("Nay", "nays")):
+            total, why = reviewed.total(division_key, position, raw.get(field))
+            raw[field] = total
+            if why:
+                notes.append(why)
     votes = []
     for position, labels in (("Yea", raw["yea_labels"]), ("Nay", raw["nay_labels"])):
         for k, label in enumerate(labels, 1):
@@ -474,6 +485,7 @@ def resolve_division(raw, resolver, date, legislature, document=None):
     ok, note = ps.tally({"Yea": raw["yeas"], "Nay": raw["nays"]}, votes)
     if raw.get("problem"):
         ok, note = False, "; ".join(x for x in (raw["problem"], note) if x)
+    note = "; ".join(x for x in [note] + notes if x) or None
     return votes, ok, note
 
 
@@ -498,6 +510,7 @@ def read_record(ctx, record, resolver, wl, vocab):
         ctx.gap("yt {0}: no sitting day header ('No. N - Month D, YYYY') parsed".format(url))
         return 0, 0, 1
     stored = divs = gaps = 0
+    reviewed = pn.ReviewedDivisions.load(PROV)
     for number, date in sorted(days.items()):
         if not ctx.in_window(date):
             continue
@@ -508,7 +521,8 @@ def read_record(ctx, record, resolver, wl, vocab):
         for d in (x for x in divisions if x["number"] == number):
             n_day += 1
             dkey = ps.division_key(PROV, leg, sess, date, d["seq"])
-            votes, ok, note = resolve_division(d, resolver, date, leg, document=url)
+            votes, ok, note = resolve_division(d, resolver, date, leg, document=url, reviewed=reviewed,
+                                               division_key=dkey)
             bkey = ps.bill_key(PROV, leg, sess, d["bill_number"]) if d["bill_number"] else None
             res = pc.classify(ctx.tax, wl, PROV, texts=[d["question"]], bill_key=bkey)
             if not ok:
