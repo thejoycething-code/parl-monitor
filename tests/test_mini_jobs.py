@@ -204,7 +204,7 @@ class OntarioReReadDaysTests(unittest.TestCase):
     tally check, never a "totals only" one: no re-read can name a dilatory
     motion's voters."""
 
-    def days(self, mode):
+    def days(self, mode, provinces="on"):
         import sqlite3
         import subprocess
         import tempfile
@@ -226,19 +226,23 @@ class OntarioReReadDaysTests(unittest.TestCase):
             db.commit()
             db.close()
             out = subprocess.run([sys.executable, "-c", script], cwd=tmp, check=True,
-                                 env=dict(os.environ, ONE_OFF=mode),
+                                 env=dict(os.environ, ONE_OFF=mode, PROVINCES=provinces),
                                  capture_output=True, text=True)
         return out.stdout.split("\n")[:-1]
 
     def test_untrusted_days_skip_totals_only_and_before_2025(self):
-        self.assertEqual(self.days("on-untrusted"), ["44-1 2026-10-28"])
+        self.assertEqual(self.days("on-untrusted"), ["on 44-1 2026-10-28"])
 
     def test_closure_days_unchanged(self):
-        self.assertEqual(self.days("on-closure"), ["44-1 2026-03-03"])
+        self.assertEqual(self.days("on-closure"), ["on 44-1 2026-03-03"])
+
+    def test_untrusted_in_any_named_province_at_any_date(self):
+        self.assertEqual(self.days("untrusted", "qc on"),
+                         ["on 43-1 2024-01-10", "on 44-1 2026-10-28", "qc 43-3 2026-06-11"])
 
     def test_the_mode_is_accepted(self):
         src = open(os.path.join(ROOT, "jobs", "prov-backfill.sh"), encoding="utf-8").read()
-        self.assertIn("|on-untrusted|", src)
+        self.assertIn("|on-untrusted|untrusted|", src)
 
 
 if __name__ == "__main__":
