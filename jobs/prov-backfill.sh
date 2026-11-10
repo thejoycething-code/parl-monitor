@@ -8,7 +8,7 @@
 #     nohup ~/runner/parl-monitor/tools/mini_run.sh prov-backfill \
 #     >> ~/runner/logs/prov-backfill.log 2>&1 &
 #
-#     PROVINCES       space-separated: ab sk bc mb on nb nl qc ns yt (required)
+#     PROVINCES       space-separated: ab sk bc mb on nb nl qc ns yt nt nu (required)
 #     SINCE           votes backfill from this date (default 2010-01-01)
 #     SPEECHES_SINCE  Hansard SPEECHES from this date instead of votes
 #     MINUTES         one clock shared by the provinces (default 280; no cap
@@ -48,6 +48,17 @@
 #                         nohup ~/runner/parl-monitor/tools/mini_run.sh prov-backfill \
 #                         >> ~/runner/logs/prov-backfill.log 2>&1 &
 #
+#                       untrusted  every untrusted division in PROVINCES re-read
+#                                (10 November 2026, after PR #592's reviewed
+#                                facts and reader fixes): each sitting day with a
+#                                division whose positions failed the tally check
+#                                (not "totals only") is collected again with
+#                                --refresh, as on-untrusted does for Ontario;
+#                                then the provinces' 5CA sheets.
+#                       cd ~ && ONE_OFF=untrusted PROVINCES="qc yt sk ns nl ab" MINUTES=120 \
+#                         JOB_TIMEOUT=8400 nohup ~/runner/parl-monitor/tools/mini_run.sh prov-backfill \
+#                         >> ~/runner/logs/prov-backfill.log 2>&1 &
+#
 #                       on-v128  taxonomy v1.28: the Ontario Hansard day of 9 March
 #                                2020 re-read, so the GO Transit speech's tags are
 #                                re-derived; then Ontario's 5CA sheets.
@@ -65,8 +76,8 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Provinces backfill}"
 export PYTHONUNBUFFERED=1
 case "${ONE_OFF:-}" in
-  ""|nb-56-4|on-closure|on-untrusted|on-v128) ;;
-  *) echo "ONE_OFF must be nb-56-4, on-closure, on-untrusted or on-v128, not '${ONE_OFF}'"; exit 2 ;;
+  ""|nb-56-4|on-closure|on-untrusted|untrusted|on-v128) ;;
+  *) echo "ONE_OFF must be nb-56-4, on-closure, on-untrusted, untrusted or on-v128, not '${ONE_OFF}'"; exit 2 ;;
 esac
 [ -n "${PROVINCES:-}" ] || [ -n "${ONE_OFF:-}" ] || { echo "PROVINCES is required (e.g. PROVINCES=\"nb on\")"; exit 2; }
 MINUTES="${MINUTES:-280}"
@@ -104,43 +115,51 @@ elif [ "${ONE_OFF:-}" = "on-v128" ]; then
   python3 tools/prov_speeches.py --prov on --session 42-1 --since 2020-03-09 --until 2020-03-09 \
     --refresh --budget-seconds 600 || rc=1
   set -- on
-elif [ "${ONE_OFF:-}" = "on-closure" ] || [ "${ONE_OFF:-}" = "on-untrusted" ]; then
+elif [ "${ONE_OFF:-}" = "on-closure" ] || [ "${ONE_OFF:-}" = "on-untrusted" ] || [ "${ONE_OFF:-}" = "untrusted" ]; then
+  if [ "${ONE_OFF}" = "untrusted" ]; then
+    [ -n "${PROVINCES:-}" ] || { echo "ONE_OFF=untrusted needs PROVINCES"; exit 2; }
+  else
+    PROVINCES=on
+  fi
   # The days come from the store BEFORE the re-read: on-closure, while a
   # closure's question still carries its "Motion for closure on" line;
   # on-untrusted, while the division is still positions_ok=0. A day not
   # reached within the clock stays as it was; running this again reads every
   # day still listed.
-  DAYS=$(ONE_OFF="$ONE_OFF" python3 - <<'PY'
+  DAYS=$(ONE_OFF="$ONE_OFF" PROVINCES="$PROVINCES" python3 - <<'PY'
 import os
 import sqlite3
 db = sqlite3.connect("data/parl-monitor.db")
+provs = os.environ.get("PROVINCES", "on").split()
 if os.environ["ONE_OFF"] == "on-closure":
     where = "kind = 'recorded' and question like '%Motion for closure on%'"
 else:
     # A "totals only" division (a dilatory motion: no names printed
     # anywhere) is untrusted by design; re-reading it changes nothing.
-    where = ("positions_ok = 0 and date >= '2025-01-01' "
-             "and coalesce(tally_note, '') not like 'totals only%'")
-for s, d in db.execute("select distinct legislature || '-' || session, date from prov_divisions "
-                       "where prov = 'on' and " + where + " order by date"):
-    print(s, d)
+    where = "positions_ok = 0 and coalesce(tally_note, '') not like 'totals only%'"
+    if os.environ["ONE_OFF"] == "on-untrusted":
+        where += " and date >= '2025-01-01'"
+marks = ",".join("?" * len(provs))
+for p, s, d in db.execute("select distinct prov, legislature || '-' || session, date from prov_divisions "
+                          "where prov in (" + marks + ") and " + where + " order by prov, date", provs):
+    print(p, s, d)
 PY
 ) || { echo "could not list the ${ONE_OFF} days"; exit 1; }
   n=$(printf "%s\n" "$DAYS" | grep -c .)
   echo "one-off ${ONE_OFF}: $n day(s), ${MINUTES} minutes of clock"
   [ "$n" -gt 0 ] || { echo "no ${ONE_OFF} days in the store"; exit 1; }
   done_n=0
-  while read -r sess day; do
+  while read -r prov sess day; do
     [ -n "$day" ] || continue
     if [ "$SECONDS" -ge $(( MINUTES * 60 - 600 )) ]; then
       echo "clock spent: $done_n of $n day(s) re-read; run again for the rest"; rc=1; break
     fi
-    python3 tools/prov_collect.py --prov on --session "$sess" --since "$day" --until "$day" \
+    python3 tools/prov_collect.py --prov "$prov" --session "$sess" --since "$day" --until "$day" \
       --refresh --no-bills --budget-seconds 300 || rc=1
     done_n=$(( done_n + 1 ))
   done <<< "$DAYS"
   echo "${ONE_OFF}: $done_n of $n day(s) re-read"
-  set -- on
+  set -- $PROVINCES
 else
 set -- $PROVINCES
 PER=$(( MINUTES * 60 / $# ))
@@ -148,7 +167,7 @@ if [ -n "${SPEECHES_SINCE:-}" ]; then
   [[ "$SPEECHES_SINCE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "SPEECHES_SINCE must be YYYY-MM-DD"; exit 2; }
   echo "speeches backfill: $# province(s) from $SPEECHES_SINCE, ${PER}s of clock each"
   for p in "$@"; do
-    case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt) ;; *) echo "$p has no Hansard reader (ab sk bc mb on nb nl qc ns yt)"; rc=1; continue ;; esac
+    case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt|nt|nu) ;; *) echo "$p has no Hansard reader (ab sk bc mb on nb nl qc ns yt nt nu)"; rc=1; continue ;; esac
     python3 tools/prov_speeches.py --prov "$p" --all-sessions --since "$SPEECHES_SINCE" --budget-seconds "$PER" || rc=1
   done
 else
@@ -156,14 +175,14 @@ else
   [[ "$SINCE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "SINCE must be YYYY-MM-DD"; exit 2; }
   echo "backfill: $# province(s) from $SINCE, ${PER}s of clock each"
   for p in "$@"; do
-    case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt) ;; *) echo "$p is not a built province (ab sk bc mb on nb nl qc ns yt)"; rc=1; continue ;; esac
+    case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt|nt|nu) ;; *) echo "$p is not a built province (ab sk bc mb on nb nl qc ns yt nt nu)"; rc=1; continue ;; esac
     python3 tools/prov_collect.py --prov "$p" --all-sessions --since "$SINCE" --budget-seconds "$PER" || rc=1
   done
 fi
 fi
 # The 5CA sheets of the backfilled provinces, as the workflow does.
 for p in "$@"; do
-  case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt) ;; *) continue ;; esac
+  case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt|nt|nu) ;; *) continue ;; esac
   python3 tools/prov_5ca.py --prov "$p" --all || rc=1
 done
 
