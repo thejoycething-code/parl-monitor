@@ -61,8 +61,10 @@ thumbnail is on the site; any other member's comes from the photos src/member_ph
 collected them. Until then an MP shows initials, as the UK row does when its
 image fails (MPs' portraits are a recorded gap: the House's site refuses our IP). A federal member's name opens their card on /ca-votes.html
 (by name: "#m=<name>", which templates/country-votes.html resolves); a
-provincial member's opens their page on the legislature's own site where
-the store holds it (prov_members.page_url). Nothing is hotlinked.
+provincial member's opens their profile on the staff site
+(/ca/members/<prov>/, tools/prov_profiles.py) where one is written, else
+their page on the legislature's own site where the store holds it
+(prov_members.page_url). Nothing is hotlinked.
 
 Read-only on the store and the repo; fetches nothing, posts nothing.
 """
@@ -481,16 +483,30 @@ def _keys(conn):
     return out
 
 
-def _prov_pages(conn):
-    """{(prov, folded name): the member's page on the legislature's site} for sitting members."""
-    if conn is None:
-        return {}
-    try:
-        rows = conn.execute("SELECT prov, name, page_url FROM prov_members WHERE sitting = 1 "
-                            "AND page_url LIKE 'http%'").fetchall()
-    except sqlite3.Error:
-        return {}
-    return {(p, fold(n)): u for p, n, u in rows}
+def _prov_pages(conn, profiles_dir=None):
+    """{(prov, folded name): where the name links}: the member's profile on
+    the staff site (tools/prov_profiles.py, /ca/members/<prov>/, since 10
+    November 2026) where one is written, else their page on the
+    legislature's site, for sitting members."""
+    out = {}
+    if conn is not None:
+        try:
+            rows = conn.execute("SELECT prov, name, page_url FROM prov_members WHERE sitting = 1 "
+                                "AND page_url LIKE 'http%'").fetchall()
+        except sqlite3.Error:
+            rows = []
+        out = {(p, fold(n)): u for p, n, u in rows}
+    root = os.path.join(profiles_dir or os.path.join(ROOT, "profiles"), "ca-prov")
+    for path in glob.glob(os.path.join(root, "*", "*.md")):
+        prov, base = os.path.basename(os.path.dirname(path)), os.path.basename(path)
+        if base == "index.md":
+            continue
+        with open(path, encoding="utf-8") as handle:
+            first = handle.readline()
+        if first.startswith("# "):
+            name = first[2:].strip().replace("\\_", "_")
+            out[(prov, fold(name))] = "/ca/members/{0}/{1}.html".format(prov, base[:-3])
+    return out
 
 
 def _counted(rows):

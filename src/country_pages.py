@@ -1846,6 +1846,18 @@ def profile_pages(code, directory=None, fca=None):
             search.append({"k": "Member", "t": name, "s": " · ".join(
                 x for x in ("Profile", party.group(1).strip() if party else None,
                             cname if several else None) if x), "u": "/" + rel})
+    if code == "ca":
+        prov_pages, prov_search = provincial_profile_pages(code, directory, fca)
+        if prov_pages and "ca/members/index.html" in pages:
+            with open(os.path.join(directory or PROFILES_DIR, "ca", "index.md"), encoding="utf-8") as handle:
+                md = profile_markdown(code, handle.read(), fca, members_base(code, "ca"))
+            md += ("\n\nProvincial and territorial members: [profiles by legislature]"
+                   "(/ca/members/provinces.html).\n")
+            pages["ca/members/index.html"] = brand.lift(
+                partner.to_html(md, "Member profiles - {0}".format(country)),
+                "Member profiles · " + html.escape(country), "Members and their record on our issues")
+        pages.update(prov_pages)
+        search += prov_search
     if several and listing:
         md = ["# {0}: member profiles".format(country), "",
               "One profile per member with a record on our ground, country by country.", "",
@@ -1854,6 +1866,54 @@ def profile_pages(code, directory=None, fca=None):
         pages["{0}/members/index.html".format(code)] = brand.lift(partner.to_html(
             "\n".join(md), "Member profiles - {0}".format(country)), "Member profiles · " + html.escape(country),
             "Members and their record on our issues")
+    return pages, search
+
+
+PROV_PROFILES = "ca-prov"                     # tools/prov_profiles.py's folder under profiles/
+
+
+def provincial_profile_pages(code, directory=None, fca=None):
+    """({relative path: page}, search rows) for Canada's provincial and
+    territorial member profiles (tools/prov_profiles.py, 10 November 2026):
+    /ca/members/provinces.html over every legislature, then each
+    legislature's index and LEAN profiles under /ca/members/<prov>/."""
+    from src import partner
+    root = os.path.join(directory or PROFILES_DIR, PROV_PROFILES)
+    top = os.path.join(root, "index.md")
+    if not os.path.exists(top):
+        return {}, []
+    pages, search = {}, []
+    with open(top, encoding="utf-8") as handle:
+        md = re.sub(r"\]\(([a-z]{2})/index\.md\)", r"](/ca/members/\1/index.html)", handle.read())
+    pages["ca/members/provinces.html"] = brand.lift(
+        partner.to_html(md.replace("`", ""), "Member profiles - Canada's provinces and territories"),
+        "Member profiles · provinces and territories", "Provincial members and their record on our issues")
+    for prov in sorted(os.listdir(root)):
+        index = os.path.join(root, prov, "index.md")
+        if not os.path.isdir(os.path.join(root, prov)) or not os.path.exists(index):
+            continue
+        base = "/ca/members/{0}/".format(prov)
+        rel_base = base.lstrip("/")
+        with open(index, encoding="utf-8") as handle:
+            raw = handle.read().replace("](../index.md)", "](/ca/members/provinces.html)")
+        title = next((ln[2:].strip() for ln in raw.splitlines() if ln.startswith("# ")), prov)
+        pages[rel_base + "index.html"] = brand.lift(
+            partner.to_html(profile_markdown(code, raw, fca, base), title),
+            html.escape(title), "Members and their record on our issues")
+        for path in sorted(glob.glob(os.path.join(root, prov, "*.md"))):
+            if os.path.basename(path) == "index.md":
+                continue
+            with open(path, encoding="utf-8") as handle:
+                raw = handle.read()
+            name = next((ln[2:].strip() for ln in raw.splitlines() if ln.startswith("# ")),
+                        os.path.basename(path)[:-3]).replace("\\_", "_")
+            rel = rel_base + os.path.basename(path)[:-3] + ".html"
+            pages[rel] = lean_page(code, profile_markdown(code, raw, fca, base),
+                                   "{0} - provincial member profile".format(name))
+            party = re.search(r"^- \*\*Party:\*\* ([^;\n]+)", raw, re.M)
+            search.append({"k": "Member", "t": name, "s": " · ".join(
+                x for x in ("Profile", party.group(1).strip() if party else None, prov.upper()) if x),
+                "u": "/" + rel})
     return pages, search
 
 

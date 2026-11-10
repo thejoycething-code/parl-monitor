@@ -31,6 +31,9 @@ def real_profile_countries(directory=country_pages.PROFILES_DIR):
             if "SAMPLE PROFILE" in handle.read(3000):
                 continue
         out.add(os.path.basename(os.path.dirname(index)))
+    # Canada's provincial profiles (tools/prov_profiles.py) are served by
+    # country_pages.provincial_profile_pages, not as a country of their own.
+    out.discard(country_pages.PROV_PROFILES)
     return out
 
 
