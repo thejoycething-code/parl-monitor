@@ -116,6 +116,13 @@ a scratch database with `setup.sql` applied, never at the live project.
 
 ## Notes
 
+- Two store tables are never copied (`HIDDEN` in tools/mcp_sync.py, Chris,
+  10 November 2026): `api_spend`, the pipeline's ledger of paid AI calls, and
+  `looker_campaigns`, CitizenGO's campaign results from Looker. Both stay in
+  the store for the jobs that use them.
+- Sign-in is Google only for people (Chris, 10 November 2026). The one
+  personal-token exception is `social-desk`, the organic MCP's Parliament
+  feed, which is a machine and cannot sign in with Google.
 - Measured on the 22 October store: 479 tables and 18.7 million rows became
   3.25 GB in Postgres (the 8 GB a Micro project includes covers years of the
   0.63 GB a year the store grows). A full copy took 2.5 minutes on a fast
