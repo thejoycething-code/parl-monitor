@@ -1,0 +1,8 @@
+prov	member_key	legislature	party	riding	start	end	party_dated	source
+qc	17899	42	CAQ	Trois-Rivières	2018-10-01	2022-10-02	0	depcir
+qc	649	36	PLQ	Laviolette	2001-10-01	2003-04-13	0	depcir
+qc	649	37	PLQ	Laviolette	2003-04-14	2007-03-25	0	depcir
+qc	649	38	PLQ	Laviolette	2007-03-26	2008-12-07	0	depcir
+qc	649	39	PLQ	Laviolette	2008-12-08	2012-09-03	0	depcir
+qc	649	40	PLQ	Laviolette	2012-09-04	2014-04-06	0	depcir
+qc	649	41	PLQ	Laviolette	2014-04-07	2018-09-30	0	depcir
