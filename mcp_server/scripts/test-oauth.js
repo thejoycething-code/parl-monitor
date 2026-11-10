@@ -67,6 +67,8 @@ function mintIdToken(code) {
   const sig = crypto.sign('RSA-SHA256', Buffer.from(`${h}.${c}`), key);
   return `${h}.${c}.${b64url(sig)}`;
 }
+// What the mock Google says about refresh tokens.
+const googleRevoked = new Set(); let googleDown = false; let googleRefreshCalls = 0;
 const gmock = http.createServer(async (req, res) => {
   const url = new URL(req.url, GORIGIN);
   if (url.pathname === '/certs') { res.setHeader('Content-Type', 'application/json'); return res.end(JSON.stringify({ keys: [GJWK] })); }
@@ -74,9 +76,16 @@ const gmock = http.createServer(async (req, res) => {
     let raw = ''; for await (const ch of req) raw += ch;
     const body = Object.fromEntries(new URLSearchParams(raw));
     res.setHeader('Content-Type', 'application/json');
-    if (body.client_secret !== 'test-secret' || body.grant_type !== 'authorization_code') { res.statusCode = 401; return res.end(JSON.stringify({ error: 'invalid_client' })); }
+    if (body.client_secret !== 'test-secret') { res.statusCode = 401; return res.end(JSON.stringify({ error: 'invalid_client' })); }
+    if (body.grant_type === 'refresh_token') {
+      googleRefreshCalls++;
+      if (googleDown) { res.statusCode = 503; return res.end(JSON.stringify({ error: 'backend_error' })); }
+      if (googleRevoked.has(body.refresh_token)) { res.statusCode = 400; return res.end(JSON.stringify({ error: 'invalid_grant' })); }
+      return res.end(JSON.stringify({ access_token: 'y', token_type: 'Bearer', expires_in: 3599 }));
+    }
+    if (body.grant_type !== 'authorization_code') { res.statusCode = 400; return res.end(JSON.stringify({ error: 'unsupported_grant_type' })); }
     if (body.code === 'exchangefail') { res.statusCode = 400; return res.end(JSON.stringify({ error: 'invalid_grant' })); }
-    return res.end(JSON.stringify({ id_token: mintIdToken(body.code), access_token: 'x', token_type: 'Bearer' }));
+    return res.end(JSON.stringify({ id_token: mintIdToken(body.code), access_token: 'x', token_type: 'Bearer', refresh_token: `google-rt-${body.code}` }));
   }
   res.statusCode = 404; res.end('mock: no route');
 });
@@ -269,13 +278,39 @@ async function main() {
       body: new URLSearchParams({ grant_type: 'refresh_token', refresh_token: gtok.refresh_token }).toString() })).json();
     check('and refreshes', !!gref.access_token);
 
-    // Carlo Manuali, 10 Nov 2026: a Google session ends seven days after the
-    // Google sign-in, however often it is refreshed, so a closed account is
-    // caught at the next weekly sign-in.
+    // Chris, 10 Nov 2026 (after Carlo Manuali's review): a Google session stays
+    // tied to the Google account. Sign-in asks Google for offline access; the
+    // refresh token rides sealed in ours, and every refresh asks Google.
     const dec = (t) => JSON.parse(Buffer.from(t.split('.')[1].replace(/-/g,'+').replace(/_/g,'/'), 'base64').toString('utf8'));
-    const g1 = dec(gtok.refresh_token); const g2 = dec(gref.refresh_token);
-    check('a Google refresh token carries when Google vouched for the person', Number.isFinite(g1.auth_time));
-    check('refreshing keeps that time rather than restarting the clock', g2.auth_time === g1.auth_time && g2.exp <= g1.auth_time + 7 * 86400);
+    check('sign-in asks Google for offline access with consent',
+      gloc.searchParams.get('access_type') === 'offline' && /consent/.test(gloc.searchParams.get('prompt') || ''));
+    const g1 = dec(gtok.refresh_token);
+    check('the Google refresh token rides sealed, never in clear', !!g1.grt && !JSON.stringify(g1).includes('google-rt-'));
+    check('and a session that carries it has no seven-day cap', !('auth_time' in g1));
+    const callsBefore = googleRefreshCalls;
+    const g2ref = await (await fetch(`${ORIGIN}/api/oauth/token`, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ grant_type: 'refresh_token', refresh_token: gref.refresh_token }).toString() })).json();
+    check('each refresh asks Google whether the account is still active', !!g2ref.access_token && googleRefreshCalls === callsBefore + 1, g2ref.error);
+    googleDown = true;
+    const downRes = await fetch(`${ORIGIN}/api/oauth/token`, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ grant_type: 'refresh_token', refresh_token: g2ref.refresh_token }).toString() });
+    const down = await downRes.json();
+    check('if Google cannot be reached, nothing is issued (503, try again)', downRes.status === 503 && down.error === 'temporarily_unavailable' && !down.access_token, `HTTP ${downRes.status}`);
+    googleDown = false;
+    googleRevoked.add('google-rt-ok');
+    const gone = await (await fetch(`${ORIGIN}/api/oauth/token`, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ grant_type: 'refresh_token', refresh_token: g2ref.refresh_token }).toString() })).json();
+    check('once Google refuses (account suspended or deleted), the session cannot be renewed', gone.error === 'invalid_grant', gone.error);
+    googleRevoked.delete('google-rt-ok');
+    {
+      const { sign: osign0 } = require('../lib/oauth.js');
+      const forged = osign0({ ...g1, grt: g1.grt.slice(0, -4) + 'AAAA', iat: undefined, exp: undefined, jti: undefined }, 3600);
+      const bad = await (await fetch(`${ORIGIN}/api/oauth/token`, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams({ grant_type: 'refresh_token', refresh_token: forged }).toString() })).json();
+      check('a tampered sealed token is refused', bad.error === 'invalid_grant', bad.error);
+    }
+    // Without a Google refresh token (Google sent none, or an older session),
+    // the session ends seven days after the Google sign-in.
     {
       const { sign: osign } = require('../lib/oauth.js');
       const bound = { iss: ORIGIN, aud: `${ORIGIN}/api/mcp` };

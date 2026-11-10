@@ -73,6 +73,26 @@ function verify(token, expectedType, expect) {
   return claims;
 }
 
+// Sealing for the one secret that rides inside our own tokens: a person's
+// Google refresh token. AES-256-GCM under a key derived from the signing
+// secret, so only this server can read it, and a tampered value fails to open.
+function sealKey() { return crypto.createHash('sha256').update(`pm-google-rt:${secret()}`).digest(); }
+function seal(text) {
+  const iv = crypto.randomBytes(12);
+  const c = crypto.createCipheriv('aes-256-gcm', sealKey(), iv);
+  const enc = Buffer.concat([c.update(String(text), 'utf8'), c.final()]);
+  return b64url(Buffer.concat([iv, c.getAuthTag(), enc]));
+}
+function unseal(sealed) {
+  try {
+    const buf = unb64url(String(sealed));
+    if (buf.length < 29) return null;
+    const d = crypto.createDecipheriv('aes-256-gcm', sealKey(), buf.subarray(0, 12));
+    d.setAuthTag(buf.subarray(12, 28));
+    return Buffer.concat([d.update(buf.subarray(28)), d.final()]).toString('utf8');
+  } catch (e) { return null; }
+}
+
 // PKCE S256, required by the MCP authorization spec.
 function verifyPkce(codeVerifier, codeChallenge) {
   if (!codeVerifier || !codeChallenge) return false;
@@ -159,6 +179,6 @@ function resourceMatches(requested, req) {
 }
 
 module.exports = {
-  sign, verify, verifyPkce, redirectUriAllowed, teamTokenValid, teamTokenIdentity, originOf, b64url,
+  sign, verify, verifyPkce, seal, unseal, redirectUriAllowed, teamTokenValid, teamTokenIdentity, originOf, b64url,
   resourceOf, claimsFor, resourceMatches, REDIRECT_ORIGINS,
 };

@@ -59,13 +59,21 @@ citizengo.net account. Only verified Workspace accounts on
 `ALLOWED_GOOGLE_DOMAINS` get through. With Google sign-in on, the consent page
 has no token field and refuses a token posted to it (Carlo, 10 November 2026).
 
-- An access token lasts one hour. A refresh token rotates on every use, but a
-  Google session ends seven days after the Google sign-in however often it is
-  refreshed, so everyone goes back through Google weekly and a closed account
-  is refused there.
-- Every request and every refresh re-checks the email's domain and
-  `MCP_REVOKED_EMAILS`. To cut one person off at once, add their address to
-  `MCP_REVOKED_EMAILS` in Vercel and redeploy: their next call is refused.
+- An access token lasts one hour; Claude then refreshes it. Sign-in asks Google
+  for offline access, and Google's refresh token for the person rides,
+  encrypted (AES-256-GCM, key derived from `OAUTH_SIGNING_SECRET`), inside the
+  MCP refresh token. Nothing is stored on the server. Every refresh asks Google
+  whether the account is still active, so **suspending or deleting someone's
+  Google account ends their MCP session within the hour**, with no regular
+  re-sign-in. If Google cannot be reached, the refresh fails with 503 and
+  nothing is issued.
+- A session without a Google refresh token (Google sent none, or it predates
+  10 November 2026) ends seven days after its Google sign-in.
+- Every request and every refresh also re-checks the email's domain and
+  `MCP_REVOKED_EMAILS`. To cut one person off at once, before their Google
+  account is suspended, add their address there in Vercel and redeploy: their
+  next call is refused. Changing a password alone is not enough; suspension,
+  deletion, or removing the app's access in the Google Admin console is.
 
 **Machine credentials** (`pmon_` tokens) never sign in on the consent page.
 They are sent as `Authorization: Bearer` on `/api/mcp` and logged by name with

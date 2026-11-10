@@ -4,7 +4,7 @@
 // domain mint OUR authorization code for the assistant - exactly what the
 // consent page does after a correct team token, with the verified work email
 // as the identity instead of a name from MCP_TOKENS.
-const { sign, verify, claimsFor, originOf } = require('../../../lib/oauth');
+const { sign, verify, claimsFor, originOf, seal } = require('../../../lib/oauth');
 const { corsFor } = require('../../../lib/origin');
 const guard = require('../../../lib/guard');
 const google = require('../../../lib/google');
@@ -58,10 +58,11 @@ module.exports = async function handler(req, res) {
     html(429, 'Too many attempts', 'Wait a few minutes and try again.'); return;
   }
 
-  let who;
+  let who; let googleRefresh = null;
   try {
-    const idToken = await google.exchangeCode({ origin: originOf(req), code: q.code });
+    const { idToken, refreshToken } = await google.exchangeCode({ origin: originOf(req), code: q.code });
     who = (await google.verifyIdToken(idToken, { nonce: parked.nonce })).email;
+    googleRefresh = refreshToken;
   } catch (e) {
     await guard.recordFailure(source, 'google');
     console.warn(JSON.stringify({ at: new Date().toISOString(), event: 'google_refused', reason: e.reason || e.code || e.message }));
@@ -82,9 +83,12 @@ module.exports = async function handler(req, res) {
     redirect_uri: parked.redirect_uri,
     client_id: parked.client_id,
     who,
-    // When Google vouched for this person. The session it starts ends seven
-    // days later however often it is refreshed (api/oauth/token.js).
+    // When Google vouched for this person. Used only when Google returned no
+    // refresh token: then the session ends seven days later (api/oauth/token.js).
     auth_time: Math.floor(Date.now() / 1000),
+    // Google's refresh token for this person, sealed, so each refresh of the
+    // session can ask Google whether the account is still active.
+    ...(googleRefresh ? { grt: seal(googleRefresh) } : {}),
     ...claimsFor(req),
   }, 60);
 

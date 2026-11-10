@@ -2,7 +2,8 @@
 // Token endpoint. MUST accept application/x-www-form-urlencoded — Claude sends
 // both the initial exchange and refreshes that way, and a JSON-only parser
 // returns 415 and breaks the flow.
-const { sign, verify, verifyPkce, claimsFor, resourceMatches } = require('../../lib/oauth');
+const { sign, verify, verifyPkce, claimsFor, resourceMatches, unseal } = require('../../lib/oauth');
+const google = require('../../lib/google');
 const { corsFor } = require('../../lib/origin');
 const { identityStillValid } = require('../../lib/identity');
 
@@ -33,8 +34,9 @@ const ACCESS_TTL = 60 * 60;            // 1 hour
 // window means someone who checks in fortnightly re-consents every time, which
 // is how a tool stops being used.
 const REFRESH_TTL = 60 * 60 * 24 * 30;  // 30 days
-// Seven for Google identities, counted from the Google sign-in (see issue()
-// below). Re-consent there is a redirect through an already-signed-in Google
+// Seven for a Google session that carries no Google refresh token, counted
+// from the Google sign-in (see issue() below). Sessions that carry one are
+// checked with Google on every refresh instead and use REFRESH_TTL. Re-consent there is a redirect through an already-signed-in Google
 // account - no password field - so it costs nothing, and it bounds how long a
 // leaver's session can outlive their account if nobody adds them to
 // MCP_REVOKED_EMAILS.
@@ -75,19 +77,23 @@ module.exports = async function handler(req, res) {
   // `who` rides along on both tokens, so every request can be attributed and
   // re-authorised against the current MCP_TOKENS.
   //
-  // A Google session is also capped at seven days from the Google sign-in
-  // itself, not from the last refresh (Carlo Manuali's review, 10 Nov 2026).
-  // Refresh tokens rotate, so a rolling seven days let a client that refreshes
-  // every few days stay in indefinitely, and this server keeps nothing it
-  // could ask Google with. The cap sends everyone back through Google weekly,
-  // where a closed or suspended account is refused. `auth_time` is when Google
-  // vouched for the person; it rides along on every refresh token unchanged.
-  const issue = (who, authTime) => {
+  // A Google session stays tied to the Google account (Chris and Carlo Manuali,
+  // 10 Nov 2026). Sign-in asks Google for a refresh token, which rides sealed
+  // in OUR refresh token as `grt`; every refresh asks Google whether the
+  // account is still active (below), so suspending or deleting it ends the
+  // session within the hour, with no regular re-sign-in.
+  //
+  // A session WITHOUT that token (Google returned none, or it predates this)
+  // falls back to a hard cap of seven days from the Google sign-in itself,
+  // `auth_time`, however often it is refreshed: refresh tokens rotate, so a
+  // rolling window alone would never send anyone back through Google.
+  const issue = (who, authTime, grt) => {
     const now = Math.floor(Date.now() / 1000);
-    const google = who.includes('@');
     let refreshTtl = REFRESH_TTL;
     const extra = {};
-    if (google) {
+    if (who.includes('@') && grt) {
+      extra.grt = grt;
+    } else if (who.includes('@')) {
       const started = Number.isFinite(authTime) ? authTime : now;
       refreshTtl = started + REFRESH_TTL_GOOGLE - now;
       extra.auth_time = started;
@@ -128,7 +134,7 @@ module.exports = async function handler(req, res) {
     // current consent page and is not redeemable.
     if (!claims.who) { fail(res, 'invalid_grant', 'Authorization code carries no identity'); return; }
     if (!(await identityStillValid(claims.who))) { fail(res, 'invalid_grant', 'This identity is no longer permitted'); return; }
-    issue(claims.who, claims.auth_time);
+    issue(claims.who, claims.auth_time, claims.grt);
     return;
   }
 
@@ -139,6 +145,19 @@ module.exports = async function handler(req, res) {
     // Revocation bites here too: a refresh for a removed name or a revoked or
     // off-domain email is refused, so the session cannot be renewed.
     if (!(await identityStillValid(claims.who))) { fail(res, 'invalid_grant', 'This identity is no longer permitted'); return; }
+    // Ask Google. A refused token means the account is suspended, deleted or
+    // has had this app's access removed: the session ends. If Google cannot be
+    // reached, nothing is issued and the client may try again; nothing is
+    // granted on a guess.
+    if (claims.grt) {
+      const rt = unseal(claims.grt);
+      if (!rt) { fail(res, 'invalid_grant', 'Refresh token is invalid'); return; }
+      const state = await google.stillActive(rt);
+      if (state === 'revoked') { fail(res, 'invalid_grant', 'Your Google account is no longer active. Sign in with Google again.'); return; }
+      if (state !== 'active') { fail(res, 'temporarily_unavailable', 'Could not reach Google to confirm your account. Try again shortly.', 503); return; }
+      issue(claims.who, null, claims.grt);
+      return;
+    }
     // A refresh token minted before auth_time existed counts from its own
     // issue, so it too ends within seven days.
     issue(claims.who, Number.isFinite(claims.auth_time) ? claims.auth_time : claims.iat);
