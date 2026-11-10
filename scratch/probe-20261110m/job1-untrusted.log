@@ -1,0 +1,381 @@
+2026-11-10T11:16:26Z mini_run prov-backfill (ref main)
+  queued for the lock; ahead of us: none; holder: ca-weekly
+store already current (sha 9439b807e8c0, checked in 1s): nothing to download.
+raw archive pulled: 0 folder(s) fetched, 96 already current, 96 local folder(s); disk: 17.9 GB free of 245.1 GB.
+one-off untrusted: 42 day(s), 120 minutes of clock
+  ab roster legl=28: 91 member(s), 91 member page(s) read
+prov-collect ab: this run divisions=2, flag_misses=0, members=91, records_listed=1, records_read=1, sessions=1, tally_gaps=0
+  store: 283 member(s), 625 term(s); 778 bill(s), 44 on our ground; 885 record(s) read; 1340 recorded division(s) (1340 tally ok, 0 gap, 0 totals only, 0 no names); 1895 voice decision(s); 220 division(s) on our ground; 65704 vote(s), 0 unresolved, 65696 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nl: party at the vote is dated only for the current General Assembly (the House's History of the Standings); General Assembly 46 has no official dated party record, so its votes carry none
+  nl roster 2010: 49 member(s) from the attendance summary, 4 dated inside the year
+  nl roster: joan-shea kept for joan-burke (0 vote(s) moved)
+  nl roster: eddie-joyce kept for edward-joyce (36 vote(s) moved)
+  nl roster: thomas-osborne kept for tom-osborne (0 vote(s) moved)
+  [gap] nl-46-3-2010-05-19-1: tally check failed (no Clerk's count read after the names; Yea: 41 name(s) but no printed total; no printed totals); positions not trusted
+prov-collect nl: this run divisions=1, keys_merged=3, listing_misses=0, members=49, records_listed=1, records_read=1, sessions=1, tally_gaps=1, votes_with_party=0/115
+  store: 139 member(s), 850 term(s); 725 bill(s), 5 on our ground; 804 record(s) read; 215 recorded division(s) (202 tally ok, 13 gap, 0 totals only, 0 no names); 1823 voice decision(s); 15 division(s) on our ground; 7682 vote(s), 2 unresolved, 489 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  1 gap(s) recorded under feed prov-nl
+  every gap is a reviewed known gap (config/prov_known_gaps.yaml): not a failure
+  nl: party at the vote is dated only for the current General Assembly (the House's History of the Standings); General Assembly 47 has no official dated party record, so its votes carry none
+  nl roster 2013: Yvonne Jones (Cartwright - L'Anse au Clair) added to 2013 up to 2013-04-08: the summary leaves out a member who left during the year
+  nl roster 2013: Jerome Kennedy (Carbonear - Harbour Grace) added to 2013 up to 2013-10-02: the summary leaves out a member who left during the year
+  nl roster 2013: 49 member(s) from the attendance summary, 3 dated inside the year
+  nl roster: thomas-osborne kept for tom-osborne (0 vote(s) moved)
+  [gap] nl-47-2-2013-11-20-1: tally check failed (no Clerk's count read after the names; Yea: 34 name(s) but no printed total; no printed totals); positions not trusted
+prov-collect nl: this run divisions=1, keys_merged=1, listing_misses=0, members=49, records_listed=1, records_read=1, sessions=1, tally_gaps=1, votes_with_party=0/396
+  store: 139 member(s), 850 term(s); 725 bill(s), 5 on our ground; 804 record(s) read; 215 recorded division(s) (202 tally ok, 13 gap, 0 totals only, 0 no names); 1823 voice decision(s); 15 division(s) on our ground; 7682 vote(s), 2 unresolved, 489 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  1 gap(s) recorded under feed prov-nl
+  every gap is a reviewed known gap (config/prov_known_gaps.yaml): not a failure
+  nl: party at the vote is dated only for the current General Assembly (the House's History of the Standings); General Assembly 47 has no official dated party record, so its votes carry none
+  nl roster 2015: 68 member(s) from the attendance summary, 48 dated inside the year
+  nl roster: thomas-osborne kept for tom-osborne (0 vote(s) moved)
+  nl roster: sherry-gambin-walsh kept for sherry-walsh (0 vote(s) moved)
+prov-collect nl: this run divisions=4, keys_merged=2, listing_misses=0, members=68, records_listed=1, records_read=1, sessions=1, tally_gaps=0, votes_with_party=0/645
+  store: 139 member(s), 850 term(s); 725 bill(s), 5 on our ground; 804 record(s) read; 215 recorded division(s) (203 tally ok, 12 gap, 0 totals only, 0 no names); 1823 voice decision(s); 15 division(s) on our ground; 7681 vote(s), 2 unresolved, 489 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nl: party at the vote is dated only for the current General Assembly (the House's History of the Standings); General Assembly 48 has no official dated party record, so its votes carry none
+  nl roster 2016: 40 member(s) from the attendance summary, 0 dated inside the year
+  nl roster: thomas-osborne kept for tom-osborne (0 vote(s) moved)
+  nl roster: sherry-gambin-walsh kept for sherry-walsh (0 vote(s) moved)
+  [gap] nl-48-1-2016-05-12-1: tally check failed (no Clerk's count read after the names; Yea: 23 name(s) but no printed total; Nay: 6 name(s) but no printed total; no p
+prov-collect nl: this run divisions=1, keys_merged=2, listing_misses=0, members=40, records_listed=1, records_read=1, sessions=1, tally_gaps=1, votes_with_party=0/1184
+  store: 139 member(s), 850 term(s); 725 bill(s), 5 on our ground; 804 record(s) read; 215 recorded division(s) (203 tally ok, 12 gap, 0 totals only, 0 no names); 1823 voice decision(s); 15 division(s) on our ground; 7681 vote(s), 2 unresolved, 489 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  1 gap(s) recorded under feed prov-nl
+  every gap is a reviewed known gap (config/prov_known_gaps.yaml): not a failure
+  nl: party at the vote is dated only for the current General Assembly (the House's History of the Standings); General Assembly 48 has no official dated party record, so its votes carry none
+  nl roster 2016: 40 member(s) from the attendance summary, 0 dated inside the year
+  nl roster: thomas-osborne kept for tom-osborne (0 vote(s) moved)
+  nl roster: sherry-gambin-walsh kept for sherry-walsh (0 vote(s) moved)
+  [gap] nl-48-1-2016-12-06-1: tally check failed (no Clerk's count read after the names; Yea: 28 name(s) but no printed total; Nay: 1 name(s) but no printed total; no p
+prov-collect nl: this run divisions=1, keys_merged=2, listing_misses=0, members=40, records_listed=1, records_read=1, sessions=1, tally_gaps=1, votes_with_party=0/1184
+  store: 139 member(s), 850 term(s); 725 bill(s), 5 on our ground; 804 record(s) read; 215 recorded division(s) (203 tally ok, 12 gap, 0 totals only, 0 no names); 1823 voice decision(s); 15 division(s) on our ground; 7681 vote(s), 2 unresolved, 489 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  1 gap(s) recorded under feed prov-nl
+  every gap is a reviewed known gap (config/prov_known_gaps.yaml): not a failure
+  nl: party at the vote is dated only for the current General Assembly (the House's History of the Standings); General Assembly 48 has no official dated party record, so its votes carry none
+  nl roster 2018: 41 member(s) from the attendance summary, 3 dated inside the year
+  nl roster: thomas-osborne kept for tom-osborne (0 vote(s) moved)
+  nl roster: sherry-gambin-walsh kept for sherry-walsh (0 vote(s) moved)
+  [gap] nl-48-3-2018-10-31-1: tally check failed (no list of those in favour, yet the count gives ayes; Yea: 0 name(s) read, 27 printed); positions not trusted
+prov-collect nl: this run divisions=1, keys_merged=2, listing_misses=0, members=41, records_listed=1, records_read=1, sessions=1, tally_gaps=1, votes_with_party=0/601
+  store: 139 member(s), 850 term(s); 725 bill(s), 5 on our ground; 804 record(s) read; 215 recorded division(s) (203 tally ok, 12 gap, 0 totals only, 0 no names); 1823 voice decision(s); 15 division(s) on our ground; 7681 vote(s), 2 unresolved, 489 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  1 gap(s) recorded under feed prov-nl
+  every gap is a reviewed known gap (config/prov_known_gaps.yaml): not a failure
+  nl: party at the vote is dated only for the current General Assembly (the House's History of the Standings); General Assembly 50 has no official dated party record, so its votes carry none
+  nl roster 2021: 46 member(s) from the attendance summary, 12 dated inside the year
+  nl roster: eddie-joyce kept for edward-joyce (0 vote(s) moved)
+  nl roster: sherry-gambin-walsh kept for sheryl-gambin-walsh (0 vote(s) moved)
+prov-collect nl: this run divisions=1, keys_merged=2, listing_misses=0, members=46, records_listed=1, records_read=1, sessions=1, tally_gaps=0, votes_with_party=0/567
+  store: 139 member(s), 850 term(s); 725 bill(s), 5 on our ground; 804 record(s) read; 215 recorded division(s) (204 tally ok, 11 gap, 0 totals only, 0 no names); 1823 voice decision(s); 15 division(s) on our ground; 7684 vote(s), 2 unresolved, 489 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nl: party at the vote is dated only for the current General Assembly (the House's History of the Standings); General Assembly 50 has no official dated party record, so its votes carry none
+  nl roster 2022: 40 member(s) from the attendance summary, 0 dated inside the year
+  nl roster: eddie-joyce kept for edward-joyce (0 vote(s) moved)
+  nl roster: sherry-gambin-walsh kept for sheryl-gambin-walsh (0 vote(s) moved)
+  [gap] nl-50-2-2022-10-12-1: tally check failed (no Clerk's count read after the names; Yea: 15 name(s) but no printed total; Nay: 18 name(s) but no printed total; no 
+  [gap] nl-50-2-2022-10-12-3: tally check failed (no Clerk's count read after the names; Yea: 15 name(s) but no printed total; Nay: 18 name(s) but no printed total; no 
+  [gap] nl-50-2-2022-10-12-4: tally check failed (no Clerk's count read after the names; Yea: 14 name(s) but no printed total; Nay: 18 name(s) but no printed total; no 
+  [gap] nl-50-2-2022-10-12-5: tally check failed (no Clerk's count read after the names; Yea: 15 name(s) but no printed total; Nay: 18 name(s) but no printed total; no 
+  [gap] nl-50-2-2022-10-12-6: tally check failed (no Clerk's count read after the names; Yea: 18 name(s) but no printed total; Nay: 15 name(s) but no printed total; no 
+prov-collect nl: this run divisions=6, keys_merged=2, listing_misses=0, members=40, records_listed=1, records_read=1, sessions=1, tally_gaps=5, votes_with_party=0/883
+  store: 139 member(s), 850 term(s); 725 bill(s), 5 on our ground; 804 record(s) read; 215 recorded division(s) (204 tally ok, 11 gap, 0 totals only, 0 no names); 1823 voice decision(s); 15 division(s) on our ground; 7684 vote(s), 2 unresolved, 489 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  5 gap(s) recorded under feed prov-nl
+  every gap is a reviewed known gap (config/prov_known_gaps.yaml): not a failure
+  nl: party at the vote is dated only for the current General Assembly (the House's History of the Standings); General Assembly 50 has no official dated party record, so its votes carry none
+  nl roster 2022: 40 member(s) from the attendance summary, 0 dated inside the year
+  nl roster: eddie-joyce kept for edward-joyce (0 vote(s) moved)
+  nl roster: sherry-gambin-walsh kept for sheryl-gambin-walsh (0 vote(s) moved)
+  [gap] nl-50-2-2022-10-18-1: tally check failed (no Clerk's count read after the names; Yea: 28 name(s) but no printed total; Nay: 3 name(s) but no printed total; no p
+prov-collect nl: this run divisions=1, keys_merged=2, listing_misses=0, members=40, records_listed=1, records_read=1, sessions=1, tally_gaps=1, votes_with_party=0/883
+  store: 139 member(s), 850 term(s); 725 bill(s), 5 on our ground; 804 record(s) read; 215 recorded division(s) (204 tally ok, 11 gap, 0 totals only, 0 no names); 1823 voice decision(s); 15 division(s) on our ground; 7684 vote(s), 2 unresolved, 489 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  1 gap(s) recorded under feed prov-nl
+  every gap is a reviewed known gap (config/prov_known_gaps.yaml): not a failure
+  nslegislature.ca: robots.txt Crawl-delay 10.0s honoured
+  time budget (300s) reached after 25 profiles; the rest drains on later runs -- disclosed, not silent
+  ns roster 61-5: 58 Member(s) of the Assembly, 52 in the session (by its Journal's list of Members); 25 profile(s) read for party history
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+prov-collect ns: this run divisions=0, members=52, owed_listed=0, owed_stale=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, votes_with_party=219/219
+  store: 153 member(s), 874 term(s); 2192 bill(s), 39 on our ground; 750 record(s) read; 180 recorded division(s) (168 tally ok, 12 gap, 0 totals only, 0 no names); 1258 voice decision(s); 37 division(s) on our ground; 7833 vote(s), 2 unresolved, 7751 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nslegislature.ca: robots.txt Crawl-delay 10.0s honoured
+  time budget (300s) reached after 24 profiles; the rest drains on later runs -- disclosed, not silent
+  ns roster 62-2: 55 Member(s) of the Assembly, 55 in the session (no Journal list: all); 24 profile(s) read for party history
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+prov-collect ns: this run divisions=0, members=55, owed_listed=0, owed_stale=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, votes_with_party=2042/2061
+  store: 153 member(s), 874 term(s); 2192 bill(s), 39 on our ground; 750 record(s) read; 180 recorded division(s) (168 tally ok, 12 gap, 0 totals only, 0 no names); 1258 voice decision(s); 37 division(s) on our ground; 7833 vote(s), 2 unresolved, 7751 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nslegislature.ca: robots.txt Crawl-delay 10.0s honoured
+  time budget (300s) reached after 24 profiles; the rest drains on later runs -- disclosed, not silent
+  ns roster 62-2: 55 Member(s) of the Assembly, 55 in the session (no Journal list: all); 24 profile(s) read for party history
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+prov-collect ns: this run divisions=0, members=55, owed_listed=0, owed_stale=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, votes_with_party=2042/2061
+  store: 153 member(s), 874 term(s); 2192 bill(s), 39 on our ground; 750 record(s) read; 180 recorded division(s) (168 tally ok, 12 gap, 0 totals only, 0 no names); 1258 voice decision(s); 37 division(s) on our ground; 7833 vote(s), 2 unresolved, 7751 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nslegislature.ca: robots.txt Crawl-delay 10.0s honoured
+  time budget (300s) reached after 25 profiles; the rest drains on later runs -- disclosed, not silent
+  ns roster 63-1: 58 Member(s) of the Assembly, 58 in the session (no Journal list: all); 25 profile(s) read for party history
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+prov-collect ns: this run divisions=0, members=58, owed_listed=0, owed_stale=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, votes_with_party=703/703
+  store: 153 member(s), 874 term(s); 2192 bill(s), 39 on our ground; 750 record(s) read; 180 recorded division(s) (168 tally ok, 12 gap, 0 totals only, 0 no names); 1258 voice decision(s); 37 division(s) on our ground; 7833 vote(s), 2 unresolved, 7751 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nslegislature.ca: robots.txt Crawl-delay 10.0s honoured
+  time budget (300s) reached after 25 profiles; the rest drains on later runs -- disclosed, not silent
+  ns roster 63-3: 58 Member(s) of the Assembly, 51 in the session (by its Journal's list of Members); 25 profile(s) read for party history
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+prov-collect ns: this run divisions=0, members=51, owed_listed=0, owed_stale=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, votes_with_party=136/139
+  store: 153 member(s), 874 term(s); 2192 bill(s), 39 on our ground; 750 record(s) read; 180 recorded division(s) (168 tally ok, 12 gap, 0 totals only, 0 no names); 1258 voice decision(s); 37 division(s) on our ground; 7833 vote(s), 2 unresolved, 7751 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nslegislature.ca: robots.txt Crawl-delay 10.0s honoured
+  time budget (300s) reached after 24 profiles; the rest drains on later runs -- disclosed, not silent
+  ns roster 64-1: 57 Member(s) of the Assembly, 57 in the session (no Journal list: all); 24 profile(s) read for party history
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+prov-collect ns: this run divisions=0, members=57, owed_listed=0, owed_stale=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, votes_with_party=1580/1592
+  store: 153 member(s), 874 term(s); 2192 bill(s), 39 on our ground; 750 record(s) read; 180 recorded division(s) (168 tally ok, 12 gap, 0 totals only, 0 no names); 1258 voice decision(s); 37 division(s) on our ground; 7833 vote(s), 2 unresolved, 7751 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nslegislature.ca: robots.txt Crawl-delay 10.0s honoured
+  time budget (300s) reached after 24 profiles; the rest drains on later runs -- disclosed, not silent
+  ns roster 64-1: 57 Member(s) of the Assembly, 57 in the session (no Journal list: all); 24 profile(s) read for party history
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+prov-collect ns: this run divisions=0, members=57, owed_listed=0, owed_stale=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, votes_with_party=1580/1592
+  store: 153 member(s), 874 term(s); 2192 bill(s), 39 on our ground; 750 record(s) read; 180 recorded division(s) (168 tally ok, 12 gap, 0 totals only, 0 no names); 1258 voice decision(s); 37 division(s) on our ground; 7833 vote(s), 2 unresolved, 7751 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nslegislature.ca: robots.txt Crawl-delay 10.0s honoured
+  time budget (300s) reached after 24 profiles; the rest drains on later runs -- disclosed, not silent
+  ns roster 64-1: 57 Member(s) of the Assembly, 57 in the session (no Journal list: all); 24 profile(s) read for party history
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+prov-collect ns: this run divisions=0, members=57, owed_listed=0, owed_stale=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, votes_with_party=1580/1592
+  store: 153 member(s), 874 term(s); 2192 bill(s), 39 on our ground; 750 record(s) read; 180 recorded division(s) (168 tally ok, 12 gap, 0 totals only, 0 no names); 1258 voice decision(s); 37 division(s) on our ground; 7833 vote(s), 2 unresolved, 7751 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nslegislature.ca: robots.txt Crawl-delay 10.0s honoured
+  time budget (300s) reached after 24 profiles; the rest drains on later runs -- disclosed, not silent
+  ns roster 64-1: 57 Member(s) of the Assembly, 57 in the session (no Journal list: all); 24 profile(s) read for party history
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+prov-collect ns: this run divisions=0, members=57, owed_listed=0, owed_stale=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, votes_with_party=1580/1592
+  store: 153 member(s), 874 term(s); 2192 bill(s), 39 on our ground; 750 record(s) read; 180 recorded division(s) (168 tally ok, 12 gap, 0 totals only, 0 no names); 1258 voice decision(s); 37 division(s) on our ground; 7833 vote(s), 2 unresolved, 7751 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nslegislature.ca: robots.txt Crawl-delay 10.0s honoured
+  time budget (300s) reached after 24 profiles; the rest drains on later runs -- disclosed, not silent
+  ns roster 64-1: 57 Member(s) of the Assembly, 57 in the session (no Journal list: all); 24 profile(s) read for party history
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+prov-collect ns: this run divisions=0, members=57, owed_listed=0, owed_stale=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, votes_with_party=1580/1592
+  store: 153 member(s), 874 term(s); 2192 bill(s), 39 on our ground; 750 record(s) read; 180 recorded division(s) (168 tally ok, 12 gap, 0 totals only, 0 no names); 1258 voice decision(s); 37 division(s) on our ground; 7833 vote(s), 2 unresolved, 7751 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nslegislature.ca: robots.txt Crawl-delay 10.0s honoured
+  time budget (300s) reached after 25 profiles; the rest drains on later runs -- disclosed, not silent
+  ns roster 65-1: 56 Member(s) of the Assembly, 56 in the session (no Journal list: all); 25 profile(s) read for party history
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+prov-collect ns: this run divisions=0, members=56, owed_listed=0, owed_stale=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, votes_with_party=967/985
+  store: 153 member(s), 874 term(s); 2192 bill(s), 39 on our ground; 750 record(s) read; 180 recorded division(s) (168 tally ok, 12 gap, 0 totals only, 0 no names); 1258 voice decision(s); 37 division(s) on our ground; 7833 vote(s), 2 unresolved, 7751 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  qc roster: 2026-10-05 is a general election election.html does not list yet (legislature 44)
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+  qc roster: 236 riding(s) on 10 page(s), 1083 member(s), 2238 term(s); 127 sitting now, 127 completed from their member page
+prov-collect qc: this run divisions=0, listing_pages=2, members=1083, owed_missed=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, tally_misses=0
+  store: 1086 member(s), 2402 term(s); 1210 bill(s), 102 on our ground; 1251 record(s) read; 3119 recorded division(s) (3088 tally ok, 31 gap, 0 totals only, 0 no names); 1413 voice decision(s); 303 division(s) on our ground; 339245 vote(s), 14 unresolved, 318627 with a dated party at the vote
+  French text matched against config/taxonomy-qc.yaml (AI draft, no Quebec reader yet), English titles against the English taxonomy, plus config/watchlist-prov.yaml.
+  qc roster: 2026-10-05 is a general election election.html does not list yet (legislature 44)
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+  qc roster: 236 riding(s) on 10 page(s), 1083 member(s), 2238 term(s); 127 sitting now, 127 completed from their member page
+prov-collect qc: this run divisions=0, listing_pages=2, members=1083, owed_missed=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, tally_misses=0
+  store: 1086 member(s), 2402 term(s); 1210 bill(s), 102 on our ground; 1251 record(s) read; 3119 recorded division(s) (3088 tally ok, 31 gap, 0 totals only, 0 no names); 1413 voice decision(s); 303 division(s) on our ground; 339245 vote(s), 14 unresolved, 318627 with a dated party at the vote
+  French text matched against config/taxonomy-qc.yaml (AI draft, no Quebec reader yet), English titles against the English taxonomy, plus config/watchlist-prov.yaml.
+  qc roster: 2026-10-05 is a general election election.html does not list yet (legislature 44)
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+  qc roster: 236 riding(s) on 10 page(s), 1083 member(s), 2238 term(s); 127 sitting now, 127 completed from their member page
+prov-collect qc: this run divisions=0, listing_pages=2, members=1083, owed_missed=0, records_listed=2, records_read=0, sessions=1, tally_gaps=0, tally_misses=0
+  store: 1086 member(s), 2402 term(s); 1210 bill(s), 102 on our ground; 1251 record(s) read; 3119 recorded division(s) (3088 tally ok, 31 gap, 0 totals only, 0 no names); 1413 voice decision(s); 303 division(s) on our ground; 339245 vote(s), 14 unresolved, 318627 with a dated party at the vote
+  French text matched against config/taxonomy-qc.yaml (AI draft, no Quebec reader yet), English titles against the English taxonomy, plus config/watchlist-prov.yaml.
+  qc roster: 2026-10-05 is a general election election.html does not list yet (legislature 44)
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+  qc roster: 236 riding(s) on 10 page(s), 1083 member(s), 2238 term(s); 127 sitting now, 127 completed from their member page
+prov-collect qc: this run divisions=0, listing_pages=2, members=1083, owed_missed=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, tally_misses=0
+  store: 1086 member(s), 2402 term(s); 1210 bill(s), 102 on our ground; 1251 record(s) read; 3119 recorded division(s) (3088 tally ok, 31 gap, 0 totals only, 0 no names); 1413 voice decision(s); 303 division(s) on our ground; 339245 vote(s), 14 unresolved, 318627 with a dated party at the vote
+  French text matched against config/taxonomy-qc.yaml (AI draft, no Quebec reader yet), English titles against the English taxonomy, plus config/watchlist-prov.yaml.
+  qc roster: 2026-10-05 is a general election election.html does not list yet (legislature 44)
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+  qc roster: 236 riding(s) on 10 page(s), 1083 member(s), 2238 term(s); 127 sitting now, 127 completed from their member page
+prov-collect qc: this run divisions=0, listing_pages=2, members=1083, owed_missed=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, tally_misses=0
+  store: 1086 member(s), 2402 term(s); 1210 bill(s), 102 on our ground; 1251 record(s) read; 3119 recorded division(s) (3088 tally ok, 31 gap, 0 totals only, 0 no names); 1413 voice decision(s); 303 division(s) on our ground; 339245 vote(s), 14 unresolved, 318627 with a dated party at the vote
+  French text matched against config/taxonomy-qc.yaml (AI draft, no Quebec reader yet), English titles against the English taxonomy, plus config/watchlist-prov.yaml.
+  qc roster: 2026-10-05 is a general election election.html does not list yet (legislature 44)
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+  qc roster: 236 riding(s) on 10 page(s), 1083 member(s), 2238 term(s); 127 sitting now, 127 completed from their member page
+prov-collect qc: this run divisions=0, listing_pages=2, members=1083, owed_missed=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, tally_misses=0
+  store: 1086 member(s), 2402 term(s); 1210 bill(s), 102 on our ground; 1251 record(s) read; 3119 recorded division(s) (3088 tally ok, 31 gap, 0 totals only, 0 no names); 1413 voice decision(s); 303 division(s) on our ground; 339245 vote(s), 14 unresolved, 318627 with a dated party at the vote
+  French text matched against config/taxonomy-qc.yaml (AI draft, no Quebec reader yet), English titles against the English taxonomy, plus config/watchlist-prov.yaml.
+  qc roster: 2026-10-05 is a general election election.html does not list yet (legislature 44)
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+  qc roster: 236 riding(s) on 10 page(s), 1083 member(s), 2238 term(s); 127 sitting now, 127 completed from their member page
+prov-collect qc: this run divisions=0, listing_pages=2, members=1083, owed_missed=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, tally_misses=0
+  store: 1086 member(s), 2402 term(s); 1210 bill(s), 102 on our ground; 1251 record(s) read; 3119 recorded division(s) (3088 tally ok, 31 gap, 0 totals only, 0 no names); 1413 voice decision(s); 303 division(s) on our ground; 339245 vote(s), 14 unresolved, 318627 with a dated party at the vote
+  French text matched against config/taxonomy-qc.yaml (AI draft, no Quebec reader yet), English titles against the English taxonomy, plus config/watchlist-prov.yaml.
+  qc roster: 2026-10-05 is a general election election.html does not list yet (legislature 44)
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+  qc roster: 236 riding(s) on 10 page(s), 1083 member(s), 2238 term(s); 127 sitting now, 127 completed from their member page
+prov-collect qc: this run divisions=0, listing_pages=2, members=1083, owed_missed=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, tally_misses=0
+  store: 1086 member(s), 2402 term(s); 1210 bill(s), 102 on our ground; 1251 record(s) read; 3119 recorded division(s) (3088 tally ok, 31 gap, 0 totals only, 0 no names); 1413 voice decision(s); 303 division(s) on our ground; 339245 vote(s), 14 unresolved, 318627 with a dated party at the vote
+  French text matched against config/taxonomy-qc.yaml (AI draft, no Quebec reader yet), English titles against the English taxonomy, plus config/watchlist-prov.yaml.
+  qc roster: 2026-10-05 is a general election election.html does not list yet (legislature 44)
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+  qc roster: 236 riding(s) on 10 page(s), 1083 member(s), 2238 term(s); 127 sitting now, 127 completed from their member page
+prov-collect qc: this run divisions=0, listing_pages=2, members=1083, owed_missed=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, tally_misses=0
+  store: 1086 member(s), 2402 term(s); 1210 bill(s), 102 on our ground; 1251 record(s) read; 3119 recorded division(s) (3088 tally ok, 31 gap, 0 totals only, 0 no names); 1413 voice decision(s); 303 division(s) on our ground; 339245 vote(s), 14 unresolved, 318627 with a dated party at the vote
+  French text matched against config/taxonomy-qc.yaml (AI draft, no Quebec reader yet), English titles against the English taxonomy, plus config/watchlist-prov.yaml.
+  qc roster: 2026-10-05 is a general election election.html does not list yet (legislature 44)
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+  qc roster: 236 riding(s) on 10 page(s), 1083 member(s), 2238 term(s); 127 sitting now, 127 completed from their member page
+prov-collect qc: this run divisions=0, listing_pages=2, members=1083, owed_missed=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, tally_misses=0
+  store: 1086 member(s), 2402 term(s); 1210 bill(s), 102 on our ground; 1251 record(s) read; 3119 recorded division(s) (3088 tally ok, 31 gap, 0 totals only, 0 no names); 1413 voice decision(s); 303 division(s) on our ground; 339245 vote(s), 14 unresolved, 318627 with a dated party at the vote
+  French text matched against config/taxonomy-qc.yaml (AI draft, no Quebec reader yet), English titles against the English taxonomy, plus config/watchlist-prov.yaml.
+clock spent: 31 of 42 day(s) re-read; run again for the rest
+untrusted: 31 of 42 day(s) re-read
+qc Abortion: 16 trusted division(s), 12 voice, 0 untrusted; 1 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-qc-abortion.csv
+    ++ x0  + x0  0 x126  - x1  -- x0
+qc Assisted dying: 12 trusted division(s), 17 voice, 0 untrusted; 27 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-qc-assisted-dying.csv
+    ++ x2  + x0  0 x100  - x1  -- x24
+qc Gender medicine children: 12 trusted division(s) (1 with an automatic verdict), 5 voice, 0 untrusted; 15 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-qc-gender-medicine-children.csv
+    ++ x0  + x0  0 x112  - x15  -- x0
+qc Conversion practices: 8 trusted division(s) (1 with an automatic verdict), 0 voice, 0 untrusted; 15 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-qc-conversion-practices.csv
+    ++ x0  + x0  0 x112  - x15  -- x0
+qc Sex based rights: 13 trusted division(s) (1 with an automatic verdict), 12 voice, 0 untrusted; 15 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-qc-sex-based-rights.csv
+    ++ x0  + x0  0 x112  - x15  -- x0
+qc Parental rights education: 5 trusted division(s), 13 voice, 0 untrusted; 3 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-qc-parental-rights-education.csv
+    ++ x0  + x0  0 x124  - x3  -- x0
+qc Free speech, privacy and civil liberties: 22 trusted division(s), 19 voice, 0 untrusted; 7 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-qc-free-speech-privacy-and-civil-liberties.csv
+    ++ x0  + x3  0 x120  - x4  -- x0
+qc Freedom of religion: 41 trusted division(s), 15 voice, 0 untrusted; 32 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-qc-freedom-of-religion.csv
+    ++ x20  + x3  0 x95  - x0  -- x9
+qc Marriage family: 12 trusted division(s), 25 voice, 0 untrusted; 8 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-qc-marriage-family.csv
+    ++ x0  + x0  0 x119  - x8  -- x0
+qc Surrogacy embryology: 17 trusted division(s), 34 voice, 0 untrusted; 8 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-qc-surrogacy-embryology.csv
+    ++ x0  + x0  0 x119  - x8  -- x0
+qc Prostitution, trafficking and sexual exploitation: 10 trusted division(s), 2 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-qc-prostitution-trafficking-and-sexual-exploitation.csv
+    ++ x0  + x0  0 x127  - x0  -- x0
+
+11 sheet(s). config/prov_stance.yaml: 77 confirmed, 0 draft, 0 unread, 346 never-placeable. A draft or unread entry places NOBODY.
+  Target is blank: the campaigner's call. Never posted anywhere. Generated 2026-11-10.
+yt Abortion: 1 trusted division(s), 0 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-yt-abortion.csv
+    ++ x0  + x0  0 x21  - x0  -- x0
+yt Gender medicine children: 0 trusted division(s), 0 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-yt-gender-medicine-children.csv
+    ++ x0  + x0  0 x21  - x0  -- x0
+yt Conversion practices: 0 trusted division(s), 0 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-yt-conversion-practices.csv
+    ++ x0  + x0  0 x21  - x0  -- x0
+yt Sex based rights: 0 trusted division(s), 0 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-yt-sex-based-rights.csv
+    ++ x0  + x0  0 x21  - x0  -- x0
+yt Parental rights education: 0 trusted division(s), 0 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-yt-parental-rights-education.csv
+    ++ x0  + x0  0 x21  - x0  -- x0
+yt Free speech, privacy and civil liberties: 0 trusted division(s), 0 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-yt-free-speech-privacy-and-civil-liberties.csv
+    ++ x0  + x0  0 x21  - x0  -- x0
+yt Freedom of religion: 0 trusted division(s), 0 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-yt-freedom-of-religion.csv
+    ++ x0  + x0  0 x21  - x0  -- x0
+yt Marriage family: 0 trusted division(s), 0 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-yt-marriage-family.csv
+    ++ x0  + x0  0 x21  - x0  -- x0
+yt Surrogacy embryology: 0 trusted division(s), 0 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-yt-surrogacy-embryology.csv
+    ++ x0  + x0  0 x21  - x0  -- x0
+
+9 sheet(s). config/prov_stance.yaml: 77 confirmed, 0 draft, 0 unread, 346 never-placeable. A draft or unread entry places NOBODY.
+  Target is blank: the campaigner's call. Never posted anywhere. Generated 2026-11-10.
+sk Abortion: 0 trusted division(s), 0 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-sk-abortion.csv
+    ++ x0  + x0  0 x61  - x0  -- x0
+sk Assisted dying: 0 trusted division(s), 0 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-sk-assisted-dying.csv
+    ++ x0  + x0  0 x61  - x0  -- x0
+sk Gender medicine children: 0 trusted division(s), 0 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-sk-gender-medicine-children.csv
+    ++ x0  + x0  0 x61  - x0  -- x0
+sk Conversion practices: 0 trusted division(s), 0 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-sk-conversion-practices.csv
+    ++ x0  + x0  0 x61  - x0  -- x0
+sk Sex based rights: 0 trusted division(s), 0 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-sk-sex-based-rights.csv
+    ++ x0  + x0  0 x61  - x0  -- x0
+sk Parental rights education: 11 trusted division(s), 0 voice, 0 untrusted; 29 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-sk-parental-rights-education.csv
+    ++ x16  + x1  0 x32  - x1  -- x11
+sk Free speech, privacy and civil liberties: 0 trusted division(s), 0 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-sk-free-speech-privacy-and-civil-liberties.csv
+    ++ x0  + x0  0 x61  - x0  -- x0
+sk Freedom of religion: 0 trusted division(s), 0 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-sk-freedom-of-religion.csv
+    ++ x0  + x0  0 x61  - x0  -- x0
+sk Marriage family: 0 trusted division(s), 0 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-sk-marriage-family.csv
+    ++ x0  + x0  0 x61  - x0  -- x0
+sk Surrogacy embryology: 0 trusted division(s), 0 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-sk-surrogacy-embryology.csv
+    ++ x0  + x0  0 x61  - x0  -- x0
+sk Prostitution, trafficking and sexual exploitation: 0 trusted division(s), 0 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-sk-prostitution-trafficking-and-sexual-exploitation.csv
+    ++ x0  + x0  0 x61  - x0  -- x0
+
+11 sheet(s). config/prov_stance.yaml: 77 confirmed, 0 draft, 0 unread, 346 never-placeable. A draft or unread entry places NOBODY.
+  Target is blank: the campaigner's call. Never posted anywhere. Generated 2026-11-10.
+ns Abortion: 0 trusted division(s), 4 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-ns-abortion.csv
+    ++ x0  + x0  0 x56  - x0  -- x0
+ns Assisted dying: 0 trusted division(s), 6 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-ns-assisted-dying.csv
+    ++ x0  + x0  0 x56  - x0  -- x0
+ns Conversion practices: 0 trusted division(s), 2 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-ns-conversion-practices.csv
+    ++ x0  + x0  0 x56  - x0  -- x0
+ns Sex based rights: 1 trusted division(s), 5 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-ns-sex-based-rights.csv
+    ++ x0  + x0  0 x56  - x0  -- x0
+ns Parental rights education: 2 trusted division(s), 2 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-ns-parental-rights-education.csv
+    ++ x0  + x0  0 x56  - x0  -- x0
+ns Free speech, privacy and civil liberties: 0 trusted division(s), 4 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-ns-free-speech-privacy-and-civil-liberties.csv
+    ++ x0  + x0  0 x56  - x0  -- x0
+ns Surrogacy embryology: 0 trusted division(s), 7 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-ns-surrogacy-embryology.csv
+    ++ x0  + x0  0 x56  - x0  -- x0
+
+7 sheet(s). config/prov_stance.yaml: 77 confirmed, 0 draft, 0 unread, 346 never-placeable. A draft or unread entry places NOBODY.
+  Target is blank: the campaigner's call. Never posted anywhere. Generated 2026-11-10.
+nl Abortion: 0 trusted division(s), 6 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-nl-abortion.csv
+    ++ x0  + x0  0 x40  - x0  -- x0
+nl Assisted dying: 0 trusted division(s), 0 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-nl-assisted-dying.csv
+    ++ x0  + x0  0 x40  - x0  -- x0
+nl Sex based rights: 0 trusted division(s), 3 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-nl-sex-based-rights.csv
+    ++ x0  + x0  0 x40  - x0  -- x0
+nl Parental rights education: 0 trusted division(s), 3 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-nl-parental-rights-education.csv
+    ++ x0  + x0  0 x40  - x0  -- x0
+nl Free speech, privacy and civil liberties: 0 trusted division(s), 0 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-nl-free-speech-privacy-and-civil-liberties.csv
+    ++ x0  + x0  0 x40  - x0  -- x0
+nl Marriage family: 0 trusted division(s), 0 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-nl-marriage-family.csv
+    ++ x0  + x0  0 x40  - x0  -- x0
+nl Surrogacy embryology: 0 trusted division(s), 3 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-nl-surrogacy-embryology.csv
+    ++ x0  + x0  0 x40  - x0  -- x0
+
+7 sheet(s). config/prov_stance.yaml: 77 confirmed, 0 draft, 0 unread, 346 never-placeable. A draft or unread entry places NOBODY.
+  Target is blank: the campaigner's call. Never posted anywhere. Generated 2026-11-10.
+ab Abortion: 15 trusted division(s), 9 voice, 0 untrusted; 71 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-ab-abortion.csv
+    ++ x0  + x46  0 x15  - x0  -- x25
+ab Assisted dying: 2 trusted division(s), 6 voice, 0 untrusted; 65 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-ab-assisted-dying.csv
+    ++ x42  + x1  0 x21  - x7  -- x15
+ab Gender medicine children: 14 trusted division(s), 1 voice, 0 untrusted; 85 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-ab-gender-medicine-children.csv
+    ++ x41  + x5  0 x1  - x2  -- x37
+ab Conversion practices: 0 trusted division(s), 0 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-ab-conversion-practices.csv
+    ++ x0  + x0  0 x86  - x0  -- x0
+ab Sex based rights: 21 trusted division(s), 32 voice, 0 untrusted; 85 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-ab-sex-based-rights.csv
+    ++ x41  + x5  0 x1  - x2  -- x37
+ab Parental rights education: 26 trusted division(s), 20 voice, 0 untrusted; 85 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-ab-parental-rights-education.csv
+    ++ x41  + x5  0 x1  - x2  -- x37
+ab Free speech, privacy and civil liberties: 10 trusted division(s), 10 voice, 0 untrusted; 83 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-ab-free-speech-privacy-and-civil-liberties.csv
+    ++ x42  + x4  0 x3  - x3  -- x34
+ab Freedom of religion: 4 trusted division(s), 2 voice, 0 untrusted; 29 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-ab-freedom-of-religion.csv
+    ++ x0  + x19  0 x57  - x10  -- x0
+ab Marriage family: 1 trusted division(s), 0 voice, 0 untrusted; 11 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-ab-marriage-family.csv
+    ++ x0  + x3  0 x75  - x8  -- x0
+ab Surrogacy embryology: 0 trusted division(s), 25 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-ab-surrogacy-embryology.csv
+    ++ x0  + x0  0 x86  - x0  -- x0
+ab Prostitution, trafficking and sexual exploitation: 0 trusted division(s), 0 voice, 0 untrusted; 0 sitting placed -> /Users/christopherjoyce/runner/parl-monitor/data/5ca/prov-5ca-ab-prostitution-trafficking-and-sexual-exploitation.csv
+    ++ x0  + x0  0 x86  - x0  -- x0
+
+11 sheet(s). config/prov_stance.yaml: 77 confirmed, 0 draft, 0 unread, 346 never-placeable. A draft or unread entry places NOBODY.
+  Target is blank: the campaigner's call. Never posted anywhere. Generated 2026-11-10.
+/Users/christopherjoyce/runner/parl-monitor/tools/raw_state.py:640: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
+raw archive published: 0 folder(s) uploaded, 96 unchanged, 0 merged; sidecar written -- COMMIT IT so the repo records this state.
+  table counts: 598 tables, none emptied since the last publish
+  vacuumed 3314.4 MB to 3314.2 MB in 11s
+  compressed 3314.2 MB to 651.6 MB (20%) in 20s
+  kept the published store aside as parl-monitor.db.gz.prev while this one uploads
+/Users/christopherjoyce/runner/parl-monitor/tools/db_state.py:1408: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "published_utc": datetime.datetime.utcnow().strftime(
+store published (3314.2 MB, 651.6 MB compressed, sha 94d1a98d7c34); sidecar written -- COMMIT IT so the repo records this state.
+  pushed 940edd517
+  FAILED at jobs/prov-backfill.sh: exit 1
+failure alert sent.

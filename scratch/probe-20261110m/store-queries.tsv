@@ -1,0 +1,144 @@
+## pragma table_info(prov_divisions)
+cid	name	type	notnull	dflt_value	pk
+0	division_key	TEXT	0		1
+1	prov	TEXT	1		0
+2	legislature	INTEGER	0		0
+3	session	INTEGER	0		0
+4	date	TEXT	0		0
+5	seq	TEXT	0		0
+6	kind	TEXT	1		0
+7	question	TEXT	0		0
+8	vote_on	TEXT	0		0
+9	bill_key	TEXT	0		0
+10	stage	TEXT	0		0
+11	result	TEXT	0		0
+12	yeas	INTEGER	0		0
+13	nays	INTEGER	0		0
+14	abstentions	INTEGER	0		0
+15	source_url	TEXT	0		0
+16	areas	TEXT	0		0
+17	matched_terms	TEXT	0		0
+18	tier	INTEGER	0		0
+19	excerpt	TEXT	0		0
+20	positions_ok	INTEGER	0		0
+21	tally_note	TEXT	0		0
+22	first_seen	TEXT	0		0
+23	last_seen	TEXT	0		0
+
+## named divisions (first_seen/last_seen are the write stamps)
+division_key	yeas	nays	positions_ok	tally_note	first_seen	last_seen
+ab-28-1-2013-05-13-2	36	14	1	Nay 0828 added: counted, not printed; Alberta Hansard, 13 May 2013 evening, p. 2342 says 'Against the motion: Anderson Blakeman Smith Anglin Donovan Swann Barnes Hale Towle Bikman Mason Wilson Bilous Notley Totals: For - 36 Against - 14' (reviewed, config/prov_record.yaml)	2026-10-02	2026-11-10
+nl-47-3-2015-01-22-1	39	3	1	Yea 'Mr. Davis' struck: printed over the count; Hansard reads "we are prepared to withdraw the Premier's vote on this particular one. ... CLERK: Mr. Chair, the ayes, thirty-nine; the nays, three." (reviewed, config/prov_record.yaml); the Clerk's count was read 1683 characters after the names	2026-11-10	2026-11-10
+nl-50-1-2021-06-14-1	15	24	1	the Clerk's count was read 1456 characters after the names; Nay eddie-joyce added: counted, not printed; Hansard, the same division says "E. JOYCE: Against the motion. CLERK: He's against the motion, okay." (reviewed, config/prov_record.yaml); Nay paul-lane added: counted, not printed; Hansard, the same division says 'CLERK: What about Mr. Lane? LAW CLERK: Mr. Lane was against the motion.' (reviewed, config/prov_record.yaml); Nay perry-trimper added: counted, not printed; Hansard, the same division says 'P. TRIMPER: Non-confidence. I vote against the motion. CLERK: Against, okay.' (reviewed, config/prov_record.yaml)	2026-11-10	2026-11-10
+ns-62-2-2014-10-15-1	45	0	0	Yea: 46 name(s) read, 45 printed; Yea: unresolved 'YEAS'; no YEAS NAYS header printed: the names between the roll call and the Clerk's count	2026-10-07	2026-10-07
+ns-64-1-2023-04-06-1	35	7	0	a line of the paired columns that is not 2 names ('Hon. Brian Wong'); Yea: 0 name(s) read, 35 printed; Nay: 0 name(s) read, 7 printed; no YEAS NAYS header printed: the names between the roll call and the Clerk's count; stage from the bill page (https://nslegislature.ca/legislative-business/bills-statutes/bills/assembly-64-session-1/bill-256: Third Reading passed 2023-04-06); Hansard prints no question for this division	2026-10-07	2026-10-07
+ns-64-1-2023-10-24-1	28	14	0	Yea: 30 name(s) read, 28 printed; Yea: unresolved 'John A. MacDonald Elizabeth McCrossin'; lisa-lachance resolved twice ('Hon. Colton LeBlanc Lisa Lachance' and 'Lisa Lachance'); tony-ince resolved twice ('Hon. Tony Ince' and 'Hon. Tony Ince'); lorelei-nicoll resolved twice ('Hon. Pat Dunn Lorelei Nicoll' and 'Lorelei Nicoll'); ben-jessome resolved twice ('Hon. Ben Jessome' and 'Hon. Ben Jessome'); braedon-clark resolved twice ('Hon. Becky Druhan Braedon Clark' and 'Braedon Clark'); ali-duale resolved twice ('Larry Harrison Ali Duale' and 'Ali Duale'); 14 one-name line(s) read as YEAS (the longer column by the Clerk's count)	2026-10-07	2026-10-07
+qc-42-2-2021-12-10-185	73	43	0	annex says Yea - 116, body says 73; Yea: 116 name(s) read, 73 printed; Nay: 0 name(s) read, 43 printed	2026-10-02	2026-10-08
+qc-43-3-2026-06-11-60	102	1	0	annex says Yea - 103, body says 102; Yea: 103 name(s) read, 102 printed	2026-10-02	2026-11-10
+
+## named divisions' sittings in prov_sittings
+sitting_key	date	status	read_at	record_url
+ab-28-1-2013-05-13	2013-05-13	ok	2026-11-10	https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_28/session_1/20130513_1200_01_vp.pdf
+ab-30-2-2021-06-14	2021-06-14	ok	2026-10-02	https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_30/session_2/20210614_1200_01_vp.pdf
+nl-47-2-2013-05-13	2013-05-13	ok	2026-10-07	https://www.assembly.nl.ca/HouseBusiness/Hansard/ga47session2/13-05-13.htm
+nl-47-3-2015-01-22	2015-01-22	ok	2026-11-10	https://www.assembly.nl.ca/HouseBusiness/Hansard/ga47session3/15-01-22.htm
+nl-50-1-2021-06-14	2021-06-14	ok	2026-11-10	https://www.assembly.nl.ca/HouseBusiness/Hansard/ga50session1/21-06-14.htm
+nl-50-2-2023-10-24	2023-10-24	ok	2026-10-07	https://www.assembly.nl.ca/HouseBusiness/Hansard/ga50session2/23-10-24.htm
+ns-62-2-2014-10-15	2014-10-15	gap	2026-10-07	https://nslegislature.ca/legislative-business/hansard-debates/assembly-62-session-2/house_14oct15
+ns-64-1-2023-04-06	2023-04-06	gap	2026-10-07	https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_23apr06
+ns-64-1-2023-10-24	2023-10-24	gap	2026-10-07	https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_23oct24
+qc-42-2-2021-12-10	2021-12-10	gap	2026-10-08	https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_179429&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz
+qc-43-1-2023-04-06	2023-04-06	ok	2026-10-02	https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_188177&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz
+qc-43-1-2023-10-24	2023-10-24	ok	2026-10-07	https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_193685&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz
+qc-43-3-2026-06-11	2026-06-11	gap	2026-11-10	https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_222293&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz
+
+## nt untrusted by note
+n	count(*)
+a list read for a call the result gives no members; Yea: 16 	4
+a list read for a call the result gives no members	4
+Yea: 15 name(s) read, 16 printed	3
+a list read for a call the result gives no members; Yea: 5 n	2
+a list read for a call the result gives no members; Yea: 4 n	2
+a list read for a call the result gives no members; Yea: 17 	2
+a list read for a call the result gives no members; Yea: 10 	2
+a list read for a call the result gives no members; Yea: 0 n	2
+Yea: 16 name(s) read, 17 printed	2
+Yea: 0 name(s) read, 17 printed	2
+Yea: 0 name(s) read, 14 printed	2
+r-j-simpson resolved twice ('Hay River North' and 'Hay River	1
+kevin-o-reilly resolved twice ('Frame Lake' and 'Frame Lake'	1
+a list read for a call the result gives no members; Yea: 3 n	1
+a list read for a call the result gives no members; Yea: 20 	1
+a list read for a call the result gives no members; Yea: 19 	1
+a list read for a call the result gives no members; Yea: 18 	1
+a list read for a call the result gives no members; Yea: 15 	1
+a list read for a call the result gives no members; Yea: 14 	1
+a list read for a call the result gives no members; Yea: 11 	1
+Yea: unresolved 'Nunavut'	1
+Yea: unresolved 'Nunakput has indicated that he is opposed'	1
+Yea: 9 name(s) read, 7 printed; Nay: 22 name(s) read, 9 prin	1
+Yea: 9 name(s) read, 12 printed; Nay: 23 name(s) read, 4 pri	1
+Yea: 9 name(s) read, 10 printed	1
+Yea: 8 name(s) read, 7 printed; Nay: 25 name(s) read, 9 prin	1
+Yea: 8 name(s) read, 14 printed; Nay: 2 name(s) read, 1 prin	1
+Yea: 8 name(s) read, 10 printed	1
+Yea: 7 name(s) read, 10 printed; Abstain: 9 name(s) read, 7 	1
+Yea: 4 name(s) read, 6 printed	1
+Yea: 34 name(s) read, 17 printed; r-j-simpson resolved twice	1
+Yea: 3 name(s) read, 6 printed; Nay: 35 name(s) read, 8 prin	1
+Yea: 3 name(s) read, 4 printed; Nay: 27 name(s) read, 11 pri	1
+Yea: 19 name(s) read, 18 printed; rylund-johnson resolved tw	1
+Yea: 17 name(s) read, 18 printed	1
+Yea: 17 name(s) read, 13 printed; Nay: 0 name(s) read, 4 pri	1
+Yea: 16 name(s) read, 9 printed; Abstain: 0 name(s) read, 7 	1
+Yea: 16 name(s) read, 15 printed; Nay: 15 name(s) read, 1 pr	1
+Yea: 16 name(s) read, 15 printed; Nay: 0 name(s) read, 1 pri	1
+Yea: 15 name(s) read, 17 printed	1
+Yea: 15 name(s) read, 16 printed; Yea: unresolved 'Deh Cho; 	1
+Yea: 14 name(s) read, 16 printed; Nay: 2 name(s) read, 1 pri	1
+Yea: 14 name(s) read, 15 printed; Yea: unresolved 'Hay River	1
+Yea: 14 name(s) read, 15 printed	1
+Yea: 13 name(s) read, 15 printed	1
+Yea: 13 name(s) read, 14 printed	1
+Yea: 12 name(s) read, 13 printed	1
+Yea: 10 name(s) read, 9 printed	1
+Yea: 1 name(s) read, 2 printed; Yea: unresolved 'Nahendeh an	1
+Yea: 1 name(s) read, 2 printed; Nay: 25 name(s) read, 12 pri	1
+Yea: 0 name(s) read, 9 printed; Abstain: 0 name(s) read, 6 p	1
+Yea: 0 name(s) read, 7 printed; Nay: 0 name(s) read, 10 prin	1
+Yea: 0 name(s) read, 7 printed	1
+Yea: 0 name(s) read, 6 printed; Abstain: 13 name(s) read, 7 	1
+Yea: 0 name(s) read, 4 printed; Nay: 25 name(s) read, 11 pri	1
+Yea: 0 name(s) read, 4 printed; Nay: 0 name(s) read, 12 prin	1
+Yea: 0 name(s) read, 18 printed	1
+Yea: 0 name(s) read, 16 printed	1
+Yea: 0 name(s) read, 15 printed; Nay: 0 name(s) read, 2 prin	1
+Yea: 0 name(s) read, 15 printed	1
+Yea: 0 name(s) read, 10 printed	1
+Nay: unresolved 'Twin Lakes'	1
+Nay: 5 name(s) read, 3 printed; bob-mcleod resolved twice ('	1
+Nay: 11 name(s) read, 12 printed	1
+Nay: 0 name(s) read, 1 printed	1
+Abstain: unresolved 'Inuvik Lakes'	1
+
+## nt by year
+y	count(*)	sum(positions_ok=0)
+2010	2	2
+2016	3	2
+2017	10	8
+2018	35	18
+2019	47	16
+2020	9	5
+2021	10	6
+2022	16	11
+2023	13	8
+2024	1	1
+2025	3	2
+2026	8	3
+
+## nt untrusted examples, one per year (latest three years with any)
+division_key	source_url	yeas	nays	abstentions	tally_note
+nt-20-1-2026-02-25-1	https://www.ntlegislativeassembly.ca/sites/default/files/hansard/2026-05/HN260225.pdf	17	0	0	a list read for a call the result gives no members; Yea: 16 name(s) read, 17 printed
+nt-20-1-2025-10-30-1	https://www.ntlegislativeassembly.ca/sites/default/files/hansard/2025-11/HN251030.pdf	12	4	0	Yea: 9 name(s) read, 12 printed; Nay: 23 name(s) read, 4 printed; Nay: unresolved 'Monfwi -- the Member for Range Lake'; caroline-wawzonek resolved twice ('Yellowknife South' and 'Yellowknife South'); caitlin-cleveland resolved twice ('Kam Lake' and 'Kam Lake'); r-j-simpson resolved twice ('Hay River North' and 'Hay River North'); vince-mckay resolved twice ('Hay River South' and 'Hay River South'); lesa-semmler resolved twice ('Inuvik Twin Lakes' and 'Inuvik Twin Lakes'); lucy-kuptana resolved twice ('Nunakput' and 'Nunakput'); danny-mcneely resolved twice ('Sahtu' and 'Sahtu'); denny-rodgers resolved twice ('Inuvik Boot Lake' and 'Inuvik Boot Lake'); julian-morse resolved twice ('Frame Lake' and 'Frame Lake'); kate-reid resolved twice ('Great Slave' and 'Great Slave'); shauna-morgan resolved twice ('Yellowknife North' and 'Yellowknife North'); richard-edjericon resolved twice ('Tu Nedhe -Wiilideh' and 'Tu Nedhe -Wiilideh'); robert-hawkins resolved twice ('Yellowknife Centre' and 'Yellowknife Centre'); caitlin-cleveland resolved twice ('Kam Lake' and 'Kam Lake'); jane-weyallon-armstrong resolved twice ('Monfwi' and 'Monfwi')
+nt-20-1-2024-10-24-1	https://www.ntlegislativeassembly.ca/sites/default/files/hansard/2024-10/HN241024_0.pdf	16	0	0	a list read for a call the result gives no members
+

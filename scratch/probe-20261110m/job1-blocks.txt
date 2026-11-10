@@ -1,0 +1,265 @@
+===== block 1 (ab) keys seen: -
+2026-11-10T11:16:26Z mini_run prov-backfill (ref main)
+  queued for the lock; ahead of us: none; holder: ca-weekly
+store already current (sha 9439b807e8c0, checked in 1s): nothing to download.
+raw archive pulled: 0 folder(s) fetched, 96 already current, 96 local folder(s); disk: 17.9 GB free of 245.1 GB.
+one-off untrusted: 42 day(s), 120 minutes of clock
+  ab roster legl=28: 91 member(s), 91 member page(s) read
+prov-collect ab: this run divisions=2, flag_misses=0, members=91, records_listed=1, records_read=1, sessions=1, tally_gaps=0
+===== block 2 (nl) keys seen: nl-46-3-2010-05-19-1
+  store: 283 member(s), 625 term(s); 778 bill(s), 44 on our ground; 885 record(s) read; 1340 recorded division(s) (1340 tally ok, 0 gap, 0 totals only, 0 no names); 1895 voice decision(s); 220 division(s) on our ground; 65704 vote(s), 0 unresolved, 65696 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nl: party at the vote is dated only for the current General Assembly (the House's History of the Standings); General Assembly 46 has no official dated party record, so its votes carry none
+  nl roster 2010: 49 member(s) from the attendance summary, 4 dated inside the year
+  nl roster: joan-shea kept for joan-burke (0 vote(s) moved)
+  nl roster: eddie-joyce kept for edward-joyce (36 vote(s) moved)
+  nl roster: thomas-osborne kept for tom-osborne (0 vote(s) moved)
+  [gap] nl-46-3-2010-05-19-1: tally check failed (no Clerk's count read after the names; Yea: 41 name(s) but no printed total; no printed totals); positions not trusted
+prov-collect nl: this run divisions=1, keys_merged=3, listing_misses=0, members=49, records_listed=1, records_read=1, sessions=1, tally_gaps=1, votes_with_party=0/115
+===== block 3 (nl) keys seen: nl-47-2-2013-11-20-1
+  store: 139 member(s), 850 term(s); 725 bill(s), 5 on our ground; 804 record(s) read; 215 recorded division(s) (202 tally ok, 13 gap, 0 totals only, 0 no names); 1823 voice decision(s); 15 division(s) on our ground; 7682 vote(s), 2 unresolved, 489 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  1 gap(s) recorded under feed prov-nl
+  every gap is a reviewed known gap (config/prov_known_gaps.yaml): not a failure
+  nl: party at the vote is dated only for the current General Assembly (the House's History of the Standings); General Assembly 47 has no official dated party record, so its votes carry none
+  nl roster 2013: Yvonne Jones (Cartwright - L'Anse au Clair) added to 2013 up to 2013-04-08: the summary leaves out a member who left during the year
+  nl roster 2013: Jerome Kennedy (Carbonear - Harbour Grace) added to 2013 up to 2013-10-02: the summary leaves out a member who left during the year
+  nl roster 2013: 49 member(s) from the attendance summary, 3 dated inside the year
+  nl roster: thomas-osborne kept for tom-osborne (0 vote(s) moved)
+  [gap] nl-47-2-2013-11-20-1: tally check failed (no Clerk's count read after the names; Yea: 34 name(s) but no printed total; no printed totals); positions not trusted
+prov-collect nl: this run divisions=1, keys_merged=1, listing_misses=0, members=49, records_listed=1, records_read=1, sessions=1, tally_gaps=1, votes_with_party=0/396
+===== block 4 (nl) keys seen: -
+  store: 139 member(s), 850 term(s); 725 bill(s), 5 on our ground; 804 record(s) read; 215 recorded division(s) (202 tally ok, 13 gap, 0 totals only, 0 no names); 1823 voice decision(s); 15 division(s) on our ground; 7682 vote(s), 2 unresolved, 489 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  1 gap(s) recorded under feed prov-nl
+  every gap is a reviewed known gap (config/prov_known_gaps.yaml): not a failure
+  nl: party at the vote is dated only for the current General Assembly (the House's History of the Standings); General Assembly 47 has no official dated party record, so its votes carry none
+  nl roster 2015: 68 member(s) from the attendance summary, 48 dated inside the year
+  nl roster: thomas-osborne kept for tom-osborne (0 vote(s) moved)
+  nl roster: sherry-gambin-walsh kept for sherry-walsh (0 vote(s) moved)
+prov-collect nl: this run divisions=4, keys_merged=2, listing_misses=0, members=68, records_listed=1, records_read=1, sessions=1, tally_gaps=0, votes_with_party=0/645
+===== block 5 (nl) keys seen: nl-48-1-2016-05-12-1
+  store: 139 member(s), 850 term(s); 725 bill(s), 5 on our ground; 804 record(s) read; 215 recorded division(s) (203 tally ok, 12 gap, 0 totals only, 0 no names); 1823 voice decision(s); 15 division(s) on our ground; 7681 vote(s), 2 unresolved, 489 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nl: party at the vote is dated only for the current General Assembly (the House's History of the Standings); General Assembly 48 has no official dated party record, so its votes carry none
+  nl roster 2016: 40 member(s) from the attendance summary, 0 dated inside the year
+  nl roster: thomas-osborne kept for tom-osborne (0 vote(s) moved)
+  nl roster: sherry-gambin-walsh kept for sherry-walsh (0 vote(s) moved)
+  [gap] nl-48-1-2016-05-12-1: tally check failed (no Clerk's count read after the names; Yea: 23 name(s) but no printed total; Nay: 6 name(s) but no printed total; no p
+prov-collect nl: this run divisions=1, keys_merged=2, listing_misses=0, members=40, records_listed=1, records_read=1, sessions=1, tally_gaps=1, votes_with_party=0/1184
+===== block 6 (nl) keys seen: nl-48-1-2016-12-06-1
+  store: 139 member(s), 850 term(s); 725 bill(s), 5 on our ground; 804 record(s) read; 215 recorded division(s) (203 tally ok, 12 gap, 0 totals only, 0 no names); 1823 voice decision(s); 15 division(s) on our ground; 7681 vote(s), 2 unresolved, 489 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  1 gap(s) recorded under feed prov-nl
+  every gap is a reviewed known gap (config/prov_known_gaps.yaml): not a failure
+  nl: party at the vote is dated only for the current General Assembly (the House's History of the Standings); General Assembly 48 has no official dated party record, so its votes carry none
+  nl roster 2016: 40 member(s) from the attendance summary, 0 dated inside the year
+  nl roster: thomas-osborne kept for tom-osborne (0 vote(s) moved)
+  nl roster: sherry-gambin-walsh kept for sherry-walsh (0 vote(s) moved)
+  [gap] nl-48-1-2016-12-06-1: tally check failed (no Clerk's count read after the names; Yea: 28 name(s) but no printed total; Nay: 1 name(s) but no printed total; no p
+prov-collect nl: this run divisions=1, keys_merged=2, listing_misses=0, members=40, records_listed=1, records_read=1, sessions=1, tally_gaps=1, votes_with_party=0/1184
+===== block 7 (nl) keys seen: nl-48-3-2018-10-31-1
+  store: 139 member(s), 850 term(s); 725 bill(s), 5 on our ground; 804 record(s) read; 215 recorded division(s) (203 tally ok, 12 gap, 0 totals only, 0 no names); 1823 voice decision(s); 15 division(s) on our ground; 7681 vote(s), 2 unresolved, 489 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  1 gap(s) recorded under feed prov-nl
+  every gap is a reviewed known gap (config/prov_known_gaps.yaml): not a failure
+  nl: party at the vote is dated only for the current General Assembly (the House's History of the Standings); General Assembly 48 has no official dated party record, so its votes carry none
+  nl roster 2018: 41 member(s) from the attendance summary, 3 dated inside the year
+  nl roster: thomas-osborne kept for tom-osborne (0 vote(s) moved)
+  nl roster: sherry-gambin-walsh kept for sherry-walsh (0 vote(s) moved)
+  [gap] nl-48-3-2018-10-31-1: tally check failed (no list of those in favour, yet the count gives ayes; Yea: 0 name(s) read, 27 printed); positions not trusted
+prov-collect nl: this run divisions=1, keys_merged=2, listing_misses=0, members=41, records_listed=1, records_read=1, sessions=1, tally_gaps=1, votes_with_party=0/601
+===== block 8 (nl) keys seen: -
+  store: 139 member(s), 850 term(s); 725 bill(s), 5 on our ground; 804 record(s) read; 215 recorded division(s) (203 tally ok, 12 gap, 0 totals only, 0 no names); 1823 voice decision(s); 15 division(s) on our ground; 7681 vote(s), 2 unresolved, 489 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  1 gap(s) recorded under feed prov-nl
+  every gap is a reviewed known gap (config/prov_known_gaps.yaml): not a failure
+  nl: party at the vote is dated only for the current General Assembly (the House's History of the Standings); General Assembly 50 has no official dated party record, so its votes carry none
+  nl roster 2021: 46 member(s) from the attendance summary, 12 dated inside the year
+  nl roster: eddie-joyce kept for edward-joyce (0 vote(s) moved)
+  nl roster: sherry-gambin-walsh kept for sheryl-gambin-walsh (0 vote(s) moved)
+prov-collect nl: this run divisions=1, keys_merged=2, listing_misses=0, members=46, records_listed=1, records_read=1, sessions=1, tally_gaps=0, votes_with_party=0/567
+===== block 9 (nl) keys seen: nl-50-2-2022-10-12-1 nl-50-2-2022-10-12-3 nl-50-2-2022-10-12-4 nl-50-2-2022-10-12-5 nl-50-2-2022-10-12-6
+  store: 139 member(s), 850 term(s); 725 bill(s), 5 on our ground; 804 record(s) read; 215 recorded division(s) (204 tally ok, 11 gap, 0 totals only, 0 no names); 1823 voice decision(s); 15 division(s) on our ground; 7684 vote(s), 2 unresolved, 489 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nl: party at the vote is dated only for the current General Assembly (the House's History of the Standings); General Assembly 50 has no official dated party record, so its votes carry none
+  nl roster 2022: 40 member(s) from the attendance summary, 0 dated inside the year
+  nl roster: eddie-joyce kept for edward-joyce (0 vote(s) moved)
+  nl roster: sherry-gambin-walsh kept for sheryl-gambin-walsh (0 vote(s) moved)
+  [gap] nl-50-2-2022-10-12-1: tally check failed (no Clerk's count read after the names; Yea: 15 name(s) but no printed total; Nay: 18 name(s) but no printed total; no 
+  [gap] nl-50-2-2022-10-12-3: tally check failed (no Clerk's count read after the names; Yea: 15 name(s) but no printed total; Nay: 18 name(s) but no printed total; no 
+  [gap] nl-50-2-2022-10-12-4: tally check failed (no Clerk's count read after the names; Yea: 14 name(s) but no printed total; Nay: 18 name(s) but no printed total; no 
+  [gap] nl-50-2-2022-10-12-5: tally check failed (no Clerk's count read after the names; Yea: 15 name(s) but no printed total; Nay: 18 name(s) but no printed total; no 
+  [gap] nl-50-2-2022-10-12-6: tally check failed (no Clerk's count read after the names; Yea: 18 name(s) but no printed total; Nay: 15 name(s) but no printed total; no 
+prov-collect nl: this run divisions=6, keys_merged=2, listing_misses=0, members=40, records_listed=1, records_read=1, sessions=1, tally_gaps=5, votes_with_party=0/883
+===== block 10 (nl) keys seen: nl-50-2-2022-10-18-1
+  store: 139 member(s), 850 term(s); 725 bill(s), 5 on our ground; 804 record(s) read; 215 recorded division(s) (204 tally ok, 11 gap, 0 totals only, 0 no names); 1823 voice decision(s); 15 division(s) on our ground; 7684 vote(s), 2 unresolved, 489 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  5 gap(s) recorded under feed prov-nl
+  every gap is a reviewed known gap (config/prov_known_gaps.yaml): not a failure
+  nl: party at the vote is dated only for the current General Assembly (the House's History of the Standings); General Assembly 50 has no official dated party record, so its votes carry none
+  nl roster 2022: 40 member(s) from the attendance summary, 0 dated inside the year
+  nl roster: eddie-joyce kept for edward-joyce (0 vote(s) moved)
+  nl roster: sherry-gambin-walsh kept for sheryl-gambin-walsh (0 vote(s) moved)
+  [gap] nl-50-2-2022-10-18-1: tally check failed (no Clerk's count read after the names; Yea: 28 name(s) but no printed total; Nay: 3 name(s) but no printed total; no p
+prov-collect nl: this run divisions=1, keys_merged=2, listing_misses=0, members=40, records_listed=1, records_read=1, sessions=1, tally_gaps=1, votes_with_party=0/883
+===== block 11 (ns) keys seen: -
+  store: 139 member(s), 850 term(s); 725 bill(s), 5 on our ground; 804 record(s) read; 215 recorded division(s) (204 tally ok, 11 gap, 0 totals only, 0 no names); 1823 voice decision(s); 15 division(s) on our ground; 7684 vote(s), 2 unresolved, 489 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  1 gap(s) recorded under feed prov-nl
+  every gap is a reviewed known gap (config/prov_known_gaps.yaml): not a failure
+  nslegislature.ca: robots.txt Crawl-delay 10.0s honoured
+  time budget (300s) reached after 25 profiles; the rest drains on later runs -- disclosed, not silent
+  ns roster 61-5: 58 Member(s) of the Assembly, 52 in the session (by its Journal's list of Members); 25 profile(s) read for party history
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+prov-collect ns: this run divisions=0, members=52, owed_listed=0, owed_stale=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, votes_with_party=219/219
+===== block 12 (ns) keys seen: -
+  store: 153 member(s), 874 term(s); 2192 bill(s), 39 on our ground; 750 record(s) read; 180 recorded division(s) (168 tally ok, 12 gap, 0 totals only, 0 no names); 1258 voice decision(s); 37 division(s) on our ground; 7833 vote(s), 2 unresolved, 7751 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nslegislature.ca: robots.txt Crawl-delay 10.0s honoured
+  time budget (300s) reached after 24 profiles; the rest drains on later runs -- disclosed, not silent
+  ns roster 62-2: 55 Member(s) of the Assembly, 55 in the session (no Journal list: all); 24 profile(s) read for party history
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+prov-collect ns: this run divisions=0, members=55, owed_listed=0, owed_stale=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, votes_with_party=2042/2061
+===== block 13 (ns) keys seen: -
+  store: 153 member(s), 874 term(s); 2192 bill(s), 39 on our ground; 750 record(s) read; 180 recorded division(s) (168 tally ok, 12 gap, 0 totals only, 0 no names); 1258 voice decision(s); 37 division(s) on our ground; 7833 vote(s), 2 unresolved, 7751 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nslegislature.ca: robots.txt Crawl-delay 10.0s honoured
+  time budget (300s) reached after 24 profiles; the rest drains on later runs -- disclosed, not silent
+  ns roster 62-2: 55 Member(s) of the Assembly, 55 in the session (no Journal list: all); 24 profile(s) read for party history
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+prov-collect ns: this run divisions=0, members=55, owed_listed=0, owed_stale=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, votes_with_party=2042/2061
+===== block 14 (ns) keys seen: -
+  store: 153 member(s), 874 term(s); 2192 bill(s), 39 on our ground; 750 record(s) read; 180 recorded division(s) (168 tally ok, 12 gap, 0 totals only, 0 no names); 1258 voice decision(s); 37 division(s) on our ground; 7833 vote(s), 2 unresolved, 7751 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nslegislature.ca: robots.txt Crawl-delay 10.0s honoured
+  time budget (300s) reached after 25 profiles; the rest drains on later runs -- disclosed, not silent
+  ns roster 63-1: 58 Member(s) of the Assembly, 58 in the session (no Journal list: all); 25 profile(s) read for party history
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+prov-collect ns: this run divisions=0, members=58, owed_listed=0, owed_stale=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, votes_with_party=703/703
+===== block 15 (ns) keys seen: -
+  store: 153 member(s), 874 term(s); 2192 bill(s), 39 on our ground; 750 record(s) read; 180 recorded division(s) (168 tally ok, 12 gap, 0 totals only, 0 no names); 1258 voice decision(s); 37 division(s) on our ground; 7833 vote(s), 2 unresolved, 7751 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nslegislature.ca: robots.txt Crawl-delay 10.0s honoured
+  time budget (300s) reached after 25 profiles; the rest drains on later runs -- disclosed, not silent
+  ns roster 63-3: 58 Member(s) of the Assembly, 51 in the session (by its Journal's list of Members); 25 profile(s) read for party history
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+prov-collect ns: this run divisions=0, members=51, owed_listed=0, owed_stale=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, votes_with_party=136/139
+===== block 16 (ns) keys seen: -
+  store: 153 member(s), 874 term(s); 2192 bill(s), 39 on our ground; 750 record(s) read; 180 recorded division(s) (168 tally ok, 12 gap, 0 totals only, 0 no names); 1258 voice decision(s); 37 division(s) on our ground; 7833 vote(s), 2 unresolved, 7751 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nslegislature.ca: robots.txt Crawl-delay 10.0s honoured
+  time budget (300s) reached after 24 profiles; the rest drains on later runs -- disclosed, not silent
+  ns roster 64-1: 57 Member(s) of the Assembly, 57 in the session (no Journal list: all); 24 profile(s) read for party history
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+prov-collect ns: this run divisions=0, members=57, owed_listed=0, owed_stale=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, votes_with_party=1580/1592
+===== block 17 (ns) keys seen: -
+  store: 153 member(s), 874 term(s); 2192 bill(s), 39 on our ground; 750 record(s) read; 180 recorded division(s) (168 tally ok, 12 gap, 0 totals only, 0 no names); 1258 voice decision(s); 37 division(s) on our ground; 7833 vote(s), 2 unresolved, 7751 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nslegislature.ca: robots.txt Crawl-delay 10.0s honoured
+  time budget (300s) reached after 24 profiles; the rest drains on later runs -- disclosed, not silent
+  ns roster 64-1: 57 Member(s) of the Assembly, 57 in the session (no Journal list: all); 24 profile(s) read for party history
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+prov-collect ns: this run divisions=0, members=57, owed_listed=0, owed_stale=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, votes_with_party=1580/1592
+===== block 18 (ns) keys seen: -
+  store: 153 member(s), 874 term(s); 2192 bill(s), 39 on our ground; 750 record(s) read; 180 recorded division(s) (168 tally ok, 12 gap, 0 totals only, 0 no names); 1258 voice decision(s); 37 division(s) on our ground; 7833 vote(s), 2 unresolved, 7751 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nslegislature.ca: robots.txt Crawl-delay 10.0s honoured
+  time budget (300s) reached after 24 profiles; the rest drains on later runs -- disclosed, not silent
+  ns roster 64-1: 57 Member(s) of the Assembly, 57 in the session (no Journal list: all); 24 profile(s) read for party history
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+prov-collect ns: this run divisions=0, members=57, owed_listed=0, owed_stale=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, votes_with_party=1580/1592
+===== block 19 (ns) keys seen: -
+  store: 153 member(s), 874 term(s); 2192 bill(s), 39 on our ground; 750 record(s) read; 180 recorded division(s) (168 tally ok, 12 gap, 0 totals only, 0 no names); 1258 voice decision(s); 37 division(s) on our ground; 7833 vote(s), 2 unresolved, 7751 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nslegislature.ca: robots.txt Crawl-delay 10.0s honoured
+  time budget (300s) reached after 24 profiles; the rest drains on later runs -- disclosed, not silent
+  ns roster 64-1: 57 Member(s) of the Assembly, 57 in the session (no Journal list: all); 24 profile(s) read for party history
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+prov-collect ns: this run divisions=0, members=57, owed_listed=0, owed_stale=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, votes_with_party=1580/1592
+===== block 20 (ns) keys seen: -
+  store: 153 member(s), 874 term(s); 2192 bill(s), 39 on our ground; 750 record(s) read; 180 recorded division(s) (168 tally ok, 12 gap, 0 totals only, 0 no names); 1258 voice decision(s); 37 division(s) on our ground; 7833 vote(s), 2 unresolved, 7751 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nslegislature.ca: robots.txt Crawl-delay 10.0s honoured
+  time budget (300s) reached after 24 profiles; the rest drains on later runs -- disclosed, not silent
+  ns roster 64-1: 57 Member(s) of the Assembly, 57 in the session (no Journal list: all); 24 profile(s) read for party history
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+prov-collect ns: this run divisions=0, members=57, owed_listed=0, owed_stale=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, votes_with_party=1580/1592
+===== block 21 (ns) keys seen: -
+  store: 153 member(s), 874 term(s); 2192 bill(s), 39 on our ground; 750 record(s) read; 180 recorded division(s) (168 tally ok, 12 gap, 0 totals only, 0 no names); 1258 voice decision(s); 37 division(s) on our ground; 7833 vote(s), 2 unresolved, 7751 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  nslegislature.ca: robots.txt Crawl-delay 10.0s honoured
+  time budget (300s) reached after 25 profiles; the rest drains on later runs -- disclosed, not silent
+  ns roster 65-1: 56 Member(s) of the Assembly, 56 in the session (no Journal list: all); 25 profile(s) read for party history
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+prov-collect ns: this run divisions=0, members=56, owed_listed=0, owed_stale=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, votes_with_party=967/985
+===== block 22 (qc) keys seen: -
+  store: 153 member(s), 874 term(s); 2192 bill(s), 39 on our ground; 750 record(s) read; 180 recorded division(s) (168 tally ok, 12 gap, 0 totals only, 0 no names); 1258 voice decision(s); 37 division(s) on our ground; 7833 vote(s), 2 unresolved, 7751 with a dated party at the vote
+  Matched against the ENGLISH taxonomy plus config/watchlist-prov.yaml, a groundwork draft nobody in Canada has reviewed.
+  qc roster: 2026-10-05 is a general election election.html does not list yet (legislature 44)
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+  qc roster: 236 riding(s) on 10 page(s), 1083 member(s), 2238 term(s); 127 sitting now, 127 completed from their member page
+prov-collect qc: this run divisions=0, listing_pages=2, members=1083, owed_missed=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, tally_misses=0
+===== block 23 (qc) keys seen: -
+  store: 1086 member(s), 2402 term(s); 1210 bill(s), 102 on our ground; 1251 record(s) read; 3119 recorded division(s) (3088 tally ok, 31 gap, 0 totals only, 0 no names); 1413 voice decision(s); 303 division(s) on our ground; 339245 vote(s), 14 unresolved, 318627 with a dated party at the vote
+  French text matched against config/taxonomy-qc.yaml (AI draft, no Quebec reader yet), English titles against the English taxonomy, plus config/watchlist-prov.yaml.
+  qc roster: 2026-10-05 is a general election election.html does not list yet (legislature 44)
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+  qc roster: 236 riding(s) on 10 page(s), 1083 member(s), 2238 term(s); 127 sitting now, 127 completed from their member page
+prov-collect qc: this run divisions=0, listing_pages=2, members=1083, owed_missed=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, tally_misses=0
+===== block 24 (qc) keys seen: -
+  store: 1086 member(s), 2402 term(s); 1210 bill(s), 102 on our ground; 1251 record(s) read; 3119 recorded division(s) (3088 tally ok, 31 gap, 0 totals only, 0 no names); 1413 voice decision(s); 303 division(s) on our ground; 339245 vote(s), 14 unresolved, 318627 with a dated party at the vote
+  French text matched against config/taxonomy-qc.yaml (AI draft, no Quebec reader yet), English titles against the English taxonomy, plus config/watchlist-prov.yaml.
+  qc roster: 2026-10-05 is a general election election.html does not list yet (legislature 44)
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+  qc roster: 236 riding(s) on 10 page(s), 1083 member(s), 2238 term(s); 127 sitting now, 127 completed from their member page
+prov-collect qc: this run divisions=0, listing_pages=2, members=1083, owed_missed=0, records_listed=2, records_read=0, sessions=1, tally_gaps=0, tally_misses=0
+===== block 25 (qc) keys seen: -
+  store: 1086 member(s), 2402 term(s); 1210 bill(s), 102 on our ground; 1251 record(s) read; 3119 recorded division(s) (3088 tally ok, 31 gap, 0 totals only, 0 no names); 1413 voice decision(s); 303 division(s) on our ground; 339245 vote(s), 14 unresolved, 318627 with a dated party at the vote
+  French text matched against config/taxonomy-qc.yaml (AI draft, no Quebec reader yet), English titles against the English taxonomy, plus config/watchlist-prov.yaml.
+  qc roster: 2026-10-05 is a general election election.html does not list yet (legislature 44)
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+  qc roster: 236 riding(s) on 10 page(s), 1083 member(s), 2238 term(s); 127 sitting now, 127 completed from their member page
+prov-collect qc: this run divisions=0, listing_pages=2, members=1083, owed_missed=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, tally_misses=0
+===== block 26 (qc) keys seen: -
+  store: 1086 member(s), 2402 term(s); 1210 bill(s), 102 on our ground; 1251 record(s) read; 3119 recorded division(s) (3088 tally ok, 31 gap, 0 totals only, 0 no names); 1413 voice decision(s); 303 division(s) on our ground; 339245 vote(s), 14 unresolved, 318627 with a dated party at the vote
+  French text matched against config/taxonomy-qc.yaml (AI draft, no Quebec reader yet), English titles against the English taxonomy, plus config/watchlist-prov.yaml.
+  qc roster: 2026-10-05 is a general election election.html does not list yet (legislature 44)
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+  qc roster: 236 riding(s) on 10 page(s), 1083 member(s), 2238 term(s); 127 sitting now, 127 completed from their member page
+prov-collect qc: this run divisions=0, listing_pages=2, members=1083, owed_missed=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, tally_misses=0
+===== block 27 (qc) keys seen: -
+  store: 1086 member(s), 2402 term(s); 1210 bill(s), 102 on our ground; 1251 record(s) read; 3119 recorded division(s) (3088 tally ok, 31 gap, 0 totals only, 0 no names); 1413 voice decision(s); 303 division(s) on our ground; 339245 vote(s), 14 unresolved, 318627 with a dated party at the vote
+  French text matched against config/taxonomy-qc.yaml (AI draft, no Quebec reader yet), English titles against the English taxonomy, plus config/watchlist-prov.yaml.
+  qc roster: 2026-10-05 is a general election election.html does not list yet (legislature 44)
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+  qc roster: 236 riding(s) on 10 page(s), 1083 member(s), 2238 term(s); 127 sitting now, 127 completed from their member page
+prov-collect qc: this run divisions=0, listing_pages=2, members=1083, owed_missed=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, tally_misses=0
+===== block 28 (qc) keys seen: -
+  store: 1086 member(s), 2402 term(s); 1210 bill(s), 102 on our ground; 1251 record(s) read; 3119 recorded division(s) (3088 tally ok, 31 gap, 0 totals only, 0 no names); 1413 voice decision(s); 303 division(s) on our ground; 339245 vote(s), 14 unresolved, 318627 with a dated party at the vote
+  French text matched against config/taxonomy-qc.yaml (AI draft, no Quebec reader yet), English titles against the English taxonomy, plus config/watchlist-prov.yaml.
+  qc roster: 2026-10-05 is a general election election.html does not list yet (legislature 44)
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+  qc roster: 236 riding(s) on 10 page(s), 1083 member(s), 2238 term(s); 127 sitting now, 127 completed from their member page
+prov-collect qc: this run divisions=0, listing_pages=2, members=1083, owed_missed=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, tally_misses=0
+===== block 29 (qc) keys seen: -
+  store: 1086 member(s), 2402 term(s); 1210 bill(s), 102 on our ground; 1251 record(s) read; 3119 recorded division(s) (3088 tally ok, 31 gap, 0 totals only, 0 no names); 1413 voice decision(s); 303 division(s) on our ground; 339245 vote(s), 14 unresolved, 318627 with a dated party at the vote
+  French text matched against config/taxonomy-qc.yaml (AI draft, no Quebec reader yet), English titles against the English taxonomy, plus config/watchlist-prov.yaml.
+  qc roster: 2026-10-05 is a general election election.html does not list yet (legislature 44)
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+  qc roster: 236 riding(s) on 10 page(s), 1083 member(s), 2238 term(s); 127 sitting now, 127 completed from their member page
+prov-collect qc: this run divisions=0, listing_pages=2, members=1083, owed_missed=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, tally_misses=0
+===== block 30 (qc) keys seen: -
+  store: 1086 member(s), 2402 term(s); 1210 bill(s), 102 on our ground; 1251 record(s) read; 3119 recorded division(s) (3088 tally ok, 31 gap, 0 totals only, 0 no names); 1413 voice decision(s); 303 division(s) on our ground; 339245 vote(s), 14 unresolved, 318627 with a dated party at the vote
+  French text matched against config/taxonomy-qc.yaml (AI draft, no Quebec reader yet), English titles against the English taxonomy, plus config/watchlist-prov.yaml.
+  qc roster: 2026-10-05 is a general election election.html does not list yet (legislature 44)
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+  qc roster: 236 riding(s) on 10 page(s), 1083 member(s), 2238 term(s); 127 sitting now, 127 completed from their member page
+prov-collect qc: this run divisions=0, listing_pages=2, members=1083, owed_missed=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, tally_misses=0
+===== block 31 (qc) keys seen: -
+  store: 1086 member(s), 2402 term(s); 1210 bill(s), 102 on our ground; 1251 record(s) read; 3119 recorded division(s) (3088 tally ok, 31 gap, 0 totals only, 0 no names); 1413 voice decision(s); 303 division(s) on our ground; 339245 vote(s), 14 unresolved, 318627 with a dated party at the vote
+  French text matched against config/taxonomy-qc.yaml (AI draft, no Quebec reader yet), English titles against the English taxonomy, plus config/watchlist-prov.yaml.
+  qc roster: 2026-10-05 is a general election election.html does not list yet (legislature 44)
+  time budget (300s) reached after 0 records; the rest drains on later runs -- disclosed, not silent
+  qc roster: 236 riding(s) on 10 page(s), 1083 member(s), 2238 term(s); 127 sitting now, 127 completed from their member page
+prov-collect qc: this run divisions=0, listing_pages=2, members=1083, owed_missed=0, records_listed=1, records_read=0, sessions=1, tally_gaps=0, tally_misses=0
