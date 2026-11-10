@@ -154,8 +154,13 @@ PY
     if [ "$SECONDS" -ge $(( MINUTES * 60 - 600 )) ]; then
       echo "clock spent: $done_n of $n day(s) re-read; run again for the rest"; rc=1; break
     fi
+    # Quebec's and Nova Scotia's rosters (1,083 member pages; profiles at a
+    # 10-second crawl-delay) spend the whole 300 seconds before the day is
+    # reached (10 November 2026: 21 days, records_read=0). Their members are
+    # in the store already, so a re-read skips them.
+    case "$prov" in qc|ns) roster_flag=--no-roster ;; *) roster_flag= ;; esac
     python3 tools/prov_collect.py --prov "$prov" --session "$sess" --since "$day" --until "$day" \
-      --refresh --no-bills --budget-seconds 300 || rc=1
+      --refresh --no-bills $roster_flag --budget-seconds 300 || rc=1
     done_n=$(( done_n + 1 ))
   done <<< "$DAYS"
   echo "${ONE_OFF}: $done_n of $n day(s) re-read"

@@ -52,7 +52,7 @@ _LABEL = re.compile(r"^((?:MR|MS|MRS|MISS|DR|HON)\.\s+" + _TOKEN + r"(?:\s+" + _
                     r"|(?:MR\.\s+|MADAM\s+)?(?:DEPUTY\s+)?SPEAKER(?:\s*\([^)]*\))?"
                     r"|(?:DEPUTY\s+)?CHAIRPERSON\s*(?:\([^)]*\))?"
                     r"|SOME\s+HON\.\s+MEMBERS?|AN\s+HON\.\s+MEMBER)\s*:\s*(.*)$")
-_CLERK = re.compile(r"^(?:DEPUTY\s+|LAW\s+)?CLERK\b")
+_CLERK = re.compile(r"^(?:DEPUTY\s+|LAW\s+)?C\s?L\s?E\s?R\s?K\b")   # pypdf: "DEPUTY CL ERK"
 _SUBJECT = re.compile(r"^(?:MINISTER['’]S STATEMENT|MEMBER['’]S STATEMENT|QUESTION|MOTIONS?|COMMITTEE MOTION|"
                       r"BILL|TABLED DOCUMENT|FOLLOW-UP TO ORAL QUESTION|RETURN TO (?:ORAL|WRITTEN) QUESTION|"
                       r"WRITTEN QUESTION|COMMITTEE REPORT|PETITION)\s*\d")
