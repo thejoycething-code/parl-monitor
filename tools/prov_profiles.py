@@ -87,8 +87,12 @@ def placements(conn, prov, names, excluded, tool=None):
     return out
 
 
-def votes(conn, prov):
-    """{member_key: [vote row]} on trusted recorded divisions with areas."""
+def votes(conn, prov, tool=None):
+    """{member_key: [vote row]} on trusted recorded divisions with areas,
+    less those a reading found are a TAXONOMY FALSE POSITIVE (left off the
+    5CA sheets too, prov_5ca.false_positive)."""
+    tool = tool or _prov_5ca()
+    entries = tool.load_stance(tool.STANCE_PATH, "divisions")
     out = {}
     for r in conn.execute(
             "SELECT v.member_key, v.position, v.party_at_vote, d.division_key, d.date, d.question, "
@@ -97,7 +101,7 @@ def votes(conn, prov):
             "LEFT JOIN prov_bills b ON b.bill_key = d.bill_key "
             "WHERE d.prov=? AND d.kind='recorded' AND d.positions_ok=1 AND v.member_key IS NOT NULL "
             "ORDER BY d.date DESC, d.division_key DESC", (prov,)):
-        if _areas(r["areas"]):
+        if _areas(r["areas"]) and not tool.false_positive(entries.get(r["division_key"])):
             out.setdefault(r["member_key"], []).append(dict(r))
     return out
 
@@ -216,7 +220,7 @@ def build(conn, prov, names, excluded, tool=None):
     members = [dict(r) for r in conn.execute("SELECT * FROM prov_members WHERE prov=? ORDER BY surname, name",
                                              (prov,))]
     pl = placements(conn, prov, names, excluded, tool)
-    vs, sp, tm = votes(conn, prov), speeches(conn, prov), terms(conn, prov)
+    vs, sp, tm = votes(conn, prov, tool), speeches(conn, prov), terms(conn, prov)
     files, rows, used = {}, [], set()
     for m in members:
         key = m["member_key"]

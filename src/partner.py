@@ -91,7 +91,11 @@ _KEY_LINE = re.compile(r"^\*([^*]+)\*$")
 def _inline(text):
     text = html_lib.escape(text, quote=False)
     text = _BOLD.sub(r"<strong>\1</strong>", text)
-    text = _INLINE_LINK.sub(r'<a href="\2">\1</a>', text)
+    # The destination is quoted in the attribute: a '"' or "'" in it (source
+    # text such as a Hansard excerpt reaching a profile) must not close the
+    # attribute and open another (Vercel review on #586, 10 November 2026).
+    text = _INLINE_LINK.sub(lambda m: '<a href="{0}">{1}</a>'.format(
+        m.group(2).replace('"', "&quot;").replace("'", "&#x27;"), m.group(1)), text)
     for tag, cls in (("ACT", "act"), ("WATCH", "watch"), ("NOTE", "note")):
         text = text.replace("<strong>[%s]</strong>" % tag,
                             '<span class="tag %s">%s</span>' % (cls, tag))

@@ -69,6 +69,18 @@ class Build(unittest.TestCase):
         self.assertIn("assisted dying", white)
         self.assertIn("https://yukonassembly.ca/member/kate-white", white)
 
+    def test_a_taxonomy_false_positive_is_not_a_vote_on_our_ground(self):
+        """As on the 5CA sheets: a reading that found the division is not
+        on our ground leaves it off the profile too."""
+        import types
+        real = pp._prov_5ca()
+        tool = types.SimpleNamespace(**{k: getattr(real, k) for k in dir(real) if not k.startswith("__")})
+        fp = {"yt-35-1-2023-05-01-1": {"placeable": False, "reason": "TAXONOMY FALSE POSITIVE: a road bill"}}
+        tool.load_stance = lambda path, kind: dict(fp) if kind == "divisions" else {}
+        self.assertEqual(pp.votes(self.conn, "yt", tool), {})
+        self.assertIn("kate-white", pp.votes(self.conn, "yt", types.SimpleNamespace(
+            STANCE_PATH=None, load_stance=lambda path, kind: {}, false_positive=real.false_positive)))
+
     def test_a_former_members_speech_is_a_debate_line(self):
         hanson = self.files["liz-hanson-liz-hanson.md"]
         self.assertIn("former member", hanson)
