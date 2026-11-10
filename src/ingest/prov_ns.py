@@ -67,7 +67,8 @@ Against, 11." The Clerk's count is the printed total the tally check needs.
     bill page dates to a day whose Hansard was read must be found in it,
     divided or on voice. A miss is a gap.
 
-Hansard speeches are not stored.
+Hansard speeches: src/ingest/prov_ns_hansard.py (tools/prov_speeches.py, from
+9 November 2026), from the same sitting pages.
 """
 
 from __future__ import annotations

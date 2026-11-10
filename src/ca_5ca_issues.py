@@ -40,9 +40,10 @@ automatic verdict from our settled positions, not signed off).
 
 NOT COLLECTED (and so not in the selector), from docs/canada-provinces-scope.md:
 Prince Edward Island (the Legislative Assembly's site answers with a CAPTCHA;
-we never get round one), Yukon (a Cloudflare challenge), and the Northwest
-Territories and Nunavut (consensus legislatures with no parties: skipped by
-Christopher's decision). The page says so.
+we never get round one), and the Northwest Territories and Nunavut
+(consensus legislatures with no parties: skipped by Christopher's decision).
+The page says so. Yukon is collected from 9 November 2026 (its Assembly
+allowlisted the Mac Mini).
 
 OFFICIAL WORDING (22 October 2026). Each legislature by its own name and
 its members by their own title (MP, senator, MLA, MPP in Ontario, MNA in
@@ -106,13 +107,14 @@ LEGISLATURES = {
     "qc": ("Assemblée nationale du Québec", "MNAs", "Member of the National Assembly (MNA)", "electoral division"),
     "sk": ("Legislative Assembly of Saskatchewan", "MLAs", "Member of the Legislative Assembly (MLA)",
            "constituency"),
+    "yt": ("Yukon Legislative Assembly", "MLAs", "Member of the Legislative Assembly (MLA)",
+           "electoral district"),
 }
 PROVINCE = {"ab": "Alberta", "bc": "British Columbia", "mb": "Manitoba", "nb": "New Brunswick",
             "nl": "Newfoundland and Labrador", "ns": "Nova Scotia", "on": "Ontario", "qc": "Quebec",
-            "sk": "Saskatchewan"}
+            "sk": "Saskatchewan", "yt": "Yukon"}
 NOT_COLLECTED = (
     ("Legislative Assembly of Prince Edward Island", "its site answers with a CAPTCHA, which we never get round"),
-    ("Yukon Legislative Assembly", "its site sits behind a Cloudflare challenge"),
     ("Legislative Assembly of the Northwest Territories", "a consensus legislature with no parties: skipped by decision"),
     ("Legislative Assembly of Nunavut", "a consensus legislature with no parties: skipped by decision"),
 )
@@ -197,6 +199,12 @@ PARTY_NAMES = {
         "SP": ("Saskatchewan Party", "SP", "#2E7D32"),
         "NDP": ("Saskatchewan New Democratic Party", "NDP", "#F37021"),
         "Ind": ("Independent", "Ind", "#DCDCDC"),
+    },
+    "yt": {
+        "Yukon Party": ("Yukon Party", "YP", "#1A4782"),
+        "New Democratic Party": ("Yukon New Democratic Party", "NDP", "#F37021"),
+        "Yukon Liberal Party": ("Yukon Liberal Party", "Lib", "#D71920"),
+        "Independent": ("Independent", "Ind", "#DCDCDC"),
     },
 }
 

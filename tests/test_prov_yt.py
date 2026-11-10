@@ -1,0 +1,181 @@
+"""Yukon Legislative Assembly (src/ingest/prov_yt.py), from pages the Mac Mini
+fetched on 9 November 2026 (the Assembly allowlisted its address): the
+members listing, the Journals page, and the 2026 Fall Sitting's Votes and
+Proceedings as pypdf reads it."""
+import gzip
+import os
+import sys
+import unittest
+from unittest import mock
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+from src import db, prov_names as pn, prov_store as ps  # noqa: E402
+from src.http import FetchError  # noqa: E402
+from src.ingest import prov_yt as yt  # noqa: E402
+from src.prov_fetch import Context  # noqa: E402
+
+FIX = os.path.join(ROOT, "tests", "fixtures", "prov")
+VP_URL = "https://yukonassembly.ca/sites/default/files/2026-10/vps-2026-fall-sitting.pdf"
+
+
+def fx(name):
+    with open(os.path.join(FIX, name), encoding="utf-8") as fh:
+        return fh.read()
+
+
+def vp_text():
+    with gzip.open(os.path.join(FIX, "yt_vp_2026_fall.txt.gz"), "rt", encoding="utf-8") as fh:
+        return fh.read()
+
+
+class _Client:
+    user_agent = "CitizenGO-ParlMonitor/1.0 (contact: test)"
+    throttle = 1.1
+
+    def __init__(self, pages):
+        self.pages, self.asked, self.host_throttles = pages, [], {}
+
+    def set_host_throttle(self, host, seconds):
+        self.host_throttles[host] = max(seconds, self.host_throttles.get(host, 0))
+
+    def get_text(self, url, feed, slug, archive=True, fallback_encoding=None):
+        self.asked.append(url)
+        if url not in self.pages:
+            raise FetchError(url, feed, slug, 1, "HTTP Error 404: Not Found")
+        return self.pages[url]
+
+    def get_bytes(self, url, feed, slug, archive=True):
+        self.asked.append(url)
+        if url not in self.pages:
+            raise FetchError(url, feed, slug, 1, "HTTP Error 404: Not Found")
+        page = self.pages[url]
+        return page if isinstance(page, bytes) else page.encode()
+
+
+def _pages():
+    return {"https://yukonassembly.ca/robots.txt": fx("yt_robots.txt"),
+            yt.ROSTER: fx("yt_mlas.html"), yt.JOURNALS: fx("yt_journals.html"),
+            VP_URL: b"%PDF-1.7 stand-in: pdf_text is mocked"}
+
+
+def _roster_conn():
+    conn = db.init_db(db.connect(":memory:"))
+    for r in yt.parse_roster(fx("yt_mlas.html")):
+        ps.upsert_member(conn, "yt", r["key"], name=r["name"], surname=r["surname"],
+                         given=r["given"], riding=r["riding"], party=r["party"], sitting=1)
+        ps.replace_terms(conn, "yt", r["key"], [{"legislature": 36, "party": r["party"],
+                                                  "riding": r["riding"], "party_dated": 0}],
+                         "roster", legislature=36)
+    return conn
+
+
+class Roster(unittest.TestCase):
+    def test_the_listing_gives_21_members_with_slug_riding_and_party(self):
+        rows = yt.parse_roster(fx("yt_mlas.html"))
+        self.assertEqual(len(rows), 21)
+        by = {r["key"]: r for r in rows}
+        self.assertEqual((by["brad-cathers"]["name"], by["brad-cathers"]["surname"],
+                          by["brad-cathers"]["riding"], by["brad-cathers"]["party"]),
+                         ("Brad Cathers", "Cathers", "Lake Laberge", "Yukon Party"))
+        self.assertEqual(by["debra-leigh-reti"]["surname"], "Reti")
+        self.assertEqual(by["debra-leigh-reti"]["party"], "Yukon Liberal Party")
+        self.assertEqual(sum(r["party"] == "New Democratic Party" for r in rows), 6)
+        self.assertTrue(by["kate-white"]["photo"].startswith("https://yukonassembly.ca/"))
+
+
+class Journals(unittest.TestCase):
+    def test_sitting_periods_by_legislature_and_session(self):
+        recs = yt.list_records(fx("yt_journals.html"))
+        cur = [r for r in recs if (r["legislature"], r["session"]) == (36, 1)]
+        self.assertEqual([(r["first"], r["last"]) for r in cur],
+                         [("2025-12-08", "2025-12-18"), ("2026-03-19", "2026-05-11"),
+                          ("2026-10-05", "2026-11-05")])
+        self.assertEqual(cur[-1]["url"], VP_URL)
+        self.assertTrue(all(r["legislature"] == 35 for r in recs if r not in cur))
+
+
+class VotesAndProceedings(unittest.TestCase):
+    def setUp(self):
+        self.conn = _roster_conn()
+        self.base = yt.make_resolver(self.conn)
+        self.days, self.divs = yt.parse_vp(vp_text(), self.base.surname_vocab())
+
+    def test_days_from_the_page_headers(self):
+        self.assertEqual(len(self.days), 19)
+        self.assertEqual(self.days[38], "2026-10-05")
+        self.assertEqual(self.days[56], "2026-11-05")
+
+    def test_every_division_passes_the_tally(self):
+        self.assertEqual(len(self.divs), 26)
+        res = pn.Aliased(self.base, pn.load_aliases("yt"), base=self.base)
+        for d in self.divs:
+            _votes, ok, note = yt.resolve_division(d, res, d["date"], 36)
+            self.assertTrue(ok, "{0} {1}: {2}".format(d["date"], d["seq"], note))
+
+    def test_a_bill_division_and_a_unanimous_one(self):
+        first = self.divs[0]
+        self.assertEqual((first["date"], first["yeas"], first["nays"], first["bill_number"],
+                          first["stage"], first["result"]),
+                         ("2026-10-06", 13, 7, "203", "Second Reading", "agreed to"))
+        self.assertIn("Dixon", first["yea_labels"])
+        self.assertIn("Reti", first["nay_labels"])
+        nil = [d for d in self.divs if d["nays"] == 0]
+        self.assertTrue(nil)
+        self.assertEqual(nil[0]["nay_labels"], [])
+
+    def test_a_long_ruling_before_the_division_keeps_its_bill(self):
+        # A Speaker's ruling of twenty lines between the bill's call and a
+        # division whose clause does not name the bill: the bill and stage
+        # still come from the item, and an earlier item's never leak in.
+        lines = vp_text().splitlines()
+        at = next(i for i, l in enumerate(lines) if "Second Reading of Bill No. 203" in l)
+        ruling = ["Speaker\u2019s ruling: the Member for Klondike rose on a point of order "
+                  "about remarks made earlier in the debate, line {0}.".format(k) for k in range(20)]
+        lines[at:at + 3] = ruling + ["A debate arising on the motion, and the question being put, "
+                                     "it was agreed to on the following recorded division:"]
+        _days, divs = yt.parse_vp("\n".join(lines), self.base.surname_vocab())
+        first = divs[0]
+        self.assertEqual((first["date"], first["bill_number"], first["stage"]),
+                         ("2026-10-06", "203", "Second Reading"))
+        motion = [d for d in divs if d["date"] == "2026-10-14"][0]     # Motion No. 175
+        self.assertIsNone(motion["bill_number"])
+        # Motion No. 195 rescinds Bill No. 8's Third Reading, behind a Speaker's
+        # ruling: on the bill, at no stage of it.
+        rescind = [d for d in divs if d["date"] == "2026-11-04"][2]
+        self.assertEqual((rescind["bill_number"], rescind["stage"], rescind["result"]),
+                         ("8", None, "negatived"))
+        self.assertTrue(rescind["question"].startswith("Motion No. 195 \u2014 Rescinding Third Reading"))
+        self.assertNotIn("practice in this House", rescind["question"])
+        self.assertLessEqual(len(rescind["question"]), 600)
+
+    def test_an_amendment_is_said(self):
+        self.assertEqual(self.divs[3]["vote_on"], "amendment")
+
+
+class Collect(unittest.TestCase):
+    def test_collect_stores_each_day_once(self):
+        conn = db.init_db(db.connect(":memory:"))
+        client = _Client(_pages())
+        ctx = Context(conn, client, "yt", since="2026-10-01", log=lambda *a: None)
+        with mock.patch.object(yt, "pdf_text", return_value=vp_text()):
+            stats = yt.collect(ctx)
+        self.assertEqual(stats["members"], 21)
+        self.assertEqual(stats["records_listed"], 1)
+        self.assertEqual((stats["days_read"], stats["divisions"], stats["tally_gaps"]), (19, 26, 0))
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM prov_divisions WHERE prov='yt' "
+                                      "AND positions_ok=1").fetchone()[0], 26)
+        link = conn.execute("SELECT source_url FROM prov_divisions WHERE division_key="
+                            "'yt-36-1-2026-10-06-1'").fetchone()[0]
+        self.assertEqual(link, VP_URL + "#No.39")
+        self.assertFalse(ctx.gaps)
+        # The running V&P read again next week: nothing already read is stored again.
+        ctx2 = Context(conn, _Client(_pages()), "yt", since="2026-10-01", log=lambda *a: None)
+        with mock.patch.object(yt, "pdf_text", return_value=vp_text()):
+            again = yt.collect(ctx2, roster=False)
+        self.assertEqual((again["days_read"], again["divisions"]), (0, 0))
+
+
+if __name__ == "__main__":
+    unittest.main()

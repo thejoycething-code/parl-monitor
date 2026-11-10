@@ -1,0 +1,440 @@
+"""Yukon Legislative Assembly: roster and recorded divisions.
+
+Driven by tools/prov_collect.py --prov yt (9 November 2026). Scope:
+docs/canada-provinces-scope.md (Yukon).
+
+REACH. yukonassembly.ca sat behind a Cloudflare challenge for every address
+we tried, GitHub's runners included, and a challenge is never worked around.
+The Assembly's staff allowlisted the Mac Mini's address (31.51.160.193,
+tested 30 October 2026), so this collector runs from the Mini only. On
+GitHub's backup it meets the challenge and says so as a gap; nothing is
+stored from a challenge page (prov_fetch refuses HTML that is not the page
+asked for). robots.txt (read at run time) disallows only Drupal's admin
+paths.
+
+  * ROSTER. /mlas lists the sitting Members: the member page slug (the
+    member_key: '/member/brad-cathers'), the name as printed ('Hon. Brad
+    Cathers'), the electoral district and the party. The listing is the
+    current Legislature only, so its party is stored UNDATED
+    (party_dated=0) and never written on a vote as a dated fact; the
+    Speaker (Yvonne Clarke) is listed like any Member and does not vote.
+  * RECORDS. The Journals page (/house-business/journals) lists, per
+    Legislature and session, one PDF per SITTING PERIOD: the compiled
+    Journals once a sitting has ended ('2026 Spring Sitting Journals'), the
+    running Votes and Proceedings while it is under way ('vps-2026-fall-
+    sitting.pdf', updated in place). Each row prints its date range, so only
+    the records a window touches are fetched. File names are taken from the
+    page, never constructed.
+  * DAYS. Inside a record each sitting day is one Votes and Proceedings
+    numbered "No. 38", and every page carries the running header "2026 Fall
+    Sitting - 11 - No. 39 - October 6, 2026". A division is dated by the
+    header of the page it is printed on. Each day is stored as its own
+    sitting ('<record url>#No.38'), so a running V&P read again next week
+    adds its new days and leaves the days already read alone.
+  * DIVISIONS. "... the question being put, it was agreed to on the
+    following recorded division:" then YEA, three columns of SURNAMES and
+    the printed total (on a line of its own, or at the start or end of a
+    name line), then NAY the same way. The printed totals are the tally
+    check. Surnames resolve against the roster (prov_names: unique or
+    nothing).
+
+Bills and Hansard speeches are not read yet: a division is classified on the
+record's own words (the bill's number and title are printed in them) and the
+watchlist.
+"""
+
+from __future__ import annotations
+
+import datetime
+import html as _html
+import re
+from urllib.parse import urljoin
+
+from src import prov_classify as pc, prov_names as pn, prov_store as ps
+from src.prov_fetch import Unreadable, pdf_text
+
+PROV = "yt"
+CURRENT_SESSION = "36-1"
+BASE = "https://yukonassembly.ca"
+ROSTER = BASE + "/mlas"
+JOURNALS = BASE + "/house-business/journals"
+
+ORDINALS = {"first": 1, "second": 2, "third": 3, "fourth": 4, "fifth": 5, "sixth": 6,
+            "seventh": 7, "eighth": 8, "ninth": 9, "tenth": 10}
+MONTHS = ("january", "february", "march", "april", "may", "june", "july", "august",
+          "september", "october", "november", "december")
+
+
+def parse_session(code):
+    m = re.match(r"^(\d{1,2})-(\d)$", (code or "").strip())
+    if not m:
+        raise ValueError("Yukon session must look like 36-1, not {0!r}".format(code))
+    return int(m.group(1)), int(m.group(2))
+
+
+def long_date(text):
+    """'October 6, 2026' -> '2026-10-06'; None when it is not a date."""
+    m = re.match(r"^\s*([A-Za-z]+)\.?\s+(\d{1,2}),\s*(\d{4})\s*$", text or "")
+    if not m or m.group(1).lower() not in MONTHS:
+        return None
+    try:
+        return datetime.date(int(m.group(3)), MONTHS.index(m.group(1).lower()) + 1,
+                             int(m.group(2))).isoformat()
+    except ValueError:
+        return None
+
+
+# -- roster -----------------------------------------------------------------
+
+_ROSTER_ROW = re.compile(
+    r'<div class="views-row">\s*<a href="(/member/[^"]+?)\s*">\s*(?:<img src="([^"]*)">)?\s*'
+    r'<h3>\s*(.*?)\s*</h3>\s*<h5>(.*?)</h5>\s*<p><strong>(.*?)</strong></p>\s*<p>(.*?)</p>', re.S)
+_HONORIFIC = re.compile(r"^(?:Hon\.|Honourable|Mr\.|Ms\.|Mrs\.|Dr\.)\s+", re.I)
+
+
+def _plain(fragment):
+    return re.sub(r"\s+", " ", _html.unescape(re.sub(r"<[^>]+>", " ", fragment or ""))).strip()
+
+
+def parse_roster(html):
+    """[{key, name, surname, given, riding, party, photo, href}] from /mlas."""
+    out = []
+    for href, photo, name, _role, riding, party in _ROSTER_ROW.findall(html or ""):
+        printed = _plain(name)
+        bare = _HONORIFIC.sub("", printed)
+        parts = bare.split()
+        surname = parts[-1] if parts else None
+        out.append({"key": href.rsplit("/", 1)[-1].strip(), "name": bare,
+                    "surname": surname, "given": " ".join(parts[:-1]) or None,
+                    "riding": _plain(riding) or None, "party": _plain(party) or None,
+                    "photo": photo or None, "href": urljoin(BASE, href.strip())})
+    return out
+
+
+def fetch_roster(ctx, legislature):
+    html = ctx.text(ROSTER, "roster")
+    if not html:
+        return 0
+    rows = parse_roster(html)
+    if not rows:
+        ctx.gap("yt roster: no members parsed from {0}".format(ROSTER))
+        return 0
+    if ctx.dry_run:
+        return len(rows)
+    current = legislature == parse_session(CURRENT_SESSION)[0]
+    if current:
+        ctx.conn.execute("UPDATE prov_members SET sitting=0 WHERE prov=?", (PROV,))
+    for r in rows:
+        ps.upsert_member(ctx.conn, PROV, r["key"], name=r["name"], surname=r["surname"],
+                         given=r["given"], riding=r["riding"], party=r["party"],
+                         sitting=1 if current else None, page_url=r["href"])
+        ps.replace_terms(ctx.conn, PROV, r["key"], [{
+            "legislature": legislature, "party": r["party"], "riding": r["riding"],
+            "start": None, "end": None, "party_dated": 0}], "roster", legislature=legislature)
+    ctx.conn.commit()
+    ctx.log("  yt roster: {0} member(s)".format(len(rows)))
+    return len(rows)
+
+
+# -- the Journals page ------------------------------------------------------
+
+_TAB = re.compile(r'<div\s+class="tabs--content__item[^"]*"\s*>')
+_TAB_LEG = re.compile(r"Journals of the\s+(\d+)\s*(?:<sup>)?(?:st|nd|rd|th)", re.I)
+_SESSION_HEAD = re.compile(r"<h3>\s*([A-Za-z]+)\s+Session\b[^<]*</h3>", re.I)
+_RECORD_ROW = re.compile(
+    r"<tr>\s*<td>\s*([A-Za-z]+\s+\d{1,2},\s*\d{4})\s*-\s*([A-Za-z]+\s+\d{1,2},\s*\d{4})\s*</td>\s*"
+    r'<td>\s*<a href="([^"]+\.pdf)"[^>]*>(.*?)</a>', re.S | re.I)
+
+
+def list_records(html):
+    """[{legislature, session, first, last, url, label}] from the Journals
+    page: every sitting period's PDF under a Legislature tab and a session
+    heading. Older tabs with another layout list nothing here."""
+    out = []
+    starts = [m.start() for m in _TAB.finditer(html or "")]
+    for i, s in enumerate(starts):
+        chunk = html[s: starts[i + 1] if i + 1 < len(starts) else len(html)]
+        leg = _TAB_LEG.search(chunk)
+        if not leg:
+            continue
+        heads = [(m.start(), ORDINALS.get(m.group(1).lower())) for m in _SESSION_HEAD.finditer(chunk)]
+        for m in _RECORD_ROW.finditer(chunk):
+            sess = None
+            for pos, n in heads:
+                if pos < m.start():
+                    sess = n
+            first, last = long_date(m.group(1)), long_date(m.group(2))
+            if not (sess and first and last):
+                continue
+            out.append({"legislature": int(leg.group(1)), "session": sess, "first": first,
+                        "last": last, "url": urljoin(BASE + "/", _html.unescape(m.group(3))),
+                        "label": _plain(m.group(4))})
+    return out
+
+
+def list_sessions(ctx):
+    html = ctx.text(JOURNALS, "journals")
+    seen = {}
+    for r in list_records(html or ""):
+        code = "{0}-{1}".format(r["legislature"], r["session"])
+        s = seen.setdefault(code, {"code": code, "first": r["first"], "last": r["last"]})
+        s["first"], s["last"] = min(s["first"], r["first"]), max(s["last"], r["last"])
+    return sorted(seen.values(), key=lambda s: s["first"])
+
+
+# -- the Votes and Proceedings ----------------------------------------------
+
+_DAY_HEADER = re.compile(r"No\.\s*(\d{1,3})\s*[–—-]\s*([A-Z][a-z]+\.?\s+\d{1,2},\s*\d{4})")
+_LIST_HEAD = re.compile(r"^\s*(YEA|NAY)S?\s*(\d{1,3})?\s*$")
+_TOTAL_EDGE = re.compile(r"^\s*(\d{1,3})\s+|\s+(\d{1,3})\s*$")
+_RESULT = re.compile(r"\b(agreed to|negatived|defeated|carried)\b", re.I)
+_STAGE = re.compile(r"\b(First|Second|Third) Reading\b|\b(Committee of the Whole)\b")
+_BILL = re.compile(r"\bBill No\.\s*(\d+)\b")
+
+
+def _take_list(lines, i, tokens):
+    """(name lines, printed total or None, next index) after a YEA/NAY head.
+    A total may stand on its own line or lead or trail a name line."""
+    names, total = [], None
+    n = len(lines)
+    while i < n:
+        raw = lines[i]
+        s = raw.strip()
+        if s.isdigit():                    # the printed total (before the furniture
+            total = int(s) if total is None else total   # test, which takes it for a page number)
+            i += 1
+            continue
+        if not s or pn.is_furniture(raw) or _DAY_HEADER.search(s):
+            i += 1
+            continue
+        if _LIST_HEAD.match(s):
+            break
+        m = _TOTAL_EDGE.search(s)
+        rest = s
+        if m:
+            rest = (s[:m.start()] + " " + s[m.end():]).strip()
+        if not pn.is_name_line(rest, tokens):
+            break
+        if m:
+            total = int(m.group(1) or m.group(2)) if total is None else total
+        names.append(rest)
+        i += 1
+    return names, total, i
+
+
+CONTEXT_LINES = 60
+# The clause that puts the question ("A debate arising on the motion for
+# Second Reading of Bill No. 203, ...", "The debate continuing on Motion No.
+# 195 and the question being put") and the heading of the item it belongs to
+# (a motion's "Motion No. 160 — ...", a bill's "The following bill was called
+# for ..."). The window above can reach back past the item into earlier ones,
+# so a bill or stage is read only from the clause, or, when the clause names
+# neither a bill nor a motion (an amendment), from the item since its heading.
+_CLAUSE = re.compile(r"(?:\bA debate (?:arising|having started)|\bThe debate continuing)\b", re.I)
+_ITEM = re.compile(r"\bMotion No\.\s*\d+\s*[\u2014\u2013-]|\bThe following bill was called\b", re.I)
+
+
+def _question_on(question):
+    """(bills, stages) the division is on. The clause putting the question
+    first; when it names no bill (an amendment, or a motion about a bill:
+    Motion No. 195, rescinding Bill No. 8's Third Reading), the item since its
+    heading gives the bill. A stage comes from the clause, or from a bill's
+    item, never from a motion's text ("recommitted to Committee of the Whole"
+    is what the motion asks, not where the House is)."""
+    clauses = list(_CLAUSE.finditer(question))
+    clause = question[clauses[-1].start():] if clauses else question
+    items = list(_ITEM.finditer(question))
+    item = question[items[-1].start():] if items else question
+    bills = _BILL.findall(clause) or _BILL.findall(item)
+    stages = _STAGE.findall(clause)
+    if not stages and not re.match(r"Motion No\.", item):
+        stages = _STAGE.findall(item)
+    return bills, stages
+
+
+def _stored_question(question, limit=600):
+    """The division's question as stored and classified: its item from the
+    heading (the motion's title and text, or the bill called), and, when that
+    runs long (a Speaker's ruling before the division), the item's opening
+    and the putting clause, never the ruling's tail alone."""
+    items = list(_ITEM.finditer(question))
+    item = question[items[-1].start():] if items else question
+    if len(item) <= limit:
+        return item if items else question[-limit:]
+    amend = item.rfind("in amendment thereto")        # an amendment's own wording
+    clauses = list(_CLAUSE.finditer(item))
+    start = amend if amend >= 0 else (clauses[-1].start() if clauses else len(item) - 200)
+    clause = item[start:][-300:]
+    return item[:limit - len(clause) - 3].rstrip() + " \u2026 " + clause
+
+
+def parse_vp(text, vocab):
+    """({day number: date}, [division]) from a record's text. A division:
+    {seq (within its day), number (the day's 'No.'), date, yeas, nays,
+    yea_labels, nay_labels, question, result, stage, bill_number, vote_on,
+    problem}."""
+    lines = (text or "").splitlines()
+    tokens = pn.vocab_tokens(vocab)
+    days, out, context = {}, [], []
+    number = date = None
+    per_day = {}
+    i, n = 0, len(lines)
+    while i < n:
+        line = lines[i]
+        hd = _DAY_HEADER.search(line)
+        if hd:
+            d = long_date(hd.group(2))
+            if d:
+                number, date = int(hd.group(1)), d
+                days.setdefault(number, d)
+            i += 1
+            continue
+        head = _LIST_HEAD.match(line)
+        if head and head.group(1) == "YEA":
+            yea_lines, yeas, i = _take_list(lines, i + 1, tokens)
+            if head.group(2):
+                yeas = int(head.group(2))
+            nay_lines, nays, problem = [], None, None
+            while i < n and not lines[i].strip():
+                i += 1
+            nh = _LIST_HEAD.match(lines[i]) if i < n else None
+            if nh and nh.group(1) == "NAY":
+                nay_lines, nays, i = _take_list(lines, i + 1, tokens)
+                if nh.group(2):
+                    nays = int(nh.group(2))
+            else:
+                problem = "no NAY list after the YEA list"
+            question = re.sub(r"\s+", " ", " ".join(context)).strip()
+            sentence = question.rsplit(". ", 1)[-1]
+            results = _RESULT.findall(sentence) or _RESULT.findall(question)
+            bills, stages = _question_on(question)
+            per_day[number] = per_day.get(number, 0) + 1
+            out.append({
+                "seq": per_day[number], "number": number, "date": date,
+                "yeas": yeas, "nays": nays,
+                "yea_labels": pn.split_name_run(yea_lines, vocab),
+                "nay_labels": pn.split_name_run(nay_lines, vocab),
+                "question": _stored_question(question) or None,
+                "result": results[-1].lower() if results else None,
+                "stage": (stages[-1][0] + " Reading" if stages[-1][0] else stages[-1][1])
+                if stages else None,
+                "bill_number": bills[-1] if bills else None,
+                "vote_on": "amendment" if re.search(r"\bamendment\b", sentence, re.I) else "motion",
+                "problem": problem if yeas is not None or problem else "no printed YEA total"})
+            context = []
+            continue
+        if not pn.is_furniture(line):
+            # Everything since the last division or day header: a Speaker's
+            # ruling between a motion and its division can run past a dozen
+            # lines, and the bill and stage are the latest named.
+            context.append(line)
+            context = context[-CONTEXT_LINES:]
+        i += 1
+    return days, out
+
+
+def resolve_division(raw, resolver, date, legislature, document=None):
+    votes = []
+    for position, labels in (("Yea", raw["yea_labels"]), ("Nay", raw["nay_labels"])):
+        for k, label in enumerate(labels, 1):
+            key, how = resolver.resolve(label, date, legislature, document=document)
+            votes.append({"position": position, "ordinal": k, "raw_label": label,
+                          "member_key": key, "how": how,
+                          "party_at_vote": resolver.party_at(key, date, legislature) if key else None})
+    ok, note = ps.tally({"Yea": raw["yeas"], "Nay": raw["nays"]}, votes)
+    if raw.get("problem"):
+        ok, note = False, "; ".join(x for x in (raw["problem"], note) if x)
+    return votes, ok, note
+
+
+def day_url(url, number):
+    return "{0}#No.{1}".format(url, number)
+
+
+def read_record(ctx, record, resolver, wl, vocab):
+    """Read one sitting period's PDF and store every day in the window not
+    read cleanly before. Returns (days stored, divisions, gaps)."""
+    leg, sess, url = record["legislature"], record["session"], record["url"]
+    raw = ctx.bytes(url, "vp-{0}-{1}-{2}".format(leg, sess, record["first"]))
+    if raw is None:
+        return 0, 0, 1
+    try:
+        text = pdf_text(raw)
+    except Unreadable as exc:
+        ctx.gap("yt {0}: {1}".format(url, exc))
+        return 0, 0, 1
+    days, divisions = parse_vp(text, vocab)
+    if not days:
+        ctx.gap("yt {0}: no sitting day header ('No. N - Month D, YYYY') parsed".format(url))
+        return 0, 0, 1
+    stored = divs = gaps = 0
+    for number, date in sorted(days.items()):
+        if not ctx.in_window(date):
+            continue
+        link = day_url(url, number)
+        if not ctx.refresh and ps.sitting_done(ctx.conn, link):
+            continue
+        day_gaps = n_day = 0
+        for d in (x for x in divisions if x["number"] == number):
+            n_day += 1
+            dkey = ps.division_key(PROV, leg, sess, date, d["seq"])
+            votes, ok, note = resolve_division(d, resolver, date, leg, document=url)
+            bkey = ps.bill_key(PROV, leg, sess, d["bill_number"]) if d["bill_number"] else None
+            res = pc.classify(ctx.tax, wl, PROV, texts=[d["question"]], bill_key=bkey)
+            if not ok:
+                day_gaps += 1
+                ctx.gap("{0}: tally check failed ({1}); positions not trusted".format(dkey, note))
+            ps.store_division(ctx.conn, {
+                "division_key": dkey, "prov": PROV, "legislature": leg, "session": sess,
+                "date": date, "seq": d["seq"], "kind": "recorded", "question": d["question"],
+                "vote_on": d["vote_on"], "bill_key": bkey, "also_bill_keys": [],
+                "stage": d["stage"], "result": d["result"],
+                "yeas": d["yeas"], "nays": d["nays"], "abstentions": None, "source_url": link,
+                "areas": res.areas, "matched_terms": res.terms, "tier": res.tier,
+                "excerpt": res.excerpt, "positions_ok": 1 if ok else 0, "tally_note": note,
+                "votes": votes})
+        ps.store_sitting(ctx.conn, PROV, ps.sitting_key(PROV, leg, sess, date), date, link,
+                         divisions=n_day, status="gap" if day_gaps else "ok")
+        stored += 1
+        divs += n_day
+        gaps += day_gaps
+    ctx.conn.commit()
+    return stored, divs, gaps
+
+
+def make_resolver(conn, record=None):
+    return pn.Resolver.from_conn(conn, PROV).with_record(PROV, record)
+
+
+def collect(ctx, session=CURRENT_SESSION, roster=True, bills=True):
+    legislature, sess = parse_session(session)
+    ctx.tax = pc.load_taxonomy()
+    wl = pc.load_watchlist(PROV)
+    stats = {}
+    if roster and legislature == parse_session(CURRENT_SESSION)[0]:
+        stats["members"] = fetch_roster(ctx, legislature)
+    listing = ctx.text(JOURNALS, "journals")
+    records = [r for r in list_records(listing or "")
+               if r["legislature"] == legislature and r["session"] == sess
+               and (not ctx.since or r["last"] >= ctx.since)
+               and (not ctx.until or r["first"] <= ctx.until)]
+    if listing and not list_records(listing):
+        ctx.gap("yt Journals: no sitting period parsed from {0}".format(JOURNALS))
+    stats["records_listed"] = len(records)
+    if ctx.dry_run:
+        return stats
+    base = make_resolver(ctx.conn)
+    resolver = pn.Aliased(base, pn.load_aliases(PROV), base=base)
+    vocab = base.surname_vocab()
+    read = days = divs = gaps = 0
+    for r in sorted(records, key=lambda r: r["first"]):
+        if ctx.stop():
+            break
+        ctx.records_read += 1
+        n_days, n, g = read_record(ctx, r, resolver, wl, vocab)
+        read += 1
+        days += n_days
+        divs += n
+        gaps += g
+    stats.update({"records_read": read, "days_read": days, "divisions": divs, "tally_gaps": gaps})
+    return stats

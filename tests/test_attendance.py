@@ -660,5 +660,112 @@ class Canada(unittest.TestCase):
         self.assertEqual(len([u for u in client.asked if "/attendance/month/" in u]), 0)
 
 
+def ca_house_store():
+    """ca_store plus the House: three MPs, and JUST 10, FEWO 1 and a FEWO
+    meeting whose minutes are not published yet in ca_committee_meetings."""
+    conn = ca_store()
+    conn.execute("CREATE TABLE ca_members (person_id TEXT PRIMARY KEY, name TEXT, party TEXT, "
+                 "constituency TEXT, province TEXT, first_seen TEXT, last_seen TEXT)")
+    conn.executemany("INSERT INTO ca_members (person_id, name, party, last_seen) VALUES (?,?,?,?)",
+                     (("88660", "Marc Miller", "Liberal", "2026-11-01"),
+                      ("25522", "Larry Miller", "Conservative", "2019-09-01"),
+                      ("88849", "Iqra Khalid", "Liberal", "2026-11-01"),
+                      ("88605", "Rh\u00e9al \u00c9loi Fortin", "Bloc Qu\u00e9b\u00e9cois", "2026-11-01"),
+                      ("1", "Anju Dhillon", "Liberal", "2026-11-01"),
+                      ("2", "Anju Dhillon", "Liberal", "2015-01-01")))
+    conn.execute("CREATE TABLE ca_committee_meetings (meeting_key TEXT PRIMARY KEY, committee TEXT, "
+                 "parliament INTEGER, session INTEGER, number INTEGER, date TEXT)")
+    conn.executemany("INSERT INTO ca_committee_meetings VALUES (?,?,?,?,?,?)",
+                     (("45-1-JUST-10", "JUST", 45, 1, 10, "2025-10-28"),
+                      ("45-1-FEWO-1", "FEWO", 45, 1, 1, "2025-06-16"),
+                      ("45-1-FEWO-2", "FEWO", 45, 1, 2, "2025-06-18"),
+                      ("45-1-AMAD-3", "AMAD", 45, 1, 3, "2025-06-18")))
+    return conn
+
+
+def ca_house_answers():
+    return [("/JUST/meeting-10/minutes", text("ca_hoc_minutes_just_10.html")),
+            ("/FEWO/meeting-1/minutes", text("ca_hoc_minutes_fewo_1.html")),
+            ("/FEWO/meeting-2/minutes", "<html>Minutes not yet published</html>")] + ca_answers()
+
+
+class CanadaHouse(unittest.TestCase):
+    def test_minutes_sections_parties_and_acting_members(self):
+        p = att.parse_hoc_minutes(text("ca_hoc_minutes_just_10.html"))
+        self.assertEqual((p["committee"], p["number"], p["date"]),
+                         ("Standing Committee on Justice and Human Rights (JUST)", 10, "2025-10-28"))
+        self.assertEqual([(lab, len(n)) for lab, n in p["lists"]],
+                         [("Members of the Committee present", 10), ("Acting Members present", 1),
+                          ("Other Members present", 1)])
+        miller = p["lists"][0][1][4]
+        self.assertEqual((miller["name"], miller["party"], miller["aff"]),
+                         ("Hon. Marc Miller", "Liberal", "320729"))
+        acting = p["lists"][1][1][0]
+        self.assertEqual((acting["name"], acting["for_name"], acting["party"]),
+                         ("Iqra Khalid", "Anju Dhillon", "Liberal"))
+        self.assertEqual(p["lists"][2][1][0]["party"], "Conservative")
+        # Staff ("In attendance") and witnesses are never members.
+        names = {x["name"] for _l, n in p["lists"] for x in n}
+        self.assertNotIn("Lyne Casavant", " ".join(names))
+        fewo = att.parse_hoc_minutes(text("ca_hoc_minutes_fewo_1.html"))
+        self.assertEqual((fewo["number"], fewo["date"], len(fewo["lists"])), (1, "2025-06-16", 1))
+        self.assertEqual(len(fewo["lists"][0][1]), 9)
+
+    def test_an_mp_resolves_only_by_a_unique_name(self):
+        mps = att.CaMPs(ca_house_store(), since="2025-05-26")
+        self.assertEqual(mps.resolve("Hon. Marc Miller", "Liberal"), "88660")
+        self.assertEqual(mps.resolve("Rh\u00e9al \u00c9loi Fortin"), "88605")
+        self.assertEqual(mps.resolve("Anju Dhillon"), "1")        # the sitting MP first
+        self.assertIsNone(mps.resolve("Wade Chang"))
+
+    def test_collect_reads_the_house_minutes_once(self):
+        conn = ca_house_store()
+        client = FakeClient(ca_house_answers())
+        done = att.collect(conn, client, "ca", CA_TODAY, log=QUIET, max_sittings=500)
+        self.assertEqual(done["ca-house-committees"], (2, 12 + 9))
+        self.assertFalse([u for u in client.asked if "AMAD" in u])   # joint: on parl.ca
+        st = dict(conn.execute("SELECT member_ref, status FROM att_marks WHERE "
+                               "sitting_key='45-1-JUST-10'").fetchall())
+        self.assertEqual(st["88849"], "Acting Members present, for Anju Dhillon")
+        self.assertEqual(st["88660"], "Members of the Committee present")
+        self.assertIn("aff:319752", st)                            # Wade Chang: kept as printed
+        s = att.summaries(conn, "ca")
+        miller = [r for r in s["88660"] if r["body_key"] == "JUST"][0]
+        self.assertEqual((miller["attended"], miller["since_basis"]), (1, "listed_member"))
+        again = FakeClient(ca_house_answers())
+        att.collect(conn, again, "ca", CA_TODAY, log=QUIET, max_sittings=500)
+        self.assertEqual([u for u in again.asked if "ourcommons" in u],
+                         ["https://www.ourcommons.ca/DocumentViewer/en/45-1/FEWO/meeting-2/minutes"])
+
+    def test_a_derived_presence_is_not_a_seat(self):
+        # 'ca-committees-derived' rows say "present at meeting N", with no
+        # dates: read as a seat, every meeting the MP is not listed in would
+        # count as an absence.
+        from src import member_intel as mi
+        conn = ca_house_store()
+        mi.ensure(conn)
+        conn.execute("INSERT INTO mi_groups (cc, source, member_key, kind, group_key, group_name, role, last_seen) "
+                     "VALUES ('ca', 'ca-committees-derived', '88660', 'committee', 'FEWO', "
+                     "'Status of Women', 'Member, present at meeting 9 (1 October 2025); derived', '2026-11-09')")
+        att.collect(conn, FakeClient(ca_house_answers()), "ca", CA_TODAY, log=QUIET, max_sittings=500)
+        rows = [r for r in att.summaries(conn, "ca").get("88660", []) if r["body_key"] == "FEWO"]
+        self.assertFalse([r for r in rows if r["since_basis"] == "joined" or r["absent"]])
+
+    def test_a_refused_house_keeps_the_senate(self):
+        from src.http import FetchError
+
+        class Refusing(FakeClient):
+            def get_text(self, url, feed, slug, **kw):
+                if "ourcommons" in url:
+                    self.asked.append(url)
+                    raise FetchError(url, feed, slug, 1, "HTTP 403")
+                return FakeClient.get_text(self, url, feed, slug, **kw)
+        conn = ca_house_store()
+        done = att.collect(conn, Refusing(ca_house_answers()), "ca", CA_TODAY, log=QUIET,
+                           max_sittings=500)
+        self.assertEqual(done["ca-house-committees"], (0, 0))
+        self.assertEqual(done["ca-senate-register"][0], 10)
+
+
 if __name__ == "__main__":
     unittest.main()

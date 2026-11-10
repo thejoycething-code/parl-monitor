@@ -1,0 +1,104 @@
+"""Nova Scotia Hansard speeches (src/ingest/prov_ns_hansard.py), from the full
+sitting of 18 September 2026 (65-1) as the Mac Mini fetched it on 9 November
+2026, and the 65th Assembly's roster table."""
+import gzip
+import os
+import sys
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+from src import db, prov_classify as pc, prov_speeches as sp, prov_store as ps  # noqa: E402
+from src.ingest import prov_ns as ns, prov_ns_hansard as h  # noqa: E402
+from src.prov_fetch import Context  # noqa: E402
+
+FIX = os.path.join(ROOT, "tests", "fixtures", "prov")
+URL = "https://nslegislature.ca/legislative-business/hansard-debates/assembly-65-session-1/house_26sep18"
+
+
+def page():
+    with gzip.open(os.path.join(FIX, "ns_hansard_260918_full.html.gz"), "rt", encoding="utf-8") as fh:
+        return fh.read()
+
+
+def roster_conn():
+    conn = db.init_db(db.connect(":memory:"))
+    with open(os.path.join(FIX, "ns_roster_65.html"), encoding="utf-8") as fh:
+        rows = ns.parse_roster_table(fh.read())
+    for r in rows:
+        ps.upsert_member(conn, "ns", r["key"], name=r["name"], surname=r["surname"], given=r["given"],
+                         riding=r["riding"], party=r["party"], sitting=1)
+        ps.replace_terms(conn, "ns", r["key"], [{"legislature": 65, "party": r["party"],
+                                                  "riding": r["riding"], "party_dated": 0}],
+                         "roster", legislature=65)
+    return conn
+
+
+class ParseDay(unittest.TestCase):
+    def setUp(self):
+        self.turns, self.slugs = h.parse_day(page())
+
+    def test_turns_rubrics_and_subjects(self):
+        self.assertEqual(len(self.turns), 321)
+        rubrics = {t["rubric"] for t in self.turns}
+        self.assertIn("Oral Questions Put By Members To Ministers", rubrics)
+        self.assertIn("Statements By Members", rubrics)
+        subjects = {t["subject"] for t in self.turns if t["subject"]}
+        self.assertIn("PREM.: HISTORIC DEFICIT VS. TANGIBLE RESULTS - ADDRESS", subjects)
+        # A heading printed over two bold paragraphs is one subject.
+        self.assertIn("SACKVILLE-COBEQUID STAFF AND FAMILY: EFFORTS AND SUPPORT - THANKS", subjects)
+        self.assertNotIn("Efforts And Support - Thanks", rubrics)
+        self.assertIn("57", {t["bill"] for t in self.turns})
+
+    def test_labels_link_their_profile_and_the_speaker_is_the_chair(self):
+        self.assertEqual(self.slugs["HON. KENT SMITH"], "kent-smith")
+        self.assertEqual(self.slugs["LISA LACHANCE"], "lisa-lachance")
+        first = self.turns[3]
+        self.assertEqual(first["label"], "HON. KENT SMITH")
+        self.assertTrue(first["paras"][0].startswith("Speaker, I beg leave to table two reports."))
+        self.assertTrue(sp.is_chair(self.turns[1]["label"]))
+        self.assertEqual(sum(sp.is_chair(t["label"]) for t in self.turns), 153)
+
+
+class StoreDay(unittest.TestCase):
+    def test_nearly_every_member_turn_resolves_by_its_link(self):
+        conn = roster_conn()
+        ctx = Context(conn, None, "ns", log=lambda *a: None)
+        day = {"key": "ns-65-1-2026-09-18", "date": "2026-09-18", "legislature": 65,
+               "session": 1, "url": URL, "document": URL}
+        turns, slugs = h.parse_day(page())
+        ctx.ns_slugs = slugs
+        t = sp.store_day(ctx, day, turns, h.resolver(ctx), pc.load_taxonomy(), pc.load_watchlist("ns"))
+        self.assertEqual(t["status"], "ok")
+        self.assertEqual(t["members"], 321 - 153)
+        self.assertEqual(t["resolved"], t["members"])
+        keys = sp.resolve_turns(conn, "ns", h.resolver(ctx), turns, day["date"], 65)
+        hows = [how for key, how in keys if key]
+        self.assertGreater(hows.count("profile link"), 0.9 * len(hows))
+
+    def test_a_truncated_page_is_not_stored_as_read(self):
+        class Ctx:
+            def __init__(self, html):
+                self.html = html
+
+            def text(self, url, slug, archive=True):
+                return self.html
+        day = {"key": "ns-65-1-2026-09-18", "date": "2026-09-18", "url": URL}
+        full = page()
+        turns, problems = h.read_day(Ctx(full), day)
+        self.assertEqual((len(turns), problems), (321, []))
+        turns, problems = h.read_day(Ctx(full[:len(full) // 2]), day)
+        self.assertIsNone(turns)
+        self.assertIn("truncated", problems[0])
+
+    def test_an_unknown_slug_falls_back_to_the_name(self):
+        conn = roster_conn()
+        r = h.SlugResolver(conn, {"LISA LACHANCE": "not-in-the-store"},
+                           __import__("src.prov_names", fromlist=["Resolver"]).Resolver.from_conn(conn, "ns"))
+        key, how = r.resolve("LISA LACHANCE", "2026-09-18", 65)
+        self.assertNotEqual(how, "profile link")
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -38,6 +38,8 @@ python3 tools/prov_collect.py --prov on --resume --budget-seconds 900 || rc=1
 python3 tools/prov_collect.py --prov nb --resume --budget-seconds 1200 || rc=1
 python3 tools/prov_collect.py --prov nl --resume --budget-seconds 600 || rc=1
 python3 tools/prov_collect.py --prov ns --resume --budget-seconds 900 || rc=1
+# Yukon (9 November 2026): the Assembly allowlisted the Mini's address only.
+python3 tools/prov_collect.py --prov yt --resume --budget-seconds 300 || rc=1
 python3 tools/prov_collect.py --prov qc --roster-only --budget-seconds 600 || rc=1
 python3 tools/prov_collect.py --prov qc --resume --budget-seconds 900 || rc=1
 python3 tools/prov_speeches.py --prov ab --resume --budget-seconds 600 || rc=1
@@ -47,6 +49,7 @@ python3 tools/prov_speeches.py --prov mb --resume --budget-seconds 600 || rc=1
 python3 tools/prov_speeches.py --prov on --resume --budget-seconds 600 || rc=1
 python3 tools/prov_speeches.py --prov nb --resume --budget-seconds 900 || rc=1
 python3 tools/prov_speeches.py --prov nl --resume --budget-seconds 480 || rc=1
+python3 tools/prov_speeches.py --prov ns --resume --budget-seconds 600 || rc=1
 python3 tools/prov_speeches.py --prov qc --resume --budget-seconds 600 || rc=1
 # Forward regional agendas (tools/regional_agenda_step.sh, 16 October 2026):
 # the provincial and territorial legislatures' upcoming plenary and committee agendas into regional_agenda,
@@ -73,6 +76,7 @@ python3 tools/prov_5ca.py --prov on --all || rc=1
 python3 tools/prov_5ca.py --prov nb --all || rc=1
 python3 tools/prov_5ca.py --prov nl --all || rc=1
 python3 tools/prov_5ca.py --prov ns --all || rc=1
+python3 tools/prov_5ca.py --prov yt --all || rc=1
 python3 tools/prov_5ca.py --prov qc --all || rc=1
 
 # The edition, after the sheets it quotes. Once a day.
