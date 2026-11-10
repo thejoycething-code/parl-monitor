@@ -123,7 +123,7 @@ ${withGoogle ? '' : `<form method="POST">${hidden}
 <input id="t" name="team_token" type="password" autocomplete="off" autofocus required>
 <button type="submit" class="btn">Allow access</button>
 </form>`}
-<p class="note">This grants read access to the Parliamentary Monitor's records only. It cannot post, change or delete anything.</p>
+<p class="note">This grants read access to the Parliamentary Monitor's records only. It cannot post, change or delete anything. Each tool you use is logged under your work email.</p>
 </body></html>`;
 }
 
