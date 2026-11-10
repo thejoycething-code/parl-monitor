@@ -1246,6 +1246,19 @@ provinces:
         why: >-
           One member under her earlier and later surnames; joan-shea is the
           name she sat under from 2012 and resigned under.
+      - keys: [eddie-joyce, edward-joyce]
+        keep: eddie-joyce
+        document: https://www.assembly.nl.ca/HouseBusiness/Hansard/ga50session1/21-06-14.htm
+        verified_against: >-
+          The attendance summaries list "Joyce, Eddie" for Bay of Islands and
+          Humber - Bay of Islands every year 2011-2018 and 2025, and "Joyce,
+          Edward" for Humber - Bay of Islands every year 2019-2024; no
+          by-election was held in the seat between. Hansard of 14 June 2021
+          has the member for Humber - Bay of Islands speak as "E. JOYCE".
+          Found in the untrusted-division review, 10 November 2026.
+        why: >-
+          One member under two spellings of his given name; eddie-joyce is
+          the spelling of the current members page.
       - keys: [tom-osborne, thomas-osborne]
         keep: thomas-osborne
         document: https://www.elections.gov.nl.ca/files/resources-pdf-electionreports-byelections-waterfordvalleyby-electionreport2024.pdf
@@ -1373,6 +1386,46 @@ provinces:
           King's point of order ("you indicated six nays; observation was
           five") the Speaker has the Clerk read the corrected count into the
           record before the next division (read 7 October 2026).
+    struck_labels:
+      - division: nl-47-3-2015-01-22-1
+        position: Yea
+        printed: "Mr. Davis"
+        document: https://www.assembly.nl.ca/HouseBusiness/Hansard/ga47session3/15-01-22.htm
+        hansard: https://www.assembly.nl.ca/HouseBusiness/Hansard/ga47session3/15-01-22.htm
+        quoted: "we are prepared to withdraw the Premier's vote on this particular one. ... CLERK: Mr. Chair, the ayes, thirty-nine; the nays, three."
+        why: >-
+          Committee of the Whole on Bill 42, clause 1. The Clerk reads forty
+          names in favour, the last "Mr. Davis" (the Premier, Paul Davis).
+          On Ms Michael's point of order that the Premier came in after the
+          room was secured, the Government House Leader withdraws his vote,
+          and the Clerk reads the count as thirty-nine (read 10 November
+          2026).
+    added_members:
+      - division: nl-50-1-2021-06-14-1
+        position: Nay
+        member: eddie-joyce
+        document: https://www.assembly.nl.ca/HouseBusiness/Hansard/ga50session1/21-06-14.htm
+        record: Hansard, the same division
+        quoted: "E. JOYCE: Against the motion. CLERK: He's against the motion, okay."
+        why: >-
+          The non-confidence amendment, 14 June 2021. The Clerk reads 21
+          names against; the Law Clerk then takes the votes of three members
+          who were in the Chamber but not read (Joyce, Lane, Trimper), all
+          against, and the Clerk reads "the ayes: 15; the nays: 24".
+      - division: nl-50-1-2021-06-14-1
+        position: Nay
+        member: paul-lane
+        document: https://www.assembly.nl.ca/HouseBusiness/Hansard/ga50session1/21-06-14.htm
+        record: Hansard, the same division
+        quoted: "CLERK: What about Mr. Lane? LAW CLERK: Mr. Lane was against the motion."
+        why: As above.
+      - division: nl-50-1-2021-06-14-1
+        position: Nay
+        member: perry-trimper
+        document: https://www.assembly.nl.ca/HouseBusiness/Hansard/ga50session1/21-06-14.htm
+        record: Hansard, the same division
+        quoted: "P. TRIMPER: Non-confidence. I vote against the motion. CLERK: Against, okay."
+        why: As above.
     general_elections:
       # Read in the Elections NL general election reports. prov_nl.date_terms
       # ends the term of a member absent from the next year's summary on
