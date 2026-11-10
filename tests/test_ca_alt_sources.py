@@ -593,6 +593,22 @@ class ParlInfoTests(Base):
         self.assertTrue(all(r[0].startswith("parlinfo-") for r in self.conn.execute(
             "SELECT group_key FROM mi_groups WHERE source='parlinfo' AND kind='committee'")))
 
+    def test_a_profile_replaces_that_mps_rows_and_restamps_the_source(self):
+        # Written through member_intel.replace_member (10 November 2026: the
+        # deploy gate's undeclared-table check failed on raw writes here).
+        g = dict(member_ref=None, name="A", kind="committee", group_type="Committee (ParlInfo)",
+                 group_key="parlinfo-1", group_name="JUST", role="Member, 45-1",
+                 start=None, end=None)
+        pi.store_profile(self.conn, "102", [g, dict(g, group_key="parlinfo-2")], TODAY)
+        pi.store_profile(self.conn, "103", [g], TODAY)
+        pi.store_profile(self.conn, "102", [g], TODAY)   # read again: replaced, not added
+        rows = self.conn.execute("SELECT member_key, COUNT(*) FROM mi_groups WHERE cc='ca' AND "
+                                 "source='parlinfo' GROUP BY member_key ORDER BY member_key").fetchall()
+        self.assertEqual([tuple(r) for r in rows], [("102", 1), ("103", 1)])
+        run = self.conn.execute("SELECT groups, interests, full_ran, note FROM mi_runs "
+                                "WHERE cc='ca' AND source='parlinfo'").fetchone()
+        self.assertEqual(tuple(run), (2, 0, None, "2 MP(s) read from ParlInfo"))
+
     def test_one_failing_record_is_that_mps_gap_not_everyones(self):
         class Flaky(LopClient):
             def get_text(self, url, feed, slug, archive=True, **kw):

@@ -504,6 +504,27 @@ def replace(conn, cc, source, today, groups=(), interests=(), full=None, note=No
     return len(groups), len(interests)
 
 
+def replace_member(conn, cc, source, member_key, today, groups, note):
+    """Swap ONE member's rows of a source read member by member (ParlInfo:
+    tools/ca_parlinfo.py), and restamp the source's mi_runs row with its
+    totals. full_ran stays NULL: a member-by-member source is never read
+    whole in one run. `note` is a callable (members) -> str."""
+    with conn:
+        conn.execute("DELETE FROM mi_groups WHERE cc=? AND source=? AND member_key=?",
+                     (cc, source, member_key))
+        conn.executemany(
+            "INSERT INTO mi_groups (cc, source, member_key, member_ref, name, kind, group_type, "
+            "group_key, group_name, role, start, end, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+            [(cc, source, member_key, g["member_ref"], g["name"], g["kind"], g["group_type"],
+              g["group_key"], g["group_name"], g["role"], g["start"], g["end"], today)
+             for g in groups])
+        n = conn.execute("SELECT COUNT(*), COUNT(DISTINCT member_key) FROM mi_groups WHERE cc=? "
+                         "AND source=?", (cc, source)).fetchone()
+        conn.execute("INSERT OR REPLACE INTO mi_runs (cc, source, last_seen, full_ran, groups, "
+                     "interests, note) VALUES (?, ?, ?, NULL, ?, 0, ?)",
+                     (cc, source, today, n[0], note(n[1])))
+
+
 def download_row(conn, url):
     """(last_modified, etag, size, last_seen, fetched) for a big file, or None."""
     return conn.execute("SELECT last_modified, etag, size, last_seen, fetched FROM mi_downloads "
