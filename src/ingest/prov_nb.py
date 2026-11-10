@@ -158,6 +158,9 @@ _DAILY = re.compile(r"/(\d{1,3})?(\d{6})([ef])(\d*)\.pdf$", re.I)
 # The compiled Journal is labelled "Journals (Compiled)" from 58-4 on and
 # "Journals 2011 - 2012" before it (57-2 to 58-3); 56-4 and 57-1 list none.
 _COMPILED = re.compile(r"^journals?\s*(?:\(compiled\)|\d{4}\s*[-–]\s*\d{4})\s*$", re.I)
+# The session's journals folder: 'journals' to 61-2, 'journal' from 61-3 (the
+# listing of 10 November 2026 links content/house_business\61\3\journal\).
+_JOURNALS_FOLDER = re.compile(r"/journals?/", re.I)
 
 
 def list_records(html):
@@ -167,7 +170,7 @@ def list_records(html):
     kept. A date the English listing links ONLY to a French file ('f') is
     returned in french_only: it is never read (English is the record we
     classify), and the caller says so as a gap. A link outside the
-    session's journals folder (60-1 lists "October 4, 2022" as
+    session's journals folder ('journals/', or 'journal/' from 61-3; 60-1 lists "October 4, 2022" as
     qp_transcripts/87221003e.pdf) is returned in not_journal, never read
     as a Journal."""
     daily, compiled, french, other = {}, None, {}, []
@@ -188,7 +191,7 @@ def list_records(html):
         if not date:
             ymd = m.group(2)
             date = "20{0}-{1}-{2}".format(ymd[:2], ymd[2:4], ymd[4:])
-        if "/journals/" not in url.lower():
+        if not _JOURNALS_FOLDER.search(url):
             other.append({"date": date, "url": url})
             continue
         if m.group(3).lower() == "f":
