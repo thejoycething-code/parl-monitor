@@ -53,17 +53,30 @@ Position and Movability rework lands.
 
 ## Signing in
 
-Two ways, as on the organic MCP:
+People sign in with **Google**, and only with Google. Add the connector URL in
+Claude, choose "Continue with Google" on the consent page, and use a
+citizengo.net account. Only verified Workspace accounts on
+`ALLOWED_GOOGLE_DOMAINS` get through. With Google sign-in on, the consent page
+has no token field and refuses a token posted to it (Carlo, 10 November 2026).
 
-1. **Google** (the usual one). Add the connector URL in Claude, choose
-   "Sign in with Google" on the consent page, and use a citizengo.net
-   account. Only verified Workspace accounts on `ALLOWED_GOOGLE_DOMAINS` get
-   through. To shut someone out before their account is closed, add their
-   address to `MCP_REVOKED_EMAILS`.
-2. **A personal token**, for a client that cannot do OAuth:
-   `npm run tokens -- add <name> --note "Full Name"` prints a `pmon_` token
-   once, valid 90 days. `revoke`, `rotate` and `list` as the usage line says.
-   Only its SHA-256 hash is stored.
+- An access token lasts one hour. A refresh token rotates on every use, but a
+  Google session ends seven days after the Google sign-in however often it is
+  refreshed, so everyone goes back through Google weekly and a closed account
+  is refused there.
+- Every request and every refresh re-checks the email's domain and
+  `MCP_REVOKED_EMAILS`. To cut one person off at once, add their address to
+  `MCP_REVOKED_EMAILS` in Vercel and redeploy: their next call is refused.
+
+**Machine credentials** (`pmon_` tokens) never sign in on the consent page.
+They are sent as `Authorization: Bearer` on `/api/mcp` and logged by name with
+`kind: "machine"`. `npm run tokens -- add <name> --note "..."` prints one once
+(only its SHA-256 hash is stored); `revoke`, `rotate` and `list` as the usage
+line says. The only one is `social-desk`, the organic connector's Parliament
+feed.
+
+The call log (Vercel runtime logs) records who, whether a person or a machine,
+and which tool, for every `tools/call`; for `query_sql` it also keeps the SQL
+text, up to 4,000 characters. The rate limit is 60 calls a minute per identity.
 
 ## Setting it up (once)
 
@@ -121,8 +134,13 @@ a scratch database with `setup.sql` applied, never at the live project.
   `looker_campaigns`, CitizenGO's campaign results from Looker. Both stay in
   the store for the jobs that use them.
 - Sign-in is Google only for people (Chris, 10 November 2026). The one
-  personal-token exception is `social-desk`, the organic MCP's Parliament
-  feed, which is a machine and cannot sign in with Google.
+  machine credential is `social-desk`, the organic MCP's Parliament feed.
+- pm_reader, checked live on 10 November 2026: no pg_net, http or dblink
+  extension is installed; it cannot run pg_read_file, pg_read_binary_file,
+  pg_ls_dir or lo_import; it cannot read pm_access_tokens; and
+  `set_config('statement_timeout', '0', true)` inside the query does not lift
+  the 10-second limit (the query was cancelled at 10 s), nor can it turn off
+  read-only or change role.
 - Measured on the 22 October store: 479 tables and 18.7 million rows became
   3.25 GB in Postgres (the 8 GB a Micro project includes covers years of the
   0.63 GB a year the store grows). A full copy took 2.5 minutes on a fast

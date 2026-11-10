@@ -1,10 +1,8 @@
 'use strict';
-// Authorization endpoint. GET renders a consent page; POST checks the team
-// token and redirects back to Claude with a code.
-//
-// There is no user directory behind this. Consent means "prove you hold the
-// shared team token", which is the same gate Claude Code uses as a bearer
-// header — just wrapped in the flow Claude.ai expects.
+// Authorization endpoint. GET renders a consent page. With Google sign-in on
+// (production), the page offers Google only and the POST refuses every token.
+// With it off, POST checks an individual access token and redirects back to
+// the assistant with a code.
 const { sign, redirectUriAllowed, teamTokenIdentity, claimsFor, resourceMatches, REDIRECT_ORIGINS } = require('../../lib/oauth');
 const { corsFor } = require('../../lib/origin');
 const google = require('../../lib/google');
@@ -111,7 +109,6 @@ label{display:block;font-weight:600;margin:1.25rem 0 .4rem;font-size:.9rem}
 input[type=password]{width:100%;padding:.6rem .7rem;font-size:1rem;border:1px solid #ccc;border-radius:.4rem;background:transparent;color:inherit}
 .btn{display:block;box-sizing:border-box;width:100%;margin-top:1rem;padding:.65rem;font-size:1rem;font-weight:600;border:0;border-radius:.4rem;background:#1d4ed8;color:#fff;text-align:center;text-decoration:none;cursor:pointer}
 .btn.alt{background:transparent;color:inherit;border:1px solid #ccc;font-weight:500}
-.or{margin:1.5rem 0 .25rem;text-align:center;color:#888;font-size:.8rem;text-transform:uppercase;letter-spacing:.08em}
 .err{background:#fdeaea;color:#8a1c1c;border:1px solid #f3c6c6;padding:.6rem .75rem;border-radius:.4rem;font-size:.9rem}
 .note{margin-top:1.5rem;font-size:.8rem;color:#888}
 @media(prefers-color-scheme:dark){input[type=password],.btn.alt{border-color:#444}.err{background:#3a1d1d;color:#f3b8b8;border-color:#5a2a2a}}
@@ -120,14 +117,13 @@ input[type=password]{width:100%;padding:.6rem .7rem;font-size:1rem;border:1px so
 <p><strong>${esc(client.name)}</strong> is asking to read the Parliamentary Monitor: parliamentary records, scores, 5CA sheets and editions. This connection is <strong>read-only</strong>.${client.host ? ` You will be returned to <strong>${esc(client.host)}</strong>.` : ''}</p>
 ${error ? `<div class="err">${esc(error)}</div>` : ''}
 ${withGoogle ? `<a class="btn" href="${esc(googleHref(params))}">Continue with Google</a>
-<p>Use your ${esc(google.allowedDomains().join(' or '))} account. Nothing to paste, nothing to remember.</p>
-<div class="or">or</div>` : ''}
-<form method="POST">${hidden}
-<label for="t">${withGoogle ? 'Access token, if you were given one' : 'Individual access token'}</label>
-<input id="t" name="team_token" type="password" autocomplete="off" ${withGoogle ? '' : 'autofocus'} required>
-<button type="submit" class="btn${withGoogle ? ' alt' : ''}">Allow access</button>
-</form>
-<p class="note">${withGoogle ? 'Either way this grants read access to post performance figures only' : 'Ask whoever set up the connector for the token. It grants read access to post performance figures only'} — it cannot post, change or delete anything.</p>
+<p>Use your ${esc(google.allowedDomains().join(' or '))} account. Nothing to paste, nothing to remember.</p>` : ''}
+${withGoogle ? '' : `<form method="POST">${hidden}
+<label for="t">Individual access token</label>
+<input id="t" name="team_token" type="password" autocomplete="off" autofocus required>
+<button type="submit" class="btn">Allow access</button>
+</form>`}
+<p class="note">This grants read access to the Parliamentary Monitor's records only. It cannot post, change or delete anything.</p>
 </body></html>`;
 }
 
@@ -185,6 +181,18 @@ module.exports = async function handler(req, res) {
   const doc = await clientDocument(p, res);
   if (doc === false) return;
   const client = clientLabel(p, doc);
+
+  // With Google sign-in on, people sign in with Google and nothing else: the
+  // page shows no token field and a token posted here anyway is refused, so
+  // the citizengo.net check and the per-person identity always apply (Carlo
+  // Manuali's review, 10 Nov 2026). Machine credentials do not consent at all:
+  // they present their token as a Bearer header on /api/mcp. The token form
+  // remains only for a deployment with Google sign-in switched off.
+  if (google.configured()) {
+    res.setHeader('Content-Type', 'text/html; charset=utf-8');
+    res.status(400).send(page({ params: p, client, error: 'Sign in with Google to connect.' }));
+    return;
+  }
 
   // This consent form had no throttling whatsoever, so the team token could be
   // guessed at full speed. Failures are counted by source, which a guesser

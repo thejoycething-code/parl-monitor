@@ -82,6 +82,9 @@ module.exports = async function handler(req, res) {
     redirect_uri: parked.redirect_uri,
     client_id: parked.client_id,
     who,
+    // When Google vouched for this person. The session it starts ends seven
+    // days later however often it is refreshed (api/oauth/token.js).
+    auth_time: Math.floor(Date.now() / 1000),
     ...claimsFor(req),
   }, 60);
 
