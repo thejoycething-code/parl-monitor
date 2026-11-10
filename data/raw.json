@@ -3255,13 +3255,14 @@
       "sha256": "c8d27a0eafe83b9ac29d41e0c35c7fa4d281877f9f4c940f9f4982fd31ff0fe5"
     },
     "2026-11-10": {
-      "bytes": 1214126,
+      "bytes": 244232155,
       "feeds": [
         "bills",
         "committee",
         "committees",
         "edm",
         "hansard",
+        "prov-yt-speeches",
         "si",
         "us-division-brief",
         "us-record",
@@ -3269,10 +3270,10 @@
         "whatson",
         "wms"
       ],
-      "files": 428,
+      "files": 735,
       "published_by": "local",
-      "published_utc": "2026-11-10T01:45:33Z",
-      "sha256": "3e6b02bbeb10abca6645f204bbfa89051f911ecf994a4b117469ae32abbe55a3"
+      "published_utc": "2026-11-10T02:10:19Z",
+      "sha256": "58b0c253fa9cefe2c526ccd86b7b083acf6e555ad23a235bccc46561efcab2b0"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
