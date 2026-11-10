@@ -170,6 +170,15 @@ class PastMembers(unittest.TestCase):
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM prov_member_terms WHERE legislature=35")
                          .fetchone()[0], 19)
 
+    def test_jeanie_mclean_sat_as_dendys(self):
+        """The 34th Legislature's lists print "Dendys"; the past-members page
+        lists her as Jeanie McLean (other_surnames, 10 November 2026)."""
+        conn = _roster_conn()
+        ctx = Context(conn, _Client({yt.PAST_MEMBERS: self.html}), "yt", log=lambda *a: None)
+        yt.fetch_past_members(ctx, 34)
+        res = yt.make_resolver(conn)
+        self.assertEqual(res.resolve("Ms. Dendys", "2018-03-01", 34)[0], "jeanie-mclean")
+
 class Bills(unittest.TestCase):
     def test_every_legislature_tab_and_a_bills_newest_row(self):
         bills = yt.parse_bills(bills_page())
