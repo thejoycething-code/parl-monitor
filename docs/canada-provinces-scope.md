@@ -1021,6 +1021,12 @@ To add a rule: measure it on a scratch copy of the store, give it a reason, and 
 ### Yukon (yukonassembly.ca): value 3, difficulty 5
 
 **BUILT 9 November 2026 (src/ingest/prov_yt.py), from the Mac Mini only.**
+**Bills and Hansard added 10 November 2026:** bills from the Progress of
+Bills page (every Legislature from the 31st, 2002, in tabs; stages, sponsor,
+the PDF as text), and speeches from the printed Hansard PDFs listed on
+Recent Hansard by Date (src/ingest/prov_yt_hansard.py; the 29 October 2026
+sitting: 319 turns, all 279 member turns resolved). Earlier Legislatures'
+divisions wait for their members (the roster lists the sitting Legislature).
 The Assembly allowlisted the Mini's address (31.51.160.193, tested 30
 October 2026); every other address, GitHub's runners included, still meets
 the Cloudflare challenge, which is never worked around. Roster from /mlas

@@ -34,7 +34,7 @@ from src.prov_fetch import Context  # noqa: E402
 
 FIX = os.path.join(ROOT, "tests", "fixtures", "prov")
 WORKFLOW = os.path.join(ROOT, ".github", "workflows", "prov-weekly.yml")
-BUILT = ("ab", "sk", "bc", "mb", "on", "nb", "nl", "qc", "ns")
+BUILT = ("ab", "sk", "bc", "mb", "on", "nb", "nl", "qc", "ns", "yt")
 
 
 def fx(name, encoding="utf-8"):
@@ -518,10 +518,9 @@ class ToolTests(unittest.TestCase):
         self.tool = _load("prov_speeches")
 
     def test_a_reader_for_every_built_province_and_none_for_the_rest(self):
-        # Yukon (built 9 November 2026, divisions only) has no speeches
-        # reader yet: the one named exception, so a new province without one
-        # still fails here. (Nova Scotia's was built on 9 November 2026.)
-        no_reader_yet = {"yt"}
+        # Every collected province has a reader (Yukon's, the last, built
+        # 10 November 2026), so a new province without one fails here.
+        no_reader_yet = set()
         self.assertEqual(sorted(self.tool.READERS),
                          sorted(set(self.tool.collector.MODULES) - no_reader_yet))
         with self.assertRaises(SystemExit):
