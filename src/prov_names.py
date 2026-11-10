@@ -497,6 +497,10 @@ _DIVISION_FACT_FIELDS = {
     # order) the leaders answer for their groups; where the annex prints the
     # whole House under one heading, the members of the groups the Journal
     # records on the other side are moved there, by printed party.
+    # 10 November 2026: a name the record prints over its own count, which
+    # the Hansard roll of the same division does not read (Saskatchewan's
+    # Minutes of 31 October 2019 print Vermette among ten NDP members).
+    "struck_labels": ("division", "position", "printed", "document", "hansard", "quoted", "why"),
     "group_positions": ("division", "printed_position", "position", "groups", "count", "document",
                         "hansard", "quoted", "why"),
 }
@@ -567,6 +571,28 @@ class ReviewedDivisions:
             return a["position"], "the record prints these {0} under {1}; Hansard reads them as {2} " \
                                   "({3!r}; {4})".format(count, printed_position, a["position"], quoted, REVIEWED)
         return printed_position, None
+
+    def strike(self, division_key, labels, printed):
+        """(labels, notes): `labels` ({position: [label]}) less a printed
+        label a reviewed `struck_labels` entry names for THIS division, its
+        last occurrence. Only while that list prints more names than the
+        record's own count for the side (`printed`), so a corrected record
+        is left alone."""
+        notes = []
+        for a in self.facts(division_key).get("struck_labels", []):
+            position, label = a["position"], str(a["printed"])
+            names = list(labels.get(position) or [])
+            total = (printed or {}).get(position)
+            if total is None or len(names) <= int(total) or label not in names:
+                notes.append("reviewed strike of {0!r} not used: the {1} list prints {2} name(s) for a count "
+                             "of {3}".format(label, position, len(names), total))
+                continue
+            k = len(names) - 1 - names[::-1].index(label)
+            labels = dict(labels)
+            labels[position] = names[:k] + names[k + 1:]
+            notes.append("{0} {1!r} struck: printed over the count; Hansard reads {2!r} ({3})".format(
+                position, label, " ".join(str(a["quoted"]).split()), REVIEWED))
+        return labels, notes
 
     def group_position(self, division_key, labels, party):
         """(labels, notes): `labels` with the members of reviewed GROUPS moved

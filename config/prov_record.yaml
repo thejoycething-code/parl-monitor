@@ -1879,6 +1879,33 @@ provinces:
           The second division of 5 May 2025 prints "Barrett Kropf" among the yeas. It was the
           division's only unresolved label (Christopher, 9 Oct 2026: "Something else must need
           doing to cover gaps").
+    struck_labels:
+      - division: sk-28-4-2019-10-31-1
+        position: Yea
+        printed: Vermette
+        document: https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/28L4S/191031Minutes.pdf
+        hansard: https://docs.legassembly.sk.ca/legdocs/Assembly/Debates/28L4S/191031Debates.pdf
+        quoted: "[Yeas — 10] Meili Chartier Wotherspoon Sarauer McCall Forbes Beck Sproule Pedersen Rancourt"
+        why: >-
+          The amendment to the Address in Reply, 31 October 2019. The Minutes
+          print "YEAS — 10" over eleven names, Vermette among them; the
+          Hansard roll of the same division reads the other ten.
+      - division: sk-28-4-2019-10-31-2
+        position: Nay
+        printed: Vermette
+        document: https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/28L4S/191031Minutes.pdf
+        hansard: https://docs.legassembly.sk.ca/legdocs/Assembly/Debates/28L4S/191031Debates.pdf
+        quoted: "Nays — 10] Meili Chartier Wotherspoon Sarauer McCall Forbes Beck Sproule Pedersen Rancourt"
+        why: "The main motion that followed: the same eleven names under NAYS — 10, the same ten in Hansard."
+      - division: sk-29-3-2023-05-09-1
+        position: Nay
+        printed: Ritchie
+        document: https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/29L3S/230509Minutes.pdf
+        hansard: https://docs.legassembly.sk.ca/legdocs/Assembly/Debates/29L3S/20230509Debates.pdf
+        quoted: "Nays — 10] Beck Mowat Wotherspoon Love Teed A. Young Sarauer Conway Bowes Ritchie ... those against the motion, 10."
+        why: >-
+          Bill No. 122, 9 May 2023. The Minutes print "Ritchie" twice under
+          NAYS — 10; Hansard reads her once and the Clerk announces 10.
   "yt":
     hansard_totals:
       - division: yt-35-1-2023-11-08-1
