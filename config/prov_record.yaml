@@ -1989,6 +1989,21 @@ provinces:
         why: >-
           The 10 November 2026 backfill left 170 Yukon divisions of the 34th
           Legislature untrusted on the one unresolved label "Dendys".
+    label_aliases:
+      - printed: "Dandys"
+        member: jeanie-mclean
+        date: 2017-11-27
+        document: https://yukonassembly.ca/sites/default/files/inline-files/Journals-34-2-2017-10-03-2017-11-27.pdf
+        verified_against: >-
+          The same Journals (34th Legislature, 2nd Session) print "Dendys" 57
+          times, and in the YEA of the division just before it on the same day
+          (No. 60, Bill No. 11, third reading). The YEA of Bill No. 6's third
+          reading prints "Dandys" among the Liberal Members; no Member named
+          Dandys has sat, and Jeanie Dendys (now McLean, Mountainview) was a
+          Liberal minister then.
+        why: >-
+          One misprint left yt-34-2-2017-11-27-2 untrusted (10 November 2026
+          backfill).
     hansard_totals:
       - division: yt-35-1-2023-11-08-1
         position: Yea

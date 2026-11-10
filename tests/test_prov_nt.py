@@ -333,3 +333,27 @@ class RunTogether(unittest.TestCase):
                 "SPEAKER ( Hon. Frederick Blake Jr.) :\nMembers, this sitting is in Inuvik.\n"
                 "The House adjourned at 3:00 p.m.\n")
         self.assertEqual(len(h.parse_day(body)), 1)
+
+
+class NamedCountsAndDashedRidings(unittest.TestCase):
+    COVER = {"speaker": None, "members": [
+        {"key": "a", "name": "Bob McLeod", "riding": "Yellowknife South"},
+        {"key": "b", "name": "Robert McLeod", "riding": "Inuvik Twin Lakes"},
+        {"key": "c", "name": "Caroline Cochrane", "riding": "Range Lake"},
+        {"key": "d", "name": "Kevin O'Reilly", "riding": "Frame Lake"}]}
+
+    def test_each_count_after_its_side(self):
+        # 6 March 2025 and 22 February 2016.
+        text = ("YELLOWKNIFE, NORTHWEST TERRITORIES\nMR. SPEAKER: All those in favour, please stand.\n"
+                "RECORDED VOTE\nCLERK OF THE HOUSE (Mr. Glen Rutland): Mr. O‟Reilly, Ms. Coch rane.\n"
+                "MR. SPEAKER: All those opposed, please stand. All those abstaining, please stand.\n"
+                "CLERK OF THE HOUSE (Mr. Glen Rutland): Mr. McLeod – Yellowknife South , "
+                "Mr. McLeod – Inuvik Twin Lakes .\n"
+                "MR. SPEAKER: Thank you. Those in favour, two. Opposed, zero. Abstentions, two. "
+                "The motion is carried.\n---Carried\n")
+        (d,) = nt.parse_votes(text)
+        self.assertEqual((d["yeas"], d["nays"], d["abstentions"]), (2, 0, 2))
+        votes, ok, note = nt.resolve_division(d, nt.CoverResolver(self.COVER))
+        self.assertTrue(ok, note)
+        self.assertEqual({v["member_key"]: v["position"] for v in votes},
+                         {"c": "Yea", "d": "Yea", "a": "Abstain", "b": "Abstain"})

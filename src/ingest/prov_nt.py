@@ -236,6 +236,10 @@ _RESULT = re.compile(r"(?:results?\s+of\s+the\s+(?:recorded\s+)?vote\s*(?:are|is
 _RESULT_AFTER = re.compile(r"\bin\s+favou?r\s*[,:]\s*" + _N + r"\s*[.,;]\s*" + _N +
                            r"\s+(?:opposed|against)\s*[.,;]?\s*(?:and\s+)?" + _N +
                            r"\s+(?:abstention|abstain|abstaining|abstained)", re.I)
+# "Those in favour, nine. Opposed, zero. Abstentions, seven." (6 March
+# 2025): each count after its side.
+_RESULT_NAMED = re.compile(r"\bin\s+favou?r\s*[,:]\s*" + _N + r"\s*[.,;]\s*(?:and\s+)?(?:opposed|against)\s*[,:]?\s*" +
+                           _N + r"\s*[.,;]\s*(?:and\s+)?(?:abstentions?|abstaining)\s*[,:]?\s*" + _N + r"\b", re.I)
 # "Colleagues, the results are 11 in favour, three opposed. Motion has been
 # moved. Bill 32 has had third reading. Oh, and zero abstentions." (3 June
 # 2026): the abstentions a few sentences on, with no other count between.
@@ -258,7 +262,7 @@ def _unpaged(text):
 def _results(text, pos=0):
     """The spoken results from pos on, in order, in either form."""
     found = sorted(list(_RESULT.finditer(text, pos)) + list(_RESULT_AFTER.finditer(text, pos)) +
-                   list(_RESULT_LATE.finditer(text, pos)),
+                   list(_RESULT_LATE.finditer(text, pos)) + list(_RESULT_NAMED.finditer(text, pos)),
                    key=lambda m: m.start())
     out = []
     for m in found:
@@ -284,11 +288,16 @@ _TAIL_STAGE = re.compile(r"Bill\s+(\d+)\s+has\s+(?:been\s+read\s+a|had|received\
 # ... Mr. McLeod, Deh Cho; Mr. McLeod, Inuvik Twin Lakes" (24 March 2010),
 # the constituency only where a surname is shared. Stored as "Mr. McLeod
 # (Deh Cho)" and resolved by surname against the day's cover.
-_SURNAME = re.compile(r"\b(Mr|Mrs|Ms|Miss|Dr|Hon)\.\s+((?:Mc|Mac)?[A-Z][A-Za-z'’\-]+(?:\s+[A-Z][A-Za-z'’\-]+)?)"
-                      r"(?:\s*,\s*(?!(?:Mr|Mrs|Ms|Miss|Dr|Hon)\.)([A-Z][A-Za-z'’\- ]{2,40}?))?\s*(?=[;,.]|$)")
+# The riding after a comma ("Mr. McLeod, Deh Cho") or a dash ("Mr. McLeod
+# – Yellowknife South", 22 February 2016); "O‟Reilly" in the 2016 PDFs.
+_SURNAME = re.compile(r"\b(Mr|Mrs|Ms|Miss|Dr|Hon)\.\s+((?:Mc|Mac)?[A-Z][A-Za-z'’‟\-]+(?:\s+[A-Z][A-Za-z'’‟\-]+)?)"
+                      r"(?:\s*(?:,|\s[–—-])\s*(?!(?:Mr|Mrs|Ms|Miss|Dr|Hon)\.)([A-Z][A-Za-z'’‟\- ]{2,40}?))?"
+                      r"\s*(?=[;,.]|$)")
 
 
 def _by_surname(body):
+    # pypdf splits a word ("Ms. Coch rane,"): join a lower-case tail.
+    body = re.sub(r"(?<=[A-Za-z])\s(?=[a-z]{2,}\s*[,;.])", "", body)
     return ["{0}. {1}{2}".format(h, n, " ({0})".format(_flat(r)) if r else "") for h, n, r in _SURNAME.findall(body)]
 
 
