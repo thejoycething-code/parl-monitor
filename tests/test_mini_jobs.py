@@ -197,5 +197,49 @@ class HardenedPushLoopTests(unittest.TestCase):
                             name + ": a loop that falls out must fail the step")
 
 
+class OntarioReReadDaysTests(unittest.TestCase):
+    """jobs/prov-backfill.sh lists the days ONE_OFF=on-closure and
+    on-untrusted re-read from the store (10 November 2026). on-untrusted
+    takes Ontario days since 2025 with a division whose positions failed the
+    tally check, never a "totals only" one: no re-read can name a dilatory
+    motion's voters."""
+
+    def days(self, mode):
+        import sqlite3
+        import subprocess
+        import tempfile
+        src = open(os.path.join(ROOT, "jobs", "prov-backfill.sh"), encoding="utf-8").read()
+        script = src.split("python3 - <<'PY'\n", 1)[1].split("\nPY\n", 1)[0]
+        with tempfile.TemporaryDirectory() as tmp:
+            os.makedirs(os.path.join(tmp, "data"))
+            db = sqlite3.connect(os.path.join(tmp, "data", "parl-monitor.db"))
+            db.execute("CREATE TABLE prov_divisions (prov, legislature, session, date, kind, "
+                       "question, positions_ok, tally_note)")
+            db.executemany("INSERT INTO prov_divisions VALUES (?,?,?,?,?,?,?,?)", [
+                ("on", "44", "1", "2026-10-28", "recorded", "x", 0, "Yea: 0 name(s) read, 116 printed"),
+                ("on", "44", "1", "2026-10-28", "recorded", "y", 0, "Nay: 0 name(s) read"),
+                ("on", "44", "1", "2025-06-04", "recorded", "x", 0, "totals only: a dilatory motion"),
+                ("on", "43", "1", "2024-01-10", "recorded", "x", 0, "Yea: 0 name(s) read"),
+                ("on", "44", "1", "2026-03-03", "recorded", "Motion for closure on Bill 1", 1, None),
+                ("qc", "43", "3", "2026-06-11", "recorded", "x", 0, "Yea: unresolved"),
+            ])
+            db.commit()
+            db.close()
+            out = subprocess.run([sys.executable, "-c", script], cwd=tmp, check=True,
+                                 env=dict(os.environ, ONE_OFF=mode),
+                                 capture_output=True, text=True)
+        return out.stdout.split("\n")[:-1]
+
+    def test_untrusted_days_skip_totals_only_and_before_2025(self):
+        self.assertEqual(self.days("on-untrusted"), ["44-1 2026-10-28"])
+
+    def test_closure_days_unchanged(self):
+        self.assertEqual(self.days("on-closure"), ["44-1 2026-03-03"])
+
+    def test_the_mode_is_accepted(self):
+        src = open(os.path.join(ROOT, "jobs", "prov-backfill.sh"), encoding="utf-8").read()
+        self.assertIn("|on-untrusted|", src)
+
+
 if __name__ == "__main__":
     unittest.main()
