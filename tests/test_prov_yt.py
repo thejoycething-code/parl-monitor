@@ -291,3 +291,20 @@ class Collect(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class OlderJournals(unittest.TestCase):
+    """10 November 2026: before the 34th the page lists bare links; the file
+    name carries legislature, session and dates. The '-Motions' twin and
+    the territorial council before the 25th are not read."""
+
+    HTML = ('<a href="//yukonassembly.ca/sites/default/files/inline-files/Journals-33-1-2015-04-02-2015-05-28.pdf">x</a>'
+            '<a href="//yukonassembly.ca/sites/default/files/inline-files/Journals-33-1-2015-04-02-2015-05-28-Motions.pdf">x</a>'
+            '<a href="//yukonassembly.ca/sites/default/files/inline-files/Journals-28-2-1996-02-15-1996-04-26.pdf">x</a>'
+            '<a href="//yukonassembly.ca/sites/default/files/inline-files/Journals-18-2-1959-11-18-1959-12-11.pdf">x</a>')
+
+    def test_periods_from_file_names(self):
+        recs = yt.list_records(self.HTML)
+        self.assertEqual([(r["legislature"], r["session"], r["first"], r["last"]) for r in recs],
+                         [(33, 1, "2015-04-02", "2015-05-28"), (28, 2, "1996-02-15", "1996-04-26")])
+        self.assertTrue(recs[0]["url"].startswith("https://yukonassembly.ca/"))

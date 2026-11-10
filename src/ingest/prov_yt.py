@@ -252,6 +252,12 @@ _RECORD_ROW = re.compile(
     r'<td>\s*<a href="([^"]+\.pdf)"[^>]*>(.*?)</a>', re.S | re.I)
 
 
+# The 25th Legislature (1982) is the first elected on party lines whose
+# Journals the page lists; the territorial council before it is not read.
+OLDEST_LEGISLATURE = 25
+_OLD_FILE = re.compile(r'href="([^"]*/Journals-(\d+)-(\d+)-(\d{4}-\d{2}-\d{2})-(\d{4}-\d{2}-\d{2})\.pdf)"', re.I)
+
+
 def list_records(html):
     """[{legislature, session, first, last, url, label}] from the Journals
     page: every sitting period's PDF under a Legislature tab and a session
@@ -275,6 +281,22 @@ def list_records(html):
             out.append({"legislature": int(leg.group(1)), "session": sess, "first": first,
                         "last": last, "url": urljoin(BASE + "/", _html.unescape(m.group(3))),
                         "label": _plain(m.group(4))})
+    # Before the 34th Legislature (10 November 2026: back to the 28th, 1992)
+    # the tabs list each sitting period's Journals as a bare link whose file
+    # name carries it all: Journals-33-1-2015-04-02-2015-05-28.pdf (and a
+    # "-Motions" twin, the motions index, which records no division). The
+    # same file-name reading also finds sitting periods of the 34th and 35th
+    # that the table rows above miss (a row in another layout): 2019 Fall,
+    # 2023 Spring, 2024 Fall and 2025 Spring.
+    have = {r["url"] for r in out}
+    for m in _OLD_FILE.finditer(html or ""):
+        url = urljoin(BASE + "/", _html.unescape(m.group(1)))
+        if url in have or int(m.group(2)) < OLDEST_LEGISLATURE:
+            continue
+        have.add(url)
+        out.append({"legislature": int(m.group(2)), "session": int(m.group(3)), "first": m.group(4),
+                    "last": m.group(5), "url": url,
+                    "label": "Journals {0}-{1}, {2} to {3}".format(m.group(2), m.group(3), m.group(4), m.group(5))})
     return out
 
 
