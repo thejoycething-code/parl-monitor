@@ -99,5 +99,47 @@ class CanadaReaderTests(unittest.TestCase):
                          [("That Bill C-9 be not now read a third time, but that it be amended in clause 4.", 21, 40)])
 
 
+class SenatePairingTests(unittest.TestCase):
+    """10 November 2026: a day whose Journals print a vote the store lacks
+    (17 November 2022) pairs a vote by its unique totals, and NAYS "Nil"
+    is 0 (17 October 2023, 58-0)."""
+
+    JURL = "/en/content/sen/chamber/441/journals/1jr_2022-11-17-e"
+
+    class Client:
+        def get_text(self, url, feed, slug, archive=False):
+            return '<a href="{0}">Journals</a>'.format(SenatePairingTests.JURL)
+
+    @staticmethod
+    def vote(motion, yeas, nays):
+        return ("<p>{0}</p><p>The question being put on the motion in amendment, it was negatived on the "
+                "following vote:</p><p>YEAS</p><p>Audette</p><p>Wells\u2014{1}</p><p>NAYS</p><p>Arnold</p>"
+                "<p>Yussuff\u2014{2}</p>").format(motion, yeas, nays) if nays is not None else \
+            ("<p>{0}</p><p>The question being put on the motion, it was adopted on the following vote:</p>"
+             "<p>YEAS</p><p>Audette</p><p>Wells\u2014{1}</p><p>NAYS</p><p>Nil</p>").format(motion, yeas)
+
+    def reader(self, journals, day_ids):
+        r = ca.CanadaReader(self.Client())
+        r.day_ids = day_ids
+        r._pages[ca.SENATE + self.JURL] = journals
+        return r
+
+    def test_a_vote_the_store_lacks_does_not_shift_the_others(self):
+        journals = "".join([self.vote("That A.", 30, 20), self.vote("That B.", 14, 37), self.vote("That C.", 36, 11)])
+        r = self.reader(journals, {"2022-11-17": [5, 7]})
+        row = {"key": "senate-44-1-7", "chamber": "senate", "parliament": 44, "session": 1, "number": 7,
+               "date": "2022-11-17", "yeas": 36, "nays": 11, "subject": "Amendment"}
+        lk = r.fetch(row, r.refs(row) or ["44-1", "7"])
+        self.assertEqual(lk.status, "ok", lk.gap)
+        self.assertIn("That C.", lk.texts[0]["text"] if isinstance(lk.texts[0], dict) else str(lk.texts[0]))
+
+    def test_nil_nays_is_zero(self):
+        r = self.reader(self.vote("That D.", 58, None), {"2023-10-17": [1]})
+        row = {"key": "senate-44-1-1", "chamber": "senate", "parliament": 44, "session": 1, "number": 1,
+               "date": "2023-10-17", "yeas": 58, "nays": 0, "subject": "Motion"}
+        lk = r.fetch(row, ["44-1", "1"])
+        self.assertEqual(lk.status, "ok", lk.gap)
+
+
 if __name__ == "__main__":
     unittest.main()

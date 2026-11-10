@@ -297,12 +297,22 @@ class CanadaReader(amendtext.Reader):
         except Exception as exc:                        # noqa: BLE001
             return amendtext.unreadable(refs, "Senate Journals {0}: {1}".format(jurl, str(exc)[:120]))
         day = sorted(self.day_ids.get(row["date"], [row["number"]]))
-        if len(votes) != len(day):
-            return amendtext.unreadable(refs, "{0}: the Journals of {1} print {2} recorded vote(s), the store "
-                                              "holds {3}; which is which is not said".format(
-                                                  row["key"], row["date"], len(votes), len(day)))
-        text, yeas, nays = votes[day.index(row["number"])]
-        if (yeas, nays) != (row.get("yeas"), row.get("nays")):
+        # "NAYS ... Nil" reads as None: no nays is 0 (17 October 2023, 58-0).
+        votes = [(t, y, 0 if n is None else n) for t, y, n in votes]
+        ours = (row.get("yeas"), row.get("nays"))
+        same = [v for v in votes if (v[1], v[2]) == ours]
+        if len(votes) != len(day) or (votes[day.index(row["number"])][1:] != ours and len(same) == 1):
+            # The day's votes do not pair in order (a vote the store lacks, or
+            # one counted apart): one Journals vote with exactly this
+            # division's totals is that division (10 November 2026).
+            if len(same) != 1:
+                return amendtext.unreadable(refs, "{0}: the Journals of {1} print {2} recorded vote(s), the "
+                                                  "store holds {3}; which is which is not said".format(
+                                                      row["key"], row["date"], len(votes), len(day)))
+            text, yeas, nays = same[0]
+        else:
+            text, yeas, nays = votes[day.index(row["number"])]
+        if (yeas, nays) != ours:
             return amendtext.unreadable(refs, "{0}: the Journals' vote {1} of {2} is {3}-{4}, the vote "
                                               "is {5}-{6}".format(row["key"], day.index(row["number"]) + 1,
                                                                   row["date"], yeas, nays, row.get("yeas"),
