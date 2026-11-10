@@ -487,7 +487,14 @@ def vp_events(html):
             # A nil list ("Nays/contre (0)", late 2025) is a header with no table.
             names = [_cell_name(c) for c in re.findall(r"<td[^>]*>(.*?)</td>", m.group(3) or "", re.S)]
             names = [n for n in names if n]
-            if h:
+            if h and int(h.group(2)) == 0 and names:
+                # "Nays/contre (0)" then a drum-table that is no list: on 28
+                # October 2026 it held the motion restated in a "datawrapper"
+                # div, read as one Nay name ("Nay: 1 name(s) read, 0
+                # printed"). A nil list takes no names; the text stays text.
+                events.append(("list", "Yea" if h.group(1).lower() == "ayes" else "Nay", 0, []))
+                events.extend(("p", n) for n in names)
+            elif h:
                 events.append(("list", "Yea" if h.group(1).lower() == "ayes" else "Nay",
                                int(h.group(2)), names))
             else:
