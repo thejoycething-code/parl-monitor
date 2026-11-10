@@ -35,6 +35,19 @@
 #                         nohup ~/runner/parl-monitor/tools/mini_run.sh prov-backfill \
 #                         >> ~/runner/logs/prov-backfill.log 2>&1 &
 #
+#                       on-untrusted  Ontario's untrusted divisions re-read (10
+#                                November 2026): every sitting day since 2025
+#                                with a division whose positions failed the
+#                                tally check (positions_ok=0, not "totals
+#                                only", which no re-read can fix) is collected
+#                                again with --refresh, one day at a time, as
+#                                on-closure does; then Ontario's 5CA sheets.
+#                                For the days read before the division-header
+#                                fix of 8 November 2026 (#570).
+#                       cd ~ && ONE_OFF=on-untrusted MINUTES=45 JOB_TIMEOUT=3600 \
+#                         nohup ~/runner/parl-monitor/tools/mini_run.sh prov-backfill \
+#                         >> ~/runner/logs/prov-backfill.log 2>&1 &
+#
 #                       on-v128  taxonomy v1.28: the Ontario Hansard day of 9 March
 #                                2020 re-read, so the GO Transit speech's tags are
 #                                re-derived; then Ontario's 5CA sheets.
@@ -52,8 +65,8 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Provinces backfill}"
 export PYTHONUNBUFFERED=1
 case "${ONE_OFF:-}" in
-  ""|nb-56-4|on-closure|on-v128) ;;
-  *) echo "ONE_OFF must be nb-56-4, on-closure or on-v128, not '${ONE_OFF}'"; exit 2 ;;
+  ""|nb-56-4|on-closure|on-untrusted|on-v128) ;;
+  *) echo "ONE_OFF must be nb-56-4, on-closure, on-untrusted or on-v128, not '${ONE_OFF}'"; exit 2 ;;
 esac
 [ -n "${PROVINCES:-}" ] || [ -n "${ONE_OFF:-}" ] || { echo "PROVINCES is required (e.g. PROVINCES=\"nb on\")"; exit 2; }
 MINUTES="${MINUTES:-280}"
@@ -91,22 +104,31 @@ elif [ "${ONE_OFF:-}" = "on-v128" ]; then
   python3 tools/prov_speeches.py --prov on --session 42-1 --since 2020-03-09 --until 2020-03-09 \
     --refresh --budget-seconds 600 || rc=1
   set -- on
-elif [ "${ONE_OFF:-}" = "on-closure" ]; then
-  # The days come from the store BEFORE the re-read, when a closure's question
-  # still carries its "Motion for closure on" line. A day not reached within
-  # the clock stays as it was; running this again reads every day again.
-  DAYS=$(python3 - <<'PY'
+elif [ "${ONE_OFF:-}" = "on-closure" ] || [ "${ONE_OFF:-}" = "on-untrusted" ]; then
+  # The days come from the store BEFORE the re-read: on-closure, while a
+  # closure's question still carries its "Motion for closure on" line;
+  # on-untrusted, while the division is still positions_ok=0. A day not
+  # reached within the clock stays as it was; running this again reads every
+  # day still listed.
+  DAYS=$(ONE_OFF="$ONE_OFF" python3 - <<'PY'
+import os
 import sqlite3
 db = sqlite3.connect("data/parl-monitor.db")
+if os.environ["ONE_OFF"] == "on-closure":
+    where = "kind = 'recorded' and question like '%Motion for closure on%'"
+else:
+    # A "totals only" division (a dilatory motion: no names printed
+    # anywhere) is untrusted by design; re-reading it changes nothing.
+    where = ("positions_ok = 0 and date >= '2025-01-01' "
+             "and coalesce(tally_note, '') not like 'totals only%'")
 for s, d in db.execute("select distinct legislature || '-' || session, date from prov_divisions "
-                       "where prov = 'on' and kind = 'recorded' and question like '%Motion for closure on%' "
-                       "order by date"):
+                       "where prov = 'on' and " + where + " order by date"):
     print(s, d)
 PY
-) || { echo "could not list the closure days"; exit 1; }
+) || { echo "could not list the ${ONE_OFF} days"; exit 1; }
   n=$(printf "%s\n" "$DAYS" | grep -c .)
-  echo "one-off on-closure: $n day(s), ${MINUTES} minutes of clock"
-  [ "$n" -gt 0 ] || { echo "no closure days in the store"; exit 1; }
+  echo "one-off ${ONE_OFF}: $n day(s), ${MINUTES} minutes of clock"
+  [ "$n" -gt 0 ] || { echo "no ${ONE_OFF} days in the store"; exit 1; }
   done_n=0
   while read -r sess day; do
     [ -n "$day" ] || continue
@@ -117,7 +139,7 @@ PY
       --refresh --no-bills --budget-seconds 300 || rc=1
     done_n=$(( done_n + 1 ))
   done <<< "$DAYS"
-  echo "on-closure: $done_n of $n day(s) re-read"
+  echo "${ONE_OFF}: $done_n of $n day(s) re-read"
   set -- on
 else
 set -- $PROVINCES
