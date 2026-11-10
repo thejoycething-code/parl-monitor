@@ -203,22 +203,12 @@ def parse_profile(text):
 
 
 def store_profile(conn, person_id, groups, today):
-    """Replace one MP's ParlInfo rows in mi_groups."""
+    """Replace one MP's ParlInfo rows in mi_groups (through member_intel,
+    which owns the table)."""
     from src import member_intel as mi
     mi.ensure(conn)
-    with conn:
-        conn.execute("DELETE FROM mi_groups WHERE cc='ca' AND source=? AND member_key=?",
-                     (SOURCE, person_id))
-        conn.executemany(
-            "INSERT INTO mi_groups (cc, source, member_key, member_ref, name, kind, group_type, "
-            "group_key, group_name, role, start, end, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
-            [("ca", SOURCE, person_id, g["member_ref"], g["name"], g["kind"], g["group_type"],
-              g["group_key"], g["group_name"], g["role"], g["start"], g["end"], today) for g in groups])
-        n = conn.execute("SELECT COUNT(*), COUNT(DISTINCT member_key) FROM mi_groups WHERE cc='ca' "
-                         "AND source=?", (SOURCE,)).fetchone()
-        conn.execute("INSERT OR REPLACE INTO mi_runs (cc, source, last_seen, full_ran, groups, "
-                     "interests, note) VALUES ('ca', ?, ?, NULL, ?, 0, ?)",
-                     (SOURCE, today, n[0], "{0} MP(s) read from ParlInfo".format(n[1])))
+    mi.replace_member(conn, "ca", SOURCE, person_id, today, groups,
+                      lambda members: "{0} MP(s) read from ParlInfo".format(members))
 
 
 def is_challenge(text):
