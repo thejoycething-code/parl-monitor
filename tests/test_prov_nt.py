@@ -169,3 +169,39 @@ class Speeches(unittest.TestCase):
         self.assertEqual(got["members"], got["resolved"], got)
         subjects = {t["subject"] for t in turns if t["subject"]}
         self.assertIn("MOTION 100-20(1): MEDICAL TRAVEL COVERAGE FOR FERTILITY TREATMENTS", subjects)
+
+
+class OlderLayouts(unittest.TestCase):
+    """The 2019 and 2022 Hansards (legacy/ PDFs): one comma-separated list
+    per side, "The results of the recorded vote are: 15 in favour", and a
+    cover that misprints a constituency."""
+
+    TEXT = ("YELLOWKNIFE, NORTHWEST TERRITORIES\nBILL 38: PROTECTED AREAS ACT, THIRD READING\n"
+            "DEPUTY SPEAKER: The Member has requested a recorded vote.\nRECORDED VOTE\n"
+            "All those in favour, please rise.\nCLERK OF THE HOUSE (Mr. Mercer):  The\n"
+            "Member for Inuvik Twin Lakes, the Member f or Hay\nRiver South, the Member for Nahendeh.\n"
+            "DEPUTY SPEAKE R: All those opposed, please\nrise. All those abstaining, please rise. The results of\n"
+            "the recorded vote are: 3 in favour, zero opposed,\nand zero abstentions. The motion is carried.\n"
+            "---Carried\nBill 38 has received its third reading.\n")
+    COVER = {"speaker": None, "members": [
+        {"key": "lesa-semmler", "riding": "Inuvik Twin Lakes"},
+        {"key": "rocky-simpson", "riding": "Hay River South"},
+        {"key": "shane-thompson", "riding": "Nahendah"}]}
+
+    def test_one_list_and_the_result(self):
+        (d,) = nt.parse_votes(self.TEXT)
+        self.assertEqual((d["yeas"], d["nays"], d["abstentions"]), (3, 0, 0))
+        self.assertEqual((d["bill_number"], d["stage"]), ("38", "Third Reading"))
+        votes, ok, note = nt.resolve_division(d, nt.CoverResolver(self.COVER))
+        self.assertTrue(ok, note)
+        self.assertEqual(votes[-1]["member_key"], "shane-thompson")       # cover's "Nahendah"
+
+    def test_a_misprint_is_never_a_guess_between_two(self):
+        cover = {"speaker": None, "members": [{"key": "a", "riding": "Range Lake"},
+                                              {"key": "b", "riding": "Rangi Lake"}]}
+        self.assertIsNone(nt.CoverResolver(cover).resolve("Ranga Lake")[0])
+
+    def test_a_vote_called_but_not_read_is_counted(self):
+        self.assertEqual(nt.recorded_votes_called(day_text()), len(nt.parse_votes(day_text())))
+        unread = self.TEXT.replace("results of\nthe recorded vote are", "outcome was")
+        self.assertEqual((nt.recorded_votes_called(unread), len(nt.parse_votes(unread))), (1, 0))

@@ -188,17 +188,21 @@ def count_value(word):
 
 
 _N = r"(\d{1,2}|[a-z]+)"
-_RESULT = re.compile(r"results?\s+of\s+the\s+(?:recorded\s+)?vote\s*(?:are|is|:|,)?\s*" + _N +
+_RESULT = re.compile(r"results?\s+of\s+the\s+(?:recorded\s+)?vote\s*(?:are|is)?\s*[:,]?\s*" + _N +
                      r"\s+(?:in\s+favou?r|for|yeas?)\s*,\s*" + _N + r"\s+(?:opposed|against|nays?)\s*,?\s*"
                      r"(?:and\s+)?" + _N + r"\s+(?:abstention|abstain|abstaining|abstained)", re.I)
 _HEAD = re.compile(r"RECORDED\s+VOTE")
 _CLERK = re.compile(r"(?:DEPUTY\s+|LAW\s+)?CLERK(?:\s+OF\s+THE\s+(?:HOUSE|COMMITTEE))?\s*(?:\([^)]*\))?\s*:")
-_MEMBER = re.compile(r"The\s+Member\s+(?:for|from)\s+(?:the\s+)?([A-Z][^.]{1,40}?)\s*\.")
+# "The Member for Sahtu." each in its own sentence (2023 on), or "the Member
+# for Sahtu, the Member for ..." one list (2019, 2022); pypdf may split a word
+# ("Member f or").
+_MEMBER = re.compile(r"[Tt]he\s+Member\s+(?:f\s?or|f\s?rom)\s+(?:the\s+)?([A-Z][^.,]{1,40}?)\s*[.,]")
 _LABEL = re.compile(r"(?:\b(?:MR|MS|MRS|HON)\.\s+[A-Z][A-Za-z'’.\-]*(?:\s+[A-Z][A-Za-z'’.\-]*){0,3}|"
                     r"\bCHAIRPERSON\s*\([^)]*\)|\bSOME\s+HON\.\s+MEMBERS)\s*:")
 _HEADING = re.compile(r"(?m)^\s*((?:COMMITTEE\s+)?MOTION\S*\s+\d+-\d+\(\d\)|BILL\s+\d+)\s*:")
 _RUBRIC_STAGE = re.compile(r"(SECOND|THIRD)\s+READING\s+OF\s+BILLS")
-_TAIL_STAGE = re.compile(r"Bill\s+(\d+)\s+has\s+(?:been\s+read\s+a|had)\s+(second|third)\s+(?:time|reading)", re.I)
+_TAIL_STAGE = re.compile(r"Bill\s+(\d+)\s+has\s+(?:been\s+read\s+a|had|received\s+its)\s+(second|third)\s+"
+                         r"(?:time|reading)", re.I)
 
 
 def _flat(text):
@@ -216,6 +220,19 @@ def _side(call):
     if "abstain" in c:
         out.add("Abstain")
     return out
+
+
+def recorded_votes_called(text):
+    """How many RECORDED VOTE headings the body prints: more than parse_votes
+    reads makes the sitting a gap, never a day read in full."""
+    text = text or ""
+    start = max(text.find("YELLOWKNIFE, NORTHWEST TERRITORIES"), 0)
+    heads = [m.start() for m in _HEAD.finditer(text, start)]
+    results = [m.start() for m in _RESULT.finditer(text, start)]
+    # The heading is printed again over the second side's list: a heading
+    # starts a new vote only when a result was read since the one before.
+    return sum(1 for i, h in enumerate(heads)
+               if i == 0 or any(heads[i - 1] < r < h for r in results))
 
 
 def parse_votes(text):
@@ -303,6 +320,16 @@ def parse_votes(text):
     return out
 
 
+def _one_letter(a, b):
+    """True when a and b differ by one substituted, added or dropped letter."""
+    if a == b or abs(len(a) - len(b)) > 1 or min(len(a), len(b)) < 5:
+        return False
+    if len(a) == len(b):
+        return sum(x != y for x, y in zip(a, b)) == 1
+    short, long_ = sorted((a, b), key=len)
+    return any(long_[:i] + long_[i + 1:] == short for i in range(len(long_)))
+
+
 class CoverResolver:
     """Constituency -> member on ONE day, from that day's cover."""
 
@@ -312,9 +339,17 @@ class CoverResolver:
             self.by_riding.setdefault(riding_key(m["riding"]), []).append(m["key"])
 
     def resolve(self, label):
-        keys = self.by_riding.get(riding_key(label), [])
+        want = riding_key(label)
+        keys = self.by_riding.get(want, [])
         if len(keys) == 1:
             return keys[0], "constituency (the day's cover)"
+        if not keys:
+            # A cover misprint ("Nahendah", 2 November 2022): the one
+            # constituency on the cover one letter away, never a guess
+            # between two.
+            near = [k for r, k in self.by_riding.items() if len(k) == 1 and _one_letter(r, want)]
+            if len(near) == 1:
+                return near[0][0], "constituency (the day's cover, one letter misprinted)"
         return None, "unknown: no member for {0!r} on the day's cover".format(label) if not keys \
             else "ambiguous: {0}".format(", ".join(keys))
 
@@ -384,6 +419,10 @@ def read_day(ctx, day, wl, newest, want=None):
     resolver = CoverResolver(cover)
     gaps = 0
     divisions = parse_votes(text)
+    called = recorded_votes_called(text)
+    if called > len(divisions):
+        gaps += 1
+        ctx.gap("nt {0}: {1} recorded vote(s) called, {2} read".format(day["date"], called, len(divisions)))
     for d in divisions:
         dkey = ps.division_key(PROV, leg, sess, day["date"], d["seq"])
         votes, ok, note = resolve_division(d, resolver)

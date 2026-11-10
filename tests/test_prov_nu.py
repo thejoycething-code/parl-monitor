@@ -143,3 +143,20 @@ class Speeches(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FinalReplacesBlues(unittest.TestCase):
+    def test_a_day_read_from_the_blues_is_owed_once_the_final_is_listed(self):
+        from src import prov_speeches as sp
+        from src.ingest import prov_nu_hansard as h
+        conn = db.init_db(db.connect(":memory:"))
+        blues = nu.BASE + "/files/20031104_Blues_English.pdf"
+        day = {"key": "nu-2003-11-04", "date": "2003-11-04", "url": blues, "legislature": 1, "session": 6}
+        sp.store_sitting(conn, "nu", day, {}, "ok")
+        self.assertTrue(sp.day_done(conn, "nu-2003-11-04"))
+        listing = '<a href="/sites/default/files/Hansard_20031104.pdf">November 4, 2003</a>'
+        pages = {nu.BASE + "/robots.txt": "User-agent: *\nDisallow: /admin/\n", nu.LISTING: listing}
+        ctx = Context(conn, _Client(pages), "nu", since="2003-11-01", until="2003-11-30", log=lambda *a: None)
+        (listed,) = h.list_days(ctx)
+        self.assertEqual(listed["url"], URL_2003)
+        self.assertFalse(sp.day_done(conn, "nu-2003-11-04"))

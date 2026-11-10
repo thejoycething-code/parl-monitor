@@ -112,8 +112,19 @@ def list_days(ctx, session=None):
     until = ctx.until or datetime.date.today().isoformat()
     since = ctx.since or (datetime.date.fromisoformat(until)
                           - datetime.timedelta(days=base.DEFAULT_WINDOW_DAYS)).isoformat()
-    return [{"key": "nu-{0}".format(d["date"]), "date": d["date"], "url": d["url"], "document": d["url"],
-             "legislature": None, "session": None} for d in base.listed_days(ctx, since, until)]
+    days = [{"key": "nu-{0}".format(d["date"]), "date": d["date"], "url": d["url"], "document": d["url"],
+             "legislature": None, "session": None, "final": d["final"]} for d in base.listed_days(ctx, since, until)]
+    if not ctx.dry_run:
+        for d in days:
+            # The final Hansard replaces the Blues under the same key: a day
+            # read from the Blues is read again once the final is listed.
+            if d["final"]:
+                ctx.conn.execute("UPDATE prov_speech_sittings SET status='owed', note=? "
+                                 "WHERE sitting_key=? AND status='ok' AND record_url IS NOT NULL "
+                                 "AND record_url<>?",
+                                 ("read from the Blues; the final Hansard is now listed", d["key"], d["url"]))
+        ctx.conn.commit()
+    return days
 
 
 def read_day(ctx, day):
