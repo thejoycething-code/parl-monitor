@@ -182,6 +182,9 @@ def senate_votes(lines):
                 section = "n"
             elif later.upper().startswith("ABSTENTIONS") or "on the following vote" in later:
                 break
+            if section == "n" and nays is None and re.match(r"^\s*Nil\.?\s*$", later, re.I):
+                nays = 0                       # "NAYS ... Nil" (17 October 2023, 58-0)
+                break
             t = _TALLY.search(later)
             if t and section == "y" and yeas is None:
                 yeas = int(t.group(1))
@@ -297,8 +300,6 @@ class CanadaReader(amendtext.Reader):
         except Exception as exc:                        # noqa: BLE001
             return amendtext.unreadable(refs, "Senate Journals {0}: {1}".format(jurl, str(exc)[:120]))
         day = sorted(self.day_ids.get(row["date"], [row["number"]]))
-        # "NAYS ... Nil" reads as None: no nays is 0 (17 October 2023, 58-0).
-        votes = [(t, y, 0 if n is None else n) for t, y, n in votes]
         ours = (row.get("yeas"), row.get("nays"))
         same = [v for v in votes if (v[1], v[2]) == ours]
         if len(votes) != len(day) or (votes[day.index(row["number"])][1:] != ours and len(same) == 1):

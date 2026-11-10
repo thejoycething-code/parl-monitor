@@ -140,6 +140,13 @@ class SenatePairingTests(unittest.TestCase):
         lk = r.fetch(row, ["44-1", "1"])
         self.assertEqual(lk.status, "ok", lk.gap)
 
+    def test_an_unread_nay_tally_is_not_zero(self):
+        journals = self.vote("That E.", 58, None).replace("<p>Nil</p>", "<p>Arnold</p>")
+        r = self.reader(journals, {"2023-10-17": [1]})
+        row = {"key": "senate-44-1-1", "chamber": "senate", "parliament": 44, "session": 1, "number": 1,
+               "date": "2023-10-17", "yeas": 58, "nays": 0, "subject": "Motion"}
+        self.assertNotEqual(r.fetch(row, ["44-1", "1"]).status, "ok")
+
 
 if __name__ == "__main__":
     unittest.main()
