@@ -192,10 +192,11 @@ python3 tools/member_intel.py ca \
   || echo "  [gap] member-intel: ca not fully read; last week's rows kept"
 # The Library of Parliament's ParlInfo (tools/ca_parlinfo.py; 22 October 2026:
 # Chris, 'Build all 4'): each sitting MP's ParlInfo id from Wikidata (P6616,
-# one SPARQL request), then ONE profile request on lop.parl.ca, robots.txt
-# asked at run time, three seconds apart. ParlInfo answers Cloudflare's bot
-# check (21-22 October 2026), never worked around: a [gap] a week (exit 3)
-# until it answers; then the page is archived and the parser is built from it.
+# one SPARQL request), then one profile page on lop.parl.ca as the gate,
+# robots.txt asked at run time, three seconds apart. A bot check is a [gap]
+# (exit 3), never worked around. Once the page answers (10 November 2026),
+# up to 100 due MPs' profiles are read from its web API within seven minutes
+# (offices, provincial service, committee seats -> mi_groups 'parlinfo').
 collect python3 tools/ca_parlinfo.py
 # Length of service (tools/member_service.py, src/member_service.py, 21 October 2026):
 # every House of Commons seat of each sitting MP from the House's own member roles

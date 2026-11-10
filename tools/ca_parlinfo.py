@@ -42,6 +42,25 @@ would guess. This step therefore does two things:
      ("ParlInfo answered; the parser is not built"): the archived web API
      response is what the parser will be built from, with Chris.
 
+THE PARSER (10 November 2026). The web API answered the Mac Mini with each
+profile's JSON (Dominique Vien, parlinfo 10060: 117 KB, {"Person": ...,
+"FederalExperience": [...], "ProvincialExperience": [...],
+"CommitteeMembership": [...]}); it answers HTTP 500 for one record
+(25446, a NullReferenceException in the Library's own code), which is that
+MP's [gap], not everyone's. So once the profile page has answered (the
+gate), up to MAX_PER_RUN due MPs are asked of the web API directly, three
+seconds apart, within BUDGET_S, and each answer goes to mi_groups (source
+'parlinfo', the member's own rows replaced):
+  * the offices and roles of FederalExperience (critic, parliamentary
+    secretary, minister, Speaker, House leader ...; never the seat or party
+    membership rows, which the House's own roles give), kind 'other';
+  * ProvincialExperience: provincial offices and seats, kind 'other';
+  * CommitteeMembership: each committee seat with its Parliament and
+    session ("Member, 45-1"), kind 'committee', keyed 'parlinfo-<org id>' so
+    it never reads as an attendance body's membership.
+Never stored: date or place of birth, gender, religion, addresses,
+pictures, family, the internal notes.
+
 Exit 3 = a gap was recorded (the house pattern); 0 = nothing to say.
 Nothing here posts or DMs. The ParlInfo portraits are never requested.
 """
@@ -69,6 +88,13 @@ PROFILE = "https://lop.parl.ca/sites/ParlInfo/default/en_CA/People/Profile?perso
 WEB_API = "https://lop.parl.ca/ParlinfoWebAPI/Person/GetPersonWebProfile/{0}"
 PACE_S = 3.0                 # at least three seconds apart on lop.parl.ca (Chris)
 REFRESH_DAYS = 28            # each MP's profile at most monthly
+MAX_PER_RUN = 100            # profiles a run: 343 MPs over a four-week month
+BUDGET_S = 420               # and at most seven minutes of them
+SOURCE = "parlinfo"
+# FederalExperience rows that are the seat and the party, which the House's
+# own member roles (src/member_service.py, ca-commons-roles) already give.
+SEAT_ROLES = {"constituency member", "party member", "elected representative",
+              "provincial constituency member"}
 CREDIT = "Library of Parliament, ParlInfo"
 CHALLENGE = ("Just a moment...", "challenge-platform", "cf-chl", "Attention Required! | Cloudflare")
 
@@ -104,40 +130,160 @@ def due(conn, today, days=REFRESH_DAYS):
         (stale,))]
 
 
+def _day(text):
+    return (text or "")[:10] or None
+
+
+def parse_profile(text):
+    """[member_intel group dict] from one GetPersonWebProfile answer. Raises
+    ValueError when the answer is not a profile."""
+    import json
+    from src import member_intel as mi
+    data = json.loads(text)
+    person = data.get("Person") if isinstance(data, dict) else None
+    if not isinstance(person, dict) or not person.get("PersonId"):
+        raise ValueError("not a ParlInfo profile")
+    ref = person.get("PersonId")
+    name = person.get("StraightDisplayName")
+    out, seen = [], set()
+
+    def add(**kw):
+        g = mi.group(member_ref=ref, name=name, **kw)
+        k = (g["kind"], g["group_name"], g["role"], g["start"], g["end"])
+        if k not in seen:
+            seen.add(k)
+            out.append(g)
+    for r in data.get("FederalExperience") or ():
+        role = (r.get("NameEn") or "").strip()
+        if not role or role.lower() in SEAT_ROLES:
+            continue
+        org = r.get("OrganizationLongEn") or r.get("PortFolioEn")
+        add(kind="other", group_type="Federal office (ParlInfo)",
+            group_key="parlinfo-{0}-{1}".format(r.get("RoleId"), r.get("OrganizationId")),
+            group_name=org or role, role=role, start=_day(r.get("StartDate")), end=_day(r.get("EndDate")))
+    federal_from = min((_day(r.get("StartDate")) for r in data.get("FederalExperience") or ()
+                        if (r.get("NameEn") or "").lower() == "constituency member" and r.get("StartDate")),
+                       default=None)
+    prov = [r for r in data.get("ProvincialExperience") or ()
+            if (r.get("NameEn") or "").strip() and (r.get("StartDate") or r.get("EndDate"))
+            and (r.get("NameEn") or "").strip().lower() != "party member"]
+    # The legislature a provincial seat was held in: the "Elected
+    # Representative" row that starts the same day names it.
+    houses = {}
+    for r in prov:
+        if (r.get("NameEn") or "").strip().lower() == "elected representative" and \
+                r.get("OrganizationTypeEn") == "Chamber Of Parliament (Prov)":
+            houses.setdefault(_day(r.get("StartDate")), r.get("OrganizationLongEn"))
+    for r in prov:
+        role = r["NameEn"].strip()
+        org = r.get("OrganizationLongEn")
+        if role.lower() == "elected representative" or not org:
+            continue                               # said by the seat row below
+        if role.lower() == "provincial constituency member":
+            role, org = "Member for {0}".format(org), houses.get(_day(r.get("StartDate"))) or \
+                "Provincial or territorial legislature"
+        if not r.get("EndDate") and federal_from and _day(r.get("StartDate")) and \
+                _day(r.get("StartDate")) < federal_from:
+            # ParlInfo leaves some provincial offices open after the member
+            # went federal (a Quebec minister of 2016, an MP since 2021):
+            # said as printed, never as current.
+            role += " (no end date in ParlInfo)"
+        add(kind="other", group_type="Provincial or territorial office (ParlInfo)",
+            group_key="parlinfo-{0}-{1}".format(r.get("RoleId"), r.get("OrganizationId")),
+            group_name=org, role=role, start=_day(r.get("StartDate")), end=_day(r.get("EndDate")))
+    for r in data.get("CommitteeMembership") or ():
+        org = r.get("OrganizationLongEn")
+        if not org:
+            continue
+        term = "{0}-{1}".format(r.get("ParliamentNumber"), r.get("SessionNumber"))
+        add(kind="committee", group_type="Committee (ParlInfo)",
+            group_key="parlinfo-{0}".format(r.get("OrganizationId")), group_name=org,
+            role="{0}, {1}".format(r.get("NameEn") or "Member", term))
+    return out
+
+
+def store_profile(conn, person_id, groups, today):
+    """Replace one MP's ParlInfo rows in mi_groups."""
+    from src import member_intel as mi
+    mi.ensure(conn)
+    with conn:
+        conn.execute("DELETE FROM mi_groups WHERE cc='ca' AND source=? AND member_key=?",
+                     (SOURCE, person_id))
+        conn.executemany(
+            "INSERT INTO mi_groups (cc, source, member_key, member_ref, name, kind, group_type, "
+            "group_key, group_name, role, start, end, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+            [("ca", SOURCE, person_id, g["member_ref"], g["name"], g["kind"], g["group_type"],
+              g["group_key"], g["group_name"], g["role"], g["start"], g["end"], today) for g in groups])
+        n = conn.execute("SELECT COUNT(*), COUNT(DISTINCT member_key) FROM mi_groups WHERE cc='ca' "
+                         "AND source=?", (SOURCE,)).fetchone()
+        conn.execute("INSERT OR REPLACE INTO mi_runs (cc, source, last_seen, full_ran, groups, "
+                     "interests, note) VALUES ('ca', ?, ?, NULL, ?, 0, ?)",
+                     (SOURCE, today, n[0], "{0} MP(s) read from ParlInfo".format(n[1])))
+
+
 def is_challenge(text):
     return any(mark in (text or "") for mark in CHALLENGE)
 
 
-def web_api(client, lop, page_url):
-    """(answer, gap detail) after the profile PAGE answered: the page is a
-    script shell, so ask its web API once (the same host, paced) and archive
-    the answer; the parser is built from that archived response."""
-    api = WEB_API.format(lop)
-    try:
-        body = client.get_text(api, FEED, "webapi-{0}".format(lop))
-    except FetchError as exc:
-        return "page (shell); web API refused", (
-            "ParlInfo (lop.parl.ca) answered a profile page ({0}), a script shell with no data; "
-            "its web API ({1}) did not answer: {2}".format(page_url, api, str(exc)[:160]))
-    if is_challenge(body):
-        return "page (shell); web API challenge", (
-            "ParlInfo (lop.parl.ca) answered a profile page ({0}), a script shell with no data; "
-            "its web API ({1}) answered Cloudflare's challenge; never worked around".format(page_url, api))
-    return "web API (not parsed)", (
-        "ParlInfo (lop.parl.ca) answered its web API ({0}) after the profile page ({1}), a script "
-        "shell with no data; the response is archived in data/raw/ and the parser is not built: "
-        "build it from that archived response".format(api, page_url))
+def read_profiles(conn, client, todo, today, log=print, budget=BUDGET_S, cap=MAX_PER_RUN):
+    """Ask the web API for each (person_id, parlinfo_id), paced by the
+    client, until `cap`, `budget` or a refusal of the host. One record that
+    fails (HTTP 500, not JSON) is that MP's gap and the next is asked; a
+    challenge or three failures in a row stop the run. Returns (read,
+    failed, gap detail or None)."""
+    import time
+    started = time.monotonic()
+    read, failed, in_row = 0, [], 0
+    for pid, lop in todo[:cap]:
+        if time.monotonic() - started > budget:
+            break
+        api = WEB_API.format(lop)
+        answer, problem = None, None
+        try:
+            body = client.get_text(api, FEED, "webapi-{0}".format(lop))
+        except FetchError as exc:
+            if refusal_status(exc) in (403, 429) or isinstance(exc, robots_guard.RobotsRefused):
+                return read, failed, ("ParlInfo (lop.parl.ca) refused its web API ({0}): {1}; never "
+                                      "worked around".format(api, str(exc)[:160]))
+            answer, problem = "error", str(exc)[:160]
+        else:
+            if is_challenge(body):
+                return read, failed, ("ParlInfo (lop.parl.ca) answered its web API ({0}) with "
+                                      "Cloudflare's challenge; never worked around".format(api))
+            try:
+                groups = parse_profile(body)
+            except ValueError as exc:
+                answer, problem = "error", "not a profile: {0}".format(str(exc)[:120])
+            else:
+                store_profile(conn, pid, groups, today)
+                answer = "read ({0} row(s))".format(len(groups))
+                read += 1
+        conn.execute("UPDATE ca_parlinfo_ids SET asked_at=?, answer=? WHERE person_id=?",
+                     (today, answer, pid))
+        if problem:
+            failed.append("{0} (ParlInfo {1}): {2}".format(pid, lop, problem))
+            in_row += 1
+            if in_row >= 3:
+                return read, failed, ("ParlInfo (lop.parl.ca) failed three profiles in a row; "
+                                      "stopped: " + "; ".join(failed[-3:]))
+        else:
+            in_row = 0
+    conn.commit()
+    return read, failed, None
 
 
 def gate(conn, client, today, log=print):
-    """One ParlInfo profile request (the MP longest unasked). Returns the gap
-    detail recorded, or None when nobody is due."""
+    """The profile PAGE of the MP longest unasked: while it answers a bot
+    check, that is the week's one request and its [gap]. Once it answers,
+    the due MPs' profiles are read from the web API (read_profiles). Returns
+    the gap detail recorded, or None."""
     todo = due(conn, today)
     if not todo:
         log("ca-parlinfo: every matched MP was asked in the last {0} days".format(REFRESH_DAYS))
         return None
     pid, lop = todo[0]
     url = PROFILE.format(lop)
+    detail = None
     try:
         page = client.get_text(url, FEED, "profile-{0}".format(lop))
     except FetchError as exc:
@@ -153,13 +299,24 @@ def gate(conn, client, today, log=print):
             answer = "challenge"
             detail = ("ParlInfo (lop.parl.ca) answered Cloudflare's challenge page; never worked "
                       "around, no ParlInfo service history or associations read")
-        else:
-            answer, detail = web_api(client, lop, url)
-    conn.execute("UPDATE ca_parlinfo_ids SET asked_at=?, answer=? WHERE person_id=?",
-                 (today, answer, pid))
-    db.record_gaps(conn, FEED, [detail], edition=today)
-    log("  [gap] ca-parlinfo: " + detail)
-    return detail
+    if detail:
+        conn.execute("UPDATE ca_parlinfo_ids SET asked_at=?, answer=? WHERE person_id=?",
+                     (today, answer, pid))
+        db.record_gaps(conn, FEED, [detail], edition=today)
+        log("  [gap] ca-parlinfo: " + detail)
+        return detail
+    read, failed, stop = read_profiles(conn, client, todo, today, log)
+    log("ca-parlinfo: {0} profile(s) read from the web API, {1} failed, {2} still due".format(
+        read, len(failed), max(0, len(todo) - read - len(failed))))
+    details = ["ParlInfo profile not read: " + f for f in failed]
+    if stop:
+        details.append(stop)
+    if details:
+        db.record_gaps(conn, FEED, details, edition=today)
+        for d in details:
+            log("  [gap] ca-parlinfo: " + d)
+        return "; ".join(details)
+    return None
 
 
 def make_client():

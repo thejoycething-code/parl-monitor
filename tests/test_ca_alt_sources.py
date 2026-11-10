@@ -564,19 +564,49 @@ class ParlInfoTests(Base):
             "SELECT person_id FROM ca_parlinfo_ids WHERE asked_at IS NOT NULL ORDER BY person_id")]
         self.assertEqual(asked, ["101", "102"])
 
-    def test_a_challenge_page_and_a_real_page_are_both_gaps(self):
+    def test_a_challenge_page_is_a_gap_and_a_real_page_opens_the_web_api(self):
         pi.run(self.conn, LopClient(self, "<title>Just a moment...</title>"), TODAY,
                log=lambda *a: None)
         self.assertIn("challenge page", self.gaps()[-1])
+        # The page answers (a script shell, 3 November 2026): every due MP's
+        # profile is then read from the web API, three seconds apart.
         client = LopClient(self, "<html><h1>Profile</h1></html>")
-        pi.run(self.conn, client, "2026-10-29", log=lambda *a: None)
-        self.assertIn("the parser is not built", self.gaps()[-1])
-        # The page is a script shell (3 November 2026): its web API is asked
-        # once, right after it, and that is what gets archived and parsed.
+        client.api_answer = json.dumps(fixture("parlinfo-webapi-10060.json"))
+        n = pi.run(self.conn, client, "2026-10-29", log=lambda *a: None)
+        self.assertEqual(n, 0)
         lop = [u for u in client.urls if "lop.parl.ca" in u]
-        self.assertEqual(len(lop), 2)
-        self.assertEqual(lop[1], "https://lop.parl.ca/ParlinfoWebAPI/Person/GetPersonWebProfile/9002")
-        self.assertIn("web API", self.gaps()[-1])
+        self.assertEqual(lop[0], "https://lop.parl.ca/sites/ParlInfo/default/en_CA/People/Profile?personId=9002")
+        self.assertEqual(sorted(u.rsplit("/", 1)[1] for u in lop[1:]), ["9002", "9003", "9004", "9006", "9009"])
+        rows = self.conn.execute("SELECT member_key, kind, group_name, role, start, end FROM mi_groups "
+                                 "WHERE cc='ca' AND source='parlinfo' AND member_key='102' "
+                                 "ORDER BY kind, start").fetchall()
+        roles = {(r[2], r[3]) for r in rows}
+        self.assertIn(("Women and Gender Equality", "Critic"), roles)
+        self.assertIn(("Special Joint Committee on Medical Assistance in Dying", "Member, 44-1"), roles)
+        self.assertIn(("National Assembly of Quebec", "Minister of Tourism"), roles)
+        self.assertIn(("National Assembly of Quebec", "Member for Bellechasse (no end date in ParlInfo)"), roles)
+        # Never the seat or party rows, never birth, gender or addresses.
+        self.assertFalse([r for r in rows if r[3] in ("Constituency Member", "Party Member")])
+        self.assertFalse(self.conn.execute("SELECT 1 FROM mi_groups WHERE source='parlinfo' AND "
+                                           "(group_name LIKE '%1967%' OR group_name LIKE '%Kennedy%')").fetchone())
+        # A committee seat from ParlInfo is never an attendance membership.
+        self.assertTrue(all(r[0].startswith("parlinfo-") for r in self.conn.execute(
+            "SELECT group_key FROM mi_groups WHERE source='parlinfo' AND kind='committee'")))
+
+    def test_one_failing_record_is_that_mps_gap_not_everyones(self):
+        class Flaky(LopClient):
+            def get_text(self, url, feed, slug, archive=True, **kw):
+                if url.endswith("/9002"):
+                    self.urls.append(url)
+                    raise FetchError(url, feed, slug, 1, types.SimpleNamespace(code=500))
+                return LopClient.get_text(self, url, feed, slug, archive, **kw)
+        client = Flaky(self, "<html><h1>Profile</h1></html>")
+        client.api_answer = json.dumps(fixture("parlinfo-webapi-10060.json"))
+        pi.run(self.conn, client, TODAY, log=lambda *a: None)
+        answers = dict(self.conn.execute("SELECT person_id, answer FROM ca_parlinfo_ids"))
+        self.assertEqual(answers["102"], "error")
+        self.assertTrue(answers["103"].startswith("read"))
+        self.assertTrue([g for g in self.gaps() if "9002" in g])
 
     def test_a_challenged_web_api_is_never_worked_around(self):
         client = LopClient(self, "<html><h1>Profile</h1></html>")
@@ -584,6 +614,8 @@ class ParlInfoTests(Base):
         pi.run(self.conn, client, TODAY, log=lambda *a: None)
         self.assertIn("never worked around", self.gaps()[-1])
         self.assertIn("web API", self.gaps()[-1])
+        # The challenge stops the run: one web API request, no more.
+        self.assertEqual(len([u for u in client.urls if "ParlinfoWebAPI" in u]), 1)
 
     def test_ids_only_asks_parlinfo_nothing(self):
         client = LopClient(self, AssertionError("never"))
