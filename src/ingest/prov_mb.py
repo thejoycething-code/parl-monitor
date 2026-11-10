@@ -749,6 +749,16 @@ def read_sitting(ctx, legislature, session, listed_date, url, hansard, wl):
     try:
         text = pdf_text(data)
     except Unreadable as exc:
+        if listed_date is None:
+            # A stray with no day (43-3's calendar keeps two blank anchors to
+            # votes_013.pdf, which the site sends to its 404 page, beside the
+            # Inter-Sessional Reports of 29 September and 4 March): not a
+            # document, and no sitting is missing for it, since every day's
+            # own V&P is listed under its day. Said in the log, not as a gap
+            # every week (10 November 2026).
+            ctx.log("  mb: an undated stray link is not a document, so no sitting is missing: "
+                    "{0}: {1}".format(url, exc))
+            return 0, 0
         entry = _not_served(ctx, listed_date, url)
         if entry and ctx.in_window(listed_date):
             return read_hansard_day(ctx, legislature, session, listed_date, url, entry, hansard, wl)

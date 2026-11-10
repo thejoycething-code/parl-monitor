@@ -576,6 +576,18 @@ class HansardDayReadTests(unittest.TestCase):
         self.assertTrue(any("not a PDF" in x for x in ctx.gaps))
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM prov_divisions").fetchone()[0], 0)
 
+    def test_an_undated_stray_that_is_not_a_document_is_no_gap(self):
+        # 43-3 (10 November 2026): two blank anchors to votes_013.pdf, which
+        # the site redirects to its 404 page. No day lists it: a log line.
+        stray = "https://www.gov.mb.ca/legislature/business/43rd/3rd/votes_013.pdf"
+        lines = []
+        conn, ctx = self._ctx({stray: "<html>Resource Not Found</html>"}, [])
+        ctx.log = lines.append
+        self.assertEqual(mb.read_sitting(ctx, 43, 3, None, stray, {}, pc.load_watchlist("mb")), (0, 0))
+        self.assertEqual(ctx.gaps, [])
+        self.assertTrue(any("undated stray" in x and stray in x for x in lines))
+        # A dated record that fails is still a gap (the test above).
+
     def test_a_hansard_pdf_not_in_the_days_listing_is_never_read(self):
         entry = [e for e in pn.load_vp_not_served("mb") if e["date"] == self.DATE]
         conn, ctx = self._ctx({self.VP: "<html>x</html>", self.H10A: "%PDF-a", self.H10B: "%PDF-b"}, entry)
