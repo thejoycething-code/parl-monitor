@@ -111,7 +111,7 @@ def listed_days(ctx, since, until):
 
 # -- one day's Hansard ------------------------------------------------------------
 
-_SESSION = re.compile(r"(\d+)(?:st|nd|rd|th)\s+Session\b.*?(\d+)(?:st|nd|rd|th)\s+Assembly", re.I | re.S)
+_SESSION = re.compile(r"(\d+)\s?(?:st|nd|rd|th)\s+Session\b.*?(\d+)\s?(?:st|nd|rd|th)\s+Assembly", re.I | re.S)
 _TITLE = re.compile(r"^(Hon\.|Mr\.|Ms\.|Mrs\.|Miss|Dr\.)\s+(.*)$")
 _FRONT_END = re.compile(r"^(?:_{5,}|Officers\b)")
 

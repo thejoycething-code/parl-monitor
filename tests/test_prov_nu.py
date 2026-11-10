@@ -160,3 +160,22 @@ class FinalReplacesBlues(unittest.TestCase):
         (listed,) = h.list_days(ctx)
         self.assertEqual(listed["url"], URL_2003)
         self.assertFalse(sp.day_done(conn, "nu-2003-11-04"))
+
+
+class OlderCover(unittest.TestCase):
+    """2010 to 2019: the members page prints the Speaker, the Officers and
+    the address, and the Members after them (backfill, 10 November 2026)."""
+
+    TEXT = ("Nunavut Canada\nLEGISLATIVE ASSEMBLY OF NUNAVUT\n2nd Session 3rd Assembly\nHANSARD\n"
+            "=====PAGE\nLegislative Assembly of Nunavut\n \nSpeaker\nHon. James Arreak\n(Uqqummiut)\n"
+            "Officers\nClerk\nJohn Quirke\n \nDeputy Clerk\nNancy Tupik\nBox 1200\nIqaluit, Nunavut, X0A 0H0\n"
+            "Website: www.assembly.nu.ca\nHon. Eva Aariak\n(Iqaluit East)\nPremier; Minister of Executive\n \n"
+            "James Arvaluk\n(Tununiq)\n \nHon. Lorne Kusugak\n(Rankin Inlet South – Whale Cove)\n"
+            "Minister of Energy\n \n=====PAGE\nTable of Contents\nOpening Prayer ..... 1138\n")
+
+    def test_members_after_the_officers(self):
+        cover = nu.parse_cover(self.TEXT)
+        self.assertEqual(nu.session_of(self.TEXT), (3, 2))
+        self.assertEqual(cover["speaker"]["key"], "james-arreak")
+        self.assertEqual([m["key"] for m in cover["members"]], ["eva-aariak", "james-arvaluk", "lorne-kusugak"])
+        self.assertNotIn("john-quirke", {m["key"] for m in cover["members"]})

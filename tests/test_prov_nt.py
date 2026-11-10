@@ -290,3 +290,9 @@ class SpokenForms(unittest.TestCase):
                 "CLERK OF THE HOUSE (Mr. Mercer): Ms. Archie, Mr. McLeod.\n")
         _, got = self.read(self.day(body))
         self.assertEqual(got, {"a": "Yea", "b": "Yea", "e": "Yea", "c": "Abstain", "d": "Abstain"})
+
+
+class SpacedOrdinal(unittest.TestCase):
+    def test_17_th_assembly(self):
+        # The 2012 to 2015 covers: "2nd Session Day 1 17 th Assembly".
+        self.assertEqual(nt.session_of("NORTHWEST TERRITORIES\n2nd Session Day 1 17 th Assembly\nHANSARD"), (17, 2))
