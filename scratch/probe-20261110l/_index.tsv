@@ -1,0 +1,15 @@
+name	status	bytes	url	note
+nu-robots.txt	200	1706	https://assembly.nu.ca/robots.txt	
+nt-robots.txt	200	2027	https://www.ntlegislativeassembly.ca/robots.txt	
+nu-hansard-p0.html	200	82196	https://assembly.nu.ca/hansard	
+nu-hansard-p1.html	200	84241	https://assembly.nu.ca/hansard?page=1	
+nu-hansard-p2.html	200	77112	https://assembly.nu.ca/hansard?page=2	
+nu-20261105_Blues_English_0.pdf	200	897671	https://assembly.nu.ca/sites/default/files/2026-11/20261105_Blues_English_0.pdf	
+nu-20261104_Blues_English.pdf	200	661283	https://assembly.nu.ca/sites/default/files/2026-11/20261104_Blues_English.pdf	
+nu-20261103_Blues_English_0.pdf	200	653503	https://assembly.nu.ca/sites/default/files/2026-11/20261103_Blues_English_0.pdf	
+nu-Hansard_20031104.pdf	200	480382	https://assembly.nu.ca/sites/default/files/Hansard_20031104.pdf	
+nt-legacy-hn221102.pdf	200	776784	https://www.ntlegislativeassembly.ca/sites/default/files/legacy/hn221102.pdf	
+nt-legacy-hn190606.pdf	200	365447	https://www.ntlegislativeassembly.ca/sites/default/files/legacy/hn190606.pdf	
+nt-hansard-index-p12.html	200	176215	https://www.ntlegislativeassembly.ca/documents-proceedings/hansard?page=12	
+nt-hansard-index-p25.html	200	97139	https://www.ntlegislativeassembly.ca/documents-proceedings/hansard?page=25	
+ab-hansard-2013-05-13-ev.pdf	200	1144766	https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_28/session_1/20130513_1930_01_han.pdf	
