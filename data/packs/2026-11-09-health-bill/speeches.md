@@ -4,7 +4,7 @@
 
 ## Lord Scriven (LD)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Probes Secretary of State powers to direct integrated care boards; NHS governance only.  ·  **confirmed: no**
 
 *15:37:00, 1075 words · clock · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-EE1F35FB-F570-4B44-A5D3-7750BDD8F757)*
 
@@ -56,7 +56,7 @@ My noble friend Lady Janke is here and in her place.
 
 ## Baroness Bennett of Manor Castle (GP)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Seeks to keep NHS commissioning decisions local; no bearing on parental rights in education.  ·  **confirmed: no**
 
 *15:45:00, 818 words · clock · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-DB83704A-ED3B-49A9-AC16-E4928A3E93F1)*
 
@@ -88,7 +88,7 @@ Here, I would cross-reference the noble Lord to what the noble Baroness, Lady Na
 
 ## Baroness Manzoor (Con)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Supports national health outcome targets for care boards; governance only.  ·  **confirmed: no**
 
 *15:50:33, 207 words · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-28F1BBBF-7361-468F-9DC3-14C0BB2F862F)*
 
@@ -104,7 +104,7 @@ My Lords, I do not want to repeat anything that has been said, and I agree with 
 
 ## Baroness Coffey (Con)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Supports ministerial powers of direction over the NHS; governance only.  ·  **confirmed: no**
 
 *15:52:01, 430 words · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-DB95A11B-31C8-4563-9E2C-B237FF510ED0)*
 
@@ -128,7 +128,7 @@ I apologise. I could see the head of the noble Lord, Lord Scriven, but not beyon
 
 ## Lord Patel (CB)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Seeks a duty to consult public health professionals; no bearing on our areas.  ·  **confirmed: no**
 
 *16:00:00, 221 words · clock · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-A178E4CE-8E52-4C88-A479-E2D3B9C197D4)*
 
@@ -140,7 +140,7 @@ My Lords, I have put my name to several of these amendments. Much has been said 
 
 ## Lord Hunt of Kings Heath (Lab)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Defends ministerial accountability for the NHS; governance only.  ·  **confirmed: no**
 
 *16:01:34, 336 words · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-6DA66383-66DE-49A0-8030-E792B9D54EE0)*
 
@@ -156,7 +156,7 @@ My Lords, I have given notice of my opposition to Clause 10 standing part of the
 
 ## Lord Stevens of Birmingham (CB)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Warns of new ministerial power over treatment availability; NHS governance, no stance shown.  ·  **confirmed: no**
 
 *16:03:54, 541 words · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-EC8B6261-50A1-4598-95F9-695CAFA1CB95)*
 
@@ -184,7 +184,7 @@ My Lords, I declare my interest as chair of Cancer Research UK and wholeheartedl
 
 ## Earl Howe (Con)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Raises NHS accountability and centralisation concerns; governance, no direction on our areas.  ·  **confirmed: no**
 
 *16:08:47, 539 words · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-9FD3C6B9-DD16-4A3D-A776-706141268452)*
 
@@ -204,7 +204,7 @@ My Lords, this has been an illuminating discussion that has elicited some valuab
 
 ## The Parliamentary Under-Secretary of State, Department of Health and Social Care (Lab, Baroness Merron)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Minister sets out NHS powers of direction and clinical advice; nothing on parental rights in education.  ·  **confirmed: no**
 
 *16:15:00, 1249 words · clock · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-DBACD3F2-5C1B-4BA0-A0CC-3ED849C04A5A)*
 
@@ -284,7 +284,7 @@ My Lords, I am grateful for the contributions to the debate today and for the am
 
 ## Baroness Murphy (CB)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Defends independent sector NHS providers; service provision, not our areas.  ·  **confirmed: no**
 
 *17:15:00, 267 words · clock · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-A0D997F4-B689-49D4-8305-5FC0E8D4BD4F)*
 
@@ -292,7 +292,7 @@ My Lords, this is the first time I speak in Committee, and I apologise that I ha
 
 ## Lord Patel of Bradford (Non-Afl)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Questions Clause 10 on public and private provider balance; NHS governance only.  ·  **confirmed: no**
 
 *17:16:52, 757 words · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-92F46C3A-F4F6-43C6-84A0-C1080A566F07)*
 
@@ -304,7 +304,7 @@ My Lords, I support Amendments 42 and 44, tabled by the noble Baronesses, Lady T
 
 ## Baroness Thornton (Lab)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Raises procurement of services from social enterprises; NHS commissioning only.  ·  **confirmed: no**
 
 *17:37:40, 247 words · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-B4723006-D722-4513-8442-2F9F190D2E86)*
 
@@ -316,7 +316,7 @@ My Lords, I will make one or two remarks and probably ask some questions of the 
 
 ## Baroness Nargund (Lab)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Discusses independent sector provision and patient add-on costs; nothing on parental rights in education.  ·  **confirmed: no**
 
 *17:39:24, 134 words · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-5407CCA1-75D1-405B-9654-AA33C2933A37)*
 
@@ -336,7 +336,7 @@ My Lords, I understand the importance of the amendments in this group and I supp
 
 ## Lord Kamall (Con)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Argues provider choice should follow patient outcomes; NHS provision, not our areas.  ·  **confirmed: no**
 
 *17:54:19, 358 words · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-18A0A665-0269-4251-A26E-86CE39F702D3)*
 
@@ -360,7 +360,7 @@ I want to ask specifically what that cross-party approach means. For example, ma
 
 ## Baroness Barker (LD)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Asks about hospital trusts and consent for dementia patients; no direction on our areas.  ·  **confirmed: no**
 
 *18:03:18, 57 words · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-768C1E38-5D8F-4013-99BD-1D2ACC011755)*
 
@@ -372,7 +372,7 @@ My Lords, as I said at Second Reading, I have spent a lot of time over the last 
 
 ## Baroness Pidgeon (LD)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Argues for cancer outcome duties in the Bill; health service priorities only.  ·  **confirmed: no**
 
 *18:30:00, 678 words · clock · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-A18ABF1C-773A-4814-9E7A-53F72FD2E05D)*
 
@@ -396,7 +396,7 @@ My Lords, getting primary care right is absolutely crucial for our health servic
 
 ## Baroness Finlay of Llandaff (CB)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Presses on genomics and radiotherapy services for cancer; no bearing on our areas.  ·  **confirmed: no**
 
 *18:34:37, 867 words · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-E520E4DE-F770-442A-9502-25E6633F29C0)*
 
@@ -412,7 +412,7 @@ My Lords, I thank the noble Baroness, Lady Neville-Rolfe, for having brought thi
 
 ## Baroness Royall of Blaisdon (Lab)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Backs cancer amendments and prostate screening; health policy only.  ·  **confirmed: no**
 
 *18:40:29, 202 words · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-71424F4C-479C-4172-BB78-1D4C4344F952)*
 
@@ -420,7 +420,7 @@ My Lords, I fully support all the amendments in this group. Anecdotally, on radi
 
 ## Baroness Morgan of Drefelin (Lab)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Supports cancer amendments and clinical trial participation; health policy only.  ·  **confirmed: no**
 
 *18:49:32, 487 words · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-D3277129-789C-4023-A4B4-31C589FD3F82)*
 
@@ -428,7 +428,7 @@ My Lords, this is a very important group of amendments, which touches on all the
 
 ## Baroness Ritchie of Downpatrick (Lab)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Urges focus on cancer outcomes and dementia; no bearing on our areas.  ·  **confirmed: no**
 
 *18:52:52, 239 words · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-3BAED03B-2974-452F-B3C6-83488C8E97DA)*
 
@@ -440,7 +440,7 @@ My Lords, I will speak to the amendment in my name, which has been co-signed by 
 
 ## Lord Evans of Rainow (Con)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Backs cancer outcome priority and brain cancer research; no bearing on our areas.  ·  **confirmed: no**
 
 *19:05:39, 2 words · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-291F7115-B156-4EFE-98A4-E9E1CD14CBDF)*
 
@@ -452,7 +452,7 @@ My Lords, I apologise for interrupting the noble Lord; the House always enjoys h
 
 ## Lord Tarassenko (CB)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Supports radiotherapy planning amendment; cancer services only.  ·  **confirmed: no**
 
 *19:07:23, 439 words · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-DB2F1AD9-3FAC-4C50-87E6-623405F54AFA)*
 
@@ -460,7 +460,7 @@ My Lords, I will speak very briefly in support of Amendment 250 in the name of t
 
 ## Baroness Watkins of Tavistock (CB)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Supports social care integration amendments; health and care governance only.  ·  **confirmed: no**
 
 *20:08:00, 303 words · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-82E46FD6-E44A-43BC-8A33-509B37A2BFD5)*
 
@@ -468,7 +468,7 @@ I have added my name to Amendments 42 and 44. I agree with the need for them, as
 
 ## Lord Weir of Ballyholme (DUP)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Backs a prioritised national focus on dementia; health policy only.  ·  **confirmed: no**
 
 *20:15:00, 880 words · clock · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-1589BCAD-DCD3-482B-999F-36AE78EE4644)*
 
@@ -476,7 +476,7 @@ My Lords, as the noble Baroness, Lady Ritchie, has said, I and the noble Lord, L
 
 ## Baroness Pitkeathley (Lab)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Argues for social care status in the Bill; no bearing on our areas.  ·  **confirmed: no**
 
 *20:24:27, 418 words · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-9DA5D4B9-FF79-434B-916B-43EE4B1206AC)*
 
@@ -484,7 +484,7 @@ My Lords, I support Amendments 42 and 44, because—as others said—they are th
 
 ## Baroness Neville-Rolfe (Con)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Proposes a duty to promote continuity of care; health service delivery only.  ·  **confirmed: no**
 
 *21:01:28, 1232 words · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-C0CD39C1-C903-43C3-AD5A-FA8660B91705)*
 
@@ -496,7 +496,7 @@ My Lords, this has been a constructive debate. I am grateful for the convincing 
 
 ## Baroness Gerada (CB)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Seeks transparency on eye care commissioning and backs continuity of care; health delivery only.  ·  **confirmed: no**
 
 *21:09:46, 663 words · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-9839B054-661F-45A5-A67B-BD8417513F8F)*
 
@@ -504,7 +504,7 @@ My Lords, I will speak to my Amendment 61A before speaking to support Amendment 
 
 ## Baroness Janke (LD)
 
-**Pass read:** Not read  ·  **confirmed: no**
+**Pass read:** Neutral or unclear — Seeks continuity of community pharmacy services; health delivery only.  ·  **confirmed: no**
 
 *21:33:42, 468 words · [Hansard](https://hansard.parliament.uk/Lords/2026-11-09/debates/B9F22EA9-6BCA-4535-9A6A-311B66D15349/#contribution-4704BB3F-A505-465C-959B-51FA5B626729)*
 

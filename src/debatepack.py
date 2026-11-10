@@ -322,13 +322,62 @@ def read_direction(speaks, title, areas, api_key, transport=None, usage_sink=Non
     twenty speakers; the caller caches the answers in pack.json so a re-run
     never pays twice."""
     from src import stance
-    evidence = [stance.Evidence(ref="pack:{0}".format(s["member_id"] or s["name"]), kind="debate",
-                                line="Spoke: {0}".format(title), areas=list(areas), text=s["text"][:6000])
-                for s in speaks]
     out = {}
-    for r in stance.classify_live(evidence, api_key=api_key, transport=transport, usage_sink=usage_sink):
+    for r in stance.classify_live(direction_evidence(speaks, title, areas), api_key=api_key, transport=transport,
+                                  usage_sink=usage_sink):
         out[r.ref.split(":", 1)[1]] = {"stance": r.stance, "why": r.why}
     return out
+
+
+def direction_evidence(speaks, title, areas):
+    from src import stance
+    return [stance.Evidence(ref="pack:{0}".format(s["member_id"] or s["name"]), kind="debate",
+                            line="Spoke: {0}".format(title), areas=list(areas), text=s["text"][:6000])
+            for s in speaks]
+
+
+DIRECTION_REPLY_NOTE = ("REPLY with the JSON array only, one object per speaker above, in the form "
+                        '[{"ref": "pack:<id>", "stance": <integer -2..2>, "why": "<one sentence>"}]. '
+                        "Read each member's own words; never guess a speaker you were not given.")
+
+
+def direction_prompt(speaks, title, areas):
+    """The session route (10 November 2026; paid AI off since 16 October):
+    the same frame and evidence the paid pass sends (src/stance.py), as one
+    file a Claude Code session answers. No API call, no key read."""
+    from src import stance
+    payload = stance._build_payload(direction_evidence(speaks, title, areas))
+    return ("SYSTEM:\n" + payload["system"] + "\n\nUSER:\n" + payload["messages"][0]["content"] +
+            "\n\n" + DIRECTION_REPLY_NOTE + "\n")
+
+
+def read_direction_reply(text, speaks):
+    """({key: {stance, why}}, [problems]) from a session's reply to
+    direction_prompt. Strict: only the speakers that were asked, a whole
+    stance -2..2 and a why-line; anything else is left unread and named."""
+    from src import stance
+    asked = {str(s["member_id"] or s["name"]) for s in speaks}
+    out, problems = {}, []
+    try:
+        rows = stance._parse_reply({"content": [{"text": text or ""}]})
+    except ValueError:
+        return out, ["the reply is not a JSON array"]
+    for r in rows:
+        key = str(r.ref or "").split(":", 1)[-1]
+        if key not in asked:
+            problems.append("ref {0!r} was not asked; ignored".format(r.ref))
+            continue
+        if isinstance(r.stance, bool) or not isinstance(r.stance, int) or not -2 <= r.stance <= 2:
+            problems.append("{0}: stance {1!r} is not a whole number -2..2; left unread".format(key, r.stance))
+            continue
+        if not (r.why or "").strip():
+            problems.append("{0}: no why-line; left unread".format(key))
+            continue
+        out[key] = {"stance": r.stance, "why": r.why.strip()}
+    for key in sorted(asked - set(out)):
+        if not any(p.startswith(key + ":") for p in problems):
+            problems.append("{0}: not in the reply; left unread".format(key))
+    return out, problems
 
 
 def parse_checklist(path):
@@ -359,29 +408,57 @@ def score_checklist(path, directions, vote=None):
     reading of the member's own words decides: with us (+1 or +2) is onside;
     neutral or against is not. An answer already in the file is never
     changed. Each scored line says what scored it. `vote` is {"yes": {ids},
-    "no": {ids}}. Returns {key: 'yes'|'no'} written."""
+    "no": {ids}}. Returns {key: 'yes'|'no'|''} written ('' = cleared).
+
+    A speaker the pass has NOT read (no entry in `directions`) and no vote
+    covers is left blank: unread is not neutral. Until 10 November 2026 an
+    unread speaker was scored "no" as "the stance pass (+0)", and with paid AI
+    off (16 October) every speaker of the 9 Nov Health Bill pack was. So a
+    line scored "the stance pass (+0)" is the one tool answer that is looked
+    at again: rescored when a real reading (or the vote) now says otherwise,
+    cleared when the speaker is still unread."""
     vote = vote or {}
-    out, cur, lines = {}, None, []
+    directions = directions or {}
+    out, cur, lines, skip = {}, None, [], False
     if not os.path.exists(path):
         return out
     with open(path, encoding="utf-8") as fh:
         raw_lines = fh.read().split("\n")
     for i, line in enumerate(raw_lines):
+        if skip:
+            skip = False
+            if line.startswith("SCORED BY:"):
+                continue
         if line.startswith("### speaker:"):
             cur = line.split("speaker:", 1)[1].strip()
-        elif cur and line.upper().startswith("ONSIDE:") and not line.split(":", 1)[1].strip():
+        elif cur and line.upper().startswith("ONSIDE:"):
+            answer = line.split(":", 1)[1].strip()
+            nxt = raw_lines[i + 1] if i + 1 < len(raw_lines) else ""
+            unread_zero = answer.lower() == "no" and nxt.strip() == "SCORED BY: the stance pass (+0)"
+            if answer and not unread_zero:
+                lines.append(line)
+                continue
             if cur in (vote.get("yes") or set()):
                 v, why = "yes", "the vote (our lobby)"
             elif cur in (vote.get("no") or set()):
                 v, why = "no", "the vote (the other lobby)"
-            else:
-                d = (directions or {}).get(cur) or {}
-                stance = d.get("stance") or 0
+            elif cur in directions:
+                stance = directions[cur].get("stance") or 0
                 v, why = ("yes" if stance > 0 else "no"), "the stance pass ({0:+d})".format(stance)
-            line, out[cur] = "ONSIDE: " + v, v
-            lines.append(line)
-            if not (i + 1 < len(raw_lines) and raw_lines[i + 1].startswith("SCORED BY:")):
-                lines.append("SCORED BY: " + why)
+            else:
+                v, why = None, None
+            if v is None:
+                lines.append("ONSIDE:" if unread_zero else line)
+                if unread_zero:
+                    out[cur], skip = "", True
+                continue
+            if unread_zero and v == "no" and why == "the stance pass (+0)":
+                lines.append(line)                         # read since, and still neutral: unchanged
+                continue
+            lines.append("ONSIDE: " + v)
+            lines.append("SCORED BY: " + why)
+            out[cur] = v
+            skip = nxt.startswith("SCORED BY:")
             continue
         lines.append(line)
     if out:

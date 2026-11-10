@@ -306,6 +306,50 @@ class PackTests(unittest.TestCase):
         self.assertIn("data/packs/*/clips/", open(os.path.join(ROOT, ".gitignore")).read())
 
 
+
+class SessionRouteTests(unittest.TestCase):
+    """10 November 2026: paid AI off left the 9 Nov Health Bill pack with all
+    28 speakers scored "no" as unread zeros, and no free route to read them."""
+
+    SPEAKS = [{"member_id": 101, "name": "A", "text": "words one"}, {"member_id": 202, "name": "B", "text": "words two"}]
+
+    def test_unread_speakers_stay_blank(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "checklist.md")
+            open(path, "w").write("### speaker: 101\nONSIDE:\n\n### speaker: 202\nONSIDE:\n")
+            self.assertEqual(dp.score_checklist(path, {"101": {"stance": 2}}), {"101": "yes"})
+            self.assertIn("### speaker: 202\nONSIDE:\n", open(path).read())
+
+    def test_an_unread_zero_is_rescored_or_cleared(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "checklist.md")
+            zero = "ONSIDE: no\nSCORED BY: the stance pass (+0)\n"
+            open(path, "w").write("### speaker: 101\n" + zero + "\n### speaker: 202\n" + zero +
+                                  "\n### speaker: 303\nONSIDE: no\nSCORED BY: the stance pass (-1)\n")
+            out = dp.score_checklist(path, {"101": {"stance": 1}, "303": {"stance": 2}})
+            self.assertEqual(out, {"101": "yes", "202": ""})
+            text = open(path).read()
+            self.assertIn("### speaker: 101\nONSIDE: yes\nSCORED BY: the stance pass (+1)\n", text)
+            self.assertIn("### speaker: 202\nONSIDE:\n", text)
+            self.assertNotIn("(+0)", text)
+            self.assertIn("### speaker: 303\nONSIDE: no\nSCORED BY: the stance pass (-1)", text)   # a real reading: kept
+
+    def test_the_reply_is_read_strictly(self):
+        reply = ('Here: [{"ref": "pack:101", "stance": 2, "why": "Argues for single-sex spaces."},'
+                 ' {"ref": "pack:999", "stance": 1, "why": "x"}, {"ref": "pack:202", "stance": 5, "why": "y"}]')
+        got, problems = dp.read_direction_reply(reply, self.SPEAKS)
+        self.assertEqual(got, {"101": {"stance": 2, "why": "Argues for single-sex spaces."}})
+        self.assertTrue(any("999" in p for p in problems))
+        self.assertTrue(any(p.startswith("202:") for p in problems))
+        self.assertEqual(dp.read_direction_reply("no json here", self.SPEAKS)[0], {})
+
+    def test_the_prompt_carries_every_unread_speaker(self):
+        text = dp.direction_prompt(self.SPEAKS, "Health Bill", [3])
+        self.assertTrue(text.startswith("SYSTEM:\n"))
+        self.assertIn("pack:101", text)
+        self.assertIn("pack:202", text)
+        self.assertIn(dp.DIRECTION_REPLY_NOTE, text)
+
 if __name__ == "__main__":
     unittest.main()
 

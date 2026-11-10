@@ -34,6 +34,8 @@ def main():
     ap.add_argument("--position", choices=["for", "against"],
                     help="which side of the Bill the onside members are on; read from the vote the checklist was "
                          "filled from (pack.json 'vote') when that vote was a Second or Third Reading")
+    ap.add_argument("--prompt-out", help="session route: write the selector prompt to this file and stop (no paid API)")
+    ap.add_argument("--reply-in", help="session route: read a session's reply, verify each passage, write selection.md")
     args = ap.parse_args()
     from src import packlock
     packlock.acquire(args.pack.rstrip('/'), 'pick_speeches', force=bool(os.environ.get('PARL_FORCE_LOCK')))
@@ -60,17 +62,34 @@ def main():
         for c in cands:
             print("   %-28s %-8s %5d words" % (c["name"], c["party"], c["words"]))
         return
-    from src import paid_ai
-    if not paid_ai.allowed("speech-pick"):
-        # PAID AI OFF (16 October 2026): no free route for this hand-run pick yet.
-        raise SystemExit(paid_ai.off_line("speech-pick") + " Pick the speeches by hand from the pack.")
-    secrets = publish.load_secrets()
-    key = secrets.get("anthropic_api_key")
-    if not key:
-        raise SystemExit("no anthropic_api_key in config/secrets.yaml")
-    conn = db.init_db(db.connect(os.path.join(ROOT, "data", "parl-monitor.db")))
-    ranked, problems, usage, raw = sel.judge(meta, cands, key, conn=conn, position=position)
-    conn.commit(); conn.close()
+    if args.prompt_out:
+        # The session route (10 November 2026; paid AI off since 16 October):
+        # the judge's own frame and every candidate in one file, answered by a
+        # Claude Code session. The rubric is absolute, so one batch is fine.
+        payload = sel.build_payload(meta, cands, position=position)
+        with open(args.prompt_out, "w", encoding="utf-8") as fh:
+            fh.write("SYSTEM:\n" + payload["system"] + "\n\nUSER:\n" + payload["messages"][0]["content"] +
+                     "\n\nREPLY with the JSON array the system prompt asks for, one object per speaker; every "
+                     "passage copied verbatim from that speaker's text above.\n")
+        print("selector prompt for %d speaker(s) written to %s; answer it in a session, then re-run with "
+              "--reply-in <file>" % (len(cands), args.prompt_out))
+        return
+    if args.reply_in:
+        raw = open(args.reply_in, encoding="utf-8").read()
+        ranked, problems = sel.verify(sel.parse_reply(raw), cands)
+        usage = {"route": "session"}
+    else:
+        from src import paid_ai
+        if not paid_ai.allowed("speech-pick"):
+            # PAID AI OFF (16 October 2026). Free route: --prompt-out, then --reply-in.
+            raise SystemExit(paid_ai.off_line("speech-pick") + " Free route: --prompt-out <file>, then --reply-in <file>.")
+        secrets = publish.load_secrets()
+        key = secrets.get("anthropic_api_key")
+        if not key:
+            raise SystemExit("no anthropic_api_key in config/secrets.yaml")
+        conn = db.init_db(db.connect(os.path.join(ROOT, "data", "parl-monitor.db")))
+        ranked, problems, usage, raw = sel.judge(meta, cands, key, conn=conn, position=position)
+        conn.commit(); conn.close()
     open(os.path.join(pack, "selection-raw.txt"), "w", encoding="utf-8").write(raw)   # what the judge actually said
     if not ranked:
         for p in problems:
