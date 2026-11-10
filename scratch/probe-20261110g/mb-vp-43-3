@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en"><!-- InstanceBegin template="/Templates/secondary.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>The Legislative Assembly of Manitoba</title>
+<!-- InstanceEndEditable -->
+
+<meta charset="UTF-8">
+
+<meta name="description" content="This site contains information on Members of the Legislative Assembly of Manitoba, Votes and Proceedings, Question Period, Order Paper, Bill Status, Legislation, Legislative Committees, Hansard Services and various information for the public.">
+
+<meta name="keywords" content="MLA, members, Manitoba Legislative Assembly, Legislature, NDP, Liberal, Conservative, Parliament, question period, how laws are made, petitions, order paper, bills, committees, Cabinet Minister, page program, internship, Hansard">
+
+<meta name="author" content="Legislative Assembly of Manitoba">
+
+<meta name="robots" content="index, follow">
+
+<meta name="googlebot" content="index, follow">
+
+<meta name="revisit-after" content="3 month">
+
+<!-- Members, Bills, Question Period -->
+
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+<link rel="shortcut icon" type="image/x-icon" href="../../favicon.ico">
+
+<link rel="stylesheet" type="text/css" href="../../css/styles.css">
+<link rel="stylesheet" type="text/css" href="../../css/ie7.css">
+<style type="text/css">
+.english.secondary footer .footer_content .copyright a {
+	color: #FFF;
+}
+</style>
+	<!-- Pulled from http://code.google.com/p/html5shiv/ -->
+	
+	<script src="../../js/html5.js"></script>
+		
+	<!-- Add jQuery library -->
+	<script type="text/javascript" src="../../js/jquery-latest.min.js"></script>
+	<script type="text/javascript" src="../../js/jquery.jfontsize-1.0.pack.js"></script>
+	<script type="text/javascript" src="../../js/imagesloaded.pkgd.min.js"></script>
+	<script type="text/javascript" src="../../js/matchMedia.js"></script>
+    
+	<!-- InstanceBeginEditable name="head" -->
+	<!-- InstanceEndEditable -->
+	<script type="text/javascript" src="../../js/theme.js"></script>
+    
+    <script>
+(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-48034119-1', 'gov.mb.ca');
+  ga('send', 'pageview');
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+    </script>
+
+</head>
+<!--[if lte IE 7]>	<body class="english secondary ie7"> <![endif]-->
+<!--[if gte IE 8 | !(IE)]><!--> <body class="english secondary" onLoad="MM_preloadImages('../../img/facebook2.png','../../img/linkedin2.png')"> <!--<![endif]-->
+
+
+<div class="wrapper">
+	<header>
+		<div class="header_content">
+			<div class="top_bar">
+				<div class="top_bar_links">
+					<a href="../../index.html">Home</a> |
+					<!-- InstanceBeginEditable name="Toplinks" -->
+						<a href="43rd_3rd.fr.html">Fran&ccedil;ais</a> |
+					<!-- InstanceEndEditable -->
+					<a href="../../about/contact.html">Contact Us</a>
+				</div>
+				<label for="search">Search</label>
+              
+				<form method="get" action="//manitoba.ca/legislature/search.html">                  
+                    <input type="text" name="opq" id="search">
+                    <input type="submit" id="btnSearch" value="GO" />
+                </form>
+				
+				<div class="font_size_changer">
+					<a id="jfontsize-plus" href="#">A</a>
+					<a id="jfontsize-default" href="#">A</a>
+					<a id="jfontsize-minus" href="#">A</a>
+				</div>
+
+			</div>
+			<div class="banner_container">
+				<img src="../../img/header_left.png" alt="" class="banner_left">
+				<div class="banner">
+					<img src="../../img/header_bg2.png" alt="Chamber" class="banner_img">
+					<div class="crest_container">
+						<a href="../../index.html"><img src="../../img/crest.png" alt="Manitoba Augmented Coat of Arms"></a>
+					</div>
+					<div class="site_title">The Legislative Assembly <em>of</em> Manitoba</div>
+				</div>
+				<img src="../../img/header_right.png" alt="" class="banner_right">
+			</div>
+			 
+			<nav class="header_menu">
+			<a id="menu_button" href="#"><img src="../../img/menu_button.png" alt="Menu Buttom"></a><!-- #BeginLibraryItem "/Library/header_nav_en.lbi" -->
+			<ul>
+			  <li><a href="../../about/index.html">About</a></li>
+			  <li><a href="../index.html">Legislative Business</a></li>
+			  <li><a href="../../members/index.html">Members</a></li>
+			  <li><a href="../../committees/index.html">Committees</a></li>
+			  <li><a href="../../hansard/hansard.html">Hansard</a></li>
+			  <li><a href="../../visiting/index.html">Visiting</a></li>
+			  <li><a href="../../education/index.html">Education</a></li>
+			  <li><a href="../../resources/index.html">Resources</a></li>
+		    </ul>
+			<!-- #EndLibraryItem --></nav>
+		</div>
+	</header>
+	<section class="mid">
+		<div class="content_container">
+			<div class="sidebar">
+				<a id="sidebar_button" href="#"><img src="../../img/sidebar_button.png" alt=""></a>
+				<!-- InstanceBeginEditable name="Sidebar" --><!-- #BeginLibraryItem "/Library/nav_en_leg_business.lbi" -->		<ul>
+		    <li class="head"><a href="../index.html">Legislative Business</a></li>
+			<li><a href="../calendar.html">Sessional Calendar</a></li>
+		<li><a href="../bills.html">Bills</a></li>	
+        <li><a href="../order_paper.html">Order Paper</a></li>
+			
+			
+			<li><a href="../house_broadcasts.html">House Broadcasts</a></li>
+			<li><a href="../votes_proceedings.html">Votes and Proceedings</a></li>
+			<li><a href="../estimatesorder.pdf" target="_blank">Estimates Order</a></li>
+            <li><a href="../journals_index.html">Journals</a></li>
+            <li><a href="../reports_required_by_legislation.pdf" target="_blank">Reports Required by Legislation</a></li>
+			<li><a href="../rule_book.html">Rules of the Assembly</a></li>
+			<li><a href="../petition_guidelines.html">Petition Guidelines</a></li>
+</ul>
+<!-- #EndLibraryItem --><!-- InstanceEndEditable -->
+			</div>
+
+			<div class="content">
+			  <div class="breadcrumbs">
+					<!-- InstanceBeginEditable name="Breadcrumbs" --><!-- #BeginLibraryItem "/Library/br_en_leg_business.lbi" --><a href="../../index.html">Home</a> &gt; <a href="../index.html">Legislative Business</a> &gt; Votes and Proceedings<!-- #EndLibraryItem --><!-- InstanceEndEditable -->
+				</div>
+				<!-- InstanceBeginEditable name="Main Content" -->
+					<h1>Votes and Proceedings</h1>
+					<h2><img src="../../img/chamber_wide.jpg" alt="Chamber" class="page_graphic"></h2>
+					<hr>
+					<h2>Third Session - Forty-Third Legislature
+													
+                    </h2>
+					<table class="calendar">
+					  <thead>
+					    <tr>
+					      <td colspan="7"><strong class="thead_title">October 2026</strong></td>
+				        </tr>
+				      </thead>
+					  <tbody>
+					    <tr>
+					      <th>Sunday</th>
+					      <th>Monday</th>
+					      <th>Tuesday</th>
+					      <th>Wednesday</th>
+					      <th>Thursday</th>
+					      <th>Friday</th>
+					      <th>Saturday</th>
+				        </tr>
+					    <tr>
+					      <td></td>
+					      <td></td>
+					      <td>&nbsp;</td>
+					      <td>&nbsp;</td>
+					      <td><a href="3rd/votes_066.pdf"><strong>1</strong></a></td>
+					      <td>2</td>
+					      <td>3</td>
+				        </tr>
+					    <tr>
+					      <td>4</td>
+					      <td><strong><a href="3rd/votes_067.pdf">5</a></strong></td>
+					      <td><a href="3rd/votes_068.pdf"><strong>6</strong></a></td>
+					      <td><a href="3rd/votes_069.pdf"><strong>7</strong></a></td>
+					      <td><a href="3rd/votes_070.pdf"><strong>8</strong></a></td>
+					      <td>9</td>
+					      <td>10</td>
+				        </tr>
+					    <tr>
+					      <td>11</td>
+					      <td>12</td>
+					      <td><a href="3rd/votes_071.pdf"><strong>13</strong></a></td>
+					      <td><a href="3rd/votes_072.pdf"><strong>14</strong></a></td>
+					      <td><strong><a href="3rd/votes_073.pdf">15</a></strong></td>
+					      <td>16</td>
+					      <td>17</td>
+				        </tr>
+					    <tr>
+					      <td>18</td>
+					      <td>19</td>
+					      <td>20</td>
+					      <td>21</td>
+					      <td>22</td>
+					      <td>23</td>
+					      <td>24</td>
+				        </tr>
+					    <tr>
+					      <td>25</td>
+					      <td><a href="3rd/votes_074.pdf"><strong>26</strong></a></td>
+					      <td><a href="3rd/votes_075.pdf"><strong>27</strong></a></td>
+					      <td><a href="3rd/votes_076.pdf"><strong>28</strong></a></td>
+					      <td><a href="3rd/votes_077.pdf"><strong>29</strong></a></td>
+					      <td>30</td>
+					      <td>31</td>
+				        </tr>
+				      </tbody>
+			    </table>
+					<div class="calendar_wrap">
+					  <table class="calendar">
+					    <thead>
+					      <tr>
+					        <td colspan="7"><strong class="thead_title">September 2026</strong></td>
+				          </tr>
+					      <tr>
+					        <th>Sunday</th>
+					        <th>Monday</th>
+					        <th>Tuesday</th>
+					        <th>Wednesday</th>
+					        <th>Thursday</th>
+					        <th>Friday</th>
+					        <th>Saturday</th>
+				          </tr>
+				        </thead>
+					    <tbody>
+					      <tr>
+					        <td></td>
+					        <td>&nbsp;</td>
+					        <td>1</td>
+					        <td>2</td>
+					        <td>3</td>
+					        <td>4</td>
+					        <td>5</td>
+				          </tr>
+					      <tr>
+					        <td>6</td>
+					        <td>7</td>
+					        <td>8</td>
+					        <td>9</td>
+					        <td>10</td>
+					        <td>11</td>
+					        <td>12</td>
+				          </tr>
+					      <tr>
+					        <td>13</td>
+					        <td>14</td>
+					        <td>15</td>
+					        <td>16</td>
+					        <td>17</td>
+					        <td>18</td>
+					        <td>19</td>
+				          </tr>
+					      <tr>
+					        <td height="34">20</td>
+					        <td>21</td>
+					        <td>22</td>
+					        <td>23</td>
+					        <td>24</td>
+					        <td>25</td>
+					        <td>26</td>
+				          </tr>
+					      <tr>
+					        <td>27</td>
+					        <td>28</td>
+					        <td><a href="3rd/votes_065.pdf"><strong>29</strong></a>				            <a href="3rd/intersessionallist_sept29.pdf"><br>
+					          <br>
+				            Inter-Sessional Reports</a><a href="3rd/votes_013.pdf"></a></td>
+					        <td>30</td>
+					        <td>&nbsp;</td>
+					        <td>&nbsp;</td>
+					        <td>&nbsp;</td>
+				          </tr>
+				        </tbody>
+				      </table>
+			    </div>
+					<table class="calendar">
+					  <thead>
+					    <tr>
+					      <td colspan="7"><strong class="thead_title">June 2026</strong></td>
+				        </tr>
+					    <tr>
+					      <th>Sunday</th>
+					      <th>Monday</th>
+					      <th>Tuesday</th>
+					      <th>Wednesday</th>
+					      <th>Thursday</th>
+					      <th>Friday</th>
+					      <th>Saturday</th>
+				        </tr>
+				      </thead>
+					  <tbody>
+					    <tr>
+					      <td>&nbsp;</td>
+					      <td><a href="3rd/votes_064.pdf"><strong>1</strong></a></td>
+					      <td>2</td>
+					      <td>3</td>
+					      <td>4</td>
+					      <td>5</td>
+					      <td>6</td>
+				        </tr>
+					    <tr>
+					      <td>7</td>
+					      <td>8</td>
+					      <td>9</td>
+					      <td>10</td>
+					      <td>11</td>
+					      <td>12</td>
+					      <td>13</td>
+				        </tr>
+					    <tr>
+					      <td>14</td>
+					      <td>15</td>
+					      <td>16</td>
+					      <td>17</td>
+					      <td>18</td>
+					      <td>19</td>
+					      <td>20</td>
+				        </tr>
+					    <tr>
+					      <td>21</td>
+					      <td>22</td>
+					      <td>23</td>
+					      <td>24</td>
+					      <td>25</td>
+					      <td>26</td>
+					      <td>27</td>
+				        </tr>
+					    <tr>
+					      <td>28</td>
+					      <td>29</td>
+					      <td>30</td>
+					      <td>&nbsp;</td>
+					      <td>&nbsp;</td>
+					      <td>&nbsp;</td>
+					      <td>&nbsp;</td>
+				        </tr>
+				      </tbody>
+			    </table>
+					<table class="calendar">
+					  <thead>
+					    <tr>
+					      <td colspan="7"><strong class="thead_title">May 2026</strong></td>
+				        </tr>
+					    <tr>
+					      <th>Sunday</th>
+					      <th>Monday</th>
+					      <th>Tuesday</th>
+					      <th>Wednesday</th>
+					      <th>Thursday</th>
+					      <th>Friday</th>
+					      <th>Saturday</th>
+				        </tr>
+				      </thead>
+					  <tbody>
+					    <tr>
+					      <td></td>
+					      <td>&nbsp;</td>
+					      <td>&nbsp;</td>
+					      <td>&nbsp;</td>
+					      <td>&nbsp;</td>
+					      <td>1</td>
+					      <td>2</td>
+				        </tr>
+					    <tr>
+					      <td>3</td>
+					      <td><a href="3rd/votes_048.pdf"><strong>4</strong></a></td>
+					      <td><a href="3rd/votes_049.pdf"><strong>5</strong></a></td>
+					      <td><a href="3rd/votes_050.pdf"><strong>6</strong></a></td>
+					      <td><a href="3rd/votes_051.pdf"><strong>7</strong></a></td>
+					      <td>8</td>
+					      <td>9</td>
+				        </tr>
+					    <tr>
+					      <td>10</td>
+					      <td><a href="3rd/votes_053.pdf"><strong>11</strong></a></td>
+					      <td><a href="3rd/votes_054.pdf"><strong>12</strong></a></td>
+					      <td><a href="3rd/votes_055.pdf"><strong>13</strong></a></td>
+					      <td><a href="3rd/votes_056.pdf"><strong>14</strong></a></td>
+					      <td>15</td>
+					      <td>16</td>
+				        </tr>
+					    <tr>
+					      <td>17</td>
+					      <td>18</td>
+					      <td><a href="3rd/votes_057.pdf"><strong>19</strong></a></td>
+					      <td><a href="3rd/votes_058.pdf"><strong>20</strong></a></td>
+					      <td><a href="3rd/votes_059.pdf"><strong>21</strong></a></td>
+					      <td>22</td>
+					      <td>23</td>
+				        </tr>
+					    <tr>
+					      <td>24/31</td>
+					      <td><a href="3rd/votes_060.pdf"><strong>25</strong></a></td>
+					      <td><strong><a href="3rd/votes_061.pdf">26</a></strong></td>
+					      <td><strong><a href="3rd/votes_062.pdf">27</a></strong></td>
+					      <td><a href="3rd/votes_063.pdf"><strong>28</strong></a></td>
+					      <td>29</td>
+					      <td>30</td>
+				        </tr>
+				      </tbody>
+			    </table>
+					<table class="calendar">
+					  <thead>
+					    <tr>
+					      <td colspan="7"><strong class="thead_title">April 2026</strong></td>
+				        </tr>
+					    <tr>
+					      <th>Sunday</th>
+					      <th>Monday</th>
+					      <th>Tuesday</th>
+					      <th>Wednesday</th>
+					      <th>Thursday</th>
+					      <th>Friday</th>
+					      <th>Saturday</th>
+				        </tr>
+				      </thead>
+					  <tbody>
+					    <tr>
+					      <td></td>
+					      <td>&nbsp;</td>
+					      <td>&nbsp;</td>
+					      <td>1</td>
+					      <td>2</td>
+					      <td>3</td>
+					      <td>4</td>
+				        </tr>
+					    <tr>
+					      <td>5</td>
+					      <td>6</td>
+					      <td><a href="3rd/votes_037.pdf"><strong>7</strong></a></td>
+					      <td><a href="3rd/votes_038.pdf"><strong>8</strong></a></td>
+					      <td><a href="3rd/votes_039.pdf"><strong>9</strong></a></td>
+					      <td>10</td>
+					      <td>11</td>
+				        </tr>
+					    <tr>
+					      <td>12</td>
+					      <td><a href="3rd/votes_040.pdf"><strong>13</strong></a></td>
+					      <td><strong><a href="3rd/votes_041.pdf">14</a></strong></td>
+					      <td><a href="3rd/votes_042.pdf"><strong>15</strong></a></td>
+					      <td><a href="3rd/votes_043.pdf"><strong>16</strong></a></td>
+					      <td>17</td>
+					      <td>18</td>
+				        </tr>
+					    <tr>
+					      <td>19</td>
+					      <td><a href="3rd/votes_044.pdf"><strong>20</strong></a></td>
+					      <td><a href="3rd/votes_045.pdf"><strong>21</strong></a></td>
+					      <td><a href="3rd/votes_046.pdf"><strong>22</strong></a></td>
+					      <td><strong><a href="3rd/votes_047.pdf">23</a></strong></td>
+					      <td>24</td>
+					      <td>25</td>
+				        </tr>
+					    <tr>
+					      <td>26</td>
+					      <td>27</td>
+					      <td>28</td>
+					      <td>29</td>
+					      <td>30</td>
+					      <td>&nbsp;</td>
+					      <td>&nbsp;</td>
+				        </tr>
+				      </tbody>
+			    </table>
+					<table class="calendar">
+					  <thead>
+					    <tr>
+					      <td colspan="7"><strong class="thead_title">March 2026</strong></td>
+				        </tr>
+				      </thead>
+					  <tbody>
+					    <tr>
+					      <th>Sunday</th>
+					      <th>Monday</th>
+					      <th>Tuesday</th>
+					      <th>Wednesday</th>
+					      <th>Thursday</th>
+					      <th>Friday</th>
+					      <th>Saturday</th>
+				        </tr>
+					    <tr>
+					      <td>1</td>
+					      <td>2</td>
+					      <td>3</td>
+					      <td><a href="3rd/votes_022.pdf"><strong>4</strong><br>
+					      </a><a href="3rd/intersessionallist_mar4.pdf">Inter-Sessional Reports</a><a href="3rd/votes_013.pdf">					      </a></td>
+					      <td><a href="3rd/votes_023.pdf"><strong>5</strong></a></td>
+					      <td>6</td>
+					      <td>7</td>
+				        </tr>
+					    <tr>
+					      <td>8</td>
+					      <td><strong><a href="3rd/votes_024.pdf">9</a></strong></td>
+					      <td><a href="3rd/votes_025.pdf"><strong>10</strong></a></td>
+					      <td><a href="3rd/votes_026.pdf"><strong>11</strong></a></td>
+					      <td><a href="3rd/votes_027.pdf"><strong>12</strong></a></td>
+					      <td>13</td>
+					      <td>14</td>
+				        </tr>
+					    <tr>
+					      <td>15</td>
+					      <td><a href="3rd/votes_028.pdf"><strong>16</strong></a></td>
+					      <td><a href="3rd/votes_029.pdf"><strong>17</strong></a></td>
+					      <td><a href="3rd/votes_030.pdf"><strong>18</strong></a></td>
+					      <td><a href="3rd/votes_031.pdf"><strong>19</strong></a></td>
+					      <td>20</td>
+					      <td>21</td>
+				        </tr>
+					    <tr>
+					      <td>22</td>
+					      <td><a href="3rd/votes_032.pdf"><strong>23</strong></a></td>
+					      <td><a href="3rd/votes_033.pdf"><strong>24</strong></a></td>
+					      <td><a href="3rd/votes_034.pdf"><strong>25</strong></a></td>
+					      <td><a href="3rd/votes_035.pdf"><strong>26</strong></a></td>
+					      <td><a href="3rd/votes_036.pdf"><strong>27</strong></a></td>
+					      <td>28</td>
+				        </tr>
+					    <tr>
+					      <td>29</td>
+					      <td>30</td>
+					      <td>31</td>
+					      <td>&nbsp;</td>
+					      <td>&nbsp;</td>
+					      <td>&nbsp;</td>
+					      <td>&nbsp;</td>
+				        </tr>
+				      </tbody>
+			    </table>
+					<div class="calendar_wrap">
+					  <table class="calendar">
+					    <thead>
+					      <tr>
+					        <td colspan="7"><strong class="thead_title">December 2025</strong></td>
+				          </tr>
+					      <tr>
+					        <th>Sunday</th>
+					        <th>Monday</th>
+					        <th>Tuesday</th>
+					        <th>Wednesday</th>
+					        <th>Thursday</th>
+					        <th>Friday</th>
+					        <th>Saturday</th>
+				          </tr>
+				        </thead>
+					    <tbody>
+					      <tr>
+					        <td></td>
+					        <td><a href="3rd/votes_009.pdf">1</a></td>
+					        <td><a href="3rd/votes_010.pdf">2</a></td>
+					        <td><a href="3rd/votes_011.pdf">3</a></td>
+					        <td><a href="3rd/votes_012.pdf">4</a></td>
+					        <td>5</td>
+					        <td>6</td>
+				          </tr>
+					      <tr>
+					        <td>7</td>
+					        <td>8</td>
+					        <td>9</td>
+					        <td>10</td>
+					        <td>11</td>
+					        <td>12</td>
+					        <td>13</td>
+				          </tr>
+					      <tr>
+					        <td>14</td>
+					        <td>15</td>
+					        <td>16</td>
+					        <td>17</td>
+					        <td>18</td>
+					        <td>19</td>
+					        <td>20</td>
+				          </tr>
+					      <tr>
+					        <td>21</td>
+					        <td>22</td>
+					        <td>23</td>
+					        <td>24</td>
+					        <td>25</td>
+					        <td>26</td>
+					        <td>27</td>
+				          </tr>
+					      <tr>
+					        <td>28</td>
+					        <td>29</td>
+					        <td>30</td>
+					        <td>31</td>
+					        <td>&nbsp;</td>
+					        <td>&nbsp;</td>
+					        <td>&nbsp;</td>
+				          </tr>
+				        </tbody>
+				      </table>
+			    </div>
+					<div class="calendar_wrap">
+					  <table class="calendar">
+					    <thead>
+					      <tr>
+					        <td colspan="7"><strong class="thead_title">November 2025</strong></td>
+				          </tr>
+					      <tr>
+					        <th>Sunday</th>
+					        <th>Monday</th>
+					        <th>Tuesday</th>
+					        <th>Wednesday</th>
+					        <th>Thursday</th>
+					        <th>Friday</th>
+					        <th>Saturday</th>
+				          </tr>
+				        </thead>
+					    <tbody>
+					      <tr>
+					        <td></td>
+					        <td>&nbsp;</td>
+					        <td>&nbsp;</td>
+					        <td>&nbsp;</td>
+					        <td>&nbsp;</td>
+					        <td>&nbsp;</td>
+					        <td>1</td>
+				          </tr>
+					      <tr>
+					        <td>2</td>
+					        <td>3</td>
+					        <td>4</td>
+					        <td>5</td>
+					        <td>6</td>
+					        <td>7</td>
+					        <td>8</td>
+				          </tr>
+					      <tr>
+					        <td>9</td>
+					        <td>10</td>
+					        <td>11</td>
+					        <td>12</td>
+					        <td>13</td>
+					        <td>14</td>
+					        <td>15</td>
+				          </tr>
+					      <tr>
+					        <td>16</td>
+					        <td>17</td>
+					        <td><a href="3rd/votes_001.pdf">18</a></td>
+					        <td><a href="3rd/votes_002.pdf">19</a></td>
+					        <td><a href="3rd/votes_003.pdf">20</a></td>
+					        <td><a href="3rd/votes_004.pdf">21</a></td>
+					        <td>22</td>
+				          </tr>
+					      <tr>
+					        <td>23</td>
+					        <td><a href="3rd/votes_005.pdf">24</a></td>
+					        <td><a href="3rd/votes_006.pdf">25</a></td>
+					        <td><a href="3rd/votes_007.pdf">26</a></td>
+					        <td><a href="3rd/votes_008.pdf">27</a></td>
+					        <td>28</td>
+					        <td>29</td>
+				          </tr>
+					      <tr>
+					        <td>30</td>
+					        <td>&nbsp;</td>
+					        <td>&nbsp;</td>
+					        <td>&nbsp;</td>
+					        <td>&nbsp;</td>
+					        <td>&nbsp;</td>
+					        <td>&nbsp;</td>
+				          </tr>
+				        </tbody>
+				      </table>
+			    </div>
+					<div class="calendar_wrap"></div>
+<div class="calendar_wrap"></div>
+                
+                <div class="calendar_wrap"></div>
+			  <!-- InstanceEndEditable -->
+			</div><!--end content-->
+		</div>
+	</section>
+	<div class="push"></div>
+</div><!--end wrapper-->
+
+<footer>
+	<div class="footer_content">
+		<nav class="footer_links"> <span class="inquiry"><strong>Follow us</strong></span><br>		  
+	      <a href="https://www.facebook.com/LegAssemblyofMB/" target="_blank" onMouseOver="MM_swapImage('Image17','','../../img/facebook2.png',1)" onMouseOut="MM_swapImgRestore()"><img src="../../img/facebook1.png" alt="Facebook" width="36" height="50" id="Image17" title="Facebook"></a><a href="https://www.instagram.com/legassemblyofmb/" target="_blank" onMouseOver="MM_swapImage('Image12','','../../img/instagram2.png',1)" onMouseOut="MM_swapImgRestore()"><img src="../../img/instagram1.png" alt="Instagram" width="50" height="50" id="Image12" title="Instagram"></a><a href="https://twitter.com/MBLegislature" target="_blank"
+		  ><img src="../../img/twitter1.png" alt="Twitter" width="50" height="50" id="Image1" title="Twitter" onMouseOver="MM_swapImage('Image1','','../../img/twitter2.png',1)" onMouseOut="MM_swapImgRestore()"/></a><a href="https://www.linkedin.com/company/the-legislative-assembly-of-manitoba/" target="_blank" onMouseOver="MM_swapImage('Image15','','../../img/linkedin2.png',1)" onMouseOut="MM_swapImgRestore()"><img src="../../img/linkedin1.png" alt="LinkedIn" width="50" height="50" id="Image15" title="LinkedIn"></a><a href="https://www.youtube.com/channel/UCHMLIqXccBvj2zH2g3WwXpw" target="_blank" onMouseOver="MM_swapImage('Image16','','../../img/youtube2.png',1)" onMouseOut="MM_swapImgRestore()"><img src="../../img/youtube1.png" alt="YouTube" width="50" height="50" id="Image16" title="YouTube"></a><!-- #BeginLibraryItem "/Library/nav_en_footer_links.lbi" --><ul>
+	<li><a href="../../site_map.html">Site Map</a></li>
+	<li><a href="https://www.gov.mb.ca/" target="_blank">Manitoba Government</a></li>
+    <li><a href="../../resources/related_sites.html">Related Sites</a></li>
+    <li><a href="../../copyright.html">Copyright</a></li>
+</ul>
+<!-- #EndLibraryItem --></nav>
+    
+		<div class="clear"></div>
+		<div class="inquiry">Inquiries or comments about this Website can be made to:  <a href="mailto:web@leg.gov.mb.ca">web@leg.gov.mb.ca</a></div>
+	</div>
+</footer>
+</body>
+<!-- InstanceEnd --></html>
