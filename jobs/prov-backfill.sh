@@ -126,7 +126,7 @@ if [ -n "${SPEECHES_SINCE:-}" ]; then
   [[ "$SPEECHES_SINCE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "SPEECHES_SINCE must be YYYY-MM-DD"; exit 2; }
   echo "speeches backfill: $# province(s) from $SPEECHES_SINCE, ${PER}s of clock each"
   for p in "$@"; do
-    case "$p" in ab|sk|bc|mb|on|nb|nl|qc) ;; *) echo "$p has no Hansard reader (ab sk bc mb on nb nl qc)"; rc=1; continue ;; esac
+    case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt) ;; *) echo "$p has no Hansard reader (ab sk bc mb on nb nl qc ns yt)"; rc=1; continue ;; esac
     python3 tools/prov_speeches.py --prov "$p" --all-sessions --since "$SPEECHES_SINCE" --budget-seconds "$PER" || rc=1
   done
 else
@@ -134,14 +134,14 @@ else
   [[ "$SINCE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "SINCE must be YYYY-MM-DD"; exit 2; }
   echo "backfill: $# province(s) from $SINCE, ${PER}s of clock each"
   for p in "$@"; do
-    case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns) ;; *) echo "$p is not a built province (ab sk bc mb on nb nl qc ns)"; rc=1; continue ;; esac
+    case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt) ;; *) echo "$p is not a built province (ab sk bc mb on nb nl qc ns yt)"; rc=1; continue ;; esac
     python3 tools/prov_collect.py --prov "$p" --all-sessions --since "$SINCE" --budget-seconds "$PER" || rc=1
   done
 fi
 fi
 # The 5CA sheets of the backfilled provinces, as the workflow does.
 for p in "$@"; do
-  case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns) ;; *) continue ;; esac
+  case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt) ;; *) continue ;; esac
   python3 tools/prov_5ca.py --prov "$p" --all || rc=1
 done
 
