@@ -1,0 +1,10 @@
+name	status	bytes	final_url	note
+pei-members	challenge-redirect	0	-	challenge redirect to https://validate.perfdrive.com/?ssa=a82ceb50-67f9-4a20-9b42-80821d407f1f&ssb=65497261416&ssc=https%3A%2F%2Fwww.assembly.pe.ca%2Fmembers&ssi=7422c38d-djty-4c91-bebb-1834bdf8a373&ssk=botmanager_support@radware.com&ssm=58844930397603513104155652165024&ssn=50e484c3bb100d9f8bc23d254
+pei-past-members	skipped	0	-	host stopped after a challenge earlier in this run
+pei-house-records	skipped	0	-	host stopped after a challenge earlier in this run
+pei-written-questions	skipped	0	-	host stopped after a challenge earlier in this run
+pei-calendar	skipped	0	-	host stopped after a challenge earlier in this run
+yk-past-members	200	144766	https://yukonassembly.ca/members/past-members	
+yk-hansard-35-1-224.pdf	200	662718	https://yukonassembly.ca/sites/default/files/hansard/35-1-224.pdf	
+pi-webapi-10060	200	117312	https://lop.parl.ca/ParlinfoWebAPI/Person/GetPersonWebProfile/10060	
+yk-past-member	200	121423	https://yukonassembly.ca/member/ranj-pillai	
