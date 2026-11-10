@@ -72,6 +72,8 @@ partner_site/politicians/
 # Canada's (src/country_politicians.py, 8 November 2026), built in the deploy the same way.
 partner_site/*/politicians/
 partner_site/*/politicians.html
+# Their shared styles and scripts (tools/wrap_site.py externalise, 10 November 2026), built with them.
+partner_site/assets/
 partner_site/profile-pages.css
 
 # Member photos for the cards (src/member_photos.py, 22 October 2026): the

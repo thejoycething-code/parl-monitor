@@ -14,7 +14,9 @@ Wrapping is idempotent: a page that has the sidebar is left alone.
 
 from __future__ import annotations
 
+import hashlib
 import os
+import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -46,6 +48,74 @@ def wrap_site(site_dir):
                 handle.write(out)
             wrapped += 1
     return wrapped, already
+
+
+
+# SHARED STYLES AND SCRIPTS (10 November 2026: Chris, "Go ahead with A and C").
+# A Politician Profile carried the sidebar's, the search bar's, the member
+# card's and its own styles and scripts inline, some 35 kB a page and 540 MB
+# over 15,600 pages, all of it the same on every page. After wrapping, each
+# <style> or <script> block that is identical on at least SHARED_MIN of the
+# profiles moves to one file named by its content, /assets/<hash>.css|.js,
+# linked in the same place, so the cascade and the order scripts run in are
+# unchanged; a block that is the page's own (its data) stays inline. The
+# hash in the name means a deploy uploads a changed asset under a new name
+# and the pages that use it, never a stale copy.
+SHARED_DIRS = re.compile(r"(^|/)politicians/")
+SHARED_MIN, SHARED_BYTES = 20, 400
+ASSETS = "assets"
+_BLOCK = re.compile(r"<(style|script)>(.*?)</\1>", re.S)
+
+
+def _digest(text):
+    return hashlib.sha1(text.encode("utf-8")).hexdigest()[:12]
+
+
+def externalise(site_dir, dirs=SHARED_DIRS, at_least=SHARED_MIN):
+    """Move the blocks shared by the pages under dirs into /assets/;
+    (pages changed, assets written)."""
+    pages = []
+    for base, _dirs, files in os.walk(site_dir):
+        rel_base = os.path.relpath(base, site_dir).replace(os.sep, "/")
+        if not dirs.search(rel_base + "/"):
+            continue
+        pages += [os.path.join(base, n) for n in sorted(files) if n.endswith(".html")]
+    seen = {}
+    for path in pages:
+        with open(path, encoding="utf-8") as handle:
+            for h in {_digest(m.group(2)) for m in _BLOCK.finditer(handle.read()) if len(m.group(2)) >= SHARED_BYTES}:
+                seen[h] = seen.get(h, 0) + 1
+    shared = {h for h, n in seen.items() if n >= at_least}
+    if not shared:
+        return 0, 0
+    os.makedirs(os.path.join(site_dir, ASSETS), exist_ok=True)
+    written, changed = set(), 0
+
+    def swap(m):
+        kind, body = m.group(1), m.group(2)
+        if len(body) < SHARED_BYTES:
+            return m.group(0)
+        h = _digest(body)
+        if h not in shared:
+            return m.group(0)
+        name = "{0}.{1}".format(h, "css" if kind == "style" else "js")
+        if name not in written:
+            with open(os.path.join(site_dir, ASSETS, name), "w", encoding="utf-8") as handle:
+                handle.write(body)
+            written.add(name)
+        if kind == "style":
+            return '<link rel="stylesheet" href="/{0}/{1}" data-cgo-ext>'.format(ASSETS, name)
+        return '<script src="/{0}/{1}" data-cgo-ext></script>'.format(ASSETS, name)
+
+    for path in pages:
+        with open(path, encoding="utf-8") as handle:
+            page = handle.read()
+        out = _BLOCK.sub(swap, page)
+        if out != page:
+            with open(path, "w", encoding="utf-8") as handle:
+                handle.write(out)
+            changed += 1
+    return changed, len(written)
 
 
 # What the deploy uploads (21 October 2026, member profiles for every country):
@@ -82,7 +152,7 @@ def size_line(site_dir):
     line = "deploy size: {0:,} file(s), {1:.1f} MB (Vercel limit {2:,.0f} MB of source on Pro)".format(
         files, size / 1e6, SIZE_LIMIT / 1e6)
     if size >= WARN_BYTES:
-        line = "[gap] " + line + ": near the limit, see src/country_pages.py PROFILE_PAGES"
+        line = "[gap] " + line + ": near the limit; the biggest part is the Politician Profiles (src/politicians.py VOTES_JS, externalise above)"
     return line
 
 
@@ -91,6 +161,8 @@ def main(argv=None):
     site = argv[0] if argv else os.path.join(ROOT, "partner_site")
     wrapped, already = wrap_site(site)
     print("wrap-site: {0} page(s) given the sidebar, {1} already had it".format(wrapped, already))
+    changed, assets = externalise(site)
+    print("wrap-site: {0} profile page(s) link {1} shared style and script file(s) in /{2}/".format(changed, assets, ASSETS))
     print(size_line(site))
     return 0
 

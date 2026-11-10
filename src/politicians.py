@@ -34,6 +34,7 @@ Read-only on the store. No fetch, no AI call.
 from __future__ import annotations
 
 import datetime
+import hashlib
 import html
 import json
 import os
@@ -592,6 +593,48 @@ PAGE_CSS = """
 """
 
 PAGE_JS = r"""
+/* ppRender: the Votes tab's cards and the Timeline's rows from the chamber's
+   vote list (PP_VDB, votes.js) and the member's rows (PP_ME); src/politicians.py
+   render() is the same in Python. */
+function ppRender(me, db) {
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#x27;'); }
+  var groups = Object.create(null), order = [], items = [];
+  me.v.forEach(function (r) {
+    var en = db[r[0]]; if (!en) return;
+    var word = me.w[r[1]], party = me.g[r[5]], ver = r[2];
+    var suf = ver === 1 ? ' · with us' : ver === 2 ? ' · against us' : '';
+    var s = {F: 'all' + (ver === 1 ? ' good' : ver === 2 ? ' bad' : '') + (r[3] ? ' reb' : ''),
+             P: party ? esc((en.t ? ' · ' : '') + 'voted as ' + party) : '',
+             R: r[3] ? " · against their group's majority" : '', C: ver === 1 ? 'good' : ver === 2 ? 'bad' : '',
+             B: esc(word) + suf, A: r[4] ? '*' : '', W: esc(word) + suf};
+    function fill(t) { return t.replace(/\{([FPRCBAW])\}/g, function (m, k) { return k in s ? s[k] : m; }); }
+    if (!(en.b in groups)) { groups[en.b] = []; order.push(en.b); }
+    groups[en.b].push([en, fill(en.r)]);
+    items.push([en.i, en.m, fill(en.l)]);
+  });
+  var cards = '';
+  order.forEach(function (bill) {
+    var rows = groups[bill], status = '';
+    for (var i = 0; i < rows.length; i++) if (rows[i][0].o) { status = rows[i][0].o; break; }
+    cards += '<div class="pp-bill"><div class="bh"><b>' + bill + '</b><span>' + rows.length + ' vote' + (rows.length === 1 ? '' : 's') + '</span></div>' +
+      (status ? '<p class="pp-out">' + status + '</p>' : '') + rows.map(function (x) { return x[1]; }).join('') + (me.q[bill] || '') + '</div>';
+  });
+  items = items.concat(me.tl.map(function (x) { return x.slice(); }));
+  items.sort(function (a, b) { var x = a[0] || '', y = b[0] || ''; return x < y ? 1 : x > y ? -1 : 0; });
+  var body = '', month = null;
+  items.forEach(function (it) {
+    var m = (it[0] || '').slice(0, 7);
+    if (m !== month) { month = m; body += '<div class="pp-tlm" data-m>' + it[1] + '</div>'; }
+    body += it[2];
+  });
+  return [cards, body || '<p class="pp-empty">Nothing tracked yet.</p>'];
+}
+(function(){ var me = window.PP_ME; if (!me) return;
+  var vb = document.getElementById('pp-vbody'), tb = document.getElementById('pp-tlbody');
+  if (!window.PP_VDB) { var miss = '<p class="pp-empty">The votes did not load: reload the page.</p>';
+    if (vb) vb.innerHTML = miss; if (tb) tb.innerHTML = miss; return; }
+  var out = ppRender(me, window.PP_VDB);
+  if (vb) vb.innerHTML = out[0]; if (tb) tb.innerHTML = out[1]; })();
 (function(){ document.addEventListener('click', function(ev){ var b = ev.target.closest('#pp-tlf [data-tl]'); if (!b) return;
   var k = b.dataset.tl; [].forEach.call(document.querySelectorAll('#pp-tlf button'), function(x){ x.classList.toggle('on', x === b); });
   [].forEach.call(document.querySelectorAll('.pp-tl'), function(r){ if (r.closest('[data-pane="timeline"]')) r.hidden = k !== 'all' && r.dataset.k !== k; });
@@ -666,37 +709,6 @@ def _votes_tab(person, ch):
             stage=e(stage), areas=e(" · " + ", ".join(areas)) if areas else "") for d, title, stage, u, areas in ch["live"])
     live_html = ('<div class="pp-live"><span class="lh">● Live now · Bills still before the {0}</span>{1}</div>'.format(e(ch["parliament"]), live)
                  if live else "")
-    groups, order = {}, []
-    for v in votes:
-        if v["bill"] not in groups:
-            groups[v["bill"]] = []
-            order.append(v["bill"])
-        groups[v["bill"]].append(v)
-    cards = ""
-    for bill in order:
-        rows = ""
-        for v in groups[bill]:
-            f = ["all"] + (["good"] if v["v"] == "good" else ["bad"] if v["v"] == "bad" else []) + (["reb"] if v["reb"] else [])
-            badge = '{0}{1}'.format(e(v["word"]), " · with us" if v["v"] == "good" else " · against us" if v["v"] == "bad" else "")
-            margin = " by {0}".format(abs(v["y"] - v["n"])) if v["y"] is not None and v["n"] is not None and v["res"] else ""
-            tally = " · ".join(x for x in (((v["res"] or "") + margin), ("{0} to {1}".format(v["y"], v["n"]) if v["y"] is not None else ""),
-                                           (v.get("whip") or ("Whip not recorded" if "whip" in v else ""))) if x)
-            rows += ('<div class="pp-st" data-f="{f}"><span class="d">{d}</span><span>{stage}{link}<small>{tally}{party}{reb}</small>{ctx}</span>'
-                     '<span class="pp-v {cls}">{badge}{auto}</span></div>').format(
-                f=" ".join(f), d=e(_day(v["d"])), stage=e(v["stage"]),
-                link=' <a href="{0}" target="_blank" rel="noopener">↗</a>'.format(e(v["u"])) if v.get("u") else "",
-                tally=e(tally), party=e((" · " if tally else "") + "voted as " + v["party"]) if v["party"] else "",
-                reb=" · against their group's majority" if v["reb"] else "", cls=v["v"] or "", badge=badge,
-                ctx='<small class="ctx">{0}</small>'.format(e(v["ctx"])) if v.get("ctx") else "",
-                auto="*" if v["auto"] else "")
-        status = next((v["status"] for v in groups[bill] if v.get("status")), "")
-        quotes = [q for q in person.get("said") or [] if q[2] and (q[2] == bill or q[2].startswith(bill) or bill.startswith(q[2]))]
-        rows += "".join('<div class="pp-bq">“{0}”<small>{1}{2}</small></div>'.format(
-            e(q[0]), e(_day(q[1])), ' · <a href="/debate-packs/{0}.html#quotes">Debate pack</a>'.format(e(q[3])) if q[3] else "")
-            for q in quotes[:2])
-        cards += '<div class="pp-bill"><div class="bh"><b>{0}</b><span>{1} vote{2}</span></div>{4}{3}</div>'.format(
-            e(bill), len(groups[bill]), "" if len(groups[bill]) == 1 else "s", rows,
-            '<p class="pp-out">{0}</p>'.format(e(status)) if status else "")
     years = sorted({(v["d"] or "")[:4] for v in votes if v["d"]})
     span = "" if not years else (years[0] if years[0] == years[-1] else "{0} to {1}".format(years[0], years[-1]))
     filt = ('<div class="pp-filt"><button class="on" data-f="all">All<em>{0}</em></button><button data-f="good">With us<em>{1}</em></button>'
@@ -706,7 +718,9 @@ def _votes_tab(person, ch):
     if person.get("slug") == "mps" and (person.get("party") or "").startswith("Sinn F"):
         empty = "Sinn Féin MPs don't take their seats at Westminster, so they never vote there."
     empty = ch.get("votes_empty") or empty               # a country with no roll calls (Uruguay)
-    body = (filt + cards) if votes else '<p class="pp-empty">' + empty + '</p>'
+    # The cards themselves are drawn in the browser from the chamber's vote
+    # list (VOTES_JS) and the member's own rows (PP_ME): see render().
+    body = (filt + VOTES_SLOT) if votes else '<p class="pp-empty">' + empty + '</p>'
     note = "" if ch.get("votes_empty") else ('<p class="pp-note">The divisions, positions and verdicts are the {0} vote page\'s own (<a href="{1}">every division</a>). '
             '{2}</p>').format(e(ch["parliament"]), ch.get("votes_page") or VOTE_PAGE.get(ch["code"], "/{0}-votes.html".format(ch["code"])),
                               "* An automatic verdict from our settled positions, not signed off." if person["auto"] else "")
@@ -825,11 +839,12 @@ def positions(person):
     return out
 
 
-def timeline(person, ch):
+def timeline(person, ch, votes=True):
     """[(date, kind, label, text, url)] newest first: votes, speeches, questions,
-    EDMs, committee seats and posts, elections (T1; H1 folded in)."""
+    EDMs, committee seats and posts, elections (T1; H1 folded in). votes=False
+    leaves the votes out (the page draws those from the chamber's list)."""
     out = []
-    for v in person["votes"]:
+    for v in person["votes"] if votes else ():
         out.append((v["d"] or "", "vote", "Vote", "{0}, {1}: {2}{3}".format(v["bill"], v["stage"], v["word"],
                     " · with us" if v["v"] == "good" else " · against us" if v["v"] == "bad" else ""), v.get("u")))
     for kind, label in (("debate", "Speech"), ("pq", "Question"), ("edm", "EDM")):
@@ -865,20 +880,150 @@ def _timeline_tab(person, ch):
              ("post", "Committees and posts"), ("election", "Elections")]
     have = {k for _d, k, *_r in items}
     chips = "".join('<button data-tl="{0}" class="{1}">{2}</button>'.format(k, "on" if k == "all" else "", e(l)) for k, l in kinds if k == "all" or k in have)
-    body, month = "", None
-    for it in items:
-        m = (it[0] or "")[:7]
-        if m != month:
-            month = m
-            try:
-                body += '<div class="pp-tlm" data-m>{0}</div>'.format(e(datetime.date.fromisoformat(m + "-01").strftime("%B %Y")))
-            except ValueError:
-                body += '<div class="pp-tlm" data-m>Undated</div>'
-        body += _tl_rows([it])
-    return ('<section data-pane="timeline"><div class="pp-panel"><div class="pp-filt" id="pp-tlf">' + chips + '</div>' +
-            (body or '<p class="pp-empty">Nothing tracked yet.</p>') +
+    return ('<section data-pane="timeline"><div class="pp-panel"><div class="pp-filt" id="pp-tlf">' + chips + '</div>' + TIMELINE_SLOT +
             '<p class="pp-note">Everything the monitor has tracked for this member on our issues, newest first: votes, speeches, questions, '
             'EDMs, committee seats, posts and elections.</p></div></section>')
+
+
+# ------------------------------------------------- one vote list per chamber
+#
+# 10 November 2026 (Chris: "Go ahead with A and C"). A profile used to print
+# every vote's title, link and tally in full, twice (the Votes tab and the
+# Timeline), and every member of a chamber carried the same titles: 1.1
+# million timeline rows and 1.8 GB of pages against Vercel's 1 GB. Now each
+# chamber's folder has one vote list (VOTES_JS: window.PP_VDB, {id: entry})
+# whose entries hold everything shared by the whole chamber as HTML with
+# slots, and a page carries only its member's rows (window.PP_ME): the vote's
+# id, how they voted, the verdict, rebel and automatic marks and the group
+# they voted as. The browser fills the slots (PAGE_JS ppRender); render()
+# below is the same in Python, for the tests, which hold the two together.
+VOTES_JS = "votes.js"
+VOTES_SLOT = '<div id="pp-vbody"></div>'
+TIMELINE_SLOT = '<div id="pp-tlbody"></div>'
+_SLOT = re.compile(r"\{([FPRCBAW])\}")
+REBEL = " · against their group's majority"
+
+
+def _month(iso):
+    try:
+        return datetime.date.fromisoformat((iso or "")[:7] + "-01").strftime("%B %Y")
+    except ValueError:
+        return "Undated"
+
+
+def vote_entry(v):
+    """(id, entry) of a vote: what every member of the chamber shares, with
+    slots for the member's own part. F: filter keys, P: "voted as" group,
+    R: rebel mark, C: verdict class, B: badge, A: automatic mark, W: the
+    timeline's how they voted."""
+    margin = " by {0}".format(abs(v["y"] - v["n"])) if v.get("y") is not None and v.get("n") is not None and v.get("res") else ""
+    tally = " · ".join(x for x in (((v.get("res") or "") + margin), ("{0} to {1}".format(v["y"], v["n"]) if v.get("y") is not None else ""),
+                                   (v.get("whip") or ("Whip not recorded" if "whip" in v else ""))) if x)
+    row = ('<div class="pp-st" data-f="{{F}}"><span class="d">{d}</span><span>{stage}{link}<small>{tally}{{P}}{{R}}</small>{ctx}</span>'
+           '<span class="pp-v {{C}}">{{B}}{{A}}</span></div>').format(
+        d=e(_day(v["d"])), stage=e(v["stage"]),
+        link=' <a href="{0}" target="_blank" rel="noopener">↗</a>'.format(e(v["u"])) if v.get("u") else "",
+        tally=e(tally), ctx='<small class="ctx">{0}</small>'.format(e(v["ctx"])) if v.get("ctx") else "")
+    text = e("{0}, {1}: ".format(v["bill"], v["stage"])) + "{W}"
+    line = ('<div class="pp-tl" data-k="vote"><span class="d">{0}</span><span class="pp-k vote">Vote</span><span>{1}</span></div>').format(
+        e(_day(v["d"])), '<a href="{0}" target="_blank" rel="noopener">{1}</a>'.format(e(v["u"]), text) if v.get("u") else text)
+    entry = {"i": v["d"] or "", "m": _month(v["d"]), "b": e(v["bill"]), "o": e(v.get("status") or ""),
+             "t": 1 if tally else 0, "r": row, "l": line}
+    vid = hashlib.sha1(json.dumps(entry, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()[:10]
+    return vid, entry
+
+
+def member_votes(person, ch, vdb):
+    """The page's own data (window.PP_ME), adding the member's votes to the
+    chamber's list vdb ({id: entry})."""
+    words, groups, rows = [], [], []
+    for v in person["votes"]:
+        vid, entry = vote_entry(v)
+        vdb[vid] = entry
+        word, party = v.get("word") or "", v.get("party") or ""
+        if word not in words:
+            words.append(word)
+        if party not in groups:
+            groups.append(party)
+        rows.append([vid, words.index(word), {"good": 1, "bad": 2}.get(v["v"], 0), 1 if v["reb"] else 0,
+                     1 if v["auto"] else 0, groups.index(party)])
+    quotes = {}
+    for bill in dict.fromkeys(v["bill"] for v in person["votes"]):
+        said = [q for q in person.get("said") or [] if q[2] and (q[2] == bill or q[2].startswith(bill) or bill.startswith(q[2]))]
+        if said:
+            quotes[e(bill)] = "".join('<div class="pp-bq">“{0}”<small>{1}{2}</small></div>'.format(
+                e(q[0]), e(_day(q[1])), ' · <a href="/debate-packs/{0}.html#quotes">Debate pack</a>'.format(e(q[3])) if q[3] else "")
+                for q in said[:2])
+    others = [[d, _month(d), _tl_rows([(d, k, lab, t, u)])] for d, k, lab, t, u in timeline(person, ch, votes=False)]
+    return {"w": words, "g": groups, "v": rows, "q": quotes, "tl": others}
+
+
+def render(me, vdb):
+    """(the Votes tab's cards, the Timeline's rows) of a page's data, exactly
+    as PAGE_JS's ppRender draws them in the browser."""
+    groups, order, items = {}, [], []
+    for vid, wi, ver, reb, auto, gi in me["v"]:
+        en = vdb.get(vid)
+        if not en:
+            continue
+        word, party = me["w"][wi], me["g"][gi]
+        suf = " · with us" if ver == 1 else " · against us" if ver == 2 else ""
+        slots = {"F": "all" + (" good" if ver == 1 else " bad" if ver == 2 else "") + (" reb" if reb else ""),
+                 "P": e((" · " if en["t"] else "") + "voted as " + party) if party else "",
+                 "R": REBEL if reb else "", "C": "good" if ver == 1 else "bad" if ver == 2 else "",
+                 "B": e(word) + suf, "A": "*" if auto else "", "W": e(word) + suf}
+        fill = lambda t: _SLOT.sub(lambda m: slots.get(m.group(1), m.group(0)), t)    # noqa: E731
+        if en["b"] not in groups:
+            groups[en["b"]] = []
+            order.append(en["b"])
+        groups[en["b"]].append((en, fill(en["r"])))
+        items.append([en["i"], en["m"], fill(en["l"])])
+    cards = ""
+    for bill in order:
+        rows = groups[bill]
+        status = next((en["o"] for en, _r in rows if en["o"]), "")
+        cards += ('<div class="pp-bill"><div class="bh"><b>{0}</b><span>{1} vote{2}</span></div>{3}{4}{5}</div>').format(
+            bill, len(rows), "" if len(rows) == 1 else "s", '<p class="pp-out">{0}</p>'.format(status) if status else "",
+            "".join(r for _en, r in rows), me["q"].get(bill, ""))
+    items = sorted(items + [list(x) for x in me["tl"]], key=lambda r: r[0] or "", reverse=True)
+    body, month = "", None
+    for iso, label, row in items:
+        if (iso or "")[:7] != month:
+            month = (iso or "")[:7]
+            body += '<div class="pp-tlm" data-m>{0}</div>'.format(label)
+        body += row
+    return cards, body or '<p class="pp-empty">Nothing tracked yet.</p>'
+
+
+def votes_script(vdb):
+    """The chamber's vote list, for VOTES_JS."""
+    return ("/* The chamber's votes for its Politician Profiles (src/politicians.py). Rebuilt with every build. */\n"
+            "window.PP_VDB = " + js(vdb, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + ";\n")
+
+
+def read_votes(folder):
+    """The vote list a chamber's folder holds ({} when none)."""
+    try:
+        with open(os.path.join(folder, VOTES_JS), encoding="utf-8") as handle:
+            text = handle.read()
+    except OSError:
+        return {}
+    return json.loads(text[text.index("=") + 1:].strip().rstrip(";"))
+
+
+def read_page(path):
+    """A written profile page, expanded with its chamber's vote list (tests)."""
+    with open(path, encoding="utf-8") as handle:
+        return expand(handle.read(), read_votes(os.path.dirname(path)))
+
+
+def expand(page, vdb):
+    """A profile page with its slots filled as the browser fills them (tests)."""
+    m = re.search(r"window\.PP_ME = (.*?);</script>", page, re.S)
+    if not m:
+        return page
+    cards, rows = render(json.loads(m.group(1)), vdb)
+    return page.replace(VOTES_SLOT, cards, 1).replace(TIMELINE_SLOT, rows, 1)
 
 
 def _loyalty_card(person, ch):
@@ -932,8 +1077,11 @@ def _interests_card(person, ch):
 
 
 
-def profile_page(person, ch):
+def profile_page(person, ch, vdb=None):
+    """The member's page; their votes join the chamber's list vdb (a
+    throwaway one when none is given), written beside the pages as VOTES_JS."""
     from src import brand
+    vdb = {} if vdb is None else vdb
     latest = [(v["d"], "vote", "Vote", "{0}, {1}: {2}{3}".format(v["bill"], v["stage"], v["word"],
                " · with us" if v["v"] == "good" else " · against us" if v["v"] == "bad" else ""), None) for v in person["votes"][:8]]
     for kind, _label in EVENT_KINDS:
@@ -978,7 +1126,10 @@ def profile_page(person, ch):
             "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*/" + PAGE_CSS + "</style>"
             "<!--__MEMBER_CARD__--></head><body>"
             '<div id="pp-card"></div>' + bar + body +
-            "<script>window.PP_CARD = " + js(card_input(person, ch), ensure_ascii=False) + ";" + PAGE_JS + "</script></body></html>")
+            '<script src="' + VOTES_JS + '"></script>'
+            "<script>window.PP_CARD = " + js(card_input(person, ch), ensure_ascii=False) + ";window.PP_ME = " +
+            js(member_votes(person, ch, vdb), ensure_ascii=False, separators=(",", ":")) + ";</script>"
+            "<script>" + PAGE_JS + "</script></body></html>")
     return brand.inject(page)
 
 
@@ -1125,11 +1276,14 @@ def write(site_dir, conn, today=None):
     for ch in chambers:
         folder = os.path.join(site_dir, "politicians", ch["slug"])
         os.makedirs(folder, exist_ok=True)
+        vdb = {}
         for person in ch["people"]:
             rel = "politicians/{0}/{1}.html".format(ch["slug"], re.sub(r"[^A-Za-z0-9_-]", "-", person["key"]))
-            page = member_cards.inject(profile_page(person, ch))
+            page = member_cards.inject(profile_page(person, ch, vdb))
             with open(os.path.join(site_dir, rel), "w", encoding="utf-8") as handle:
                 handle.write(home_page.wrap(page, rel))
+        with open(os.path.join(folder, VOTES_JS), "w", encoding="utf-8") as handle:
+            handle.write(votes_script(vdb))
         done[ch["slug"]] = len(ch["people"])
     with open(os.path.join(site_dir, "politicians.html"), "w", encoding="utf-8") as handle:
         handle.write(home_page.wrap(index_page(chambers, site_dir), "politicians.html"))

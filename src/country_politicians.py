@@ -493,11 +493,14 @@ def write(site_dir, conn, today=None, only=None):
         for ch in chambers:
             folder = os.path.join(site_dir, ed, "politicians", ch["slug"])
             os.makedirs(folder, exist_ok=True)
+            vdb = {}                                        # the chamber's one vote list (src/politicians.py VOTES_JS)
             for person in ch["people"]:
                 rel = "{0}/politicians/{1}/{2}.html".format(ed, ch["slug"], page_name(person["key"]))
-                page = member_cards.inject(pol.profile_page(person, ch))
+                page = member_cards.inject(pol.profile_page(person, ch, vdb))
                 with open(os.path.join(site_dir, rel), "w", encoding="utf-8") as handle:
                     handle.write(home_page.wrap(page, rel))
+            with open(os.path.join(folder, pol.VOTES_JS), "w", encoding="utf-8") as handle:
+                handle.write(pol.votes_script(vdb))
             done["{0}/{1}".format(ch["code"], ch["slug"])] = len(ch["people"])
         rel = "{0}/politicians.html".format(ed)
         with open(os.path.join(site_dir, rel), "w", encoding="utf-8") as handle:
