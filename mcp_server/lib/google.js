@@ -48,7 +48,15 @@ function authUrl({ origin, state, nonce }) {
   // A hint to Google's account picker only. The hd CLAIM is what gets verified.
   const doms = allowedDomains();
   if (doms.length === 1) u.searchParams.set('hd', doms[0]);
-  u.searchParams.set('prompt', 'select_account');
+  // offline + consent: Google returns a refresh token for this person, which
+  // rides (encrypted) inside OUR refresh token. Every refresh of a session then
+  // asks Google whether the account is still active (stillActive below), so
+  // suspending or deleting someone's Google account ends their MCP session
+  // within the hour (Chris, 10 Nov 2026, after Carlo Manuali's review). No
+  // regular re-sign-in is needed. consent is what makes Google return the
+  // token every time rather than only on the first sign-in.
+  u.searchParams.set('access_type', 'offline');
+  u.searchParams.set('prompt', 'consent select_account');
   return u.toString();
 }
 
@@ -70,7 +78,36 @@ async function exchangeCode({ origin, code }) {
     e.code = 'GOOGLE_EXCHANGE';
     throw e;
   }
-  return body.id_token;
+  return { idToken: body.id_token, refreshToken: body.refresh_token || null };
+}
+
+// Is the Google account behind this refresh token still active? Google refuses
+// a refresh token (invalid_grant) once the account is suspended or deleted, or
+// an admin or the person revokes the app's access. Returns 'active', 'revoked',
+// or 'unavailable' (Google could not be asked: network or 5xx). Only the token
+// endpoint is used; the access token it returns is discarded.
+async function stillActive(refreshToken) {
+  let res;
+  try {
+    res = await fetch(TOKEN_URL(), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({
+        refresh_token: refreshToken,
+        client_id: process.env.GOOGLE_CLIENT_ID,
+        client_secret: process.env.GOOGLE_CLIENT_SECRET,
+        grant_type: 'refresh_token',
+      }),
+      signal: AbortSignal.timeout(5000),
+    });
+  } catch (e) { return 'unavailable'; }
+  if (res.ok) return 'active';
+  const body = await res.json().catch(() => ({}));
+  if (res.status === 400 || res.status === 401) {
+    console.warn(JSON.stringify({ at: new Date().toISOString(), event: 'google_refresh_refused', error: body.error || res.status }));
+    return 'revoked';
+  }
+  return 'unavailable';
 }
 
 // Google's signing keys, cached for an hour. Keys rotate every few days; an
@@ -130,4 +167,4 @@ async function verifyIdToken(idToken, { nonce }) {
   return { email, sub: claims.sub };
 }
 
-module.exports = { configured, allowedDomains, authUrl, exchangeCode, verifyIdToken, callbackUrl };
+module.exports = { configured, allowedDomains, authUrl, exchangeCode, verifyIdToken, callbackUrl, stillActive };

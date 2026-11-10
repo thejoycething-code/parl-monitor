@@ -563,6 +563,55 @@ const ping = { jsonrpc: '2.0', id: 1, method: 'ping' };
       bad['x-frame-options'] === 'DENY' && !!bad['content-security-policy']);
   }
 
+  console.log('\nPer-person quota and the call log (Carlo Manuali, 10 Nov)\n');
+
+  {
+    const { sign } = require(path.join(ROOT, 'lib', 'oauth.js'));
+    const saved = process.env.MCP_TOKENS;
+    const BOB = 'cgo_Zm5Wq8tRx2NpKv6yLd4H';
+    const CAROL = 'cgo_Pq7Lx3VnW9kTz2RbM6Hd';
+    process.env.MCP_TOKENS = `alice:${STRONG},bob:${BOB},desk:${CAROL}`;
+    const EXPECT = { iss: `http://localhost:${PORT}`, aud: `http://localhost:${PORT}/api/mcp` };
+    const oauthFor = (who) => sign({ typ: 'access', scope: 'mcp', who, ...EXPECT }, 3600);
+    const alice = oauthFor('alice');
+    const bob = oauthFor('bob');
+    check('two OAuth access tokens share their first 24 characters (the JWT header)',
+      alice.slice(0, 24) === bob.slice(0, 24));
+
+    // Spend alice's whole minute: 80 pings in batches of 20.
+    const batch = Array.from({ length: 20 }, (_, i) => ({ jsonrpc: '2.0', id: i + 1, method: 'ping' }));
+    let aliceLimited = false;
+    for (let i = 0; i < 4; i++) {
+      if ((await call(batch, alice, '198.51.100.60')).status === 429) aliceLimited = true;
+    }
+    check('one person who spends their minute is throttled', aliceLimited);
+    check('another person signed in through OAuth is not: the quota is per person',
+      (await call(ping, bob, '198.51.100.61')).status === 200);
+
+    // The log names the caller and says whether it is a person or a machine,
+    // and keeps the SQL of query_sql only.
+    const lines = [];
+    const orig = console.log;
+    console.log = (...a) => { lines.push(a.join(' ')); };
+    try {
+      await call({ jsonrpc: '2.0', id: 1, method: 'tools/call', params: { name: 'query_sql', arguments: { sql: 'select 1 as probe' } } }, CAROL, '198.51.100.62');
+      await call({ jsonrpc: '2.0', id: 2, method: 'tools/call', params: { name: 'find_members', arguments: { name: 'secret search' } } }, CAROL, '198.51.100.62');
+    } finally { console.log = orig; }
+    const entries = lines.map((l) => { try { return JSON.parse(l); } catch (e) { return null; } })
+      .filter((e) => e && e.event === 'tools/call');
+    const sqlEntry = entries.find((e) => e.tool === 'query_sql');
+    const findEntry = entries.find((e) => e.tool === 'find_members');
+    check('a machine credential is logged by name as a machine',
+      !!sqlEntry && sqlEntry.who === 'desk' && sqlEntry.kind === 'machine', JSON.stringify(sqlEntry));
+    check('query_sql is logged with its SQL text', !!sqlEntry && sqlEntry.sql === 'select 1 as probe');
+    check('other tools are logged without their arguments',
+      !!findEntry && !('sql' in findEntry) && !JSON.stringify(findEntry).includes('secret search'));
+    const { identityKind } = handler;
+    check('a Google email is logged as a person', identityKind('someone@citizengo.net') === 'person');
+
+    process.env.MCP_TOKENS = saved;
+  }
+
   console.log('\nFail closed (F1)\n');
 
   {

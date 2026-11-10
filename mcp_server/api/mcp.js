@@ -116,6 +116,14 @@ async function tokenIdentity(supplied, expect) {
   }
 }
 
+// A person signs in with Google and is named by their email; anything else
+// that gets in is a named machine credential (pm_access_tokens or MCP_TOKENS),
+// such as the organic connector's Parliament feed.
+function identityKind(who) {
+  if (who === 'anonymous') return 'anonymous';
+  return String(who).includes('@') ? 'person' : 'machine';
+}
+
 function getStore() {
   const url = process.env.SUPABASE_URL;
   const key = process.env.SUPABASE_SERVICE_KEY;
@@ -270,7 +278,12 @@ module.exports = async function handler(req, res) {
   // an egress range, so an IP key would throttle every user together - and on the
   // source when there is not. Without this, anonymous callers would share a
   // single bucket and throttle each other.
-  const quotaKey = supplied ? supplied.slice(0, 24) : `anon:${source}`;
+  //
+  // Keyed on WHO, not on the credential's opening characters (10 Nov 2026). It
+  // used to be supplied.slice(0, 24), and every OAuth access token is a JWT
+  // whose first 24 characters are the same header, so all signed-in people
+  // shared one bucket of sixty calls a minute instead of having one each.
+  const quotaKey = identity ? `who:${identity}` : `anon:${source}`;
   if (rateLimited(quotaKey, messages.length)) {
     res.setHeader('Retry-After', '60');
     res.status(429).json(rpcError(null, -32002,
@@ -283,14 +296,23 @@ module.exports = async function handler(req, res) {
   // read-only, and adding a database write per request would cost latency on
   // every call to answer a question that is asked rarely.
   //
-  // Records WHICH TOOL, never the arguments or the result - a search query can
-  // itself be sensitive, and the point is accountability, not surveillance.
+  // Records WHICH TOOL and whether a person or a machine called it, never the
+  // arguments or the result - a search query can itself be sensitive, and the
+  // point is accountability, not surveillance. The one exception is query_sql.
   for (const msg of messages) {
     if (msg && msg.method === 'tools/call') {
       const tool = msg.params && msg.params.name;
-      console.log(JSON.stringify({
-        at: new Date().toISOString(), who, tool, event: 'tools/call',
-      }));
+      const entry = {
+        at: new Date().toISOString(), who, kind: identityKind(who), tool, event: 'tools/call',
+      };
+      // query_sql is the one tool that can read anything, so its SQL is kept
+      // (Carlo Manuali's review, 10 Nov 2026). Capped, so one call cannot fill
+      // the log.
+      if (tool === 'query_sql') {
+        const sql = msg.params.arguments && msg.params.arguments.sql;
+        entry.sql = String(sql || '').slice(0, 4000);
+      }
+      console.log(JSON.stringify(entry));
     }
   }
 
@@ -307,3 +329,4 @@ module.exports = async function handler(req, res) {
 
 // Exposed so the suite can prove the production override without a redeploy.
 module.exports.publicAccess = publicAccess;
+module.exports.identityKind = identityKind;

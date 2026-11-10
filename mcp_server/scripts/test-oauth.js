@@ -67,6 +67,8 @@ function mintIdToken(code) {
   const sig = crypto.sign('RSA-SHA256', Buffer.from(`${h}.${c}`), key);
   return `${h}.${c}.${b64url(sig)}`;
 }
+// What the mock Google says about refresh tokens.
+const googleRevoked = new Set(); let googleDown = false; let googleRefreshCalls = 0;
 const gmock = http.createServer(async (req, res) => {
   const url = new URL(req.url, GORIGIN);
   if (url.pathname === '/certs') { res.setHeader('Content-Type', 'application/json'); return res.end(JSON.stringify({ keys: [GJWK] })); }
@@ -74,9 +76,16 @@ const gmock = http.createServer(async (req, res) => {
     let raw = ''; for await (const ch of req) raw += ch;
     const body = Object.fromEntries(new URLSearchParams(raw));
     res.setHeader('Content-Type', 'application/json');
-    if (body.client_secret !== 'test-secret' || body.grant_type !== 'authorization_code') { res.statusCode = 401; return res.end(JSON.stringify({ error: 'invalid_client' })); }
+    if (body.client_secret !== 'test-secret') { res.statusCode = 401; return res.end(JSON.stringify({ error: 'invalid_client' })); }
+    if (body.grant_type === 'refresh_token') {
+      googleRefreshCalls++;
+      if (googleDown) { res.statusCode = 503; return res.end(JSON.stringify({ error: 'backend_error' })); }
+      if (googleRevoked.has(body.refresh_token)) { res.statusCode = 400; return res.end(JSON.stringify({ error: 'invalid_grant' })); }
+      return res.end(JSON.stringify({ access_token: 'y', token_type: 'Bearer', expires_in: 3599 }));
+    }
+    if (body.grant_type !== 'authorization_code') { res.statusCode = 400; return res.end(JSON.stringify({ error: 'unsupported_grant_type' })); }
     if (body.code === 'exchangefail') { res.statusCode = 400; return res.end(JSON.stringify({ error: 'invalid_grant' })); }
-    return res.end(JSON.stringify({ id_token: mintIdToken(body.code), access_token: 'x', token_type: 'Bearer' }));
+    return res.end(JSON.stringify({ id_token: mintIdToken(body.code), access_token: 'x', token_type: 'Bearer', refresh_token: `google-rt-${body.code}` }));
   }
   res.statusCode = 404; res.end('mock: no route');
 });
@@ -168,7 +177,19 @@ async function main() {
   const noPkce = await fetch(`${ORIGIN}/api/oauth/authorize?client_id=x&redirect_uri=${encodeURIComponent('https://claude.ai/api/mcp/auth_callback')}`);
   check('authorize refuses without PKCE', noPkce.status === 400, `HTTP ${noPkce.status}`);
   const consent = await fetch(`${ORIGIN}/api/oauth/authorize?${authQ}`);
-  check('consent page renders', consent.status === 200 && /access token/i.test(await consent.text()));
+  const consentText = await consent.text();
+  check('consent page renders with Google sign-in', consent.status === 200 && /Continue with Google/.test(consentText));
+  // Carlo Manuali's review, 10 Nov 2026: with Google on, no token reaches a
+  // person's session. No field on the page, and a token posted anyway is refused.
+  check('with Google on, the page has no token field', !/team_token|access token/i.test(consentText));
+  check('and does not describe post performance figures (the organic connector\'s wording)', !/post performance/i.test(consentText));
+  const tokWithGoogle = await fetch(`${ORIGIN}/api/oauth/authorize?${authQ}`, { method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body: new URLSearchParams({ ...Object.fromEntries(authQ), team_token:'pmon_TESTFIXTURE_9Wq4Xz7Rm2LtV5nB' }).toString(), redirect:'manual' });
+  check('with Google on, a valid token posted to the consent form is refused', tokWithGoogle.status === 400 && !tokWithGoogle.headers.get('location'), `HTTP ${tokWithGoogle.status}`);
+
+  // The token form remains for a deployment with Google sign-in off.
+  const savedGoogle = process.env.GOOGLE_CLIENT_ID; delete process.env.GOOGLE_CLIENT_ID;
+  const consentOff = await fetch(`${ORIGIN}/api/oauth/authorize?${authQ}`);
+  check('with Google off, the page asks for an individual access token', consentOff.status === 200 && /access token/i.test(await consentOff.text()));
 
   const wrongTok = await fetch(`${ORIGIN}/api/oauth/authorize?${authQ}`, { method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body: new URLSearchParams({ ...Object.fromEntries(authQ), team_token:'wrong' }).toString(), redirect:'manual' });
   check('wrong team token is refused', wrongTok.status === 401, `HTTP ${wrongTok.status}`);
@@ -177,6 +198,7 @@ async function main() {
   const loc = new URL(ok.headers.get('location'));
   const code = loc.searchParams.get('code');
   check('correct token redirects with a code', ok.status === 302 && !!code && loc.searchParams.get('state')==='xyz', loc.origin + loc.pathname);
+  process.env.GOOGLE_CLIENT_ID = savedGoogle;
 
   console.log('\n5. Token exchange (form-urlencoded, as Claude sends)');
   const badVerifier = await (await fetch(`${ORIGIN}/api/oauth/token`, { method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body: new URLSearchParams({ grant_type:'authorization_code', code, code_verifier:'wrong-verifier', redirect_uri:'https://claude.ai/api/mcp/auth_callback' }).toString() })).json();
@@ -256,6 +278,52 @@ async function main() {
       body: new URLSearchParams({ grant_type: 'refresh_token', refresh_token: gtok.refresh_token }).toString() })).json();
     check('and refreshes', !!gref.access_token);
 
+    // Chris, 10 Nov 2026 (after Carlo Manuali's review): a Google session stays
+    // tied to the Google account. Sign-in asks Google for offline access; the
+    // refresh token rides sealed in ours, and every refresh asks Google.
+    const dec = (t) => JSON.parse(Buffer.from(t.split('.')[1].replace(/-/g,'+').replace(/_/g,'/'), 'base64').toString('utf8'));
+    check('sign-in asks Google for offline access with consent',
+      gloc.searchParams.get('access_type') === 'offline' && /consent/.test(gloc.searchParams.get('prompt') || ''));
+    const g1 = dec(gtok.refresh_token);
+    check('the Google refresh token rides sealed, never in clear', !!g1.grt && !JSON.stringify(g1).includes('google-rt-'));
+    check('and a session that carries it has no seven-day cap', !('auth_time' in g1));
+    const callsBefore = googleRefreshCalls;
+    const g2ref = await (await fetch(`${ORIGIN}/api/oauth/token`, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ grant_type: 'refresh_token', refresh_token: gref.refresh_token }).toString() })).json();
+    check('each refresh asks Google whether the account is still active', !!g2ref.access_token && googleRefreshCalls === callsBefore + 1, g2ref.error);
+    googleDown = true;
+    const downRes = await fetch(`${ORIGIN}/api/oauth/token`, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ grant_type: 'refresh_token', refresh_token: g2ref.refresh_token }).toString() });
+    const down = await downRes.json();
+    check('if Google cannot be reached, nothing is issued (503, try again)', downRes.status === 503 && down.error === 'temporarily_unavailable' && !down.access_token, `HTTP ${downRes.status}`);
+    googleDown = false;
+    googleRevoked.add('google-rt-ok');
+    const gone = await (await fetch(`${ORIGIN}/api/oauth/token`, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ grant_type: 'refresh_token', refresh_token: g2ref.refresh_token }).toString() })).json();
+    check('once Google refuses (account suspended or deleted), the session cannot be renewed', gone.error === 'invalid_grant', gone.error);
+    googleRevoked.delete('google-rt-ok');
+    {
+      const { sign: osign0 } = require('../lib/oauth.js');
+      const forged = osign0({ ...g1, grt: g1.grt.slice(0, -4) + 'AAAA', iat: undefined, exp: undefined, jti: undefined }, 3600);
+      const bad = await (await fetch(`${ORIGIN}/api/oauth/token`, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams({ grant_type: 'refresh_token', refresh_token: forged }).toString() })).json();
+      check('a tampered sealed token is refused', bad.error === 'invalid_grant', bad.error);
+    }
+    // Without a Google refresh token (Google sent none, or an older session),
+    // the session ends seven days after the Google sign-in.
+    {
+      const { sign: osign } = require('../lib/oauth.js');
+      const bound = { iss: ORIGIN, aud: `${ORIGIN}/api/mcp` };
+      const stale = osign({ typ: 'refresh', scope: 'mcp', who: 'alice@citizengo.net', auth_time: Math.floor(Date.now() / 1000) - 8 * 86400, ...bound }, 3600);
+      const staleRef = await (await fetch(`${ORIGIN}/api/oauth/token`, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams({ grant_type: 'refresh_token', refresh_token: stale }).toString() })).json();
+      check('a refresh more than seven days after the Google sign-in is refused', staleRef.error === 'invalid_grant', staleRef.error);
+      const legacy = osign({ typ: 'refresh', scope: 'mcp', who: 'alice@citizengo.net', ...bound }, 3600);
+      const legacyRef = await (await fetch(`${ORIGIN}/api/oauth/token`, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams({ grant_type: 'refresh_token', refresh_token: legacy }).toString() })).json();
+      check('an older refresh token without that time counts from its own issue', !!legacyRef.access_token && dec(legacyRef.refresh_token).auth_time > 0, legacyRef.error);
+    }
+
     process.env.MCP_REVOKED_EMAILS = 'Alice@CitizenGO.net';
     const revoked = await fetch(`${ORIGIN}/api/mcp`, { method: 'POST', headers: { ...MCPH, Authorization: `Bearer ${gtok.access_token}` }, body: '{"jsonrpc":"2.0","id":1,"method":"ping"}' });
     check('adding the email to MCP_REVOKED_EMAILS ends the session on the next call (case-insensitive)', revoked.status === 401, `HTTP ${revoked.status}`);
@@ -293,8 +361,10 @@ async function main() {
     await fetch(`${ORIGIN}/api/oauth/authorize?${cq(good)}`);
     check('the document is fetched once and cached per its Cache-Control', cimdHits === 1, `${cimdHits} fetches`);
 
+    const savedG = process.env.GOOGLE_CLIENT_ID; delete process.env.GOOGLE_CLIENT_ID;
     const cpost = await fetch(`${ORIGIN}/api/oauth/authorize?${cq(good)}`, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded', 'x-vercel-forwarded-for': '198.18.7.1' },
       body: new URLSearchParams({ ...Object.fromEntries(cq(good)), team_token: 'pmon_TESTFIXTURE_9Wq4Xz7Rm2LtV5nB' }).toString(), redirect: 'manual' });
+    process.env.GOOGLE_CLIENT_ID = savedG;
     const cloc = new URL(cpost.headers.get('location'));
     check('consent issues a code bound to the URL client_id', cpost.status === 302 && !!cloc.searchParams.get('code'), `HTTP ${cpost.status}`);
     const ctok = await (await fetch(`${ORIGIN}/api/oauth/token`, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
