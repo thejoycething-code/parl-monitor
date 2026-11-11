@@ -357,3 +357,77 @@ class NamedCountsAndDashedRidings(unittest.TestCase):
         self.assertTrue(ok, note)
         self.assertEqual({v["member_key"]: v["position"] for v in votes},
                          {"c": "Yea", "d": "Yea", "a": "Abstain", "b": "Abstain"})
+
+
+class BackfillForms(unittest.TestCase):
+    """More spoken forms from the 2010-2026 backfill (11 November 2026)."""
+
+    COVER = {"speaker": None, "members": [
+        {"key": "a", "name": "Bob McLeod", "riding": "Yellowknife South"},
+        {"key": "b", "name": "Robert McLeod", "riding": "Inuvik Twin Lakes"},
+        {"key": "c", "name": "Kevin O'Reilly", "riding": "Frame Lake"},
+        {"key": "d", "name": "Julie Green", "riding": "Yellowknife Centre"}]}
+
+    def read(self, body):
+        text = "YELLOWKNIFE, NORTHWEST TERRITORIES\n" + body
+        divs = nt.parse_votes(text)
+        res = nt.CoverResolver(self.COVER)
+        got = []
+        for d in divs:
+            votes, ok, note = nt.resolve_division(d, res)
+            self.assertTrue(ok, note)
+            got.append(((d["yeas"], d["nays"], d["abstentions"]),
+                        {v["member_key"]: v["position"] for v in votes}))
+        self.assertEqual(nt.recorded_votes_called(text), len(divs))
+        return got
+
+    def test_committee_votes_for_and_against(self):
+        # 27 February 2014: CHAIRMAN, "Votes are six for, nine against.", "McLeo d".
+        (got,) = self.read("RECORDED VOTE CHAIRMAN (Mr. Bouchard): All those in favour, please stand.\n"
+                           "DEPUTY CLERK OF THE HOUSE (Mr. Schauerte): Mr. O'Reilly, Ms. Green.\n"
+                           "CHAIRMAN (Mr. Bouchard): All those opposed, please stand.\n"
+                           "DEPUTY CLERK OF THE HOUSE (Mr. Schauerte): Mr. McLeo d – Yellowknife South, "
+                           "Mr. McLeod of Inuvik Twin Lakes.\nCHAIRMAN (Mr. Bouchard): Votes are two for, two against.\n"
+                           "---Defeated\n")
+        self.assertEqual(got, ((2, 2, 0), {"c": "Yea", "d": "Yea", "a": "Nay", "b": "Nay"}))
+
+    def test_mixed_case_clerk_and_a_name_printed_twice(self):
+        # 3 March 2016 "Clerk of the House (Mr. Mercer):"; 9 March 2017 O'Reilly twice.
+        (got,) = self.read("MR. SPEAKER: All those in favour, please stand.\nRECORDED VOTE\n"
+                           "Clerk of the House (Mr. Mercer): Mr. O'Reilly, Ms. Green, Mr. O'Reilly.\n"
+                           "MR. SPEAKER: All those opposed, please stand. All those abstaining, please stand.\n"
+                           "All those in favour, 2; opposed, zero; abstentions, zero. The motion is carried\n")
+        self.assertEqual(got, ((2, 0, 0), {"c": "Yea", "d": "Yea"}))
+
+    def test_yes_and_no_with_the_heading_after_the_first_list(self):
+        # 29 October 2026.
+        (got,) = self.read("CHAIRPERSON (Mrs. Yakeleya): All those in favour, please stand.\n"
+                           "DEPUTY CLERK OF THE HOUSE (Mr. Angus Wilson): The Member for Frame Lake. The Membe r "
+                           "for Yellowknife Centre.\nCHAIRPERSON (Mrs. Yakeleya): All those opposed, please stand.\n"
+                           "RECORDED VOTE\nDEPUTY CLERK OF THE HOUSE (Mr. Angus Wilson): The Member for "
+                           "Yellowknife South.\nCHAIRPERSON (Mrs. Yakeleya): All those abstaining, please stand. "
+                           "The results of the recorded vote are yes, 2. No, 1. Abstention, zero. The motion is "
+                           "carried.\n")
+        self.assertEqual(got, ((2, 1, 0), {"c": "Yea", "d": "Yea", "a": "Nay"}))
+
+    def test_split_words_in_the_result(self):
+        # 7 October 2015 "abste ntions", 9 March 2017 "oppos ed".
+        (got,) = self.read("MR. SPEAKER: All those in favour, please stand.\nRECORDED VOTE\n"
+                           "COMMITTEE CLERK TRAINEE (Mrs. Mager): Mr. O'Reilly, Ms. Green.\n"
+                           "MR. SPEAKER: All those opposed, please stand. All those abstaining, please stand.\n"
+                           "COMMITTEE CLERK TRAINEE (Mrs. Mager): Mr. McLeod - Yellowknife South.\n"
+                           "MR. SPEAKER: The results of the recorded vote, 2 in favour; zero oppos ed; one "
+                           "abste ntions. The motion is carried.\n")
+        self.assertEqual(got, ((2, 0, 1), {"c": "Yea", "d": "Yea", "a": "Abstain"}))
+
+    def test_an_unclosed_constituency_on_a_run_together_cover(self):
+        cover = nt.parse_cover("Members of the Legislative Assembly Speaker Hon. Shane Thompson (Nahendeh)  "
+                               "______  Mrs. Jane Weyallon Armstrong (Monfwi)  Mrs. Sheryl Yakeleya (Dehcho\n"
+                               "______ Officers Clerk of the Legislative Assembly Mr. Glen Rutland\n")
+        self.assertEqual([m["riding"] for m in cover["members"]], ["Monfwi", "Dehcho"])
+
+    def test_a_prorogation_ends_the_day(self):
+        from src.ingest import prov_nt_hansard as h
+        body = ("YELLOWKNIFE, NORTHWEST TERRITORIES\nFriday, February 26, 2010\n"
+                "MR. SPEAKER: Please be seated.\n---PROROGATION\nThe House prorogued at 1:15 p.m.\n")
+        self.assertEqual(len(h.parse_day(body)), 1)
