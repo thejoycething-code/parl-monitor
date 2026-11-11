@@ -3390,16 +3390,19 @@
       "sha256": "7878a67dd26d4abd0406eed3f5d52490c4cb98cb1038512ff5640c2624b672d1"
     },
     "2026-11-11": {
-      "bytes": 290386,
+      "bytes": 2070331,
       "feeds": [
+        "hu-gazette",
+        "hu-govdocs",
+        "hu-ministers",
         "us-division-brief",
         "us-record",
         "us-senate-record"
       ],
-      "files": 15,
+      "files": 29,
       "published_by": "local",
-      "published_utc": "2026-11-11T01:40:17Z",
-      "sha256": "dc9e83a9dd7e15564d23ee29d2a08af4b8918aede91e63a6f93ee5750e218a94"
+      "published_utc": "2026-11-11T03:00:52Z",
+      "sha256": "1eec87adf27b307710b8ebfc6446298d85d1f144d6f7c4edb9fac238efd5ac00"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
