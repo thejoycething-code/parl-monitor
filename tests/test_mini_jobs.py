@@ -244,6 +244,14 @@ class OntarioReReadDaysTests(unittest.TestCase):
         src = open(os.path.join(ROOT, "jobs", "prov-backfill.sh"), encoding="utf-8").read()
         self.assertIn("|on-untrusted|untrusted|", src)
 
+    def test_refresh_reaches_both_readers(self):
+        """REFRESH=1 (11 November 2026) passes --refresh to the votes and the
+        speeches backfill, so days read before a reader fix are read again."""
+        src = open(os.path.join(ROOT, "jobs", "prov-backfill.sh"), encoding="utf-8").read()
+        self.assertIn('--since "$SINCE" $refresh_flag', src)
+        self.assertIn('--since "$SPEECHES_SINCE" $refresh_flag', src)
+        self.assertIn("refresh_flag=--refresh", src)
+
 
 if __name__ == "__main__":
     unittest.main()
