@@ -3395,7 +3395,7 @@
       "sha256": "8ffab14ab4db0b720388df6ccb385f0bbe2b86f1060998f47fec86a9d95a8f1e"
     },
     "2026-11-11": {
-      "bytes": 169723551,
+      "bytes": 252173279,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -3442,6 +3442,7 @@
         "prov-nl-speeches",
         "prov-ns-speeches",
         "prov-nt",
+        "prov-nt-speeches",
         "prov-nu",
         "prov-nu-speeches",
         "prov-on-speeches",
@@ -3458,10 +3459,10 @@
         "whatson",
         "wms"
       ],
-      "files": 838,
+      "files": 942,
       "published_by": "local",
-      "published_utc": "2026-11-11T17:05:41Z",
-      "sha256": "09b3161c8d5886ff695ce841bbc0e8c4ac024df89a052fa9840e2a5f9a8f72f6"
+      "published_utc": "2026-11-11T17:19:06Z",
+      "sha256": "aea6478d3cedb6ecf8b278f66c39804b2243a23f4af712d7578e6a4a2506f51e"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
