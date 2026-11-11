@@ -6,6 +6,7 @@ pass for speeches and written questions (22 October 2026).
     python3 tools/ca_stance.py --queue-out /tmp/q.md --limit 20   # for a session
     python3 tools/ca_stance.py --queue-in /tmp/q.md               # apply its stances
     python3 tools/ca_stance.py --report                       # placements so far, offline
+    python3 tools/ca_stance.py --import-rows rows.db          # readings scored on a copy
 
 UK parity (package 'stance', branch ca-judge-stance). Canada's 5CA was read
 from recorded votes only: a speech was "activity, not direction" and a
@@ -77,6 +78,7 @@ import argparse
 import datetime
 import json
 import os
+import sqlite3
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -351,6 +353,46 @@ def queue_in(conn, path, today, log=print, only=None):
     return len(good)
 
 
+def import_rows(conn, path, log=print):
+    """Store readings scored elsewhere against a COPY of this store (11
+    November 2026: Chris had the Air score the backlog beside the Mini, "and
+    merge over"). PATH is a SQLite file holding a `stance` table (ref, stance,
+    why, model, scored_at), cut from that copy. Only a Canadian speech or
+    question reading this store still lacks is taken: one the Mini has read
+    meanwhile keeps the Mini's, an unknown or foreign ref is refused, and a
+    stance outside -2..+2 or not a whole number is refused. The model and the
+    day travel with each row. None if the file has no stance table."""
+    src = sqlite3.connect(path)
+    try:
+        try:
+            rows = src.execute("SELECT ref, stance, why, model, scored_at FROM stance").fetchall()
+        except sqlite3.Error as exc:
+            log("  [gap] import {0} refused: {1}".format(path, exc))
+            return None
+    finally:
+        src.close()
+    open_refs = {ev.ref for ev in evidence(conn)}
+    taken, kept, refused = 0, 0, 0
+    for ref, value, why, model, when in rows:
+        if not isinstance(ref, str) or not ref.startswith((SPEECH.format(""), QUESTION.format(""))):
+            refused += 1
+            continue
+        if ref not in open_refs:
+            kept += 1                     # read here already, or not an item of ours
+            continue
+        if isinstance(value, bool) or not isinstance(value, int) or not -2 <= value <= 2:
+            refused += 1
+            continue
+        conn.execute("INSERT INTO stance (ref, stance, why, model, scored_at) VALUES (?, ?, ?, ?, ?)",
+                     (ref, value, why or "", model or SESSION_MODEL, when or ""))
+        open_refs.discard(ref)
+        taken += 1
+    conn.commit()
+    log("ca-stance: import: {0} reading(s) stored, {1} already read here or not open, "
+        "{2} refused.".format(taken, kept, refused))
+    return taken
+
+
 def report(conn, log=print, top=8):
     """Members and senators with a reading, by average. Read-only."""
     rows = conn.execute(
@@ -369,6 +411,8 @@ def main(argv=None):
     ap.add_argument("--date", default=datetime.date.today().isoformat())
     ap.add_argument("--queue-out", metavar="PATH")
     ap.add_argument("--queue-in", metavar="PATH")
+    ap.add_argument("--import-rows", metavar="PATH",
+                    help="store readings from a SQLite file's stance table (scored on a copy)")
     ap.add_argument("--limit", type=int, default=20)
     ap.add_argument("--pending", action="store_true", help="count what is unscored, offline")
     ap.add_argument("--report", action="store_true", help="the readings so far, offline")
@@ -386,6 +430,8 @@ def main(argv=None):
             return 0
         if args.queue_in:
             return 1 if queue_in(conn, args.queue_in, args.date, only=only) is None else 0
+        if args.import_rows:
+            return 1 if import_rows(conn, args.import_rows) is None else 0
         if args.report:
             report(conn)
             return 0

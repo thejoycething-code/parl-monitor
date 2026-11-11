@@ -154,6 +154,45 @@ class StanceTests(unittest.TestCase):
                          "stance pass +2: Argues against MAID expansion.")
         self.assertEqual([e.ref for e in ca_stance.evidence(self.conn)], ["ca-speech:s0"])
 
+    def _rows(self, tmp, rows, table=True):
+        path = os.path.join(tmp, "rows.db")
+        c = sqlite3.connect(path)
+        if table:
+            c.execute("CREATE TABLE stance (ref TEXT PRIMARY KEY, stance INTEGER, why TEXT, "
+                      "model TEXT, scored_at TEXT)")
+            c.executemany("INSERT INTO stance VALUES (?,?,?,?,?)", rows)
+        c.commit()
+        c.close()
+        return path
+
+    def test_import_rows_takes_only_what_is_still_unread(self):
+        """11 November 2026: readings scored on the Air against a copy are
+        merged into the Mini's store; the Mini's own readings stand."""
+        from src import stance as st
+        st.store_scores(self.conn, [type("R", (), {"ref": "ca-speech:s0", "stance": -1,
+                                                   "why": "the Mini's"})()], TODAY, model="mini")
+        with tempfile.TemporaryDirectory() as tmp:
+            path = self._rows(tmp, [
+                ("ca-speech:s1", 2, "Against MAID expansion.", "claude-code-session", "2026-11-11"),
+                ("ca-speech:s0", 2, "the Air's", "claude-code-session", "2026-11-11"),
+                ("ca-question:45-1/q-1500", 7, "out of range", "claude-code-session", "2026-11-11"),
+                ("pq:123", 1, "not Canadian", "x", "2026-11-11"),
+                ("ca-speech:nope", 1, "no such speech", "x", "2026-11-11"),
+            ])
+            self.assertEqual(ca_stance.import_rows(self.conn, path, log=lambda *a: None), 1)
+            self.assertEqual(ca_stance.import_rows(self.conn, path, log=lambda *a: None), 0)
+        got = ca_stance.readings(self.conn)
+        self.assertEqual(got["ca-speech:s1"][0], 2)
+        self.assertEqual(got["ca-speech:s0"][0], -1)
+        self.assertNotIn("ca-question:45-1/q-1500", got)
+        row = self.conn.execute("SELECT model, scored_at FROM stance WHERE ref='ca-speech:s1'").fetchone()
+        self.assertEqual(tuple(row), ("claude-code-session", "2026-11-11"))
+
+    def test_import_rows_refuses_a_file_without_a_stance_table(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = self._rows(tmp, [], table=False)
+            self.assertIsNone(ca_stance.import_rows(self.conn, path, log=lambda *a: None))
+
     def test_another_judges_file_is_refused(self):
         with tempfile.TemporaryDirectory() as tmp:
             q = os.path.join(tmp, "queue.md")
@@ -252,6 +291,8 @@ class JobTests(unittest.TestCase):
         self.assertIn("tools/collector_budget.sh", text)
         self.assertLess(text.index("session_judge.sh"), text.index("tools/ca_5ca.py --all"))
         self.assertLess(text.index("tools/ca_5ca.py --all"), text.index("db_state.py --push"))
+        # A merge from another machine comes first, then the usual reading.
+        self.assertLess(text.index('--import-rows "$CA_SB_IMPORT"'), text.index("bash tools/session_judge.sh"))
         import plistlib
         with open(os.path.join(ROOT, "ops", "launchd",
                                "net.citizengo.parlmonitor.ca-stance-backfill.plist"), "rb") as fh:

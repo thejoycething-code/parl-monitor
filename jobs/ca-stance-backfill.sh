@@ -23,6 +23,14 @@
 #                        All 12 draw on the Mini's one plan allowance: when
 #                        it runs out a chunk reads nothing and the job stops
 #                        with a [gap], and the next night goes on.
+#     CA_SB_IMPORT=PATH  first store readings scored on ANOTHER machine
+#                        against a copy of this store (11 November 2026: the
+#                        Air read the backlog beside the Mini; Chris, "merge
+#                        over"): a SQLite file with a `stance` table, read by
+#                        tools/ca_stance.py --import-rows, which takes only
+#                        readings this store still lacks. Then the job goes
+#                        on as usual: it reads what is left, rebuilds the
+#                        sheets and publishes. CA_SB_CHUNK=0 imports only.
 #
 # WHY. Canada's recorded divisions on our ground are few, so most members'
 # direction is in their own words. The stance pass (tools/ca_stance.py)
@@ -56,8 +64,11 @@ CHUNK="${CA_SB_CHUNK:-240}"
 export JUDGE_WORKERS="${JUDGE_WORKERS:-12}"
 PROMPT="$(python3 -c 'import sys; sys.path.insert(0, "tools"); import uk_stance_judge as s; print(s.STANCE_PROMPT)')"
 rc=0
+if [ -n "${CA_SB_IMPORT:-}" ]; then
+  python3 tools/ca_stance.py --import-rows "$CA_SB_IMPORT" || { echo "  [gap] ca-stance: the import failed"; rc=1; }
+fi
 python3 tools/ca_stance.py "${PICK[@]}" || rc=1
-while :; do
+while [ "$CHUNK" -gt 0 ]; do
   left="$(bash tools/collector_budget.sh 100000 "$SECONDS")"
   # A chunk takes 10 to 15 minutes, its sessions side by side (7 November
   # 2026: 344 items in 70 minutes on one session).
