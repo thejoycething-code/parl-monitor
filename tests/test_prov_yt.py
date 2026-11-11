@@ -383,3 +383,16 @@ class ThirtyThirdJournals(unittest.TestCase):
         self.assertEqual(d["nay_labels"], ["Hanson", "White", "Barr"])
         mid = yt.parse_vp(self.TEXT.replace("Hanson White  Barr 3", "Hanson 3 White Barr"), vocab)[1][0]
         self.assertEqual((mid["nays"], mid["nay_labels"]), (3, ["Hanson", "White", "Barr"]))
+
+    def test_2010_blank_lines_and_nay_list_on_next_page(self):
+        """2010 Journals (11 November 2026): blank lines between "No. 199" and
+        the date, and a NAY list that starts after the next page's number."""
+        text = ("No. 199 \n \nVOTES AND PROCEEDINGS \n \nof the \n \nYUKON LEGISLATIVE ASSEMBLY \n \n"
+                "First Session 32nd Legislature \n \nTuesday, April 6, 2010 \n \n"
+                "the question being put, it was agreed to on the following recorded Division: \n"
+                "YEA \nPasloski Kent Cathers 3 \n \n \n -  408  -   \nNAY \nHanson White 2 \n \n")
+        vocab = {"Pasloski", "Kent", "Cathers", "Hanson", "White"}
+        days, (d,) = yt.parse_vp(text, vocab)
+        self.assertEqual(days, {199: "2010-04-06"})
+        self.assertEqual((d["yeas"], d["nays"], d["problem"]), (3, 2, None))
+        self.assertEqual(d["nay_labels"], ["Hanson", "White"])

@@ -46,13 +46,13 @@ DATE_DRIVEN = True
 # "YELLOWKNIFE, NORTHWEST TERRITORIES", or another town's ("INUVIK, ...",
 # 28 August 2023).
 _START = re.compile(r"^[A-Z][A-Z .'’\-]{2,30},\s+NORTHWEST TERRITORIES\s*$")
-_END = re.compile(r"^The House adjourned at\b")
+_END = re.compile(r"^The House (?:adjourned|prorogued) at\b")   # prorogued: 26 February 2010
 _FURNITURE = re.compile(r"^(?:=====PAGE|Page\s+\d+\s+NORTHWEST TERRITORIES HANSARD.*|"
                         r".*NORTHWEST TERRITORIES HANSARD\s+Page\s+\d+|\d{1,4})$")
 _TOKEN = r"(?:Mc|Mac)?[A-Z][A-Z'’.\-]*"
 _LABEL = re.compile(r"^((?:MR|MS|MRS|MISS|DR|HON)\.\s+" + _TOKEN + r"(?:\s+" + _TOKEN + r"){0,3}"
                     r"|(?:MR\.\s+|MADAM\s+)?(?:DEPUTY\s+)?SPEAKER(?:\s*\([^)]*\))?"
-                    r"|(?:DEPUTY\s+)?CHAIRPERSON\s*(?:\([^)]*\))?"
+                    r"|(?:DEPUTY\s+)?CHAIR(?:PERSON|MAN)\s*(?:\([^)]*\))?"
                     r"|SOME\s+HON\.\s+MEMBERS?|AN\s+HON\.\s+MEMBER)\s*:\s*(.*)$")
 _CLERK = re.compile(r"^(?:DEPUTY\s+|LAW\s+)?C\s?L\s?E\s?R\s?K\b")   # pypdf: "DEPUTY CL ERK"
 _SUBJECT = re.compile(r"^(?:MINISTER['’]S STATEMENT|MEMBER['’]S STATEMENT|QUESTION|MOTIONS?|COMMITTEE MOTION|"
@@ -83,10 +83,10 @@ def _rubric(line):
 _RUN_BREAKS = re.compile(
     r"(?<!SOME)(?<!\bAN)\s(?=(?:MR|MS|MRS|MISS|DR|HON)\.\s+" + _TOKEN + r"(?:\s+" + _TOKEN + r"){0,3}\s*:)"
     r"|(?<!MR\.)(?<!MADAM)(?<!DEPUTY)\s(?=(?:MR\.\s+|MADAM\s+)?(?:DEPUTY\s+)?SPEAKER\s*(?:\([^)]*\))?\s*:)"
-    r"|(?<!DEPUTY)\s(?=(?:DEPUTY\s+)?CHAIRPERSON\s*(?:\([^)]*\))?\s*:)"
+    r"|(?<!DEPUTY)\s(?=(?:DEPUTY\s+)?CHAIR(?:PERSON|MAN)\s*(?:\([^)]*\))?\s*:)"
     r"|(?<!DEPUTY)(?<!LAW)\s(?=(?:DEPUTY\s+|LAW\s+)?CLERK\b[^:]{0,60}:)"
     r"|\s(?=SOME\s+HON\.\s+MEMBERS?\s*:|AN\s+HON\.\s+MEMBER\s*:)"
-    r"|\s(?=The House adjourned at\b)|\s(?=---)"
+    r"|\s(?=The House (?:adjourned|prorogued) at\b)|\s(?=---)"
     r"|(?<=NORTHWEST TERRITORIES)\s(?=[A-Z][a-z]+day,)")
 
 

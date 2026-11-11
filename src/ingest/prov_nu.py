@@ -98,7 +98,7 @@ _ITEM_SESSION = re.compile(r"\b\d{1,4}\s*[–-]\s*(\d)\((\d)\)")
 # A name starts a line, or follows the constituency before it on the same
 # line ("Abraham Qammaniq (Amittuq)  Jason Iqaluq (Hudson Bay)").
 _ENTRY = re.compile(r"(?:^|(?<=\)))[ \t]*(?:(?:Hon\.|Honourable)[ \t]+)?"
-                    r"([A-Z][A-Za-z'’\-]+(?:[ \t]+[A-Z][A-Za-z'’.\-]+){1,3})[ \t]*\n?[ \t]*"
+                    r"([A-Z][A-Za-z'’.\-]+(?:[ \t]+[A-Z][A-Za-z'’.\-]+){1,3})[ \t]*\n?[ \t]*"
                     r"\(([A-Z][^()]{1,60})\)", re.M)
 
 
@@ -122,7 +122,8 @@ def parse_cover(text):
     # Until 2019 the page prints the Speaker, then the Officers and the
     # Assembly's address, and the Members AFTER them (5 March 2010 to 28
     # May 2019): read on past the address, to the table of contents.
-    site = re.search(r"www\.assembly\.nu\.ca[^\n]*\n", t[end:end + 2000]) if end > 0 else None
+    # The address ends with the website, or (2010, 2024) the phone line.
+    site = re.search(r"(?:www\.assembly\.nu\.ca|Toll-Free)[^\n]*\n", t[end:end + 2000]) if end > 0 else None
     if site:
         toc = t.find("Table of Contents", end)
         tail = t[end + site.end(): toc if toc > 0 else end + site.end() + 8000]
@@ -161,9 +162,11 @@ def count_value(word):
 
 _N = r"(\d{1,2}|[A-Za-z]+(?:-[a-z]+)?)"
 _TRIGGER = re.compile(r"record(?:ed)?\s+(?:of\s+)?(?:vote|division)", re.I)
-_CALL = re.compile(r"(?:All\s+)?those\s+(?:who\s+are\s+)?(in\s+favou?r|opposed|against|abstain\w*)[^.]*?"
+# "all those that are in favour of clause 2, please stand", "Anyone
+# standing up for abstentions?" (26 October 2023).
+_CALL = re.compile(r"(?:All\s+)?those\s+(?:(?:who|that)\s+are\s+)?(in\s+favou?r|opposed|against|abstain\w*)[^.]*?"
                    r"(?:stand|rise|called|abstentions?)[^.]*\.|any\s+abstentions?\.?|"
-                   r"All\s+those\s+(abstain\w*)[^.]*\.", re.I)
+                   r"All\s+those\s+(abstain\w*)[^.]*\.|Anyone\s+standing(?:\s+up)?\s+for\s+(abstentions?)\s*\??", re.I)
 _NAME = re.compile(r"(?:Mr|Ms|Mrs|Miss|Dr|Hon)\.\s+([A-Z][A-Za-z'’\-]+(?:\s+[A-Z][A-Za-z'’\-]+)?)|"
                    r"(?:Premier|Minister)\s+([A-Z][A-Za-z'’\-]+)")
 _RESULTS = (
@@ -172,6 +175,10 @@ _RESULTS = (
     (re.compile(r"For\s+the\s+motion\s+there\s+(?:were|was)\s+" + _N + r"\.?\s+There\s+(?:were|was)\s+" + _N +
                 r"\s+(?:that\s+)?(?:opposed|against)\.?(?:\s+" + _N + r"\s+abstentions?)?", re.I),
      ("Yea", "Nay", "Abstain")),
+    # "There are 11 against clause 2; 8 for clause 2, and 1 abstention."
+    (re.compile(r"There\s+(?:are|were)\s+" + _N + r"\s+against\b[^;.]{0,40}[;,.]\s*" + _N +
+                r"\s+for\b[^;.,]{0,40}(?:[;,]\s*(?:and\s+)?" + _N + r"\s+abstentions?)?", re.I),
+     ("Nay", "Yea", "Abstain")),
     (re.compile(_N + r"\s+in\s+favou?r\s*,\s*" + _N + r"\s+(?:opposed|against)(?:\s*,?\s*(?:and\s+)?" + _N +
                 r"\s+abstention)?", re.I), ("Yea", "Nay", "Abstain")),
 )
@@ -209,9 +216,9 @@ def parse_votes(text):
             continue                                   # a request, not a division read here
         lists = {"Yea": [], "Nay": [], "Abstain": []}
         for k, c in enumerate(calls):
-            side = _side(c.group(1) or c.group(2) or c.group(0))
+            side = _side(c.group(1) or c.group(2) or c.group(3) or c.group(0))
             body = window[c.end():calls[k + 1].start() if k + 1 < len(calls) else res.start()]
-            body = re.split(r"\b(?:Thank you|The motion|Item\s+\d)", body)[0]
+            body = re.split(r"\b(?:Thank you|The motion|Item\s+\d|We[’']re\s+just\s+tallying|Sorry\b)", body)[0]
             lists[side] += [(a or b).strip() for a, b in _NAME.findall(body)]
         printed = {"Yea": None, "Nay": None, "Abstain": 0}
         for side, value in zip(sides, res.groups()):
@@ -259,8 +266,15 @@ def match_name(people, label):
     hits = [m for m in people if pn.fold(m["name"]).split()[-1:] == want[-1:]]
     if len(want) > 1:
         hits = [m for m in hits if pn.fold(m["name"]).split()[0] == want[0]] or \
-            [m for m in hits if pn.fold(m["name"]).split()[-len(want):] == want]
+            [m for m in hits if pn.fold(m["name"]).split()[-len(want):] == want] or \
+            [m for m in hits if _initials_fit(pn.fold(m["name"]).split()[0], want[0])]
     return hits
+
+
+def _initials_fit(given, said):
+    """The cover's "P.J. Akeeagok" for the chair's "Pauloosie Akeeagok"
+    (26 October 2023): initials whose first letter is the given name's."""
+    return bool(re.fullmatch(r"(?:[a-z]\.){1,3}", given)) and said[:1] == given[:1]
 
 
 class SurnameResolver:
@@ -283,7 +297,7 @@ def fetch_day(ctx, day):
     if raw is None:
         return None
     text = pdf_text(raw)
-    if not re.search(r"stands?\s+adjourned|House\s+concluded|adjourned\s+at", text, re.I):
+    if not re.search(r"stands?\s+adjourned|House\s+conclude[sd]|adjourned\s+at", text, re.I):
         raise Unreadable("the Hansard PDF ends before the House adjourned")
     leg, sess = session_of(text)
     if leg is None:

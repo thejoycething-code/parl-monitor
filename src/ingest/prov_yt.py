@@ -405,6 +405,9 @@ def _stored_question(question, limit=600):
     return item[:limit - len(clause) - 3].rstrip() + " \u2026 " + clause
 
 
+_PAGE_NO = re.compile(r"^\s*-\s*\d{1,4}\s*-\s*$")   # " -  23  - ", a page number
+
+
 def parse_vp(text, vocab):
     """({day number: date}, [division]) from a record's text. A division:
     {seq (within its day), number (the day's 'No.'), date, yeas, nays,
@@ -430,7 +433,7 @@ def parse_vp(text, vocab):
         if old:
             # Before the 34th Legislature: "No. 190" on its own line, then
             # "VOTES AND PROCEEDINGS ... Thursday, April 2, 2015" below it.
-            ahead = "\n".join(lines[i + 1:i + 10])
+            ahead = "\n".join(l for l in lines[i + 1:i + 24] if l.strip())[:600]   # blank lines between, 2010
             wd = _OLD_DAY_DATE.search(ahead)
             if "VOTES AND PROCEEDINGS" in ahead and wd and long_date(wd.group(1)):
                 number, date = int(old.group(1)), long_date(wd.group(1))
@@ -443,8 +446,8 @@ def parse_vp(text, vocab):
             if head.group(2):
                 yeas = int(head.group(2))
             nay_lines, nays, problem = [], None, None
-            while i < n and not lines[i].strip():
-                i += 1
+            while i < n and (not lines[i].strip() or _PAGE_NO.match(lines[i])):
+                i += 1          # the NAY list can start on the next page
             nh = _LIST_HEAD.match(lines[i]) if i < n else None
             if nh and nh.group(1) == "NAY":
                 nay_lines, nays, i = _take_list(lines, i + 1, tokens)
