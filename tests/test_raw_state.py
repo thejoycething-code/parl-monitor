@@ -658,3 +658,99 @@ class RepoWiringTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PartsTests(unittest.TestCase):
+    """A folder too big for one release asset goes up in parts (11 November
+    2026: 2026-11-10 was a 2.45 GB tar and the push refused it)."""
+
+    FILES = {"a.json.gz": b"a" * 3000, "b.json.gz": b"b" * 3000, "c.json.gz": b"c" * 3000,
+             "d/e.pdf.gz": b"e" * 100}
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.raw = os.path.join(self.tmp, "raw")
+        os.makedirs(self.raw)
+        shutil.copytree(_folder(self.FILES), os.path.join(self.raw, "2026-11-10"))
+        self.side = {"folders": {}}
+        self.store = {}                       # asset name -> bytes, the "release"
+        self.deleted = []
+        self.held = {}
+        names = ("RAW", "PARTIAL", "PART_BYTES", "load_sidecar", "write_sidecar", "install_merge_driver",
+                 "_hold", "_held", "have_gh", "download_asset", "upload_asset", "ensure_release",
+                 "origin_sidecar", "local_folders", "delete_asset")
+        self.saved = {k: getattr(rs, k) for k in names}
+        rs.RAW, rs.PARTIAL = self.raw, os.path.join(self.tmp, ".raw-partial.json")
+        rs.PART_BYTES = 8000                  # about two of the 3 kB files a part
+        rs.local_folders = lambda *a, **k: sorted(
+            d for d in os.listdir(self.raw) if os.path.isdir(os.path.join(self.raw, d)))
+        rs.load_sidecar = lambda *a, **k: self.side
+        rs.write_sidecar = lambda *a, **k: None
+        rs.install_merge_driver = lambda: None
+        rs._hold = lambda folder, digest: self.held.setdefault(folder, []).append(digest)
+        rs._held = lambda: self.held
+        rs.have_gh = lambda: True
+        rs.ensure_release = lambda: True
+        rs.origin_sidecar = lambda: {k: dict(v) for k, v in self.side["folders"].items()}
+        rs.delete_asset = self.deleted.append
+
+        def upload(folder, path, part=1):
+            with open(path, "rb") as fh:
+                self.store[rs.asset_name(folder, part)] = fh.read()
+
+        def download(folder, dest, part=1):
+            name = rs.asset_name(folder, part)
+            if name not in self.store:
+                return False
+            with open(dest, "wb") as fh:
+                fh.write(self.store[name])
+            return True
+        rs.upload_asset, rs.download_asset = upload, download
+
+    def tearDown(self):
+        for k, v in self.saved.items():
+            setattr(rs, k, v)
+
+    def test_plan_keeps_a_small_folder_in_one_part(self):
+        self.assertEqual(len(rs.plan_parts(os.path.join(self.raw, "2026-11-10"), 10 ** 9)), 1)
+
+    def test_names_part_one_as_before(self):
+        self.assertEqual(rs.asset_name("2026-11-10"), "raw-2026-11-10.tar")
+        self.assertEqual(rs.asset_name("2026-11-10", 2), "raw-2026-11-10.part2.tar")
+
+    def test_push_in_parts_then_pull_it_back_whole(self):
+        folder = os.path.join(self.raw, "2026-11-10")
+        digest = rs.folder_digest(folder)[0]
+        self.assertEqual(rs.push(log=lambda *a: None), 0)
+        entry = self.side["folders"]["2026-11-10"]
+        self.assertGreater(entry["parts"], 1)
+        self.assertEqual(entry["sha256"], digest)
+        self.assertEqual(sorted(self.store), sorted(rs.asset_name("2026-11-10", i)
+                                                    for i in range(1, entry["parts"] + 1)))
+        for blob in self.store.values():
+            self.assertLessEqual(len(blob), 8000 + 3000)
+        # A fresh checkout pulls every part and gets the whole folder back.
+        shutil.rmtree(self.raw)
+        os.makedirs(self.raw)
+        self.held.clear()
+        self.assertEqual(rs.pull(log=lambda *a: None), 0)
+        self.assertEqual(rs.folder_digest(folder)[0], digest)
+
+    def test_a_missing_later_part_is_refused_not_half_pulled(self):
+        self.assertEqual(rs.push(log=lambda *a: None), 0)
+        del self.store[rs.asset_name("2026-11-10", 2)]
+        shutil.rmtree(self.raw)
+        os.makedirs(self.raw)
+        self.held.clear()
+        self.assertEqual(rs.pull(log=lambda *a: None), 1)
+        self.assertFalse(os.path.exists(os.path.join(self.raw, "2026-11-10")))
+
+    def test_a_smaller_republish_drops_the_parts_it_no_longer_needs(self):
+        self.assertEqual(rs.push(log=lambda *a: None), 0)
+        parts = self.side["folders"]["2026-11-10"]["parts"]
+        rs.PART_BYTES = 10 ** 9
+        with open(os.path.join(self.raw, "2026-11-10", "new.json.gz"), "wb") as fh:
+            fh.write(b"n")
+        self.assertEqual(rs.push(log=lambda *a: None), 0)
+        self.assertNotIn("parts", self.side["folders"]["2026-11-10"])
+        self.assertEqual(self.deleted, [rs.asset_name("2026-11-10", i) for i in range(2, parts + 1)])

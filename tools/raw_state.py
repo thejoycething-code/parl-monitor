@@ -45,6 +45,10 @@ A day folder is the unit because it is what a run touches: a Sunday pull
 adds a few MB to today's folder and nothing else, so a push uploads that
 one tar rather than 287MB, and a pull downloads only the folders whose
 content has changed since the working copy last matched.
+A folder whose tar would pass PART_BYTES (1.5 GB) goes up in parts,
+raw-<folder>.tar then raw-<folder>.part2.tar ..., with "parts" in its
+sidecar entry (11 November 2026); a pull fetches every part and verifies
+the folder's digest over them all.
 
 Provenance is NOT lost. Every push writes data/raw.json -- per folder: the
 sha256 of its content, file count, bytes, and the run and time that
@@ -94,11 +98,27 @@ REPO = "thejoycething-code/parl-monitor"
 TAG = "raw-archive"
 # GitHub's release-asset limit is 2 GiB; keep a margin for the tar headers.
 ASSET_LIMIT = int(1.9e9)
+# A folder whose tar would pass PART_BYTES is published IN PARTS (11 November
+# 2026: the Yukon, NWT and Nunavut backfills made 2026-11-10 a 2.45 GB tar and
+# the push refused it; Chris, "Can you do it for me"). Part 1 keeps the old
+# asset name, so a one-part folder is published exactly as before; parts 2..n
+# are raw-<folder>.part<n>.tar, and the sidecar entry says how many ("parts",
+# absent = 1). The digest is still the folder's content over every part.
+PART_BYTES = int(1.5e9)
 API = "https://api.github.com"
 
 
-def asset_name(folder):
-    return "raw-{0}.tar".format(folder)
+def asset_name(folder, part=1):
+    if part == 1:
+        return "raw-{0}.tar".format(folder)
+    return "raw-{0}.part{1}.tar".format(folder, part)
+
+
+def parts_of(meta):
+    try:
+        return max(1, int((meta or {}).get("parts") or 1))
+    except (TypeError, ValueError):
+        return 1
 
 
 def folder_digest(path):
@@ -171,10 +191,11 @@ def local_folders(raw=RAW):
                   if os.path.isdir(os.path.join(raw, d)) and not d.startswith("."))
 
 
-def make_tar(folder_path, out_path):
-    """Deterministic, uncompressed: sorted members, fixed mtime/owner."""
+def make_tar(folder_path, out_path, rels=None):
+    """Deterministic, uncompressed: sorted members, fixed mtime/owner. `rels`
+    (sorted relative paths) writes only those: one part of a big folder."""
     with tarfile.open(out_path, "w") as tar:
-        for rel in sorted(_files(folder_path)):
+        for rel in (rels if rels is not None else sorted(_files(folder_path))):
             full = os.path.join(folder_path, rel)
             info = tar.gettarinfo(full, arcname=rel)
             info.mtime = 0
@@ -182,6 +203,36 @@ def make_tar(folder_path, out_path):
             info.uname = info.gname = ""
             with open(full, "rb") as handle:
                 tar.addfile(info, handle)
+
+
+def plan_parts(folder_path, part_bytes=None):
+    """The folder's sorted files cut into runs whose tar stays under
+    `part_bytes` (a 512-byte header and 512-byte blocks per member): one run
+    for any folder that fits, as before. A single file over the limit is a run
+    of its own, and the push refuses it."""
+    limit = part_bytes or PART_BYTES
+    parts, cur, used = [], [], 1024
+    for rel in sorted(_files(folder_path)):
+        size = os.path.getsize(os.path.join(folder_path, rel))
+        cost = 512 + -(-size // 512) * 512
+        if cur and used + cost > limit:
+            parts.append(cur)
+            cur, used = [], 1024
+        cur.append(rel)
+        used += cost
+    if cur or not parts:
+        parts.append(cur)
+    return parts
+
+
+def make_tars(folder_path, folder, tmp, part_bytes=None):
+    """-> [tar path per part], part 1 first, named as their assets."""
+    out = []
+    for i, rels in enumerate(plan_parts(folder_path, part_bytes), 1):
+        path = os.path.join(tmp, asset_name(folder, i))
+        make_tar(folder_path, path, rels)
+        out.append(path)
+    return out
 
 
 def extract_union(tar_path, folder_path):
@@ -373,9 +424,9 @@ def ensure_release():
     return False
 
 
-def download_asset(folder, dest):
+def download_asset(folder, dest, part=1):
     """-> True if the tar landed at dest, False if there is no such asset."""
-    name = asset_name(folder)
+    name = asset_name(folder, part)
     if have_gh():
         # A GitHub 5xx on one asset failed the whole Senedd weekly on 8 Oct
         # 2026 (HTTP 500 on raw-2026-09-29.tar): retry server errors, never
@@ -405,8 +456,8 @@ def download_asset(folder, dest):
     return True
 
 
-def upload_asset(folder, tar_path):
-    name = asset_name(folder)
+def upload_asset(folder, tar_path, part=1):
+    name = asset_name(folder, part)
     if have_gh():
         out = subprocess.run(["gh", "release", "upload", TAG, tar_path + "#" + name, "--repo", REPO,
                               "--clobber"], capture_output=True, text=True)
@@ -421,6 +472,43 @@ def upload_asset(folder, tar_path):
     with open(tar_path, "rb") as handle:
         _api(rel["upload_url"].split("{")[0] + "?name=" + name, tok, data=handle.read(),
              method="POST", headers={"Content-Type": "application/octet-stream"})
+
+
+def delete_asset(name):
+    """Best effort: a part a smaller re-publish no longer needs. A pull reads
+    only the parts its sidecar entry names, so one left behind is harmless."""
+    try:
+        if have_gh():
+            subprocess.run(["gh", "release", "delete-asset", TAG, name, "--repo", REPO, "--yes"],
+                           capture_output=True, text=True)
+            return
+        tok = token()
+        if not tok:
+            return
+        for a in _release(tok).get("assets") or []:
+            if a["name"] == name:
+                _api("/repos/{0}/releases/assets/{1}".format(REPO, a["id"]), tok, method="DELETE")
+    except Exception:                                   # noqa: BLE001 - housekeeping only
+        pass
+
+
+def download_parts(folder, parts, tmp):
+    """-> [tar path per part], or None when part 1 is not published. A later
+    part missing is an error: the folder would come down incomplete."""
+    out = []
+    for part in range(1, parts + 1):
+        dest = os.path.join(tmp, asset_name(folder, part))
+        got = download_asset(folder, dest) if part == 1 else download_asset(folder, dest, part=part)
+        if not got:
+            for p in out:
+                if os.path.exists(p):
+                    os.remove(p)
+            if part == 1:
+                return None
+            raise ValueError("{0}: part {1} of {2} is not published; the folder is left as it "
+                             "was.".format(folder, part, parts))
+        out.append(dest)
+    return out
 
 
 # -- pull / push ------------------------------------------------------------------
@@ -500,11 +588,11 @@ def print_df(log=print):
 
 
 def _fetch_verified(folder, meta, tmp, log):
-    """-> the downloaded tar's path, verified against the sidecar; None when
-    the release has no asset; raises ValueError on a digest mismatch (the tar
-    is removed first)."""
-    dest = os.path.join(tmp, asset_name(folder))
-    if not download_asset(folder, dest):
+    """-> the downloaded tars' paths (one per part), verified together against
+    the sidecar; None when the release has no asset; raises ValueError on a
+    digest mismatch (the tars are removed first)."""
+    dest = download_parts(folder, parts_of(meta), tmp)
+    if dest is None:
         log("  {0}: sidecar names it but the release has no asset -- left as is".format(folder))
         return None
     # Verify the ASSET against the pointer, never the union: a laptop
@@ -513,7 +601,8 @@ def _fetch_verified(folder, meta, tmp, log):
     # 2026-09-07 that read as a "mismatch" on a perfectly good asset.
     got = tar_digest(dest)
     if got != meta["sha256"]:
-        os.remove(dest)
+        for p in dest:
+            os.remove(p)
         raise ValueError("SHA MISMATCH on {0}: sidecar {1}, asset {2}. Refusing to trust it; the "
                          "folder is left as it was.".format(folder, meta["sha256"][:12], got[:12]))
     return dest
@@ -563,7 +652,9 @@ def pull(log=print, since_days=None, today=None, include=None, feeds=None):
                 continue
             try:
                 if folder in filtered:
-                    got = extract_matching(dest, path, feeds)
+                    got = {}
+                    for part in dest:
+                        got.update(extract_matching(part, path, feeds))
                     if got:
                         rec = partial.get(folder)
                         if rec and rec.get("sha256") == meta["sha256"]:
@@ -574,15 +665,17 @@ def pull(log=print, since_days=None, today=None, include=None, feeds=None):
                     # The published tar is the union of everything anyone archived;
                     # local files that are not in it (this run's own new payloads,
                     # or a laptop's) stay, because nothing here deletes or overwrites.
-                    extract_union(dest, path)
+                    for part in dest:
+                        extract_union(part, path)
                     partial.pop(folder, None)
             finally:
                 # Each tar goes as soon as it is unpacked (24 October 2026:
                 # mx-weekly GitHub half ran out of disk): every tar used to
                 # wait in tmp until the end, so a full pull held the archive
                 # twice, 15 GB of a runner's ~14 GB free.
-                if os.path.exists(dest):
-                    os.remove(dest)
+                for part in dest:
+                    if os.path.exists(part):
+                        os.remove(part)
             if folder not in filtered:
                 # Never for a folder held in part: a push trusts a held digest
                 # and would publish the part over the whole.
@@ -605,18 +698,26 @@ def _tar_names(tar_path):
         return [m.name for m in tar.getmembers() if m.isfile()]
 
 
-def tar_digest(tar_path):
+def tar_digest(tar_paths):
     """The same content digest folder_digest() gives, computed from a tar's
-    members: what the ASSET holds, independent of any local file."""
+    members (or every part's, for a folder published in parts): what the
+    ASSET holds, independent of any local file."""
+    if isinstance(tar_paths, str):
+        tar_paths = [tar_paths]
+    entries = []
+    for tar_path in tar_paths:
+        with tarfile.open(tar_path, "r") as tar:
+            for m in tar.getmembers():
+                if not m.isfile():
+                    continue
+                fh = hashlib.sha256()
+                src = tar.extractfile(m)
+                for chunk in iter(lambda: src.read(1 << 20), b""):
+                    fh.update(chunk)
+                entries.append((m.name, fh.hexdigest()))
     h = hashlib.sha256()
-    with tarfile.open(tar_path, "r") as tar:
-        members = sorted((m for m in tar.getmembers() if m.isfile()), key=lambda m: m.name)
-        for m in members:
-            fh = hashlib.sha256()
-            src = tar.extractfile(m)
-            for chunk in iter(lambda: src.read(1 << 20), b""):
-                fh.update(chunk)
-            h.update(m.name.encode("utf-8") + b"\0" + fh.hexdigest().encode() + b"\n")
+    for name, hexd in sorted(entries):
+        h.update(name.encode("utf-8") + b"\0" + hexd.encode() + b"\n")
     return h.hexdigest()
 
 
@@ -669,9 +770,17 @@ def push(log=print):
             # The only safe skip is a copy this checkout itself published.
             if (published_sha and digest != published_sha
                     and published_sha not in held.get(folder, [])):
-                dest = os.path.join(tmp, asset_name(folder))
-                if download_asset(folder, dest):
-                    added = extract_union(dest, path)
+                meta = theirs.get(folder) if remote else side["folders"].get(folder)
+                try:
+                    dest = download_parts(folder, parts_of(meta), tmp)
+                except ValueError as exc:
+                    log("  [gap] {0}; NOT uploading, so it is not replaced".format(exc))
+                    continue
+                if dest is not None:
+                    added = 0
+                    for part in dest:
+                        added += extract_union(part, path)
+                        os.remove(part)
                     if added or remote != current:
                         log("  {0}: merged {1} published file(s) in before uploading".format(
                             folder, added))
@@ -690,8 +799,7 @@ def push(log=print):
                     side["folders"][folder]["feeds"] = folder_feeds(path)
                     indexed += 1
                 continue
-            tar_path = os.path.join(tmp, asset_name(folder))
-            make_tar(path, tar_path)
+            tars = make_tars(path, folder, tmp)
             # GITHUB REFUSES A RELEASE ASSET OF 2 GiB OR MORE (2 October 2026,
             # before the provincial speeches backfill: Alberta alone archives
             # ~1.2 GB of PDFs, and every run of one UTC day shares a folder).
@@ -699,20 +807,32 @@ def push(log=print):
             # oversized tar is never sent: the published copy stays, the
             # sidecar keeps its entry, and the push fails loudly. Pace the
             # backfills (one big province a UTC day) rather than raise this.
-            tar_bytes = os.path.getsize(tar_path)
-            if tar_bytes > ASSET_LIMIT:
-                log("  [gap] {0}: the tar is {1:.2f} GB, over the {2:.1f} GB release-asset "
-                    "ceiling; NOT uploading, so the published copy is not replaced. Split "
-                    "the day's backfills across days.".format(folder, tar_bytes / 1e9,
-                                                             ASSET_LIMIT / 1e9))
-                os.remove(tar_path)
+            # Since 11 November 2026 a big folder goes up in parts
+            # (PART_BYTES), so only a single FILE over the ceiling stops it.
+            big = max(os.path.getsize(t) for t in tars)
+            if big > ASSET_LIMIT:
+                log("  [gap] {0}: one part is {1:.2f} GB (a single file over the {2:.1f} GB "
+                    "release-asset ceiling); NOT uploading, so the published copy is not "
+                    "replaced.".format(folder, big / 1e9, ASSET_LIMIT / 1e9))
+                for t in tars:
+                    os.remove(t)
                 oversized += 1
                 continue
-            upload_asset(folder, tar_path)
-            os.remove(tar_path)
+            for i, t in enumerate(tars, 1):
+                if i == 1:
+                    upload_asset(folder, t)
+                else:
+                    upload_asset(folder, t, part=i)
+                os.remove(t)
+            before = max(parts_of(side["folders"].get(folder)), parts_of(theirs.get(folder)))
+            for extra in range(len(tars) + 1, before + 1):
+                delete_asset(asset_name(folder, extra))
             side["folders"][folder] = {"sha256": digest, "files": n, "bytes": size,
                                        "published_utc": now, "published_by": run,
                                        "feeds": folder_feeds(path)}
+            if len(tars) > 1:
+                side["folders"][folder]["parts"] = len(tars)
+                log("  {0}: published in {1} parts".format(folder, len(tars)))
             partial.pop(folder, None)
             _hold(folder, digest)
             published += 1
