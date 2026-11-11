@@ -32,6 +32,15 @@ def sheet(directory, name, extra, rows):
 class Fixture(unittest.TestCase):
     def setUp(self):
         self.dir = tempfile.mkdtemp()
+        # The repo's own profiles/ca-prov is written by the Provinces weekly
+        # (tools/prov_profiles.py, first on the Mini 11 November 2026): read
+        # this fixture's folder instead, so a machine that has built them
+        # sees the same pages as one that has not.
+        real = ci._prov_pages
+        patcher = mock.patch.object(ci, "_prov_pages",
+                                    lambda conn, profiles_dir=None: real(conn, profiles_dir or self.dir))
+        patcher.start()
+        self.addCleanup(patcher.stop)
         sheet(self.dir, "ca-5ca-commons-abortion.csv", ["Party", "Province"], [
             ("Garnett Genuis (Conservative) - Sherwood Park—Fort Saskatchewan", "++", 67,
              "strong (recorded vote, human-confirmed reading)", ["Conservative", "Alberta"]),
@@ -91,6 +100,14 @@ class Data(Fixture):
         sort = {d["people"][k][0]: v for k, v in d["sort"].items()}
         self.assertEqual(sort["Paula Simons"], "simons paula")
         self.assertEqual(sort["Garnett Genuis"], "genuis garnett")
+
+    def test_a_written_provincial_profile_is_where_the_name_links(self):
+        d = os.path.join(self.dir, "ca-prov", "on")
+        os.makedirs(d)
+        with open(os.path.join(d, "robert-bailey-robert-bailey.md"), "w", encoding="utf-8") as h:
+            h.write("# Robert Bailey\n")
+        people = {p[0]: p for p in self.data()["people"].values()}
+        self.assertEqual(people["Robert Bailey"][5], "/ca/members/on/robert-bailey-robert-bailey.html")
 
     def test_confidence_grades(self):
         d = self.data()
