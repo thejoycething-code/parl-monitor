@@ -1,19 +1,8 @@
 {
- "fetched_on": "2026-11-10",
+ "fetched_on": "2026-11-11",
  "reply": {
   "resultcount": 5,
   "results": [
-   {
-    "columns": {
-     "appno": "-",
-     "conclusion": null,
-     "docname": "Judgments of 03.11.2026",
-     "doctype": null,
-     "itemid": "003-8680204-12381813",
-     "kpdate": "2026-11-03",
-     "respondent": null
-    }
-   },
    {
     "columns": {
      "appno": "43901/22",
@@ -29,21 +18,21 @@
     "columns": {
      "appno": "-",
      "conclusion": null,
-     "docname": "Forthcoming judgments and decisions 03-05.11.2026",
+     "docname": "Judgments of 03.11.2026",
      "doctype": null,
-     "itemid": "003-8676117-12375063",
-     "kpdate": "2026-10-28",
+     "itemid": "003-8680204-12381813",
+     "kpdate": "2026-11-03",
      "respondent": null
     }
    },
    {
     "columns": {
-     "appno": "40888/17;54006/20;12918/19",
+     "appno": "-",
      "conclusion": null,
-     "docname": "CASE OF RANA AGAINST HUNGARY AND 2 OTHER CASES",
-     "doctype": "Resolution - Execution",
-     "itemid": "001-252880",
-     "kpdate": "2026-09-16",
+     "docname": "Forthcoming judgments and decisions 03-05.11.2026",
+     "doctype": null,
+     "itemid": "003-8676117-12375063",
+     "kpdate": "2026-10-28",
      "respondent": null
     }
    },
@@ -57,10 +46,21 @@
      "kpdate": "2026-09-16",
      "respondent": null
     }
+   },
+   {
+    "columns": {
+     "appno": "40888/17;54006/20;12918/19",
+     "conclusion": null,
+     "docname": "CASE OF RANA AGAINST HUNGARY AND 2 OTHER CASES",
+     "doctype": "Resolution - Execution",
+     "itemid": "001-252880",
+     "kpdate": "2026-09-16",
+     "respondent": null
+    }
    }
   ],
   "via": "rss"
  },
- "start": "2026-08-12",
+ "start": "2026-08-13",
  "term": "gender reassignment"
 }
