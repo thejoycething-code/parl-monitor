@@ -38,6 +38,8 @@ REPO = "thejoycething-code/parl-monitor"
 TAG = "db-state"
 ASSET = "parl-monitor.db"
 GZ_ASSET = ASSET + ".gz"     # published since 11 October 2026 (tools/db_state.py)
+MANIFEST_ASSET = "parl-monitor.manifest.json"   # the shard form (tools/store_shards.py)
+STORE_ASSETS = (MANIFEST_ASSET, GZ_ASSET, ASSET)
 
 
 def load(path):
@@ -72,20 +74,22 @@ def live_digest(assets):
     """The current store asset's digest: the newer of the compressed and the
     raw asset while both exist (the switch), else whichever is there. The
     same rule as db_state.live_store."""
-    found = [a for a in assets if a.get("name") in (GZ_ASSET, ASSET)]
+    found = [a for a in assets if a.get("name") in STORE_ASSETS]
     if not found:
         return None
     if len(found) > 1 and all(a.get("created_at") for a in found):
         best = max(found, key=lambda a: a["created_at"])
     else:
-        best = sorted(found, key=lambda a: a["name"] != GZ_ASSET)[0]
+        best = sorted(found, key=lambda a: STORE_ASSETS.index(a["name"]))[0]
     return (best.get("digest") or "").replace("sha256:", "") or None
 
 
 def names(side, digest):
     """Does this sidecar name the published asset? A compressed publish's
-    asset digest is its gz_sha256; a raw one's is its sha256."""
-    return bool(digest) and digest in (side.get("sha256"), side.get("gz_sha256"))
+    asset digest is its gz_sha256; a raw one's is its sha256; a shard
+    publish's is its manifest's, manifest_sha256."""
+    return bool(digest) and digest in (side.get("sha256"), side.get("gz_sha256"),
+                                       side.get("manifest_sha256"))
 
 
 def choose(ours, theirs, digest):
