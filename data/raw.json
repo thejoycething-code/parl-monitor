@@ -3390,7 +3390,7 @@
       "sha256": "7878a67dd26d4abd0406eed3f5d52490c4cb98cb1038512ff5640c2624b672d1"
     },
     "2026-11-11": {
-      "bytes": 2070331,
+      "bytes": 2070340,
       "feeds": [
         "hu-gazette",
         "hu-govdocs",
@@ -3401,8 +3401,8 @@
       ],
       "files": 29,
       "published_by": "local",
-      "published_utc": "2026-11-11T03:00:52Z",
-      "sha256": "1eec87adf27b307710b8ebfc6446298d85d1f144d6f7c4edb9fac238efd5ac00"
+      "published_utc": "2026-11-11T04:40:19Z",
+      "sha256": "59dae706f2d83640b9ee6a9eca35be5d53f06a997047efd912ce9ec033c1f033"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
