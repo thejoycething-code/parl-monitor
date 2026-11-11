@@ -1,0 +1,88 @@
+# Lisa MacLeod
+
+Ontario, Legislative Assembly of Ontario. From the parliamentary monitor's store; positions are as the record gives them. Index: [Ontario members](index.md).
+
+- **Party:** not recorded; latest seen in the member list
+- **Riding:** not recorded
+- **Status:** former member
+- **Role:** Member of Provincial Parliament (MPP)
+- **Source id:** `lisa-macleod`
+
+## Terms
+
+Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
+
+- 39th Legislature: PC, Nepean-Carleton; 16 February 2010 to 1 June 2011 (hansard-cover)
+- 40th Legislature: PC, Nepean-Carleton; 21 November 2011 to 1 May 2014 (hansard-cover)
+- 41th Legislature: PC, Nepean-Carleton; 2 July 2014 to 8 May 2018 (hansard-cover)
+- 42th Legislature: PC, Nepean; 11 July 2018 to 28 April 2022 (hansard-cover)
+- 43th Legislature: PC, Nepean; 8 August 2022 to 12 December 2024 (hansard-cover)
+
+## 5CA placement
+
+- Abortion (Ontario): **--**: a vote, 9 years ago; strong (recorded vote, human-confirmed reading).
+- Assisted dying (Ontario): **++**: a vote, 9 years ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (Ontario): **++**: a vote, 9 years ago; strong (recorded vote, human-confirmed reading).
+- Freedom of religion (Ontario): **++**: a vote, 9 years ago; strong (recorded vote, human-confirmed reading).
+- From the provincial sheets (data/5ca/prov-5ca-on-*.csv, tools/prov_5ca.py).
+
+## Votes on our ground (18)
+
+Recorded positions (18): “Yea” 11, “Nay” 7. Only divisions whose printed totals match the names read are shown.
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 3 November 2022 | Yea | PC (at the vote) | [Bill 28 Keeping Students in Class Act, 2022 Third Reading (Carried on the following division, 74-34)](https://www.ola.org/en/legislative-business/house-documents/parliament-43/session-1/2022-11-03/votes-proceedings) | free speech, privacy and civil liberties |
+| 3 November 2022 | Yea | PC (at the vote) | [Bill 28 Keeping Students in Class Act, 2022 Time Allocation (Carried on the following division, 78-33)](https://www.ola.org/en/legislative-business/house-documents/parliament-43/session-1/2022-11-03/votes-proceedings) | free speech, privacy and civil liberties |
+| 25 October 2017 | Yea | PC (at the vote) | [Bill 163 Protecting a Woman's Right to Access Abortion Services Act, 2017 Third Reading (Carried on the following division, 86-1)](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-10-25/votes-proceedings) | abortion |
+| 17 October 2017 | Yea | PC (at the vote) | [Bill 163 Protecting a Woman's Right to Access Abortion Services Act, 2017 Second Reading (Carried on the following division, 85-1)](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-10-17/votes-proceedings) | abortion |
+| 1 June 2017 | Nay | PC (at the vote) | [Bill 89 Supporting Children, Youth and Families Act, 2017 Third Reading (Carried on the following division, 63-23)](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-06-01/votes-proceedings) | sex based rights, parental rights education, migration |
+| 30 May 2017 | Nay | PC (at the vote) | [Bill 89 Supporting Children, Youth and Families Act, 2017 Time Allocation (Carried on the following division, 52-40)](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-05-30/votes-proceedings) | sex based rights, parental rights education, migration |
+| 29 May 2017 | Nay | PC (at the vote) | [Bill 114 Anti-Racism Act, 2017 Time Allocation (Carried on the following division, 51-38)](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-05-29/votes-proceedings) | free speech, privacy and civil liberties |
+| 18 May 2017 | Yea | PC (at the vote) | [Bill 129 Regulated Health Professions Amendment Act (Freedom of Conscience in H Second Reading (Lost on the following division, 23-39)](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-05-18/votes-proceedings) | assisted dying |
+| 26 April 2017 | Yea | PC (at the vote) | [Bill 114 Anti-Racism Act, 2017 Second Reading (Carried on the following division, 85-0)](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-04-26/votes-proceedings) | free speech, privacy and civil liberties |
+| 9 March 2017 | Yea | PC (at the vote) | [Bill 89 Supporting Children, Youth and Families Act, 2017 Second Reading (Carried on the following division, 83-0)](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-03-09/votes-proceedings) | sex based rights, parental rights education, migration |
+| 9 March 2017 | Nay | PC (at the vote) | [Bill 89 Supporting Children, Youth and Families Act, 2017 Closure (Carried on the following division, 50-33)](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-03-09/votes-proceedings) | sex based rights, parental rights education, migration |
+| 9 March 2017 | Nay | PC (at the vote) | [Bill 84 Medical Assistance in Dying Statute Law Amendment Act, 2017 Closure (Carried on the following division, 50-33)](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-03-09/votes-proceedings) | assisted dying |
+| 23 February 2017 | Yea | PC (at the vote) | [Motion (Carried on the following division, 81-0)](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-02-23/votes-proceedings) | free speech, privacy and civil liberties |
+| 28 October 2015 | Yea | PC (at the vote) | [Bill 52 Protection of Public Participation Act, 2015 Third Reading (Carried on the following division, 87-7)](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-1/2015-10-28/votes-proceedings) | free speech, privacy and civil liberties |
+| 15 September 2015 | Yea | PC (at the vote) | [Bill 52 Protection of Public Participation Act, 2015 Second Reading (Carried on the following division, 87-8)](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-1/2015-09-15/votes-proceedings) | free speech, privacy and civil liberties |
+| 2 April 2015 | Yea | PC (at the vote) | [Bill 77 Affirming Sexual Orientation and Gender Identity Act, 2015 Second Reading (Carried on the following division, 52-0)](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-1/2015-04-02/votes-proceedings) | conversion practices, sex based rights |
+| 5 June 2012 | Nay | PC (at the vote) | [Bill 13 Accepting Schools Act, 2012 Third Reading (Carried on the following division, 65-36)](https://www.ola.org/en/legislative-business/house-documents/parliament-40/session-1/2012-06-05/votes-proceedings) | sex based rights, migration |
+| 3 May 2012 | Nay | PC (at the vote) | [Bill 13 Accepting Schools Act, 2012 Second Reading (Carried on the following division, 66-33)](https://www.ola.org/en/legislative-business/house-documents/parliament-40/session-1/2012-05-03/votes-proceedings) | sex based rights, migration |
+
+## Debates on our ground they spoke in (29)
+
+Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
+
+| Date | Debate | Their speeches | Areas | Excerpt |
+|---|---|---|---|---|
+| 4 June 2019 | [Pride Month](https://www.ola.org/en/legislative-business/house-documents/parliament-42/session-1/2019-06-04/hansard) | 1 | conversion practices, marriage family | Ontario and Canada have come a long way over the past 30 years. We have legalized same-sex marriage, added gender identity and expression as protected grounds t |
+| 16 May 2019 | [Toronto Newcomer Day](https://www.ola.org/en/legislative-business/house-documents/parliament-42/session-1/2019-05-16/hansard) | 1 | sex based rights | Homophobia, transphobia and biphobia can have dangerous consequences. For children and youth, discrimination can destabilize their lives before they’ve even beg |
+| 13 May 2019 | [Abortion](https://www.ola.org/en/legislative-business/house-documents/parliament-42/session-1/2019-05-13/hansard) | 1 | abortion | If the members opposite think that we should have a homogenous thought process within the government as we represent 73 different ridings across this great prov |
+| 20 March 2019 | [Down syndrome](https://www.ola.org/en/legislative-business/house-documents/parliament-42/session-1/2019-03-20/hansard) | 2 | abortion | Before I begin, I’d like to seek unanimous consent to keep these socks - Rock Your Socks for World Down Syndrome Day - on my desk. |
+| 6 March 2018 | [Rowan’s Law (Concussion Safety), 2018](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2018-03-06/hansard) | 1 | organ donation and transplant ethics | A lot of that is public. My constituents Gord and Kathleen went through hell. Kathleen had been travelling at the time and had to make her way back home. One of |
+| 26 October 2017 | [Human Rights Code Amendment Act, 2017](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-10-26/hansard) | 1 | free speech, privacy and civil liberties, migration | Just last week, on Thursday, I had the opportunity to speak publicly in opposition to a bill that is being put forward in the province of Quebec that I believe |
+| 25 October 2017 | [Protecting a Woman’s Right to Access Abortion Services Act, 2017](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-10-25/hansard) | 1 | abortion | It’s my pleasure to join the debate today on a very important public safety issue in the province of Ontario, and that’s Bill 163, the Protecting a Woman’s Righ |
+| 16 October 2017 | [Protecting a Woman’s Right to Access Abortion Services Act, 2017](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-10-16/hansard) | 4 | abortion, free speech, privacy and civil liberties | Again, I totally do not think that this is either a pro-life or a pro-choice issue. I don’t think it’s about freedom of expression or freedom of speech. I think |
+| 28 February 2017 | [Medical Assistance in Dying Statute Law Amendment Act, 2017](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-02-28/hansard) | 6 | assisted dying | It’s my pleasure to rise in debate today for Bill 84, the Medical Assistance in Dying Statute Law Amendment Act. |
+| 23 February 2017 | [Anti-racism activities](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-02-23/hansard) | 1 | free speech, privacy and civil liberties, freedom of religion | As a Christian, I have never had to fear going to church, although I know that is not a luxury elsewhere in the world. I wanted, today and then, to reaffirm the |
+| 21 February 2017 | [Medical Assistance in Dying Statute Law Amendment Act, 2017](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-02-21/hansard) | 1 | assisted dying | Take your time. |
+| 1 November 2016 | [Election Statute Law Amendment Act, 2016](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2016-11-01/hansard) | 1 | free speech, privacy and civil liberties | Speaker, more importantly, and I mentioned this earlier in the debate, when the city of Ottawa amalgamated in 2000, we used electronic voting - a little machine s |
+| 15 September 2016 | [Member for Niagara West-Glanbrook](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2016-09-15/hansard) | 1 | surrogacy embryology | He was such an expert at so many of these topics that after I listened to him and watched him, I had - I don’t know if it was the fortune or misfortune in 2011 to |
+| 10 December 2015 | [Rowan’s Law Advisory Committee Act, 2015](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-1/2015-12-10/hansard) | 1 | organ donation and transplant ethics | Rowan Stringer left us far too young. In a cruel twist of fate, she died playing the sport she loved. She saved other lives, though, not from her nursing career |
+| 27 October 2015 | [Protection of Public Participation Act, 2015](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-1/2015-10-27/hansard) | 1 | free speech, privacy and civil liberties | It’s my pleasure, actually, to rise today to debate the Protection of Public Participation Act. I think it’s an important piece of legislation that we not only |
+| 29 April 2015 | [Protecting Child Performers Act, 2015](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-1/2015-04-29/hansard) | 1 | conversion practices, sex based rights, parental rights education | As many have noted already, child protection is something that should be the first thing we think of as Ontario legislators, whether they’re in our school syste |
+| 2 April 2015 | [Affirming Sexual Orientation and Gender Identity Act, 2015](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-1/2015-04-02/hansard) | 1 | conversion practices | I want to say thank you to the member for Parkdale-High Park. Over the years, I have gotten to know her. She has been a very strong advocate for her beliefs. Pr |
+| 2 April 2015 | [Magna Carta Day Act, 2015](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-1/2015-04-02/hansard) | 1 | free speech, privacy and civil liberties | I’d like to read a little bit about that in the small time that I have here, Speaker, if you’ll indulge me. They say on their website: “The documentary will exp |
+| 2 March 2015 | [Ernest Côté](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-1/2015-03-02/hansard) | 1 | free speech, privacy and civil liberties | It’s not lost on me that we have freedom of assembly, freedom of expression, freedom of the press, freedom of speech and freedom of worship. We got that because |
+| 18 November 2014 | [Child care](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-1/2014-11-18/hansard) | 1 | parental rights education | So as I stand here right now to defend my parental choice and my parental rights and my parental responsibilities, I can tell you that I, as a Progressive Conse |
+| 29 October 2014 | [Public Sector and MPP Accountability and Transparency Act, 2014](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-1/2014-10-29/hansard) | 1 | free speech, privacy and civil liberties | Let’s finish on a positive note. This assembly was built on the values of democracy and the common values that we share: freedom of assembly, freedom of speech, |
+| 23 October 2014 | [Shootings in Ottawa](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-1/2014-10-23/hansard) | 1 | free speech, privacy and civil liberties, freedom of religion | A lot of us wanted to be at home yesterday. We couldn’t be. But if there was a place that we could be, it was right here with 106 other people who wanted to sta |
+| 28 April 2014 | [GOVERNMENT ACCOUNTABILITY](https://www.ola.org/en/legislative-business/house-documents/parliament-40/session-2/2014-04-28/hansard) | 1 | free speech, privacy and civil liberties | In free speech? |
+| 30 May 2012 | [VISITORS](https://www.ola.org/en/legislative-business/house-documents/parliament-40/session-1/2012-05-30/hansard) | 1 | organ donation and transplant ethics | This afternoon at 3 o’clock, I’ll have, in the Speaker’s gallery, a very remarkable and inspirational young woman I’d like to invite all of you to meet. Her nam |
+| 30 May 2012 | [HÉLÈNE CAMPBELL](https://www.ola.org/en/legislative-business/house-documents/parliament-40/session-1/2012-05-30/hansard) | 1 | organ donation and transplant ethics | The name Hélène Campbell has become synonymous with organ donation awareness. After a health setback last year, a double lung transplant for Hélène was necessar |
+| 21 March 2011 | [GOVERNMENT APPOINTMENTS](https://www.ola.org/en/legislative-business/house-documents/parliament-39/session-2/2011-03-21/hansard) | 1 | surrogacy embryology | My question is for the Premier. When Patrick Dillon isn’t moonlighting as the spokesman for Premier McGuinty’s surrogate attack team, the Working Families Coali |
+| 27 October 2010 | [ONTARIO SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS](https://www.ola.org/en/legislative-business/house-documents/parliament-39/session-2/2010-10-27/hansard) | 1 | assisted dying | “Whereas the euthanasia plan was stopped in the face of repeated calls for a stay in the Legislature and by the public, but not until 99 animals had been killed |
+| 23 September 2010 | [ONTARIO SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS](https://www.ola.org/en/legislative-business/house-documents/parliament-39/session-2/2010-09-23/hansard) | 1 | assisted dying | “Whereas the euthanasia plan was stopped in the face of repeated calls for a stay in the Legislature and by the public, but not until 99 animals had been killed |
+| 18 May 2010 | [GOVERNMENT APPOINTMENTS](https://www.ola.org/en/legislative-business/house-documents/parliament-39/session-2/2010-05-18/hansard) | 1 | surrogacy embryology | My question, as well, is to the Premier. Today, the McGuinty Liberals voted to approve the latest appointment for a senior member of the Liberals’ surrogate cam |

@@ -1,0 +1,26 @@
+# Tony Tomassi
+
+Quebec, Assemblée nationale du Québec. From the parliamentary monitor's store; positions are as the record gives them. Index: [Quebec members](index.md).
+
+- **Party:** PLQ; latest seen in the member list
+- **Electoral division:** Lafontaine
+- **Status:** former member
+- **Role:** Member of the National Assembly (MNA)
+- **Legislature's page:** [Tony Tomassi](https://www.assnat.qc.ca/fr/deputes/tomassi-tony-1317/index.html)
+- **Source id:** `1317`
+
+## Terms
+
+Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
+
+- 37th Legislature: PLQ, Lafontaine; 14 April 2003 to 25 March 2007 (depcir)
+- 38th Legislature: PLQ, Lafontaine; 26 March 2007 to 7 December 2008 (depcir)
+- 39th Legislature: PLQ, Lafontaine; 8 December 2008 to 3 May 2012 (depcir)
+
+## Votes on our ground (1)
+
+Recorded positions (1): “Yea” 1. Only divisions whose printed totals match the names read are shown.
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 27 April 2010 | Yea | not dated at the vote | [Motion (La motion est adoptée, 112-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_33739&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | abortion |

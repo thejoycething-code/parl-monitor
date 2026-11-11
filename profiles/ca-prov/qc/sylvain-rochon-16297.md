@@ -1,0 +1,68 @@
+# Sylvain Rochon
+
+Quebec, Assemblée nationale du Québec. From the parliamentary monitor's store; positions are as the record gives them. Index: [Quebec members](index.md).
+
+- **Party:** PQ; latest seen in the member list
+- **Electoral division:** Richelieu
+- **Status:** former member
+- **Role:** Member of the National Assembly (MNA)
+- **Legislature's page:** [Sylvain Rochon](https://www.assnat.qc.ca/fr/deputes/rochon-sylvain-16297/index.html)
+- **Source id:** `16297`
+
+## Terms
+
+Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
+
+- 41th Legislature: PQ, Richelieu; 9 March 2015 to 30 September 2018 (depcir)
+
+## 5CA placement
+
+- Free speech, privacy and civil liberties (Quebec): **+**: a vote, 11 years ago; strong (recorded vote, human-confirmed reading).
+- Freedom of religion (Quebec): **+**: a vote, 10 years ago; strong (recorded vote, human-confirmed reading).
+- From the provincial sheets (data/5ca/prov-5ca-qc-*.csv, tools/prov_5ca.py).
+
+## Votes on our ground (20)
+
+Recorded positions (20): “Yea” 15, “Nay” 5. Only divisions whose printed totals match the names read are shown.
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 30 May 2018 | Yea | PQ (at the vote) | [Motion (La motion est adoptée, 107-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_139053&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | free speech, privacy and civil liberties |
+| 14 March 2018 | Yea | PQ (at the vote) | [Motion (La motion est adoptée, 107-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_136607&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | prostitution, trafficking and sexual exploitation |
+| 18 October 2017 | Nay | PQ (at the vote) | [Bill 62 An Act to foster adherence to State religious neutrality and, in parti Adoption (La motion est adoptée, 66-51)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_133031&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | freedom of religion |
+| 5 October 2017 | Nay | PQ (at the vote) | [Bill 62 An Act to foster adherence to State religious neutrality and, in parti Prise en considération du rapport de commission (Le rapport est adopté, 58-46)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_132627&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | freedom of religion |
+| 4 October 2017 | Yea | PQ (at the vote) | [Bill 99 An Act to amend the Youth Protection Act and other provisions Adoption (La motion est adoptée, 112-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_132625&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | prostitution, trafficking and sexual exploitation |
+| 3 October 2017 | Yea | PQ (at the vote) | [Bill 144 An Act to amend the Education Act and other legislative provisions con Adoption du principe (La motion est adoptée, 109-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_132623&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | parental rights education |
+| 16 June 2017 | Yea | PQ (at the vote) | [Bill 113 An Act to amend the Civil Code and other legislative provisions as reg Adoption (La motion est adoptée, 97-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_131237&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | marriage family |
+| 16 February 2017 | Yea | PQ (at the vote) | [Bill 62 An Act to foster adherence to State religious neutrality and, in parti Motion (La motion est rejetée, 46-59)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_127639&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | freedom of religion |
+| 2 December 2016 | Yea | PQ (at the vote) | [Bill 113 An Act to amend the Civil Code and other legislative provisions as reg Adoption du principe (La motion est adoptée, 94-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_126219&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | marriage family |
+| 15 November 2016 | Yea | PQ (at the vote) | [Bill 62 An Act to foster adherence to State religious neutrality and, in parti Adoption du principe (La motion est adoptée, 83-16)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_125661&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | freedom of religion |
+| 25 May 2016 | Yea | PQ (at the vote) | [Bill 59 An Act to amend various legislative provisions to better protect perso Motion (La motion est adoptée, 109-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_114379&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | free speech, privacy and civil liberties, marriage family |
+| 17 March 2016 | Yea | PQ (at the vote) | [Motion (La motion est rejetée, 42-60)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_112247&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | migration |
+| 19 November 2015 | Nay | PQ (at the vote) | [Bill 59 An Act to amend various legislative provisions to better protect perso Adoption du principe (La motion est adoptée, 67-44)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_109445&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | free speech, privacy and civil liberties, marriage family |
+| 17 November 2015 | Yea | PQ (at the vote) | [Bill 59 An Act to amend various legislative provisions to better protect perso Adoption du principe (La motion est rejetée, 25-69)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_109441&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | free speech, privacy and civil liberties, marriage family |
+| 10 November 2015 | Nay | PQ (at the vote) | [Bill 20 An Act to enact the Act to promote access to family medicine and speci Adoption (La motion est adoptée, 63-48)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_109267&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | surrogacy embryology |
+| 5 November 2015 | Yea | PQ (at the vote) | [Bill 59 An Act to amend various legislative provisions to better protect perso Motion (La motion est rejetée, 30-75)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_109059&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | free speech, privacy and civil liberties, marriage family |
+| 20 May 2015 | Nay | PQ (at the vote) | [Bill 20 An Act to enact the Act to promote access to family medicine and speci Adoption du principe (La motion est adoptée, 63-52)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_104753&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | surrogacy embryology |
+| 12 May 2015 | Yea | PQ (at the vote) | [Bill 20 An Act to enact the Act to promote access to family medicine and speci Adoption du principe (La motion est rejetée, 35-58)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_104477&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | surrogacy embryology |
+| 16 April 2015 | Yea | PQ (at the vote) | [Bill 20 An Act to enact the Act to promote access to family medicine and speci Adoption du principe (La motion est rejetée, 40-57)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_103415&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | surrogacy embryology |
+| 1 April 2015 | Yea | PQ (at the vote) | [Bill 20 An Act to enact the Act to promote access to family medicine and speci Motion (La motion est adoptée, 112-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_103149&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | abortion, surrogacy embryology |
+
+## Debates on our ground they spoke in (12)
+
+Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
+
+| Date | Debate | Their speeches | Areas | Excerpt |
+|---|---|---|---|---|
+| 1 December 2017 | [Renseignements sur les travaux de l'Assemblée](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/41-1/journal-debats/20171201/209803.html) | 1 | sex based rights | Bien. Alors, 895, ça, M. le Président, c'est la Loi modifiant le Code civil dans le but de permettre à toute personne domiciliée au Québec d'obtenir une modific |
+| 4 October 2017 | [Projet de loi n° 62 - Prise en considération du rapport de la commission qui en a fait l'étude détai](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/41-1/journal-debats/20171004/204983.html) | 2 | freedom of religion | ...en vertu de l'article 213 de notre règlement, M. le Président, souhaitant poser une question à la députée de Taschereau. Vous me le permettez? |
+| 4 October 2017 | [Projet de loi n° 62](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/41-1/journal-debats/20171004/204983.html) | 1 | free speech, privacy and civil liberties, freedom of religion, marriage family | Donc, la laïcité, ce sont quatre grands principes : protection de l'égalité des personnes, protection de la liberté de conscience et de la liberté de religion, |
+| 21 September 2017 | [Renseignements sur les travaux de l'Assemblée](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/41-1/journal-debats/20170921/203943.html) | 1 | sex based rights | Merci, M. le Président. Alors, encore aujourd'hui, M. le Président, le gouvernement n'appelle qu'une seule étude détaillée en commission. S'il ne veut pas appel |
+| 16 February 2017 | [Demande de directive sur le port d'épinglettes](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/41-1/journal-debats/20170216/190555.html) | 2 | free speech, privacy and civil liberties | Oui, M. le Président, très, très brièvement. Je trouve que l'opinion que vous partage mon collègue de la deuxième opposition, c'est-à-dire la décision du présid |
+| 26 October 2016 | [Renseignements sur les travaux de l'Assemblée](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/41-1/journal-debats/20161026/182089.html) | 1 | abortion | Oui, merci, M. le Président. Le leader adjoint du gouvernement me laissera lui rafraîchir la mémoire sur un autre projet de loi, le projet de loi n° 595, déposé |
+| 25 May 2016 | [Motion d'amendement](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/41-1/journal-debats/20160525/172279.html) | 1 | free speech, privacy and civil liberties, marriage family | Alors, avec l'abandon de la partie I, Mme la Présidente, la liberté d'expression sera sauve, et les parlementaires pourront enfin, comme nous le demandions depu |
+| 12 November 2015 | [Projet de loi n° 59](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/41-1/journal-debats/20151112/158691.html) | 1 | free speech, privacy and civil liberties | Je reprends, parce que c'est un avis important. «Grâce au projet de loi n° 59, un groupe religieux, et non plus seulement une personne croyante, pourrait se dir |
+| 5 November 2015 | [Projet de loi n° 20 - Adoption](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/41-1/journal-debats/20151105/158005.html) | 1 | surrogacy embryology | Je l'ai dit, lors d'une intervention précédente, M. le Président : Le projet de loi n° 20 ne passera pas à l'histoire pour avoir facilité l'accès aux services d |
+| 3 November 2015 | [Projet de loi n° 20 - Prise en considération du rapport de la commission qui en a fait l'étude détai](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/41-1/journal-debats/20151103/157571.html) | 1 | marriage family, surrogacy embryology | Le projet de loi n° 20 s'attaque... son parrain, le ministre de la Santé, s'attaque à un joyau de la médecine au Québec, la procréation assistée. Le Québec s'y |
+| 12 May 2015 | [M. Sylvain Rochon (réplique)](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/41-1/journal-debats/20150512/146697.html) | 1 | assisted dying | Il faut, M. le Président, que le ministre se concentre sur la qualité de vie de nos aînés. Il faut les écouter, écouter leur famille et écouter les travailleurs |
+| 16 April 2015 | [Poursuite du débat sur l'adoption du principe](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/41-1/journal-debats/20150416/144253.html) | 1 | abortion, assisted dying, marriage family, surrogacy embryology | Avec le lancement du programme québécois de procréation assistée en août 2010, les cibles établies par le gouvernement du Québec ont été atteintes : diminution |

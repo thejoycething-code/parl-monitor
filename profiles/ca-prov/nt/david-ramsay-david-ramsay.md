@@ -1,0 +1,23 @@
+# David Ramsay
+
+Northwest Territories, Legislative Assembly of the Northwest Territories. From the parliamentary monitor's store; positions are as the record gives them. Index: [Northwest Territories members](index.md).
+
+- **Party:** not recorded; latest seen in the member list
+- **Electoral district:** Kam Lake
+- **Status:** former member
+- **Role:** Member of the Legislative Assembly (MLA)
+- **Source id:** `david-ramsay`
+
+## Terms
+
+Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
+
+- 17th Legislature: party not recorded, Kam Lake (hansard-cover)
+
+## Debates on our ground they spoke in (1)
+
+Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
+
+| Date | Debate | Their speeches | Areas | Excerpt |
+|---|---|---|---|---|
+| 4 June 2013 | [TABLED DOCUMENT 87-17(4): PATHWAYS TO MINERAL DEVELOPMENT: REPORT OF THE STAKEHOLDERS ENGAGEMENT PAN](https://www.ntlegislativeassembly.ca/sites/default/files/legacy/hn130604.pdf) | 1 | gender medicine children | Thank you, Mr. Speaker. I wish to table the following document, entitled “Pathways to Mineral Development: Report of the Stakeholders Engagement Panel for the N |

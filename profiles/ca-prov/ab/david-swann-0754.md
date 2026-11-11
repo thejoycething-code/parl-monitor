@@ -1,0 +1,72 @@
+# David Swann
+
+Alberta, Legislative Assembly of Alberta. From the parliamentary monitor's store; positions are as the record gives them. Index: [Alberta members](index.md).
+
+- **Party:** David; latest seen in the member list
+- **Constituency:** Calgary-Mountain View
+- **Status:** former member
+- **Role:** Member of the Legislative Assembly (MLA)
+- **Source id:** `0754`
+
+## Terms
+
+Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
+
+- 27th Legislature: Alberta Liberal, Calgary-Mountain View; 22 November 2004 to 15 April 2019 (member-page)
+- 28th Legislature: Alberta Liberal, Calgary-Mountain View; 22 November 2004 to 15 April 2019 (member-page)
+- 29th Legislature: Alberta Liberal, Calgary-Mountain View; 22 November 2004 to 15 April 2019 (member-page)
+
+## 5CA placement
+
+- Abortion (Alberta): **--**: a vote, 8 years ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (Alberta): **--**: a vote, 9 years ago; strong (recorded vote, human-confirmed reading).
+- From the provincial sheets (data/5ca/prov-5ca-ab-*.csv, tools/prov_5ca.py).
+
+## Votes on our ground (14)
+
+Recorded positions (14): “Nay” 8, “Yea” 6. Only divisions whose printed totals match the names read are shown.
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 30 May 2018 | Yea | Alberta Liberal (at the vote) | [Bill 9 Protecting Choice for Women Accessing Health Care Act Third Reading (the motion was carried on division, 45-1, 45-1)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_29/session_4/20180530_1200_01_vp.pdf) | abortion |
+| 30 May 2018 | Nay | Alberta Liberal (at the vote) | [Bill 9 Protecting Choice for Women Accessing Health Care Act Third Reading (the amendment was defeated on division, 1-45, 1-45)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_29/session_4/20180530_1200_01_vp.pdf) | abortion |
+| 15 May 2018 | Nay | Alberta Liberal (at the vote) | [Bill 9 Protecting Choice for Women Accessing Health Care Act Committee of the Whole (the amendment was defeated on division, 1-37, 1-37)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_29/session_4/20180515_1200_01_vp.pdf) | abortion |
+| 15 May 2018 | Nay | Alberta Liberal (at the vote) | [Bill 9 Protecting Choice for Women Accessing Health Care Act Committee of the Whole (the amendment was defeated on division, 1-37, 1-37)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_29/session_4/20180515_1200_01_vp.pdf) | abortion |
+| 15 May 2018 | Nay | Alberta Liberal (at the vote) | [Bill 9 Protecting Choice for Women Accessing Health Care Act Committee of the Whole (the amendment was defeated on division, 1-37, 1-37)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_29/session_4/20180515_1200_01_vp.pdf) | abortion |
+| 15 May 2018 | Nay | Alberta Liberal (at the vote) | [Bill 9 Protecting Choice for Women Accessing Health Care Act Committee of the Whole (the amendment was defeated on division, 1-37, 1-37)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_29/session_4/20180515_1200_01_vp.pdf) | abortion |
+| 10 May 2018 | Nay | Alberta Liberal (at the vote) | [Bill 9 Protecting Choice for Women Accessing Health Care Act Committee of the Whole (the amendment was defeated on division, 1-36, 1-36)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_29/session_4/20180510_1200_01_vp.pdf) | abortion |
+| 3 May 2018 | Yea | Alberta Liberal (at the vote) | [Bill 9 Protecting Choice for Women Accessing Health Care Act Second Reading (the motion was carried on division, 42-1, 42-1)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_29/session_4/20180503_1200_01_vp.pdf) | abortion |
+| 15 November 2017 | Yea | Alberta Liberal (at the vote) | [Bill 24 An Act to Support Gay-Straight Alliances Third Reading (the motion was carried on division, 42-23, 42-23)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_29/session_3/20171115_1200_01_vp.pdf) | sex based rights |
+| 14 November 2017 | Yea | Alberta Liberal (at the vote) | [Bill 24 An Act to Support Gay-Straight Alliances Committee of the Whole (the motion was carried on division, 39-10, 39-10)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_29/session_3/20171114_1200_01_vp.pdf) | sex based rights |
+| 8 November 2017 | Yea | Alberta Liberal (at the vote) | [Bill 24 An Act to Support Gay-Straight Alliances Second Reading (the motion was carried on division, 44-9, 44-9)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_29/session_3/20171108_1200_01_vp.pdf) | sex based rights |
+| 1 December 2015 | Yea | Alberta Liberal (at the vote) | [Bill 7 Alberta Human Rights Amendment Act, 2015 Second Reading (the motion was carried on division, 66-0, 66-0)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_29/session_1/20151201_1200_01_vp.pdf) | sex based rights |
+| 3 December 2014 | Nay | Alberta Liberal (at the vote) | [Bill 10 An Act to Amend the Alberta Bill of Rights to Protect our Children Motion (the motion was carried on division, 42-12, 42-12)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_28/session_3/20141203_1200_01_vp.pdf) | free speech, privacy and civil liberties, freedom of religion |
+| 3 December 2014 | Nay | Alberta Liberal (at the vote) | [Bill 10 An Act to Amend the Alberta Bill of Rights to Protect our Children Committee of the Whole (the motion was carried on division, 38-17, 38-17)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_28/session_3/20141203_1200_01_vp.pdf) | free speech, privacy and civil liberties, freedom of religion |
+
+## Debates on our ground they spoke in (21)
+
+Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
+
+| Date | Debate | Their speeches | Areas | Excerpt |
+|---|---|---|---|---|
+| 4 December 2018 | [Health Facility Policies on Assisted Dying](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_29/session_4/20181204_1330_01_han.pdf) | 4 | assisted dying | My questions are for the Health minister. The Catholic church hasn’t managed hospitals in this province for over 50 years. I’m wondering to what extent the mini |
+| 30 May 2018 | [Bill 9 - Protecting Choice for Women Accessing - Health Care Act](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_29/session_4/20180530_1330_01_han.pdf) | 1 | abortion, free speech, privacy and civil liberties | Let me simply say - and this probably will also be my statement at third reading - that it’s quite clear that this needs to go forward. It needs to go forward i |
+| 16 May 2018 | [Second Reading - Bill 16 - Election Finances and Contributions Disclosure - Statutes Amendment Act, ](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_29/session_4/20180516_0900_01_han.pdf) | 1 | free speech, privacy and civil liberties | Although they are standing up for individual rights in many cases - in relation to farm workers, for example, and to women seeking help with their health care - |
+| 3 May 2018 | [Second Reading - Bill 9 - Protecting Choice for Women Accessing - Health Care Act - (continued)](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_29/session_4/20180503_0900_01_han.pdf) | 1 | abortion | What needs to happen is that we reduce the stigma, that we acknowledge the importance of this service from the point of view of health and safety and acknowledg |
+| 16 April 2018 | [Bill 202 - Alberta Taxpayer Protection (Carbon Tax - Referendum) Amendment Act, 2018](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_29/session_4/20180416_1330_01_han.pdf) | 1 | abortion | For all the UCP’s lofty talk about the importance of direct democracy, Bill 202 is largely about inciting a tax revolt for partisan political gain. It’s a kind |
+| 2 November 2017 | [Political Action Committees](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_29/session_3/20171102_1330_01_han.pdf) | 1 | free speech, privacy and civil liberties | Both the NDP and the Conservatives say that clamping down on PACs could violate the Charter right of free speech, but this has nothing to do with limiting speec |
+| 31 May 2016 | [Medical Assistance in Dying - 17. Ms Payne moved: - Be it resolved that the Legislative Assembly urg](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_29/session_2/20160531_1330_01_han.pdf) | 5 | assisted dying | In the first instance we have to have top -of-the-line palliative care, which will prevent many requests for doctor -assisted dying. There’s no question that if |
+| 26 May 2016 | [Bill 18 - An Act to Ensure Independent - Environmental Monitoring - Debate Continued](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_29/session_2/20160526_0900_01_han.pdf) | 1 | free speech, privacy and civil liberties | Thank you, Madam Speaker. I will be brief. I think I’ve come some distance on this bill since listening to the discussion, very healthy, robust debate, I must s |
+| 7 December 2015 | [Committee of the Whole - Bill 7 - Alberta Human Rights Amendment Act, 2015](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_29/session_1/20151207_1930_01_han.pdf) | 1 | sex based rights | I’ve hesitated to bring forward an amendment simply because I did not want to in any way distract from the main focus of this bill, the recognition under the Hu |
+| 2 December 2015 | [Tabling Returns and Reports](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_29/session_1/20151202_1330_01_han.pdf) | 1 | assisted dying | Thank you very much, Mr. Speaker. I have two tablings. One is a petition from an organization called Dying With Dignity, with over 400 signatures from people wh |
+| 5 November 2015 | [Physician-assisted Dying](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_29/session_1/20151105_1330_01_han.pdf) | 1 | assisted dying | Thank you very much, Mr. Speaker. In February this year the Supreme Court of Canada handed down the landmark ruling which struck down the Criminal Code’s prohib |
+| 2 December 2014 | [Second Reading - Bill 10 - An Act to Amend the Alberta Bill of Rights - to Protect our Children](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_28/session_3/20141202_1330_01_han.pdf) | 1 | free speech, privacy and civil liberties | Yes, there will be some resistance. There always is resistance to change, especially around human rights and human dignity, even free speech and, obviously, eve |
+| 1 December 2014 | [Third Reading - Bill 3 - Personal Information Protection - Amendment Act, 2014](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_28/session_3/20141201_1930_01_han.pdf) | 1 | free speech, privacy and civil liberties | I also wanted to raise some of the questions that Doug O’Halloran, the president of the UFCW, raised about the current amendments. It, I guess, adds to the conc |
+| 5 May 2014 | [Second Reading - Bill 9 - Public Sector Pension Plans Amendment Act, 2014 - Ms Notley moved that the](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_28/session_2/20140505_1930_01_han.pdf) | 1 | free speech, privacy and civil liberties | I alluded to Bill 46, the Public Service Salary Restraint Act, which would have imposed a four -year wage settlement on AUPE members and was a clear violation o |
+| 4 December 2013 | [Third Reading - Bill 45 - Public Sector Services Continuation Act](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_28/session_1/20131204_1930_01_han.pdf) | 1 | free speech, privacy and civil liberties | I’m in this House because 11 years ago I had the temerity to speak out against a government that didn’t respect free speech, didn’t respect science, didn’t resp |
+| 3 December 2013 | [Bill 45 - Public Sector Services Continuation Act - Debate Continued](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_28/session_1/20131203_1930_01_han.pdf) | 1 | free speech, privacy and civil liberties | Recently an international body called the Index on Censorship has run an article on this particular set of bills, raising the question of whether this has pushe |
+| 29 October 2013 | [Bill 207 - Human Tissue and Organ Donation - Amendment Act, 2013](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_28/session_1/20131029_1330_01_han.pdf) | 1 | organ donation and transplant ethics | Thank you very much, Mr. Chair. I, too, commend the member for this important advance in medical care for people who have no other option. I will reiterate just |
+| 14 May 2013 | [Introduction of Guests](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_28/session_1/20130514_1330_01_han.pdf) | 1 | organ donation and transplant ethics | Thank you, Mr. Speaker. It’s a great honour and privilege for me to stand and introduce to you and through you to the House Sandi Kaser. Sandi is a hard-working |
+| 14 May 2013 | [Thank you, Mr. Speaker. [Standing ovation]](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_28/session_1/20130514_1330_01_han.pdf) | 1 | organ donation and transplant ethics | Thank you very much, Mr. Speaker. It’s an honour to stand and speak to this important bill, Bill 207, Human Tissue and Organ Donation Amendment Act, 2013. My th |
+| 24 February 2010 | [Members’ Statements](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_27/session_3/20100224_1330_01_han.pdf) | 1 | abortion | Thank you very much, Mr. Speaker. Today a hundred Albertans have joined us here in the Legislature to express their disappointment and justifiable anger at the |
+| 8 February 2010 | [the Lieutenant Governor’s Speech - (continued)](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_27/session_3/20100208_1330_01_han.pdf) | 1 | free speech, privacy and civil liberties | A responsible government would behave far differently than this current administration. Indeed, Mr. Speaker, everyone should have a family doctor thanks to long |
