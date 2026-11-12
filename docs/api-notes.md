@@ -1742,3 +1742,15 @@ now answers 302 to `/ErrorPage/Default.aspx?...&StatusCode=404`, while
 `/Members/en/votes/xml?parlSession=45-1` answers 200. Every ourcommons.ca
 `/members/` URL in src/ and tools/ now uses `/Members/`. The 3 November "ErrorPage
 redirect" gaps were this, not the block.
+
+## Statutory Instruments API down from 11 November 2026
+
+statutoryinstruments-api.parliament.uk answered 503 ("Service temporarily
+unavailable", Cloudflare, Retry-After 600) on every request, v1 and v2, from
+11 November 2026; the tracker site (statutoryinstruments.parliament.uk) gave
+a Cloudflare 403 bot check. legislation.gov.uk's Atom feed still answers. The
+last full SI reads are in data/raw/2026-11-10 (67 detail + 67 business-item
+payloads; the list pages are never archived). tools/pull_sis.py now replays
+the newest archived day's reads when the list cannot be read at all
+(`--from-raw <day dir>` does it by hand), so uk_sis keeps the instruments as
+of that day instead of nothing.

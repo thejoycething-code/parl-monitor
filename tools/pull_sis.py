@@ -28,6 +28,7 @@ from __future__ import annotations
 
 import argparse
 import datetime
+import gzip
 import json
 import os
 import re
@@ -38,7 +39,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db, filter as filt  # noqa: E402
-from src.http import FetchError, HttpClient  # noqa: E402
+from src.http import FetchError, HttpClient, slugify  # noqa: E402
 from src.ingest import sis  # noqa: E402
 
 API = "https://statutoryinstruments-api.parliament.uk/api/v2"
@@ -119,6 +120,112 @@ def paper(value):
     return None
 
 
+def store_one(conn, client, sid, k, acts, today, log=print):
+    """Read one instrument in full and write its uk_sis row: "stored", "skipped" (not ours), None on a gap."""
+    v = k["value"]
+    try:
+        detail = sis.fetch_si_detail(client, sid)
+        steps = sis.fetch_business_items(client, sid)
+    except (FetchError, ValueError) as exc:
+        log("  [gap] instrument {0}: {1}".format(sid, exc))
+        return None
+    extra, deadline = sis.apply_steps({}, detail.procedure, steps, today)
+    enabling = [a for a in (detail.enabling_acts or []) if a]
+    bill_id = next((acts[norm(a)] for a in enabling if norm(a) in acts), None)
+    if bill_id is not None:
+        k["reasons"].add("act")
+    if not k["reasons"]:
+        return "skipped"                        # replayed, but neither on our issues nor under a board Act
+    reason = "both" if len(k["reasons"]) == 2 else next(iter(k["reasons"]))
+    dl = extra.get("deadline") or {}
+    first = conn.execute("SELECT first_seen FROM uk_sis WHERE id = ?", (sid,)).fetchone()
+    conn.execute(
+        "INSERT OR REPLACE INTO uk_sis (id, name, procedure, paper, laid, made, acts, bill_id, reason, areas, matched, "
+        "deadline, deadline_kind, status, in_force, text_link, url, first_seen, last_seen) "
+        "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+        (sid, v.get("name") or detail.name, detail.procedure or (v.get("procedure") or {}).get("name"), paper(v),
+         k["laid"] or (detail.laid_date.isoformat() if detail.laid_date else None),
+         extra.get("made") or ((v.get("paperMadeDate") or "")[:10] or None), json.dumps(enabling), bill_id, reason,
+         json.dumps(k["areas"]), json.dumps(k["matched"]), deadline, dl.get("kind"), extra.get("status"),
+         extra.get("in_force"), detail.text_link, detail.tracker_url, first[0] if first else today, today))
+    return "stored"
+
+
+class ArchiveClient:
+    """get_json from one day's raw archive (data/raw/<date>), no network.
+
+    For replaying a day's SI reads when the SI API is down (it answered 503 on
+    every request from 11 November 2026). A response not in that day's archive
+    is a FetchError, as a failed fetch would be.
+    """
+
+    def __init__(self, day_dir):
+        self.day_dir = day_dir
+
+    def get_json(self, url, feed, slug, timeout=None, archive=True):
+        path = os.path.join(self.day_dir, "{0}_{1}.json.gz".format(feed, slugify(slug)))
+        if not os.path.exists(path):
+            raise FetchError(url, feed, slug, 0, "not in the archive {0}".format(self.day_dir))
+        with gzip.open(path, "rb") as handle:
+            return json.loads(handle.read().decode("utf-8"))
+
+
+def replay(conn, day_dir, tax, wl, today=None, log=print):
+    """Rebuild uk_sis from one day's archived SI reads; returns a summary dict.
+
+    The list pages are never archived, so the instruments are the ones whose
+    detail was read that day (those the live run kept); each is filtered and
+    matched to the board's Acts again exactly as collect() does.
+    """
+    today = today or datetime.date.today().isoformat()
+    client = ArchiveClient(day_dir)
+    acts = board_acts(conn)
+    under = set()
+    for act_name in sorted(acts):
+        got = under_act(client, act_name, log=lambda *_: None)
+        under.update(v.get("id") for v, _ in got or [])
+    stored = failed = skipped = 0
+    for name in sorted(os.listdir(day_dir)):
+        if not (name.startswith("si_detail-") and name.endswith(".json.gz")):
+            continue
+        with gzip.open(os.path.join(day_dir, name), "rb") as handle:
+            payload = json.loads(handle.read().decode("utf-8"))
+        v = payload.get("value") or payload
+        sid = v.get("id")
+        if not sid:
+            continue
+        r = filt.filter_item(tax, wl, v.get("name") or "", "")
+        k = {"value": v, "laid": laid_of(v), "reasons": set(), "areas": [], "matched": []}
+        if r.matched():
+            k.update(reasons={"taxonomy"}, areas=list(r.issue_areas), matched=list(r.matched_terms))
+        if sid in under:
+            k["reasons"].add("act")
+        got = store_one(conn, client, sid, k, acts, today, log)
+        if got is None:
+            failed += 1
+        elif got == "stored":
+            stored += 1
+        else:
+            skipped += 1
+    conn.commit()
+    return {"stored": stored, "failed": failed, "skipped": skipped, "acts": len(acts)}
+
+
+def latest_archived_day(raw_dir, before=None):
+    """The newest data/raw/<date> holding archived SI detail reads, or None."""
+    try:
+        days = sorted((d for d in os.listdir(raw_dir) if re.match(r"^\d{4}-\d{2}-\d{2}$", d)), reverse=True)
+    except OSError:
+        return None
+    for d in days:
+        if before and d >= before:
+            continue
+        path = os.path.join(raw_dir, d)
+        if any(n.startswith("si_detail-") for n in os.listdir(path)):
+            return path
+    return None
+
+
 def collect(conn, client, tax, wl, today=None, log=print):
     """Find, read and store the instruments; returns a summary dict."""
     today = today or datetime.date.today().isoformat()
@@ -140,32 +247,10 @@ def collect(conn, client, tax, wl, today=None, log=print):
             k["reasons"].add("act")
     stored = failed = 0
     for sid, k in keep.items():
-        v = k["value"]
-        try:
-            detail = sis.fetch_si_detail(client, sid)
-            steps = sis.fetch_business_items(client, sid)
-        except (FetchError, ValueError) as exc:
-            log("  [gap] instrument {0}: {1}".format(sid, exc))
+        if store_one(conn, client, sid, k, acts, today, log):
+            stored += 1
+        else:
             failed += 1
-            continue
-        extra, deadline = sis.apply_steps({}, detail.procedure, steps, today)
-        enabling = [a for a in (detail.enabling_acts or []) if a]
-        bill_id = next((acts[norm(a)] for a in enabling if norm(a) in acts), None)
-        if bill_id is not None:
-            k["reasons"].add("act")
-        reason = "both" if len(k["reasons"]) == 2 else next(iter(k["reasons"]))
-        dl = extra.get("deadline") or {}
-        first = conn.execute("SELECT first_seen FROM uk_sis WHERE id = ?", (sid,)).fetchone()
-        conn.execute(
-            "INSERT OR REPLACE INTO uk_sis (id, name, procedure, paper, laid, made, acts, bill_id, reason, areas, matched, "
-            "deadline, deadline_kind, status, in_force, text_link, url, first_seen, last_seen) "
-            "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
-            (sid, v.get("name") or detail.name, detail.procedure or (v.get("procedure") or {}).get("name"), paper(v),
-             k["laid"] or (detail.laid_date.isoformat() if detail.laid_date else None),
-             extra.get("made") or ((v.get("paperMadeDate") or "")[:10] or None), json.dumps(enabling), bill_id, reason,
-             json.dumps(k["areas"]), json.dumps(k["matched"]), deadline, dl.get("kind"), extra.get("status"),
-             extra.get("in_force"), detail.text_link, detail.tracker_url, first[0] if first else today, today))
-        stored += 1
     conn.commit()
     return {"window": len(window), "kept": len(keep), "stored": stored, "failed": failed, "complete": ok,
             "acts": len(acts)}
@@ -175,6 +260,8 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--if-empty", action="store_true", help="do nothing if uk_sis already has rows (the deploy)")
+    ap.add_argument("--from-raw", metavar="DAY_DIR",
+                    help="replay one day's archived SI reads (data/raw/<date>) instead of asking the API")
     args = ap.parse_args(argv)
     conn = db.init_db(db.connect(args.db))      # uk_sis is in src/db.py's schema
     if args.if_empty and conn.execute("SELECT 1 FROM uk_sis LIMIT 1").fetchone():
@@ -182,8 +269,22 @@ def main(argv=None):
         return 0
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
+    if args.from_raw:
+        got = replay(conn, args.from_raw, tax, wl)
+        print("SIs: replayed {0}: {stored} stored, {skipped} not ours, {failed} failed ({acts} board Act(s))"
+              .format(args.from_raw, **got))
+        return 1 if got["failed"] and not got["stored"] else 0
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"))
     got = collect(conn, client, tax, wl)
+    if not got["complete"] and not got["window"] and not got["stored"]:
+        # The SI API down (503 on every request from 11 November 2026): keep
+        # the last instruments read rather than nothing, and say how old they are.
+        day = latest_archived_day(os.path.join(ROOT, "data", "raw"), before=datetime.date.today().isoformat())
+        if day:
+            back = replay(conn, day, tax, wl)
+            print("  [gap] SIs: the API did not answer; replayed the reads of {0}: {stored} stored, {failed} failed"
+                  .format(os.path.basename(day), **back))
+            return 0                            # as before the fallback: an API outage does not fail the pull
     print("SIs: {window} laid this Parliament read; {kept} on our issues or under a board Act ({acts} Act(s)); "
           "{stored} stored, {failed} failed{0}".format("" if got["complete"] else "; the list was incomplete", **got))
     return 1 if got["failed"] and not got["stored"] else 0
