@@ -878,8 +878,11 @@ def push(log=print):
             # AN ADD-ON when only new files arrived since this copy's own
             # publish: they go up as the next part, and the parts already
             # there stay. Otherwise the folder goes up whole, as before.
-            meta = side["folders"].get(folder) or {}
-            have = max(parts_of(meta), parts_of(theirs.get(folder)))
+            # The part count of the entry that names the PUBLISHED digest
+            # (origin's when it has one), never a larger stale count: an
+            # add-on numbered past the real last part would leave a gap no
+            # pull can fill.
+            have = parts_of(theirs.get(folder) if remote else side["folders"].get(folder))
             new = added_files(files, index.get(folder), published_sha, held.get(folder))
             addon = new is not None and have + len(plan_parts(path, None, new)) <= MAX_PARTS
             if addon:

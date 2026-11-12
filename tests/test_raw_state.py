@@ -854,3 +854,18 @@ class AddOnTests(RawReleaseFixture):
         self.push()                           # unchanged: records the file set
         self.add("f.json.gz")
         self.assertEqual(self.push()["parts"], 2)
+
+    def test_the_add_on_follows_the_published_part_count(self):
+        self.push()
+        self.add("f.json.gz")
+        self.push()                           # two parts
+        # Another writer republished the same digest whole, in one part.
+        origin = {k: dict(v) for k, v in self.side["folders"].items()}
+        origin["2026-11-10"].pop("parts")
+        self.side["folders"]["2026-11-10"]["parts"] = 5   # a stale local count
+        rs.origin_sidecar = lambda: origin
+        self.add("g.json.gz")
+        entry = self.push()
+        self.assertEqual(entry["parts"], 2)
+        self.assertEqual(rs._tar_names_of(self.store[rs.asset_name("2026-11-10", 2)]),
+                         ["g.json.gz"])
