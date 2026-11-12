@@ -1453,6 +1453,21 @@ def backfill_sittings(conn, client, session, since, today, log=print):
     return got
 
 
+def forget_done(conn, sessions, today):
+    """--refresh: forget the done-marks of `sessions` set before `today`, so
+    their sittings are read again under the current reader (12 November 2026:
+    #623's fixes never reached 45-1, every sitting already marked done). Marks
+    set today stay, so a refresh stopped by its clock carries on the same
+    day. Returns the number forgotten."""
+    n = 0
+    for s in sessions:
+        n += conn.execute("DELETE FROM ca_openparl_qbackfill WHERE session=? AND done_at<?",
+                          (s, today)).rowcount
+        conn.execute("DELETE FROM ca_openparl_qsessions WHERE session=?", (s,))
+    conn.commit()
+    return n
+
+
 def backfill_questions(conn, client, today, since=BACKFILL_SINCE, sessions=BACKFILL_SESSIONS,
                        budget=None, log=print):
     """Read the written questions of every sitting not yet done, newest
@@ -1615,6 +1630,9 @@ def main(argv=None):
                     help="the backfill's clock, checked between sittings")
     ap.add_argument("--backfill-sessions", nargs="+", default=list(BACKFILL_SESSIONS),
                     help="sessions to backfill, in this order")
+    ap.add_argument("--refresh", action="store_true",
+                    help="with --backfill-questions: read again the listed sessions' sittings "
+                         "marked done before today")
     ap.add_argument("--backfill-ballots", action="store_true",
                     help="fetch ballots for stored House divisions on our ground that have none")
     args = ap.parse_args(argv)
@@ -1632,6 +1650,9 @@ def main(argv=None):
         datetime.date.fromisoformat(args.since)
         for s in args.backfill_sessions:
             han.parse_session(s)
+        if args.refresh:
+            print("ca-openparliament: refresh: {0} done sitting(s) of {1} to read again".format(
+                forget_done(conn, args.backfill_sessions, today), " ".join(args.backfill_sessions)))
         r = backfill_questions(conn, make_client(), today, since=args.since,
                                sessions=tuple(args.backfill_sessions),
                                budget=drain.Budget(args.minutes * 60))
