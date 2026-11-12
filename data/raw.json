@@ -3466,7 +3466,7 @@
       "sha256": "0dc6ca6f1ccf20198f187b3936a936eb513e6212e0669df9dd8c0dec6b9840f3"
     },
     "2026-11-12": {
-      "bytes": 110030284,
+      "bytes": 110964974,
       "feeds": [
         "attendance",
         "bills",
@@ -3474,6 +3474,7 @@
         "committees",
         "edm",
         "hansard",
+        "igov",
         "legislation-gov-uk",
         "member-intel",
         "member-service",
@@ -3485,20 +3486,22 @@
         "nl-ministers",
         "nl-petitions",
         "nl-rollcalls",
+        "pga",
         "prov-ns-speeches",
         "prov-nt",
         "prov-yt",
+        "uncal",
         "us-division-brief",
         "us-record",
         "us-senate-record",
         "whatson",
         "wms"
       ],
-      "files": 1173,
-      "parts": 3,
+      "files": 1199,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-11-12T09:57:16Z",
-      "sha256": "7d73ec7b9dc1d75067bee38d0e3060d70559b72dd43d4acccd69149e805b1417"
+      "published_utc": "2026-11-12T10:10:42Z",
+      "sha256": "9475b3c3daff405cc5d367811019a999ba7c80a6adc97ede4e3deccdc5d45e9e"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
