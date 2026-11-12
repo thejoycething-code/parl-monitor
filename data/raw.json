@@ -3466,7 +3466,7 @@
       "sha256": "0dc6ca6f1ccf20198f187b3936a936eb513e6212e0669df9dd8c0dec6b9840f3"
     },
     "2026-11-12": {
-      "bytes": 183423849,
+      "bytes": 185005543,
       "feeds": [
         "attendance",
         "bills",
@@ -3484,6 +3484,7 @@
         "consultation",
         "division",
         "edm",
+        "govuk",
         "hansard",
         "igov",
         "legislation-gov-uk",
@@ -3504,6 +3505,8 @@
         "prov-ns-speeches",
         "prov-nt",
         "prov-yt",
+        "stats",
+        "uk",
         "uncal",
         "us-division-brief",
         "us-record",
@@ -3511,10 +3514,10 @@
         "whatson",
         "wms"
       ],
-      "files": 2676,
+      "files": 2772,
       "published_by": "local",
-      "published_utc": "2026-11-12T15:27:09Z",
-      "sha256": "d24c95c8b243e845ed210877cc075140d35a207f56d0ecf3e102d8d607a47f7d"
+      "published_utc": "2026-11-12T16:02:52Z",
+      "sha256": "d3d90579d228a81cf876984b564a9164718339a835a37f323a24570de0307d29"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
