@@ -346,6 +346,71 @@ class ShardPublishTests(Base):
         self.assertEqual(db_state.read_local(other)[side["sha256"]], side["store_sha"])
 
 
+class ReviewFindingTests(ShardPublishTests):
+    """Findings from the review of PR #604."""
+
+    def test_a_heartbeat_row_added_at_push_does_not_fail_the_next_pull(self):
+        def beat():
+            conn = sqlite3.connect(self.db)
+            conn.execute("INSERT OR REPLACE INTO source_runs VALUES ('a new job', '2026-11-12', NULL)")
+            conn.commit()
+            conn.close()
+        rel = self.rel
+        with mock.patch.multiple(db_state, have_gh=lambda: False, token=lambda: "t",
+                                 check_lineage=lambda: True, stamp_heartbeat=beat,
+                                 vacuum_store=lambda *a, **k: True,
+                                 _asset_records=rel.records, _assets=rel.assets,
+                                 _upload_file=rel.upload, _delete_asset=rel.delete,
+                                 swap_in_asset=rel.swap, **self.paths), \
+             mock.patch.dict(os.environ, {"DB_STATE_SHARDS": "1"}), \
+             mock.patch.object(db_state.sys, "argv", ["db_state.py", "--push"]), \
+             mock.patch("builtins.print"):
+            self.assertEqual(db_state.push(), 0)
+        self.assertEqual(db_state.read_sidecar(self.paths["SIDECAR"])["tables"]["source_runs"], 2)
+        self.assertEqual(self.pull_into(self.p("other.db"))[0], 0)
+
+    def test_a_mirror_pull_holds_the_manifest_sha(self):
+        self.push()
+        side = db_state.read_sidecar(self.paths["SIDECAR"])
+
+        def run(cmd, **kw):
+            if cmd[0] == "rsync":
+                shutil.copy(self.db, cmd[-1])
+            return mock.Mock(returncode=0, stderr="")
+        db_state.pull_from_mirror("mini:x", db=self.p("m.db"), sidecar=self.paths["SIDECAR"],
+                                  pulled=self.p("m.pulled"), log=lambda *a: None, run=run)
+        held = open(self.p("m.pulled")).read().split()
+        self.assertEqual(held, [side["manifest_sha256"], side["sha256"]])
+        with mock.patch("builtins.print"):
+            self.assertTrue(db_state.live_asset_is_ours(
+                held, [{"name": db_state.MANIFEST_ASSET, "digest": side["manifest_sha256"]}]))
+
+    def test_gh_uploads_under_the_asset_name_not_the_file_name(self):
+        path = self.p("core.db.gz")
+        open(path, "wb").write(b"x")
+        seen = []
+
+        def run(cmd, **kw):
+            seen.append(os.path.basename(cmd[4]))
+            self.assertTrue(os.path.exists(cmd[4]))
+            return mock.Mock(returncode=0, stderr="")
+        with mock.patch.object(db_state, "have_gh", lambda: True), \
+             mock.patch.object(db_state.subprocess, "run", run):
+            db_state._upload_file(path, "store-core-abc.db.gz", None)
+        self.assertEqual(seen, ["store-core-abc.db.gz"])
+        self.assertFalse(os.path.exists(self.p("upload", "store-core-abc.db.gz")))
+        self.assertTrue(os.path.exists(path))
+
+    def test_paths_with_uri_characters_export_and_rebuild(self):
+        odd = self.p("a#b?c d")
+        os.makedirs(odd)
+        db = os.path.join(odd, "store.db")
+        shutil.copy(self.db, db)
+        paths = ss.export(db, os.path.join(odd, "out"))
+        ss.rebuild(paths, os.path.join(odd, "re.db"))
+        self.assertTrue(ss.same_content(db, os.path.join(odd, "re.db")))
+
+
 class ShardAwareGuardTests(unittest.TestCase):
     def test_a_manifest_part_way_through_refuses_a_push(self):
         with mock.patch("builtins.print"):

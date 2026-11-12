@@ -566,7 +566,10 @@ def pull_from_mirror(source, db=None, sidecar=None, pulled=None, log=print, run=
         return False
     log("  copied from {0} in {1:.0f}s".format(source, time.time() - started))
     if side.get("shards"):
-        return install_rebuilt(got_path, side["sha256"], got, db=db, pulled=pulled, log=log) == 0
+        # The manifest's sha too: it is the live asset's digest, which the
+        # next push's live-asset check must find among the held shas.
+        return install_rebuilt(got_path, side["sha256"], got, db=db, pulled=pulled, log=log,
+                               also_held=tuple(x for x in (side.get("manifest_sha256"),) if x)) == 0
     return install_download(got_path, db=db, sidecar=sidecar, pulled=pulled, log=log,
                             got_sha=got) == 0
 
@@ -1658,8 +1661,24 @@ def _ensure_release(tok):
 def _upload_file(path, name, tok, content_type="application/octet-stream"):
     """Upload one file as a release asset (gh on Actions, the API elsewhere)."""
     if have_gh():
-        out = subprocess.run(["gh", "release", "upload", TAG, path + "#" + name, "--repo", REPO],
-                             capture_output=True, text=True)
+        # gh names an asset after the FILE ("path#text" sets only its label),
+        # so the file is linked under the asset's name first.
+        staged = path
+        if os.path.basename(path) != name:
+            staged = os.path.join(os.path.dirname(path), "upload", name)
+            os.makedirs(os.path.dirname(staged), exist_ok=True)
+            if os.path.exists(staged):
+                os.remove(staged)
+            try:
+                os.link(path, staged)
+            except OSError:
+                shutil.copyfile(path, staged)
+        try:
+            out = subprocess.run(["gh", "release", "upload", TAG, staged, "--repo", REPO],
+                                 capture_output=True, text=True)
+        finally:
+            if staged != path and os.path.exists(staged):
+                os.remove(staged)
         if out.returncode:
             raise RuntimeError("gh upload of {0} failed: {1}".format(name, out.stderr.strip()))
         return
@@ -1718,6 +1737,10 @@ def _publish_shards(tok, counts, digest, size, log=print):
             return 1
         shards = store_shards.describe(paths, old)
         fresh = store_shards.changed(shards, old)
+        # The counts a pull checks its rebuild against, taken from the bytes
+        # being published: push()'s were read before stamp_heartbeat, which
+        # may add a source_runs row or (init_db) a table.
+        counts = store_shards.table_rows(DB)
         gz_total = sum(m["gz_bytes"] for m in shards.values())
         sending = sum(shards[s]["gz_bytes"] for s in fresh)
         log("  exported {0} shards in {1:.0f}s; {2} changed: {3:.1f} MB to upload of "

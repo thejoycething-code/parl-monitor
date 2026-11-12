@@ -81,6 +81,14 @@ _PREFIX_SHARD = {p: s for s, ps in GROUPS.items() for p in ps}
 _PREFIX_SHARD.update({p: p for p in COUNTRY_SHARDS})
 
 
+def uri(path, mode=None):
+    """An SQLite URI for path. Every connection here is opened with uri=True,
+    so an ATTACHed URI is read as one on any SQLite build (one without
+    SQLITE_USE_URI would otherwise take "file:...?mode=ro" as a file name)."""
+    from urllib.parse import quote
+    return "file:{0}{1}".format(quote(os.path.abspath(path)), "?mode=" + mode if mode else "")
+
+
 def q(name):
     """A quoted SQL identifier."""
     return '"' + name.replace('"', '""') + '"'
@@ -206,7 +214,7 @@ def export(db, out_dir, log=None):
     """Write one SQLite file per shard into out_dir from the store at `db`.
     -> {shard: path}. The store is opened read-only."""
     os.makedirs(out_dir, exist_ok=True)
-    src = sqlite3.connect("file:{0}?mode=ro".format(db), uri=True)
+    src = sqlite3.connect(uri(db, "ro"), uri=True)
     try:
         others = _others(src)
         if others:
@@ -226,11 +234,11 @@ def export(db, out_dir, log=None):
     for shard in sorted(layout):
         path = os.path.join(out_dir, shard + ".db")
         _fresh(path)
-        conn = sqlite3.connect(path, isolation_level=None)
+        conn = sqlite3.connect(uri(path), uri=True, isolation_level=None)
         try:
             _fast(conn)
             conn.execute("PRAGMA page_size=4096")
-            conn.execute("ATTACH DATABASE ? AS src", ("file:{0}?mode=ro".format(db),))
+            conn.execute("ATTACH DATABASE ? AS src", (uri(db, "ro"),))
             conn.execute("BEGIN")
             tables = [t for t, _w, _p in layout[shard]]
             for table in tables:
@@ -271,7 +279,7 @@ def rebuild(shard_paths, dest, prepare=None, done=None):
     never holds every shard and the rebuilt store at once); `done(shard,
     path)` is called after it, to remove it."""
     _fresh(dest)
-    conn = sqlite3.connect(dest, isolation_level=None)
+    conn = sqlite3.connect(uri(dest), uri=True, isolation_level=None)
     try:
         _fast(conn)
         conn.execute("PRAGMA page_size=4096")
@@ -281,7 +289,7 @@ def rebuild(shard_paths, dest, prepare=None, done=None):
         conn.execute("BEGIN")
         for shard in order:
             path = prepare(shard) if prepare else shard_paths[shard]
-            conn.execute("ATTACH DATABASE ? AS s", ("file:{0}?mode=ro".format(path),))
+            conn.execute("ATTACH DATABASE ? AS s", (uri(path, "ro"),))
             for table, sql in _tables(conn, "s"):
                 if table not in created:
                     conn.execute(sql)
@@ -391,7 +399,7 @@ def describe(paths, old=None, out_dir=None, log=None):
 
 def table_rows(path):
     """{table: rows} for a store or shard file."""
-    conn = sqlite3.connect("file:{0}?mode=ro".format(path), uri=True)
+    conn = sqlite3.connect(uri(path, "ro"), uri=True)
     try:
         return {t: conn.execute("SELECT COUNT(*) FROM {0}".format(q(t))).fetchone()[0]
                 for t, _sql in _tables(conn)}
@@ -402,9 +410,9 @@ def table_rows(path):
 def same_content(a, b):
     """True when two stores hold the same tables, schema, indexes and rows
     (rowids included). For tests and for a push to prove a rebuild."""
-    ca = sqlite3.connect("file:{0}?mode=ro".format(a), uri=True)
+    ca = sqlite3.connect(uri(a, "ro"), uri=True)
     try:
-        ca.execute("ATTACH DATABASE ? AS b", ("file:{0}?mode=ro".format(b),))
+        ca.execute("ATTACH DATABASE ? AS b", (uri(b, "ro"),))
         if _tables(ca) != _tables(ca, "b") or _indexes(ca) != _indexes(ca, "b"):
             return False
         for table, _sql in _tables(ca):
