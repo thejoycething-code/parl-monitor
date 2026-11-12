@@ -146,13 +146,17 @@ SCHEMA = (
         first_seen   TEXT,
         last_seen    TEXT
     )""",
-    # it_votes (division_key, member_key, position, grp): one row per member
-    # per vote; position aye / no / abstain / present / mission / absent /
-    # secret; grp the group AT THE VOTE. Since 12 November 2026 it is stored
-    # as numbers (src/vote_intern.py): it_votes_n, the dictionary
-    # it_vote_keys, and it_votes a view with these columns, read and written
-    # as before. ensure_schema creates it; a store from before keeps its
-    # plain table until tools/votes_intern.py converts it.
+    # Since 12 November 2026 stored as numbers (src/vote_intern.py): it_votes_n,
+    # the dictionary it_vote_keys, and it_votes a view with these columns,
+    # read and written as before. A store from before keeps this plain table
+    # until tools/votes_intern.py converts it.
+    """CREATE TABLE IF NOT EXISTS it_votes (
+        division_key TEXT NOT NULL,
+        member_key   TEXT NOT NULL,
+        position     TEXT,               -- aye / no / abstain / present / mission / absent / secret
+        grp          TEXT,               -- AT THE VOTE
+        PRIMARY KEY (division_key, member_key)
+    ) WITHOUT ROWID""",
     # IT3 (12 October 2026): acts of the regional councils (tools/it_regions.py,
     # docs/italy-regions-scope.md). One table for every council, keyed
     # '<region>/<legislature>/<the council's own id>': 'lom/XII/pdl-212',
@@ -222,10 +226,8 @@ SCHEMA = (
     )""",
     "CREATE INDEX IF NOT EXISTS it_reg_acts_region ON it_reg_acts (region, presented)",
     "CREATE INDEX IF NOT EXISTS it_divisions_bill ON it_divisions (bill_key)",
+    "CREATE INDEX IF NOT EXISTS it_votes_member ON it_votes (member_key)",
 )
-
-# The old form's index, for a store not yet converted (a view takes none).
-OLD_VOTES_INDEX = "CREATE INDEX IF NOT EXISTS it_votes_member ON it_votes (member_key)"
 
 # Parity package 6 (21 October 2026): the top court's rulings on our ground,
 # the shared shape (src/courts.py); written only by tools/country_courts.py it.
@@ -233,8 +235,7 @@ from src import courts as _courts  # noqa: E402
 
 SCHEMA = SCHEMA + _courts.schema("it")
 
-TABLES = ("it_members", "it_bills", "it_divisions", "it_votes", "it_votes_n", "it_vote_keys",
-          "it_reg_acts",
+TABLES = ("it_members", "it_bills", "it_divisions", "it_votes", "it_reg_acts",
           "it_senate_amendments", "it_senate_amendment_votes", "it_senate_amend_acts",
           "it_rulings")
 
@@ -300,12 +301,8 @@ ADDED_COLUMNS = (
 
 
 def ensure_schema(conn):
-    from src import vote_intern
-    for stmt in SCHEMA:
-        conn.execute(stmt)
-    if not vote_intern.ensure(conn, vote_intern.IT_VOTES) and \
-            vote_intern.kind(conn, "it_votes") == "table":
-        conn.execute(OLD_VOTES_INDEX)
+    from src import vote_intern   # it_votes is stored as numbers (src/vote_intern.py)
+    vote_intern.run_schema(conn, SCHEMA)
     for table, column, kind in ADDED_COLUMNS:
         have = {r[1] for r in conn.execute("PRAGMA table_info({0})".format(table))}
         if column not in have:

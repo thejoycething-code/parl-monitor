@@ -111,8 +111,8 @@ TABLES = ("gt_members", "gt_initiatives", "gt_sessions", "gt_divisions", "gt_vot
 
 
 def ensure_schema(conn):
-    for stmt in SCHEMA:
-        conn.execute(stmt)
+    from src import vote_intern   # the votes table is stored as numbers (src/vote_intern.py)
+    vote_intern.run_schema(conn, SCHEMA)
     conn.commit()
     return conn
 

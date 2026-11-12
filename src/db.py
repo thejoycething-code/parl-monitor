@@ -2505,9 +2505,7 @@ TABLES = (
     "it_members",
     "it_bills",
     "it_divisions",
-    "it_votes",           # a view since 12 November 2026 (src/vote_intern.py) ...
-    "it_votes_n",         # ... over these numbers
-    "it_vote_keys",       # ... and this dictionary of Italy's vote strings
+    "it_votes",
     # IT3 (12 October 2026): the regional councils (tools/it_regions.py).
     "it_reg_acts",
     # The Senate's amendment texts (12 October 2026, tools/it_senato_amendments.py).
@@ -2559,6 +2557,7 @@ TABLES = (
     # The Senat (FR5, 10 October 2026; tools/fr_senat.py).
     "fr_senat_dossiers",
     "fr_senat_dump",
+    "fr_bulk_seen",               # the AN bulk zips last archived (12 November 2026)
     # Portugal's Assembleia da Republica (tools/pt_rollcalls.py), created by
     # src/pt_store.ensure_schema -- declared from day one.
     "pt_members",
@@ -2985,6 +2984,14 @@ TABLES = (
     "edm_signatories",
 )
 
+# The vote tables stored as numbers (src/vote_intern.py, 12 November 2026):
+# each is a view under its old name (declared above) over <table>_n, with
+# one dictionary of strings per country, <cc>_vote_keys.
+from src import vote_intern as _vote_intern  # noqa: E402
+
+TABLES = TABLES + tuple(n for spec in _vote_intern.SPECS.values()
+                        for n in (spec.store, spec.keys))
+
 
 # Every eu_ table the triage judge scores (mirrors tools/eu_triage.SOURCES).
 EU_TRIAGED = ("eu_consultations", "eu_agenda", "eu_texts", "eu_divisions", "eu_pqs",
@@ -3159,6 +3166,8 @@ def step_heartbeat(conn, source, last_run, note):
 
 def init_db(conn):
     """Create all tables if absent, and apply column migrations. Idempotent."""
+    from src import vote_intern   # eu_votes and sp_votes are stored as numbers
+    vote_intern.ensure_for(conn, SCHEMA)
     conn.executescript(SCHEMA)
     _migrate_gaps(conn)
     # amendment_text gained reader_version on 16 October 2026, the day it was made.

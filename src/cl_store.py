@@ -145,8 +145,8 @@ TABLES = ("cl_members", "cl_party_spells", "cl_bills", "cl_divisions", "cl_votes
 
 
 def ensure_schema(conn):
-    for stmt in SCHEMA:
-        conn.execute(stmt)
+    from src import vote_intern   # the votes table is stored as numbers (src/vote_intern.py)
+    vote_intern.run_schema(conn, SCHEMA)
     conn.commit()
     return conn
 

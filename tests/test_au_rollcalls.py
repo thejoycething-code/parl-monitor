@@ -96,7 +96,7 @@ def with_members(conn=None):
 class SchemaTests(unittest.TestCase):
     def test_every_au_table_is_declared_and_created(self):
         conn = store()
-        have = {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+        have = {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type IN ('table', 'view')")}
         for t in au_store.TABLES:
             self.assertIn(t, db.TABLES)
             self.assertIn(t, have)
