@@ -21,7 +21,7 @@ class InitDbTests(unittest.TestCase):
 
     def _table_names(self):
         rows = self.conn.execute(
-            "SELECT name FROM sqlite_master WHERE type='table' ORDER BY name"
+            "SELECT name FROM sqlite_master WHERE type IN ('table', 'view') ORDER BY name"
         ).fetchall()
         return {r["name"] for r in rows}
 

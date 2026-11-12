@@ -108,7 +108,7 @@ def listed_areas(d, entries):
 
 
 def _table(conn, name):
-    return conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?",
+    return conn.execute("SELECT 1 FROM sqlite_master WHERE type IN ('table', 'view') AND name=?",
                         (name,)).fetchone() is not None
 
 

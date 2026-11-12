@@ -430,7 +430,7 @@ def _areas(raw, hidden=DEVOLVED_HIDDEN):
 
 
 def _table_exists(conn, name):
-    return conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?",
+    return conn.execute("SELECT 1 FROM sqlite_master WHERE type IN ('table', 'view') AND name=?",
                         (name,)).fetchone() is not None
 
 

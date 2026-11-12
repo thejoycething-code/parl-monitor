@@ -94,7 +94,7 @@ def fold(name):
 
 def _table(conn, name):
     return conn is not None and conn.execute(
-        "SELECT 1 FROM sqlite_master WHERE type='table' AND name=?", (name,)).fetchone() is not None
+        "SELECT 1 FROM sqlite_master WHERE type IN ('table', 'view') AND name=?", (name,)).fetchone() is not None
 
 
 # --- photos -------------------------------------------------------------------------

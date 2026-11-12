@@ -83,7 +83,7 @@ def _areas(raw):
 
 
 def _table(conn, name):
-    return bool(conn.execute("SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = ?", (name,)).fetchone())
+    return bool(conn.execute("SELECT 1 FROM sqlite_master WHERE type IN ('table', 'view') AND name=?", (name,)).fetchone())
 
 
 def _scored(conn, table):

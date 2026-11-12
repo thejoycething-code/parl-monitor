@@ -131,7 +131,7 @@ def _when(date):
 
 
 def _table(conn, name):
-    return bool(conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?",
+    return bool(conn.execute("SELECT 1 FROM sqlite_master WHERE type IN ('table', 'view') AND name=?",
                              (name,)).fetchone())
 
 

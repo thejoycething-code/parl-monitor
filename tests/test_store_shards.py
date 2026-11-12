@@ -147,12 +147,41 @@ class ExportRebuildTests(Base):
         self.assertNotEqual(ss.manifest_id(after), ss.manifest_id(before))
         self.assertEqual(after["it"], before["it"])
 
-    def test_views_are_refused(self):
+    def test_views_and_triggers_round_trip(self):
+        """The interned vote tables (src/vote_intern.py): a view, its two
+        tables and its triggers all go to the country's shard and come back
+        from it, and the view still takes writes after a rebuild."""
+        from src import vote_intern as vi
+        spec = vi.Spec("fr_votes", [("division_key", True), ("member_key", True),
+                                    ("position", True), ("grp", True)],
+                       pk=["division_key", "member_key"],
+                       indexes={"fr_votes_member": ["member_key"]})
         conn = sqlite3.connect(self.db)
-        conn.execute("CREATE VIEW v AS SELECT * FROM bills")
+        vi.ensure(conn, spec)
+        conn.executemany("INSERT INTO fr_votes VALUES (?, ?, ?, ?)",
+                         [("d%d" % (i % 4), "m%d" % i, "aye" if i % 2 else "no", "RN")
+                          for i in range(20)])
+        conn.execute("CREATE VIEW core_view AS SELECT bill_id FROM bills")
+        conn.commit()
         conn.close()
-        with self.assertRaises(ValueError):
-            ss.export(self.db, self.p("out"))
+        paths = ss.export(self.db, self.p("out"))
+        fr = sqlite3.connect(paths["fr"])
+        names = {r[0] for r in fr.execute("SELECT name FROM sqlite_master")}
+        fr.close()
+        self.assertTrue({"fr_votes", "fr_votes_n", "fr_vote_keys", "fr_votes_ins",
+                         "fr_votes_del", "fr_votes_member"} <= names)
+        core = sqlite3.connect(paths[ss.CORE])
+        self.assertEqual(core.execute("SELECT COUNT(*) FROM core_view").fetchone()[0], 49)
+        core.close()
+        ss.rebuild(paths, self.p("back.db"))
+        self.assertTrue(ss.same_content(self.db, self.p("back.db")))
+        back = sqlite3.connect(self.p("back.db"))
+        back.execute("INSERT INTO fr_votes VALUES ('d9', 'm1', 'abstain', 'LFI')")
+        self.assertEqual(back.execute("SELECT position, grp FROM fr_votes WHERE division_key='d9'")
+                         .fetchall(), [("abstain", "LFI")])
+        back.close()
+        self.assertEqual(ss.describe(ss.export(self.db, self.p("again"))),
+                         ss.describe(paths))
 
     def test_compression_is_deterministic(self):
         a = ss.compress(self.db, self.p("a.gz"))

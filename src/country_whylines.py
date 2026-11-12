@@ -138,7 +138,7 @@ def ensure(conn):
 
 def _exists(conn):
     try:
-        return bool(conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?",
+        return bool(conn.execute("SELECT 1 FROM sqlite_master WHERE type IN ('table', 'view') AND name=?",
                                  (TABLE,)).fetchone())
     except sqlite3.Error:
         return False
