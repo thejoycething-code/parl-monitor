@@ -26,6 +26,11 @@ data/parl-monitor.db.download
 data/parl-monitor.db.download.gz
 # A push's VACUUM INTO copy, swapped in before the sha (tools/db_state.py).
 data/parl-monitor.db.vacuum
+# The shard form (tools/store_shards.py): a push's export, a pull's
+# downloads, and the record of what this copy's file hashes to.
+data/parl-monitor.db.shards/
+data/parl-monitor.db.shards-in/
+data/.store-local.json
 config/secrets.yaml
 data/pull-logs/
 __pycache__/

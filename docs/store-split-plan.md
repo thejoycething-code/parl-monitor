@@ -1,9 +1,16 @@
 # Splitting the store: plan and trigger (12 October 2026)
 
-Status: Stage 1 BUILT (12 October 2026, branch `store-compact`); Stages 2 to 4 are a plan.
+Status: Stage 1 BUILT (12 October 2026, branch `store-compact`); Stage 2 BUILT as publish-time shards, switched off (11 November 2026); Stage 3 is the switch.
 Decision wanted from Chris: the trigger for Stage 3 (the warnings below already use it).
 
 - 12 October 2026: Chris approved Stage 1 and the new warnings: "Yes, build and merge it". Built: the vote tables' `CREATE TABLE` statements say `WITHOUT ROWID`; `tools/store_compact.py` converts the published store once (`jobs/store-compact.sh`, run by hand on the Mini); `tools/db_state.py --push` vacuums before every publish; the size warnings are on the compressed asset (0.75 GB "plan the split", 1.0 GiB "split now"). Details in section 3(d) and `docs/mac-mini.md`.
+
+- 11 November 2026: **Stage 2 BUILT, switched off, as publish-time shards** (Chris: "Let's do 1. first", the efficiency list of that day). The reason changed: not the size limit but upload time. Measured on the Mac Mini 4 to 11 November: about 90 publishes a week of the whole ~650 MB `parl-monitor.db.gz` at ~2.2 MB/s, about six minutes each, 8 to 9 hours of upload a week, though most jobs touch one country.
+  - **Design (replaces the ATTACH design in 3(a)).** The working store stays ONE file, so no SQL, schema or collector changes. Only the published form changes: `tools/store_shards.py` exports it into one SQLite file per shard (44 country prefixes, a `uk` group with the devolved legislatures, `un`, `runs` for the heartbeat table, and `core` for everything shared; shared tables with a `cc` column are split by row), and `tools/db_state.py --push` uploads only the shards whose bytes changed, named by content (`store-<shard>-<sha>.db.gz`), then swaps in a small `parl-monitor.manifest.json` the way it swaps the single store. A pull downloads the shards and rebuilds the one file.
+  - **Why not ATTACH.** Splitting the live store breaks code: an unqualified `CREATE TABLE` lands in main (a second, empty copy), `CREATE INDEX` on an attached table fails, and `sqlite_master` lists main only (49 readers). Publish-time shards have none of these.
+  - **Measured on the real store (cloud copy, 3.3 GB):** 48 shards; export 29 to 36 s, rebuild 29 to 44 s; the rebuilt store the same as the original row for row, rowids included; two exports byte-identical. Core is 21 MB compressed. A job that touched one country uploads that country (typically 30 to 70 MB), core and the heartbeat instead of 650 MB; a publish that changed nothing uploads only the manifest.
+  - **Identity.** In shard form the sidecar's `sha256` is the manifest id (a hash of the shard shas), so the lineage guard is unchanged; `data/.store-local.json` records what this copy's file hashes to, and `store_sha` is the publisher's file, which a mirror copy from the Mini is checked against.
+  - **Switch (Stage 3, needs Chris's go and a quiet Mini slot).** Off until one push runs with `DB_STATE_SHARDS=1`; after that every writer keeps the form the sidecar names. One push with `DB_STATE_SHARDS=0` switches back, and the old `parl-monitor.db.gz` stays on the release until the shard form has run for a week.
 
 ## The answer in five lines
 
