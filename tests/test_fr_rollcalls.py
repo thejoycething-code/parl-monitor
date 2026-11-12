@@ -61,6 +61,10 @@ class FakeClient:
         for url in missing:
             self.pages.pop(url)
         self.asked = []
+        self.archived = []
+
+    def archive(self, raw, feed, slug):
+        self.archived.append(slug)
 
     def get_bytes(self, url, feed, slug, archive=True, **kw):
         self.asked.append((url, archive))
@@ -223,11 +227,35 @@ class JoinAndClassifyTests(unittest.TestCase):
 
     def test_bulk_files_are_archived(self):
         """FR3 (Chris, 10 October 2026): the AN overwrites its zips nightly,
-        so the archive is the only copy of each week's file."""
+        so the archive is the only copy of each week's file. Since 12
+        November 2026 a zip whose content is the copy last archived is not
+        archived again; a changed one is."""
+        conn = store()
         client = FakeClient()
-        full_run(store(), client)
+        full_run(conn, client)
         self.assertTrue(client.asked)
-        self.assertTrue(all(archive is True for _url, archive in client.asked))
+        self.assertEqual(sorted(client.archived), ["amo10", "amo30", "dossiers", "scrutins"])
+        again = FakeClient()
+        full_run(conn, again)
+        self.assertEqual(again.archived, [])                       # nothing changed
+        # The same content zipped again (new member times) is still unchanged ...
+        import io
+        import zipfile
+        src = zipfile.ZipFile(io.BytesIO(again.pages[frr.SCRUTINS.format(17)]))
+        out = io.BytesIO()
+        with zipfile.ZipFile(out, "w") as zf:
+            for info in src.infolist():
+                info.date_time = (2026, 11, 12, 3, 0, 0)
+                zf.writestr(info, src.read(info.filename))
+        self.assertEqual(frr.zip_digest(out.getvalue()),
+                         frr.zip_digest(again.pages[frr.SCRUTINS.format(17)]))
+        # ... and a new scrutin in it makes it changed.
+        with zipfile.ZipFile(out, "a") as zf:
+            zf.writestr("json/VTANR5L17V99999.json", "{}")
+        third = FakeClient()
+        third.pages[frr.SCRUTINS.format(17)] = out.getvalue()
+        frr.pull_scrutins(conn, third, TODAY, {}, tax=TAX, wl=WL, log=lambda *a: None)
+        self.assertEqual(third.archived, ["scrutins"])
 
 
 class ResumeAndReclassifyTests(unittest.TestCase):
