@@ -178,6 +178,20 @@ class SheetTests(unittest.TestCase):
         rows, *_ = p5.build_rows(self.conn, "ab", 3, draft, {})
         self.assertTrue(all(r["column"] == "0" for r in rows))
 
+    def test_a_one_member_unknown_division_is_asterisked_on_the_sheet(self):
+        # 12 November 2026, Chris: trusted, but marked wherever it is shown.
+        self.conn.execute("UPDATE prov_divisions SET tally_note=? WHERE division_key=?",
+                          (ps.PARTIAL + " " + ps.PARTIAL_WORDS + ": Yea: 1 name(s) read, 2 printed", self.key))
+        rows, trusted, untrusted, voice = p5.build_rows(self.conn, "ab", 3, {}, {})
+        smith = [r for r in rows if r["key"] == "0814"][0]
+        self.assertTrue(any("VOTE YEA" in c and ")*" in c for c in smith["comments"]))
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "s.csv")
+            p5.write_sheet(path, rows, voice, untrusted,
+                           partial=any(ps.is_partial(d["tally_note"]) for d in trusted))
+            with open(path, encoding="utf-8") as fh:
+                self.assertIn(ps.PARTIAL_FOOTNOTE, fh.read())
+
     def test_a_taxonomy_false_positive_is_left_off_the_sheet(self):
         fp = {self.key: {"key": self.key, "placeable": False,
                          "reason": "TAXONOMY FALSE POSITIVE: Bill 2, Back to School Act."}}

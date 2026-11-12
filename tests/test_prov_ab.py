@@ -297,8 +297,12 @@ class CollectTests(unittest.TestCase):
         self.assertGreater(stats["tally_gaps"], 0)
         self.assertTrue(any("tally check failed" in g for g in ctx.gaps))
         self.assertEqual(conn.execute("SELECT status FROM prov_sittings").fetchone()[0], "gap")
-        ok = conn.execute("SELECT positions_ok FROM prov_divisions WHERE division_key='ab-31-1-2024-12-03-2'").fetchone()[0]
-        self.assertEqual(ok, 0)
+        ok, note = conn.execute("SELECT positions_ok, tally_note FROM prov_divisions "
+                                "WHERE division_key='ab-31-1-2024-12-03-2'").fetchone()
+        # One member short (12 November 2026): the printed names are trusted,
+        # asterisked; the sitting stays owed all the same.
+        self.assertEqual(ok, 1)
+        self.assertTrue(ps.is_partial(note))
         ctx, stats = self.run_collect(conn)
         self.assertEqual(stats["records_read"], 1)             # owed, so read again
 

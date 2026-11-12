@@ -47,6 +47,7 @@ sys.path.insert(0, ROOT)
 
 from src import ca_5ca_issues as issues, db, intel  # noqa: E402
 from src import member_profiles as mp  # noqa: E402
+from src import prov_store as ps  # noqa: E402
 
 OUT_DIR = os.path.join(ROOT, "profiles", "ca-prov")
 PROVS = tuple(sorted(issues.LEGISLATURES))
@@ -96,13 +97,16 @@ def votes(conn, prov, tool=None):
     out = {}
     for r in conn.execute(
             "SELECT v.member_key, v.position, v.party_at_vote, d.division_key, d.date, d.question, "
-            "d.stage, d.vote_on, d.result, d.yeas, d.nays, d.bill_key, d.source_url, d.areas, "
+            "d.stage, d.vote_on, d.result, d.yeas, d.nays, d.bill_key, d.source_url, d.areas, d.tally_note, "
             "b.number, b.title_en FROM prov_votes v JOIN prov_divisions d ON d.division_key = v.division_key "
             "LEFT JOIN prov_bills b ON b.bill_key = d.bill_key "
             "WHERE d.prov=? AND d.kind='recorded' AND d.positions_ok=1 AND v.member_key IS NOT NULL "
             "ORDER BY d.date DESC, d.division_key DESC", (prov,)):
         if _areas(r["areas"]) and not tool.false_positive(entries.get(r["division_key"])):
-            out.setdefault(r["member_key"], []).append(dict(r))
+            mine = out.setdefault(r["member_key"], [])
+            if any(v["division_key"] == r["division_key"] for v in mine):
+                continue                 # printed twice on one side (one member unknown)
+            mine.append(dict(r))
     return out
 
 
@@ -189,15 +193,18 @@ def profile(prov, m, fname, member_terms, places, member_votes, member_speeches,
             counts[v["position"]] = counts.get(v["position"], 0) + 1
         lines += ["", "## Votes on our ground ({0})".format(len(member_votes)), "",
                   "Recorded positions ({0}): {1}. Only divisions whose printed totals match the names "
-                  "read are shown.".format(len(member_votes), ", ".join(
+                  "read (or, marked \\*, fall one member short) are shown.".format(len(member_votes), ", ".join(
                       "“{0}” {1}".format(k, n) for k, n in sorted(counts.items(), key=lambda x: -x[1]))), "",
                   "| Date | Position | Party at the vote | Vote | Areas |", "|---|---|---|---|---|"]
         for v in member_votes:
             party = "{0} (at the vote)".format(mp.md(v["party_at_vote"])) if v["party_at_vote"] \
                 else "not dated at the vote"
             lines.append("| {0} | {1} | {2} | {3} | {4} |".format(
-                mp.date_long(v["date"]), v["position"], party, _vote_line(v),
+                mp.date_long(v["date"]), v["position"], party,
+                _vote_line(v) + (" \\" + ps.PARTIAL if ps.is_partial(v.get("tally_note")) else ""),
                 _area_words(_areas(v["areas"]), names)))
+        if any(ps.is_partial(v.get("tally_note")) for v in member_votes):
+            lines += ["", ps.PARTIAL_FOOTNOTE.replace("*", "\\*", 1)]
     if member_speeches:
         lines += ["", "## Debates on our ground they spoke in ({0})".format(len(member_speeches)), "",
                   "Each day's debate on our ground where the Hansard names them as a speaker, with how "
