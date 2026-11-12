@@ -216,10 +216,12 @@ def fetch_past_members(ctx, legislature=None):
     html = ctx.text(PAST_MEMBERS, "past-members")
     if not html:
         return 0
-    rows = [r for r in parse_past_members(html)
-            if legislature is None or r["legislature"] == legislature]
-    if not rows:
+    every = parse_past_members(html)
+    if not every:
         ctx.gap("yt past members: none parsed from {0}".format(PAST_MEMBERS))
+        return 0
+    rows = [r for r in every if legislature is None or r["legislature"] == legislature]
+    if not rows:                   # a Legislature before the page's first (32nd)
         return 0
     if ctx.dry_run:
         return len(rows)
@@ -240,6 +242,89 @@ def fetch_past_members(ctx, legislature=None):
     ctx.conn.commit()
     ctx.log("  yt past members: {0} seat(s)".format(len(rows)))
     return len(rows)
+
+
+
+# A Legislature's first sitting: the Clerk reads the returns to the writs,
+# "the Electoral District of Mount Lorne, Steve Cardiff;" (2006) or
+# "“Mount Lorne-Southern Lakes, Kevin Barr;" (2011). The past-members page
+# lists each Legislature AT DISSOLUTION, so a Member who died or resigned
+# before it (Todd Hardy, 2010) or is missing there (Steve Cardiff) is found
+# here (12 November 2026).
+_ELECTED_HEAD = re.compile(r"REPORT ON MEMBERS ELECTED", re.I)
+_ELECTED_ROW = re.compile(
+    r"^[\s“\"]*(?:the\s+Electoral\s+District\s+of\s+)?"
+    r"([A-Z][A-Za-z.'’ -]{2,40}?)\s*,\s*([A-Z][A-Za-z.'’ -]{2,40}?)\s*[;.]\s*$", re.M)
+
+
+def parse_members_elected(text):
+    """[(riding, name)] from a first sitting's Hansard, or []."""
+    head = _ELECTED_HEAD.search(text or "")
+    if not head:
+        return []
+    body = text[head.end():head.end() + 4000]
+    out = []
+    for m in _ELECTED_ROW.finditer(body):
+        riding = re.sub(r"\s+", " ", m.group(1)).strip()
+        name = re.sub(r"\s+", " ", m.group(2)).strip()
+        if len(name.split()) < 2 or riding.lower().startswith(("signed", "sincerely")):
+            continue
+        out.append((riding, name))
+    return out
+
+
+def add_members_elected(ctx, legislature, rows):
+    """Store each elected Member whose surname holds no term in `legislature`
+    yet: never a second key for a Member the past-members page has (its
+    Hanson, read here as Liz). Party is not in the returns, so it is left empty."""
+    have = {(sn or "").lower() for (sn,) in ctx.conn.execute(
+        "SELECT m.surname FROM prov_members m JOIN prov_member_terms t "
+        "ON t.prov=m.prov AND t.member_key=m.member_key WHERE m.prov=? AND t.legislature=?",
+        (PROV, legislature))}
+    known = {k for (k,) in ctx.conn.execute("SELECT member_key FROM prov_members WHERE prov=?", (PROV,))}
+    added = 0
+    for riding, name in rows:
+        given, surname = _split_name(name)
+        if surname.lower() in have:
+            continue
+        key = slug(name)
+        if key not in known:
+            ps.upsert_member(ctx.conn, PROV, key, name=name, surname=surname, given=given,
+                             riding=riding, party=None, sitting=0, page_url=None)
+            known.add(key)
+        ps.replace_terms(ctx.conn, PROV, key, [{
+            "legislature": legislature, "party": None, "riding": riding,
+            "start": None, "end": None, "party_dated": 0}], "members-elected",
+            legislature=legislature)
+        have.add(surname.lower())
+        added += 1
+    ctx.conn.commit()
+    return added
+
+
+def fetch_members_elected(ctx, legislature):
+    """The returns read at the Legislature's first sitting, from Hansard."""
+    from src.ingest import prov_yt_hansard as yh          # it imports this module
+    days = yh.list_days(ctx, "{0}-1".format(legislature))
+    if not days:
+        return 0
+    first = min(days, key=lambda d: d["date"])
+    raw = ctx.bytes(first["url"], "hansard-yt-{0}".format(first["key"]), archive=True)
+    if raw is None:
+        return 0
+    try:
+        rows = parse_members_elected(pdf_text(raw))
+    except Unreadable as exc:
+        ctx.gap("yt {0}: {1}".format(first["url"], exc))
+        return 0
+    if not rows:
+        ctx.gap("yt {0}: no members elected read from the first sitting".format(first["url"]))
+        return 0
+    if ctx.dry_run:
+        return len(rows)
+    added = add_members_elected(ctx, legislature, rows)
+    ctx.log("  yt members elected ({0}th): {1} read, {2} added".format(legislature, len(rows), added))
+    return added
 
 
 # -- the Journals page ------------------------------------------------------
@@ -727,6 +812,8 @@ def collect(ctx, session=CURRENT_SESSION, roster=True, bills=True):
         stats["members"] = fetch_roster(ctx, legislature)
     elif roster:
         stats["members"] = fetch_past_members(ctx, legislature)
+        if legislature >= 32:          # Hansard online from the 32nd (2006)
+            stats["members"] += fetch_members_elected(ctx, legislature)
     listing = ctx.text(JOURNALS, "journals")
     records = [r for r in list_records(listing or "")
                if r["legislature"] == legislature and r["session"] == sess
