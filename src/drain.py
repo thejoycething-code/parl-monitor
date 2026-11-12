@@ -10,6 +10,7 @@ same step and the steps after it -- triage, edition, tracker, 5CA -- never
 ran.
 """
 
+import os
 import time
 
 DEFAULT_S = 600.0     # ten minutes: a drain is one step of a job, not the job
@@ -25,9 +26,76 @@ class Budget:
         return self._clock() - self._start
 
     def exhausted(self):
-        return self.spent() >= self.seconds
+        return self.spent() >= self.seconds or yield_now()
 
     def disclose(self, what, done):
         """The line a drain prints when the clock, not the count, stops it."""
         return ("  time budget ({0:.0f}s) reached after {1} {2}; the rest drains "
                 "on later runs -- disclosed, not silent".format(self.seconds, done, what))
+
+
+# YIELDING THE MINI'S LOCK (12 November 2026, Chris: "Do that fix now"). A
+# hand-run backfill with a four-hour clock held the lock from 10:37 to 13:05;
+# the deploy and the Sunday pull queued behind it gave up after mini_run's
+# two-hour wait. tools/mini_run.sh exports MINI_YIELD_QUEUE (the writers'
+# queue folder) to a *-backfill job, and every Budget then counts as spent
+# as soon as a job that is NOT a backfill is waiting there: the backfill
+# stops at its next budget check as if its clock had run out (the rest stays
+# owed), publishes what it read, and mini_run queues it again behind the
+# waiting job. It touches MINI_YIELD_FLAG so mini_run knows it yielded.
+YIELD_CHECK_S = 30.0
+_yield = {"at": None, "who": None}
+
+
+def waiting_job(queue=None):
+    """The name of a live job waiting in the writers' queue that is not a
+    backfill, or None. A ticket is <microseconds>-<pid>, holding the job."""
+    queue = queue or os.environ.get("MINI_YIELD_QUEUE")
+    if not queue:
+        return None
+    try:
+        names = sorted(os.listdir(queue))
+    except OSError:
+        return None
+    for name in names:
+        pid = name.rpartition("-")[2]
+        if not pid.isdigit() or int(pid) == os.getpid():
+            continue
+        try:
+            os.kill(int(pid), 0)
+        except (OSError, ValueError):
+            continue
+        try:
+            with open(os.path.join(queue, name), encoding="utf-8") as handle:
+                job = handle.read().strip()
+        except OSError:
+            continue
+        if job and not job.endswith("-backfill"):
+            return job
+    return None
+
+
+def yield_now(clock=time.monotonic):
+    """True once a non-backfill job waits for the lock (checked every 30 s)."""
+    if not os.environ.get("MINI_YIELD_QUEUE"):
+        return False
+    if _yield["who"]:
+        return True
+    now = clock()
+    if _yield["at"] is not None and now - _yield["at"] < YIELD_CHECK_S:
+        return False
+    _yield["at"] = now
+    who = waiting_job()
+    if who:
+        _yield["who"] = who
+        print("  yielding the lock: {0} is waiting; this backfill stops at this check, "
+              "publishes what it read, and queues again behind it".format(who), flush=True)
+        flag = os.environ.get("MINI_YIELD_FLAG")
+        if flag:
+            try:
+                with open(flag, "w", encoding="utf-8") as handle:
+                    handle.write(who + "\n")
+            except OSError:
+                pass
+        return True
+    return False

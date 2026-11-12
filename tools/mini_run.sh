@@ -157,6 +157,8 @@ cleanup() {
   [ -n "$TICKET" ] && rm -f "$TICKET"
   [ -n "$marked" ] && gh variable delete "MINI_RUN_$UPPER" -R thejoycething-code/parl-monitor >/dev/null 2>&1
   [ "$(cat "$LOCK/pid" 2>/dev/null)" = "$$" ] && rm -rf "$LOCK"
+  [ -n "${YIELD_FLAG:-}" ] && requeue_yielded
+  return 0
 }
 trap cleanup EXIT
 if [ "$REF" = main ]; then
@@ -231,6 +233,46 @@ fi
 mkdir -p "$RUNNER/breaker"
 export PM_HOST_BREAKER="$RUNNER/breaker/$JOB.json"
 rm -f "$PM_HOST_BREAKER"
+
+# 2b. A backfill YIELDS the lock (12 November 2026, Chris: "Do that fix
+# now"): a hand-run backfill with a four-hour clock held the lock from 10:37
+# to 13:05 and the deploy and Sunday pull behind it gave up at LOCK_WAIT. A
+# *-backfill job gets MINI_YIELD_QUEUE; its budget checks (src/drain.py
+# Budget, tools/mini_yield.py between steps) stop it once a job that is not
+# a backfill queues, it publishes what it read, and step 5c queues it again
+# behind that job with the same settings. MINI_YIELD=0 turns it off (a
+# night run nobody waits on). At most MINI_YIELD_MAX (8) re-queues a chain.
+case "$JOB" in
+  *-backfill)
+    if [ "${MINI_YIELD:-1}" != 0 ]; then
+      export MINI_YIELD_QUEUE="$QUEUE"
+      YIELD_FLAG="$RUNNER/locks/yielded-$JOB-$$"
+      export MINI_YIELD_FLAG="$YIELD_FLAG"
+      rm -f "$YIELD_FLAG"
+      echo "  backfill: yields the lock to any other job that queues (MINI_YIELD=0 to hold it)"
+    fi ;;
+esac
+
+# 5c. A backfill that yielded (step 2b) queues again, in a session of its
+# own, with the same environment (PROVINCES, MINUTES, ...): its ticket is
+# newer than the waiting job's, so that job takes the lock first. Called from
+# cleanup(), on EVERY exit: a backfill that yielded and then failed (gaps it
+# counts as a failure, a refused publish) is queued again too.
+requeue_yielded() {
+  if [ -n "$YIELD_FLAG" ] && [ -f "$YIELD_FLAG" ]; then
+    waiting=$(cat "$YIELD_FLAG" 2>/dev/null)
+    rm -f "$YIELD_FLAG"
+    n=$(( ${MINI_YIELD_COUNT:-0} + 1 ))
+    if [ "$n" -le "${MINI_YIELD_MAX:-8}" ]; then
+      MINI_YIELD_COUNT=$n nohup perl -MPOSIX -e 'POSIX::setsid(); exec(@ARGV) or die "exec: $!"' \
+        bash "$RUNNER/parl-monitor/tools/mini_run.sh" "$JOB" \
+        >> "$RUNNER/logs/$JOB.log" 2>&1 < /dev/null &
+      echo "  yielded to ${waiting:-a waiting job}; queued again behind it (pid $!, re-queue $n of ${MINI_YIELD_MAX:-8})"
+    else
+      echo "  [gap] yielded ${MINI_YIELD_MAX:-8} times; not queued again (the rest stays owed)"
+    fi
+  fi
+}
 
 # 3. The job, under a time limit (tools/timelimit.pl: macOS ships no
 # timeout(1)). At the limit the job's whole process group is killed, not just
