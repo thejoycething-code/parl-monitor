@@ -262,7 +262,9 @@ def _unpaged(text):
     """The text without page breaks and running heads: a result or a list
     the page breaks in two ("16 in favour, / Page 3116 ... / zero opposed",
     30 October 2025) reads as one."""
-    return _PAGE_BREAK.sub("\n", text or "")
+    text = _PAGE_BREAK.sub("\n", text or "")
+    # A total split in two: "1 5 in favour" (16 October 2018).
+    return re.sub(r"\b(\d) (\d)(?=\s+in\s+favou?r)", r"\1\2", text)
 
 
 # "The results of the recorded vote are yes, 3. No, 11. Abstention, zero."
@@ -308,6 +310,8 @@ def _spoken_results(text, pos):
                 break
             counts[_side_of(side)] = n
             at = m.end()
+        if counts[0] is not None and counts[1] is not None and counts[2] is None:
+            counts[2] = "0"        # "11 in favour. 5 opposed." none abstaining (31 October 2024)
         if None not in counts:
             out.append(_Spoken(text, h.start(), at, counts))
     return out
@@ -325,15 +329,15 @@ def _results(text, pos=0):
             out.append(m)
     return out
 _HEAD = re.compile(r"RECORDED\s+VOTE")
-_CLERK = re.compile(r"(?:DEPUTY\s+|LAW\s+|COMMITTEE\s+)?C\s?L\s?E\s?R\s?K(?:\s+TRAINEE)?(?:\s+OF\s+THE\s+(?:H\s?O\s?U\s?S\s?E|COMMITTEE))?\s*(?:\([^)]*\))?\s*:"
+_CLERK = re.compile(r"(?:DEPUTY\s+|LAW\s+|COMMITTEE\s+|PRINCIPAL\s+)?C\s?L\s?E\s?R\s?K(?:\s+TRAINEE)?(?:\s+(?i:o\s?f\s+t\s?he)\s+(?:(?i:h\s?o\s?u\s?s\s?e)|COMMITTEE)|\s+OF\s+(?:COMMITTEES|OPERATIONS))?(?:\s+TRAINEE)?\s*(?:\([^)]*\))?\s*:"
                     r"|\b(?:Deputy\s+)?Clerk\s+of\s+the\s+(?:House|Committee)\s*\([^)]*\)\s*:")   # 3 March 2016
 # "The Member for Sahtu." each in its own sentence (2023 on), or "the Member
 # for Sahtu, the Member for ..." one list (2019, 2022); pypdf may split a word
 # ("Member f or").
 _MEMBER = re.compile(r"(?:[Tt]he\s+)?[Mm]\s?e\s?m\s?b\s?e\s?r\s+(?:f\s?or|f\s?rom)\s+(?:the\s+)?([A-Z][^.,]{1,40}?)"
-                     r"\s*(?:[.,;]|--|(?=\s(?:has|is|indicat\w*|confirm\w*)\b))")
+                     r"\s*(?:[.,;]|--|(?=\s(?:has|is|indicat\w*|confirm\w*)\b)|(?=\s+(?:and\s+)?the\s+[Mm]ember\s+f))")   # "Nahendeh and the Member for Sahtu" (30 October 2018)
 _LABEL = re.compile(r"(?:\b(?:MR|MS|MRS|HON)\.\s+[A-Z][A-Za-z'’.\-]*(?:\s+[A-Z][A-Za-z'’.\-]*){0,3}|"
-                    r"\b(?:DEPUTY\s+)?(?:SPEAKER|CHAIRPERSON|CHAIRMAN)\s*\([^)]*\)|\bSOME\s+HON\.\s+MEMBERS)\s*:")
+                    r"\b(?:DEPUTY\s+)?(?:SPEAKER|CHAIRPERSON|CHAIRMAN)\s*(?:\([^)]*\))?|\bSOME\s+HON\.\s+MEMBERS)\s*:")   # "DEPUTY SPEAKER:" (4 November 2020)
 _HEADING = re.compile(r"(?m)^\s*((?:COMMITTEE\s+)?MOTION\S*\s+\d+-\d+\(\d\)|BILL\s+\d+)\s*:")
 _RUBRIC_STAGE = re.compile(r"(SECOND|THIRD)\s+READING\s+OF\s+BILLS")
 _TAIL_STAGE = re.compile(r"Bill\s+(\d+)\s+has\s+(?:been\s+read\s+a|had|received\s+its)\s+(second|third)\s+"
@@ -354,6 +358,10 @@ _SURNAME = re.compile(r"\b(Mr|Mrs|Ms|Miss|Dr|Hon)\.\s+((?:Mc|Mac)?[A-Z][A-Za-z'�
 def _by_surname(body):
     # pypdf splits a word ("Ms. Coch rane,"): join a lower-case tail.
     body = re.sub(r"(?<=[A-Za-z])\s(?=[a-z]+(?:\s*[,;.]|\s+[–—-]\s))", "", body)
+    # ... and a split title or Mc ("M s . Bisaro", "Mr. M cLeod", 2011-2012).
+    body = re.sub(r"\bM\s?(r\s?s|r|s)\s?\.", lambda m: "M" + m.group(1).replace(" ", "") + ".", body)
+    body = re.sub(r"\bM\s(?=c[A-Z])", "M", body)
+    body = re.sub(r"(?<=\bO)\s+(?=['’])", "", body)          # "Mr. O 'Reilly" (31 May 2017)
     return ["{0}. {1}{2}".format(h, n, " ({0})".format(_flat(r)) if r else "") for h, n, r in _SURNAME.findall(body)]
 
 
@@ -369,7 +377,7 @@ def _side(call):
         out.add("Yea")
     if "opposed" in c or "against" in c:
         out.add("Nay")
-    if "abstain" in c:
+    if "abstain" in c or "abstention" in c:          # "Abstentions to the motion?" (12 June 2024)
         out.add("Abstain")
     return out
 
@@ -397,10 +405,10 @@ def recorded_votes_called(text):
                if i == 0 or any(heads[i - 1] < r < h for r in results))
 
 
-_REPLY_YEA = re.compile(r"\b(?:in\s+favou?r|yes|yea)\b", re.I)
+_REPLY_YEA = re.compile(r"\b(?:in\s+favou?r|yes|yea)\b|^\W*(?:for|agreed)\b(?!\s+(?:the|a|this)\b)", re.I)   # "For." (28 March 2022)
 _REPLY_NAY = re.compile(r"\b(?:opposed|against|no|nay)\b", re.I)
 _REPLY_ABS = re.compile(r"\babstain\w*", re.I)
-_CALLED = re.compile(r"Member\s+(?:f\s?or|f\s?rom)\s+(?:the\s+)?([A-Z][A-Za-z'’\- ]{1,40}?)"
+_CALLED = re.compile(r"(?:[Mm]ember\s+|^\s*)(?:[Ff]\s?or|f\s?rom)\s+(?:the\s+)?([A-Z][A-Za-z'’\- ]{1,40}?)"
                      r"(?=\s*(?:[.,;]|--|\s(?:has|is|indicat\w*|confirm\w*)\b|$))([^.]{0,80})")
 
 
@@ -456,10 +464,14 @@ def parse_votes(text):
     body_start = _body_start(text, -1)
     pos = max(body_start, 0)
     for res in _results(text, pos):
-        head = _HEAD.search(text, pos, res.start())
-        if not head:
+        heads_here = list(_HEAD.finditer(text, pos, res.start()))
+        if not heads_here:
             pos = res.end()
             continue
+        # A vote whose result was never spoken ("Sorry, abstaining. ... The
+        # motion is carried.", 31 May 2018) leaves its heading before the
+        # next vote's: the result belongs to the last heading.
+        head = heads_here[-1]
         # The call before the first list (it stands before RECORDED VOTE).
         start = max(text.rfind("SPEAKER", pos, head.start()), text.rfind("CHAIRPERSON", pos, head.start()),
                     head.start() - 400, pos)
@@ -470,6 +482,12 @@ def parse_votes(text):
             f = favs[-1].start()
             start = min(start, max(text.rfind("SPEAKER", pos, f), text.rfind("CHAIRPERSON", pos, f), f - 200, pos))
         window = text[start:res.start()]
+        # The Speaker printed as reading the list (4 October 2023).
+        window = re.sub(r"(RECORDED\s+VOTE\s+)(?:MR\.\s+)?SPEAKER\s*:(?=\s*The\s+Member\s+f)",
+                        r"\1CLERK OF THE HOUSE (as printed, Speaker):", window)
+        # ... or a later list (31 October 2024): two "The Member for" in a row.
+        window = re.sub(r"\b(?:MR\.\s+)?SPEAKER\s*:(?=\s*The\s+Member\s+f\w*\s+[A-Z][^.:]{1,40}\.\s*The\s+Member\s+f)",
+                        "CLERK OF THE HOUSE (as printed, Speaker):", window)
         lists, problem = {"Yea": [], "Nay": [], "Abstain": []}, None
         cursor = 0
         pending = []
@@ -614,13 +632,14 @@ class CoverResolver:
             # letters, two edits away at most. "Hay River sore" matches both
             # Hay Rivers and stays unresolved.
             near = [k for r, k in self.by_riding.items()
-                    if len(k) == 1 and len(want) >= 6 and r[:4] == want[:4] and _edits(r, want) <= 2]
+                    if len(k) == 1 and len(want) >= 6 and r[:4] == want[:4]
+                    and _edits(r, want) <= (3 if len(want) >= 12 else 2)]   # "Tu Nedhe-Weledeh" (3 November 2026)
             if len(near) == 1:
                 return near[0][0], "constituency (the day's cover, misheard by the transcript)"
             # A word dropped ("Inuvik Lakes" for Inuvik Twin Lakes, 9 March
             # 2018): the ONE constituency whose name holds every word given.
             words = [riding_key(w) for w in label.split() if riding_key(w)]
-            gap = re.compile("[a-z]*".join(map(re.escape, words)))
+            gap = re.compile("[a-z]*" + "[a-z]*".join(map(re.escape, words)))   # or the first ("Boot Lake", 16 March 2020)
             near = [k for r, k in self.by_riding.items()
                     if len(k) == 1 and len(words) >= 2 and r != want and gap.fullmatch(r)]
             if len(near) == 1:
