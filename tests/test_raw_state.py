@@ -930,6 +930,25 @@ class RetentionTests(RawReleaseFixture):
         self.assertIn("2026-09-20", fetched)
         self.assertEqual(len(self.names("2026-09-20")), 4)
 
+    def test_a_file_added_to_a_trimmed_folder_merges_before_upload(self):
+        """A trimmed folder that changes is merged with its published copy
+        first, so the upload never replaces the whole with the trimmed part
+        (review on PR #610)."""
+        os.environ["RAW_KEEP_DAYS"] = "30"
+        self.assertEqual(rs.push(log=lambda *a: None), 0)
+        self.assertEqual(len(self.names("2026-09-20")), 2)
+        with open(os.path.join(self.raw, "2026-09-20", "hansard_search-2.json.gz"), "wb") as f:
+            f.write(b"late" * 100)
+        del os.environ["RAW_KEEP_DAYS"]
+        self.assertEqual(rs.push(log=lambda *a: None), 0)
+        self.assertEqual(len(self.names("2026-09-20")), 5)                  # 4 merged back + the new one
+        names = []
+        for asset, data in self.store.items():
+            if asset.startswith("raw-2026-09-20"):
+                names += rs._tar_names_of(data)
+        for name in list(self.OLD) + ["hansard_search-2.json.gz"]:
+            self.assertIn(name, names)
+
     def test_an_unpublished_or_changed_folder_is_never_trimmed(self):
         import datetime
         partial = {}

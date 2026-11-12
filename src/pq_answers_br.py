@@ -218,14 +218,16 @@ class BrazilReader(pq_answers.Reader):
     def _json(self, path, slug):
         return (self.client.get_json(API + path, FEED, slug) or {}).get("dados")
 
-    def _pdf(self, url, slug):
+    def _pdf(self, url, slug, before=0):
         """The PDF's text. Archived as always, except a big PDF whose text we
         read (12 November 2026, Chris: "If we're storing the Brazil text, you
         can delete the RAW files once the text is stored"): reply letters
         reach 76 MB as page scans, 594 MB of the archive in 48 files. A scan
         that gives little or no text, or more than the store keeps, is still
         archived whole, since it is then our only full copy; the store keeps
-        every answer's link to the original."""
+        every answer's link to the original. `before` is the text already
+        read for the same answer: several replies that only TOGETHER pass
+        the store's limit are archived too, since the stored answer is cut."""
         data = self.client.get_bytes(url, FEED, slug, archive=False)
         try:
             if not data or not data[:5].startswith(b"%PDF"):
@@ -236,7 +238,7 @@ class BrazilReader(pq_answers.Reader):
                 self.client.archive(data, FEED, slug)
             raise
         n = len((text or "").strip())
-        if len(data) <= BIG_PDF or n < MIN_TEXT or n >= pq_answers.TEXT_CHARS:
+        if len(data) <= BIG_PDF or n < MIN_TEXT or before + n >= pq_answers.TEXT_CHARS:
             self.client.archive(data, FEED, slug)
         return text
 
@@ -302,7 +304,8 @@ class BrazilReader(pq_answers.Reader):
             if code:
                 refs.append("codteor:" + code.group(1))
             text = letter_body(clean(self._pdf(url, "ric-resp-{0}-{1}".format(pid, code.group(1) if code
-                                                                   else len(urls)))))
+                                                                   else len(urls)),
+                                               before=len("\n\n".join(texts)))))
             if not text:
                 return pq_answers.unreadable("the reply's PDF gave no text ({0})".format(url), refs)
             urls.append(url)

@@ -84,7 +84,7 @@ def reader_for(tram, detail=None, pdfs=None):
         "/proposicoes/2629450/tramitacoes": tram})
     r = br.make_reader(client)
     pdfs = pdfs if pdfs is not None else {"3140216": REQUEST_PDF, "3167304": REPLY_PDF}
-    r._pdf = lambda url, slug: pdfs[url.rsplit("=", 1)[-1]]
+    r._pdf = lambda url, slug, before=0: pdfs[url.rsplit("=", 1)[-1]]
     return r
 
 
@@ -236,6 +236,15 @@ class BigPdfArchiveTests(unittest.TestCase):
         self.assertEqual(self.run_pdf(big, "x" * 415)[1], ["ric-resp-1-1"])     # barely read: kept
         self.assertEqual(self.run_pdf(big, "x" * pa.TEXT_CHARS)[1], ["ric-resp-1-1"])   # cut: kept
         self.assertEqual(self.run_pdf(small, words)[1], ["ric-resp-1-1"])       # small: kept
+        # Read whole, but the answer already holds text: together they are cut.
+        client = self.Client(big)
+        orig = br.pdf_text
+        br.pdf_text = lambda d: words
+        try:
+            br.BrazilReader(client)._pdf("https://x/y", "ric-resp-1-2", before=pa.TEXT_CHARS - 10)
+        finally:
+            br.pdf_text = orig
+        self.assertEqual(client.archived, ["ric-resp-1-2"])
         client = self.Client(b"<html>")
         with self.assertRaises(ValueError):
             br.BrazilReader(client)._pdf("https://x/y", "ric-resp-1-1")

@@ -868,8 +868,12 @@ def push(log=print):
             # uploading it REPLACED them: 577 CI files of 2026-09-29 were
             # clobbered by a laptop folder of 3,121 before this was caught.
             # The only safe skip is a copy this checkout itself published.
+            # A TRIMMED folder (LOCAL RETENTION) is never a superset of what
+            # this checkout published, so it always merges first: uploading
+            # it as it stands would replace the whole with the history feeds.
             if (published_sha and digest != published_sha
-                    and published_sha not in held.get(folder, [])):
+                    and (published_sha not in held.get(folder, [])
+                         or (rec and rec.get("pruned")))):
                 meta = theirs.get(folder) if remote else side["folders"].get(folder)
                 try:
                     dest = download_parts(folder, parts_of(meta), tmp)
