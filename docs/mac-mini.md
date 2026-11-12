@@ -1251,3 +1251,16 @@ Chris: "Do that fix now". A hand-run Nova Scotia backfill (MINUTES=240) held the
 - **What happens:** the backfill stops as if its clock had run out, so the rest stays owed. It publishes what it read and exits. mini_run then (on any exit, a failed one too) starts it again in a session of its own, with the same environment, so it queues behind the waiting job (step 5c, `yielded to <job>; queued again`). A chain re-queues at most `MINI_YIELD_MAX` (8) times.
 - **To hold the lock** (a night run nobody waits on): `MINI_YIELD=0`.
 - A waiter script that re-runs a backfill itself (e.g. `~/runner/cache/*_waiter.sh`) is no longer needed for this, because the re-queue is automatic.
+
+## The deploy no longer pulls the UK feeds (12 November 2026)
+
+Chris: "Build 4". The first timed deploy (12 November, 42.5 min) showed:
+- the UK `--if-empty` pulls took 1,650 s (judgments 325, councils 226, calls for evidence 218, committees 193, seat results 173, EDMs 138, statements 125, ministers 104, SIs 99);
+- all the page building together took under 3 minutes.
+
+The pulls ran only because the Sunday pull had not stored those tables since 25 October. The deploy never publishes the store, so every deploy fetched them again and threw them away.
+
+- **Deploy:** `uk_pull` in jobs/deploy-tracker.sh skips those 11 pulls and says so. `DEPLOY_UK_PULLS=1` brings them back for one run. A page whose table is empty shows what the store holds.
+- **Filling the tables:** the Sunday pull, and once by hand `jobs/uk-fill-backfill.sh`. That job runs the Sunday pull's later steps (judgments, committees, councils, elections and SIs with `--if-empty`, then APPGs, interests, division rolls, petitions, GOV.UK and the statistics calendars) and publishes. It is a backfill by name, so it yields the lock.
+  `cd ~ && JOB_TIMEOUT=7200 nohup ~/runner/parl-monitor/tools/mini_run.sh uk-fill-backfill >> ~/runner/logs/uk-fill-backfill.log 2>&1 &`
+- **The hand Sunday pull of 12 November** stopped after 33 minutes because it ran with mini_run's default `JOB_TIMEOUT` of 3600. The plist gives 5400. When running it by hand, set `JOB_TIMEOUT=5400`.
