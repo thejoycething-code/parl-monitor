@@ -3,7 +3,7 @@ per country (22 October 2026; Chris: "Build the same member cards for every
 country").
 
     from src import member_photos as mph
-    mph.photo_url("de", "39821")      # 'data:image/jpeg;base64,...' or None
+    mph.photo_url("de", "39821")      # '/member-photos/de/<sha16>.jpg' or None
     mph.photo("de", "39821")          # {src, page_url, credit, terms_url, licence} or None
     mph.credit("de")                  # the country's credit line(s), for the card
     mph.PACK_SUBDIR + "/de.json"      # the site file the card can fetch instead
@@ -40,20 +40,29 @@ So: download once, shrink once, store once, pack at build time.
     route the licence, terms URL and credit line; members with no photo are
     listed with the reason and the date checked.
   * THE PACK is built at deploy time (jobs/deploy-tracker.sh,
-    after the raw archive is pulled): partner_site/member-photos/<cc>.json,
-    ONE file per country holding every sitting member's thumbnail as a data
-    URI, plus partner_site/photo-credits.html, the page the sidebar's foot
-    links on every page ("Photo credits"). About thirty files in all, so the
-    file count barely moves; gitignored, rebuilt by every deploy.
+    after the raw archive is pulled): every sitting member's thumbnail
+    copied once to partner_site/member-photos/<cc>/<sha16>.jpg, plus
+    partner_site/member-photos/<cc>.json, one file per country mapping
+    member keys to those paths, plus partner_site/photo-credits.html, the
+    page the sidebar's foot links on every page ("Photo credits").
+    Gitignored, rebuilt by every deploy.
+  * ONE COPY OF EACH PHOTO (12 November 2026). Until then photo() gave a
+    data URI, so every page that showed a member carried the photo inside
+    it: each country's vote page held all its members' (51 MB across the
+    committed vote pages, rewritten every week), each Politician Profile
+    its own, and the packs a third copy, some 190 MB of the 961 MB deploy.
+    Now every page names the one file, and the browser caches it. The
+    15,000-file limit that once argued for packing is gone: the deploy has
+    gone up as one archive since 25 October 2026 (--archive=tgz).
 
 THE CARD (another branch builds the shared member card on the country
 votes pages; this module is what it reads). photo_url(cc, key) gives the
-data URI for a member key as the store keys it (the member_profiles SPECS'
+photo's site path for a member key as the store keys it (the member_profiles SPECS'
 first column: Bundestag person_id, Sejm '<term>/<id>', Oireachtas
 member_code, bioguide, 'senator-<id>' ...), or None, and the card shows
 the initials, as the UK tracker does when its image fails. A page that
 shows many cards can fetch member-photos/<cc>.json once instead
-({"photos": {key: data URI}, "pages": {key: page URL}, "credits": [...]}).
+({"photos": {key: site path}, "pages": {key: page URL}, "credits": [...]}).
 Every page showing a photo carries the credit (photo()["credit"]) and the
 sidebar's "Photo credits" link names every country's terms.
 
@@ -1902,6 +1911,11 @@ def data_uri(raw):
     return "data:image/jpeg;base64," + base64.b64encode(raw).decode("ascii")
 
 
+def site_path(cc, name):
+    """The site path pack() copies a thumbnail to: /member-photos/<cc>/<file>."""
+    return "/{0}/{1}/{2}".format(PACK_SUBDIR, cc, name)
+
+
 def credits_for(manifest_or_cc, manifest_dir=MANIFEST_DIR):
     """[{chamber, credit, licence, terms_url, licence_class}] for the routes
     that are fetched."""
@@ -1913,35 +1927,36 @@ def credits_for(manifest_or_cc, manifest_dir=MANIFEST_DIR):
 
 
 def pack_country(cc, manifest_dir=MANIFEST_DIR, photos_dir=PHOTOS_DIR):
-    """{country, credits, photos {key: data URI}, pages {key: page URL},
-    routes {key: route id}} for the sitting members whose thumbnail is here."""
+    """{country, credits, photos {key: site path}, pages {key: page URL},
+    routes {key: route id}} for the sitting members whose thumbnail is here,
+    and files {file name: source path}, the thumbnails pack() copies."""
     m = load_manifest(cc, manifest_dir)
-    photos, pages, routes, own = {}, {}, {}, {}
+    photos, pages, routes, own, files = {}, {}, {}, {}, {}
     for key, row in sorted(m["members"].items()):
         if not row.get("sitting", True) or not row.get("file"):
             continue
+        name = os.path.basename(row["file"])
         path = os.path.join(photos_dir, cc, row["file"])
-        try:
-            with open(path, "rb") as fh:
-                raw = fh.read()
-        except OSError:
+        if name != row["file"] or not os.path.isfile(path):
             continue
-        photos[key] = data_uri(raw)
+        files[name] = path
+        photos[key] = site_path(cc, name)
         pages[key] = row.get("page_url")
         routes[key] = row.get("route")
         if row.get("credit"):
             own[key] = row["credit"]
     out = {"country": cc, "credits": credits_for(m), "photos": photos, "pages": pages,
-           "routes": routes}
+           "routes": routes, "files": files}
     if own:
         out["photo_credits"] = own          # each photo's own credit (Wikimedia Commons)
     return out
 
 
 def pack(site_dir, manifest_dir=MANIFEST_DIR, photos_dir=PHOTOS_DIR, log=print):
-    """Write <site>/member-photos/<cc>.json for every country with a photo,
-    and <site>/photo-credits.html. Removes packs of countries with none.
-    Returns {cc: photos packed}."""
+    """Copy every sitting member's thumbnail to <site>/member-photos/<cc>/,
+    write <site>/member-photos/<cc>.json for every country with a photo,
+    and <site>/photo-credits.html. Removes packs and thumbnails no sitting
+    member has. Returns {cc: photos packed}."""
     out_dir = os.path.join(site_dir, PACK_SUBDIR)
     os.makedirs(out_dir, exist_ok=True)
     got, size, by_route = {}, 0, {}
@@ -1949,6 +1964,8 @@ def pack(site_dir, manifest_dir=MANIFEST_DIR, photos_dir=PHOTOS_DIR, log=print):
         data = pack_country(cc, manifest_dir, photos_dir)
         for rid in data["routes"].values():
             by_route[(cc, rid)] = by_route.get((cc, rid), 0) + 1
+        files = data.pop("files")
+        size += _copy_thumbs(os.path.join(out_dir, cc), files)
         path = os.path.join(out_dir, cc + ".json")
         if not data["photos"]:
             if os.path.exists(path):
@@ -1961,9 +1978,33 @@ def pack(site_dir, manifest_dir=MANIFEST_DIR, photos_dir=PHOTOS_DIR, log=print):
         size += len(text.encode("utf-8"))
     with open(os.path.join(site_dir, CREDITS_PAGE), "w", encoding="utf-8") as fh:
         fh.write(credits_page(manifest_dir, got, by_route))
-    log("member-photos pack: {0} file(s), {1:,} photo(s), {2:.1f} MB, plus {3}".format(
+    log("member-photos pack: {0} country file(s), {1:,} photo(s), {2:.1f} MB, plus {3}".format(
         len(got), sum(got.values()), size / 1e6, CREDITS_PAGE))
     return got
+
+
+def _copy_thumbs(folder, files):
+    """Make <folder> hold exactly files {name: source path}: copy what is
+    new or changed, remove what no sitting member has. Returns the bytes
+    held. A thumbnail is named by its content, so one already there with
+    the same size is the same file."""
+    import shutil
+    held = set(os.listdir(folder)) if os.path.isdir(folder) else set()
+    for name in held - set(files):
+        os.remove(os.path.join(folder, name))
+    if not files:
+        if os.path.isdir(folder):
+            os.rmdir(folder)
+        return 0
+    os.makedirs(folder, exist_ok=True)
+    total = 0
+    for name, src in sorted(files.items()):
+        dest = os.path.join(folder, name)
+        n = os.path.getsize(src)
+        if name not in held or os.path.getsize(dest) != n:
+            shutil.copyfile(src, dest)
+        total += n
+    return total
 
 
 COUNTRY_NAMES = {
@@ -2084,27 +2125,27 @@ def clear_cache():
 
 
 def photo(cc, member_key, manifest_dir=MANIFEST_DIR, photos_dir=PHOTOS_DIR):
-    """{src (data URI), page_url, credit, terms_url, licence, chamber} for a
-    sitting member with a photo here, else None (the card shows initials)."""
+    """{src (site path), page_url, credit, terms_url, licence, chamber} for a
+    sitting member with a photo here, else None (the card shows initials).
+    src is where pack() copies the thumbnail; it is given only when the
+    thumbnail is here to copy."""
     if member_key is None:
         return None
     m = _manifest_cached(cc, manifest_dir)
     row = m["members"].get(str(member_key))
     if not row or not row.get("file") or not row.get("sitting", True):
         return None
-    try:
-        with open(os.path.join(photos_dir, cc, row["file"]), "rb") as fh:
-            raw = fh.read()
-    except OSError:
+    if not os.path.isfile(os.path.join(photos_dir, cc, row["file"])):
         return None
+    src = site_path(cc, row["file"])
     meta = next((r for r in m.get("routes") or [] if r.get("route") == row.get("route")), None) \
         or next((r.meta() for r in ROUTES.get(cc, []) if r.rid == row.get("route")), {})
     if row.get("credit"):
         # A photo with its own credit and licence (Wikimedia Commons, 22 October 2026).
-        return {"src": data_uri(raw), "page_url": row.get("page_url"), "credit": row["credit"],
+        return {"src": src, "page_url": row.get("page_url"), "credit": row["credit"],
                 "terms_url": row.get("licence_url") or row.get("page_url"),
                 "licence": row.get("licence"), "chamber": meta.get("chamber")}
-    return {"src": data_uri(raw), "page_url": row.get("page_url"), "credit": meta.get("credit"),
+    return {"src": src, "page_url": row.get("page_url"), "credit": meta.get("credit"),
             "terms_url": meta.get("terms_url"), "licence": meta.get("licence"),
             "chamber": meta.get("chamber")}
 
@@ -2120,7 +2161,7 @@ def own_credit(cc, member_key, manifest_dir=MANIFEST_DIR):
 
 
 def photo_url(cc, member_key, manifest_dir=MANIFEST_DIR, photos_dir=PHOTOS_DIR):
-    """The member's thumbnail as a data URI, or None."""
+    """The member's thumbnail as a site path (/member-photos/<cc>/<file>), or None."""
     got = photo(cc, member_key, manifest_dir, photos_dir)
     return got["src"] if got else None
 

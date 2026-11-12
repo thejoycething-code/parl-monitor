@@ -212,8 +212,9 @@ def _devolved_photo(code, key):
     """{src, credit} for an MSP, MS or MLA with a collected photo (src/
     member_photos.py under the vote page's code; 23 October 2026: Chris, 'Find
     me profile images for MLAs, MSs and MSPs'), else None (the card shows
-    initials). The photo is the thumbnail itself (a data URI), never a link to
-    the parliament's server; the credit is the photo's own (Wikimedia Commons)
+    initials). The photo is our own copy of the thumbnail on the staff site
+    (/member-photos/<cc>/<file>, since 12 November 2026; a data URI before),
+    never a link to the parliament's server; the credit is the photo's own (Wikimedia Commons)
     or its route's."""
     try:
         from src import member_photos as mph

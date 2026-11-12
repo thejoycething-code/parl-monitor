@@ -474,12 +474,14 @@ class PackTests(Base):
         got = mph.pack(site, self.manifests, self.photos, log=lambda *a: None)
         self.assertEqual(got, {"us": 1})
         self.assertFalse(os.path.exists(stale))
-        self.assertEqual(sorted(os.listdir(os.path.join(site, mph.PACK_SUBDIR))), ["us.json"])
+        self.assertEqual(sorted(os.listdir(os.path.join(site, mph.PACK_SUBDIR))), ["us", "us.json"])
         data = json.load(open(os.path.join(site, mph.PACK_SUBDIR, "us.json")))
         self.assertEqual(list(data["photos"]), ["A000001"])
-        uri = data["photos"]["A000001"]
-        self.assertTrue(uri.startswith("data:image/jpeg;base64,"))
-        self.assertEqual(base64.b64decode(uri.split(",", 1)[1]), thumb(JPEG + b"ann"))
+        self.assertNotIn("files", data)
+        path = data["photos"]["A000001"]
+        self.assertRegex(path, r"^/member-photos/us/[0-9a-f]{16}\.jpg$")
+        with open(os.path.join(site, path.lstrip("/")), "rb") as fh:
+            self.assertEqual(fh.read(), thumb(JPEG + b"ann"))       # one copy, on the site
         self.assertEqual(data["credits"][0]["credit"], mph.ROUTES["us"][0].credit)
         page = open(os.path.join(site, mph.CREDITS_PAGE), encoding="utf-8").read()
         self.assertIn("U.S. Government Publishing Office", page)
@@ -493,8 +495,8 @@ class PackTests(Base):
     def test_photo_url_and_photo(self):
         self.run_country(FakeClient({US.format("A000001"): JPEG + b"ann"}), "us")
         mph.clear_cache()
-        uri = mph.photo_url("us", "A000001", self.manifests, self.photos)
-        self.assertTrue(uri.startswith("data:image/jpeg;base64,"))
+        path = mph.photo_url("us", "A000001", self.manifests, self.photos)
+        self.assertRegex(path, r"^/member-photos/us/[0-9a-f]{16}\.jpg$")   # never a data URI
         got = mph.photo("us", "A000001", self.manifests, self.photos)
         self.assertEqual(got["credit"], mph.ROUTES["us"][0].credit)
         self.assertEqual(got["page_url"], "https://bioguide.congress.gov/search/bio/A000001")
@@ -502,6 +504,28 @@ class PackTests(Base):
         self.assertIsNone(mph.photo_url("us", None, self.manifests, self.photos))
         self.assertIsNone(mph.photo_url("zz", "1", self.manifests, self.photos))
         self.assertEqual(mph.pack_path("us"), "member-photos/us.json")
+        os.remove(os.path.join(self.photos, "us", path.rsplit("/", 1)[1]))
+        mph.clear_cache()
+        self.assertIsNone(mph.photo_url("us", "A000001", self.manifests, self.photos))   # nothing to copy
+
+    def test_pack_keeps_one_copy_and_sweeps_the_rest(self):
+        self.run_country(FakeClient({US.format("A000001"): JPEG + b"ann"}), "us")
+        site = os.path.join(self.tmp, "site")
+        folder = os.path.join(site, mph.PACK_SUBDIR, "us")
+        os.makedirs(folder)
+        open(os.path.join(folder, "0000000000000000.jpg"), "wb").write(b"old")
+        mph.pack(site, self.manifests, self.photos, log=lambda *a: None)
+        names = os.listdir(folder)
+        self.assertEqual(len(names), 1)                          # the stale one is gone
+        mph.pack(site, self.manifests, self.photos, log=lambda *a: None)
+        self.assertEqual(os.listdir(folder), names)              # a second pack changes nothing
+        m = mph.load_manifest("us", self.manifests)
+        for row in m["members"].values():
+            row["sitting"] = False
+        mph.save_manifest("us", m, self.manifests)
+        mph.clear_cache()
+        self.assertEqual(mph.pack(site, self.manifests, self.photos, log=lambda *a: None), {})
+        self.assertFalse(os.path.exists(folder))                 # nobody sitting: no folder
 
 
 class ToolTests(Base):
