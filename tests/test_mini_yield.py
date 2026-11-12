@@ -138,5 +138,35 @@ class WiringTests(unittest.TestCase):
         self.assertEqual(src.count("python3 tools/mini_yield.py"), 3)
 
 
+class DeployUkPullTests(unittest.TestCase):
+    """The deploy no longer fetches the UK feeds' tables (12 November 2026):
+    27 of its 42 minutes, thrown away each time. The Sunday pull and
+    jobs/uk-fill-backfill.sh fill them."""
+
+    UK = ("pull_calls_for_evidence", "pull_edms", "pull_ministers", "pull_bill_stages",
+          "pull_sis", "pull_statements", "pull_judgments", "pull_committees",
+          "pull_seat_results", "pull_councils", "pull_elections")
+
+    def test_uk_pulls_are_off_by_default(self):
+        src = open(os.path.join(ROOT, "jobs", "deploy-tracker.sh"), encoding="utf-8").read()
+        for tool in self.UK:
+            self.assertNotIn("t python3 tools/{0}.py".format(tool), src)
+            self.assertIn("uk_pull python3 tools/{0}.py --if-empty".format(tool), src)
+        func = src[src.index("uk_pull() {"):src.index("\n}\n", src.index("uk_pull() {")) + 3]
+        out = subprocess.run([BASH, "-c", "t() { echo RAN; }\n" + func +
+                              "uk_pull python3 tools/pull_edms.py --if-empty\n"
+                              "DEPLOY_UK_PULLS=1 uk_pull python3 tools/pull_edms.py\n"],
+                             capture_output=True, text=True).stdout
+        self.assertIn("skipped (the Sunday pull fills it): tools/pull_edms.py", out)
+        self.assertIn("RAN", out)
+
+    def test_fill_backfill_yields_and_covers_the_empty_tables(self):
+        src = open(os.path.join(ROOT, "jobs", "uk-fill-backfill.sh"), encoding="utf-8").read()
+        self.assertIn("python3 tools/mini_yield.py", src)
+        for tool in ("pull_judgments", "pull_committees", "pull_councils", "pull_sis"):
+            self.assertIn("tools/{0}.py --if-empty".format(tool), src)
+        self.assertIn('GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-UK fill backfill}"', src)
+
+
 if __name__ == "__main__":
     unittest.main()

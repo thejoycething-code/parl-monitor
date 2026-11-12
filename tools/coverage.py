@@ -1655,6 +1655,9 @@ ON_DEMAND = {
                      "12 October 2026): the vote tables rebuilt WITHOUT ROWID "
                      "and the store vacuumed (docs/store-split-plan.md Stage 1); "
                      "no cadence is expected.",
+    "UK fill backfill": "run by hand on the Mac Mini (jobs/uk-fill-backfill.sh, "
+                        "12 November 2026): the UK tables the Sunday pull has "
+                        "not filled yet, --if-empty; no cadence is expected.",
     "Votes intern": "run by hand on the Mac Mini, once (jobs/votes-intern.sh, "
                     "12 November 2026): the vote tables stored as numbers "
                     "(src/vote_intern.py) and the store vacuumed; no cadence "

@@ -65,6 +65,20 @@ t() {
   printf '%5ds  %s\n' "$(( SECONDS - started ))" "${label:0:160}" | tee -a "$STEP_TIMES" | sed 's/^/  [time] /'
   return $rc
 }
+# The UK feeds' --if-empty pulls (12 November 2026, Chris: "Build 4"). The
+# deploy's step timings showed them at 1,650 of its 2,550 seconds, and all the
+# page building under three minutes: the Sunday pull had not stored those
+# tables since 25 October, and the deploy never publishes the store, so every
+# deploy fetched them again and threw them away. They are the Sunday pull's
+# (and jobs/uk-fill-backfill.sh's) now; a page whose table is empty shows
+# what the store holds. DEPLOY_UK_PULLS=1 brings them back for one run.
+uk_pull() {
+  if [ "${DEPLOY_UK_PULLS:-0}" = 1 ]; then
+    t "$@"
+  else
+    echo "  skipped (the Sunday pull fills it): $2"
+  fi
+}
 slowest() {
   echo "  slowest steps so far (of $(wc -l < "$STEP_TIMES" | tr -d ' '), ${SECONDS}s in all):"
   sort -rn "$STEP_TIMES" | head -10 | sed 's/^/    /'
@@ -233,43 +247,43 @@ t python3 tools/make_politicians.py partner_site || exit 1
 t python3 tools/make_petitions_page.py partner_site || exit 1
 # Consultations and calls for evidence (26 October 2026): the Sunday pull keeps
 # the committees' calls; until the store first has them, fetch them here.
-t python3 tools/pull_calls_for_evidence.py --if-empty || echo "calls for evidence not pulled; the consultations page shows no committee calls"
+uk_pull python3 tools/pull_calls_for_evidence.py --if-empty || echo "calls for evidence not pulled; the consultations page shows no committee calls"
 t python3 tools/make_consultations_page.py partner_site || exit 1
 # Early day motions (26 October 2026): the Sunday pull keeps them; until the store first has them, fetch them here (about five minutes).
-t python3 tools/pull_edms.py --if-empty || echo "early day motions not pulled; the EDM page shows what the store has"
+uk_pull python3 tools/pull_edms.py --if-empty || echo "early day motions not pulled; the EDM page shows what the store has"
 t python3 tools/make_edms_page.py partner_site || exit 1
 # Ministers and departments (26 October 2026): the Sunday pull keeps the posts;
 # until the store first has them, fetch them here (under a minute).
-t python3 tools/pull_ministers.py --if-empty || echo "ministers not pulled; the ministers page shows what the store has"
+uk_pull python3 tools/pull_ministers.py --if-empty || echo "ministers not pulled; the ministers page shows what the store has"
 t python3 tools/make_ministers_page.py partner_site || exit 1
 # The Bills section (src/bills_page.py, 26 October 2026): the Sunday pull keeps the
 # stages and SIs; until the store first has them, fetch them here (about a minute).
-t python3 tools/pull_bill_stages.py --if-empty || echo "bill stages not pulled; bill pages show the board's stage only"
-t python3 tools/pull_sis.py --if-empty || echo "SIs not pulled; Acts show no regulations yet"
+uk_pull python3 tools/pull_bill_stages.py --if-empty || echo "bill stages not pulled; bill pages show the board's stage only"
+uk_pull python3 tools/pull_sis.py --if-empty || echo "SIs not pulled; Acts show no regulations yet"
 t python3 tools/make_bills_page.py partner_site || exit 1
 # Statements and publications archive (26 October 2026): the Sunday pull keeps the
 # statements table; until the store first has it, fetch the history here (about 25 minutes).
 # Statements: the last 90 days here (a few minutes); the Sunday pull reads back to July 2024.
-t python3 tools/pull_statements.py --if-empty --since "$(python3 -c 'import datetime; print(datetime.date.today() - datetime.timedelta(days=90))')" || echo "statements not pulled; the archive shows the weekly statements and GOV.UK only"
+uk_pull python3 tools/pull_statements.py --if-empty --since "$(python3 -c 'import datetime; print(datetime.date.today() - datetime.timedelta(days=90))')" || echo "statements not pulled; the archive shows the weekly statements and GOV.UK only"
 t python3 tools/make_statements_page.py partner_site || exit 1
 # Courts and judgments (26 October 2026): the Sunday pull keeps the Supreme Court's cases;
 # until the store first has them, fetch them here (a few minutes, one request a second).
-t python3 tools/pull_judgments.py --if-empty || echo "Supreme Court cases not pulled; the courts page shows stored judgments only"
+uk_pull python3 tools/pull_judgments.py --if-empty || echo "Supreme Court cases not pulled; the courts page shows stored judgments only"
 t python3 tools/make_courts_page.py partner_site || exit 1
 # Committees (26 October 2026): the Sunday pull keeps the Committees API's business,
 # sessions and publications; until the store first has them, a quick title-only read here.
-t python3 tools/pull_committees.py --if-empty || echo "committees not pulled; the Committees page shows what the store holds"
+uk_pull python3 tools/pull_committees.py --if-empty || echo "committees not pulled; the Committees page shows what the store holds"
 t python3 tools/make_committees_page.py partner_site || exit 1
 t python3 tools/make_questions_page.py partner_site || exit 1
 t python3 tools/make_site_index.py partner_site || exit 1
 # Seat results history (25 October 2026): the Sunday pull keeps it; until the
 # store first has it, fetch it here (about a minute). The map's shapes are data/geo.
-t python3 tools/pull_seat_results.py --if-empty || echo "seat results not pulled; seat pages show the 2024 result only"
-t python3 tools/pull_councils.py --if-empty || echo "councils not pulled; the map shows councils without control"   # until the Sunday pull fills the store (25 Oct 2026)
+uk_pull python3 tools/pull_seat_results.py --if-empty || echo "seat results not pulled; seat pages show the 2024 result only"
+uk_pull python3 tools/pull_councils.py --if-empty || echo "councils not pulled; the map shows councils without control"   # until the Sunday pull fills the store (25 Oct 2026)
 t python3 tools/make_constituencies.py partner_site || exit 1
 # Elections page (26 October 2026): Democracy Club's Every Election and Open Council
 # Data's by-elections; the Sunday pull keeps them, this fills an empty store once.
-t python3 tools/pull_elections.py --if-empty || echo "elections not pulled; the elections page shows the store's results only"
+uk_pull python3 tools/pull_elections.py --if-empty || echo "elections not pulled; the elections page shows the store's results only"
 t python3 tools/make_elections_page.py partner_site || exit 1
 t python3 tools/make_coverage_page.py partner_site || echo "data health page not built"   # Data health, beside Index (26 Oct 2026)
 t python3 tools/member_photos.py pack partner_site || echo "member photos not packed; cards show initials"
