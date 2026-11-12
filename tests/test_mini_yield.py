@@ -166,6 +166,7 @@ class DeployUkPullTests(unittest.TestCase):
         for tool in ("pull_judgments", "pull_committees", "pull_councils", "pull_sis"):
             self.assertIn("tools/{0}.py --if-empty".format(tool), src)
         self.assertIn('GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-UK fill backfill}"', src)
+        self.assertIn("tools/pull_statements.py --since 2024-07-01", src)
 
 
 if __name__ == "__main__":
