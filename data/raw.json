@@ -3466,7 +3466,7 @@
       "sha256": "0dc6ca6f1ccf20198f187b3936a936eb513e6212e0669df9dd8c0dec6b9840f3"
     },
     "2026-11-12": {
-      "bytes": 44707520,
+      "bytes": 44708000,
       "feeds": [
         "attendance",
         "member-intel",
@@ -3483,12 +3483,13 @@
         "prov-yt",
         "us-division-brief",
         "us-record",
-        "us-senate-record"
+        "us-senate-record",
+        "whatson"
       ],
-      "files": 132,
+      "files": 133,
       "published_by": "local",
-      "published_utc": "2026-11-12T04:40:44Z",
-      "sha256": "d1447740f52ddc0b206d45671bf155eaf828d4b33b0c7a72a863f990f993fde9"
+      "published_utc": "2026-11-12T07:02:00Z",
+      "sha256": "c15e3a7c44bc652999b3fb34909f4d11f6daa6dd9ed5b560a6d182d117dfd2b2"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
