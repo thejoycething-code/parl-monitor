@@ -1217,3 +1217,28 @@ Publish row checks count the number table, not the view.
   Shards carry the view and its triggers in the country's shard
   (`tools/store_shards.py`); the MCP sync copies the view under its old name
   and leaves the number table and dictionary out (`tools/mcp_sync.py`).
+
+## Efficiency round 3 (12 November 2026, Chris: "Do 1, 2, 4 and 5")
+
+- **Every big vote table stored as numbers** (`src/vote_intern.SPECS`):
+  it, br, pl, fr, be, au, es, ch, gt, us, cl, nl, eu, sp. Measured on a copy
+  of the 11 November store: 1,343 MB to 549 MB, 4 minutes, every row checked.
+  `prov_votes` stays a plain table (its writers UPDATE rows in place) and
+  `sk_votes` already holds integers. Writes go through the view's triggers:
+  about 3 s per 100,000 rows against 0.2 s. On the Mini, run
+  `jobs/votes-intern.sh` once more after this change: it converts every table
+  still in the old form and skips Italy.
+- **Read-only jobs run beside the writers** (`# mini_run: read-only`: health,
+  coverage, mcp-sync). They use their own clone, `~/runner/readonly`
+  (cloned on the first run), and their own lock and queue
+  (`locks/state-readonly`, `locks/queue-readonly`). They pull the published
+  store into that clone, about 3 GB of disk. Coverage commits its
+  `data/coverage-state.json` from there with the usual pull-rebase-push.
+- **The deploy times every step** (`t` in `jobs/deploy-tracker.sh`): each
+  line logs `[time] Ns <step>`, and the slowest ten are listed before the
+  upload and at the end.
+- **The French bulk zips are archived only when their content changed**
+  (`tools/fr_rollcalls.get_zip`, table `fr_bulk_seen`): the digest is over
+  each member's name, CRC and size, so a zip rebuilt nightly with the same
+  files is not archived again.
+

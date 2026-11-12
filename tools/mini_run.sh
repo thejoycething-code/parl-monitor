@@ -59,6 +59,24 @@ fail() {
   exit 1
 }
 
+# 0. READ-ONLY jobs (12 November 2026, Chris: "Do 1, 2, 4 and 5"). A job
+# whose script says "# mini_run: read-only" reads the PUBLISHED store and
+# never publishes one (health, coverage, mcp-sync). It does not need the
+# writers' clone or their lock, and queueing there cost about 3 hours a week
+# (5-12 November: health 1.2 h behind the deploy, so the 07:30 DM came late).
+# It runs in a clone of its own, ~/runner/readonly, under a lock of its own,
+# pulls the published store there and commits only what it writes itself
+# (coverage: data/coverage-state.json), with the same pull-rebase-push as
+# any job. The marker is read from the writers' clone, so a job turns
+# read-only from the run after the change reaches the Mini.
+LOCK_SUFFIX=
+if grep -q '^# mini_run: read-only' "$CLONE/jobs/$JOB.sh" 2>/dev/null; then
+  CLONE="$RUNNER/readonly"
+  LOCK_SUFFIX=-readonly
+  LOCK="$RUNNER/locks/state$LOCK_SUFFIX"
+  echo "  read-only job: own clone ($CLONE) and lock; writers are not waited for"
+fi
+
 # 1. The lock, first in, first out (11 October 2026). mkdir is atomic; macOS
 # has no flock. A bare mkdir poll is not a queue: on 10 October at-weekly
 # arrived at 02:00 UTC and waited 7,200 s while hr-weekly,
@@ -71,7 +89,7 @@ fail() {
 # is stale (a crash or a power cut) and the head of the queue takes it over.
 # LOCK_WAIT is counted from this job's own arrival.
 STAGE=lock
-QUEUE="$RUNNER/locks/queue"
+QUEUE="$RUNNER/locks/queue${LOCK_SUFFIX:-}"
 LOCK_POLL="${LOCK_POLL:-15}"   # seconds between looks; the tests shorten it
 mkdir -p "$RUNNER/locks" "$QUEUE" "$RUNNER/logs"
 arrived=$(date +%s)
@@ -152,6 +170,11 @@ fi
 # rebase or uncommitted edits are leftovers of a crashed run. Local COMMITS
 # are kept, so data a crashed run committed but never pushed goes out now.
 STAGE="update clone"
+if [ -n "${LOCK_SUFFIX:-}" ] && [ ! -d "$CLONE/.git" ]; then
+  echo "  first read-only run: cloning $CLONE"
+  git clone -q "$(git -C "$RUNNER/parl-monitor" remote get-url origin)" "$CLONE" \
+    || fail "git clone into $CLONE"
+fi
 cd "$CLONE" || fail "no runner clone at $CLONE"
 git rebase --abort >/dev/null 2>&1
 git reset -q --hard HEAD

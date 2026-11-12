@@ -383,7 +383,7 @@ class BatchTests(unittest.TestCase):
 class SchemaTests(unittest.TestCase):
     def test_tables_are_declared_and_created(self):
         conn = store()
-        have = {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+        have = {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type IN ('table', 'view')")}
         for t in ch_store.TABLES:
             self.assertIn(t, have)
             self.assertIn(t, db.TABLES)

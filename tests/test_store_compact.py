@@ -181,8 +181,10 @@ class SchemaTests(unittest.TestCase):
             mod = __import__("src." + os.path.basename(path)[:-3], fromlist=["x"])
             if hasattr(mod, "ensure_schema"):
                 mod.ensure_schema(conn)
+        # An interned vote table (src/vote_intern.py) is a view over <name>_n.
         tables = conn.execute("SELECT name, sql FROM sqlite_master WHERE type='table' "
-                              "AND name LIKE '%\\_votes' ESCAPE '\\'").fetchall()
+                              "AND (name LIKE '%\\_votes' ESCAPE '\\' "
+                              "OR name LIKE '%\\_votes\\_n' ESCAPE '\\')").fetchall()
         self.assertGreaterEqual(len(tables), 37)
         rowid = sorted(n for n, sql in tables if not store_compact.is_without_rowid(sql))
         self.assertEqual(rowid, sorted(store_compact.EXCLUDE))

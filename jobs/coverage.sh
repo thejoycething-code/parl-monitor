@@ -13,6 +13,7 @@
 #
 # The state lives in data/coverage-state.json. The Mini commits it; the
 # GitHub backup is read-only and compares against the committed copy.
+# mini_run: read-only
 set -eo pipefail
 cd "$(dirname "$0")/.."
 python3 tools/coverage.py --state data/coverage-state.json

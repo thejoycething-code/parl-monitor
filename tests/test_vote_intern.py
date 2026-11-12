@@ -126,10 +126,24 @@ class WriteThroughViewTests(unittest.TestCase):
         self.conn.execute("INSERT INTO it_votes (division_key, member_key) VALUES ('d', 'm')")
         self.assertEqual(everything(self.conn), [("d", "m", None, None)])
 
-    def test_update_fails_loudly(self):
+    def test_update_through_the_view(self):
         self.conn.execute("INSERT INTO it_votes VALUES ('d', 'm', 'aye', NULL)")
-        with self.assertRaises(sqlite3.OperationalError):
-            self.conn.execute("UPDATE it_votes SET position='no'")
+        self.conn.execute("INSERT INTO it_votes VALUES ('d', 'm2', 'aye', NULL)")
+        self.conn.execute("UPDATE it_votes SET position='no', grp='PD' WHERE member_key='m'")
+        self.assertEqual(everything(self.conn), [("d", "m", "no", "PD"), ("d", "m2", "aye", None)])
+        # a key change onto an existing row: OR IGNORE keeps both as they were
+        self.conn.execute("UPDATE OR IGNORE it_votes SET member_key='m2' WHERE member_key='m'")
+        self.assertEqual(everything(self.conn), [("d", "m", "no", "PD"), ("d", "m2", "aye", None)])
+        self.conn.execute("UPDATE it_votes SET member_key='m3' WHERE member_key='m'")
+        self.assertEqual(everything(self.conn), [("d", "m2", "aye", None), ("d", "m3", "no", "PD")])
+
+    def test_update_trigger_added_to_older_interned_store(self):
+        spec = SPEC
+        self.conn.execute("DROP TRIGGER IF EXISTS it_votes_upd")
+        vi.ensure(self.conn, spec)
+        self.conn.execute("INSERT INTO it_votes VALUES ('d', 'm', 'aye', NULL)")
+        self.conn.execute("UPDATE it_votes SET position='no'")
+        self.assertEqual(everything(self.conn), [("d", "m", "no", None)])
 
     def test_store_positions_unchanged(self):
         import it_rollcalls
@@ -143,7 +157,40 @@ class SchemaTests(unittest.TestCase):
     def test_new_store_is_interned(self):
         conn = db.connect(":memory:")
         db.init_db(conn)
-        self.assertTrue(vi.is_interned(conn, SPEC))
+        for spec in vi.SPECS.values():
+            self.assertTrue(vi.is_interned(conn, spec), spec.table)
+        db.init_db(conn)                                    # idempotent
+
+    def test_every_spec_matches_its_old_form(self):
+        """Each spec's columns, key, kept types and indexes are exactly
+        those its store module creates in the old form, so migrate() takes
+        the published table as it is."""
+        saved = dict(vi.SPECS)
+        vi.SPECS.clear()
+        try:
+            conn = db.connect(":memory:")
+            db.init_db(conn)
+        finally:
+            vi.SPECS.update(saved)
+        for name, spec in vi.SPECS.items():
+            info = conn.execute("PRAGMA table_info({0})".format(name)).fetchall()
+            self.assertEqual([r[1] for r in info], [c for c, _i in spec.columns], name)
+            pk = [r[1] for r in sorted((r for r in info if r[5]), key=lambda r: r[5])]
+            self.assertEqual(pk, spec.pk, name)
+            for c, interned in spec.columns:
+                if not interned:
+                    self.assertEqual(spec.types[c], {r[1]: r[2] for r in info}[c], name + "." + c)
+            idx = {r[1]: [x[2] for x in conn.execute("PRAGMA index_info({0})".format(r[1]))]
+                   for r in conn.execute("PRAGMA index_list({0})".format(name)) if r[3] == "c"}
+            self.assertEqual(idx, spec.indexes, name)
+            self.assertTrue(spec.keys.startswith(name.split("_", 1)[0] + "_"), name)
+
+    def test_kept_integer_column_keeps_its_affinity(self):
+        conn = sqlite3.connect(":memory:", isolation_level=None)
+        vi.ensure(conn, vi.CH_VOTES)
+        conn.execute("INSERT INTO ch_votes VALUES ('d', '4021', 'Ja', 'V', 'ZH')")
+        self.assertEqual(conn.execute("SELECT typeof(person_number) FROM ch_votes").fetchone(),
+                         ("integer",))
 
     def test_old_store_keeps_its_table_and_index(self):
         conn = old_store()

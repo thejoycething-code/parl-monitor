@@ -6,6 +6,7 @@
 # Mac Mini only (tools/mini_run.sh health): it reads the Mini's own logs, and
 # if the Mini is down the missing summary is itself the signal. It reads the
 # store (for coverage) and writes nothing.
+# mini_run: read-only
 set -eo pipefail
 cd "$(dirname "$0")/.."
 python3 tools/health_summary.py --dm

@@ -34,12 +34,14 @@ import re
 
 
 class Spec:
-    """One vote table: its name, its columns in order (name, interned),
-    its primary key columns and its secondary indexes {name: [columns]}."""
+    """One vote table: its name, its columns in order (name, interned) or
+    (name, False, declared type) for a column kept as it is, its primary
+    key columns and its secondary indexes {name: [columns]}."""
 
     def __init__(self, table, columns, pk, indexes=None, keys=None):
         self.table = table
-        self.columns = list(columns)
+        self.columns = [(c[0], bool(c[1])) for c in columns]
+        self.types = {c[0]: (c[2] if len(c) > 2 else "") for c in columns}
         self.pk = list(pk)
         self.indexes = dict(indexes or {})
         self.keys = keys or table.split("_", 1)[0] + "_vote_keys"
@@ -49,13 +51,62 @@ class Spec:
         return dict(self.columns)[col]
 
 
-# Italy first; the other countries follow once it has run clean.
-IT_VOTES = Spec("it_votes", [("division_key", True), ("member_key", True),
-                             ("position", True), ("grp", True)],
-                pk=["division_key", "member_key"],
-                indexes={"it_votes_member": ["member_key"]})
+def _cols(*names, keep=()):
+    """Columns in order, every one interned except those in `keep`
+    ({name: declared type}), which are stored as they are."""
+    keep = dict(keep)
+    return [(n, False, keep[n]) if n in keep else (n, True) for n in names]
 
-SPECS = {s.table: s for s in (IT_VOTES,)}
+
+def _spec(table, columns, pk, indexes):
+    return Spec(table, columns, pk, indexes)  # keys: "<cc>_vote_keys"
+
+
+# Italy first (12 November 2026); the other countries the same day (Chris,
+# "Do 1, 2, 4 and 5"). Measured on the 11 November store: 1,137 MB of vote
+# tables and member indexes to 471 MB. Column order is the store's own.
+# prov_votes is not here: its writers UPDATE rows in place (src/prov_store.py).
+IT_VOTES = _spec("it_votes", _cols("division_key", "member_key", "position", "grp"),
+                 ["division_key", "member_key"], {"it_votes_member": ["member_key"]})
+BR_VOTES = _spec("br_votes", _cols("division_key", "member_key", "position", "party", "uf"),
+                 ["division_key", "member_key"], {"br_votes_member": ["member_key"]})
+PL_VOTES = _spec("pl_votes", _cols("division_key", "mp_key", "position", "club", "list_votes"),
+                 ["division_key", "mp_key"], {"pl_votes_member": ["mp_key"]})
+FR_VOTES = _spec("fr_votes", _cols("division_key", "acteur_ref", "position", "group_ref",
+                                   "by_delegation", "cause", "intended",
+                                   keep={"by_delegation": "INTEGER"}),
+                 ["division_key", "acteur_ref"], {"fr_votes_member": ["acteur_ref"]})
+BE_VOTES = _spec("be_votes", _cols("division_key", "member_name", "member_key", "position",
+                                   "group_seen"),
+                 ["division_key", "member_name"], {"be_votes_member": ["member_key"]})
+AU_VOTES = _spec("au_votes", _cols("division_key", "person_id", "office_id", "position", "party",
+                                   "electorate"),
+                 ["division_key", "person_id"], {"au_votes_member": ["person_id"]})
+ES_VOTES = _spec("es_votes", _cols("division_key", "name", "grupo", "position", "seat"),
+                 ["division_key", "name"], {"es_votes_member": ["name"]})
+CH_VOTES = _spec("ch_votes", _cols("division_key", "person_number", "position", "parl_group",
+                                   "canton", keep={"person_number": "INTEGER"}),
+                 ["division_key", "person_number"], {"ch_votes_member": ["person_number"]})
+GT_VOTES = _spec("gt_votes", _cols("division_key", "name", "name_key", "estado", "position"),
+                 ["division_key", "name"], {"gt_votes_member": ["name_key"]})
+US_VOTES = _spec("us_votes", _cols("division_key", "bioguide", "position", "party", "state"),
+                 ["division_key", "bioguide"], {"us_votes_member": ["bioguide"]})
+CL_VOTES = _spec("cl_votes", _cols("division_key", "member_key", "position", "party"),
+                 ["division_key", "member_key"], {"cl_votes_member": ["member_key"]})
+NL_VOTES = _spec("nl_votes", _cols("stemming_id", "besluit_id", "kind", "fractie", "fractie_id",
+                                   "persoon_id", "actor", "position", "zetels", "vergissing",
+                                   keep={"stemming_id": "TEXT", "zetels": "INTEGER",
+                                         "vergissing": "INTEGER"}),
+                 ["stemming_id"], {"nl_votes_besluit": ["besluit_id"],
+                                   "nl_votes_persoon": ["persoon_id"]})
+EU_VOTES = _spec("eu_votes", _cols("vote_id", "person_id", "position"),
+                 ["vote_id", "person_id"], {})
+SP_VOTES = _spec("sp_votes", _cols("division_key", "person_id", "vote", "party", "shares_party"),
+                 ["division_key", "person_id"], {})
+
+SPECS = {s.table: s for s in (IT_VOTES, BR_VOTES, PL_VOTES, FR_VOTES, BE_VOTES, AU_VOTES,
+                              ES_VOTES, CH_VOTES, GT_VOTES, US_VOTES, CL_VOTES, NL_VOTES,
+                              EU_VOTES, SP_VOTES)}
 
 
 def q(name):
@@ -74,8 +125,12 @@ def is_interned(conn, spec):
 
 
 def _ddl(spec):
-    cols = ",\n    ".join("{0} {1}".format(q(c), "INTEGER" + (" NOT NULL" if c in spec.pk else ""))
-                          for c, _i in spec.columns)
+    # An interned column holds dictionary ids; any other column keeps its
+    # own declared type (none if the spec gives none), so a value is stored
+    # exactly as the old table stored it.
+    cols = ",\n    ".join("{0}{1}{2}".format(
+        q(c), " INTEGER" if i else (" " + spec.types[c] if spec.types[c] else ""),
+        " NOT NULL" if c in spec.pk else "") for c, i in spec.columns)
     out = [
         "CREATE TABLE IF NOT EXISTS {0} (id INTEGER PRIMARY KEY, k TEXT NOT NULL UNIQUE)".format(
             q(spec.keys)),
@@ -125,12 +180,55 @@ def _trigger_sql(spec):
     dele = ("CREATE TRIGGER {0} INSTEAD OF DELETE ON {1} BEGIN\n"
             "  DELETE FROM {2} WHERE {3};\nEND").format(
                 q(spec.table + "_del"), q(spec.table), q(spec.store), where)
-    return [ins, dele]
+    # An UPDATE through the view (tools/be_rollcalls.py resolves member keys
+    # in place) updates the number row found by the OLD key; the outer
+    # statement's OR IGNORE / OR REPLACE carries over to it.
+    sets = ", ".join("{0} = {1}".format(q(c), _id(spec, "NEW." + q(c)) if i else "NEW." + q(c))
+                     for c, i in spec.columns)
+    upd = ("CREATE TRIGGER {0} INSTEAD OF UPDATE ON {1} BEGIN\n"
+           "  INSERT INTO {2} (k) SELECT DISTINCT x FROM ({3}) "
+           "WHERE x IS NOT NULL AND x NOT IN (SELECT k FROM {2});\n"
+           "  UPDATE {4} SET {5} WHERE {6};\nEND").format(
+               q(spec.table + "_upd"), q(spec.table), q(spec.keys), new_keys, q(spec.store),
+               sets, where)
+    return [ins, dele, upd]
+
+
+_CREATE = re.compile(r'CREATE\s+TABLE\s+IF\s+NOT\s+EXISTS\s+"?(\w+)"?', re.I)
+_INDEX_ON = re.compile(r'\s*CREATE\s+(?:UNIQUE\s+)?INDEX\s+(?:IF\s+NOT\s+EXISTS\s+)?'
+                       r'"?\w+"?\s+ON\s+"?(\w+)"?', re.I)
+
+
+def ensure_for(conn, sql):
+    """Create in the interned form each SPECS table that the schema text
+    `sql` creates and the store does not have yet. Its own CREATE TABLE IF
+    NOT EXISTS is then a no-op (a view of that name exists)."""
+    for name in sorted(set(_CREATE.findall(sql))):
+        if name in SPECS:
+            ensure(conn, SPECS[name])
+
+
+def run_schema(conn, stmts):
+    """Run a store module's schema statements (src/<cc>_store.py SCHEMA)
+    with its vote table interned on a new store. A CREATE INDEX on an
+    interned view is skipped: the spec builds the same index on the number
+    table, and a view cannot be indexed. An old-form table is untouched."""
+    stmts = list(stmts)
+    ensure_for(conn, "\n".join(stmts))
+    for stmt in stmts:
+        m = _INDEX_ON.match(stmt)
+        if m and m.group(1) in SPECS and kind(conn, m.group(1)) == "view":
+            continue
+        conn.execute(stmt)
 
 
 def ensure(conn, spec):
     """Create the interned form unless the table is already there in either form."""
     if kind(conn, spec.table) is not None:
+        if is_interned(conn, spec) and not conn.execute(
+                "SELECT 1 FROM sqlite_master WHERE type='trigger' AND name=?",
+                (spec.table + "_upd",)).fetchone():
+            conn.execute(_trigger_sql(spec)[2])   # stores interned before UPDATE support
         return False
     for stmt in _ddl(spec) + [_view_sql(spec)] + _trigger_sql(spec):
         conn.execute(stmt)

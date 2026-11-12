@@ -154,6 +154,15 @@ SCHEMA = (
         parsed_at    TEXT                -- ISO date it was last read into the store
     )""",
     "CREATE INDEX IF NOT EXISTS fr_votes_member ON fr_votes (acteur_ref)",
+    # The Assemblee's bulk zips (tools/fr_rollcalls.get_zip, 12 November
+    # 2026): the content of the copy last archived, so an unchanged night's
+    # zip (the AN republishes them whole) is not archived again.
+    """CREATE TABLE IF NOT EXISTS fr_bulk_seen (
+        slug         TEXT PRIMARY KEY,   -- 'scrutins', 'dossiers', 'amo10', 'amo30'
+        digest       TEXT NOT NULL,      -- sha256 over each member's name, CRC-32 and size
+        archived_on  TEXT,               -- the day that copy went to data/raw
+        checked_on   TEXT                -- the last day a copy was read
+    ) WITHOUT ROWID""",
 )
 
 # Parity package 6 (21 October 2026): the top court's rulings on our ground,
@@ -163,7 +172,7 @@ from src import courts as _courts  # noqa: E402
 SCHEMA = SCHEMA + _courts.schema("fr")
 
 TABLES = ("fr_members", "fr_groups", "fr_dossiers", "fr_divisions", "fr_votes",
-          "fr_senat_dossiers", "fr_senat_dump",
+          "fr_senat_dossiers", "fr_senat_dump", "fr_bulk_seen",
           "fr_rulings")
 
 MEMBER_UPSERT = (
@@ -183,8 +192,8 @@ MEMBER_UPSERT = (
 
 
 def ensure_schema(conn):
-    for stmt in SCHEMA:
-        conn.execute(stmt)
+    from src import vote_intern   # the votes table is stored as numbers (src/vote_intern.py)
+    vote_intern.run_schema(conn, SCHEMA)
     conn.commit()
     return conn
 

@@ -12,6 +12,7 @@
 # Needs PM_SYNC_DSN (the pm_sync role's pooler URL) in ~/runner/env and
 # psycopg in ~/runner/venv. The first copy moves ~3 GB; run it by hand with a
 # longer limit: JOB_TIMEOUT=14400 tools/mini_run.sh mcp-sync
+# mini_run: read-only
 set -eo pipefail
 cd "$(dirname "$0")/.."
 export PYTHONUNBUFFERED=1
