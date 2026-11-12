@@ -77,7 +77,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **vaste commissie voor Justitie en Veiligheid**: took part in 4 of 33 debate(s), 2026-03-11 to 2026-11-04.
+- **vaste commissie voor Justitie en Veiligheid**: took part in 5 of 36 debate(s), 2026-03-11 to 2026-11-11.
 - **vaste commissie voor Asiel en Migratie**: took part in 5 of 12 debate(s), 2026-03-03 to 2026-10-29.
 - **vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking**: took part in 2 debate(s) (not a member), 2026-04-01 to 2026-04-09.
 - **vaste commissie voor Binnenlandse Zaken**: took part in 1 debate(s) (not a member), 2025-12-17 to 2025-12-17.

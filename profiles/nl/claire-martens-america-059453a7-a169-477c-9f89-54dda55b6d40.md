@@ -23,7 +23,7 @@ Group spells, as the source dates them: VVD (6 December 2023 to now).
 - parental rights and education (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-10-06; derived (group vote, confirmed reading; not the member's own record)).
 - prostitution and trafficking (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-10-06; derived (group vote, confirmed reading; not the member's own record)).
 - religious freedom (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-11; derived (group vote, confirmed reading; not the member's own record)).
-- sex-based rights (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, signed reading)).
+- sex-based rights (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 weeks ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
@@ -78,13 +78,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **vaste commissie voor Justitie en Veiligheid**: took part in 10 of 33 debate(s), 2026-03-11 to 2026-11-04.
+- **vaste commissie voor Justitie en Veiligheid**: took part in 11 of 36 debate(s), 2026-03-11 to 2026-11-11.
 - **vaste commissie voor Klimaat en Groene Groei**: took part in 0 of 25 debate(s), 2025-11-27 to 2026-10-26.
-- **vaste commissie voor Financiën**: took part in 0 of 23 debate(s), 2025-11-17 to 2026-11-04.
+- **vaste commissie voor Financiën**: took part in 0 of 24 debate(s), 2025-11-17 to 2026-11-09.
 - **vaste commissie voor Sociale Zaken en Werkgelegenheid**: took part in 1 of 19 debate(s), 2025-12-17 to 2026-10-14.
 - **vaste commissie voor Defensie**: took part in 0 of 13 debate(s), 2025-11-26 to 2026-10-29.
-- **vaste commissie voor Digitale Zaken**: took part in 0 of 9 debate(s), 2026-01-29 to 2026-09-30.
-- **vaste commissie voor Economische Zaken**: took part in 6 of 8 debate(s), 2025-12-18 to 2026-10-28.
+- **vaste commissie voor Digitale Zaken**: took part in 0 of 10 debate(s), 2026-01-29 to 2026-11-09.
+- **vaste commissie voor Economische Zaken**: took part in 6 of 9 debate(s), 2025-12-18 to 2026-11-11.
 - **vaste commissie voor Koninkrijksrelaties**: took part in 0 of 7 debate(s), 2026-02-12 to 2026-09-03.
 - **vaste commissie voor Europese Zaken**: took part in 0 of 3 debate(s), 2026-03-31 to 2026-05-19.
 - **vaste commissie voor Onderwijs, Cultuur en Wetenschap**: took part in 2 debate(s) (not a member), 2025-12-15 to 2026-01-26.

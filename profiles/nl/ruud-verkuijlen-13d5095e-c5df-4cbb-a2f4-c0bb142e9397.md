@@ -16,7 +16,7 @@ Group spells, as the source dates them: VVD (7 September 2021 to 11 January 2022
 ## 5CA placement
 
 - abortion (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-25; weak (automatic verdict, not signed off)).
+- assisted dying (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-03; weak (automatic verdict, not signed off)).
 - conversion practices (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-09-09; derived (group vote, confirmed reading; not the member's own record)).
 - free speech and civil liberties (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-16; derived (group vote, confirmed reading; not the member's own record)).
 - gender medicine and children (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-04-07; derived (group vote, confirmed reading; not the member's own record)).
@@ -24,7 +24,7 @@ Group spells, as the source dates them: VVD (7 September 2021 to 11 January 2022
 - parental rights and education (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-10-06; derived (group vote, confirmed reading; not the member's own record)).
 - prostitution and trafficking (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-10-06; derived (group vote, confirmed reading; not the member's own record)).
 - religious freedom (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-11; derived (group vote, confirmed reading; not the member's own record)).
-- sex-based rights (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, signed reading)).
+- sex-based rights (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 weeks ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
@@ -34,13 +34,13 @@ Recorded positions (20): “Tegen” 12, “Voor” 8.
 DERIVED positions (440, from the group's vote, X5; not recorded per member): “Voor” 242, “Tegen” 198.
 By area (every vote): abortion: “Tegen” 32, “Voor” 22; assisted dying: “Tegen” 13, “Voor” 10; gender medicine and children: “Tegen” 4, “Voor” 3; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 37, “Tegen” 17; parental rights and education: “Voor” 32, “Tegen” 26; free speech and civil liberties: “Voor” 41, “Tegen” 32; religious freedom: “Tegen” 31, “Voor” 19; marriage and family: “Voor” 30, “Tegen” 23; surrogacy and embryology: “Tegen” 17, “Voor” 17; prostitution and trafficking: “Voor” 52, “Tegen” 27; organ donation: “Tegen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 20 vote(s): with their party's majority 19, against it 1.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 1, against us 15 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 17 recorded vote(s) with a verdict: with us 1, against us 16 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 3 Nov 2026 | Tegen | VVD (at the vote) | [Motie van het lid Maeijer over geen financiële drempels opwerpen die het onmogelijk maken om thuis of in een hospice te sterven](https://www.tweedekamer.nl/zoeken?qry=2026Z22476) | assisted dying, tier 2 |
+| 3 Nov 2026 | Tegen | VVD (at the vote) | [Motie van het lid Maeijer over geen financiële drempels opwerpen die het onmogelijk maken om thuis of in een hospice te sterven](https://www.tweedekamer.nl/zoeken?qry=2026Z22476) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 27 Oct 2026 | Tegen | VVD (at the vote) | [Motie van het lid Bikker over stoppen met de verruiming rondom het zonder medische indicatie abortus uitvoeren bij 22 of 23 weken zwangersc…](https://www.tweedekamer.nl/zoeken?qry=2026Z22495) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 27 Oct 2026 | Tegen | VVD (at the vote) | [Motie van het lid Diederik van Dijk over afkeuring uitspreken over het beleid van de regering inzake de pilot die abortussen vanaf 22 weken…](https://www.tweedekamer.nl/zoeken?qry=2026Z22489) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 27 Oct 2026 | Voor | VVD (at the vote) | [Motie van het lid Vliegenthart c.s. over pal voor het recht op en de toegang tot abortus staan](https://www.tweedekamer.nl/zoeken?qry=2026Z22471) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the motion “Motie: Motie van het lid Vliegenthart c.s. over pal voor het recht op en de toegang tot…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |

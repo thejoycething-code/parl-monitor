@@ -1,6 +1,6 @@
 # Netherlands: member profiles
 
-Store read 5 November 2026. 413 member(s) listed (sitting, or with a record), 412 with a record on our ground (a profile each); 779 vote(s) on our ground in the store.
+Store read 12 November 2026. 413 member(s) listed (sitting, or with a record), 412 with a record on our ground (a profile each); 781 vote(s) on our ground in the store.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
 |---|---|---|---|---|---|---|---|---|
@@ -10,18 +10,18 @@ Store read 5 November 2026. 413 member(s) listed (sitting, or with a record), 41
 | [Agema, M.](agema-m-1c889902-6ede-427c-8682-000f683fffaa.md) | PVV | Tweede Kamer |  | last period ended 1 July 2024 | 350 |  |  | 11 area(s) (10 auto) |
 | [Akerboom, E.S.](akerboom-e-s-b221afb0-2758-4ace-846a-7bfc33389ad6.md) | PvdD | Tweede Kamer |  | last period ended 5 December 2023 | 91 |  |  | 7 area(s) (7 auto) |
 | [Alexander Kops](alexander-kops-77c541d2-49e3-483f-869d-134df420c5ea.md) | PVV | Tweede Kamer |  | serving since 23 March 2017 | 765 |  |  | 11 area(s) (1 speech) |
-| [Alisha Müller](alisha-muller-3b3c7923-b604-4902-97c1-210aa85182c1.md) | VVD | Tweede Kamer |  | serving since 25 February 2026 | 158 |  |  | 10 area(s) (1 speech) |
+| [Alisha Müller](alisha-muller-3b3c7923-b604-4902-97c1-210aa85182c1.md) | VVD | Tweede Kamer |  | serving since 25 February 2026 | 158 |  |  | 11 area(s) (1 speech, 1 auto) |
 | [Alkaya, M.Ö.](alkaya-m-o-bb6801d4-f671-4ade-aa86-29aa89373dd9.md) | SP | Tweede Kamer |  | last period ended 5 December 2023 | 288 |  |  | 11 area(s) (10 auto) |
 | [Amhaouch, M.](amhaouch-m-1e4f3007-3e72-4135-80e0-238966189fd4.md) | CDA | Tweede Kamer |  | last period ended 5 December 2023 | 288 |  |  | 11 area(s) (10 auto) |
 | [André Flach](andre-flach-2bea63db-715f-401f-b710-e91c7650df0c.md) | SGP | Tweede Kamer |  | serving since 6 December 2023 | 477 |  |  | 11 area(s) (1 speech) |
-| [André Poortman](andre-poortman-9039e7f6-d05b-40a7-b0af-9a4f98fc03ae.md) | CDA | Tweede Kamer |  | serving since 25 February 2026 | 158 |  |  | 9 area(s) |
-| [Ani Zalinyan](ani-zalinyan-6f8efc5e-726c-4919-98d8-c6f1cd6b0b2b.md) | PRO | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [André Poortman](andre-poortman-9039e7f6-d05b-40a7-b0af-9a4f98fc03ae.md) | CDA | Tweede Kamer |  | serving since 25 February 2026 | 158 |  |  | 10 area(s) (1 auto) |
+| [Ani Zalinyan](ani-zalinyan-6f8efc5e-726c-4919-98d8-c6f1cd6b0b2b.md) | PRO | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Anker van den, G.P.](anker-van-den-g-p-8f81c0fd-e9cc-42ad-8e93-7bb0456955d3.md) | CDA | Tweede Kamer |  | last period ended 30 March 2021 | 38 |  |  | 6 area(s) (6 auto) |
-| [Annabel Nanninga](annabel-nanninga-a4eb6b9e-dd6c-4cc8-a95c-ccb76860b162.md) | JA21 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Annabel Nanninga](annabel-nanninga-a4eb6b9e-dd6c-4cc8-a95c-ccb76860b162.md) | JA21 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Anne-Marijke Podt](anne-marijke-podt-950c21d2-8a14-406d-b3af-877360bbd0ab.md) | D66 | Tweede Kamer |  | serving since 7 September 2021 | 690 |  |  | 11 area(s) (1 auto) |
 | [Annelotte Lammers](annelotte-lammers-10c4f889-d7de-48bb-a0b7-9a7125f1fc98.md) | Groep Markuszower | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
-| [Annette Raijer](annette-raijer-50b2f0b4-0fd9-473e-bcde-17bdff81fc73.md) | PVV | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
-| [Anouschka Biekman](anouschka-biekman-4e24b3c9-966c-48bf-947d-231d3feb649d.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Annette Raijer](annette-raijer-50b2f0b4-0fd9-473e-bcde-17bdff81fc73.md) | PVV | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
+| [Anouschka Biekman](anouschka-biekman-4e24b3c9-966c-48bf-947d-231d3feb649d.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Arend Kisteman](arend-kisteman-e0ccfbe3-9f51-4eaa-8ed6-c1ba3f6236b5.md) | VVD | Tweede Kamer |  | serving since 6 December 2023 | 477 |  |  | 11 area(s) (1 auto) |
 | [Arib, K.](arib-k-ec571f94-11b8-47d7-bb47-fd0d2d7c7f07.md) | PvdA | Tweede Kamer |  | last period ended 3 November 2022 | 172 |  |  | 10 area(s) (9 auto) |
 | [Ark van, T.](ark-van-t-7f3c60c7-b846-4f3a-a9f4-a18abf37bb3a.md) | VVD | Tweede Kamer |  | last period ended 2 September 2021 | 37 |  |  | 3 area(s) (3 auto) |
@@ -41,7 +41,7 @@ Store read 5 November 2026. 413 member(s) listed (sitting, or with a record), 41
 | [Bevers, H.](bevers-h-0cd71c11-bddf-46af-a796-780a4756c2b0.md) | VVD | Tweede Kamer |  | last period ended 11 May 2026 | 459 |  |  | 11 area(s) (2 auto) |
 | [Bijenhof, Y.](bijenhof-y-8488d133-fe36-47b5-be4b-dc6e1e541955.md) | VVD | Tweede Kamer |  | last period ended 5 December 2023 | 31 |  |  | 7 area(s) (7 auto) |
 | [Bisschop, R.](bisschop-r-9b13c8c8-eba4-411e-b095-858e352d3178.md) | SGP | Tweede Kamer |  | last period ended 5 December 2023 | 288 |  |  | 11 area(s) (10 auto) |
-| [Björn Schutz](bjorn-schutz-83886cc3-def7-45bb-bea6-e10200c1cd9e.md) | VVD | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Björn Schutz](bjorn-schutz-83886cc3-def7-45bb-bea6-e10200c1cd9e.md) | VVD | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Blaauw, R.B.](blaauw-r-b-2b7a3c5f-dad6-4ad9-888f-732323d8a3be.md) | PVV | Tweede Kamer |  | last period ended 11 November 2025 | 287 |  |  | 11 area(s) (9 auto) |
 | [Bolkestein, M.N.](bolkestein-m-n-efd89dff-2cde-4afc-ab14-e4f9795d1407.md) | VVD | Tweede Kamer |  | last period ended 30 March 2021 | 38 |  |  | 6 area(s) (6 auto) |
 | [Born van den, V.H.](born-van-den-v-h-dcae101d-38ab-4c9c-8895-7aa40bf04cf6.md) | PVV | Tweede Kamer |  | last period ended 11 November 2025 | 287 |  |  | 11 area(s) (9 auto) |
@@ -63,15 +63,15 @@ Store read 5 November 2026. 413 member(s) listed (sitting, or with a record), 41
 | [Burg van der, E.](burg-van-der-e-ad900f22-2dd0-4525-bb71-96550fa7985f.md) | VVD | Tweede Kamer |  | last period ended 22 February 2026 | 319 |  |  | 11 area(s) (5 auto) |
 | [Caroline van der Plas](caroline-van-der-plas-b41b2403-9f06-4d55-adc5-b0777373ca7e.md) | BBB | Tweede Kamer |  | serving since 31 March 2021 | 727 |  |  | 11 area(s) (1 auto) |
 | [Chakor, G.](chakor-g-db9b7377-3b52-459d-827f-ed370b4e45c7.md) | GroenLinks-PvdA | Tweede Kamer |  | last period ended 11 November 2025 | 287 |  |  | 11 area(s) (9 auto) |
-| [Chris Jansen](chris-jansen-3c96ed5d-f7bf-4cae-9ec7-a5a29f5299da.md) | PVV | Tweede Kamer |  | serving since 12 November 2025; 1 earlier period(s) from 27 November 2019 | 228 |  |  | 10 area(s) (1 auto) |
+| [Chris Jansen](chris-jansen-3c96ed5d-f7bf-4cae-9ec7-a5a29f5299da.md) | PVV | Tweede Kamer |  | serving since 12 November 2025; 1 earlier period(s) from 27 November 2019 | 228 |  |  | 11 area(s) (2 auto) |
 | [Chris Stoffer](chris-stoffer-98aa8bde-85b0-49ed-9795-e2eeb206e3b8.md) | SGP | Tweede Kamer |  | serving since 11 April 2018 | 765 |  |  | 11 area(s) (1 auto) |
 | [Christine Teunissen](christine-teunissen-7564c685-2691-4796-9159-ebd5df4fdc8d.md) | PvdD | Tweede Kamer |  | serving since 31 March 2021; 1 earlier period(s) from 11 October 2018 | 727 |  |  | 11 area(s) (1 auto) |
 | [Claire Martens-America](claire-martens-america-059453a7-a169-477c-9f89-54dda55b6d40.md) | VVD | Tweede Kamer |  | serving since 6 December 2023 | 477 |  |  | 11 area(s) (1 auto) |
-| [Corrie van Brenk](corrie-van-brenk-b29c0e00-7ac2-4c28-ab4f-8fceb156337b.md) | 50PLUS | Tweede Kamer |  | serving since 12 November 2025; 1 earlier period(s) from 23 March 2017 | 228 |  |  | 10 area(s) (1 auto) |
+| [Corrie van Brenk](corrie-van-brenk-b29c0e00-7ac2-4c28-ab4f-8fceb156337b.md) | 50PLUS | Tweede Kamer |  | serving since 12 November 2025; 1 earlier period(s) from 23 March 2017 | 228 |  |  | 11 area(s) (2 auto) |
 | [Crijns, P.P.](crijns-p-p-a9eec08a-b5b5-45b7-b173-4261be0942a2.md) | PVV | Tweede Kamer |  | last period ended 11 November 2025 | 287 |  |  | 11 area(s) (9 auto) |
 | [Daan de Kort](daan-de-kort-8767e9de-869e-4e8a-940f-1a63d15eab3c.md) | VVD | Tweede Kamer |  | serving since 31 March 2021 | 727 |  |  | 11 area(s) (1 auto) |
 | [Dam van, C.J.L.](dam-van-c-j-l-b4fdf408-8296-4d14-9e95-b4b96dc20751.md) | CDA | Tweede Kamer |  | last period ended 30 March 2021 | 38 |  |  | 6 area(s) (6 auto) |
-| [Daniël van den Berg](daniel-van-den-berg-98f026ef-74d5-4b6e-80ae-4a76e9ec7e81.md) | JA21 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Daniël van den Berg](daniel-van-den-berg-98f026ef-74d5-4b6e-80ae-4a76e9ec7e81.md) | JA21 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Deen, M.](deen-m-4506cae7-6061-4aa1-be35-69e98028574f.md) | PVV | Tweede Kamer |  | last period ended 11 November 2025 | 287 |  |  | 11 area(s) (9 auto) |
 | [Dekker-Abdulaziz, H.](dekker-abdulaziz-h-3239df09-c975-4598-b608-b67c74a07e08.md) | D66 | Tweede Kamer |  | last period ended 5 December 2023 | 160 |  |  | 9 area(s) (8 auto) |
 | [Diederik Boomsma](diederik-boomsma-5c9533b7-a733-480e-bb38-711e96129684.md) | JA21 | Tweede Kamer |  | serving since 12 November 2025; 1 earlier period(s) from 4 July 2024 | 362 |  |  | 10 area(s) (1 auto) |
@@ -85,7 +85,7 @@ Store read 5 November 2026. 413 member(s) listed (sitting, or with a record), 41
 | [Dijkstra, R.J. (Remco)](dijkstra-r-j-remco-7897cad0-5099-4630-9311-65cc01450063.md) | VVD | Tweede Kamer |  | last period ended 30 March 2021 | 38 |  |  |  |
 | [Dik-Faber, R.K. (Carla)](dik-faber-r-k-carla-71cbc21c-4e36-4df7-9f58-e15a1c1f162c.md) | ChristenUnie | Tweede Kamer |  | last period ended 30 March 2021 | 38 |  |  |  |
 | [Dion Graus](dion-graus-819764fa-3a17-467b-8327-30899ed083b6.md) | PVV | Tweede Kamer |  | serving since 30 November 2006 | 765 |  |  | 11 area(s) (1 auto) |
-| [Dion Huidekooper](dion-huidekooper-8a152678-92d8-41f4-9002-62ee62d2f7b0.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Dion Huidekooper](dion-huidekooper-8a152678-92d8-41f4-9002-62ee62d2f7b0.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Doğukan Ergin](dogukan-ergin-02da66c7-029f-4207-a00d-21babf0d3cc6.md) | DENK | Tweede Kamer |  | serving since 6 December 2023 | 477 |  |  | 11 area(s) (1 auto) |
 | [Don Ceder](don-ceder-7cbb2d95-46b2-4fcb-b129-9505f56e7f07.md) | ChristenUnie | Tweede Kamer |  | serving since 31 March 2021 | 727 |  |  | 11 area(s) (1 auto) |
 | [Dral, R.M.](dral-r-m-8d0916f8-4811-44df-946f-f42f55b7cb56.md) | VVD | Tweede Kamer |  |  | 739 |  |  |  |
@@ -95,24 +95,24 @@ Store read 5 November 2026. 413 member(s) listed (sitting, or with a record), 41
 | [Eijs van, J.M.](eijs-van-j-m-3983584c-76b6-4a70-9040-dadc84949e88.md) | D66 | Tweede Kamer |  | last period ended 30 March 2021 | 38 |  |  | 6 area(s) (6 auto) |
 | [El Yassini, Z.](el-yassini-z-c4f7c468-721e-4953-97f2-bff05fe570c4.md) | VVD | Tweede Kamer |  | last period ended 5 December 2023 | 288 |  |  | 11 area(s) (10 auto) |
 | [Ellemeet, C.E.](ellemeet-c-e-551f9a19-738c-4298-afe1-5ca7959ab74b.md) | GroenLinks | Tweede Kamer |  | last period ended 5 December 2023 | 288 |  |  | 11 area(s) (10 auto) |
-| [Elles van Ark](elles-van-ark-60a80b41-2618-47c0-8212-2feb0f67c221.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Elles van Ark](elles-van-ark-60a80b41-2618-47c0-8212-2feb0f67c221.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Elmar Vlottes](elmar-vlottes-71653caa-dc3a-4441-80cb-34f6a737ee1e.md) | PVV | Tweede Kamer |  | serving since 6 December 2023 | 477 |  |  | 11 area(s) (1 auto) |
 | [Emiel van Dijk](emiel-van-dijk-81552958-ef83-4fab-8a92-6e5b1975c9ef.md) | PVV | Tweede Kamer |  | serving since 6 December 2023; 2 earlier period(s) from 3 April 2018 | 515 |  |  | 11 area(s) (1 auto) |
 | [Ephraim, O.R.](ephraim-o-r-d59d1492-57b6-482b-88b6-b2b77c45c33d.md) | Groep Van Haga | Tweede Kamer |  | last period ended 5 December 2023 | 250 |  |  | 10 area(s) (9 auto) |
 | [Eppink, D.J.](eppink-d-j-6e4a8d23-9d3b-4565-a3ab-086eb51d6c08.md) | JA21 | Tweede Kamer |  | last period ended 5 December 2023 | 250 |  |  | 10 area(s) (9 auto) |
-| [Erik van der Maas](erik-van-der-maas-7da5d1c6-58a0-4a40-89c0-cc5fc3aff9c4.md) | VVD | Tweede Kamer |  | serving since 25 February 2026 | 158 |  |  | 9 area(s) |
+| [Erik van der Maas](erik-van-der-maas-7da5d1c6-58a0-4a40-89c0-cc5fc3aff9c4.md) | VVD | Tweede Kamer |  | serving since 25 February 2026 | 158 |  |  | 10 area(s) (1 auto) |
 | [Erkens, S.P.A.](erkens-s-p-a-9c8bc5bc-8d13-4c11-be37-57a43a1d734b.md) | VVD | Tweede Kamer |  | last period ended 22 February 2026 | 569 |  |  | 11 area(s) (4 auto) |
-| [Erwin Prickaertz](erwin-prickaertz-e48a9b77-8c42-4369-a967-7262e8facb29.md) | PVV | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Erwin Prickaertz](erwin-prickaertz-e48a9b77-8c42-4369-a967-7262e8facb29.md) | PVV | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Esch van, E.M. (Eva)](esch-van-e-m-eva-a8e4581d-5186-4367-95c5-0a754c60b276.md) | PvdD | Tweede Kamer |  | last period ended 5 December 2023 | 288 |  |  |  |
 | [Esser, E.R.F.](esser-e-r-f-c7cd9800-ef47-4739-81da-041bae01039b.md) | PVV | Tweede Kamer |  | last period ended 11 November 2025 | 287 |  |  | 11 area(s) (9 auto) |
 | [Esther Ouwehand](esther-ouwehand-1c16919b-5c3f-486c-9cc7-bdd00e29e9a4.md) | PvdD | Tweede Kamer |  | serving since 2 February 2023; 2 earlier period(s) from 30 November 2006 | 734 |  |  | 11 area(s) (1 auto) |
-| [Etkin Armut](etkin-armut-e71290ca-7a53-4466-889b-fe1d113005ec.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
-| [Eveline Tijmstra](eveline-tijmstra-f177383d-2044-4a7b-b6bb-2b45ff30e972.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Etkin Armut](etkin-armut-e71290ca-7a53-4466-889b-fe1d113005ec.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
+| [Eveline Tijmstra](eveline-tijmstra-f177383d-2044-4a7b-b6bb-2b45ff30e972.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Faddegon, C.J.](faddegon-c-j-111864bd-b826-4e5c-880f-29565140329f.md) | PVV | Tweede Kamer |  | last period ended 11 November 2025 | 225 |  |  | 11 area(s) (9 auto) |
-| [Fatihya Abdi](fatihya-abdi-68d64b36-9e16-4f0f-9a78-6f22b3aa093a.md) | PRO | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
-| [Fatimazhra Belhirch](fatimazhra-belhirch-59f4fe08-4b7e-42a0-9551-082b07c5945a.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
-| [Felix Klos](felix-klos-3817ddd8-9797-4b14-8d75-77c909b711e0.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
-| [Femke Wiersma](femke-wiersma-ed5b0339-d627-4d4e-8d65-4a9eb88cb6b0.md) | BBB | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Fatihya Abdi](fatihya-abdi-68d64b36-9e16-4f0f-9a78-6f22b3aa093a.md) | PRO | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
+| [Fatimazhra Belhirch](fatimazhra-belhirch-59f4fe08-4b7e-42a0-9551-082b07c5945a.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
+| [Felix Klos](felix-klos-3817ddd8-9797-4b14-8d75-77c909b711e0.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
+| [Femke Wiersma](femke-wiersma-ed5b0339-d627-4d4e-8d65-4a9eb88cb6b0.md) | BBB | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Fritsma, S.R.](fritsma-s-r-84e7ec53-7bec-491e-bec7-19b6b1d359b1.md) | PVV | Tweede Kamer |  | last period ended 5 December 2023 | 288 |  |  | 11 area(s) (10 auto) |
 | [Futselaar, F.W.](futselaar-f-w-dae67415-1ed1-4464-a59e-75170eb1925d.md) | SP | Tweede Kamer |  | last period ended 19 July 2023 | 84 |  |  | 9 area(s) (9 auto) |
 | [Gabriëls, G.J.W.](gabriels-g-j-w-d12a0d24-8a15-4a2a-8b9d-97e91ac9ac3f.md) | GroenLinks-PvdA | Tweede Kamer |  | last period ended 11 November 2025 | 287 |  |  | 11 area(s) (9 auto) |
@@ -138,22 +138,22 @@ Store read 5 November 2026. 413 member(s) listed (sitting, or with a record), 41
 | [Haga van, W.R.](haga-van-w-r-ab15ce32-a527-4526-a5b2-0f2cdb92feeb.md) | Groep Van Haga | Tweede Kamer |  | last period ended 5 December 2023 | 288 |  |  | 11 area(s) (10 auto) |
 | [Hagen, K.B.](hagen-k-b-425ddb12-0b71-44b6-9875-70b075dc99f7.md) | D66 | Tweede Kamer |  | last period ended 5 December 2023 | 250 |  |  | 10 area(s) (9 auto) |
 | [Hammelburg, A.R.](hammelburg-a-r-03d66e4a-8698-44fb-9c29-625630da268c.md) | D66 | Tweede Kamer |  | last period ended 5 December 2023 | 250 |  |  | 10 area(s) (9 auto) |
-| [Hanneke Steen](hanneke-steen-4acb1921-a68d-40af-9f14-35112c020da5.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Hanneke Steen](hanneke-steen-4acb1921-a68d-40af-9f14-35112c020da5.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Hanneke van der Werf](hanneke-van-der-werf-6a54c095-9872-4322-81be-114b74233d40.md) | D66 | Tweede Kamer |  | serving since 29 March 2024; 2 earlier period(s) from 31 March 2021 | 670 |  |  | 11 area(s) (1 auto) |
 | [Harbers, M.G.J.](harbers-m-g-j-5a2cb9b8-4a4c-4860-8793-59da092434b6.md) | VVD | Tweede Kamer |  | last period ended 9 January 2022 | 128 |  |  | 10 area(s) (10 auto) |
 | [Harmen Krul](harmen-krul-36ed934d-56c7-4903-a0a8-a9f186d5a96f.md) | CDA | Tweede Kamer |  | serving since 7 February 2023 | 566 |  |  | 11 area(s) (1 auto) |
 | [Hartsuiker, R.J.J.](hartsuiker-r-j-j-4a3355de-2623-415d-a72b-97e8b179534d.md) | VVD | Tweede Kamer |  | last period ended 11 November 2025 | 71 |  |  | 9 area(s) (7 auto) |
 | [Haverkort, E.A.](haverkort-e-a-7ca42fe3-e292-4aff-9275-57889d920853.md) | VVD | Tweede Kamer |  | last period ended 5 December 2023 | 160 |  |  | 9 area(s) (8 auto) |
-| [Heera Dijk](heera-dijk-0079c245-1bd8-45fb-8cb8-afa4b7bc5d36.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Heera Dijk](heera-dijk-0079c245-1bd8-45fb-8cb8-afa4b7bc5d36.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Heerema, R.J. (Rudmer)](heerema-r-j-rudmer-522d59a0-10ba-488f-a27a-a1dda7581900.md) | VVD | Tweede Kamer |  | last period ended 5 December 2023 | 288 |  |  |  |
 | [Heerma, P.E. (Pieter)](heerma-p-e-pieter-cf4c4d24-798d-4bbe-bf06-23ca674f0d28.md) | CDA | Tweede Kamer |  | last period ended 5 December 2023 | 288 |  |  |  |
 | [Heinen, E.](heinen-e-a3b17348-54cf-4bca-82d4-e62bd46c2fbc.md) | VVD | Tweede Kamer |  | last period ended 22 February 2026 | 344 |  |  | 10 area(s) (5 auto) |
 | [Heite, A.](heite-a-d30e948c-26f3-4f15-8815-852cc2717263.md) | NSC | Tweede Kamer |  | last period ended 11 November 2025 | 225 |  |  | 11 area(s) (9 auto) |
 | [Helder, L.M.J.S.](helder-l-m-j-s-74b44968-d1f2-482a-a365-1fbb4cbda7f9.md) | BBB | Tweede Kamer |  | last period ended 4 March 2025 | 448 |  |  | 11 area(s) (10 auto) |
 | [Helvert van, M.J.F.](helvert-van-m-j-f-e7f0d8e8-4c52-4d0a-8b94-28729046f45b.md) | CDA | Tweede Kamer |  | last period ended 30 March 2021 | 38 |  |  | 6 area(s) (6 auto) |
-| [Henk Jumelet](henk-jumelet-de44b333-86c1-4af7-9439-a0c186d6f2e3.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Henk Jumelet](henk-jumelet-de44b333-86c1-4af7-9439-a0c186d6f2e3.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Henk Vermeer](henk-vermeer-02fab128-a8d3-4010-b936-5500a53caf27.md) | BBB | Tweede Kamer |  | serving since 6 December 2023 | 477 |  |  | 11 area(s) (1 auto) |
-| [Henk-Jan Oosterhuis](henk-jan-oosterhuis-5f70fd14-3d7a-4936-9667-d76b0d524a61.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Henk-Jan Oosterhuis](henk-jan-oosterhuis-5f70fd14-3d7a-4936-9667-d76b0d524a61.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Henri Bontenbal](henri-bontenbal-942a29b8-057f-4dba-a8cd-3c35e5a81aaf.md) | CDA | Tweede Kamer |  | serving since 18 January 2022; 2 earlier period(s) from 1 June 2021 | 717 |  |  | 11 area(s) (1 auto) |
 | [Hermans, S.T.M.](hermans-s-t-m-b8663b71-f92b-4d2b-a06b-f78dba168d98.md) | VVD | Tweede Kamer |  | last period ended 1 July 2024 | 350 |  |  | 11 area(s) (10 auto) |
 | [Hertzberger, R.Y.](hertzberger-r-y-5c210796-8517-4874-97c8-f9e15af72695.md) | NSC | Tweede Kamer |  | last period ended 11 November 2025 | 139 |  |  | 10 area(s) (8 auto) |
@@ -168,21 +168,21 @@ Store read 5 November 2026. 413 member(s) listed (sitting, or with a record), 41
 | [Holman, H.](holman-h-81774f5d-f9f4-4991-9d42-11c6f49bd575.md) | NSC | Tweede Kamer |  | last period ended 11 November 2025 | 287 |  |  | 11 area(s) (9 auto) |
 | [Hul van den, K.A.E.](hul-van-den-k-a-e-4eacd971-8961-4956-b73b-7de0745de280.md) | PvdA | Tweede Kamer |  | last period ended 30 March 2021 | 38 |  |  | 6 area(s) (6 auto) |
 | [Idsinga, F.L.](idsinga-f-l-7954eb2c-1bf5-42af-80dc-85f29b367db0.md) | NSC | Tweede Kamer |  | last period ended 11 November 2025 | 480 |  |  | 11 area(s) (8 auto) |
-| [Iem Al Biyati](iem-al-biyati-01be9ad7-0444-483a-9983-5f66f1402f6a.md) | FVD | Tweede Kamer |  | serving since 1 September 2026 | 65 |  |  | 8 area(s) (3 auto) |
+| [Iem Al Biyati](iem-al-biyati-01be9ad7-0444-483a-9983-5f66f1402f6a.md) | FVD | Tweede Kamer |  | serving since 1 September 2026 | 65 |  |  | 9 area(s) (4 auto) |
 | [Ilana Rooderkerk](ilana-rooderkerk-c055003b-034e-4d30-ae78-dd271b00dcbf.md) | D66 | Tweede Kamer |  | serving since 29 March 2024; 1 earlier period(s) from 6 December 2023 | 448 |  |  | 11 area(s) (1 auto) |
 | [Ines Kostić](ines-kostic-9e16daf1-18e6-4563-b371-aa50c31b79f6.md) | PvdD | Tweede Kamer |  | serving since 6 December 2023 | 477 |  |  | 11 area(s) (1 auto) |
 | [Inge van Dijk](inge-van-dijk-1ee767b9-67f3-47e5-9e28-045da1c37b05.md) | CDA | Tweede Kamer |  | serving since 31 March 2021 | 727 |  |  | 11 area(s) (1 auto) |
-| [Ingrid Coenradie](ingrid-coenradie-a08790d3-915b-44d3-9556-6c53048917a0.md) | JA21 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Ingrid Coenradie](ingrid-coenradie-a08790d3-915b-44d3-9556-6c53048917a0.md) | JA21 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Ingrid Michon-Derkzen](ingrid-michon-derkzen-973da897-66c7-4010-a98d-505e0e97a60c.md) | VVD | Tweede Kamer |  | serving since 31 March 2021 | 727 |  |  | 11 area(s) (1 auto) |
 | [Ismail el Abassi](ismail-el-abassi-209ce05e-66ee-4999-928c-00f152b40ead.md) | DENK | Tweede Kamer |  | serving since 6 December 2023 | 477 |  |  | 11 area(s) (1 auto) |
-| [Jan Arie Koorevaar](jan-arie-koorevaar-48108814-4f16-4de8-85b2-e20e75294676.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Jan Arie Koorevaar](jan-arie-koorevaar-48108814-4f16-4de8-85b2-e20e75294676.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Jan Paternotte](jan-paternotte-2690bccc-5463-459a-b1df-cb93e222b348.md) | D66 | Tweede Kamer |  | serving since 23 March 2017 | 765 |  |  | 11 area(s) (1 auto) |
-| [Jan Schoonis](jan-schoonis-05c9a6b8-4642-449a-9a1e-1df4aca70b10.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Jan Schoonis](jan-schoonis-05c9a6b8-4642-449a-9a1e-1df4aca70b10.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Jan Struijs](jan-struijs-21674d1a-d86e-46e4-bff5-7cc3e4c7d270.md) | 50PLUS | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
 | [Jansen, D.E.M.C. (Daniëlle)](jansen-d-e-m-c-danielle-20152d9b-71f1-48de-b44c-e9e5eb3d0498.md) | NSC | Tweede Kamer |  | last period ended 18 June 2025 | 215 |  |  |  |
 | [Jansen, F.J.H. (Frederik)](jansen-f-j-h-frederik-359e90b6-6f1f-47e9-a46b-d0ff54836077.md) | FVD | Tweede Kamer |  | last period ended 12 May 2026 | 336 |  |  |  |
-| [Jantine Zwinkels](jantine-zwinkels-1b823081-5a38-41cf-9d21-63a635df7b06.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
-| [Jeltje Straatman](jeltje-straatman-a4e91a4e-3bc4-4dbc-af65-f5770d2eafcb.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Jantine Zwinkels](jantine-zwinkels-1b823081-5a38-41cf-9d21-63a635df7b06.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
+| [Jeltje Straatman](jeltje-straatman-a4e91a4e-3bc4-4dbc-af65-f5770d2eafcb.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Jeremy Mooiman](jeremy-mooiman-b4bbefe3-6926-4d81-b8a4-b1bb6ae2e3c6.md) | PVV | Tweede Kamer |  | serving since 6 December 2023 | 477 |  |  | 11 area(s) (1 auto) |
 | [Jesse Klaver](jesse-klaver-0d036fcf-a456-4798-9b76-3f44eb74a451.md) | PRO | Tweede Kamer |  | serving since 17 June 2010 | 765 |  |  | 11 area(s) (1 auto) |
 | [Jetten, R.A.A.](jetten-r-a-a-49be3576-cea3-46c0-87eb-89beb108248d.md) | D66 | Tweede Kamer |  | last period ended 22 February 2026 | 447 |  |  | 11 area(s) (5 auto) |
@@ -191,9 +191,9 @@ Store read 5 November 2026. 413 member(s) listed (sitting, or with a record), 41
 | [Jong de, R.H. (Romke)](jong-de-r-h-romke-666f31ca-041f-466d-9e78-804317921d69.md) | D66 | Tweede Kamer |  | last period ended 5 December 2023 | 250 |  |  |  |
 | [Joost Eerdmans](joost-eerdmans-c6e26bd3-724f-45d3-93af-ef431e6fcd42.md) | JA21 | Tweede Kamer |  | serving since 31 March 2021; 1 earlier period(s) from 23 May 2002 | 727 |  |  | 11 area(s) (1 auto) |
 | [Joost Sneller](joost-sneller-da9f33b0-80ca-49eb-a1ec-def3b46538d9.md) | D66 | Tweede Kamer |  | serving since 31 October 2017 | 765 |  |  | 11 area(s) (1 auto) |
-| [Joris Lohman](joris-lohman-3c429d84-fe37-4f2a-8d25-8bc2f764b870.md) | CDA | Tweede Kamer |  | serving since 25 February 2026 | 158 |  |  | 9 area(s) |
+| [Joris Lohman](joris-lohman-3c429d84-fe37-4f2a-8d25-8bc2f764b870.md) | CDA | Tweede Kamer |  | serving since 25 February 2026 | 158 |  |  | 10 area(s) (1 auto) |
 | [Joseph, A.S.](joseph-a-s-7a9eb6c1-368c-48b7-a825-699dfc7c5a0c.md) | NSC | Tweede Kamer |  | last period ended 11 November 2025 | 287 |  |  | 11 area(s) (9 auto) |
-| [Judith Bühler](judith-buhler-a9b2e7ac-3f50-4f60-bea6-4d78d3d2aefa.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Judith Bühler](judith-buhler-a9b2e7ac-3f50-4f60-bea6-4d78d3d2aefa.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Julian Bushoff](julian-bushoff-a824c21d-055a-49ed-a060-a1c7af3262df.md) | PRO | Tweede Kamer |  | serving since 22 November 2022 | 588 |  |  | 11 area(s) (1 auto) |
 | [Jurgen Nobel](jurgen-nobel-28982db2-a196-4026-9cfb-43aace37f150.md) | VVD | Tweede Kamer |  | serving since 12 November 2025 | 177 |  |  | 9 area(s) |
 | [Kaag, S.A.M.](kaag-s-a-m-64457f28-37b6-4948-860a-f28bc62b99ae.md) | D66 | Tweede Kamer |  | last period ended 9 January 2022 | 90 |  |  | 8 area(s) (8 auto) |
@@ -228,34 +228,34 @@ Store read 5 November 2026. 413 member(s) listed (sitting, or with a record), 41
 | [Laurens Dassen](laurens-dassen-a68468b6-51ea-440c-9387-b44ba10ad8b6.md) | Volt | Tweede Kamer |  | serving since 31 March 2021 | 727 |  |  | 11 area(s) (1 auto) |
 | [Leijten, R.M.](leijten-r-m-e6cc253d-14cb-437b-be88-4966f5fcb1f5.md) | SP | Tweede Kamer |  | last period ended 4 July 2023 | 240 |  |  | 11 area(s) (10 auto) |
 | [Linde van der, R.E.](linde-van-der-r-e-1899007b-67d2-4699-b896-2fdd92b69fc1.md) | VVD | Tweede Kamer |  | last period ended 30 March 2021 | 38 |  |  | 6 area(s) (6 auto) |
-| [Lisa Vliegenthart](lisa-vliegenthart-a6a6861d-5972-4650-bc4f-38ba958c6bdc.md) | PRO | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Lisa Vliegenthart](lisa-vliegenthart-a6a6861d-5972-4650-bc4f-38ba958c6bdc.md) | PRO | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Lisa Westerveld](lisa-westerveld-c7822b58-103f-4612-87ef-648be97192c6.md) | PRO | Tweede Kamer |  | serving since 23 March 2017 | 765 |  |  | 11 area(s) (1 auto) |
 | [Lodders, W.J.H.](lodders-w-j-h-446e3e45-8e03-4f8d-bb52-ea092634378f.md) | VVD | Tweede Kamer |  | last period ended 30 March 2021 | 38 |  |  | 6 area(s) (6 auto) |
 | [Luc Stultiens](luc-stultiens-7a727f46-0e36-493f-8779-736d3250fb27.md) | PRO | Tweede Kamer |  | serving since 6 December 2023 | 477 |  |  | 11 area(s) (1 auto) |
-| [Luciënne Boelsma-Hoekstra](lucienne-boelsma-hoekstra-80d02106-9cf3-473d-9b4f-3951f48f57ef.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
-| [Maarten Goudzwaard](maarten-goudzwaard-3322191a-8ca5-4a69-bb2f-d516086c28ae.md) | JA21 | Tweede Kamer |  | serving since 12 November 2025; 1 earlier period(s) from 10 March 2022 | 205 |  |  | 9 area(s) |
+| [Luciënne Boelsma-Hoekstra](lucienne-boelsma-hoekstra-80d02106-9cf3-473d-9b4f-3951f48f57ef.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
+| [Maarten Goudzwaard](maarten-goudzwaard-3322191a-8ca5-4a69-bb2f-d516086c28ae.md) | JA21 | Tweede Kamer |  | serving since 12 November 2025; 1 earlier period(s) from 10 March 2022 | 205 |  |  | 10 area(s) (1 auto) |
 | [Maatoug, S.](maatoug-s-66b2be3d-10f8-46a4-90c6-b86005df0a50.md) | GroenLinks-PvdA | Tweede Kamer |  | last period ended 17 December 2024 | 366 |  |  | 10 area(s) (9 auto) |
 | [Madlener, B.](madlener-b-7c43c8c2-1958-496c-8060-b0f3bf652992.md) | PVV | Tweede Kamer |  | last period ended 1 July 2024 | 350 |  |  | 11 area(s) (10 auto) |
-| [Maes van Lanschot](maes-van-lanschot-dc8f53b8-8247-4797-908d-fa11cb4116e6.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
-| [Mahjoub Mathlouti](mahjoub-mathlouti-385c9a11-79c5-428f-9d84-72a49c94bb9a.md) | D66 | Tweede Kamer |  | serving since 25 February 2026 | 158 |  |  | 9 area(s) |
+| [Maes van Lanschot](maes-van-lanschot-dc8f53b8-8247-4797-908d-fa11cb4116e6.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
+| [Mahjoub Mathlouti](mahjoub-mathlouti-385c9a11-79c5-428f-9d84-72a49c94bb9a.md) | D66 | Tweede Kamer |  | serving since 25 February 2026 | 158 |  |  | 10 area(s) (1 auto) |
 | [Maikel Boon](maikel-boon-0004fa63-2652-43fe-9866-4130ca4652d8.md) | PVV | Tweede Kamer |  | serving since 6 December 2023 | 477 |  |  | 11 area(s) (1 auto) |
-| [Marc Vervuurt](marc-vervuurt-d36d9afd-613a-4dbe-bfef-785967a9b807.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
-| [Marieke Vellinga-Beemsterboer](marieke-vellinga-beemsterboer-c4082506-df19-49de-a2e2-ccee0c5c7a81.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Marc Vervuurt](marc-vervuurt-d36d9afd-613a-4dbe-bfef-785967a9b807.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
+| [Marieke Vellinga-Beemsterboer](marieke-vellinga-beemsterboer-c4082506-df19-49de-a2e2-ccee0c5c7a81.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Mariëtte Patijn](mariette-patijn-3dd43fe1-c99a-4826-b08f-4ed3fc0dd9ba.md) | PRO | Tweede Kamer |  | serving since 6 December 2023 | 477 |  |  | 11 area(s) (1 auto) |
 | [Marijke Synhaeve](marijke-synhaeve-14642402-bfc5-4471-9246-7fb6742a35e8.md) | D66 | Tweede Kamer |  | serving since 12 November 2025; 1 earlier period(s) from 12 December 2023 | 219 |  |  | 10 area(s) (1 auto) |
 | [Marijnissen, L.M.C.](marijnissen-l-m-c-197b435e-29b1-4b69-8c6a-b38bc44ffce3.md) | SP | Tweede Kamer |  | last period ended 12 December 2023 | 288 |  |  | 11 area(s) (10 auto) |
 | [Marina Vondeling](marina-vondeling-f3ebacbe-ae1d-4ee9-bf9f-cef7d9e0f489.md) | PVV | Tweede Kamer |  | serving since 6 December 2023 | 477 |  |  | 11 area(s) (1 auto) |
 | [Marjolein Faber](marjolein-faber-fe1727e3-35bc-4b62-869b-be60b0c861f7.md) | PVV | Tweede Kamer |  | serving since 12 November 2025; 1 earlier period(s) from 6 December 2023 | 252 |  |  | 10 area(s) (1 auto) |
-| [Marjolein Moorman](marjolein-moorman-d32c6620-c63d-41d7-8762-a1dc31ecb882.md) | PRO | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Marjolein Moorman](marjolein-moorman-d32c6620-c63d-41d7-8762-a1dc31ecb882.md) | PRO | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Martels von, M.R.H.M.](martels-von-m-r-h-m-74c13ffe-54e0-4cfd-a5fd-f21de61a0995.md) | CDA | Tweede Kamer |  | last period ended 30 March 2021 | 38 |  |  | 6 area(s) (6 auto) |
 | [Martin Bosma](martin-bosma-034829b1-019f-4ee2-8961-83e82ac2eaa3.md) | PVV | Tweede Kamer |  | serving since 30 November 2006 | 765 |  |  | 11 area(s) (1 auto) |
 | [Martin de Beer](martin-de-beer-6edaeec8-fad8-4c2c-8103-7aae8594e772.md) | VVD | Tweede Kamer |  | serving since 25 February 2026; 1 earlier period(s) from 25 June 2025 | 229 |  |  | 11 area(s) (1 auto) |
 | [Meenen van, P.H.](meenen-van-p-h-17f26a48-9f54-42a1-9890-c6da761a9a2f.md) | D66 | Tweede Kamer |  | last period ended 6 June 2023 | 233 |  |  | 11 area(s) (10 auto) |
-| [Michelle Jagtenberg](michelle-jagtenberg-dc160d87-fc55-486d-9b55-a307330e4da0.md) | D66 | Tweede Kamer |  | serving since 25 February 2026 | 158 |  |  | 9 area(s) |
-| [Michiel Hoogeveen](michiel-hoogeveen-6938f6a4-a336-4f91-bd93-deed5f45e3f0.md) | JA21 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Michelle Jagtenberg](michelle-jagtenberg-dc160d87-fc55-486d-9b55-a307330e4da0.md) | D66 | Tweede Kamer |  | serving since 25 February 2026 | 158 |  |  | 10 area(s) (1 auto) |
+| [Michiel Hoogeveen](michiel-hoogeveen-6938f6a4-a336-4f91-bd93-deed5f45e3f0.md) | JA21 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Middendorp, J.](middendorp-j-c0648a21-11c6-4b4f-a4be-205d7dcbb746.md) | VVD | Tweede Kamer |  | last period ended 30 March 2021 | 38 |  |  | 6 area(s) (6 auto) |
 | [Mikal Tseggai](mikal-tseggai-b8e78559-8f69-4ec6-89ce-17645a5eecdb.md) | PRO | Tweede Kamer |  | serving since 6 December 2023 | 477 |  |  | 11 area(s) (1 auto) |
-| [Milan Schenk](milan-schenk-d0ddd0c4-ece0-4b75-85b7-d2396a05f921.md) | FVD | Tweede Kamer |  | serving since 19 May 2026 | 112 |  |  | 8 area(s) |
+| [Milan Schenk](milan-schenk-d0ddd0c4-ece0-4b75-85b7-d2396a05f921.md) | FVD | Tweede Kamer |  | serving since 19 May 2026 | 112 |  |  | 9 area(s) (1 auto) |
 | [Minhas, F.B.](minhas-f-b-cd02edbc-106e-46d1-8d70-6594741356ea.md) | VVD | Tweede Kamer |  | last period ended 5 December 2023 | 250 |  |  | 10 area(s) (9 auto) |
 | [Mirjam Bikker](mirjam-bikker-b53f74bf-e57c-4e01-8d65-de2f319f44db.md) | ChristenUnie | Tweede Kamer |  | serving since 31 March 2021 | 727 |  |  | 11 area(s) (1 speech) |
 | [Mohammed Mohandis](mohammed-mohandis-b7a52679-bac9-4e00-9dfd-06a22a7cf088.md) | PRO | Tweede Kamer |  | serving since 2 June 2022; 1 earlier period(s) from 20 September 2012 | 613 |  |  | 11 area(s) (1 auto) |
@@ -265,8 +265,8 @@ Store read 5 November 2026. 413 member(s) listed (sitting, or with a record), 41
 | [Mpanzu Bamenga](mpanzu-bamenga-d4b77771-411c-4d3d-a893-767f38e07c67.md) | D66 | Tweede Kamer |  | serving since 6 December 2023 | 477 |  |  | 11 area(s) (1 auto) |
 | [Mulder, A.H. (Agnes)](mulder-a-h-agnes-ee32e8d2-aa15-4603-901e-2cc3c72e9ead.md) | CDA | Tweede Kamer |  | last period ended 9 May 2023 | 225 |  |  |  |
 | [Neef de, D.](neef-de-d-2b223ce1-e251-462b-a5fc-971c92bbf37c.md) | VVD | Tweede Kamer |  | last period ended 5 September 2022 | 127 |  |  | 8 area(s) (8 auto) |
-| [Nicole Maes](nicole-maes-ebb3123c-6520-45ad-9045-d78dd5313b30.md) | VVD | Tweede Kamer |  | serving since 25 February 2026 | 158 |  |  | 9 area(s) |
-| [Nicole Moinat](nicole-moinat-5222c31a-b0b0-496b-8f74-55988b1b8dda.md) | Groep Markuszower | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Nicole Maes](nicole-maes-ebb3123c-6520-45ad-9045-d78dd5313b30.md) | VVD | Tweede Kamer |  | serving since 25 February 2026 | 158 |  |  | 10 area(s) (1 auto) |
+| [Nicole Moinat](nicole-moinat-5222c31a-b0b0-496b-8f74-55988b1b8dda.md) | Groep Markuszower | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Nieuwenhuijzen van den, T.J.H.](nieuwenhuijzen-van-den-t-j-h-5dfe97b2-fffb-4586-a999-1cbcfde80674.md) | GroenLinks | Tweede Kamer |  | last period ended 30 March 2021 | 38 |  |  | 6 area(s) (6 auto) |
 | [Nijboer, H.](nijboer-h-44081df1-828e-4d79-bd27-261be38f66f1.md) | PvdA | Tweede Kamer |  | last period ended 5 December 2023 | 288 |  |  | 11 area(s) (10 auto) |
 | [Nijhof-Leeuw, J.M.](nijhof-leeuw-j-m-89d9850d-dc76-4b91-9307-4405bee6d859.md) | PVV | Tweede Kamer |  | last period ended 11 November 2025 | 287 |  |  | 11 area(s) (9 auto) |
@@ -279,7 +279,7 @@ Store read 5 November 2026. 413 member(s) listed (sitting, or with a record), 41
 | [Oostenbrink, M.](oostenbrink-m-1b9bcdaa-de75-4408-b894-0f22826ecf2a.md) | BBB | Tweede Kamer |  | last period ended 11 November 2025 | 127 |  |  | 11 area(s) (9 auto) |
 | [Oostenbruggen van, T.](oostenbruggen-van-t-fd56ae47-9aad-480b-8b5f-a581266b4dfb.md) | NSC | Tweede Kamer |  | last period ended 14 November 2024 | 77 |  |  | 7 area(s) (7 auto) |
 | [Otterloo van, G.J.P.](otterloo-van-g-j-p-6bfaf570-5b6f-41e1-baf2-b833f6203513.md) | 50PLUS | Tweede Kamer |  | last period ended 30 March 2021 | 38 |  |  | 6 area(s) (6 auto) |
-| [Ouafa Oualhadj](ouafa-oualhadj-a8ec9ff1-6a91-4063-9a8d-c3af07a11a0d.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Ouafa Oualhadj](ouafa-oualhadj-a8ec9ff1-6a91-4063-9a8d-c3af07a11a0d.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Öztürk, S.](ozturk-s-58e27c9a-59be-407b-8213-714cf1d3acc4.md) | DENK | Tweede Kamer |  | last period ended 30 March 2021 | 38 |  |  | 6 area(s) (6 auto) |
 | [Özütok, N.](ozutok-n-a4074721-5d4d-444a-bb98-1ddbc592a78a.md) | GroenLinks | Tweede Kamer |  | last period ended 30 March 2021 | 38 |  |  | 6 area(s) (6 auto) |
 | [Palland, H.M.](palland-h-m-356e5fc9-831f-4d9c-be2f-fd35a99e865b.md) | CDA | Tweede Kamer |  | last period ended 5 December 2023 | 288 |  |  | 11 area(s) (10 auto) |
@@ -302,42 +302,42 @@ Store read 5 November 2026. 413 member(s) listed (sitting, or with a record), 41
 | [Rachel van Meetelen](rachel-van-meetelen-0f5bdaad-ea3e-4d01-a85f-46010d9fb514.md) | PVV | Tweede Kamer |  | serving since 6 December 2023 | 477 |  |  | 11 area(s) (1 auto) |
 | [Raemakers, R.](raemakers-r-6fc5878e-d76a-4e9d-a4e3-e5ef581bb2ff.md) | D66 | Tweede Kamer |  | last period ended 5 December 2023 | 242 |  |  | 11 area(s) (11 auto) |
 | [Rahimi, H.](rahimi-h-b6c27e98-0f7f-42a2-9fae-50b5f8ca76cc.md) | VVD | Tweede Kamer |  | last period ended 5 December 2023 | 160 |  |  | 9 area(s) (8 auto) |
-| [Ralf Dekker](ralf-dekker-08ad50b1-831e-4f50-bed4-97d9d42b0752.md) | FVD | Tweede Kamer |  | serving since 12 November 2025; 2 earlier period(s) from 23 August 2022 | 332 |  |  | 9 area(s) |
+| [Ralf Dekker](ralf-dekker-08ad50b1-831e-4f50-bed4-97d9d42b0752.md) | FVD | Tweede Kamer |  | serving since 12 November 2025; 2 earlier period(s) from 23 August 2022 | 332 |  |  | 10 area(s) (1 auto) |
 | [Ram, D.](ram-d-16d4d7c2-1bf0-46db-b1ff-edf72eb2e4d6.md) | PVV | Tweede Kamer |  | last period ended 11 November 2025 | 287 |  |  | 11 area(s) (9 auto) |
-| [Ranjith Clemminck](ranjith-clemminck-cf6c0969-6741-4130-bd75-ee65ad71ad1d.md) | JA21 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Ranjith Clemminck](ranjith-clemminck-cf6c0969-6741-4130-bd75-ee65ad71ad1d.md) | JA21 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Raymond de Roon](raymond-de-roon-c60c655f-40ba-47b0-8e93-a2c8d1ff4743.md) | PVV | Tweede Kamer |  | serving since 30 November 2006 | 765 |  |  | 11 area(s) (1 auto) |
 | [Regterschot, K.](regterschot-k-fd544ce8-6d2a-4d79-81e0-c240fcf1776e.md) | VVD | Tweede Kamer |  | last period ended 30 March 2021 | 38 |  |  | 6 area(s) (6 auto) |
-| [Renate den Hollander](renate-den-hollander-51036c88-5a8f-4842-8867-0a460bbb611e.md) | VVD | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Renate den Hollander](renate-den-hollander-51036c88-5a8f-4842-8867-0a460bbb611e.md) | VVD | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [René Claassen](rene-claassen-510ebeb6-5625-4a9f-9853-36bcd54728e0.md) | Groep Markuszower | Tweede Kamer |  | serving since 6 December 2023 | 477 |  |  | 11 area(s) (1 auto) |
-| [Renilde Huizenga](renilde-huizenga-67261924-770e-4746-88d3-22e85bf217ed.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Renilde Huizenga](renilde-huizenga-67261924-770e-4746-88d3-22e85bf217ed.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Renkema, W.J.T.](renkema-w-j-t-e10065e1-776d-4bf3-8669-56788c453079.md) | GroenLinks | Tweede Kamer |  | last period ended 30 March 2021 | 38 |  |  | 6 area(s) (6 auto) |
 | [Rep, R.J.H.H.](rep-r-j-h-h-d19f8c1e-caac-4bff-8c3b-e81ec6d118bc.md) | PVV | Tweede Kamer |  | last period ended 11 November 2025 | 225 |  |  | 11 area(s) (9 auto) |
 | [Richardson, S.M.](richardson-s-m-306ecdd8-bc7c-4311-aaf0-ccc29222313f.md) | VVD | Tweede Kamer |  | last period ended 11 November 2025 | 147 |  |  | 11 area(s) (9 auto) |
 | [Rikkers-Oosterkamp, M.G.F.](rikkers-oosterkamp-m-g-f-f12fed07-9972-4580-a610-3074076c0cb8.md) | BBB | Tweede Kamer |  | last period ended 11 November 2025 | 225 |  |  | 11 area(s) (9 auto) |
-| [Robert van Asten](robert-van-asten-6616f1dc-73e5-4753-b259-c10856ee7e4d.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
-| [Robin van Leijen](robin-van-leijen-7a799770-dff0-40ef-9d63-c0a8ed5b0a7a.md) | D66 | Tweede Kamer |  | serving since 25 February 2026 | 158 |  |  | 9 area(s) |
+| [Robert van Asten](robert-van-asten-6616f1dc-73e5-4753-b259-c10856ee7e4d.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
+| [Robin van Leijen](robin-van-leijen-7a799770-dff0-40ef-9d63-c0a8ed5b0a7a.md) | D66 | Tweede Kamer |  | serving since 25 February 2026 | 158 |  |  | 10 area(s) (1 auto) |
 | [Ruben Brekelmans](ruben-brekelmans-e5c4753f-d2d8-4a4a-ae9d-62118892a731.md) | VVD | Tweede Kamer |  | serving since 12 November 2025; 1 earlier period(s) from 31 March 2021 | 502 |  |  | 10 area(s) (1 auto) |
 | [Rutte, M.](rutte-m-8b3664bd-77e4-468b-af96-f3f4ec27fcce.md) | VVD | Tweede Kamer |  | last period ended 9 January 2022 | 90 |  |  | 8 area(s) (8 auto) |
 | [Ruud Verkuijlen](ruud-verkuijlen-13d5095e-c5df-4cbb-a2f4-c0bb142e9397.md) | VVD | Tweede Kamer |  | serving since 2 September 2026; 4 earlier period(s) from 7 September 2021 | 460 |  |  | 11 area(s) (1 auto) |
 | [Sahla, F.](sahla-f-f289b7eb-f6ba-415b-90d9-1124c652637c.md) | D66 | Tweede Kamer |  | last period ended 5 December 2023 | 194 |  |  | 9 area(s) (8 auto) |
 | [Sandra Beckerman](sandra-beckerman-0ea8e29d-3bfe-4982-8594-9350b527d553.md) | SP | Tweede Kamer |  | serving since 23 March 2017 | 765 |  |  | 11 area(s) (1 auto) |
 | [Sarah Dobbe](sarah-dobbe-21cc8db0-5084-4e4d-a083-99df36fa6170.md) | SP | Tweede Kamer |  | serving since 13 December 2023 | 477 |  |  | 11 area(s) (1 auto) |
-| [Sarah El Boujdaini](sarah-el-boujdaini-ffcac8a5-952b-42e8-975a-09860c123d3f.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
-| [Sarath Hamstra](sarath-hamstra-c9f8c464-6703-49e3-96af-366d76b161f6.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Sarah El Boujdaini](sarah-el-boujdaini-ffcac8a5-952b-42e8-975a-09860c123d3f.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
+| [Sarath Hamstra](sarath-hamstra-c9f8c464-6703-49e3-96af-366d76b161f6.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Saris, I.G.](saris-i-g-4b15319d-8c5b-4a29-92c6-b144a1976026.md) | NSC | Tweede Kamer |  | last period ended 11 November 2025 | 225 |  |  | 11 area(s) (9 auto) |
 | [Sazias, L.](sazias-l-8711c928-b30d-4859-b091-74678ca63e5b.md) | 50PLUS | Tweede Kamer |  | last period ended 30 March 2021 | 38 |  |  | 6 area(s) (6 auto) |
 | [Schonis, R.A.J.](schonis-r-a-j-a1877608-2b03-4620-b854-d57de44cd52e.md) | D66 | Tweede Kamer |  | last period ended 30 March 2021 | 38 |  |  | 6 area(s) (6 auto) |
 | [Schouten, C.J.](schouten-c-j-3b8c5482-7bdb-414b-97c7-ca34fb10da6f.md) | ChristenUnie | Tweede Kamer |  | last period ended 9 January 2022 | 90 |  |  | 8 area(s) (8 auto) |
-| [Sebastiaan Stöteler](sebastiaan-stoteler-d58f3da8-94f6-4b03-ac9f-67ec50e12bf3.md) | PVV | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Sebastiaan Stöteler](sebastiaan-stoteler-d58f3da8-94f6-4b03-ac9f-67ec50e12bf3.md) | PVV | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Segers, G.J.M.](segers-g-j-m-1bdd5fcc-6231-4781-a4b6-413ae942af01.md) | ChristenUnie | Tweede Kamer |  | last period ended 24 January 2023 | 199 |  |  | 11 area(s) (10 auto) |
 | [Shanna Schilder](shanna-schilder-45e9917b-95cc-428c-b8a0-9d50cff58a59.md) | Groep Markuszower | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
 | [Sienot, M.F.](sienot-m-f-d53f00ee-a955-434a-b636-f07d79859c49.md) | D66 | Tweede Kamer |  | last period ended 30 March 2021 | 38 |  |  | 6 area(s) (6 auto) |
-| [Simon Ceulemans](simon-ceulemans-1a02adff-bc47-4d06-bc1e-fec2d3ed193d.md) | JA21 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Simon Ceulemans](simon-ceulemans-1a02adff-bc47-4d06-bc1e-fec2d3ed193d.md) | JA21 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Simons, C. (Chris)](simons-c-chris-6e1677a2-e6e7-42fe-9f78-5d88c559aa15.md) | VVD | Tweede Kamer |  | last period ended 5 December 2023 | 138 |  |  |  |
 | [Simons, S.H. (Sylvana)](simons-s-h-sylvana-0ae6735e-4b1b-4302-a20e-bbe5b72155c3.md) | BIJ1 | Tweede Kamer |  | last period ended 5 December 2023 | 250 |  |  |  |
 | [Six Dijkstra, J.P.S.](six-dijkstra-j-p-s-fd6c6b85-606d-46c2-a803-72f793816c73.md) | NSC | Tweede Kamer |  | last period ended 11 November 2025 | 287 |  |  | 11 area(s) (9 auto) |
 | [Sjoerdsma, S.W.](sjoerdsma-s-w-bf030048-0434-42f1-bbed-8b0c04014db4.md) | D66 | Tweede Kamer |  | last period ended 5 December 2023 | 288 |  |  | 11 area(s) (10 auto) |
-| [Sjoukje van Oosterhout](sjoukje-van-oosterhout-8f38a474-1b0a-4fcc-a727-28531df173a6.md) | PRO | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Sjoukje van Oosterhout](sjoukje-van-oosterhout-8f38a474-1b0a-4fcc-a727-28531df173a6.md) | PRO | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Slagt-Tichelman, E.](slagt-tichelman-e-dec3c54b-fb7a-4d4c-9e7e-ff622d7b63ab.md) | GroenLinks-PvdA | Tweede Kamer |  | last period ended 11 November 2025 | 287 |  |  | 11 area(s) (9 auto) |
 | [Slootweg, E.J.](slootweg-e-j-d0d8dcbd-4818-4925-a684-13767c7dae0d.md) | CDA | Tweede Kamer |  | last period ended 5 December 2023 | 141 |  |  | 11 area(s) (11 auto) |
 | [Smals, B.M.G.](smals-b-m-g-d642dcc9-3f86-49d1-96c9-ae2771d1e89a.md) | VVD | Tweede Kamer |  | last period ended 5 December 2023 | 251 |  |  | 11 area(s) (10 auto) |
@@ -349,12 +349,12 @@ Store read 5 November 2026. 413 member(s) listed (sitting, or with a record), 41
 | [Soepboer, A.J.](soepboer-a-j-c8a96d5e-c255-455d-b239-0e8754f7341f.md) | NSC | Tweede Kamer |  | last period ended 25 July 2025 | 234 |  |  | 10 area(s) (10 auto) |
 | [Songül Mutluer](songul-mutluer-9f855643-68a2-409e-b4fe-81b92547212a.md) | PRO | Tweede Kamer |  | serving since 17 February 2022 | 625 |  |  | 11 area(s) (1 auto) |
 | [Staaij van der, C.G.](staaij-van-der-c-g-1b59d69d-89a1-42c3-b5bf-52f38c39d88d.md) | SGP | Tweede Kamer |  | last period ended 5 December 2023 | 288 |  |  | 11 area(s) (10 auto) |
-| [Stephan Neijenhuis](stephan-neijenhuis-707d820c-5453-4ca5-a193-15e40c1d3f98.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Stephan Neijenhuis](stephan-neijenhuis-707d820c-5453-4ca5-a193-15e40c1d3f98.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Stephan van Baarle](stephan-van-baarle-859e1824-cc60-4304-9293-dca932ebbed2.md) | DENK | Tweede Kamer |  | serving since 31 March 2021 | 727 |  |  | 11 area(s) (1 auto) |
 | [Strien van, P.J.T.](strien-van-p-j-t-ce400601-651e-4ac9-a43e-ed8d4817b7fd.md) | VVD | Tweede Kamer |  | last period ended 5 December 2023 | 250 |  |  | 10 area(s) (9 auto) |
 | [Strolenberg, M.F.](strolenberg-m-f-f067f702-8e06-491a-9498-462205d1aaec.md) | VVD | Tweede Kamer |  | last period ended 5 December 2023 | 213 |  |  | 10 area(s) (9 auto) |
 | [Suzanne Kröger](suzanne-kroger-89d70a20-bd10-46ed-866a-2c79362a0559.md) | PRO | Tweede Kamer |  | serving since 27 October 2021; 1 earlier period(s) from 23 March 2017 | 709 |  |  | 11 area(s) (1 auto) |
-| [Tamara ten Hove](tamara-ten-hove-14fbb153-c31c-4ffd-ac58-2e6314388a38.md) | Groep Markuszower | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Tamara ten Hove](tamara-ten-hove-14fbb153-c31c-4ffd-ac58-2e6314388a38.md) | Groep Markuszower | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Tellegen, O.C.](tellegen-o-c-2538ca6a-8254-4c7e-af71-a20db82afd30.md) | VVD | Tweede Kamer |  | last period ended 17 March 2022 | 150 |  |  | 10 area(s) (10 auto) |
 | [Temmink, N.G.J.](temmink-n-g-j-568b7814-0a39-4e94-b559-a2ec6ce0bf61.md) | SP | Tweede Kamer |  | last period ended 5 December 2023 | 48 |  |  | 8 area(s) (8 auto) |
 | [Terpstra, J.H.](terpstra-j-h-26f7a84e-45c7-4a94-94a2-f00a20c201aa.md) | CDA | Tweede Kamer |  | last period ended 30 March 2021 | 38 |  |  | 6 area(s) (6 auto) |
@@ -363,15 +363,15 @@ Store read 5 November 2026. 413 member(s) listed (sitting, or with a record), 41
 | [Thijssen, J.](thijssen-j-2aeb5ca9-f64f-4ec6-a0ce-83223bff4772.md) | GroenLinks-PvdA | Tweede Kamer |  | last period ended 11 November 2025 | 537 |  |  | 11 area(s) (8 auto) |
 | [Thom van Campen](thom-van-campen-bf494e35-c009-4c74-a5c6-3cb2cd26bb51.md) | VVD | Tweede Kamer |  | serving since 31 March 2021 | 727 |  |  | 11 area(s) (1 auto) |
 | [Tielen, J.Z.C.M.](tielen-j-z-c-m-97ffe642-648f-4dab-a0e8-0720e96e3e35.md) | VVD | Tweede Kamer |  | last period ended 18 June 2025 | 503 |  |  | 11 area(s) (10 auto) |
-| [Tijs van den Brink](tijs-van-den-brink-34fc7be9-6938-4163-8c47-f95c5f87e6b5.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Tijs van den Brink](tijs-van-den-brink-34fc7be9-6938-4163-8c47-f95c5f87e6b5.md) | CDA | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Timmermans, F.C.G.M.](timmermans-f-c-g-m-fd966b22-d9e2-4fae-8e28-505d4b100a81.md) | GroenLinks-PvdA | Tweede Kamer |  | last period ended 11 November 2025 | 287 |  |  | 11 area(s) (9 auto) |
-| [Tom Russcher](tom-russcher-9d29cdee-6873-41d1-b4f5-61940ef11cb7.md) | FVD | Tweede Kamer |  | serving since 15 January 2026 | 170 |  |  | 9 area(s) |
+| [Tom Russcher](tom-russcher-9d29cdee-6873-41d1-b4f5-61940ef11cb7.md) | FVD | Tweede Kamer |  | serving since 15 January 2026 | 170 |  |  | 10 area(s) (1 auto) |
 | [Tom van der Lee](tom-van-der-lee-75a44c3a-5914-4c8e-9ca4-d987853f5844.md) | PRO | Tweede Kamer |  | serving since 23 March 2017 | 765 |  |  | 11 area(s) (1 auto) |
 | [Tony van Dijck](tony-van-dijck-a396ae20-6309-456b-a5ae-e4068dea8a67.md) | PVV | Tweede Kamer |  | serving since 30 November 2006 | 765 |  |  | 11 area(s) (1 auto) |
 | [Toorenburg van, M.M.](toorenburg-van-m-m-bd954447-a92c-4899-a9a8-4a58569fd4d2.md) | CDA | Tweede Kamer |  | last period ended 30 March 2021 | 38 |  |  | 6 area(s) (6 auto) |
 | [Tuinman, G.P.](tuinman-g-p-4bbe4b67-071b-460a-b0d8-0ed35e7ff91e.md) | BBB | Tweede Kamer |  | last period ended 1 July 2024 | 62 |  |  | 6 area(s) (6 auto) |
 | [Uitermark, J.J.M.](uitermark-j-j-m-3a24a34a-04ba-46ee-97a3-26267c000a8d.md) | NSC | Tweede Kamer |  | last period ended 1 July 2024 | 62 |  |  | 6 area(s) (6 auto) |
-| [Ulaş Köse](ulas-kose-12d92cdf-9eb4-4e5c-8d1b-b2fa2b00a8ab.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 9 area(s) |
+| [Ulaş Köse](ulas-kose-12d92cdf-9eb4-4e5c-8d1b-b2fa2b00a8ab.md) | D66 | Tweede Kamer |  | serving since 12 November 2025 | 190 |  |  | 10 area(s) (1 auto) |
 | [Ulysse Ellian](ulysse-ellian-ea21d788-7cfe-41ff-b22f-0664397139af.md) | VVD | Tweede Kamer |  | serving since 31 March 2021 | 727 |  |  | 11 area(s) (1 auto) |
 | [Uppelschoten, N.A.](uppelschoten-n-a-df73a8e4-c1a8-4c04-927d-732864dc4a09.md) | PVV | Tweede Kamer |  | last period ended 11 November 2025 | 225 |  |  | 11 area(s) (9 auto) |
 | [Valize, J.J.T.M.](valize-j-j-t-m-4ecd2363-b9f8-444a-8cdf-cd8e83fa4116.md) | PVV | Tweede Kamer |  | last period ended 11 November 2025 | 287 |  |  | 11 area(s) (9 auto) |
@@ -407,7 +407,7 @@ Store read 5 November 2026. 413 member(s) listed (sitting, or with a record), 41
 | [Wijen-Nass, M.J.M.H.](wijen-nass-m-j-m-h-30e10ef9-217c-4df6-a47f-21431d3e4159.md) | BBB | Tweede Kamer |  | last period ended 11 November 2025 | 225 |  |  | 11 area(s) (9 auto) |
 | [Wijngaarden van, J. (Jeroen)](wijngaarden-van-j-jeroen-7d18b6e3-de0c-4aea-bef8-242bbc38e936.md) | VVD | Tweede Kamer |  | last period ended 26 October 2023 | 288 |  |  |  |
 | [Wim Meulenkamp](wim-meulenkamp-de1735dc-a542-4e58-8c06-9effd9005686.md) | VVD | Tweede Kamer |  | serving since 25 February 2026; 1 earlier period(s) from 6 December 2023 | 445 |  |  | 11 area(s) (1 auto) |
-| [Wimar Bolhuis](wimar-bolhuis-f94a1293-6e79-40b5-b796-5ad73d1d6aff.md) | PRO | Tweede Kamer |  | serving since 10 June 2026 | 92 |  |  | 8 area(s) |
+| [Wimar Bolhuis](wimar-bolhuis-f94a1293-6e79-40b5-b796-5ad73d1d6aff.md) | PRO | Tweede Kamer |  | serving since 10 June 2026 | 92 |  |  | 9 area(s) (1 auto) |
 | [Wingelaar, N.T.P.](wingelaar-n-t-p-29b1ab44-c05f-4299-84d1-1918b3afbfb7.md) | NSC | Tweede Kamer |  | last period ended 11 November 2025 | 225 |  |  | 11 area(s) (9 auto) |
 | [Wörsdörfer, M.](worsdorfer-m-4d6bf62d-9d27-49b5-b00f-254d6ff6e4e1.md) | VVD | Tweede Kamer |  | last period ended 30 March 2021 | 38 |  |  | 6 area(s) (6 auto) |
 | [Woude van der, H.H.](woude-van-der-h-h-8ee20f38-f3f0-4ff9-b5d9-84557b5ddcb1.md) | VVD | Tweede Kamer |  | last period ended 5 December 2023 | 250 |  |  | 10 area(s) (9 auto) |
@@ -477,8 +477,8 @@ Committees, cross-party groups and declared interests whose NAME the config read
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-nl.yaml (which wins); it is what the vote did, never whose side it was on.
 - 5CA placement: the country's 5CA sheets (data/5ca/nl-5ca-*.csv, src/country5ca.py), from votes a named person signed off; where none places the member, from SPEECH READINGS, the free session judge's reading of their own speeches and questions (src/stance_pass.py), and then from AUTOMATIC verdicts, neither signed off.
 - Party line: no whip line is published here, so it is DERIVED from each roll call (src/party_line.py): the side most of the party's members who voted Yes or No took, for parties of three or more on that vote, ties left out, members with no group line never counted; only where the party is the party at the vote. 'Against their party's majority' marks a recorded Yes or No the other way; a free vote or an allowed split looks the same.
-- Length of service: the parliament's own record of each member's periods (src/member_service.py; nl-fractiezetels read 5 November 2026: every Tweede Kamer fractie seat the gegevensmagazijn records (the earliest from 1 November 1977)). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
+- Length of service: the parliament's own record of each member's periods (src/member_service.py; nl-fractiezetels read 12 November 2026: every Tweede Kamer fractie seat the gegevensmagazijn records (the earliest from 1 November 1977)). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
 - DERIVED positions follow the record of who sat: where the parliament dates a member's seats and group, a member is given a group's vote only for a day they sat, and by the group they were in that day ('group's vote on the day'); 150764 position(s) the store's derivation by today's group would have given were left out on that ground. A member without dated rows is derived by their latest group, as labelled.
-- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; nl-commissies read 2026-11-05 (1421 row(s)); nl-nevenfuncties read 2026-11-05 (927 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml).
-- Attendance: sittings from the parliament's own open data (src/attendance.py; nl-activiteiten read 2026-11-05 (since 2025-11-12)). Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
+- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; nl-commissies read 2026-11-12 (1421 row(s)); nl-nevenfuncties read 2026-11-12 (930 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml).
+- Attendance: sittings from the parliament's own open data (src/attendance.py; nl-activiteiten read 2026-11-12 (since 2025-11-12)). Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

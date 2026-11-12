@@ -16,6 +16,7 @@ Group spells, as the source dates them: JA21 (10 March 2022 to 29 June 2022); JA
 ## 5CA placement
 
 - abortion (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-03; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-16; derived (group vote, confirmed reading; not the member's own record)).
 - gender medicine and children (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-04-07; derived (group vote, confirmed reading; not the member's own record)).
 - marriage and family (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-16; derived (group vote, confirmed reading; not the member's own record)).
@@ -32,13 +33,13 @@ Recorded positions (14): “Tegen” 8, “Voor” 5, “Niet deelgenomen” 1.
 DERIVED positions (191, from the group's vote, X5; not recorded per member): “Voor” 119, “Tegen” 72.
 By area (every vote): abortion: “Tegen” 8, “Voor” 8; assisted dying: “Voor” 3, “Tegen” 1; gender medicine and children: “Tegen” 2; sex-based rights: “Voor” 11, “Tegen” 7, “Niet deelgenomen” 1; parental rights and education: “Tegen” 17, “Voor” 13; free speech and civil liberties: “Voor” 22, “Tegen” 9; religious freedom: “Tegen” 21, “Voor” 13; marriage and family: “Voor” 13, “Tegen” 4; surrogacy and embryology: “Voor” 19, “Tegen” 12; prostitution and trafficking: “Voor” 27, “Tegen” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 13 vote(s): with their party's majority 9, against it 4.
-With us or against us, on the 11 recorded vote(s) with a verdict: with us 1, against us 10 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 1, against us 11 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 3 Nov 2026 | Tegen | JA21 (at the vote) | [Motie van het lid Maeijer over geen financiële drempels opwerpen die het onmogelijk maken om thuis of in een hospice te sterven](https://www.tweedekamer.nl/zoeken?qry=2026Z22476) | assisted dying, tier 2 |
+| 3 Nov 2026 | Tegen | JA21 (at the vote) | [Motie van het lid Maeijer over geen financiële drempels opwerpen die het onmogelijk maken om thuis of in een hospice te sterven](https://www.tweedekamer.nl/zoeken?qry=2026Z22476) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 27 Oct 2026 | Tegen | JA21 (at the vote) | [Motie van het lid Bikker over stoppen met de verruiming rondom het zonder medische indicatie abortus uitvoeren bij 22 of 23 weken zwangersc…](https://www.tweedekamer.nl/zoeken?qry=2026Z22495) · **against their party's majority** (derived from the roll call) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 27 Oct 2026 | Tegen | JA21 (at the vote) | [Motie van het lid Diederik van Dijk over afkeuring uitspreken over het beleid van de regering inzake de pilot die abortussen vanaf 22 weken…](https://www.tweedekamer.nl/zoeken?qry=2026Z22489) · **against their party's majority** (derived from the roll call) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 27 Oct 2026 | Voor | JA21 (at the vote) | [Motie van het lid Vliegenthart c.s. over pal voor het recht op en de toegang tot abortus staan](https://www.tweedekamer.nl/zoeken?qry=2026Z22471) · **against their party's majority** (derived from the roll call) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the motion “Motie: Motie van het lid Vliegenthart c.s. over pal voor het recht op en de toegang tot…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
@@ -81,11 +82,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **vaste commissie voor Infrastructuur en Waterstaat**: took part in 25 of 32 debate(s), 2025-12-18 to 2026-10-15.
 - **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 0 of 26 debate(s), 2026-02-02 to 2026-11-02.
-- **vaste commissie voor Onderwijs, Cultuur en Wetenschap**: took part in 0 of 21 debate(s), 2025-12-15 to 2026-10-14.
+- **vaste commissie voor Onderwijs, Cultuur en Wetenschap**: took part in 0 of 24 debate(s), 2025-12-15 to 2026-11-11.
 - **vaste commissie voor Sociale Zaken en Werkgelegenheid**: took part in 0 of 19 debate(s), 2025-12-17 to 2026-10-14.
-- **vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking**: took part in 0 of 15 debate(s), 2026-03-12 to 2026-11-04.
-- **vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur**: took part in 2 of 10 debate(s), 2026-03-25 to 2026-10-15.
-- **vaste commissie voor Digitale Zaken**: took part in 0 of 9 debate(s), 2026-01-29 to 2026-09-30.
+- **vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking**: took part in 0 of 17 debate(s), 2026-03-12 to 2026-11-05.
+- **vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur**: took part in 2 of 11 debate(s), 2026-03-25 to 2026-11-05.
+- **vaste commissie voor Digitale Zaken**: took part in 0 of 10 debate(s), 2026-01-29 to 2026-11-09.
 - **vaste commissie voor Koninkrijksrelaties**: took part in 0 of 7 debate(s), 2026-02-12 to 2026-09-03.
 - **vaste commissie voor Europese Zaken**: took part in 0 of 3 debate(s), 2026-03-31 to 2026-05-19.
 

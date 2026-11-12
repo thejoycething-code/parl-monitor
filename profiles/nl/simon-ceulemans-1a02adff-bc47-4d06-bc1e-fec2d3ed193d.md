@@ -15,6 +15,7 @@ Group spells, as the source dates them: JA21 (12 November 2025 to now).
 ## 5CA placement
 
 - abortion (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-03; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-16; derived (group vote, confirmed reading; not the member's own record)).
 - gender medicine and children (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-04-07; derived (group vote, confirmed reading; not the member's own record)).
 - marriage and family (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-16; derived (group vote, confirmed reading; not the member's own record)).
@@ -31,13 +32,13 @@ Recorded positions (13): “Voor” 8, “Tegen” 4, “Niet deelgenomen” 1.
 DERIVED positions (177, from the group's vote, X5; not recorded per member): “Voor” 109, “Tegen” 68.
 By area (every vote): abortion: “Tegen” 5, “Voor” 4; assisted dying: “Voor” 3, “Tegen” 1; gender medicine and children: “Tegen” 2; sex-based rights: “Voor” 10, “Tegen” 7, “Niet deelgenomen” 1; parental rights and education: “Tegen” 17, “Voor” 12; free speech and civil liberties: “Voor” 21, “Tegen” 8; religious freedom: “Tegen” 20, “Voor” 13; marriage and family: “Voor” 13, “Tegen” 3; surrogacy and embryology: “Voor” 22, “Tegen” 9; prostitution and trafficking: “Voor” 25, “Tegen” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 6, against it 6.
-With us or against us, on the 10 recorded vote(s) with a verdict: with us 10, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 10, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 3 Nov 2026 | Tegen | JA21 (at the vote) | [Motie van het lid Maeijer over geen financiële drempels opwerpen die het onmogelijk maken om thuis of in een hospice te sterven](https://www.tweedekamer.nl/zoeken?qry=2026Z22476) | assisted dying, tier 2 |
+| 3 Nov 2026 | Tegen | JA21 (at the vote) | [Motie van het lid Maeijer over geen financiële drempels opwerpen die het onmogelijk maken om thuis of in een hospice te sterven](https://www.tweedekamer.nl/zoeken?qry=2026Z22476) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 27 Oct 2026 | Voor | JA21 (at the vote) | [Motie van het lid Bikker over stoppen met de verruiming rondom het zonder medische indicatie abortus uitvoeren bij 22 of 23 weken zwangersc…](https://www.tweedekamer.nl/zoeken?qry=2026Z22495) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the motion “Motie: Motie van het lid Bikker over stoppen met de verruiming rondom het zonder medische…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 27 Oct 2026 | Voor | JA21 (at the vote) | [Motie van het lid Diederik van Dijk over afkeuring uitspreken over het beleid van de regering inzake de pilot die abortussen vanaf 22 weken…](https://www.tweedekamer.nl/zoeken?qry=2026Z22489) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the motion “Motie: Motie van het lid Diederik van Dijk over afkeuring uitspreken over het beleid van…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 27 Oct 2026 | Tegen | JA21 (at the vote) | [Motie van het lid Vliegenthart c.s. over pal voor het recht op en de toegang tot abortus staan](https://www.tweedekamer.nl/zoeken?qry=2026Z22471) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
@@ -81,12 +82,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 0 of 26 debate(s), 2026-02-02 to 2026-11-02.
 - **vaste commissie voor Klimaat en Groene Groei**: took part in 1 of 24 debate(s), 2025-12-08 to 2026-10-26.
-- **vaste commissie voor Financiën**: took part in 2 of 22 debate(s), 2025-11-19 to 2026-11-04.
+- **vaste commissie voor Financiën**: took part in 2 of 23 debate(s), 2025-11-19 to 2026-11-09.
 - **vaste commissie voor Sociale Zaken en Werkgelegenheid**: took part in 18 of 19 debate(s), 2025-12-17 to 2026-10-14.
 - **vaste commissie voor Binnenlandse Zaken**: took part in 0 of 17 debate(s), 2025-12-17 to 2026-10-27.
-- **vaste commissie voor Buitenlandse Zaken**: took part in 1 of 16 debate(s), 2025-12-09 to 2026-10-08.
+- **vaste commissie voor Buitenlandse Zaken**: took part in 1 of 17 debate(s), 2025-12-09 to 2026-11-05.
 - **vaste commissie voor Asiel en Migratie**: took part in 6 of 14 debate(s), 2025-12-09 to 2026-10-29.
-- **vaste commissie voor Digitale Zaken**: took part in 0 of 9 debate(s), 2026-01-29 to 2026-09-30.
+- **vaste commissie voor Digitale Zaken**: took part in 0 of 10 debate(s), 2026-01-29 to 2026-11-09.
 - **vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking**: took part in 1 debate(s) (not a member), 2026-06-11 to 2026-06-11.
 
 Basis: sittings: the parliament's list of who took part; not a roll call (usually one member per party takes part in a committee debate). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

@@ -71,7 +71,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur**: took part in 1 of 11 debate(s), 2026-01-14 to 2026-10-15.
+- **vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur**: took part in 1 of 12 debate(s), 2026-01-14 to 2026-11-05.
 - **vaste commissie voor Klimaat en Groene Groei**: took part in 1 debate(s) (not a member), 2026-09-07 to 2026-09-07.
 
 Basis: sittings: the parliament's list of who took part; not a roll call (usually one member per party takes part in a committee debate). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

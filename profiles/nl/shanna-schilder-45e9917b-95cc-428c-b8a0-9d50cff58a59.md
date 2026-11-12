@@ -21,7 +21,7 @@ Group spells, as the source dates them: PVV (12 November 2025 to 19 January 2026
 - parental rights and education (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-10-06; derived (group vote, confirmed reading; not the member's own record)).
 - prostitution and trafficking (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-10-06; derived (group vote, confirmed reading; not the member's own record)).
 - religious freedom (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-11; derived (group vote, confirmed reading; not the member's own record)).
-- sex-based rights (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, signed reading)).
+- sex-based rights (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 weeks ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
@@ -77,7 +77,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **vaste commissie voor Justitie en Veiligheid**: took part in 6 of 33 debate(s), 2026-03-11 to 2026-11-04.
+- **vaste commissie voor Justitie en Veiligheid**: took part in 6 of 36 debate(s), 2026-03-11 to 2026-11-11.
 - **vaste commissie voor Asiel en Migratie**: took part in 0 of 12 debate(s), 2026-03-03 to 2026-10-29.
 - **vaste commissie voor Binnenlandse Zaken**: took part in 2 debate(s) (not a member), 2026-09-10 to 2026-09-23.
 - **vaste commissie voor Koninkrijksrelaties**: took part in 2 debate(s) (not a member), 2026-02-12 to 2026-09-03.

@@ -1,4 +1,15 @@
 {
+ "nl-advies-zonmw-over-vervolgonderzoek-naar-de-leeft-2026p00508": {
+  "changelog": [
+   "2026-11-12 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "594b51e91ecbe2ec7c1eab91de094d91cccace9318d2e54940d7ffa45fe49da3",
+  "generated": "2026-11-12",
+  "key": "2026P00508",
+  "ready": false,
+  "sha": "0202f5f5c98e5673798da28582c4946bfb552e751a30715f3fef660458b730c4",
+  "title": "Advies ZonMw over vervolgonderzoek naar de leeftijdsgrens in de Wet donorgegevens kunstmatige bevruchting (Wdkb)"
+ },
  "nl-antwoorden-op-vragen-commissie-inzake-maximumaan-2026p16477": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell"
@@ -9,6 +20,17 @@
   "ready": false,
   "sha": "0aa18765cb0f5d0f7ee72920bd24021e2d5837f1884b51fb0c6e932781598a81",
   "title": "Antwoorden op vragen commissie inzake Maximumaantal kinderen per spermadonor volgens het CBO-advies (20486-42)"
+ },
+ "nl-antwoorden-op-vragen-commissie-over-de-beleidsre-2025p19413": {
+  "changelog": [
+   "2026-11-12 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "c233980d4f78b3a008206782618f3c791b19f01a7fb27b17c1ed40a1fe4b325b",
+  "generated": "2026-11-12",
+  "key": "2025P19413",
+  "ready": false,
+  "sha": "d906e5affc90efcb44385709a9d46f37ce3f1f51ae18d510dca4d1db8add3b25",
+  "title": "Antwoorden op vragen commissie over de Beleidsreactie op de evaluatie van de Subsidieregeling abortusklinieken en de Subsidieregeling opleiding abortusartsen (Kamerstuk 29214-108)"
  },
  "nl-antwoorden-op-vragen-commissie-over-o-a-inwerkin-2025p16766": {
   "changelog": [
@@ -44,6 +66,28 @@
   "sha": "cc520f16806b86c752b461199dff3bde66e0d01cc62c36014e612e4b51c509c8",
   "title": "Beleidsreactie op de evaluatie van de Subsidieregeling abortusklinieken en de Subsidieregeling opleiding abortusartsen"
  },
+ "nl-evaluatie-nederlandse-transplantatie-stichting-n-2025p19416": {
+  "changelog": [
+   "2026-11-12 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "42fe4c3d2006113bc3a031a2fa3198eeaec12af141be242b019a4e7428b0804d",
+  "generated": "2026-11-12",
+  "key": "2025P19416",
+  "ready": false,
+  "sha": "ba480ae57d9b4f3c6708e8b8b6e958fbaaaaf8e8dd1214fb421287f6304f905f",
+  "title": "Evaluatie Nederlandse Transplantatie Stichting (NTS) 2020-2024"
+ },
+ "nl-evaluatie-stichting-donorgegevens-kunstmatige-be-2025p20620": {
+  "changelog": [
+   "2026-11-12 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "9b6ae3f13eab42f5c554df2774c2c52a279fdcafc8eed715b210758229c1e113",
+  "generated": "2026-11-12",
+  "key": "2025P20620",
+  "ready": false,
+  "sha": "7f36670315b4181931a50db8ff546bc185f592438199ff1e998fe2828d50ab88",
+  "title": "Evaluatie Stichting donorgegevens kunstmatige bevruchting (Sdkb)"
+ },
  "nl-igj-jaarrapportage-2025-wet-afbreking-zwangersch-2026p16709": {
   "changelog": [
    "2026-10-15 tools/country_briefs.py drafted every cell",
@@ -78,6 +122,28 @@
   "sha": "19ee0508b947559b1a23de12207e0031a0a9f2f4f8ad381c519c1d580d2d8511",
   "title": "Inwerkingtreding Wdkb en overschrijding beroepsrichtlijn"
  },
+ "nl-jaarrapportage-2024-van-de-wet-afbreking-zwanger-2025p19412": {
+  "changelog": [
+   "2026-11-12 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "b9143796b83f96e71ddaaba7aaedc0c4a72b08ccba7d85afc784d0f27d519cb2",
+  "generated": "2026-11-12",
+  "key": "2025P19412",
+  "ready": false,
+  "sha": "2665f9aa3db731c393e03c62af76264791426be313f21156516f6432d36cab77",
+  "title": "Jaarrapportage 2024 van de Wet afbreking zwangerschap van de Inspectie Gezondheidszorg en Jeugd (IGJ)"
+ },
+ "nl-jaarverslag-2024-preimplantatie-genetische-teste-2025p19415": {
+  "changelog": [
+   "2026-11-12 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "eaedc4c77f62eb721e5d73d4657b7bb3addb49dd951779006f999405c7660c98",
+  "generated": "2026-11-12",
+  "key": "2025P19415",
+  "ready": false,
+  "sha": "252e9961cc5a5ed6b573a38a8dba02e56f16b5a52b1794359985c180d296aa70",
+  "title": "Jaarverslag 2024 preïmplantatie genetische testen (PGT) Nederland"
+ },
  "nl-jaarverslag-2024-van-de-beoordelingscommissie-la-2025p19411": {
   "changelog": [
    "2026-11-05 tools/country_briefs.py drafted every cell"
@@ -91,13 +157,14 @@
  },
  "nl-jaarverslag-2024-van-de-regionale-toetsingscommi-2025p05473": {
   "changelog": [
-   "2026-11-05 tools/country_briefs.py drafted every cell"
+   "2026-11-05 tools/country_briefs.py drafted every cell",
+   "2026-11-12 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "0e693efaf3dd2a0c97c27e58acef0a5fd37b7cfe622ee652275ebe91f0da499e",
+  "content": "76090762ef5e94cef3b721c7408920b248fda9652fa068b517aecdc5b1a0b9ee",
   "generated": "2026-11-05",
   "key": "2025P05473",
   "ready": false,
-  "sha": "6364fd397d90d9538b4bdf04e8a5547bca7ce70b7167a35ce080095e47a14cdd",
+  "sha": "ebb4d7af396262056d1dea3f01d9a55775292cb07a6aabcedbb1277c35c24143",
   "title": "Jaarverslag 2024 van de Regionale Toetsingscommissies Euthanasie (RTE)"
  },
  "nl-kabinetsreactie-advies-gezondheidsraad-transgend-2026p16916": {
@@ -147,6 +214,17 @@
   "sha": "08d83e9ba491931561d476aec47777b39b743bc9411aaea7ae93fd5333d85eb1",
   "title": "Onderzoeksrapport “Een Onmenselijke Wet: Getuigenissen van schade en leed veroorzaakt door de voorwaarden in de wet op de wijziging van geslachtsregistratie in Nederland 1985-2014”"
  },
+ "nl-onderzoeksrapport-een-onmenselijke-wet-getuigeni-2026p18197": {
+  "changelog": [
+   "2026-11-12 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "0a28d8bd64d1cc91a36f8c1fb140163a15a474eb4c3dda79ad4399e652c89565",
+  "generated": "2026-11-12",
+  "key": "2026P18197",
+  "ready": false,
+  "sha": "efb84d5becb571f473064d3c2a041888f459d6a6e5b233a4d1fc3cacb31b72c2",
+  "title": "Onderzoeksrapport “Een Onmenselijke Wet: Getuigenissen van schade en leed veroorzaakt door de voorwaarden in de wet op de wijziging van geslachtsregistratie in Nederland 1985-2014”"
+ },
  "nl-ontwikkelingen-op-het-gebied-van-lichaamsmateria-2025p12811": {
   "changelog": [
    "2026-11-05 tools/country_briefs.py drafted every cell"
@@ -193,6 +271,17 @@
   "ready": false,
   "sha": "70d51bf6c342b9959116fbc745abf2f02aa56f8268dbb274c515ee1f32f941c2",
   "title": "Reactie op motie van de leden Diederik van Dijk en Bikker over waarborgen dat contractuele afspraken waar draagmoeders op terugkomen nooit mogen leiden tot feitelijke dwang of scheiding van moeder en kind (Kamerstuk 36835-22)"
+ },
+ "nl-stand-van-zaken-uitvoering-moties-en-toezegging-2025p19414": {
+  "changelog": [
+   "2026-11-12 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "e5ef4640a6fb91a4e3612f98c2b9b92a4c83a7e9bc19f2cd9a8ccc7e02462ac1",
+  "generated": "2026-11-12",
+  "key": "2025P19414",
+  "ready": false,
+  "sha": "7dee84586c878d7fefec24207d9316894b71dc1f9cc3736e945530c3d1492f11",
+  "title": "Stand van zaken uitvoering moties en toezegging naar aanleiding van de initiatiefnota van het lid De Korte over een kritische reflectie op euthanasie bij psychisch lijden van jonge mensen (Kamerstuk 36624)"
  },
  "nl-transgenderzorg-2026a07186": {
   "changelog": [

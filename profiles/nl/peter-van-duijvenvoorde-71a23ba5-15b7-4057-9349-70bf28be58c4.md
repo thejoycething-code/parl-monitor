@@ -21,7 +21,7 @@ Group spells, as the source dates them: FVD (12 November 2025 to now).
 - parental rights and education (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-10-06; derived (group vote, confirmed reading; not the member's own record)).
 - prostitution and trafficking (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-10-06; derived (group vote, confirmed reading; not the member's own record)).
 - religious freedom (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-11; derived (group vote, confirmed reading; not the member's own record)).
-- sex-based rights (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, signed reading)).
+- sex-based rights (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 weeks ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
@@ -78,16 +78,16 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **vaste commissie voor Justitie en Veiligheid**: took part in 0 of 38 debate(s), 2025-11-24 to 2026-11-04.
+- **vaste commissie voor Justitie en Veiligheid**: took part in 0 of 41 debate(s), 2025-11-24 to 2026-11-11.
 - **vaste commissie voor Infrastructuur en Waterstaat**: took part in 12 of 32 debate(s), 2025-12-18 to 2026-10-15.
-- **vaste commissie voor Onderwijs, Cultuur en Wetenschap**: took part in 6 of 21 debate(s), 2025-12-15 to 2026-10-14.
-- **vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking**: took part in 0 of 15 debate(s), 2026-03-12 to 2026-11-04.
-- **vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening**: took part in 0 of 14 debate(s), 2026-03-09 to 2026-10-29.
+- **vaste commissie voor Onderwijs, Cultuur en Wetenschap**: took part in 6 of 24 debate(s), 2025-12-15 to 2026-11-11.
+- **vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking**: took part in 0 of 17 debate(s), 2026-03-12 to 2026-11-05.
+- **vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening**: took part in 0 of 15 debate(s), 2026-03-09 to 2026-11-11.
 - **vaste commissie voor Defensie**: took part in 1 of 13 debate(s), 2025-11-26 to 2026-10-29.
 - **vaste commissie voor Koninkrijksrelaties**: took part in 0 of 7 debate(s), 2026-02-12 to 2026-09-03.
 - **vaste commissie voor Klimaat en Groene Groei**: took part in 2 debate(s) (not a member), 2026-07-01 to 2026-09-08.
+- **vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur**: took part in 2 debate(s) (not a member), 2026-03-25 to 2026-11-05.
 - **vaste commissie voor Binnenlandse Zaken**: took part in 1 debate(s) (not a member), 2026-10-15 to 2026-10-15.
-- **vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur**: took part in 1 debate(s) (not a member), 2026-03-25 to 2026-03-25.
 
 Basis: sittings: the parliament's list of who took part; not a roll call (usually one member per party takes part in a committee debate). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

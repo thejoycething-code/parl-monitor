@@ -15,7 +15,7 @@ Group spells, as the source dates them: ChristenUnie (31 March 2021 to now).
 ## 5CA placement
 
 - abortion (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Tweede Kamer): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; consistent (2 items)).
+- assisted dying (Tweede Kamer): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; consistent (2 items)).
 - conversion practices (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-09-09; derived (group vote, confirmed reading; not the member's own record)).
 - free speech and civil liberties (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-16; derived (group vote, confirmed reading; not the member's own record)).
 - gender medicine and children (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-04-07; derived (group vote, confirmed reading; not the member's own record)).
@@ -33,13 +33,13 @@ Recorded positions (26): “Voor” 14, “Tegen” 8, “Niet deelgenomen” 4.
 DERIVED positions (701, from the group's vote, X5; not recorded per member): “Voor” 489, “Tegen” 212.
 By area (every vote): abortion: “Voor” 39, “Tegen” 28, “Niet deelgenomen” 3; assisted dying: “Voor” 35, “Tegen” 5; gender medicine and children: “Tegen” 12, “Voor” 7; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 47, “Tegen” 39, “Niet deelgenomen” 1; parental rights and education: “Voor” 56, “Tegen” 28; free speech and civil liberties: “Voor” 80, “Tegen” 36; religious freedom: “Voor” 51, “Tegen” 34; marriage and family: “Voor” 55, “Tegen” 25; surrogacy and embryology: “Voor” 39, “Tegen” 12; prostitution and trafficking: “Voor” 111, “Tegen” 17; organ donation: “Voor” 7, “Tegen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 22 vote(s): with their party's majority 22, against it 0.
-With us or against us, on the 15 recorded vote(s) with a verdict: with us 14, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 15, against us 1 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 3 Nov 2026 | Voor | ChristenUnie (at the vote) | [Motie van het lid Maeijer over geen financiële drempels opwerpen die het onmogelijk maken om thuis of in een hospice te sterven](https://www.tweedekamer.nl/zoeken?qry=2026Z22476) | assisted dying, tier 2 |
+| 3 Nov 2026 | Voor | ChristenUnie (at the vote) | [Motie van het lid Maeijer over geen financiële drempels opwerpen die het onmogelijk maken om thuis of in een hospice te sterven](https://www.tweedekamer.nl/zoeken?qry=2026Z22476) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 27 Oct 2026 | Voor | ChristenUnie (at the vote) | [Motie van het lid Bikker over stoppen met de verruiming rondom het zonder medische indicatie abortus uitvoeren bij 22 of 23 weken zwangersc…](https://www.tweedekamer.nl/zoeken?qry=2026Z22495) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the motion “Motie: Motie van het lid Bikker over stoppen met de verruiming rondom het zonder medische…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 27 Oct 2026 | Voor | ChristenUnie (at the vote) | [Motie van het lid Diederik van Dijk over afkeuring uitspreken over het beleid van de regering inzake de pilot die abortussen vanaf 22 weken…](https://www.tweedekamer.nl/zoeken?qry=2026Z22489) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the motion “Motie: Motie van het lid Diederik van Dijk over afkeuring uitspreken over het beleid van…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 27 Oct 2026 | Tegen | ChristenUnie (at the vote) | [Motie van het lid Vliegenthart c.s. over pal voor het recht op en de toegang tot abortus staan](https://www.tweedekamer.nl/zoeken?qry=2026Z22471) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
@@ -82,18 +82,18 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **vaste commissie voor Justitie en Veiligheid**: took part in 8 of 38 debate(s), 2025-11-24 to 2026-11-04.
+- **vaste commissie voor Justitie en Veiligheid**: took part in 9 of 41 debate(s), 2025-11-24 to 2026-11-11.
 - **vaste commissie voor Infrastructuur en Waterstaat**: took part in 0 of 32 debate(s) as a substitute (Plv. lid), 2025-12-18 to 2026-10-15.
 - **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 5 of 26 debate(s), 2026-02-02 to 2026-11-02.
-- **vaste commissie voor Financiën**: took part in 0 of 23 debate(s) as a substitute (Plv. lid), 2025-11-17 to 2026-11-04.
-- **vaste commissie voor Onderwijs, Cultuur en Wetenschap**: took part in 0 of 21 debate(s) as a substitute (Plv. lid), 2025-12-15 to 2026-10-14.
+- **vaste commissie voor Financiën**: took part in 0 of 24 debate(s) as a substitute (Plv. lid), 2025-11-17 to 2026-11-09.
+- **vaste commissie voor Onderwijs, Cultuur en Wetenschap**: took part in 0 of 24 debate(s) as a substitute (Plv. lid), 2025-12-15 to 2026-11-11.
 - **vaste commissie voor Binnenlandse Zaken**: took part in 1 of 17 debate(s), 2025-12-17 to 2026-10-27.
-- **vaste commissie voor Buitenlandse Zaken**: took part in 0 of 16 debate(s) as a substitute (Plv. lid), 2025-12-09 to 2026-10-08.
+- **vaste commissie voor Buitenlandse Zaken**: took part in 0 of 17 debate(s) as a substitute (Plv. lid), 2025-12-09 to 2026-11-05.
 - **vaste commissie voor Asiel en Migratie**: took part in 0 of 14 debate(s) as a substitute (Plv. lid), 2025-12-09 to 2026-10-29.
 - **vaste commissie voor Defensie**: took part in 2 of 13 debate(s), 2025-11-26 to 2026-10-29.
-- **vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur**: took part in 0 of 11 debate(s) as a substitute (Plv. lid), 2026-01-14 to 2026-10-15.
-- **vaste commissie voor Digitale Zaken**: took part in 0 of 9 debate(s) as a substitute (Plv. lid), 2026-01-29 to 2026-09-30.
-- **vaste commissie voor Economische Zaken**: took part in 0 of 8 debate(s) as a substitute (Plv. lid), 2025-12-18 to 2026-10-28.
+- **vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur**: took part in 0 of 12 debate(s) as a substitute (Plv. lid), 2026-01-14 to 2026-11-05.
+- **vaste commissie voor Digitale Zaken**: took part in 0 of 10 debate(s) as a substitute (Plv. lid), 2026-01-29 to 2026-11-09.
+- **vaste commissie voor Economische Zaken**: took part in 0 of 9 debate(s) as a substitute (Plv. lid), 2025-12-18 to 2026-11-11.
 - 2 more body(ies) in the store.
 
 Basis: sittings: the parliament's list of who took part; not a roll call (usually one member per party takes part in a committee debate). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

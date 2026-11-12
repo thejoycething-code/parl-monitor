@@ -35,13 +35,13 @@ Political Impact: a named deciding body and a key date in the record.
 
 What: Jaarverslag 2024 van de Regionale Toetsingscommissies Euthanasie (RTE). Who: [CAMPAIGNER: who brought it]. The decision lies with the Tweede Kamer. Where it stands: Gepland (last recorded event: 2026-11-18). What's next: on the agenda of the Tweede Kamer on 2026-11-18. Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 102 with us, 174 against, 137 undecided or with no record (Tweede Kamer). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 152 with us, 187 against, 74 undecided or with no record (Tweede Kamer). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Jaarverslag 2024 van de Regionale Toetsingscommissies Euthanasie (RTE) (2025P05473)
 - Who: [CAMPAIGNER: who brought it]; Tweede Kamer
 - Stage: Gepland (2026-11-18)
 - Next date: 2026-11-18
-- 5CA summary: 102 with us, 174 against, 137 undecided or with no record (Tweede Kamer).
+- 5CA summary: 152 with us, 187 against, 74 undecided or with no record (Tweede Kamer).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 409; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 102 with us, 174 against, 137 undecided or with no record (Tweede Kamer).
+1. **Vote arithmetic:** 152 with us, 187 against, 74 undecided or with no record (Tweede Kamer).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -155,7 +155,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Tweede Kamer): ++ x4  + x98  0 x137  - x174  -- x0. Targets (Y): 409. The sheet is beside this file: nl-jaarverslag-2024-van-de-regionale-toetsingscommi-2025p05473-5ca.csv.
+Five Column Analysis (Tweede Kamer): ++ x4  + x148  0 x74  - x187  -- x0. Targets (Y): 409. The sheet is beside this file: nl-jaarverslag-2024-van-de-regionale-toetsingscommi-2025p05473-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -171,7 +171,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-11-10, latest 2026-11-02; delivery 2026-11-16. Working days skip weekends only; the country's public holidays are not checked. URGENT: the key date is too close for a normal run.
 - SIGN-OFF: no bill direction on file for `2025P05473`. Add a `bill_directions` line (direction with/against, why) to config/nl_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc nl --confirm-direction 2025P05473 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: tk assisted dying, from CONFIRMED readings only. NO SIGNED READINGS for area 2: 16 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 8 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: tk assisted dying, from CONFIRMED readings only. NO SIGNED READINGS for area 2: 17 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 9 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Dutch (Netherlands).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -179,3 +179,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-11-05 tools/country_briefs.py drafted every cell
+- 2026-11-12 tools/country_briefs.py refreshed by the builder

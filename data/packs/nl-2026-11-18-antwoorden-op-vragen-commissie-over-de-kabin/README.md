@@ -1,6 +1,6 @@
 # Antwoorden op vragen commissie over de Kabinetsreactie op mededeling Europese Commissie inzake abortuszorg (Kamerstuk 3...
 
-Debate pack for Netherlands, debate date 2026-11-18, built 2026-11-05 by
+Debate pack for Netherlands, debate date 2026-11-18, built 2026-11-12 by
 tools/country_debate_pack.py from the store alone (no network, no AI call).
 
   pack.md       for campaigners, in Dutch: the item and its bill, the

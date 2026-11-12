@@ -15,7 +15,7 @@ Group spells, as the source dates them: PVV (23 March 2017 to 19 January 2026); 
 ## 5CA placement
 
 - abortion (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-25; weak (automatic verdict, not signed off)).
+- assisted dying (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-03; weak (automatic verdict, not signed off)).
 - conversion practices (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-09-09; derived (group vote, confirmed reading; not the member's own record)).
 - free speech and civil liberties (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-16; derived (group vote, confirmed reading; not the member's own record)).
 - gender medicine and children (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-04-07; derived (group vote, confirmed reading; not the member's own record)).
@@ -33,13 +33,13 @@ Recorded positions (26): “Voor” 14, “Tegen” 10, “Niet deelgenomen” 2
 DERIVED positions (739, from the group's vote, X5; not recorded per member): “Voor” 433, “Tegen” 306.
 By area (every vote): abortion: “Tegen” 42, “Voor” 39, “Niet deelgenomen” 1; assisted dying: “Voor” 31, “Tegen” 9; gender medicine and children: “Voor” 14, “Tegen” 9; conversion practices: “Voor” 4, “Tegen” 2; sex-based rights: “Voor” 49, “Tegen” 41, “Niet deelgenomen” 1; parental rights and education: “Tegen” 47, “Voor” 40; free speech and civil liberties: “Voor” 62, “Tegen” 54; religious freedom: “Tegen” 55, “Voor” 39; marriage and family: “Voor” 63, “Tegen” 26; surrogacy and embryology: “Voor” 38, “Tegen” 13; prostitution and trafficking: “Voor” 93, “Tegen” 35; organ donation: “Voor” 6, “Tegen” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 24 vote(s): with their party's majority 23, against it 1.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 11, against us 6 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 12, against us 6 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 3 Nov 2026 | Voor | Groep Markuszower (at the vote) | [Motie van het lid Maeijer over geen financiële drempels opwerpen die het onmogelijk maken om thuis of in een hospice te sterven](https://www.tweedekamer.nl/zoeken?qry=2026Z22476) | assisted dying, tier 2 |
+| 3 Nov 2026 | Voor | Groep Markuszower (at the vote) | [Motie van het lid Maeijer over geen financiële drempels opwerpen die het onmogelijk maken om thuis of in een hospice te sterven](https://www.tweedekamer.nl/zoeken?qry=2026Z22476) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 27 Oct 2026 | Voor | Groep Markuszower (at the vote) | [Motie van het lid Bikker over stoppen met de verruiming rondom het zonder medische indicatie abortus uitvoeren bij 22 of 23 weken zwangersc…](https://www.tweedekamer.nl/zoeken?qry=2026Z22495) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the motion “Motie: Motie van het lid Bikker over stoppen met de verruiming rondom het zonder medische…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 27 Oct 2026 | Tegen | Groep Markuszower (at the vote) | [Motie van het lid Diederik van Dijk over afkeuring uitspreken over het beleid van de regering inzake de pilot die abortussen vanaf 22 weken…](https://www.tweedekamer.nl/zoeken?qry=2026Z22489) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 27 Oct 2026 | Tegen | Groep Markuszower (at the vote) | [Motie van het lid Vliegenthart c.s. over pal voor het recht op en de toegang tot abortus staan](https://www.tweedekamer.nl/zoeken?qry=2026Z22471) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **vaste commissie voor Buitenlandse Zaken**: took part in 2 of 12 debate(s), 2026-03-11 to 2026-10-08.
+- **vaste commissie voor Buitenlandse Zaken**: took part in 2 of 13 debate(s), 2026-03-11 to 2026-11-05.
 - **vaste commissie voor Defensie**: took part in 0 of 11 debate(s), 2026-04-13 to 2026-10-29.
 - **vaste commissie voor Asiel en Migratie**: took part in 2 debate(s) (not a member), 2026-05-13 to 2026-06-11.
 - **vaste commissie voor Financiën**: took part in 2 debate(s) (not a member), 2026-03-11 to 2026-03-19.

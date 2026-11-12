@@ -1,6 +1,6 @@
 # Debatdossier: Antwoorden op vragen commissie over de Kabinetsreactie op mededeling Europese Commissie inzake abortuszorg (Kamerstuk 3...
 
-*Opgesteld op 2026-11-05 uit het bestand; er is niets opgehaald.*
+*Opgesteld op 2026-11-12 uit het bestand; er is niets opgehaald.*
 
 **Datum van het debat:** 2026-11-18  
 **Netherlands**, Tweede Kamer
