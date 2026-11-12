@@ -65,6 +65,17 @@ overwriting one), and publishes the union. Raw payloads are write-once by
 slug, so the union is always the right answer; nothing here needs a
 --force.
 
+ADD-ONS (12 November 2026, Chris's efficiency list). Today's folder went up
+whole 7 to 18 times a day from the Mini (5.9 GB a week on a ~2.2 MB/s line).
+A push now records, in data/.raw-index.json (local, untracked), the exact
+files behind each digest it published. When the folder's published digest is
+one this copy published itself and every one of those files is still here
+unchanged, only the new files go up, as the next part
+(raw-<folder>.part<n>.tar); the parts already there stay. Parts never
+overlap, so the digest over every part is still the folder's. Anything else
+(a changed file, a folder another writer moved, more than MAX_PARTS parts)
+sends the folder whole, as before, which also drops the add-on parts.
+
 Auth. As tools/db_state.py: `gh` on Actions and wherever it is installed,
 else the REST API with `github_token` from config/secrets.yaml.
 """
@@ -94,6 +105,15 @@ PULLED = os.path.join(ROOT, "data", ".raw-pulled")      # local: {folder: [diges
 # folders a --feeds pull unpacked only in part (24 October 2026: Chris, "Apply
 # all these fixes").
 PARTIAL = os.path.join(ROOT, "data", ".raw-partial.json")
+# local: {folder: {"sha256": digest this copy published, "files": {rel: file sha}}},
+# the exact file set behind that digest. With it a push sends only the files
+# added since (an "add-on" part), not the whole folder again (12 November
+# 2026, Chris's efficiency list: today's folder went up whole 7 to 18 times a
+# day, 5.9 GB a week from the Mini's home line).
+INDEX = os.path.join(ROOT, "data", ".raw-index.json")
+# A folder gathers at most this many parts; past it, the next push republishes
+# it whole (in as few parts as fit), which also drops the add-ons.
+MAX_PARTS = 32
 REPO = "thejoycething-code/parl-monitor"
 TAG = "raw-archive"
 # GitHub's release-asset limit is 2 GiB; keep a margin for the tar headers.
@@ -121,21 +141,32 @@ def parts_of(meta):
         return 1
 
 
+def file_shas(path):
+    """{relative path: sha256} for every file in the folder."""
+    out = {}
+    for rel in _files(path):
+        fh = hashlib.sha256()
+        with open(os.path.join(path, rel), "rb") as handle:
+            for chunk in iter(lambda: handle.read(1 << 20), b""):
+                fh.update(chunk)
+        out[rel] = fh.hexdigest()
+    return out
+
+
+def digest_of(files, path):
+    """(digest, files, bytes) for a {rel: sha} map of the folder at path."""
+    h = hashlib.sha256()
+    size = 0
+    for rel in sorted(files):
+        h.update(rel.encode("utf-8") + b"\0" + files[rel].encode() + b"\n")
+        size += os.path.getsize(os.path.join(path, rel))
+    return h.hexdigest(), len(files), size
+
+
 def folder_digest(path):
     """sha256 over (relative path, file sha256) pairs, sorted: the content,
     not the tar bytes, so two tars of the same folder agree."""
-    h = hashlib.sha256()
-    n = size = 0
-    for rel in sorted(_files(path)):
-        fh = hashlib.sha256()
-        full = os.path.join(path, rel)
-        with open(full, "rb") as handle:
-            for chunk in iter(lambda: handle.read(1 << 20), b""):
-                fh.update(chunk)
-        h.update(rel.encode("utf-8") + b"\0" + fh.hexdigest().encode() + b"\n")
-        n += 1
-        size += os.path.getsize(full)
-    return h.hexdigest(), n, size
+    return digest_of(file_shas(path), path)
 
 
 def _files(path):
@@ -205,14 +236,14 @@ def make_tar(folder_path, out_path, rels=None):
                 tar.addfile(info, handle)
 
 
-def plan_parts(folder_path, part_bytes=None):
+def plan_parts(folder_path, part_bytes=None, rels=None):
     """The folder's sorted files cut into runs whose tar stays under
     `part_bytes` (a 512-byte header and 512-byte blocks per member): one run
     for any folder that fits, as before. A single file over the limit is a run
     of its own, and the push refuses it."""
     limit = part_bytes or PART_BYTES
     parts, cur, used = [], [], 1024
-    for rel in sorted(_files(folder_path)):
+    for rel in sorted(_files(folder_path) if rels is None else rels):
         size = os.path.getsize(os.path.join(folder_path, rel))
         cost = 512 + -(-size // 512) * 512
         if cur and used + cost > limit:
@@ -225,10 +256,11 @@ def plan_parts(folder_path, part_bytes=None):
     return parts
 
 
-def make_tars(folder_path, folder, tmp, part_bytes=None):
-    """-> [tar path per part], part 1 first, named as their assets."""
+def make_tars(folder_path, folder, tmp, part_bytes=None, rels=None, first=1):
+    """-> [tar path per part], part `first` first, named as their assets.
+    `rels`: only these files (an add-on to a published folder)."""
     out = []
-    for i, rels in enumerate(plan_parts(folder_path, part_bytes), 1):
+    for i, rels in enumerate(plan_parts(folder_path, part_bytes, rels), first):
         path = os.path.join(tmp, asset_name(folder, i))
         make_tar(folder_path, path, rels)
         out.append(path)
@@ -323,6 +355,37 @@ def _hold(folder, digest):
         held[folder].append(digest)
     with open(PULLED, "w", encoding="utf-8") as handle:
         json.dump(held, handle)
+
+
+def load_index():
+    try:
+        with open(INDEX, encoding="utf-8") as handle:
+            data = json.load(handle)
+        return data if isinstance(data, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def save_index(data):
+    with open(INDEX, "w", encoding="utf-8") as handle:
+        json.dump(data, handle)
+
+
+def added_files(files, record, published_sha, held):
+    """The files to send as an add-on, or None when the folder must go up
+    whole. An add-on is safe only when this copy published the current
+    digest itself (`record` names it and it is held), every file behind that
+    digest is still here unchanged, and something new is there: the parts
+    then stay disjoint, so the union over every part hashes to the folder."""
+    if not record or not published_sha or record.get("sha256") != published_sha:
+        return None
+    if published_sha not in (held or []):
+        return None
+    old = record.get("files") or {}
+    if any(files.get(rel) != sha for rel, sha in old.items()):
+        return None
+    new = sorted(rel for rel in files if rel not in old)
+    return new or None
 
 
 def load_partial():
@@ -693,6 +756,12 @@ def pull(log=print, since_days=None, today=None, include=None, feeds=None):
     return 0
 
 
+def _tar_names_of(blob):
+    """Member names of a tar held in memory (tests)."""
+    with tarfile.open(fileobj=io.BytesIO(blob), mode="r") as tar:
+        return [m.name for m in tar.getmembers() if m.isfile()]
+
+
 def _tar_names(tar_path):
     with tarfile.open(tar_path, "r") as tar:
         return [m.name for m in tar.getmembers() if m.isfile()]
@@ -737,7 +806,8 @@ def push(log=print):
         theirs = {}
     held = _held()
     partial = load_partial()
-    published = unchanged = merged = oversized = indexed = part_kept = 0
+    index = load_index()
+    published = unchanged = merged = oversized = indexed = part_kept = addons = 0
     now = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
     run = os.environ.get("GITHUB_RUN_ID") and "run " + os.environ["GITHUB_RUN_ID"] or "local"
     tmp = tempfile.mkdtemp(prefix="raw-push-")
@@ -758,7 +828,8 @@ def push(log=print):
                     and local_sizes(path) == rec.get("files")):
                 part_kept += 1
                 continue
-            digest, n, size = folder_digest(path)
+            files = file_shas(path)
+            digest, n, size = digest_of(files, path)
             if n == 0:
                 continue
             # MERGE BEFORE EVERY UPLOAD OF A FOLDER THAT IS ALREADY PUBLISHED
@@ -785,13 +856,18 @@ def push(log=print):
                         log("  {0}: merged {1} published file(s) in before uploading".format(
                             folder, added))
                     merged += 1
-                    digest, n, size = folder_digest(path)
+                    files = file_shas(path)
+                    digest, n, size = digest_of(files, path)
                 else:
                     log("  [gap] {0}: could not download the published copy to merge; "
                         "NOT uploading, so it is not replaced".format(folder))
                     continue
             if digest == current and digest == (remote or current):
                 unchanged += 1
+                # This copy IS the published content, so its files are the
+                # set behind the digest: the next push can send add-ons.
+                if (index.get(folder) or {}).get("sha256") != digest:
+                    index[folder] = {"sha256": digest, "files": files}
                 # The per-folder feed index (--feeds pulls read it) for an
                 # entry published before it existed: this copy IS the
                 # published content, so its feeds are the asset's.
@@ -799,7 +875,17 @@ def push(log=print):
                     side["folders"][folder]["feeds"] = folder_feeds(path)
                     indexed += 1
                 continue
-            tars = make_tars(path, folder, tmp)
+            # AN ADD-ON when only new files arrived since this copy's own
+            # publish: they go up as the next part, and the parts already
+            # there stay. Otherwise the folder goes up whole, as before.
+            meta = side["folders"].get(folder) or {}
+            have = max(parts_of(meta), parts_of(theirs.get(folder)))
+            new = added_files(files, index.get(folder), published_sha, held.get(folder))
+            addon = new is not None and have + len(plan_parts(path, None, new)) <= MAX_PARTS
+            if addon:
+                tars = make_tars(path, folder, tmp, rels=new, first=have + 1)
+            else:
+                tars = make_tars(path, folder, tmp)
             # GITHUB REFUSES A RELEASE ASSET OF 2 GiB OR MORE (2 October 2026,
             # before the provincial speeches backfill: Alberta alone archives
             # ~1.2 GB of PDFs, and every run of one UTC day shares a folder).
@@ -818,21 +904,31 @@ def push(log=print):
                     os.remove(t)
                 oversized += 1
                 continue
-            for i, t in enumerate(tars, 1):
+            first = have + 1 if addon else 1
+            for i, t in enumerate(tars, first):
                 if i == 1:
                     upload_asset(folder, t)
                 else:
                     upload_asset(folder, t, part=i)
                 os.remove(t)
-            before = max(parts_of(side["folders"].get(folder)), parts_of(theirs.get(folder)))
-            for extra in range(len(tars) + 1, before + 1):
-                delete_asset(asset_name(folder, extra))
+            total = first - 1 + len(tars)
+            if not addon:
+                before = max(parts_of(side["folders"].get(folder)), parts_of(theirs.get(folder)))
+                for extra in range(len(tars) + 1, before + 1):
+                    delete_asset(asset_name(folder, extra))
             side["folders"][folder] = {"sha256": digest, "files": n, "bytes": size,
                                        "published_utc": now, "published_by": run,
                                        "feeds": folder_feeds(path)}
-            if len(tars) > 1:
-                side["folders"][folder]["parts"] = len(tars)
+            if total > 1:
+                side["folders"][folder]["parts"] = total
+            if addon:
+                sent = sum(os.path.getsize(os.path.join(path, r)) for r in new)
+                log("  {0}: added {1} new file(s), {2:.1f} MB, as part {3}".format(
+                    folder, len(new), sent / 1e6, total))
+                addons += 1
+            elif len(tars) > 1:
                 log("  {0}: published in {1} parts".format(folder, len(tars)))
+            index[folder] = {"sha256": digest, "files": files}
             partial.pop(folder, None)
             _hold(folder, digest)
             published += 1
@@ -840,13 +936,14 @@ def push(log=print):
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     write_sidecar(side)
+    save_index({k: v for k, v in index.items() if k in side["folders"]})
     if partial or os.path.exists(PARTIAL):
         save_partial(partial)
-    log("raw archive published: {0} folder(s) uploaded, {1} unchanged, {2} merged{3}{4}; sidecar "
-        "written -- COMMIT IT so the repo records this state.".format(
+    log("raw archive published: {0} folder(s) uploaded ({5} as add-ons), {1} unchanged, "
+        "{2} merged{3}{4}; sidecar written -- COMMIT IT so the repo records this state.".format(
             published, unchanged, merged,
             ", {0} held in part left as published".format(part_kept) if part_kept else "",
-            ", {0} indexed".format(indexed) if indexed else ""))
+            ", {0} indexed".format(indexed) if indexed else "", addons))
     if oversized:
         log("RAW ARCHIVE INCOMPLETE: {0} folder(s) over the asset ceiling were not "
             "published.".format(oversized))

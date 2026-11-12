@@ -21,6 +21,8 @@ def _load(name):
 
 
 rs = _load("raw_state")
+# No test writes the real data/.raw-index.json (the add-on record).
+rs.INDEX = os.path.join(tempfile.mkdtemp(), ".raw-index.json")
 mrg = _load("merge_raw_sidecar")
 WORKFLOWS = os.path.join(ROOT, ".github", "workflows")
 
@@ -84,6 +86,7 @@ class DigestAndTarTests(unittest.TestCase):
         try:
             rs.RAW = raw
             rs.PARTIAL = os.path.join(tempfile.mkdtemp(), ".raw-partial.json")
+            rs.INDEX = os.path.join(tempfile.mkdtemp(), ".raw-index.json")
             rs.ensure_release = lambda *a, **k: True
             side = {"folders": {"2026-09-29": {"sha256": pub_digest, "files": 1}}}
             rs.origin_sidecar = lambda *a, **k: {"2026-09-29": {"sha256": pub_digest}}
@@ -120,6 +123,7 @@ class DigestAndTarTests(unittest.TestCase):
         try:
             rs.RAW = raw
             rs.PARTIAL = os.path.join(tempfile.mkdtemp(), ".raw-partial.json")
+            rs.INDEX = os.path.join(tempfile.mkdtemp(), ".raw-index.json")
             rs.ASSET_LIMIT = 1024
             rs.ensure_release = lambda *a, **k: True
             rs.origin_sidecar = lambda *a, **k: {}
@@ -202,6 +206,7 @@ class PullDiskTests(unittest.TestCase):
         try:
             rs.RAW = raw
             rs.PARTIAL = os.path.join(tempfile.mkdtemp(), ".raw-partial.json")
+            rs.INDEX = os.path.join(tempfile.mkdtemp(), ".raw-index.json")
             rs.load_sidecar = lambda *a, **k: {"folders": side}
             rs.install_merge_driver = lambda: None
             rs._hold = lambda *a, **k: None
@@ -252,6 +257,7 @@ class PullDiskTests(unittest.TestCase):
         try:
             rs.RAW = raw
             rs.PARTIAL = os.path.join(tempfile.mkdtemp(), ".raw-partial.json")
+            rs.INDEX = os.path.join(tempfile.mkdtemp(), ".raw-index.json")
             rs.load_sidecar = lambda *a, **k: {"folders": {"2026-10-24": {"sha256": "0" * 64}}}
             rs.install_merge_driver = lambda: None
             rs._hold = lambda *a, **k: None
@@ -372,6 +378,7 @@ class FeedPullAndPushTests(unittest.TestCase):
                  "origin_sidecar", "local_folders")
         self.saved = {k: getattr(rs, k) for k in names}
         rs.RAW, rs.PARTIAL = self.raw, self.partial
+        rs.INDEX = os.path.join(self.tmp, ".raw-index.json")
         # local_folders' default directory is bound when the module loads.
         rs.local_folders = lambda *a, **k: sorted(
             d for d in os.listdir(self.raw) if os.path.isdir(os.path.join(self.raw, d)))
@@ -660,9 +667,8 @@ if __name__ == "__main__":
     unittest.main()
 
 
-class PartsTests(unittest.TestCase):
-    """A folder too big for one release asset goes up in parts (11 November
-    2026: 2026-11-10 was a 2.45 GB tar and the push refused it)."""
+class RawReleaseFixture(unittest.TestCase):
+    """A raw folder and a release held in memory."""
 
     FILES = {"a.json.gz": b"a" * 3000, "b.json.gz": b"b" * 3000, "c.json.gz": b"c" * 3000,
              "d/e.pdf.gz": b"e" * 100}
@@ -681,6 +687,7 @@ class PartsTests(unittest.TestCase):
                  "origin_sidecar", "local_folders", "delete_asset")
         self.saved = {k: getattr(rs, k) for k in names}
         rs.RAW, rs.PARTIAL = self.raw, os.path.join(self.tmp, ".raw-partial.json")
+        rs.INDEX = os.path.join(self.tmp, ".raw-index.json")
         rs.PART_BYTES = 8000                  # about two of the 3 kB files a part
         rs.local_folders = lambda *a, **k: sorted(
             d for d in os.listdir(self.raw) if os.path.isdir(os.path.join(self.raw, d)))
@@ -710,6 +717,10 @@ class PartsTests(unittest.TestCase):
     def tearDown(self):
         for k, v in self.saved.items():
             setattr(rs, k, v)
+
+class PartsTests(RawReleaseFixture):
+    """A folder too big for one release asset goes up in parts (11 November
+    2026: 2026-11-10 was a 2.45 GB tar and the push refused it)."""
 
     def test_plan_keeps_a_small_folder_in_one_part(self):
         self.assertEqual(len(rs.plan_parts(os.path.join(self.raw, "2026-11-10"), 10 ** 9)), 1)
@@ -749,8 +760,97 @@ class PartsTests(unittest.TestCase):
         self.assertEqual(rs.push(log=lambda *a: None), 0)
         parts = self.side["folders"]["2026-11-10"]["parts"]
         rs.PART_BYTES = 10 ** 9
+        rs.save_index({})                     # no add-on record: it goes up whole
         with open(os.path.join(self.raw, "2026-11-10", "new.json.gz"), "wb") as fh:
             fh.write(b"n")
         self.assertEqual(rs.push(log=lambda *a: None), 0)
         self.assertNotIn("parts", self.side["folders"]["2026-11-10"])
         self.assertEqual(self.deleted, [rs.asset_name("2026-11-10", i) for i in range(2, parts + 1)])
+
+
+class AddOnTests(RawReleaseFixture):
+    """A push sends only the files added since this copy's own publish, as
+    the next part (12 November 2026: today's folder went up whole 7 to 18
+    times a day from the Mini)."""
+
+    def setUp(self):
+        super().setUp()
+        rs.PART_BYTES = 10 ** 9
+        self.folder = os.path.join(self.raw, "2026-11-10")
+        self.log = []
+
+    def add(self, name, data=b"new"):
+        with open(os.path.join(self.folder, name), "wb") as fh:
+            fh.write(data)
+
+    def push(self):
+        self.assertEqual(rs.push(log=self.log.append), 0)
+        return self.side["folders"]["2026-11-10"]
+
+    def pull_fresh(self):
+        shutil.rmtree(self.raw)
+        os.makedirs(self.raw)
+        self.held.clear()
+        self.assertEqual(rs.pull(log=lambda *a: None), 0)
+
+    def test_new_files_go_up_as_the_next_part_only(self):
+        self.push()
+        first = dict(self.store)
+        self.add("f.json.gz")
+        self.add("g.json.gz", b"g" * 10)
+        entry = self.push()
+        self.assertEqual(entry["parts"], 2)
+        self.assertEqual(self.store[rs.asset_name("2026-11-10")], first[rs.asset_name("2026-11-10")])
+        self.assertEqual(rs._tar_names_of(self.store[rs.asset_name("2026-11-10", 2)]),
+                         ["f.json.gz", "g.json.gz"])
+        self.assertEqual(entry["sha256"], rs.folder_digest(self.folder)[0])
+        self.assertEqual(self.deleted, [])
+        self.assertTrue(any("added 2 new file(s)" in ln for ln in self.log))
+
+    def test_add_ons_pull_back_to_the_whole_folder(self):
+        self.push()
+        self.add("f.json.gz")
+        self.push()
+        self.add("h.json.gz")
+        entry = self.push()
+        self.assertEqual(entry["parts"], 3)
+        digest = rs.folder_digest(self.folder)[0]
+        self.pull_fresh()
+        self.assertEqual(rs.folder_digest(self.folder)[0], digest)
+
+    def test_a_changed_published_file_sends_the_folder_whole(self):
+        self.push()
+        self.add("a.json.gz", b"changed")
+        entry = self.push()
+        self.assertNotIn("parts", entry)
+        self.assertEqual(entry["sha256"], rs.folder_digest(self.folder)[0])
+
+    def test_a_folder_another_writer_moved_is_merged_whole(self):
+        self.push()
+        self.held["2026-11-10"] = []          # this copy never saw what is published
+        self.add("f.json.gz")
+        entry = self.push()
+        self.assertNotIn("parts", entry)
+
+    def test_past_the_part_limit_it_is_republished_whole(self):
+        rs.MAX_PARTS, saved = 3, rs.MAX_PARTS
+        try:
+            self.push()
+            self.add("f.json.gz")
+            self.push()
+            self.add("g.json.gz")
+            self.assertEqual(self.push()["parts"], 3)
+            self.add("h.json.gz")
+            entry = self.push()
+            self.assertNotIn("parts", entry)
+            self.assertEqual(self.deleted, [rs.asset_name("2026-11-10", 2),
+                                            rs.asset_name("2026-11-10", 3)])
+        finally:
+            rs.MAX_PARTS = saved
+
+    def test_an_unchanged_folder_is_recorded_for_the_next_add_on(self):
+        self.push()
+        rs.save_index({})
+        self.push()                           # unchanged: records the file set
+        self.add("f.json.gz")
+        self.assertEqual(self.push()["parts"], 2)

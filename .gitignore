@@ -45,6 +45,8 @@ config/google-service-account.json
 data/.store-pulled
 data/raw/
 data/.raw-pulled
+# What this copy published per raw folder (tools/raw_state.py add-ons).
+data/.raw-index.json
 data/.raw-partial.json
 # Debate pack footage: large, licensed, local
 data/packs/*/clips/
