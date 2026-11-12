@@ -61,6 +61,39 @@ class ParseDay(unittest.TestCase):
         self.assertEqual(sum(sp.is_chair(t["label"]) for t in self.turns), 153)
 
 
+
+class OlderLayouts(unittest.TestCase):
+    """The backfill from 2010 (12 November 2026): before 2025 a label's name
+    anchor is left open ('<a name="speaker0007"><a href=...>'), and before
+    2012 the sitting is a WordPerfect page inside the node's text field, its
+    labels in plain text and its headings in <STRONG>."""
+
+    def test_unclosed_name_anchor(self):
+        html = ('<div class="hsd_body"><p>  <b>GOVERNMENT  NOTICES OF MOTION</b></p>'
+                '<p>  <a name="speaker0009"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> '
+                '<a href="#speaker0008" title="Previous">&laquo;</a> : The honourable Premier.</p>'
+                '<p>  <a name="stephen-mcneil0002"><a href="/members/profiles/stephen-mcneil" class="hsd_mla" '
+                'title="View Profile"> THE PREMIER</a> <a href="#stephen-mcneil0001">&laquo;</a> : '
+                'I would like to make an introduction.</p></div>')
+        turns, slugs = h.parse_day(html)
+        self.assertEqual([t["label"] for t in turns], ["THE SPEAKER", "THE PREMIER"])
+        self.assertEqual(slugs, {"THE PREMIER": "stephen-mcneil"})
+
+    def test_wordperfect_page(self):
+        html = ('<div class="field field-name-field-order-text field-type-text-long"><div class="field-items">'
+                '<div class="field-item even"><HTML><BODY>'
+                '<P><STRONG>GOVERNMENT NOTICES OF MOTION</STRONG></P>'
+                '<P><SPAN STYLE="font-family: Times New Roman">MR. SPEAKER: The honourable Premier.</SPAN></P>'
+                '<P><SPAN STYLE="font-family: Times New Roman">HON. DARRELL DEXTER (The Premier): Mr. Speaker, '
+                'I beg leave to table.</SPAN></P>'
+                '<P><SPAN>DATE: November 2, 2009</SPAN></P>'
+                '<P><SPAN>MR. BELLIVEAU: Thank you.</SPAN></P></BODY></HTML></div></div></div>')
+        turns, _slugs = h.parse_day(html)
+        self.assertEqual([t["label"] for t in turns],
+                         ["MR. SPEAKER", "HON. DARRELL DEXTER (The Premier)", "MR. BELLIVEAU"])
+        self.assertEqual(turns[0]["rubric"], "Government Notices Of Motion")
+        self.assertIn("DATE: November 2, 2009", turns[1]["paras"])
+
 class StoreDay(unittest.TestCase):
     def test_nearly_every_member_turn_resolves_by_its_link(self):
         conn = roster_conn()
