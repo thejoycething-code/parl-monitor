@@ -83,6 +83,7 @@ sheets (that is a later step, one per country, not built here).
 from __future__ import annotations
 
 import io
+import re
 import os
 import shutil
 import subprocess
@@ -257,6 +258,51 @@ def image_text(data, name="page.png", lang="spa", psm=6, run=subprocess.run):
         return ""
     finally:
         os.unlink(path)
+
+
+def render_command():
+    """Poppler's pdftoppm, or None (12 November 2026: installed on the Mini by
+    Homebrew for the NWT Votes and Proceedings)."""
+    explicit = os.environ.get("PDFTOPPM_CMD")
+    if explicit:
+        return explicit if os.path.exists(explicit) else None
+    found = shutil.which("pdftoppm")
+    if found:
+        return found
+    for guess in ("/opt/homebrew/bin/pdftoppm", "/usr/local/bin/pdftoppm"):
+        if os.path.exists(guess):
+            return guess
+    return None
+
+
+def rendered_pdf_text(pdf_bytes, lang="eng", dpi=300, run=subprocess.run, max_pages=MAX_PAGES):
+    """[(page, text)] for a scan whose page is a MIXED RASTER (a background
+    image and text-mask layers, the NWT Votes and Proceedings): page_images
+    reads the layers one by one and gets noise, so the whole page is
+    rendered first (pdftoppm -r 300 -gray) and read with --psm 6. None when
+    Tesseract, its language or pdftoppm is missing."""
+    render = render_command()
+    if not render or not available(lang, run):
+        return None
+    work = tempfile.mkdtemp(dir=os.path.realpath(tempfile.gettempdir()))
+    try:
+        src = os.path.join(work, "in.pdf")
+        with open(src, "wb") as fh:
+            fh.write(pdf_bytes)
+        try:
+            run([render, "-r", str(dpi), "-gray", "-l", str(max_pages), src, os.path.join(work, "p")],
+                capture_output=True, timeout=PAGE_TIMEOUT_S * 4)
+        except (OSError, subprocess.SubprocessError):
+            return []
+        pages = sorted((f for f in os.listdir(work) if f.startswith("p") and f.endswith(".pgm")),
+                       key=lambda f: int(re.sub(r"\D", "", f) or 0))
+        out = []
+        for n, name in enumerate(pages, 1):
+            with open(os.path.join(work, name), "rb") as fh:
+                out.append((n, image_text(fh.read(), name, lang, run=run) or ""))
+        return out
+    finally:
+        shutil.rmtree(work, ignore_errors=True)
 
 
 def pdf_text(pdf_bytes, lang="spa", run=subprocess.run, max_pages=MAX_PAGES):

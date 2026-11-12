@@ -144,6 +144,81 @@ class Collect(unittest.TestCase):
         self.assertEqual(again["days_read"], 0)
 
 
+class VotesAndProceedingsTests(unittest.TestCase):
+    """The Votes and Proceedings as a second record (12 November 2026):
+    the OCR text of 3 June 2026 as the Mini read it (pdftoppm -r 300 -gray,
+    tesseract --psm 6), against the 20th Assembly's cover (6 November 2026,
+    plus Inuvik Twin Lakes, vacant by then)."""
+
+    def setUp(self):
+        from src.ingest import prov_nt_vp as vp
+        self.vp = vp
+        with open(os.path.join(FIX, "nt_vp_260603.ocr.txt"), encoding="utf-8") as fh:
+            self.votes = vp.parse_votes(fh.read())
+        cover = nt.parse_cover(day_text())
+        cover["members"].append({"key": "lesa-semmler", "name": "Lesa Semmler", "given": "Lesa",
+                                 "surname": "Semmler", "riding": "Inuvik Twin Lakes"})
+        self.resolver = nt.CoverResolver(cover)
+
+    def test_every_vote_reads_with_its_counts_across_a_page_break(self):
+        self.assertEqual([vp_counts(v) for v in self.votes],
+                         [(10, 0, 7), (11, 3, 0), (15, 0, 0), (16, 0, 0), (16, 0, 0), (16, 0, 0)])
+        self.assertEqual(self.votes[1]["nay_labels"], ["Range Lake", "Tu Nedhé-Wiilideh", "Yellowknife Centre"])
+        self.assertEqual(self.votes[0]["nay_labels"], [])
+        for v in self.votes:
+            _votes, ok, note = nt.resolve_division(dict(v, problem=None), self.resolver)
+            self.assertTrue(ok, note)                      # an OCR slip ("Wililideh") still resolves
+
+    def test_matched_by_counts_in_order_only_when_both_hold_as_many(self):
+        hansard = [{"yeas": 10, "nays": 0, "abstentions": 7}, {"yeas": 16, "nays": 0, "abstentions": 0},
+                   {"yeas": 16, "nays": 0, "abstentions": 0}]
+        self.assertIs(self.vp.match(hansard, self.votes, 0), self.votes[0])
+        self.assertIsNone(self.vp.match(hansard, self.votes, 1))      # 2 in the Hansard, 3 in the V&P
+        hansard.append({"yeas": 16, "nays": 0, "abstentions": 0})
+        self.assertIs(self.vp.match(hansard, self.votes, 3), self.votes[5])
+
+    def test_a_failed_hansard_list_is_replaced_only_by_a_full_tally(self):
+        hansard = [{"yeas": 11, "nays": 3, "abstentions": 0, "yea_labels": ["Frame Lake"] * 11,
+                    "nay_labels": ["Range Lake", "Range Lake", "Yellowknife Centre"], "abs_labels": [],
+                    "problem": None}]
+        _v, ok, note = nt.resolve_division(hansard[0], self.resolver)
+        self.assertFalse(ok)
+
+        class Ctx:
+            pass
+        ctx = Ctx()
+        ctx.nt_vp_days = {"2026-06-03": (self.votes, "https://example/vp.pdf")}
+        orig = self.vp.day_votes
+        self.vp.day_votes = lambda c, date, ld: c.nt_vp_days.get(date, (None, "none"))
+        try:
+            got = nt.second_record(ctx, {"date": "2026-06-03"}, hansard, 0, self.resolver, note)
+            self.assertIsNotNone(got)
+            votes, ok, why = got
+            self.assertTrue(ok)
+            self.assertTrue(why.startswith("names from the Votes and Proceedings"))
+            self.assertEqual(sum(1 for v in votes if v["position"] == "Nay"), 3)
+            self.assertIsNone(nt.second_record(ctx, {"date": "2026-06-04"}, hansard, 0, self.resolver, note))
+        finally:
+            self.vp.day_votes = orig
+
+    def test_without_tesseract_or_before_2024_it_is_not_asked(self):
+        class Ctx:
+            second_records = True
+        self.assertIsNone(self.vp.day_votes(Ctx(), "2023-10-04", nt.long_date)[0])
+        self.assertIsNone(self.vp.day_votes(object(), "2026-06-03", nt.long_date)[0])
+
+    def test_the_listing_gives_each_pdf_its_date(self):
+        html = ('<a href="/sites/default/files/votes-and-proceedings/2026-08/June%203%2C%202026%20Votes%20and'
+                '%20Proceedings.pdf">x</a>')
+        self.assertEqual(self.vp.list_pdfs(html, nt.long_date),
+                         [{"date": "2026-06-03", "url": nt.BASE + "/sites/default/files/votes-and-proceedings/"
+                           "2026-08/June%203%2C%202026%20Votes%20and%20Proceedings.pdf"}])
+
+
+def vp_counts(v):
+    return (v["yeas"], v["nays"], v["abstentions"])
+
+
 if __name__ == "__main__":
     unittest.main()
 

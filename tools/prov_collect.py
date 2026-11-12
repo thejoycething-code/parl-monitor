@@ -212,6 +212,9 @@ def run(conn, client, prov, session=None, since=None, until=None, limit=None,
     # full, for the number -> key map). Honoured by qc; the others read all.
     ctx.bill_numbers = set(bill_numbers) if bill_numbers else None
     ctx.refresh_roster = refresh_roster
+    # A province's second record of a vote (the NWT Votes and Proceedings,
+    # read by OCR on the Mini) is asked only in a real run.
+    ctx.second_records = True
     stats = {}
     if roster_only:
         if not hasattr(mod, "refresh_roster"):
