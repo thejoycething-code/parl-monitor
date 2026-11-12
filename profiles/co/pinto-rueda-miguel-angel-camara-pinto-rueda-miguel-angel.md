@@ -6,11 +6,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Constituency or region:** SANTANDER
 - **Source id:** `camara/pinto rueda miguel angel`
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 13 Sep 2026 | LEY OLIMPIA COLOMBIA | camara/2026/217 | author | sex-based rights |
+|  | RUTA POR LA VIDA | camara/2026/473 | author | abortion |
 
 ## Committees and groups (1)
 

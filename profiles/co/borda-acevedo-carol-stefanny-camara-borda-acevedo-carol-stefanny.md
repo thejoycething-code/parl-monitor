@@ -6,12 +6,13 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Constituency or region:** BOGOTÁ D.C
 - **Source id:** `camara/borda acevedo carol stefanny`
 
-## Bills and items on our ground they authored or introduced (2)
+## Bills and items on our ground they authored or introduced (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 13 Aug 2026 | PROHIBICIÓN DE LA MATERNIDAD SUBROGADA | camara/2026/215 | author | abortion, surrogacy and embryology, **watched** |
 | 28 Jul 2026 | PROTECCIÓN CONSTITUCIONAL DE LA VIDA EN GESTACIÓN | camara/2026/114 | author | abortion, **watched** |
+|  | RUTA POR LA VIDA | camara/2026/473 | author | abortion |
 
 ## Committees and groups (2)
 

@@ -6,10 +6,11 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Constituency or region:** VALLE DEL CAUCA
 - **Source id:** `camara/arizabaleta fajardo jaime ignacio`
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+|  | RUTA POR LA VIDA | camara/2026/473 | author | abortion |
 |  | LEY POR ALLÁ SÍ VOY | camara/2026/430 | author | free speech and civil liberties |
 
 ## Committees and groups (2)

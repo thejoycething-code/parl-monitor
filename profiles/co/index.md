@@ -1,7 +1,7 @@
 # Colombia: member profiles
 
-Store read 5 November 2026. 382 member(s) listed (sitting, or with a record), 298 with a record on our ground (a profile each); 10 vote(s) on our ground in the store.
-331 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
+Store read 12 November 2026. 382 member(s) listed (sitting, or with a record), 298 with a record on our ground (a profile each); 10 vote(s) on our ground in the store.
+333 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
 
 | Member | Party | Chamber | Constituency or region | Votes | Authored | Questions |
 |---|---|---|---|---|---|---|
@@ -31,7 +31,7 @@ Store read 5 November 2026. 382 member(s) listed (sitting, or with a record), 29
 | ARIAS HERRERA JOSÉ FREDY | PARTIDO LIBERAL | Cámara de Representantes | RISARALDA |  |  |  |
 | [ARIZA PÉREZ DIEGO FRAN](ariza-perez-diego-fran-camara-ariza-perez-diego-fran.md) | PARTIDO DE LA U | Cámara de Representantes | SANTANDER |  | 1 |  |
 | [ARIZABALETA CORRAL CARLOS EDUARDO](arizabaleta-corral-carlos-eduardo-camara-arizabaleta-corral-carlos-eduardo.md) | PACTO HISTÓRICO | Cámara de Representantes | VALLE DEL CAUCA |  | 2 |  |
-| [ARIZABALETA FAJARDO JAIME IGNACIO](arizabaleta-fajardo-jaime-ignacio-camara-arizabaleta-fajardo-jaime-ignacio.md) | CENTRO DEMOCRÁTICO | Cámara de Representantes | VALLE DEL CAUCA |  | 1 |  |
+| [ARIZABALETA FAJARDO JAIME IGNACIO](arizabaleta-fajardo-jaime-ignacio-camara-arizabaleta-fajardo-jaime-ignacio.md) | CENTRO DEMOCRÁTICO | Cámara de Representantes | VALLE DEL CAUCA |  | 2 |  |
 | ARMERO HERNANDEZ VÍCTOR ANDRÉS | ALIANZA VERDE | Cámara de Representantes | CAUCA |  |  |  |
 | [Asprilla Reyes Inti Raúl](asprilla-reyes-inti-raul-senado-asprilla-reyes-inti-raul.md) |  | Senado |  | 1 |  |  |
 | [Asthon Giraldo Álvaro Antonio](asthon-giraldo-alvaro-antonio-senado-asthon-giraldo-alvaro-antonio.md) |  | Senado |  | 1 |  |  |
@@ -71,9 +71,9 @@ Store read 5 November 2026. 382 member(s) listed (sitting, or with a record), 29
 | [Blel Scaf Nadya Georgette](blel-scaf-nadya-georgette-senado-blel-scaf-nadya-georgette.md) |  | Senado |  | 5 |  |  |
 | [BOCANEGRA PANTOJA MÓNICA KARINA](bocanegra-pantoja-monica-karina-camara-bocanegra-pantoja-monica-karina.md) | PARTIDO LIBERAL | Cámara de Representantes | AMAZONAS |  | 2 |  |
 | [BOHORQUEZ LÓPEZ JOSÉ LUIS](bohorquez-lopez-jose-luis-camara-bohorquez-lopez-jose-luis.md) | PACTO HISTÓRICO | Cámara de Representantes | BOYACÁ |  | 2 |  |
-| [BORDA ACEVEDO CAROL STEFANNY](borda-acevedo-carol-stefanny-camara-borda-acevedo-carol-stefanny.md) | SALVACIÓN NACIONAL | Cámara de Representantes | BOGOTÁ D.C |  | 2 |  |
+| [BORDA ACEVEDO CAROL STEFANNY](borda-acevedo-carol-stefanny-camara-borda-acevedo-carol-stefanny.md) | SALVACIÓN NACIONAL | Cámara de Representantes | BOGOTÁ D.C |  | 3 |  |
 | [BRAVO OBANDO LUCY MIREYA](bravo-obando-lucy-mireya-camara-bravo-obando-lucy-mireya.md) | PARTIDO LIBERAL | Cámara de Representantes | HUILA |  | 1 |  |
-| [BRICEÑO MONTES DANIEL FELIPE](briceno-montes-daniel-felipe-camara-briceno-montes-daniel-felipe.md) | CENTRO DEMOCRÁTICO | Cámara de Representantes | BOGOTÁ D.C |  | 2 |  |
+| [BRICEÑO MONTES DANIEL FELIPE](briceno-montes-daniel-felipe-camara-briceno-montes-daniel-felipe.md) | CENTRO DEMOCRÁTICO | Cámara de Representantes | BOGOTÁ D.C |  | 3 |  |
 | [Bustamante García Everth](bustamante-garcia-everth-senado-bustamante-garcia-everth.md) |  | Senado |  | 2 |  |  |
 | [Cabal Molina María Fernanda](cabal-molina-maria-fernanda-senado-cabal-molina-maria-fernanda.md) |  | Senado |  | 4 |  |  |
 | [Cabrales Baquero Enrique](cabrales-baquero-enrique-senado-cabrales-baquero-enrique.md) |  | Senado |  | 1 | 1 |  |
@@ -126,7 +126,7 @@ Store read 5 November 2026. 382 member(s) listed (sitting, or with a record), 29
 | [Delgado Ruiz Édinson](delgado-ruiz-edinson-senado-delgado-ruiz-edinson.md) |  | Senado |  | 1 |  |  |
 | [Deluque Zuleta Alfredo Rafael](deluque-zuleta-alfredo-rafael-senado-deluque-zuleta-alfredo-rafael.md) |  | Senado |  | 1 | 1 |  |
 | [Díaz Contreras Edgar Jesús](diaz-contreras-edgar-jesus-senado-diaz-contreras-edgar-jesus.md) |  | Senado |  | 5 | 1 |  |
-| [DIAZ CURA LAURA VANESSA](diaz-cura-laura-vanessa-camara-diaz-cura-laura-vanessa.md) | CITREP 14 -ASOCIACIÓN DE PARCELEROS RETORNANTES DEL TESORO "ASODEPART" | Cámara de Representantes | CÓRDOBA |  | 1 |  |
+| [DIAZ CURA LAURA VANESSA](diaz-cura-laura-vanessa-camara-diaz-cura-laura-vanessa.md) | CITREP 14 -ASOCIACIÓN DE PARCELEROS RETORNANTES DEL TESORO "ASODEPART" | Cámara de Representantes | CÓRDOBA |  | 2 |  |
 | [Díaz Granados Torres Luis Eduardo](diaz-granados-torres-luis-eduardo-senado-diaz-granados-torres-luis-eduardo.md) |  | Senado |  | 3 |  |  |
 | [Díaz Ortíz Gloria Stella](diaz-ortiz-gloria-stella-senado-diaz-ortiz-gloria-stella.md) |  | Senado |  | 1 |  |  |
 | [Díaz Plata Edwing Fabián](diaz-plata-edwing-fabian-senado-diaz-plata-edwing-fabian.md) |  | Senado |  | 3 | 3 |  |
@@ -298,7 +298,7 @@ Store read 5 November 2026. 382 member(s) listed (sitting, or with a record), 29
 | [PINEDA ORTIZ ALEXANDRA](pineda-ortiz-alexandra-camara-pineda-ortiz-alexandra.md) | PACTO HISTÓRICO | Cámara de Representantes | CESAR |  | 2 |  |
 | PINILLA CALERO DAVID | PARTIDO LIBERAL | Cámara de Representantes | VALLE DEL CAUCA |  |  |  |
 | [Pinto Hernández Miguel Angel](pinto-hernandez-miguel-angel-senado-pinto-hernandez-miguel-angel.md) |  | Senado |  | 3 |  |  |
-| [PINTO RUEDA MIGUEL ÁNGEL](pinto-rueda-miguel-angel-camara-pinto-rueda-miguel-angel.md) | CENTRO DEMOCRÁTICO | Cámara de Representantes | SANTANDER |  | 1 |  |
+| [PINTO RUEDA MIGUEL ÁNGEL](pinto-rueda-miguel-angel-camara-pinto-rueda-miguel-angel.md) | CENTRO DEMOCRÁTICO | Cámara de Representantes | SANTANDER |  | 2 |  |
 | [PIZARRO GARCÍA MARIA DEL MAR](pizarro-garcia-maria-del-mar-camara-pizarro-garcia-maria-del-mar.md) | PACTO HISTÓRICO | Cámara de Representantes | BOGOTÁ D.C |  | 7 |  |
 | [Pizarro Rodríguez María José](pizarro-rodriguez-maria-jose-senado-pizarro-rodriguez-maria-jose.md) |  | Senado |  | 1 | 1 |  |
 | [Prieto Riveros Jorge Eliécer](prieto-riveros-jorge-eliecer-senado-prieto-riveros-jorge-eliecer.md) |  | Senado |  | 2 |  |  |
@@ -336,7 +336,7 @@ Store read 5 November 2026. 382 member(s) listed (sitting, or with a record), 29
 | [ROZO ANIS GERMÁN ROGELIO](rozo-anis-german-rogelio-camara-rozo-anis-german-rogelio.md) | PARTIDO LIBERAL | Cámara de Representantes | ARAUCA |  | 4 |  |
 | [Rozo Zambrano Yenny Esperanza](rozo-zambrano-yenny-esperanza-senado-rozo-zambrano-yenny-esperanza.md) |  | Senado |  | 9 | 1 |  |
 | [RUBIO BRAVO MIGUEL ÁNGEL](rubio-bravo-miguel-angel-camara-rubio-bravo-miguel-angel.md) | ALIANZA VERDE | Cámara de Representantes | PUTUMAYO |  | 2 |  |
-| [RUIZ SOLERA MARTHA ISABEL](ruiz-solera-martha-isabel-camara-ruiz-solera-martha-isabel.md) | COLOMBIA RENACIENTE | Cámara de Representantes | CÓRDOBA |  | 2 |  |
+| [RUIZ SOLERA MARTHA ISABEL](ruiz-solera-martha-isabel-camara-ruiz-solera-martha-isabel.md) | COLOMBIA RENACIENTE | Cámara de Representantes | CÓRDOBA |  | 3 |  |
 | SABOGAL ROBLES MARIA YANETH | CITREP 15 -ASOAMBEIMA | Cámara de Representantes | TOLIMA |  |  |  |
 | [SALAMANCA TORRÉS JAIME RAÚL](salamanca-torres-jaime-raul-camara-salamanca-torres-jaime-raul.md) | ALIANZA VERDE | Cámara de Representantes | BOYACÁ |  | 1 |  |
 | [SALAS SALAS MARIA CAMILA](salas-salas-maria-camila-camara-salas-salas-maria-camila.md) | CONSERVADOR | Cámara de Representantes | BOLIVAR |  | 2 |  |
@@ -351,7 +351,7 @@ Store read 5 November 2026. 382 member(s) listed (sitting, or with a record), 29
 | [Silva Idrobo Ferney](silva-idrobo-ferney-senado-silva-idrobo-ferney.md) |  | Senado |  |  | 1 |  |
 | [SILVA ROMERO YOLANDA](silva-romero-yolanda-camara-silva-romero-yolanda.md) | PACTO HISTÓRICO | Cámara de Representantes | SANTANDER |  | 2 |  |
 | [SOGAMOSO ALFONSO INGRID MARLEN](sogamoso-alfonso-ingrid-marlen-camara-sogamoso-alfonso-ingrid-marlen.md) | CONSERVADOR | Cámara de Representantes | BOYACÁ |  | 4 |  |
-| [SUAREZ GONZÁLEZ EIMY JULIETH](suarez-gonzalez-eimy-julieth-camara-suarez-gonzalez-eimy-julieth.md) | CAMBIO RADICAL | Cámara de Representantes | NORTE DE SANTANDER |  | 1 |  |
+| [SUAREZ GONZÁLEZ EIMY JULIETH](suarez-gonzalez-eimy-julieth-camara-suarez-gonzalez-eimy-julieth.md) | CAMBIO RADICAL | Cámara de Representantes | NORTE DE SANTANDER |  | 2 |  |
 | [Suárez Mira Olga Lucía](suarez-mira-olga-lucia-senado-suarez-mira-olga-lucia.md) |  | Senado |  | 2 |  |  |
 | Tamayo Tamayo Fernando Eustacio |  | Senado |  |  |  |  |
 | [Tamayo Tamayo Soledad](tamayo-tamayo-soledad-senado-tamayo-tamayo-soledad.md) |  | Senado |  | 6 | 2 |  |
@@ -365,7 +365,7 @@ Store read 5 November 2026. 382 member(s) listed (sitting, or with a record), 29
 | [TRIANA RINCÓN EDUAR ALEXIS](triana-rincon-eduar-alexis-camara-triana-rincon-eduar-alexis.md) | CENTRO DEMOCRÁTICO | Cámara de Representantes | BOYACÁ |  | 2 |  |
 | [Trujillo González Carlos Andrés](trujillo-gonzalez-carlos-andres-senado-trujillo-gonzalez-carlos-andres.md) |  | Senado |  | 4 |  |  |
 | [Uribe Turbay Miguel](uribe-turbay-miguel-senado-uribe-turbay-miguel.md) |  | Senado |  | 5 |  |  |
-| [USCATEGUI PASTRANA JOSÉ JAIME](uscategui-pastrana-jose-jaime-camara-uscategui-pastrana-jose-jaime.md) | CENTRO DEMOCRÁTICO | Cámara de Representantes | BOGOTÁ D.C |  | 6 |  |
+| [USCATEGUI PASTRANA JOSÉ JAIME](uscategui-pastrana-jose-jaime-camara-uscategui-pastrana-jose-jaime.md) | CENTRO DEMOCRÁTICO | Cámara de Representantes | BOGOTÁ D.C |  | 7 |  |
 | VALENCIA CAICEDO JHON FREDI | CITREP 11- CONSEJO COMUNITARIO LOS ANDES | Cámara de Representantes | PUTUMAYO |  |  |  |
 | [Valencia González Santiago](valencia-gonzalez-santiago-senado-valencia-gonzalez-santiago.md) |  | Senado |  | 5 |  |  |
 | [Valencia Laserna Paloma](valencia-laserna-paloma-senado-valencia-laserna-paloma.md) |  | Senado |  | 6 |  |  |
@@ -395,6 +395,6 @@ Store read 5 November 2026. 382 member(s) listed (sitting, or with a record), 29
 - In the vote table, the party's basis: 'at the vote' (the record names it), 'as listed, not at the vote' (X6: the record names none), 'group's vote, X5' (the position is DERIVED from the group's vote, never recorded per member), or the party-history source that covers the day.
 - No verdicts: which way a vote cut for our side is a signed judgement (5CA) or an automatic verdict from our settled positions, and no vote here has either yet.
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-co.yaml (which wins); it is what the vote did, never whose side it was on.
-- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; co-camara-comisiones read 2026-11-05 (332 row(s)); co-senado-comisiones read 2026-11-05 (224 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml). 147 row(s) named no listed member and are not shown.
-- Attendance: sittings from the parliament's own open data (src/attendance.py; co-asistencia read 2026-11-05 (from co_attendance (datos.gov.co 48i3-vuny))). Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
+- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; co-camara-comisiones read 2026-11-12 (333 row(s)); co-senado-comisiones read 2026-11-12 (226 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml). 148 row(s) named no listed member and are not shown.
+- Attendance: sittings from the parliament's own open data (src/attendance.py; co-asistencia read 2026-11-12 (from co_attendance (datos.gov.co 48i3-vuny))). Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.
