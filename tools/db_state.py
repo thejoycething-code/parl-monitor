@@ -396,11 +396,12 @@ def already_current(db=None, sidecar=None, pulled=None, log=print):
         return False
     try:
         with open(sidecar, encoding="utf-8") as handle:
-            want = (json.load(handle) or {}).get("sha256")
+            side = json.load(handle) or {}
         with open(pulled, encoding="utf-8") as handle:
             held = [ln.strip() for ln in handle if ln.strip()]
     except (OSError, ValueError):
         return False
+    want = side.get("sha256")
     if not want or not held or held[-1] != want:
         return False
     started = time.time()
@@ -410,6 +411,13 @@ def already_current(db=None, sidecar=None, pulled=None, log=print):
     if sha256(db) != local:
         log("  the working store does not hash to its record: pulling the published one")
         return False
+    # A publish of unchanged shards has the same store id but a new manifest
+    # (its own time), which is the live asset's digest: record it, store id
+    # last, or this copy's next push reads it as someone else's publish.
+    manifest = side.get("manifest_sha256")
+    if manifest and manifest not in held:
+        with open(pulled, "a", encoding="utf-8") as handle:
+            handle.write(manifest + "\n" + want + "\n")
     log("store already current (sha {0}, checked in {1:.0f}s): nothing to download."
         .format(want[:12], time.time() - started))
     return True

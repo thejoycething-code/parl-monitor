@@ -385,6 +385,25 @@ class ReviewFindingTests(ShardPublishTests):
             self.assertTrue(db_state.live_asset_is_ours(
                 held, [{"name": db_state.MANIFEST_ASSET, "digest": side["manifest_sha256"]}]))
 
+    def test_an_unchanged_republish_is_recorded_by_a_current_copy(self):
+        self.push()
+        os.makedirs(self.p("reader"))
+        other = self.p("reader", "other.db")          # its own folder: its own .store-local.json
+        _rc, first, pulled = self.pull_into(other)
+        import time
+        time.sleep(1.1)                               # a manifest records its second
+        self.push()                                   # nothing changed: same id, new manifest
+        side = db_state.read_sidecar(self.paths["SIDECAR"])
+        self.assertEqual(side["sha256"], first["sha256"])
+        self.assertNotEqual(side["manifest_sha256"], first["manifest_sha256"])
+        self.assertTrue(db_state.already_current(db=other, sidecar=self.paths["SIDECAR"],
+                                                 pulled=pulled, log=lambda *a: None))
+        held = open(pulled).read().split()
+        self.assertEqual(held[-2:], [side["manifest_sha256"], side["sha256"]])
+        with mock.patch("builtins.print"):
+            self.assertTrue(db_state.live_asset_is_ours(
+                held, [{"name": db_state.MANIFEST_ASSET, "digest": side["manifest_sha256"]}]))
+
     def test_gh_uploads_under_the_asset_name_not_the_file_name(self):
         path = self.p("core.db.gz")
         open(path, "wb").write(b"x")
