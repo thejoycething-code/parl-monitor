@@ -16,10 +16,10 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - RN (Renovación Nacional): 11 March 2022 to 10 March 2026 (the Cámara's militancias)
 - RN (Renovación Nacional): 11 March 2026 to 10 March 2030 (the Cámara's militancias)
 
-## Votes on our ground (100)
+## Votes on our ground (103)
 
-Recorded positions (100): “En Contra” 57, “Afirmativo” 32, “No Vota” 8, “Abstención” 3.
-By area (every vote): gender medicine and children: “Afirmativo” 4, “En Contra” 2; sex-based rights: “Afirmativo” 9, “En Contra” 3, “Abstención” 1; parental rights and education: “En Contra” 46, “Afirmativo” 13, “No Vota” 1; free speech and civil liberties: “No Vota” 2, “Afirmativo” 1; religious freedom: “Abstención” 1, “No Vota” 1; marriage and family: “Afirmativo” 2, “En Contra” 2, “No Vota” 2, “Abstención” 1; surrogacy and embryology: “No Vota” 2; prostitution and trafficking: “Afirmativo” 7, “En Contra” 4, “Abstención” 1, “No Vota” 1.
+Recorded positions (103): “En Contra” 57, “Afirmativo” 32, “No Vota” 11, “Abstención” 3.
+By area (every vote): gender medicine and children: “Afirmativo” 4, “En Contra” 2; sex-based rights: “Afirmativo” 9, “En Contra” 3, “No Vota” 2, “Abstención” 1; parental rights and education: “En Contra” 46, “Afirmativo” 13, “No Vota” 1; free speech and civil liberties: “No Vota” 2, “Afirmativo” 1; religious freedom: “Abstención” 1, “No Vota” 1; marriage and family: “No Vota” 3, “Afirmativo” 2, “En Contra” 2, “Abstención” 1; surrogacy and embryology: “No Vota” 2; prostitution and trafficking: “Afirmativo” 7, “En Contra” 4, “Abstención” 1, “No Vota” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 86 vote(s): with their party's majority 82, against it 4.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -27,6 +27,9 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 11 Nov 2026 | No Vota | RN (on the day, militancias) | Boletín N° 18702-05 de la diputada Schneider Emilia Part 10 - Cap 06 - Prog 01 "Trimestralmente, dentro de los treinta días siguientes al t… | marriage and family, tier 1 |
+| 10 Nov 2026 | No Vota | RN (on the day, militancias) | Boletín N° 18702-05 de la diputada Gazmuri Ana María Part 07 - Cap 02 - Prog 01 Indicación Para incorporar una glosa X nueva a la Partida 0… | sex-based rights, tier 2 |
+| 10 Nov 2026 | No Vota | RN (on the day, militancias) | Boletín N° 18702-05 de la diputada Gazmuri Ana María Part 03 - Cap 01 - Prog 01 - Sub 21 Para incorporar una glosa X nueva a la Partida 03,… | sex-based rights, tier 2 |
 | 27 Oct 2026 | No Vota | RN (on the day, militancias) | Boletín N° 18643-05 Votación de la indicación renovada de las diputadas Hassler y Serrano, para intercalar un nuevo numeral al artículo déc… | free speech and civil liberties, tier 2 |
 | 20 Oct 2026 | No Vota | RN (on the day, militancias) | Boletín N° 17535-25 Artículo 46 quinquies contenido en el numeral 8 del artículo 2 del proyecto con la indicación parlamentaria que agrega… | marriage and family, tier 2 |
 | 6 Oct 2026 | No Vota | RN (on the day, militancias) | Boletín N° 16948-07 Indicación renovada del diputado Marcos Barraza para agregar un inciso final nuevo al artículo 411 bis A del Código Pen… | prostitution and trafficking, tier 2 |
@@ -44,11 +47,8 @@ The latest 20:
 | 16 Jun 2026 | En Contra | RN (on the day, militancias) | Boletín N° 16857-07 Indicación de la diputada Urrutia y del diputado Salinas que reemplaza íntegramente los artículos 1 y 2 del proyecto. | prostitution and trafficking |
 | 16 Jun 2026 | Afirmativo | RN (on the day, militancias) | Boletín N° 16857-07 | prostitution and trafficking |
 | 21 Apr 2026 | En Contra | RN (on the day, militancias) | Boletín N° 18156-04 Artículo transitorio nuevo propuesto por la indicación renovada, del siguiente tenor: “Artículo transitorio.- Dentro de… | parental rights and education, tier 2 |
-| 21 Apr 2026 | En Contra | RN (on the day, militancias) | Boletín N° 18156-04 Indicación renovada que reemplaza el numeral 2) del artículo 5 del proyecto, por uno del siguiente tenor: “2) Incorpóre… | parental rights and education, tier 2 |
-| 21 Apr 2026 | En Contra | RN (on the day, militancias) | Boletín N° 18156-04 Artículo 87 ter, incorporado por el artículo 2 del proyecto, con la indicación renovada, que agrega un nuevo inciso seg… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, tier 2 |
-| 21 Apr 2026 | En Contra | RN (on the day, militancias) | Boletín N° 18156-04 Indicación renovada que sustituye el inciso final del artículo 16 J incorporado por el artículo 1 del proyecto, por uno… | marriage and family, tier 2 |
 
-80 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+83 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (4)
 
@@ -71,7 +71,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 75 of 109 sitting(s) (26 excused or with a reason given), 2026-01-05 to 2026-11-04.
+- **Plenary**: present at 75 of 112 sitting(s) (29 excused or with a reason given), 2026-01-05 to 2026-11-10.
 - **Salud**: attended 3 of 5 sitting(s) (1 excused or with a reason given), 2026-01-06 to 2026-03-03.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

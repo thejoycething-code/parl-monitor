@@ -8,7 +8,7 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 5 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Party history
 
@@ -32,18 +32,6 @@ Every vote:
 - **Committees:** Comisión Bicameral a que se refiere el artículo 153 de la Constitución Política de la República (Presidente); Comisión de Derechos Humanos, Nacionalidad y Ciudadanía (Integrante); Comisión de Economía (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
-
-## Declared interests (3)
-
-| Category | Interest | Function | Paid | Period |
-|---|---|---|---|---|
-| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: ASESORIAS E INVERSIONES ILIHUE LIMITADA; Cantidad / Porcentaje: 50; Giro registrado en SII: ASESORIAS E INVERSIONES; Fecha de adquisición: 18-11-1997; Valor Corriente en plazo o Valor Libro: 167.700.000; Gravámenes: NINGUNO; Tiene Calidad de Controlador: true |  |  |  |
-| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: INVERSIONES SALLY LIMITADA; Cantidad / Porcentaje: 11; Giro registrado en SII: ASESORIAS E INVERSIONES; Fecha de adquisición: 22-04-2008; Valor Corriente en plazo o Valor Libro: 6.000.000; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
-| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: INVERSIONES WALKER Y COMPAÑIA; Cantidad / Porcentaje: 11; Giro registrado en SII: ASESORIAS E INVERSIONES; Fecha de adquisición: 31-03-2000; Valor Corriente en plazo o Valor Libro: 14.000.000; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
-
-From the member's own Declaración de Intereses y Patrimonio of 17 March 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1649855).
-
-The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

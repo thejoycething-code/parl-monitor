@@ -8,7 +8,7 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 5 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Party history
 
@@ -32,17 +32,6 @@ Every vote:
 - **Committees:** Comisión de Régimen Interior (Integrante); Comisión de Relaciones Exteriores (Integrante); Comisión Especial de Zonas Extremas y Territorios Especiales (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
-
-## Declared interests (2)
-
-| Category | Interest | Function | Paid | Period |
-|---|---|---|---|---|
-| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: BENEFICENCIA; Rubro o Área o Tipo de actividad: MIEMBRO; Objeto de la Entidad: BOMBEROS; Naturaleza del vínculo: SOCIO HONORARIO |  |  |  |
-| Comunidades, sociedades, empresas en el extranjero | Título (derecho o acción): ACCION; Nombre o Razón Social: YPARK; País: ESPAÑA; Cantidad / Porcentaje: 773550; Fecha de adquisición: 24-04-2017; Valor Corriente en plazo o Valor Libro: 1.247.441.674; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
-
-From the member's own Declaración de Intereses y Patrimonio of 28 March 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1708894).
-
-The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

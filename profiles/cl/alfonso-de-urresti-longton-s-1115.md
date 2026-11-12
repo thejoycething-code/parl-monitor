@@ -8,7 +8,7 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 5 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Party history
 
@@ -32,18 +32,6 @@ Every vote:
 - **Committees:** Comisión Bicameral a que se refiere el artículo 153 de la Constitución Política de la República (Integrante); Comisión de Agricultura (Integrante); Comisión de Cultura, Patrimonio, Artes, Deportes y Recreación (Presidente); Comisión de Medio Ambiente, Cambio Climático y Bienes Nacionales (Integrante); Comisión de Obras Públicas (Integrante); Comisión Especial Mixta de Presupuestos (Integrante); Comisión Grupo Bicameral de Transparencia (Integrante); Comisión Segunda Subcomisión Mixta de Presupuestos (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
-
-## Declared interests (3)
-
-| Category | Interest | Function | Paid | Period |
-|---|---|---|---|---|
-| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: BENEFICENCIA; Rubro o Área o Tipo de actividad: BOMBEROS; Objeto de la Entidad: BOMBEROS; Naturaleza del vínculo: VOLUNTARIO |  |  |  |
-| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: BENEFICENCIA; Rubro o Área o Tipo de actividad: SOCIAL; Objeto de la Entidad: AYUDA SOCIAL; Naturaleza del vínculo: SOCIO |  |  |  |
-| Otras Fuentes de conflicto de intereses | Otras fuentes: SOCIO UNIVERSIDAD AUSTRAL DE CHILE; Observaciones: SOCIO DE INSTITUCIÓN EDUCACIONAL SIN FINES DE LUCRO A TRAVÉS DE CUOTA SOCIAL ANUAL DE 2 UF |  |  |  |
-
-From the member's own Declaración de Intereses y Patrimonio of 31 March 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1759989).
-
-The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

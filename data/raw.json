@@ -3466,10 +3466,15 @@
       "sha256": "0dc6ca6f1ccf20198f187b3936a936eb513e6212e0669df9dd8c0dec6b9840f3"
     },
     "2026-11-12": {
-      "bytes": 110964974,
+      "bytes": 111453480,
       "feeds": [
         "attendance",
         "bills",
+        "cl-agenda",
+        "cl-bcn",
+        "cl-govdocs",
+        "cl-resolutions",
+        "cl-rollcalls",
         "committee",
         "committees",
         "edm",
@@ -3497,11 +3502,11 @@
         "whatson",
         "wms"
       ],
-      "files": 1199,
-      "parts": 4,
+      "files": 1252,
+      "parts": 5,
       "published_by": "local",
-      "published_utc": "2026-11-12T10:10:42Z",
-      "sha256": "9475b3c3daff405cc5d367811019a999ba7c80a6adc97ede4e3deccdc5d45e9e"
+      "published_utc": "2026-11-12T10:32:01Z",
+      "sha256": "1dd9a9e63d3d720a3c2a60181e5058e72a76eb2445a2148ddd3d0d42fe17b692"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
