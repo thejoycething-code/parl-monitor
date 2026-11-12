@@ -39,13 +39,18 @@ LANGUAGE = "en"
 CURRENT_SESSION = base.CURRENT_SESSION
 
 _BODY = re.compile(r'<div class="hsd_body">', re.I)
+# Before 2012 the sitting is a WordPerfect page inside the node's text field,
+# labels in plain text ("MR. SPEAKER: Order.", "HON. DARRELL DEXTER (The
+# Premier): ..."), headings in <STRONG> (12 November 2026).
+_OLD_BODY = re.compile(r'field-name-field-order-text[^>]*>', re.I)
 _BLOCK = re.compile(r"<table\b.*?</table>|<p\b([^>]*)>(.*?)</p>", re.S | re.I)
 _LINKED = re.compile(
-    r'^\s*(?:<a\s+name="?[^">]*"?\s*>\s*</a>\s*)*<a href="(?:https://nslegislature\.ca)?'
+    r'^\s*(?:<a\s+name="?[^">]*"?\s*>\s*(?:</a>\s*)?)*<a href="(?:https://nslegislature\.ca)?'
     r'/members/(profiles/([^"/]+)|speaker/?|[^"]*)"[^>]*>(.*?)</a>(.*)$', re.S | re.I)
 _NAV = re.compile(r'^(?:\s*<a href="#[^"]*"[^>]*>[^<]*</a>)*\s*:\s*', re.S | re.I)
 _PLAIN = re.compile(r"^\s*((?:THE |HON\. |MR\. |MS\. |MRS\. |DR\. )?[A-Z][A-Z.'\- ]{2,60}"
                     r"(?:\s*\([^()]{1,80}\))?)\s*:\s*(.+)$", re.S)
+_MEMO_WORDS = {"DATE", "TO", "FROM", "RE", "SUBJECT", "ATTENTION", "CC", "TIME", "PLACE"}
 _PAGE = re.compile(r"^\s*\[?\s*Page \d+\s*\]?\s*$", re.I)
 _TIME = re.compile(r"^\s*\[?\s*\d{1,2}:\d{2}\s*[ap]\.?\s*m\.?\s*\]?\s*$", re.I)
 # A subject: a colon, " - ", a resolution or a bill. Members' statements and
@@ -62,8 +67,9 @@ def _is_rubric(text):
 
 def parse_day(html):
     """(turns, {clean label: slug}) from one sitting's page."""
-    m = _BODY.search(html or "")
+    m = _BODY.search(html or "") or _OLD_BODY.search(html or "")
     body = (html or "")[m.end():] if m else ""
+    body = re.sub(r"(?i)<(/?)strong\b[^>]*>", r"<\1b>", body)
     blocks, slugs = [], {}
     started = False                                # past the masthead (centred, before any turn)
     for blk in _BLOCK.finditer(body):
@@ -98,6 +104,8 @@ def parse_day(html):
                 blocks.append(("subject", text, sp.bill_number(text)))
             continue
         plain = _PLAIN.match(text)
+        if plain and plain.group(1).strip() in _MEMO_WORDS:
+            plain = None               # a tabled letter's "DATE: ..." (written answers, 2010)
         if plain:
             started = True
             blocks.append(("label", plain.group(1).strip(), plain.group(2).strip()))
