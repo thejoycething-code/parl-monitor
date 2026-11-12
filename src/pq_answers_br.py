@@ -102,6 +102,13 @@ _CLITIC = re.compile(r"([a-zà-ÿ])-\s*\n\s*((?:me|te|se|lhes?|nos|vos|[ln]?[oa]
 _HYPHEN = re.compile(r"([a-zà-ÿ])-\n([a-zà-ÿ])")
 
 
+# A PDF over BIG_PDF bytes is archived only when it gives under MIN_TEXT
+# characters of text, or more than the store keeps (pq_answers.TEXT_CHARS:
+# the stored text is then cut), see _pdf.
+BIG_PDF = 5 * 1000 * 1000
+MIN_TEXT = 1000
+
+
 def pdf_text(data):
     """The words of a PDF, or '' (never raises). pypdf, as src/de_btp.py."""
     try:
@@ -212,10 +219,26 @@ class BrazilReader(pq_answers.Reader):
         return (self.client.get_json(API + path, FEED, slug) or {}).get("dados")
 
     def _pdf(self, url, slug):
-        data = self.client.get_bytes(url, FEED, slug)
-        if not data or not data[:5].startswith(b"%PDF"):
-            raise ValueError("not a PDF")
-        return pdf_text(data)
+        """The PDF's text. Archived as always, except a big PDF whose text we
+        read (12 November 2026, Chris: "If we're storing the Brazil text, you
+        can delete the RAW files once the text is stored"): reply letters
+        reach 76 MB as page scans, 594 MB of the archive in 48 files. A scan
+        that gives little or no text, or more than the store keeps, is still
+        archived whole, since it is then our only full copy; the store keeps
+        every answer's link to the original."""
+        data = self.client.get_bytes(url, FEED, slug, archive=False)
+        try:
+            if not data or not data[:5].startswith(b"%PDF"):
+                raise ValueError("not a PDF")
+            text = pdf_text(data)
+        except Exception:
+            if data:
+                self.client.archive(data, FEED, slug)
+            raise
+        n = len((text or "").strip())
+        if len(data) <= BIG_PDF or n < MIN_TEXT or n >= pq_answers.TEXT_CHARS:
+            self.client.archive(data, FEED, slug)
+        return text
 
     def fetch(self, row):
         key = str(row["key"])

@@ -201,3 +201,42 @@ class Candidates(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class BigPdfArchiveTests(unittest.TestCase):
+    """A big reply PDF goes to the raw archive only when its text could not
+    be read (12 November 2026, Chris)."""
+
+    class Client:
+        def __init__(self, data):
+            self.data, self.archived = data, []
+
+        def get_bytes(self, url, feed, slug, archive=True):
+            assert archive is False
+            return self.data
+
+        def archive(self, raw, feed, slug):
+            self.archived.append(slug)
+
+    def run_pdf(self, data, text):
+        client = self.Client(data)
+        orig = br.pdf_text
+        br.pdf_text = lambda d: text
+        try:
+            got = br.BrazilReader(client)._pdf("https://x/y?codteor=1", "ric-resp-1-1")
+        finally:
+            br.pdf_text = orig
+        return got, client.archived
+
+    def test_the_rule(self):
+        big, small = b"%PDF-" + b"x" * (5 * 1000 * 1000), b"%PDF-small"
+        words = "Senhor Presidente, " * 100
+        self.assertEqual(self.run_pdf(big, words), (words, []))                  # read: not kept
+        self.assertEqual(self.run_pdf(big, "")[1], ["ric-resp-1-1"])            # a scan: kept
+        self.assertEqual(self.run_pdf(big, "x" * 415)[1], ["ric-resp-1-1"])     # barely read: kept
+        self.assertEqual(self.run_pdf(big, "x" * pa.TEXT_CHARS)[1], ["ric-resp-1-1"])   # cut: kept
+        self.assertEqual(self.run_pdf(small, words)[1], ["ric-resp-1-1"])       # small: kept
+        client = self.Client(b"<html>")
+        with self.assertRaises(ValueError):
+            br.BrazilReader(client)._pdf("https://x/y", "ric-resp-1-1")
+        self.assertEqual(client.archived, ["ric-resp-1-1"])                    # not a PDF: kept
