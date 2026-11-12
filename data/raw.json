@@ -3466,7 +3466,7 @@
       "sha256": "0dc6ca6f1ccf20198f187b3936a936eb513e6212e0669df9dd8c0dec6b9840f3"
     },
     "2026-11-12": {
-      "bytes": 45691769,
+      "bytes": 45819048,
       "feeds": [
         "attendance",
         "bills",
@@ -3474,6 +3474,7 @@
         "committees",
         "edm",
         "hansard",
+        "legislation-gov-uk",
         "member-intel",
         "member-service",
         "nl-agenda",
@@ -3492,10 +3493,11 @@
         "whatson",
         "wms"
       ],
-      "files": 425,
+      "files": 428,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-12T07:38:55Z",
-      "sha256": "b960abf07fc202d947c14bcee65069353e3124fc6a1bc0900c62304ec1b45b9f"
+      "published_utc": "2026-11-12T07:45:14Z",
+      "sha256": "0d030274764c6d5b93a29ec7d3be3bd244ab69678438a31a20dae090758b8182"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
