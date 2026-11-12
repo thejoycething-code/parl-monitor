@@ -151,7 +151,10 @@ if os.environ["ONE_OFF"] == "on-closure":
 else:
     # A "totals only" division (a dilatory motion: no names printed
     # anywhere) is untrusted by design; re-reading it changes nothing.
-    where = "positions_ok = 0 and coalesce(tally_note, '') not like 'totals only%'"
+    # An asterisked division (one member's vote unknown, trusted for the
+    # printed names) is still owed: a re-read may settle the missing name.
+    where = ("((positions_ok = 0 and coalesce(tally_note, '') not like 'totals only%') "
+             "or (positions_ok = 1 and tally_note like '*%'))")
     if os.environ["ONE_OFF"] == "on-untrusted":
         where += " and date >= '2025-01-01'"
 marks = ",".join("?" * len(provs))
