@@ -764,13 +764,17 @@ def install_download(got_path, db=None, sidecar=None, pulled=None, log=print,
 
 def table_counts(path=None):
     """{table: rows} for every table in the store, not only db.TABLES: the
-    campaign-alignment and Looker tables live here too and are as easy to lose."""
+    campaign-alignment and Looker tables live here too and are as easy to lose.
+    Views count too: an interned vote table (src/vote_intern.py) is a view
+    under its old name, and its rows must not look lost."""
     import sqlite3
     conn = sqlite3.connect("file:{0}?mode=ro".format(path or DB), uri=True)
     try:
         names = [r[0] for r in conn.execute(
-            "SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%'")]
-        return {n: conn.execute('SELECT count(*) FROM "{0}"'.format(n)).fetchone()[0] for n in names}
+            "SELECT name FROM sqlite_master WHERE type IN ('table', 'view') "
+            "AND name NOT LIKE 'sqlite_%'")]
+        import store_shards
+        return {n: store_shards._count(conn, n) for n in names}
     finally:
         conn.close()
 

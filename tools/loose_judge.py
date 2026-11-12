@@ -62,7 +62,7 @@ def _db_path(arg):
 
 
 def _has(conn, table):
-    return conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?", (table,)).fetchone() is not None
+    return conn.execute("SELECT 1 FROM sqlite_master WHERE type IN ('table', 'view') AND name=?", (table,)).fetchone() is not None
 
 
 def pending(conn, labels=None):

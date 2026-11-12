@@ -342,7 +342,7 @@ def source_changed(ctx, day, note):
         return False
     if not ctx.allowed(day["url"]):
         return False
-    ctx.client.get_bytes(day["url"], ctx.feed, "hansard-check-{0}".format(day["key"]), first_bytes=1)
+    ctx.client.get_bytes(day["url"], getattr(ctx, "raw_feed", ctx.feed), "hansard-check-{0}".format(day["key"]), first_bytes=1)
     low = {str(k).lower(): v for k, v in (getattr(ctx.client, "last_headers", None) or {}).items()}
     now_size = None
     cr = re.search(r"/(\d+)\s*$", str(low.get("content-range") or ""))

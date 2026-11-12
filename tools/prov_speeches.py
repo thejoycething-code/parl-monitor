@@ -115,7 +115,7 @@ def run(conn, client, prov, session=None, since=None, until=None, limit=None,
             datetime.date.today() - datetime.timedelta(days=sp.DEFAULT_WINDOW_DAYS)).isoformat()
     if all_sessions and not since:
         raise SystemExit("prov-speeches: --all-sessions needs --since (the backfill's first day)")
-    ctx = Context(conn, client, prov, feed=sp.feed(prov), since=since, until=until, limit=limit,
+    ctx = Context(conn, client, prov, feed=sp.feed(prov), raw_feed="prov-" + prov, since=since, until=until, limit=limit,
                   budget=budget or drain.Budget(budget_seconds), dry_run=dry_run, refresh=refresh, log=log)
     tax = pc.load_french_taxonomy(prov) if reader.LANGUAGE == "fr" else pc.load_taxonomy()
     wl = pc.load_watchlist(prov)

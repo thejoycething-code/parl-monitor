@@ -2505,7 +2505,9 @@ TABLES = (
     "it_members",
     "it_bills",
     "it_divisions",
-    "it_votes",
+    "it_votes",           # a view since 12 November 2026 (src/vote_intern.py) ...
+    "it_votes_n",         # ... over these numbers
+    "it_vote_keys",       # ... and this dictionary of Italy's vote strings
     # IT3 (12 October 2026): the regional councils (tools/it_regions.py).
     "it_reg_acts",
     # The Senate's amendment texts (12 October 2026, tools/it_senato_amendments.py).

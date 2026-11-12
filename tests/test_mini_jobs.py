@@ -255,3 +255,33 @@ class OntarioReReadDaysTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SundayPullDeadlineTests(unittest.TestCase):
+    """12 November 2026: the Sunday pull hit JOB_TIMEOUT before publishing on
+    1 and 8 November. Every collection step runs through step(), which stops
+    it before the deadline, so the publish at the end always runs."""
+
+    def test_every_step_is_bounded_and_the_publish_is_not(self):
+        src = open(os.path.join(ROOT, "jobs", "sunday-pull.sh"), encoding="utf-8").read()
+        body = src[src.index('echo "Pulling for week'):src.index("python3 tools/raw_state.py --push")]
+        for line in body.splitlines():
+            code = line.split("#", 1)[0].strip()
+            if "python3 " in code:
+                self.assertTrue(code.startswith("step "), line)
+        self.assertIn('DEADLINE=$(( ${JOB_TIMEOUT:-5400} - PUBLISH_SECONDS ))', src)
+        self.assertIn('perl tools/timelimit.pl "$left" "$@"', src)
+        tail = src[src.index("python3 tools/raw_state.py --push"):]
+        self.assertIn("python3 tools/db_state.py --push || rc=1", tail)
+        self.assertNotIn("step ", tail)
+
+    def test_step_stops_a_slow_command_and_skips_the_rest(self):
+        import subprocess
+        src = open(os.path.join(ROOT, "jobs", "sunday-pull.sh"), encoding="utf-8").read()
+        fn = src[src.index("step() {"):src.index("\n}\n", src.index("step() {")) + 3]
+        script = ("cd {0}\nrc=0\nPUBLISH_SECONDS=0\nDEADLINE=61\n".format(ROOT) + fn +
+                  "step sleep 2\necho first=$rc\nstep true\necho after=$rc\n")
+        out = subprocess.run(["bash", "-c", script], capture_output=True, text=True, timeout=60).stdout
+        self.assertIn("first=0", out)                       # ran inside the time
+        self.assertIn("out of time, left for next Sunday: true", out)
+        self.assertIn("after=1", out)

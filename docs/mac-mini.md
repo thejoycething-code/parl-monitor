@@ -1190,3 +1190,30 @@ Chris: "Add a same-day second pass for the EU". `jobs/eu-second-pass.sh` runs Sa
 - **Narrower runs:** `BIOS_ONLY=pl,fr` (country codes), `BIOS_LIMIT=20` (Wikipedia summaries this run).
 - **Monthly:** the 5th, 15:00 London (`ops/launchd/net.citizengo.parlmonitor.country-bios.plist`, time limit 2 hours). Install on the Mini after merge: `cp ops/launchd/net.citizengo.parlmonitor.country-bios.plist ~/Library/LaunchAgents/` then `launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.country-bios.plist`. The site shows a run's result at the next deploy (the Monday publish).
 - **No workflow, no heartbeat:** it reads the store and never writes it. A member's entry is only ever replaced, so a country or chamber whose pull fails keeps last run's entries (`[gap] bios` lines say which).
+
+## Vote tables stored as numbers, once by hand (12 November 2026, branch `claude/project-thread-2rdixy`)
+
+Chris's efficiency list, item 5. `src/vote_intern.py` stores a vote table as
+integers pointing into one dictionary of the country's strings
+(`<table>_n` and `<cc>_vote_keys`), and keeps the old name as a VIEW with the
+old columns, so readers are untouched; INSTEAD OF triggers let the writers'
+INSERT / INSERT OR REPLACE / DELETE work as before (an UPDATE fails loudly).
+Italy's `it_votes` first. Measured on the 11 November store: it_votes plus its
+member index 286 MB -> 110 MB, the "it" shard 22 MB compressed; the
+conversion takes about 50 s. A full read of the view is slower (12 s against
+3 s for 3.9 million rows); lookups by vote or member are as fast as before.
+Publish row checks count the number table, not the view.
+
+- **`jobs/votes-intern.sh`, run once by hand, not scheduled:**
+  `tools/votes_intern.py --dry-run`, then `tools/votes_intern.py` (one
+  transaction per table, every row read back through the view and compared by
+  sha256 in key order, then VACUUM), then `db_state.py --push`. Heartbeat
+  "Votes intern" (`tools/coverage.py` ON_DEMAND). Idempotent.
+
+      cd ~ && nohup ~/runner/parl-monitor/tools/mini_run.sh votes-intern \
+        >> ~/runner/logs/votes-intern.log 2>&1 &
+
+- A store built from scratch is already in the new form (`src/it_store.py`).
+  Shards carry the view and its triggers in the country's shard
+  (`tools/store_shards.py`); the MCP sync copies the view under its old name
+  and leaves the number table and dictionary out (`tools/mcp_sync.py`).

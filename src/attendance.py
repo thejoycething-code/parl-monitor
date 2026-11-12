@@ -1385,7 +1385,7 @@ def fetch_br(conn, client, today, log=print, years=None, **_):
 
 
 def _has(conn, table):
-    return bool(conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?",
+    return bool(conn.execute("SELECT 1 FROM sqlite_master WHERE type IN ('table', 'view') AND name=?",
                              (table,)).fetchone())
 
 

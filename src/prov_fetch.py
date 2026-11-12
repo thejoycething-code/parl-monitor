@@ -293,11 +293,18 @@ class Context:
     def __init__(self, conn, client, prov, feed=None, since=None, until=None,
                  limit=None, budget=None, dry_run=False, refresh=False, log=print,
                  robots=True, robots_cache_dir=AUTO, robots_sleep=None, robots_clock=None,
-                 robots_now=None):
+                 robots_now=None, raw_feed=None):
         self.conn = conn
         self.client = client
         self.prov = prov
         self.feed = feed or "prov-" + prov
+        # The raw archive's feed, when it is not the gap feed (12 November
+        # 2026): the speeches reader (feed prov-<code>-speeches, for its gaps)
+        # fetches the same Hansard days as the vote collector, and archiving
+        # them under its own feed kept every transcript twice (about 1 GB a
+        # copy). It passes raw_feed="prov-<code>", so the second fetch of a day
+        # rewrites the same file. Every other caller archives under its feed.
+        self._raw_feed = raw_feed
         self.since = since
         self.until = until
         self.limit = limit
@@ -366,7 +373,7 @@ class Context:
             # timeouts and dropped connections, and falls back to a copy read
             # in the last 24 hours. See its docstring and docs/robots-runtime.md.
             text, unreachable = read_robots(
-                self.client, parts.scheme, host, self.feed, log=self.log,
+                self.client, parts.scheme, host, self.raw_feed, log=self.log,
                 budget=getattr(self, "budget", None),
                 cache_dir=getattr(self, "robots_cache_dir", AUTO),
                 sleep=getattr(self, "robots_sleep", None),
@@ -446,11 +453,15 @@ class Context:
             return False
         return True
 
+    @property
+    def raw_feed(self):
+        return self.__dict__.get("_raw_feed") or self.feed
+
     def text(self, url, slug, encoding=None, archive=False):
         if not self._guard(url):
             return None
         try:
-            return self.client.get_text(url, self.feed, slug, archive=archive,
+            return self.client.get_text(url, self.raw_feed, slug, archive=archive,
                                         fallback_encoding=encoding)
         except FetchError as exc:
             self.gap("{0}: {1}".format(url, exc.cause))
@@ -460,7 +471,7 @@ class Context:
         if not self._guard(url):
             return None
         try:
-            return self.client.get_bytes(url, self.feed, slug, archive=archive)
+            return self.client.get_bytes(url, self.raw_feed, slug, archive=archive)
         except FetchError as exc:
             self.gap("{0}: {1}".format(url, exc.cause))
             return None
@@ -470,7 +481,7 @@ class Context:
         if not self._guard(url):
             return None
         try:
-            return self.client.post_form(url, fields, self.feed, slug)
+            return self.client.post_form(url, fields, self.raw_feed, slug)
         except FetchError as exc:
             self.gap("{0} (form post): {1}".format(url, exc.cause))
             return None
@@ -479,7 +490,7 @@ class Context:
         if not self._guard(url):
             return None
         try:
-            return self.client.post_json(url, body, self.feed, slug)
+            return self.client.post_json(url, body, self.raw_feed, slug)
         except (FetchError, ValueError) as exc:
             self.gap("{0}: {1}".format(url, getattr(exc, "cause", exc)))
             return None

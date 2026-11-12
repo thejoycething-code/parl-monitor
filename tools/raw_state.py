@@ -76,6 +76,18 @@ overlap, so the digest over every part is still the folder's. Anything else
 (a changed file, a folder another writer moved, more than MAX_PARTS parts)
 sends the folder whole, as before, which also drops the add-on parts.
 
+LOCAL RETENTION (12 November 2026, Chris: "Do 1 and 2"). The Mini held every
+day folder since August (12 GB, 95 folders) on top of the published copy.
+With RAW_KEEP_DAYS=N in the environment (the Mini's ~/runner/env), a push
+then trims each day folder older than N days, once it is fully published
+(its local digest is the sidecar's), down to the files of KEEP_FEEDS: the
+history readers glob across day folders (data/raw/*/<feed>_*). The rest stays
+on the release only. A trimmed folder is recorded in data/.raw-partial.json
+("pruned"), so a push leaves its published copy alone and a pull does not
+fetch it back. Unset RAW_KEEP_DAYS and the next pull restores every folder
+whole. Undated folders (member-photos) and the test fixtures (KEEP_FOLDERS)
+are never trimmed. Nothing is deleted from the release.
+
 Auth. As tools/db_state.py: `gh` on Actions and wherever it is installed,
 else the REST API with `github_token` from config/secrets.yaml.
 """
@@ -114,6 +126,19 @@ INDEX = os.path.join(ROOT, "data", ".raw-index.json")
 # A folder gathers at most this many parts; past it, the next push republishes
 # it whole (in as few parts as fit), which also drops the add-ons.
 MAX_PARTS = 32
+# Local retention (see LOCAL RETENTION above). The feeds a reader globs across
+# every day folder: src/stance.py (pq_, hansard_, edm_), src/uk_vote_pages.py
+# and src/trackerledger.py (division_, hansard-division_), src/ingest/pqs.py,
+# src/quotes.py, src/ingest/ni_hansard.py (niassembly_hansard-),
+# src/ca_member_derived.py (ca-committees_, ca-secleg-regs_), tools/retag_items.py
+# (eu-texts_), tools/backfill_whatson.py (whatson_), Slovakia's bill documents
+# (sk-rollcalls_doc-), and the GitHub runners' --feeds lists (committee_,
+# holyrood_, senedd_).
+KEEP_FEEDS = ("hansard_", "hansard-division_", "pq_", "edm_", "division_", "committee_",
+              "holyrood_", "senedd_", "whatson_", "eu-texts_", "niassembly_hansard-",
+              "ca-committees_", "ca-secleg-regs_", "sk-rollcalls_doc-")
+# Never trimmed: the frozen fixtures the suite and the deploy read.
+KEEP_FOLDERS = ("2026-08-01", "2026-09-03")
 REPO = "thejoycething-code/parl-monitor"
 TAG = "raw-archive"
 # GitHub's release-asset limit is 2 GiB; keep a margin for the tar headers.
@@ -695,12 +720,16 @@ def pull(log=print, since_days=None, today=None, include=None, feeds=None):
                 since_days, len(whole), len(filtered), ",".join(feeds or []) or "no feeds",
                 len(skipped)))
     partial = load_partial()
+    keep_days = keep_days_env()
     partial_files = 0
     tmp = tempfile.mkdtemp(prefix="raw-pull-")
     try:
         for folder in whole + filtered:
             meta = side[folder]
             path = os.path.join(RAW, folder)
+            if keep_days is not None and is_pruned(partial.get(folder), meta["sha256"], path):
+                kept += 1                               # trimmed here on purpose: stays so
+                continue
             if os.path.isdir(path) and folder_digest(path)[0] == meta["sha256"]:
                 kept += 1
                 _hold(folder, meta["sha256"])
@@ -839,8 +868,12 @@ def push(log=print):
             # uploading it REPLACED them: 577 CI files of 2026-09-29 were
             # clobbered by a laptop folder of 3,121 before this was caught.
             # The only safe skip is a copy this checkout itself published.
+            # A TRIMMED folder (LOCAL RETENTION) is never a superset of what
+            # this checkout published, so it always merges first: uploading
+            # it as it stands would replace the whole with the history feeds.
             if (published_sha and digest != published_sha
-                    and published_sha not in held.get(folder, [])):
+                    and (published_sha not in held.get(folder, [])
+                         or (rec and rec.get("pruned")))):
                 meta = theirs.get(folder) if remote else side["folders"].get(folder)
                 try:
                     dest = download_parts(folder, parts_of(meta), tmp)
@@ -940,6 +973,9 @@ def push(log=print):
         shutil.rmtree(tmp, ignore_errors=True)
     write_sidecar(side)
     save_index({k: v for k, v in index.items() if k in side["folders"]})
+    keep_days = keep_days_env()
+    if keep_days is not None:
+        prune_local(side["folders"], partial, keep_days, log=log)
     if partial or os.path.exists(PARTIAL):
         save_partial(partial)
     log("raw archive published: {0} folder(s) uploaded ({5} as add-ons), {1} unchanged, "
@@ -952,6 +988,64 @@ def push(log=print):
             "published.".format(oversized))
         return 1
     return 0
+
+
+def keep_days_env(environ=None):
+    """RAW_KEEP_DAYS as a whole number of days, or None (retention off)."""
+    value = ((os.environ if environ is None else environ).get("RAW_KEEP_DAYS") or "").strip()
+    if not value:
+        return None
+    try:
+        n = int(value)
+    except ValueError:
+        return None
+    return n if n >= 1 else None
+
+
+def is_pruned(rec, published_sha, path):
+    """A folder this copy trimmed, still exactly as trimmed, of the digest
+    still published."""
+    return bool(rec and rec.get("pruned") and rec.get("sha256") == published_sha
+                and os.path.isdir(path) and local_sizes(path) == rec.get("files"))
+
+
+def prune_local(published, partial, keep_days, today=None, log=print, raw=None):
+    """Trim each fully published day folder older than keep_days to the
+    KEEP_FEEDS files (LOCAL RETENTION in the docstring). Records each in
+    `partial` (the caller saves it). Returns (folders trimmed, bytes freed)."""
+    raw = raw or RAW
+    today = today or datetime.date.today()
+    cutoff = today - datetime.timedelta(days=keep_days)
+    keep = feed_patterns(KEEP_FEEDS)
+    trimmed = freed = 0
+    for folder in local_folders(raw):
+        try:
+            day = datetime.date.fromisoformat(folder)
+        except ValueError:
+            continue                                    # undated: member-photos and the like
+        if day >= cutoff or folder in KEEP_FOLDERS:
+            continue
+        sha = (published.get(folder) or {}).get("sha256")
+        path = os.path.join(raw, folder)
+        rec = partial.get(folder)
+        if not sha or (rec and rec.get("sha256") == sha):
+            continue                                    # unpublished, or already held in part
+        if folder_digest(path)[0] != sha:
+            log("  [retention] {0}: not as published; kept whole until a push sends it".format(folder))
+            continue
+        for rel in list(_files(path)):
+            if matches(rel, keep):
+                continue
+            full = os.path.join(path, rel)
+            freed += os.path.getsize(full)
+            os.remove(full)
+        partial[folder] = {"sha256": sha, "files": local_sizes(path), "pruned": today.isoformat()}
+        trimmed += 1
+    if trimmed:
+        log("  retention: {0} day folder(s) older than {1} days trimmed to the history feeds, "
+            "{2:.2f} GB freed here (the release keeps them whole)".format(
+                trimmed, keep_days, freed / 1e9))
+    return trimmed, freed
 
 
 def since_days_arg(argv):

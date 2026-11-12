@@ -711,7 +711,7 @@ def _ca_authored(conn, wl):
 # tools/make_eu_5ca.py), matched by name and country.
 
 def _has_table(conn, name):
-    return bool(_rows(conn, "SELECT 1 FROM sqlite_master WHERE type='table' AND name=?", (name,)))
+    return bool(_rows(conn, "SELECT 1 FROM sqlite_master WHERE type IN ('table', 'view') AND name=?", (name,)))
 
 
 def _eu_members(conn):

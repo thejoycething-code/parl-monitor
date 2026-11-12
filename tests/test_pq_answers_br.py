@@ -84,7 +84,7 @@ def reader_for(tram, detail=None, pdfs=None):
         "/proposicoes/2629450/tramitacoes": tram})
     r = br.make_reader(client)
     pdfs = pdfs if pdfs is not None else {"3140216": REQUEST_PDF, "3167304": REPLY_PDF}
-    r._pdf = lambda url, slug: pdfs[url.rsplit("=", 1)[-1]]
+    r._pdf = lambda url, slug, before=0: pdfs[url.rsplit("=", 1)[-1]]
     return r
 
 
@@ -201,3 +201,51 @@ class Candidates(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class BigPdfArchiveTests(unittest.TestCase):
+    """A big reply PDF goes to the raw archive only when its text could not
+    be read (12 November 2026, Chris)."""
+
+    class Client:
+        def __init__(self, data):
+            self.data, self.archived = data, []
+
+        def get_bytes(self, url, feed, slug, archive=True):
+            assert archive is False
+            return self.data
+
+        def archive(self, raw, feed, slug):
+            self.archived.append(slug)
+
+    def run_pdf(self, data, text):
+        client = self.Client(data)
+        orig = br.pdf_text
+        br.pdf_text = lambda d: text
+        try:
+            got = br.BrazilReader(client)._pdf("https://x/y?codteor=1", "ric-resp-1-1")
+        finally:
+            br.pdf_text = orig
+        return got, client.archived
+
+    def test_the_rule(self):
+        big, small = b"%PDF-" + b"x" * (5 * 1000 * 1000), b"%PDF-small"
+        words = "Senhor Presidente, " * 100
+        self.assertEqual(self.run_pdf(big, words), (words, []))                  # read: not kept
+        self.assertEqual(self.run_pdf(big, "")[1], ["ric-resp-1-1"])            # a scan: kept
+        self.assertEqual(self.run_pdf(big, "x" * 415)[1], ["ric-resp-1-1"])     # barely read: kept
+        self.assertEqual(self.run_pdf(big, "x" * pa.TEXT_CHARS)[1], ["ric-resp-1-1"])   # cut: kept
+        self.assertEqual(self.run_pdf(small, words)[1], ["ric-resp-1-1"])       # small: kept
+        # Read whole, but the answer already holds text: together they are cut.
+        client = self.Client(big)
+        orig = br.pdf_text
+        br.pdf_text = lambda d: words
+        try:
+            br.BrazilReader(client)._pdf("https://x/y", "ric-resp-1-2", before=pa.TEXT_CHARS - 10)
+        finally:
+            br.pdf_text = orig
+        self.assertEqual(client.archived, ["ric-resp-1-2"])
+        client = self.Client(b"<html>")
+        with self.assertRaises(ValueError):
+            br.BrazilReader(client)._pdf("https://x/y", "ric-resp-1-1")
+        self.assertEqual(client.archived, ["ric-resp-1-1"])                    # not a PDF: kept

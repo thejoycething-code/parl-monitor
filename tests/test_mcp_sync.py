@@ -142,6 +142,27 @@ class StoreSideTests(unittest.TestCase):
         # api_spend and looker_campaigns stay in the store but never reach the MCP.
         self.assertEqual(mcp_sync.store_tables(self.store), ["t"])
 
+    def test_interned_votes_reach_the_mcp_as_the_old_table(self):
+        """src/vote_intern.py: it_votes is a view over numbers; the MCP gets
+        it under its own name, in text, keyed and indexed as before, and
+        never sees the number table or the dictionary."""
+        from src import vote_intern
+        c = sqlite3.connect(self.path)
+        vote_intern.ensure(c, vote_intern.IT_VOTES)
+        c.execute("INSERT INTO it_votes VALUES ('camera-1', 'C:1', 'aye', 'M5S')")
+        c.commit()
+        c.close()
+        store = mcp_sync.open_store(self.path)
+        self.assertEqual(mcp_sync.store_tables(store), ["it_votes", "t"])
+        self.assertEqual(mcp_sync.columns(store, "it_votes"), [
+            ("division_key", "text", 1), ("member_key", "text", 2),
+            ("position", "text", 0), ("grp", "text", 0)])
+        self.assertEqual(mcp_sync.indexes(store, "it_votes"),
+                         [["division_key", "member_key"], ["member_key"]])
+        self.assertEqual(list(store.execute("SELECT * FROM it_votes")),
+                         [("camera-1", "C:1", "aye", "M5S")])
+        self.assertIn("CREATE VIEW", mcp_sync.create_sql(store, "it_votes"))
+
     def test_a_column_keeps_its_type_only_when_every_value_fits(self):
         self.assertEqual(mcp_sync.columns(self.store, "t"), [
             ("id", "bigint", 1), ("n", "text", 0), ("x", "double precision", 0),

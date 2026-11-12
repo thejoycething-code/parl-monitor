@@ -502,11 +502,14 @@ class ArchiveTests(unittest.TestCase):
     def test_the_day_is_archived_under_a_lowercase_slug_and_listings_are_not(self):
         url = "https://lims.leg.bc.ca/hdms/file/Debates/43rd2nd/20260219am-Hansard-n119.html"
         client = FakeClient({url: fx("bc_hansard_n119.html")})
-        ctx = Context(_conn(), client, "bc", feed=sp.feed("bc"), log=lambda *a: None)
+        ctx = Context(_conn(), client, "bc", feed=sp.feed("bc"), raw_feed="prov-bc", log=lambda *a: None)
         turns, problems = bc.read_day(ctx, {"key": "bc-43-2-2026-02-19-am", "date": "2026-02-19", "part": "am",
                                             "legislature": 43, "session": 2, "url": url})
         self.assertTrue(turns)
-        self.assertEqual(client.archived, [("prov-bc-speeches", "hansard-bc-43-2-2026-02-19-am")])
+        # Under the province's own feed, as the vote collector archives the
+        # same day: one copy of each transcript, not two (12 November 2026).
+        self.assertEqual(client.archived, [("prov-bc", "hansard-bc-43-2-2026-02-19-am")])
+        self.assertEqual(ctx.feed, "prov-bc-speeches")           # gaps keep the reader's feed
         for _feed, name in client.archived:
             self.assertEqual(name, name.lower())
 

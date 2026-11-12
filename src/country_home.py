@@ -153,7 +153,7 @@ SECTIONS = ("header", "big dates", "further afield", "parliamentarians", "courts
 def _table(conn, name):
     if conn is None:
         return False
-    return bool(conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?", (name,)).fetchone())
+    return bool(conn.execute("SELECT 1 FROM sqlite_master WHERE type IN ('table', 'view') AND name=?", (name,)).fetchone())
 
 
 def _cols(conn, name):

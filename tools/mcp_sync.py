@@ -50,6 +50,10 @@ import sys
 import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if ROOT not in sys.path:
+    sys.path.insert(0, ROOT)
+from src import vote_intern  # noqa: E402
+
 STORE = os.path.join(ROOT, "data", "parl-monitor.db")
 SIDECAR = os.path.join(ROOT, "data", "parl-monitor.db.json")
 FIVECA_DIR = os.path.join(ROOT, "data", "5ca")
@@ -82,10 +86,23 @@ def q(name):
     return '"' + str(name).replace('"', '""') + '"'
 
 
+def _interned(conn):
+    """{view name: Spec} for the vote tables stored as numbers
+    (src/vote_intern.py). The MCP sees each as the table it always was:
+    the view under the old name, with text in every column; its number
+    table and dictionary stay out of pm."""
+    return {name: spec for name, spec in vote_intern.SPECS.items()
+            if vote_intern.is_interned(conn, spec)}
+
+
 def store_tables(conn):
-    return [r[0] for r in conn.execute(
+    interned = _interned(conn)
+    behind = {n for spec in interned.values() for n in (spec.store, spec.keys)}
+    names = [r[0] for r in conn.execute(
         "SELECT name FROM sqlite_master WHERE type = 'table' AND name NOT LIKE 'sqlite_%' "
-        "AND name NOT LIKE '\\_%' ESCAPE '\\' ORDER BY name") if r[0] not in HIDDEN]
+        "AND name NOT LIKE '\\_%' ESCAPE '\\'")
+        if r[0] not in HIDDEN and r[0] not in behind]
+    return sorted(names + list(interned))
 
 
 def fingerprint(conn, table):
@@ -116,15 +133,22 @@ def pg_type(conn, table, column, declared):
 
 def columns(conn, table):
     """[(name, pg type, pk position)] in the table's order."""
+    spec = _interned(conn).get(table)
     out = []
     for cid, name, declared, notnull, default, pk in conn.execute(
             "PRAGMA table_info({0})".format(q(table))):
+        if spec is not None:
+            # A view has no key of its own: the number table's.
+            pk = spec.pk.index(name) + 1 if name in spec.pk else 0
         out.append((name, pg_type(conn, table, name, declared), pk))
     return out
 
 
 def indexes(conn, table):
     """[[column, ...]] for each plain-column index (expression indexes skipped)."""
+    spec = _interned(conn).get(table)
+    if spec is not None:
+        return [list(spec.pk)] + [list(c) for _n, c in sorted(spec.indexes.items())]
     out = []
     for row in conn.execute("PRAGMA index_list({0})".format(q(table))):
         cols = [r[2] for r in conn.execute("PRAGMA index_info({0})".format(q(row[1])))]
@@ -134,7 +158,7 @@ def indexes(conn, table):
 
 
 def create_sql(conn, table):
-    row = conn.execute("SELECT sql FROM sqlite_master WHERE type = 'table' AND name = ?",
+    row = conn.execute("SELECT sql FROM sqlite_master WHERE type IN ('table', 'view') AND name = ?",
                        (table,)).fetchone()
     return row[0] if row else None
 

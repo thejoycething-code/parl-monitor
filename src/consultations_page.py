@@ -87,7 +87,7 @@ def _key(url):
 
 
 def _has(conn, table):
-    return bool(conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?", (table,)).fetchone())
+    return bool(conn.execute("SELECT 1 FROM sqlite_master WHERE type IN ('table', 'view') AND name=?", (table,)).fetchone())
 
 
 def _kind(title, doc_type=""):

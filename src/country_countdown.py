@@ -220,7 +220,7 @@ def _short(*parts):
 
 
 def _table(conn, name):
-    return bool(ce.rows(conn, "SELECT 1 FROM sqlite_master WHERE type='table' AND name=?", (name,)))
+    return bool(ce.rows(conn, "SELECT 1 FROM sqlite_master WHERE type IN ('table', 'view') AND name=?", (name,)))
 
 
 def _select(conn, table, cols, where="", params=()):

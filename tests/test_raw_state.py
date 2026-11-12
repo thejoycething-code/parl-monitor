@@ -869,3 +869,92 @@ class AddOnTests(RawReleaseFixture):
         self.assertEqual(entry["parts"], 2)
         self.assertEqual(rs._tar_names_of(self.store[rs.asset_name("2026-11-10", 2)]),
                          ["g.json.gz"])
+
+
+class RetentionTests(RawReleaseFixture):
+    """LOCAL RETENTION (12 November 2026, Chris: "Do 1 and 2"): with
+    RAW_KEEP_DAYS set, a push trims fully published day folders older than
+    that to the history feeds; the release keeps them whole."""
+
+    OLD = {"hansard_search-1.json.gz": b"h" * 500, "division_cdetail-9.json.gz": b"d" * 500,
+           "br-pq-answers_ric-1.json.gz": b"p" * 5000, "prov-nu_hansard-x.json.gz": b"n" * 5000}
+
+    def setUp(self):
+        super().setUp()
+        shutil.copytree(_folder(self.OLD), os.path.join(self.raw, "2026-09-20"))
+        shutil.copytree(_folder(self.OLD), os.path.join(self.raw, "2026-08-01"))   # a fixture
+        self.env = dict(os.environ)
+
+    def tearDown(self):
+        os.environ.clear()
+        os.environ.update(self.env)
+        super().tearDown()
+
+    def names(self, folder):
+        return sorted(os.listdir(os.path.join(self.raw, folder)))
+
+    def test_off_unless_set(self):
+        os.environ.pop("RAW_KEEP_DAYS", None)
+        self.assertEqual(rs.push(log=lambda *a: None), 0)
+        self.assertEqual(len(self.names("2026-09-20")), 4)
+        for bad in ("", "0", "x", "-3"):
+            self.assertIsNone(rs.keep_days_env({"RAW_KEEP_DAYS": bad}))
+        self.assertEqual(rs.keep_days_env({"RAW_KEEP_DAYS": "30"}), 30)
+
+    def test_push_trims_old_published_folders_and_pull_leaves_them(self):
+        os.environ["RAW_KEEP_DAYS"] = "30"
+        self.assertEqual(rs.push(log=lambda *a: None), 0)
+        published = dict(self.store)
+        self.assertIn("raw-2026-09-20.tar", published)                      # sent whole first
+        self.assertEqual(self.names("2026-09-20"),
+                         ["division_cdetail-9.json.gz", "hansard_search-1.json.gz"])
+        self.assertEqual(len(self.names("2026-08-01")), 4)                  # fixtures stay whole
+        self.assertEqual(len(self.names("2026-11-10")), 4)                  # recent stays whole
+        rec = rs.load_partial()["2026-09-20"]
+        self.assertTrue(rec["pruned"])
+        self.assertEqual(rec["sha256"], self.side["folders"]["2026-09-20"]["sha256"])
+        # A second push sends nothing and keeps the whole folder published.
+        self.assertEqual(rs.push(log=lambda *a: None), 0)
+        self.assertEqual(self.store, published)
+        self.assertNotIn("raw-2026-09-20.tar", self.deleted)
+        # A pull leaves the trimmed folder trimmed while retention is on ...
+        fetched = []
+        orig = rs.download_asset
+        rs.download_asset = lambda folder, dest, part=1: fetched.append(folder) or orig(folder, dest, part)
+        self.assertEqual(rs.pull(log=lambda *a: None), 0)
+        self.assertNotIn("2026-09-20", fetched)
+        self.assertEqual(len(self.names("2026-09-20")), 2)
+        # ... and brings it back whole once retention is off.
+        del os.environ["RAW_KEEP_DAYS"]
+        self.assertEqual(rs.pull(log=lambda *a: None), 0)
+        self.assertIn("2026-09-20", fetched)
+        self.assertEqual(len(self.names("2026-09-20")), 4)
+
+    def test_a_file_added_to_a_trimmed_folder_merges_before_upload(self):
+        """A trimmed folder that changes is merged with its published copy
+        first, so the upload never replaces the whole with the trimmed part
+        (review on PR #610)."""
+        os.environ["RAW_KEEP_DAYS"] = "30"
+        self.assertEqual(rs.push(log=lambda *a: None), 0)
+        self.assertEqual(len(self.names("2026-09-20")), 2)
+        with open(os.path.join(self.raw, "2026-09-20", "hansard_search-2.json.gz"), "wb") as f:
+            f.write(b"late" * 100)
+        del os.environ["RAW_KEEP_DAYS"]
+        self.assertEqual(rs.push(log=lambda *a: None), 0)
+        self.assertEqual(len(self.names("2026-09-20")), 5)                  # 4 merged back + the new one
+        names = []
+        for asset, data in self.store.items():
+            if asset.startswith("raw-2026-09-20"):
+                names += rs._tar_names_of(data)
+        for name in list(self.OLD) + ["hansard_search-2.json.gz"]:
+            self.assertIn(name, names)
+
+    def test_an_unpublished_or_changed_folder_is_never_trimmed(self):
+        import datetime
+        partial = {}
+        got = rs.prune_local({}, partial, 30, today=datetime.date(2026, 11, 12), log=lambda *a: None)
+        self.assertEqual(got, (0, 0))                                       # nothing published
+        side = {"2026-09-20": {"sha256": "0" * 64}}                         # not this content
+        got = rs.prune_local(side, partial, 30, today=datetime.date(2026, 11, 12), log=lambda *a: None)
+        self.assertEqual(got, (0, 0))
+        self.assertEqual(len(self.names("2026-09-20")), 4)

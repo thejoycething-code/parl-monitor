@@ -129,10 +129,16 @@ def _indexes(conn, schema="main"):
 
 
 def _others(conn, schema="main"):
-    """Views and triggers, which this module does not carry."""
+    """[(type, name, tbl_name, sql)] of the views and triggers: views first,
+    then triggers, each in name order. A view goes to the shard of its own
+    name, a trigger to the shard of the table or view it is on (the interned
+    vote tables, src/vote_intern.py: the view it_votes, its tables it_votes_n
+    and it_vote_keys and its triggers all land in the "it" shard). They are
+    created after every table and row, so no trigger fires during a copy."""
     return conn.execute(
-        "SELECT type, name FROM {0}.sqlite_master WHERE type IN ('view', 'trigger') "
-        "ORDER BY name".format(schema)).fetchall()
+        "SELECT type, name, tbl_name, sql FROM {0}.sqlite_master "
+        "WHERE type IN ('view', 'trigger') AND sql IS NOT NULL "
+        "ORDER BY type = 'trigger', name".format(schema)).fetchall()
 
 
 def _columns(conn, schema, table):
@@ -217,10 +223,9 @@ def export(db, out_dir, log=None):
     src = sqlite3.connect(uri(db, "ro"), uri=True)
     try:
         others = _others(src)
-        if others:
-            raise ValueError("the store has {0}, which shards do not carry: {1}".format(
-                "views or triggers", ", ".join(n for _t, n in others[:5])))
         layout = plan(src)
+        for _type, name, on, _sql in others:
+            layout.setdefault(table_shard(on), [])
         sqls = dict(_tables(src))
         indexes = _indexes(src)
         try:
@@ -257,6 +262,9 @@ def export(db, out_dir, log=None):
                     conn.execute("INSERT INTO sqlite_sequence (name, seq) SELECT ?, ? "
                                  "WHERE NOT EXISTS (SELECT 1 FROM sqlite_sequence "
                                  "WHERE name=?)", (table, seqs[table], table))
+            for _type, _name, on, sql in others:
+                if table_shard(on) == shard:
+                    conn.execute(sql)
             if shard == CORE and user_version:
                 conn.execute("PRAGMA user_version={0:d}".format(int(user_version)))
             conn.execute("COMMIT")
@@ -288,6 +296,7 @@ def rebuild(shard_paths, dest, prepare=None, done=None):
         order = [CORE] if CORE in shard_paths else []
         order += sorted(s for s in shard_paths if s != CORE)
         created, indexes, seqs, user_version = set(), {}, {}, 0
+        others = {}
         conn.execute("BEGIN")
         for shard in order:
             path = prepare(shard) if prepare else shard_paths[shard]
@@ -299,6 +308,8 @@ def rebuild(shard_paths, dest, prepare=None, done=None):
                 _copy_rows(conn, "s", "main", table)
             for name, _table, sql in _indexes(conn, "s"):
                 indexes.setdefault(name, sql)
+            for kind, name, _on, sql in _others(conn, "s"):
+                others.setdefault(name, (kind == "trigger", sql))
             try:
                 for name, seq in conn.execute("SELECT name, seq FROM s.sqlite_sequence"):
                     seqs[name] = max(seq, seqs.get(name, seq))
@@ -313,6 +324,8 @@ def rebuild(shard_paths, dest, prepare=None, done=None):
             conn.execute("BEGIN")
         for name in sorted(indexes):
             conn.execute(indexes[name])
+        for _trigger, name in sorted((t, n) for n, (t, _sql) in others.items()):
+            conn.execute(others[name][1])
         for name, seq in sorted(seqs.items()):
             conn.execute("UPDATE sqlite_sequence SET seq=? WHERE name=?", (seq, name))
         if user_version:
@@ -399,12 +412,24 @@ def describe(paths, old=None, out_dir=None, log=None):
     return out
 
 
+def _count(conn, name):
+    """COUNT(*); an interned vote view (src/vote_intern.py) is counted on
+    its number table, the same rows without the joins."""
+    if (conn.execute("SELECT 1 FROM sqlite_master WHERE type='view' AND name=?", (name,)).fetchone()
+            and conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?",
+                             (name + "_n",)).fetchone()):
+        name = name + "_n"
+    return conn.execute("SELECT COUNT(*) FROM {0}".format(q(name))).fetchone()[0]
+
+
 def table_rows(path):
-    """{table: rows} for a store or shard file."""
+    """{table: rows} for a store or shard file, views included (an
+    interned vote table's rows are counted under its old name too)."""
     conn = sqlite3.connect(uri(path, "ro"), uri=True)
     try:
-        return {t: conn.execute("SELECT COUNT(*) FROM {0}".format(q(t))).fetchone()[0]
-                for t, _sql in _tables(conn)}
+        names = [t for t, _sql in _tables(conn)]
+        names += [n for kind, n, _on, _sql in _others(conn) if kind == "view"]
+        return {t: _count(conn, t) for t in sorted(names)}
     finally:
         conn.close()
 
@@ -415,7 +440,8 @@ def same_content(a, b):
     ca = sqlite3.connect(uri(a, "ro"), uri=True)
     try:
         ca.execute("ATTACH DATABASE ? AS b", (uri(b, "ro"),))
-        if _tables(ca) != _tables(ca, "b") or _indexes(ca) != _indexes(ca, "b"):
+        if (_tables(ca) != _tables(ca, "b") or _indexes(ca) != _indexes(ca, "b")
+                or _others(ca) != _others(ca, "b")):
             return False
         for table, _sql in _tables(ca):
             cols, has_rowid, alias, _o = _columns(ca, "main", table)
