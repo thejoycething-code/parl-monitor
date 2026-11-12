@@ -206,6 +206,51 @@ class OneMemberUnknownTests(unittest.TestCase):
         self.assertEqual(conn.execute("SELECT positions_ok FROM prov_divisions").fetchone()[0], 0)
 
 
+class ByExclusionTests(unittest.TestCase):
+    """12 November 2026, Chris ("as a general rule"): a bare namesake whose
+    every other candidate is identified in the same division is placed."""
+
+    def v(self, pos, label, key, how=None, n=0):
+        return {"position": pos, "raw_label": label, "member_key": key, "ordinal": n, "how": how}
+
+    def store(self, printed, votes):
+        conn = _conn()
+        ok, note = ps.tally(printed, votes)
+        ps.store_division(conn, {"division_key": "qc-42-1-2021-02-03-753", "prov": "qc", "kind": "recorded",
+                                 "yeas": printed.get("Yea"), "nays": printed.get("Nay"),
+                                 "positions_ok": 1 if ok else 0, "tally_note": note, "votes": votes})
+        row = conn.execute("SELECT positions_ok, tally_note FROM prov_divisions").fetchone()
+        keys = [r[0] for r in conn.execute("SELECT member_key FROM prov_votes ORDER BY position, ordinal")]
+        return row, keys
+
+    def test_the_bare_proulx_is_the_one_left(self):
+        row, keys = self.store({"Yea": 1, "Nay": 2}, [
+            self.v("Yea", "Smith (CAQ)", "1"),
+            self.v("Nay", "Proulx (CAQ)", None, "ambiguous: 17837, 17915", 1),
+            self.v("Nay", "Proulx (CAQ) (Berthier)", "17837", "surname+riding", 2)])
+        self.assertEqual(row[0], 1)
+        self.assertFalse(ps.is_partial(row[1]))
+        self.assertIn("by exclusion", row[1])
+        self.assertEqual(keys, ["17915", "17837", "1"])
+
+    def test_with_neither_namesake_identified_it_stays_unknown(self):
+        row, keys = self.store({"Yea": 1, "Nay": 2}, [
+            self.v("Yea", "Smith (CAQ)", "1"),
+            self.v("Nay", "Picard (CAQ)", None, "ambiguous: 17891, 655", 1),
+            self.v("Nay", "Blais (CAQ)", "9", "surname", 2)])
+        self.assertTrue(ps.is_partial(row[1]))          # one member unknown, asterisked
+        self.assertIsNone(keys[0])
+
+    def test_a_readers_other_doubt_keeps_it_untrusted(self):
+        conn = _conn()
+        votes = [self.v("Nay", "Proulx (CAQ)", None, "ambiguous: 17837, 17915"),
+                 self.v("Nay", "Proulx (CAQ) (Berthier)", "17837", "surname+riding", 1)]
+        _ok, note = ps.tally({"Yea": 0, "Nay": 2}, votes)
+        ps.store_division(conn, {"division_key": "qc-1", "prov": "qc", "kind": "recorded", "yeas": 0, "nays": 2,
+                                 "positions_ok": 0, "tally_note": "annex says Nay - 3; " + note, "votes": votes})
+        self.assertEqual(conn.execute("SELECT positions_ok FROM prov_divisions").fetchone()[0], 0)
+
+
 class LabelTests(unittest.TestCase):
     def test_the_forms_that_occur(self):
         lab = pn.parse_label("Sigurdson (Highwood)")

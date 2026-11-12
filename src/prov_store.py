@@ -562,9 +562,41 @@ def store_division(conn, d, when=None):
              v.get("member_key"), v.get("how"), v.get("party_at_vote")))
 
 
+def by_exclusion(votes):
+    """Votes with each bare namesake placed BY EXCLUSION (Chris, 12 November
+    2026, "as a general rule"): a label left ambiguous between namesakes
+    ("Proulx (CAQ)": Caroline or Marie-Eve Proulx) whose every other
+    candidate is identified elsewhere in the same division ("Proulx (CAQ)
+    (Berthier)") can only be the one left, since nobody votes twice. Returns
+    (votes, notes); the votes are copies, and anything less clear is left
+    as it was."""
+    out = [dict(v) for v in votes]
+    placed = {v["member_key"] for v in out if v.get("member_key")}
+    notes = []
+    changed = True
+    while changed:
+        changed = False
+        for v in out:
+            how = str(v.get("how") or "")
+            if v.get("member_key") or not how.startswith("ambiguous: "):
+                continue
+            left = [c.strip() for c in how[len("ambiguous: "):].split(",")
+                    if c.strip() and c.strip() not in placed]
+            if len(left) != 1:
+                continue
+            v.update({"member_key": left[0], "how": "by exclusion (its namesakes are identified in this division)"})
+            placed.add(left[0])
+            notes.append("{0!r} placed as {1} by exclusion".format(v["raw_label"], left[0]))
+            changed = True
+    return out, notes
+
+
 def partial_trust(d):
-    """The division, positions_ok 1 and its note asterisked, when its tally
-    failed only for ONE unknown member (PARTIAL); else unchanged."""
+    """The division settled at store time when its tally failed only for
+    reasons the store itself can settle: a bare namesake placed BY EXCLUSION
+    (by_exclusion; then trusted outright if the tally passes), else ONE
+    unknown member (PARTIAL: positions_ok 1, the note asterisked). Anything
+    else is returned unchanged."""
     if d.get("kind") != "recorded" or d.get("positions_ok") != 0:
         return d
     votes = d.get("votes") or []
@@ -574,7 +606,19 @@ def partial_trust(d):
     # and others) on the Yeas and Nays alone.
     for printed in (full, dict(full, Abstain=None)):
         ok, own = tally(printed, votes)
-        if not ok and own and note.startswith(own) and one_unknown(printed, votes):
+        if ok or not own or not note.startswith(own):
+            continue
+        rest = note[len(own):]
+        settled, placed = by_exclusion(votes)
+        if placed:
+            ok2, own2 = tally(printed, settled)
+            words = "; ".join(placed)
+            if ok2:
+                return dict(d, votes=settled, positions_ok=1, tally_note=words + rest)
+            if one_unknown(printed, settled):
+                return dict(d, votes=settled, positions_ok=1, tally_note="{0} {1}: {2}; {3}{4}".format(
+                    PARTIAL, PARTIAL_WORDS, own2, words, rest))
+        if one_unknown(printed, votes):
             return dict(d, positions_ok=1, tally_note="{0} {1}: {2}".format(PARTIAL, PARTIAL_WORDS, note))
     return d
 
