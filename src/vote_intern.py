@@ -74,8 +74,12 @@ def is_interned(conn, spec):
 
 
 def _ddl(spec):
-    cols = ",\n    ".join("{0} {1}".format(q(c), "INTEGER" + (" NOT NULL" if c in spec.pk else ""))
-                          for c, _i in spec.columns)
+    # An interned column holds dictionary ids; any other column keeps no
+    # declared type, so every value is stored exactly as given (an INTEGER
+    # affinity would turn a numeric-looking string into a number).
+    cols = ",\n    ".join("{0}{1}{2}".format(q(c), " INTEGER" if i else "",
+                                           " NOT NULL" if c in spec.pk else "")
+                          for c, i in spec.columns)
     out = [
         "CREATE TABLE IF NOT EXISTS {0} (id INTEGER PRIMARY KEY, k TEXT NOT NULL UNIQUE)".format(
             q(spec.keys)),
