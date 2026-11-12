@@ -51,10 +51,18 @@ export PYTHONUNBUFFERED=1
 # step, prints "[time] Ns <step>" and keeps the line; the slowest steps are
 # listed before the upload and at the end. Exit codes pass through.
 STEP_TIMES="$(mktemp -t deploy-times.XXXXXX)"
+# The label is the command with any value after --token (and any argument
+# holding a secret's value) replaced by ***, so no credential reaches the log.
 t() {
-  local started=$SECONDS rc
+  local started=$SECONDS rc label= hide=
   "$@"; rc=$?
-  printf '%5ds  %s\n' "$(( SECONDS - started ))" "$*" | tee -a "$STEP_TIMES" | sed 's/^/  [time] /'
+  for a in "$@"; do
+    if [ -n "$hide" ] || { [ -n "${VERCEL_TOKEN:-}" ] && [[ "$a" == *"$VERCEL_TOKEN"* ]]; }; then a='***'; fi
+    hide=; [ "$a" = "--token" ] && hide=1
+    case "$a" in --token=*) a='--token=***' ;; esac
+    label="$label${label:+ }$a"
+  done
+  printf '%5ds  %s\n' "$(( SECONDS - started ))" "${label:0:160}" | tee -a "$STEP_TIMES" | sed 's/^/  [time] /'
   return $rc
 }
 slowest() {
