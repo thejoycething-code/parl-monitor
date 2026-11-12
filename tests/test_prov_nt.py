@@ -445,3 +445,52 @@ class BackfillForms(unittest.TestCase):
                            "MR. SPEAKER: Colleagues, results of the recorded vote, 2 in favour. Opposed, zero. "
                            "Abstentions, two. Motion has carried.\n---Carried\n")
         self.assertEqual(got, ((2, 0, 2), {"c": "Yea", "d": "Yea", "a": "Abstain", "b": "Abstain"}))
+
+    def test_untrusted_forms_of_12_november(self):
+        # The Speaker printed as reading both lists (4 October 2023, 31 October
+        # 2024), "CLERK OF the House" and "CLERK OF OPERATIONS", "Mr. M cLeod",
+        # "M s . Green", and "11 in favour. 5 opposed." with no abstentions.
+        got = self.read(
+            "MR. SPEAKER: All those in favour, please stand.\nRECORDED VOTE\nMR. SPEAKER: The Member for "
+            "Frame Lake. The Member for Yellowknife Centre.\nMR. SPEAKER: All those opposed, please stand. "
+            "All those abstaining, please stand.\nMR. SPEAKER: The Member for Yellowknife South. The Member "
+            "for Inuvik Twin Lakes.\nMR. SPEAKER: Colleagues, all those in favour, 2. Opposed, zero. "
+            "Abstentions, 2. Motion has carried.\n---Carried\n"
+            "MR. SPEAKER: All those in favour, please stand.\nRECORDED VOTE\nCLERK OF the House (Mr. Glen "
+            "Rutland): The Member for Frame Lake. The Member for Inuvik Twin Lakes.\nMR. SPEAKER: All those "
+            "opposed, please stand.\nCLERK OF OPERATIONS (Ms. Bennett): Mr. M cLeod, Yellowknife South; "
+            "M s . Green.\nMR. SPEAKER: The results of the recorded vote: 2 in favour. 2 opposed. The motion "
+            "is carried.\n---Carried\n")
+        self.assertEqual(got[0], ((2, 0, 2), {"c": "Yea", "d": "Yea", "a": "Abstain", "b": "Abstain"}))
+        self.assertEqual(got[1], ((2, 2, 0), {"c": "Yea", "b": "Yea", "a": "Nay", "d": "Nay"}))
+
+    def test_split_names_and_runs(self):
+        self.assertEqual(nt._by_surname("Mr. O 'Reilly, M s . Green, Mr. M cLeod - Yellowknife South."),
+                         ["Mr. O'Reilly", "Ms. Green", "Mr. McLeod (Yellowknife South)"])
+        self.assertEqual([nt._flat(m) for m in nt._MEMBER.findall(
+            "The Member for Nahendeh and the Member for Sahtu. the Member for Nunakput the Member for Kam Lake.")],
+            ["Nahendeh", "Sahtu", "Nunakput", "Kam Lake"])
+
+    def test_roll_call_answers_for_and_lowercase_member(self):
+        # 28 March 2022: "MR. O'REILLY: For." and "The member for Yellowknife South."
+        window = ("CLERK OF THE HOUSE (Mr. Tim Mercer): The Member for Frame Lake. MR. O'REILLY: For. "
+                  "CLERK OF THE HOUSE (Mr. Tim Mercer): The member for Yellowknife South. HON. CAROLINE "
+                  "WAWZONEK: Agreed. CLERK OF THE HOUSE (Mr. Tim Mercer): For Yellowknife Centre. "
+                  "HON. JULIE GREEN: In favour. CLERK OF THE HOUSE (Mr. Tim Mercer): The Member for "
+                  "Inuvik Twin Lakes. MR. MCLEOD: Against.")
+        lists = nt._roll_call(window)
+        self.assertEqual(lists["Yea"], ["Frame Lake", "Yellowknife South", "Yellowknife Centre"])
+        self.assertEqual(lists["Nay"], ["Inuvik Twin Lakes"])
+
+    def test_misheard_and_shortened_constituencies(self):
+        res = nt.CoverResolver({"speaker": None, "members": [
+            {"key": "e", "name": "Richard Edjericon", "riding": "Tu Nedhe-Wiilideh"},
+            {"key": "f", "name": "Lesa Semmler", "riding": "Inuvik Twin Lakes"},
+            {"key": "g", "name": "Diane Archie", "riding": "Inuvik Boot Lake"},
+            {"key": "h", "name": "R.J. Simpson", "riding": "Hay River North"},
+            {"key": "i", "name": "Rocky Simpson", "riding": "Hay River South"}]})
+        self.assertEqual(res.resolve("Tu Nedhe-Weledeh")[0], "e")
+        self.assertEqual(res.resolve("Boot Lake")[0], "g")
+        self.assertEqual(res.resolve("Inuvik Boot Leg")[0], "g")
+        self.assertIsNone(res.resolve("Hay River")[0])
+        self.assertIsNone(res.resolve("Hay River sore")[0])
