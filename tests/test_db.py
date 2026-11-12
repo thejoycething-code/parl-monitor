@@ -107,6 +107,11 @@ class EveryTableWrittenIsDeclaredTests(unittest.TestCase):
                     low = table.lower()
                     if low in declared:
                         continue
+                    # SQLite's own tables (sqlite_sequence): reserved names
+                    # no schema can declare; tools/store_shards.py carries
+                    # AUTOINCREMENT counters across a rebuild.
+                    if low.startswith("sqlite_"):
+                        continue
                     # Tables created inline by a tool for its own scratch use
                     # are declared by that tool with CREATE TABLE next to the
                     # write; the rule is about SHARED state in the store.
@@ -373,7 +378,11 @@ class DerivedStateSurvivesADeployTests(unittest.TestCase):
                             "make_briefs.py"}
     # Not a self-creator: it rebuilds tables that already exist, from their
     # own stored CREATE TABLE, and leaves no new table behind (12 October 2026).
-    REBUILDERS = {"store_compact.py"}
+    REBUILDERS = {"store_compact.py",
+                  # Exports the store into shard files and rebuilds it from
+                  # them, each table from its own stored CREATE TABLE; no
+                  # table exists after that did not exist before (11 November 2026).
+                  "store_shards.py"}
     # Writes to another database, never the store: the MCP connector's
     # Postgres copy in schema `pm` (#375; 23 October 2026: Chris, "Fix them
     # here and now"). Its tables are Postgres's, not db.TABLES'.

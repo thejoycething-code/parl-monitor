@@ -250,10 +250,12 @@ def export(db, out_dir, log=None):
                     conn.execute(sql)
             for table in tables:
                 if table in seqs:
-                    conn.execute("UPDATE main.sqlite_sequence SET seq=? WHERE name=?",
+                    # SQLite's own counter table; unqualified it is the
+                    # shard's (main is searched before any attached file).
+                    conn.execute("UPDATE sqlite_sequence SET seq=? WHERE name=?",
                                  (seqs[table], table))
-                    conn.execute("INSERT INTO main.sqlite_sequence (name, seq) SELECT ?, ? "
-                                 "WHERE NOT EXISTS (SELECT 1 FROM main.sqlite_sequence "
+                    conn.execute("INSERT INTO sqlite_sequence (name, seq) SELECT ?, ? "
+                                 "WHERE NOT EXISTS (SELECT 1 FROM sqlite_sequence "
                                  "WHERE name=?)", (table, seqs[table], table))
             if shard == CORE and user_version:
                 conn.execute("PRAGMA user_version={0:d}".format(int(user_version)))
