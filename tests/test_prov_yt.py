@@ -131,6 +131,52 @@ class ThirtyFifthLists(unittest.TestCase):
         self.assertEqual((names, total), (["Dixon Cathers"], 7))
 
 
+class MembersElected(unittest.TestCase):
+    """12 November 2026: the past-members page lists each Legislature at
+    dissolution, so the 32nd lacked Todd Hardy (died 2010) and Steve Cardiff,
+    and 70 of Yukon's 2010 divisions failed. The returns read at the first
+    sitting (Hansard of 23 November 2006 and 1 December 2011) name them."""
+
+    TEXT_2006 = ("REPORT ON MEMBERS ELECTED \nClerk:   Pursuant to the provisions of the Elections Act, \n"
+                 "were duly elected:  \nthe Electoral District of Copperbelt, Arthur Mitchell;  \n"
+                 "the Electoral District of Mount Lorne, Steve Cardiff;  \n"
+                 "the Electoral District of Whitehorse Centre, Todd Hardy;  \n"
+                 "the Electoral District of Whitehorse West, Elaine Taylor. \n"
+                 "Signed by Patrick L. Michael, \nClerk of the Yukon Legislative Assembly.\u201d \n")
+    TEXT_2011 = ("REPORT ON MEMBERS ELECTED \nbeen elected: \n\u201cCopperbelt North, Currie Dixon; \n"
+                 "\u201cMount Lorne-Southern Lakes, Kevin Barr; \n\u201cWhitehorse Centre, Liz Hanson; \n"
+                 "\u201cSincerely, \n\u201cJo-Ann Waugh \n")
+
+    def setUp(self):
+        with gzip.open(os.path.join(FIX, "yt_past_members.html.gz"), "rt", encoding="utf-8") as fh:
+            html = fh.read()
+        self.conn = db.init_db(db.connect(":memory:"))
+        self.gaps = []
+        self.ctx = Context(self.conn, _Client({yt.PAST_MEMBERS: html}), "yt", log=lambda *a: None)
+        self.ctx.gap = self.gaps.append
+        yt.fetch_past_members(self.ctx)
+
+    def test_both_forms_read(self):
+        self.assertEqual(yt.parse_members_elected(self.TEXT_2006),
+                         [("Copperbelt", "Arthur Mitchell"), ("Mount Lorne", "Steve Cardiff"),
+                          ("Whitehorse Centre", "Todd Hardy"), ("Whitehorse West", "Elaine Taylor")])
+        self.assertEqual(yt.parse_members_elected(self.TEXT_2011),
+                         [("Copperbelt North", "Currie Dixon"), ("Mount Lorne-Southern Lakes", "Kevin Barr"),
+                          ("Whitehorse Centre", "Liz Hanson")])
+
+    def test_only_members_missing_from_the_legislature_are_added(self):
+        self.assertEqual(yt.add_members_elected(self.ctx, 32, yt.parse_members_elected(self.TEXT_2006)), 2)
+        self.assertEqual(yt.add_members_elected(self.ctx, 33, yt.parse_members_elected(self.TEXT_2011)), 0)
+        res = yt.make_resolver(self.conn)
+        self.assertEqual(res.resolve("Cardiff", "2010-04-07", 32)[0], "steve-cardiff")
+        self.assertEqual(res.resolve("Hardy", "2010-04-06", 32)[0], "todd-hardy")
+        self.assertEqual(res.resolve("Hanson", "2011-12-07", 33)[0], "liz-hanson")
+
+    def test_a_legislature_before_the_page_is_no_gap(self):
+        self.assertEqual(yt.fetch_past_members(self.ctx, 31), 0)
+        self.assertEqual(self.gaps, [])
+
+
 class PastMembers(unittest.TestCase):
     def setUp(self):
         with gzip.open(os.path.join(FIX, "yt_past_members.html.gz"), "rt", encoding="utf-8") as fh:
