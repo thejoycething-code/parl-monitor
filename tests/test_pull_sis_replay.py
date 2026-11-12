@@ -170,6 +170,30 @@ class LegislationGovUkTests(ReplayTests):
         ids = [r[0] for r in self.conn.execute("SELECT id FROM uk_sis WHERE paper = 'SI 2026/1180'")]
         self.assertEqual(ids, ["RealId99"])
 
+    def test_unlaid_commencement_order_under_a_board_act_is_kept(self):
+        self.conn.execute("INSERT INTO bills_board (bill_id, title, stage) VALUES (3909, "
+                          "'Children''s Wellbeing and Schools Act 2026', 'Royal Assent')")
+        feed = FEED.replace("</feed>", """<entry><title>The Children's Wellbeing and Schools Act 2026 (Commencement
+ No. 1) Regulations 2026</title><published>2026-11-09T10:00:00Z</published><ukm:Year Value="2026"/>
+ <ukm:Number Value="1165"/></entry></feed>""")
+        item = """<Legislation><ukm:Metadata><ukm:Made Date="2026-11-06"/></ukm:Metadata><SecondaryPrelims>
+<EnactingText><Text>The Secretary of State makes these Regulations in exercise of the powers conferred by
+section 70(2) of the Children’s Wellbeing and Schools Act 2026.</Text></EnactingText></SecondaryPrelims></Legislation>"""
+
+        class Client(FakeLgu):
+            def get_text(self, url, feed_name, slug, **kw):
+                if "data.feed" in url:
+                    return feed
+                if "/1165/" in url:
+                    return item
+                return FakeLgu.get_text(self, url, feed_name, slug, **kw)
+
+        pull_sis.from_legislation_gov_uk(self.conn, Client(), self.tax, self.wl, "2026-10-11",
+                                         today="2026-11-12", log=lambda *_: None)
+        row = dict(self.conn.execute("SELECT * FROM uk_sis WHERE id = 'lgu:uksi/2026/1165'").fetchone())
+        self.assertEqual((row["bill_id"], row["laid"], row["procedure"]), (3909, "2026-11-06", None))
+        self.assertIn(row["reason"], ("act", "both"))      # the watchlist also names the Act
+
     def test_affirmative_words_name_the_procedure(self):
         from src.secondary_leg_sources import _lgu
         self.assertTrue(_lgu.parse_item(ITEM_1186)["affirmative"])

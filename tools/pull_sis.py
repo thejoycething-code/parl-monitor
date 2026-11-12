@@ -230,6 +230,7 @@ def latest_archived_day(raw_dir, before=None):
     return None
 
 
+LGU_OVERLAP_DAYS = 30                   # legislation.gov.uk window reaches back before the replayed day
 LGU_MAX_ITEMS = 120                     # instrument pages read in one run (5 s apart: ten minutes)
 _ACT_NAME = re.compile(r"\b(?:of|to|under|and|by) (?:the )?([A-Z][\w'’()\-]*(?:,? [\w'’()\-]+){0,14}? Act \d{4})")
 
@@ -270,17 +271,18 @@ def from_legislation_gov_uk(conn, client, tax, wl, since, today=None, log=print)
             gaps += 1
             continue
         entries += [e for e in _lgu.parse_feed(text) if (e["published"] or e["made_hint"] or "") >= since]
-    stored = skipped = 0
-    for i, e in enumerate(sorted(entries, key=lambda x: x["published"] or "", reverse=True)):
+    stored = skipped = reads = 0
+    for e in sorted(entries, key=lambda x: x["published"] or "", reverse=True):
         ref = "uksi/{0}/{1}".format(e["year"], e["number"])
         number = "SI {0}/{1}".format(e["year"], e["number"])
         if conn.execute("SELECT 1 FROM uk_sis WHERE paper = ? AND id NOT LIKE 'lgu:%'", (number,)).fetchone():
             skipped += 1                        # Parliament's record already holds it
             continue
-        if i >= LGU_MAX_ITEMS:
+        if reads >= LGU_MAX_ITEMS:
             log("  [gap] {0}: read next run (at most {1} a run)".format(ref, LGU_MAX_ITEMS))
             gaps += 1
             continue
+        reads += 1
         try:
             text = client.get_text(_lgu.XML_URL.format(type="uksi", year=e["year"], number=e["number"]),
                                    "legislation-gov-uk", ref.replace("/", "-"))
@@ -379,7 +381,13 @@ def main(argv=None):
             back = replay(conn, day, tax, wl)
             print("  [gap] SIs: the API did not answer; replayed the reads of {0}: {stored} stored, {failed} failed"
                   .format(os.path.basename(day), **back))
-            since = max(os.path.basename(day), (today - datetime.timedelta(days=60)).isoformat())
+            # A month before the replayed day: Parliament's list holds only laid
+            # instruments, so a commencement order made under a board Act the day
+            # before (uksi/2026/1165, registered 9 November) is in neither source
+            # otherwise. Papers Parliament's rows already hold are skipped.
+            replayed = datetime.date.fromisoformat(os.path.basename(day))
+            since = max(replayed - datetime.timedelta(days=LGU_OVERLAP_DAYS),
+                        today - datetime.timedelta(days=60)).isoformat()
         lgu = from_legislation_gov_uk(conn, client, tax, wl, since)
         print("  [gap] SIs: from legislation.gov.uk since {0}: {listed} listed, {stored} stored on our issues or "
               "under a board Act, {gaps} gap(s); no scrutiny deadlines until Parliament's record answers"
