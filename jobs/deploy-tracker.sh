@@ -46,6 +46,21 @@
 set -o pipefail
 cd "$(dirname "$0")/.."
 export PYTHONUNBUFFERED=1
+# Every step is timed (12 November 2026, Chris: "Do 1, 2, 4 and 5"): the
+# deploy took 35 to 55 minutes and its log could not say where. `t` runs a
+# step, prints "[time] Ns <step>" and keeps the line; the slowest steps are
+# listed before the upload and at the end. Exit codes pass through.
+STEP_TIMES="$(mktemp -t deploy-times.XXXXXX)"
+t() {
+  local started=$SECONDS rc
+  "$@"; rc=$?
+  printf '%5ds  %s\n' "$(( SECONDS - started ))" "$*" | tee -a "$STEP_TIMES" | sed 's/^/  [time] /'
+  return $rc
+}
+slowest() {
+  echo "  slowest steps so far (of $(wc -l < "$STEP_TIMES" | tr -d ' '), ${SECONDS}s in all):"
+  sort -rn "$STEP_TIMES" | head -10 | sed 's/^/    /'
+}
 # The country editions' staff-site pages (src/country_site.py) are ON (Christopher,
 # 20 October 2026: "Turn the country tracker pages on"). Unset or 0 turns them off.
 export TRACKER_COUNTRIES="${TRACKER_COUNTRIES-all}"
@@ -102,6 +117,7 @@ fi
 WORK="$(mktemp -d -t deploy-tracker.XXXXXX)"
 restore() {
   rm -rf "$WORK"
+  rm -f -- "$STEP_TIMES"
   if [ -n "$SNAP" ] && [ -f "$SNAP" ]; then
     if [ "$STORE" -nt "$SNAP" ] || [ "$SNAP" -nt "$STORE" ]; then
       echo "  the build touched the store; putting the pulled copy back (it is never published from here)"
@@ -117,7 +133,7 @@ trap restore EXIT
 # archive outgrows the disk; its workflow sets it (24 October 2026: Chris,
 # "Apply all these fixes"). Unset on the Mac Mini, which keeps the archive
 # and pulls it all.
-python3 tools/raw_state.py --pull ${RAW_PULL_ARGS:-} || exit 1
+t python3 tools/raw_state.py --pull ${RAW_PULL_ARGS:-} || exit 1
 
 # Build the tracker, the country pages (the what-changed snapshots stay with
 # the Monday publish: --no-snapshot) and the countries' vote pages, so the
@@ -125,39 +141,39 @@ python3 tools/raw_state.py --pull ${RAW_PULL_ARGS:-} || exit 1
 # The old partner vote trackers (make_vote_tracker, make_eu_tracker: mp-votes.html,
 # eu-votes.html of old) are gone (23 October 2026: Chris, 'Remove the partner vote trackers'); the UK's chambers and the EU
 # are built by make_country_votes on the shared template.
-python3 tools/make_tracker.py --no-snapshot || exit 1      # the UK tracker and its Calendar, every deploy (25 Oct 2026; was Monday only)
-python3 tools/pull_sittings.py || echo "sittings not refreshed; the last good calendar stands"   # devolved sitting days for the live Home (26 Oct 2026)
-python3 tools/make_sittings_page.py partner_site || exit 1   # the sitting calendar, five legislatures side by side (26 Oct 2026)
-python3 tools/make_home.py partner_site || echo "home page not rebuilt; Monday's stands"   # Home live every weekday (25 Oct 2026)
-python3 -c "from src import site_search; site_search.write('partner_site', 'data/parl-monitor.db')" || exit 1   # search follows the rebuilt tracker
+t python3 tools/make_tracker.py --no-snapshot || exit 1      # the UK tracker and its Calendar, every deploy (25 Oct 2026; was Monday only)
+t python3 tools/pull_sittings.py || echo "sittings not refreshed; the last good calendar stands"   # devolved sitting days for the live Home (26 Oct 2026)
+t python3 tools/make_sittings_page.py partner_site || exit 1   # the sitting calendar, five legislatures side by side (26 Oct 2026)
+t python3 tools/make_home.py partner_site || echo "home page not rebuilt; Monday's stands"   # Home live every weekday (25 Oct 2026)
+t python3 -c "from src import site_search; site_search.write('partner_site', 'data/parl-monitor.db')" || exit 1   # search follows the rebuilt tracker
 # Canada's riding results (28 October 2026): the Canada weekly keeps them; until the
 # store first has them, read them here (about two minutes) for the Constituencies pages.
-python3 tools/pull_ca_seat_results.py --if-empty || echo "Canada riding results not pulled; the ridings show MPs only"
+t python3 tools/pull_ca_seat_results.py --if-empty || echo "Canada riding results not pulled; the ridings show MPs only"
 # Australia's division results (29 October 2026): the Australia weekly keeps them; until the
 # store first has them, read them here (about three minutes) for the Constituencies pages.
-python3 tools/pull_au_seat_results.py --if-empty || echo "Australia division results not pulled; no Constituencies pages yet"
+t python3 tools/pull_au_seat_results.py --if-empty || echo "Australia division results not pulled; no Constituencies pages yet"
 # The US's districts (29 October 2026): the US weekly keeps them; until the store first has
 # them, read them here (about a minute: the FEC asks ten seconds between requests).
-python3 tools/pull_us_seat_results.py --if-empty || echo "US district results not pulled; the districts show the roll only"
+t python3 tools/pull_us_seat_results.py --if-empty || echo "US district results not pulled; the districts show the roll only"
 # Brazil's state results (29 October 2026): the Brazil weekly keeps them; until the store
 # first has them, read them here (three years of TSE files, about 1.5 GB, some five minutes).
-python3 tools/pull_br_seat_results.py --if-empty || echo "Brazil state results not pulled; no Constituencies pages yet"
+t python3 tools/pull_br_seat_results.py --if-empty || echo "Brazil state results not pulled; no Constituencies pages yet"
 # France's circonscription results (29 October 2026): the France weekly keeps them; until the store
 # first has them, read them here (data.gouv.fr's tabular API, about 100 requests, some five minutes).
-python3 tools/pull_fr_seat_results.py --if-empty || echo "France circonscription results not pulled; no Constituencies pages yet"
+t python3 tools/pull_fr_seat_results.py --if-empty || echo "France circonscription results not pulled; no Constituencies pages yet"
 # Switzerland's canton results (29 October 2026): the Switzerland weekly keeps them; until the store
 # first has them, read them here (five BFS files, about 105 MB, a minute).
-python3 tools/pull_ch_seat_results.py --if-empty || echo "Switzerland canton results not pulled; no Constituencies pages yet"
+t python3 tools/pull_ch_seat_results.py --if-empty || echo "Switzerland canton results not pulled; no Constituencies pages yet"
 # Italy's collegi (29 October 2026): the Italy weekly keeps them; until the store first has
 # them, read them here (two 1.2 MB zips from the Ministero dell'Interno, under ten seconds).
-python3 tools/pull_it_seat_results.py --if-empty || echo "Italy collegio results not pulled; no Constituencies pages yet"
+t python3 tools/pull_it_seat_results.py --if-empty || echo "Italy collegio results not pulled; no Constituencies pages yet"
 # Germany's Wahlkreis results (29 October 2026): the Germany weekly keeps them; until the store
 # first has them, read them here (three files, about 4 MB, ten seconds).
-python3 tools/pull_de_seat_results.py --if-empty || echo "Germany Wahlkreis results not pulled; no Constituencies pages yet"
-python3 tools/make_country_tracker.py --no-snapshot || exit 1
+t python3 tools/pull_de_seat_results.py --if-empty || echo "Germany Wahlkreis results not pulled; no Constituencies pages yet"
+t python3 tools/make_country_tracker.py --no-snapshot || exit 1
 # Germany's, the US's, Ireland's and Australia's pages too, from their data
 # adapter (src/older_vote_pages.py) (23 October 2026: Chris, 'Move them onto the shared template'); their own tools are gone.
-python3 tools/make_country_votes.py || echo "[gap] the new-country vote pages failed; the committed ones stand"
+t python3 tools/make_country_votes.py || echo "[gap] the new-country vote pages failed; the committed ones stand"
 
 # THE TEST GATE, in parallel (pytest-xdist, one process per worker; 20 October
 # 2026). Keep the whole log; on red show the verdict, the failing tests and
@@ -166,7 +182,7 @@ python3 tools/make_country_votes.py || echo "[gap] the new-country vote pages fa
 if [ "${SKIP_SUITE:-}" = "true" ]; then
   echo "test gate SKIPPED (SKIP_SUITE=true): the suite ran elsewhere on this commit"
 else
-  python3 -m pytest -q -n auto -p no:cacheprovider --tb=short tests > "$WORK/suite.log" 2>&1
+  t python3 -m pytest -q -n auto -p no:cacheprovider --tb=short tests > "$WORK/suite.log" 2>&1
   rc=$?
   grep -E "^[0-9]+ (passed|failed|errors?)|[0-9]+ (passed|failed|errors?).* in [0-9.]+s" "$WORK/suite.log" | tail -1
   if [ $rc -ne 0 ]; then
@@ -200,64 +216,66 @@ fi
 # built by make_country_tracker), the member photos packed one file per
 # country (never fatal: without them the cards show initials), then every
 # page wrapped in the staff site's sidebar (idempotent).
-python3 tools/pack_thumbs.py || echo "[gap] pack thumbnails not made; cards keep a plain tile"
-python3 tools/make_debate_packs.py partner_site || exit 1
-python3 tools/make_vote_briefs.py partner_site || exit 1
+t python3 tools/pack_thumbs.py || echo "[gap] pack thumbnails not made; cards keep a plain tile"
+t python3 tools/make_debate_packs.py partner_site || exit 1
+t python3 tools/make_vote_briefs.py partner_site || exit 1
 # Politician Profiles: every sitting MP, peer, MSP, MS and MLA (src/politicians.py,
 # 23 October 2026), from the vote pages' own data, the 5CA and the tracker built above.
-python3 tools/make_politicians.py partner_site || exit 1
-python3 tools/make_petitions_page.py partner_site || exit 1
+t python3 tools/make_politicians.py partner_site || exit 1
+t python3 tools/make_petitions_page.py partner_site || exit 1
 # Consultations and calls for evidence (26 October 2026): the Sunday pull keeps
 # the committees' calls; until the store first has them, fetch them here.
-python3 tools/pull_calls_for_evidence.py --if-empty || echo "calls for evidence not pulled; the consultations page shows no committee calls"
-python3 tools/make_consultations_page.py partner_site || exit 1
+t python3 tools/pull_calls_for_evidence.py --if-empty || echo "calls for evidence not pulled; the consultations page shows no committee calls"
+t python3 tools/make_consultations_page.py partner_site || exit 1
 # Early day motions (26 October 2026): the Sunday pull keeps them; until the store first has them, fetch them here (about five minutes).
-python3 tools/pull_edms.py --if-empty || echo "early day motions not pulled; the EDM page shows what the store has"
-python3 tools/make_edms_page.py partner_site || exit 1
+t python3 tools/pull_edms.py --if-empty || echo "early day motions not pulled; the EDM page shows what the store has"
+t python3 tools/make_edms_page.py partner_site || exit 1
 # Ministers and departments (26 October 2026): the Sunday pull keeps the posts;
 # until the store first has them, fetch them here (under a minute).
-python3 tools/pull_ministers.py --if-empty || echo "ministers not pulled; the ministers page shows what the store has"
-python3 tools/make_ministers_page.py partner_site || exit 1
+t python3 tools/pull_ministers.py --if-empty || echo "ministers not pulled; the ministers page shows what the store has"
+t python3 tools/make_ministers_page.py partner_site || exit 1
 # The Bills section (src/bills_page.py, 26 October 2026): the Sunday pull keeps the
 # stages and SIs; until the store first has them, fetch them here (about a minute).
-python3 tools/pull_bill_stages.py --if-empty || echo "bill stages not pulled; bill pages show the board's stage only"
-python3 tools/pull_sis.py --if-empty || echo "SIs not pulled; Acts show no regulations yet"
-python3 tools/make_bills_page.py partner_site || exit 1
+t python3 tools/pull_bill_stages.py --if-empty || echo "bill stages not pulled; bill pages show the board's stage only"
+t python3 tools/pull_sis.py --if-empty || echo "SIs not pulled; Acts show no regulations yet"
+t python3 tools/make_bills_page.py partner_site || exit 1
 # Statements and publications archive (26 October 2026): the Sunday pull keeps the
 # statements table; until the store first has it, fetch the history here (about 25 minutes).
 # Statements: the last 90 days here (a few minutes); the Sunday pull reads back to July 2024.
-python3 tools/pull_statements.py --if-empty --since "$(python3 -c 'import datetime; print(datetime.date.today() - datetime.timedelta(days=90))')" || echo "statements not pulled; the archive shows the weekly statements and GOV.UK only"
-python3 tools/make_statements_page.py partner_site || exit 1
+t python3 tools/pull_statements.py --if-empty --since "$(python3 -c 'import datetime; print(datetime.date.today() - datetime.timedelta(days=90))')" || echo "statements not pulled; the archive shows the weekly statements and GOV.UK only"
+t python3 tools/make_statements_page.py partner_site || exit 1
 # Courts and judgments (26 October 2026): the Sunday pull keeps the Supreme Court's cases;
 # until the store first has them, fetch them here (a few minutes, one request a second).
-python3 tools/pull_judgments.py --if-empty || echo "Supreme Court cases not pulled; the courts page shows stored judgments only"
-python3 tools/make_courts_page.py partner_site || exit 1
+t python3 tools/pull_judgments.py --if-empty || echo "Supreme Court cases not pulled; the courts page shows stored judgments only"
+t python3 tools/make_courts_page.py partner_site || exit 1
 # Committees (26 October 2026): the Sunday pull keeps the Committees API's business,
 # sessions and publications; until the store first has them, a quick title-only read here.
-python3 tools/pull_committees.py --if-empty || echo "committees not pulled; the Committees page shows what the store holds"
-python3 tools/make_committees_page.py partner_site || exit 1
-python3 tools/make_questions_page.py partner_site || exit 1
-python3 tools/make_site_index.py partner_site || exit 1
+t python3 tools/pull_committees.py --if-empty || echo "committees not pulled; the Committees page shows what the store holds"
+t python3 tools/make_committees_page.py partner_site || exit 1
+t python3 tools/make_questions_page.py partner_site || exit 1
+t python3 tools/make_site_index.py partner_site || exit 1
 # Seat results history (25 October 2026): the Sunday pull keeps it; until the
 # store first has it, fetch it here (about a minute). The map's shapes are data/geo.
-python3 tools/pull_seat_results.py --if-empty || echo "seat results not pulled; seat pages show the 2024 result only"
-python3 tools/pull_councils.py --if-empty || echo "councils not pulled; the map shows councils without control"   # until the Sunday pull fills the store (25 Oct 2026)
-python3 tools/make_constituencies.py partner_site || exit 1
+t python3 tools/pull_seat_results.py --if-empty || echo "seat results not pulled; seat pages show the 2024 result only"
+t python3 tools/pull_councils.py --if-empty || echo "councils not pulled; the map shows councils without control"   # until the Sunday pull fills the store (25 Oct 2026)
+t python3 tools/make_constituencies.py partner_site || exit 1
 # Elections page (26 October 2026): Democracy Club's Every Election and Open Council
 # Data's by-elections; the Sunday pull keeps them, this fills an empty store once.
-python3 tools/pull_elections.py --if-empty || echo "elections not pulled; the elections page shows the store's results only"
-python3 tools/make_elections_page.py partner_site || exit 1
-python3 tools/make_coverage_page.py partner_site || echo "data health page not built"   # Data health, beside Index (26 Oct 2026)
-python3 tools/member_photos.py pack partner_site || echo "member photos not packed; cards show initials"
-python3 tools/wrap_site.py partner_site || exit 1
+t python3 tools/pull_elections.py --if-empty || echo "elections not pulled; the elections page shows the store's results only"
+t python3 tools/make_elections_page.py partner_site || exit 1
+t python3 tools/make_coverage_page.py partner_site || echo "data health page not built"   # Data health, beside Index (26 Oct 2026)
+t python3 tools/member_photos.py pack partner_site || echo "member photos not packed; cards show initials"
+t python3 tools/wrap_site.py partner_site || exit 1
 
 # Vercel prints its labelled lines (Inspect, Production) to STDERR, so both
 # are kept (7 Sept 2026); the summary line never fails a deploy that happened.
 # --archive=tgz (25 October 2026): the site passed the CLI's 15,000-file limit
 # when the seat pages arrived (15,356); one archive upload has no file count.
-npx --yes vercel@latest deploy partner_site --prod --yes --archive=tgz --token "$VERCEL_TOKEN" 2>&1 | tee "$WORK/deploy.log"
+slowest
+t npx --yes vercel@latest deploy partner_site --prod --yes --archive=tgz --token "$VERCEL_TOKEN" 2>&1 | tee "$WORK/deploy.log"
 [ "${PIPESTATUS[0]}" -eq 0 ] || { echo "vercel deploy failed"; exit 1; }
 grep -E "Production" "$WORK/deploy.log" | tail -1 || echo "deployed (see log)"
 
 # A division payload fetched for a newly configured id lands here.
-python3 tools/raw_state.py --push || exit 1
+t python3 tools/raw_state.py --push || exit 1
+slowest
