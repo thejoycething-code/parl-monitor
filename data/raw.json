@@ -3466,7 +3466,7 @@
       "sha256": "0dc6ca6f1ccf20198f187b3936a936eb513e6212e0669df9dd8c0dec6b9840f3"
     },
     "2026-11-12": {
-      "bytes": 114808269,
+      "bytes": 178926548,
       "feeds": [
         "attendance",
         "bills",
@@ -3496,6 +3496,7 @@
         "nl-petitions",
         "nl-rollcalls",
         "pga",
+        "prov-ns",
         "prov-ns-speeches",
         "prov-nt",
         "prov-yt",
@@ -3506,11 +3507,11 @@
         "whatson",
         "wms"
       ],
-      "files": 1337,
-      "parts": 6,
+      "files": 2080,
+      "parts": 7,
       "published_by": "local",
-      "published_utc": "2026-11-12T10:36:14Z",
-      "sha256": "0f8318f1ad9c25ba1c6d3e108a23cc6bee944053a4ab2523987e5c22c3bc33d0"
+      "published_utc": "2026-11-12T13:04:18Z",
+      "sha256": "aef0643e3deabb41cc0c98ab9ba62f6358d4e69a2e22e4f433d26c46df7dbda8"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
