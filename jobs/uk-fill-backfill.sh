@@ -51,7 +51,7 @@ for s in \
   "python3 tools/pull_committees.py --if-empty" \
   "python3 tools/pull_councils.py --if-empty" \
   "python3 tools/pull_elections.py --if-empty" \
-  "python3 tools/pull_sis.py --if-empty" \
+  "python3 tools/pull_sis.py" \
   "python3 tools/pull_statements.py --since 2024-07-01" \
   "python3 tools/pull_pbc_attendance.py" \
   "python3 tools/load_appgs.py" \

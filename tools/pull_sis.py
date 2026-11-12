@@ -29,6 +29,7 @@ from __future__ import annotations
 import argparse
 import datetime
 import gzip
+import html
 import json
 import os
 import re
@@ -41,6 +42,7 @@ sys.path.insert(0, ROOT)
 from src import db, filter as filt  # noqa: E402
 from src.http import FetchError, HttpClient, slugify  # noqa: E402
 from src.ingest import sis  # noqa: E402
+from src.secondary_leg_sources import _lgu  # noqa: E402
 
 API = "https://statutoryinstruments-api.parliament.uk/api/v2"
 SINCE = "2024-07-09"            # the 2024 Parliament first met
@@ -148,6 +150,8 @@ def store_one(conn, client, sid, k, acts, today, log=print):
          extra.get("made") or ((v.get("paperMadeDate") or "")[:10] or None), json.dumps(enabling), bill_id, reason,
          json.dumps(k["areas"]), json.dumps(k["matched"]), deadline, dl.get("kind"), extra.get("status"),
          extra.get("in_force"), detail.text_link, detail.tracker_url, first[0] if first else today, today))
+    if paper(v):                                # Parliament's record replaces a legislation.gov.uk stand-in
+        conn.execute("DELETE FROM uk_sis WHERE id LIKE 'lgu:%' AND paper = ?", (paper(v),))
     return "stored"
 
 
@@ -226,6 +230,95 @@ def latest_archived_day(raw_dir, before=None):
     return None
 
 
+LGU_MAX_ITEMS = 120                     # instrument pages read in one run (5 s apart: ten minutes)
+_ACT_NAME = re.compile(r"\b(?:of|to|under|and|by) (?:the )?([A-Z][\w'’()\-]*(?:,? [\w'’()\-]+){0,14}? Act \d{4})")
+
+
+def enabling_from_text(text):
+    """Act names an instrument's enacting words cite ("powers conferred by section 8C of the X Act 2018")."""
+    plain = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", text or "")).split())
+    out = []
+    for name in _ACT_NAME.findall(plain):
+        name = re.sub(r"^(?:[Ss]ections?|[Pp]aragraphs?|[Ss]chedules?|[Pp]arts?)\b.*? (?:of|to),? (?:the )?", "", name)
+        if name not in out:
+            out.append(name)
+    return out
+
+
+def from_legislation_gov_uk(conn, client, tax, wl, since, today=None, log=print):
+    """Stand-in rows for UK SIs published on legislation.gov.uk since `since`.
+
+    For while the SI API is down. legislation.gov.uk lists every UKSI as it is
+    registered (src/secondary_leg_sources/_lgu.py reads the devolved ones the
+    same way) and prints each one's made, laid and in-force dates and its
+    enacting words, which name the parent Acts. It does not carry Parliament's
+    procedure record, so there is no scrutiny deadline on these rows. Their id
+    is "lgu:uksi/<year>/<n>"; Parliament's own row for the same paper replaces
+    them once the API answers (store_one).
+    """
+    today = today or datetime.date.today().isoformat()
+    if hasattr(client, "set_host_throttle"):
+        client.set_host_throttle("www.legislation.gov.uk", _lgu.CRAWL_DELAY_S)
+    acts = board_acts(conn)
+    entries, gaps = [], 0
+    for year in range(int(today[:4]), int(since[:4]) - 1, -1):
+        url = _lgu.FEED_URL.format(type="uksi", year=year)
+        try:
+            text = client.get_text(url, "legislation-gov-uk", "uksi-{0}".format(year))
+        except FetchError as exc:
+            log("  [gap] legislation.gov.uk UKSI list {0}: {1}".format(year, exc))
+            gaps += 1
+            continue
+        entries += [e for e in _lgu.parse_feed(text) if (e["published"] or e["made_hint"] or "") >= since]
+    stored = skipped = 0
+    for i, e in enumerate(sorted(entries, key=lambda x: x["published"] or "", reverse=True)):
+        ref = "uksi/{0}/{1}".format(e["year"], e["number"])
+        number = "SI {0}/{1}".format(e["year"], e["number"])
+        if conn.execute("SELECT 1 FROM uk_sis WHERE paper = ? AND id NOT LIKE 'lgu:%'", (number,)).fetchone():
+            skipped += 1                        # Parliament's record already holds it
+            continue
+        if i >= LGU_MAX_ITEMS:
+            log("  [gap] {0}: read next run (at most {1} a run)".format(ref, LGU_MAX_ITEMS))
+            gaps += 1
+            continue
+        try:
+            text = client.get_text(_lgu.XML_URL.format(type="uksi", year=e["year"], number=e["number"]),
+                                   "legislation-gov-uk", ref.replace("/", "-"))
+        except FetchError as exc:
+            log("  [gap] {0}: {1}".format(ref, exc))
+            gaps += 1
+            continue
+        item = _lgu.parse_item(text)
+        m = re.search(r"(?s)<EnactingText>(.*?)</EnactingText>", text)
+        enabling = enabling_from_text(m.group(1) if m else "")
+        r = filt.filter_item(tax, wl, e["title"] or "", "")
+        reasons = {"taxonomy"} if r.matched() else set()
+        bill_id = next((acts[norm(a)] for a in enabling if norm(a) in acts), None)
+        if bill_id is not None:
+            reasons.add("act")
+        if not reasons:
+            skipped += 1
+            continue
+        laid = next((d for d, b in item["laid"] if b in (None, "UK Parliament")), None)
+        procedure = "Draft affirmative" if item["affirmative"] else ("Made negative" if laid else None)
+        made = item["made"] or e["made_hint"]
+        page = "{0}/{1}/made".format(_lgu.HOST, ref)
+        sid = "lgu:" + ref
+        first = conn.execute("SELECT first_seen FROM uk_sis WHERE id = ?", (sid,)).fetchone()
+        conn.execute(
+            "INSERT OR REPLACE INTO uk_sis (id, name, procedure, paper, laid, made, acts, bill_id, reason, areas, "
+            "matched, deadline, deadline_kind, status, in_force, text_link, url, first_seen, last_seen) "
+            "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+            (sid, e["title"], procedure, number, laid or made, made, json.dumps(enabling), bill_id,
+             "both" if len(reasons) == 2 else next(iter(reasons)), json.dumps(list(r.issue_areas)),
+             json.dumps(list(r.matched_terms)), None, None,
+             "Made {0}; Parliament's procedure record not yet read".format(made) if made else None,
+             item["in_force"], page, page, first[0] if first else today, today))
+        stored += 1
+    conn.commit()
+    return {"listed": len(entries), "stored": stored, "skipped": skipped, "gaps": gaps}
+
+
 def collect(conn, client, tax, wl, today=None, log=print):
     """Find, read and store the instruments; returns a summary dict."""
     today = today or datetime.date.today().isoformat()
@@ -279,12 +372,19 @@ def main(argv=None):
     if not got["complete"] and not got["window"] and not got["stored"]:
         # The SI API down (503 on every request from 11 November 2026): keep
         # the last instruments read rather than nothing, and say how old they are.
-        day = latest_archived_day(os.path.join(ROOT, "data", "raw"), before=datetime.date.today().isoformat())
+        today = datetime.date.today()
+        day = latest_archived_day(os.path.join(ROOT, "data", "raw"), before=today.isoformat())
+        since = (today - datetime.timedelta(days=14)).isoformat()
         if day:
             back = replay(conn, day, tax, wl)
             print("  [gap] SIs: the API did not answer; replayed the reads of {0}: {stored} stored, {failed} failed"
                   .format(os.path.basename(day), **back))
-            return 0                            # as before the fallback: an API outage does not fail the pull
+            since = max(os.path.basename(day), (today - datetime.timedelta(days=60)).isoformat())
+        lgu = from_legislation_gov_uk(conn, client, tax, wl, since)
+        print("  [gap] SIs: from legislation.gov.uk since {0}: {listed} listed, {stored} stored on our issues or "
+              "under a board Act, {gaps} gap(s); no scrutiny deadlines until Parliament's record answers"
+              .format(since, **lgu))
+        return 0                                # as before the fallback: an API outage does not fail the pull
     print("SIs: {window} laid this Parliament read; {kept} on our issues or under a board Act ({acts} Act(s)); "
           "{stored} stored, {failed} failed{0}".format("" if got["complete"] else "; the list was incomplete", **got))
     return 1 if got["failed"] and not got["stored"] else 0

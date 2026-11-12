@@ -78,5 +78,102 @@ class ReplayTests(unittest.TestCase):
         self.assertIsNone(pull_sis.latest_archived_day(os.path.join(raw, "missing")))
 
 
+FEED = """<feed xmlns="http://www.w3.org/2005/Atom" xmlns:ukm="http://www.legislation.gov.uk/namespaces/metadata">
+<entry>
+  <id>http://www.legislation.gov.uk/id/uksi/2026/1186</id>
+  <title>The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026</title>
+  <published>2026-11-11T17:33:33.301Z</published>
+  <ukm:DocumentMainType Value="UnitedKingdomStatutoryInstrument"/><ukm:Year Value="2026"/><ukm:Number Value="1186"/>
+  <ukm:CreationDate Date="2026-11-11"/><ukm:Subject Value="NORTHERN IRELAND"/>
+  <summary>Regulation 2(6) omits section 15C.</summary>
+</entry>
+<entry>
+  <title>The Abortion (Notification) (Amendment) Regulations 2026</title>
+  <published>2026-11-11T10:00:00Z</published>
+  <ukm:Year Value="2026"/><ukm:Number Value="1180"/><ukm:CreationDate Date="2026-11-10"/>
+</entry>
+<entry>
+  <title>The Abortion (Fees) Regulations 2026</title>
+  <published>2026-11-10T10:00:00Z</published>
+  <ukm:Year Value="2026"/><ukm:Number Value="900"/><ukm:CreationDate Date="2026-10-01"/>
+</entry>
+<entry>
+  <title>The Abortion (Old) Regulations 2026</title>
+  <published>2026-11-01T10:00:00Z</published>
+  <ukm:Year Value="2026"/><ukm:Number Value="1000"/>
+</entry>
+</feed>"""
+
+ITEM_1186 = """<Legislation><ukm:Metadata><ukm:SecondaryMetadata><ukm:Made Date="2026-11-11"/>
+<ukm:ComingIntoForce><ukm:DateTime Date="2026-11-12" Time="00:00:00"/></ukm:ComingIntoForce></ukm:SecondaryMetadata>
+</ukm:Metadata><SecondaryPrelims><EnactingText><Para><Text>The Minister for the Cabinet Office makes these
+Regulations in exercise of the powers conferred by section 8C(1) and (2) of, and paragraph 21 of Schedule 7 to,
+the European Union (Withdrawal) Act 2018.</Text></Para><Para><Text>In accordance with paragraph 8F(1) of
+Schedule 7 to the European Union (Withdrawal) Act 2018, a draft of this instrument has been laid before and
+approved by a resolution of each House of Parliament.</Text></Para></EnactingText></SecondaryPrelims></Legislation>"""
+
+ITEM_1180 = """<Legislation><ukm:Metadata><ukm:SecondaryMetadata><ukm:Made Date="2026-11-10"/>
+<ukm:Laid Date="2026-11-11" Class="UKParliament"/>
+<ukm:ComingIntoForce><ukm:DateTime Date="2026-12-01"/></ukm:ComingIntoForce></ukm:SecondaryMetadata></ukm:Metadata>
+<SecondaryPrelims><LaidDate><Text>Laid before Parliament</Text></LaidDate><EnactingText><Text>The Secretary of
+State makes these Regulations in exercise of the powers conferred by section 2 of the Abortion Act 1967.
+</Text></EnactingText></SecondaryPrelims></Legislation>"""
+
+
+class FakeLgu:
+    def __init__(self):
+        self.urls = []
+
+    def get_text(self, url, feed, slug, **_):
+        self.urls.append(url)
+        if "data.feed" in url:
+            return FEED
+        if "/1186/" in url:
+            return ITEM_1186
+        if "/1180/" in url:
+            return ITEM_1180
+        raise pull_sis.FetchError(url, feed, slug, 1, "404")
+
+
+class LegislationGovUkTests(ReplayTests):
+    """While the SI API is down, legislation.gov.uk stands in (12 November 2026)."""
+
+    def test_enabling_acts_from_the_enacting_words(self):
+        text = ("powers conferred by section 8C(1) and (2) of, and paragraph 21 of Schedule 7 to, the European "
+                "Union (Withdrawal) Act 2018. Listed in section 46 of the United Kingdom Internal Market Act "
+                "2020, section 2 of the Representation of the People Act 1983 and the Police, Crime, "
+                "Sentencing and Courts Act 2022.")
+        self.assertEqual(pull_sis.enabling_from_text(text),
+                         ["European Union (Withdrawal) Act 2018", "United Kingdom Internal Market Act 2020",
+                          "Representation of the People Act 1983", "Police, Crime, Sentencing and Courts Act 2022"])
+
+    def test_stand_in_rows_and_parliament_replaces_them(self):
+        pull_sis.replay(self.conn, self.day, self.tax, self.wl, today="2026-11-12", log=lambda *_: None)
+        client = FakeLgu()
+        got = pull_sis.from_legislation_gov_uk(self.conn, client, self.tax, self.wl, "2026-11-10",
+                                               today="2026-11-12", log=lambda *_: None)
+        # 1186 not ours, 1180 ours, 900 already Parliament's (replayed), 1000 before the window
+        self.assertEqual((got["listed"], got["stored"], got["skipped"]), (3, 1, 2))
+        self.assertFalse(any("/900/" in u or "/1000/" in u for u in client.urls))
+        row = dict(self.conn.execute("SELECT * FROM uk_sis WHERE id = 'lgu:uksi/2026/1180'").fetchone())
+        self.assertEqual((row["paper"], row["procedure"], row["laid"], row["made"], row["in_force"], row["reason"]),
+                         ("SI 2026/1180", "Made negative", "2026-11-11", "2026-11-10", "2026-12-01", "taxonomy"))
+        self.assertEqual(json.loads(row["acts"]), ["Abortion Act 1967"])
+        self.assertIsNone(row["deadline"])
+        self.assertEqual(row["url"], "https://www.legislation.gov.uk/uksi/2026/1180/made")
+        # Parliament's record of the same paper replaces the stand-in
+        _write(self.day, "si_detail-realid99", {"value": dict(_detail("RealId99", "The Abortion (Notification) "
+                                                "(Amendment) Regulations 2026")["value"], paperNumber=1180)})
+        with open(os.path.join(FIX, "bi-made-negative.json"), encoding="utf-8") as handle:
+            _write(self.day, "si_steps-realid99", json.load(handle))
+        pull_sis.replay(self.conn, self.day, self.tax, self.wl, today="2026-11-13", log=lambda *_: None)
+        ids = [r[0] for r in self.conn.execute("SELECT id FROM uk_sis WHERE paper = 'SI 2026/1180'")]
+        self.assertEqual(ids, ["RealId99"])
+
+    def test_affirmative_words_name_the_procedure(self):
+        from src.secondary_leg_sources import _lgu
+        self.assertTrue(_lgu.parse_item(ITEM_1186)["affirmative"])
+
+
 if __name__ == "__main__":
     unittest.main()
