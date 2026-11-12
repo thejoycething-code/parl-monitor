@@ -154,6 +154,20 @@
    "title": "Aviso n.º 27980/2026/2: Negócios Estrangeiros - Secretaria-Geral Conclusão com sucesso do período experimental de Pedro Miguel Marcelo Diogo e Catila Bastos Marcelino.",
    "url": "https://diariodarepublica.pt/dr/detalhe/aviso/27980-2026-1192709956"
   },
+  "dr2c:aviso/28269-2026-1194799743": {
+   "body": "Negócios Estrangeiros",
+   "closing_date": null,
+   "doc_id": "dr2c:aviso/28269-2026-1194799743",
+   "doc_type": "publication",
+   "published": "2026-11-12",
+   "refs": [],
+   "seen": "2026-11-12",
+   "source": "dr2c",
+   "status": "Diário da República, Série II-C",
+   "summary": "Negócios Estrangeiros - Camões - Instituto da Cooperação e da Língua, IP Conclusão com sucesso do período experimental, na carreira e categoria de assistente técnico, de diversos trabalhadores.",
+   "title": "Aviso n.º 28269/2026/2: Negócios Estrangeiros - Camões - Instituto da Cooperação e da Língua, IP Conclusão com sucesso do período experimental, na carreira e categoria de assistente técnico, de diversos trabalhadores.",
+   "url": "https://diariodarepublica.pt/dr/detalhe/aviso/28269-2026-1194799743"
+  },
   "dr2c:deliberacao/1178-2026-1182897166": {
    "body": "Presidência do Conselho de Ministros",
    "closing_date": null,
@@ -812,6 +826,34 @@
    "title": "Despacho n.º 13775/2026: Designa Paulo Jorge Batista Ramos para exercer funções de técnico especialista do Gabinete do Secretário de Estado Adjunto e da Presidência e Imigração.",
    "url": "https://diariodarepublica.pt/dr/detalhe/despacho/13775-2026-1193824015"
   },
+  "dr2c:despacho/13840-2026-1194799738": {
+   "body": "Negócios Estrangeiros - Gabinete do Ministro de Estado e dos Negócios Estrangeiros",
+   "closing_date": null,
+   "doc_id": "dr2c:despacho/13840-2026-1194799738",
+   "doc_type": "regulation",
+   "published": "2026-11-12",
+   "refs": [],
+   "seen": "2026-11-12",
+   "source": "dr2c",
+   "status": "Diário da República, Série II-C",
+   "summary": "Designa Ana Cristina Bento de Almeida Vieira para exercer as funções de apoio técnico-administrativo no Gabinete do Ministro de Estado e dos Negócios Estrangeiros.",
+   "title": "Despacho n.º 13840/2026: Designa Ana Cristina Bento de Almeida Vieira para exercer as funções de apoio técnico-administrativo no Gabinete do Ministro de Estado e dos Negócios Estrangeiros.",
+   "url": "https://diariodarepublica.pt/dr/detalhe/despacho/13840-2026-1194799738"
+  },
+  "dr2c:despacho/13841-2026-1194799739": {
+   "body": "Negócios Estrangeiros - Gabinete do Ministro de Estado e dos Negócios Estrangeiros",
+   "closing_date": null,
+   "doc_id": "dr2c:despacho/13841-2026-1194799739",
+   "doc_type": "regulation",
+   "published": "2026-11-12",
+   "refs": [],
+   "seen": "2026-11-12",
+   "source": "dr2c",
+   "status": "Diário da República, Série II-C",
+   "summary": "Delegação de competências na diretora do Departamento Geral de Administração da Secretaria-Geral do Ministério dos Negócios Estrangeiros, no âmbito do procedimento de aquisição de serviços técnicos especializados de apoio operacional à UMC do Ministério dos Negócios Estrangeiros.",
+   "title": "Despacho n.º 13841/2026: Delegação de competências na diretora do Departamento Geral de Administração da Secretaria-Geral do Ministério dos Negócios Estrangeiros, no âmbito do procedimento de aquisição de serviços técnicos especializados de apoio operacional à UMC do Ministério dos Negócios Estrangeiros.",
+   "url": "https://diariodarepublica.pt/dr/detalhe/despacho/13841-2026-1194799739"
+  },
   "dr2c:portaria/442-2026-1188733015": {
    "body": "Negócios Estrangeiros",
    "closing_date": null,
@@ -842,5 +884,5 @@
   }
  },
  "keep_days": 35,
- "updated": "2026-11-11"
+ "updated": "2026-11-12"
 }
