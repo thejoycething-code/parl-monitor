@@ -64,7 +64,8 @@ MAX_ITEMS = 40                   # instruments on our ground whose XML is read i
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
 BODIES = {"ScottishParliament": "Scottish Parliament", "WelshParliament": "Senedd",
           "WelshAssembly": "Senedd", "NationalAssemblyForWales": "Senedd",
-          "NorthernIrelandAssembly": "NI Assembly", "UKParliament": "UK Parliament"}
+          "NorthernIrelandAssembly": "NI Assembly", "UKParliament": "UK Parliament",
+          "UnitedKingdomParliament": "UK Parliament"}
 
 _ENTRY = re.compile(r"(?s)<entry>(.*?)</entry>")
 

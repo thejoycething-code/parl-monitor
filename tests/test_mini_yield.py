@@ -163,8 +163,10 @@ class DeployUkPullTests(unittest.TestCase):
     def test_fill_backfill_yields_and_covers_the_empty_tables(self):
         src = open(os.path.join(ROOT, "jobs", "uk-fill-backfill.sh"), encoding="utf-8").read()
         self.assertIn("python3 tools/mini_yield.py", src)
-        for tool in ("pull_judgments", "pull_committees", "pull_councils", "pull_sis"):
+        for tool in ("pull_judgments", "pull_committees", "pull_councils"):
             self.assertIn("tools/{0}.py --if-empty".format(tool), src)
+        # SIs every run: while the SI API is down the run adds what legislation.gov.uk has registered since
+        self.assertIn('"python3 tools/pull_sis.py" \\', src)
         self.assertIn('GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-UK fill backfill}"', src)
         self.assertIn("tools/pull_statements.py --since 2024-07-01", src)
 
