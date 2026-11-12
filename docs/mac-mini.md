@@ -712,6 +712,13 @@ hrv for Croatia; about 650 MB). If launchd's PATH lacks Homebrew's bin,
 
     cd ~/runner/parl-monitor && python3 tools/pe_ocr.py --check
 
+**Poppler** (12 November 2026, installed on the Mini: `brew install poppler`,
+26.11.0). The NWT Votes and Proceedings are mixed-raster scans (a background
+image and text-mask layers), which read as noise layer by layer, so
+`src/ocr.rendered_pdf_text` renders each page with `pdftoppm -r 300 -gray`
+first. Without `pdftoppm` (or `PDFTOPPM_CMD`) that second record is simply
+not asked (`src/ingest/prov_nt_vp.py`).
+
 What it does once installed: up to three scan-only Peru vote records a run
 (`pe_vote_files.text_layer = 0`), each page's embedded image through
 `tesseract -l spa --psm 6`, the text stored in `pe_vote_ocr` with the

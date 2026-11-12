@@ -46,6 +46,7 @@ from urllib.parse import urljoin
 
 from src import prov_classify as pc, prov_names as pn, prov_store as ps
 from src.prov_fetch import Unreadable, pdf_text
+from src.ingest import prov_nt_vp as nt_vp
 
 PROV = "nt"
 CURRENT_SESSION = "20-1"
@@ -662,6 +663,25 @@ def resolve_division(raw, cover_resolver):
     return votes, ok, note
 
 
+def second_record(ctx, day, divisions, index, resolver, hansard_note):
+    """(votes, True, note) from the day's Votes and Proceedings when the
+    Hansard's own lists failed the tally check and the second record's pass
+    it in full (src/ingest/prov_nt_vp.py); else None."""
+    vp, url = nt_vp.day_votes(ctx, day["date"], long_date)
+    if not vp:
+        return None
+    v = nt_vp.match(divisions, vp, index)
+    if not v:
+        return None
+    raw = dict(divisions[index], yea_labels=v["yea_labels"], nay_labels=v["nay_labels"],
+               abs_labels=v["abs_labels"], problem=None)
+    votes, ok, _note = resolve_division(raw, resolver)
+    if not ok:
+        return None
+    return votes, True, "names from the Votes and Proceedings ({0}, read by OCR); the Hansard's own: {1}".format(
+        url, hansard_note)
+
+
 def store_cover(ctx, cover, legislature, current):
     """The day's members as that Assembly's terms (source 'hansard-cover');
     on the newest day read of the current Assembly, they are the sitting
@@ -717,9 +737,13 @@ def read_day(ctx, day, wl, newest, want=None):
     if called > len(divisions):
         gaps += 1
         ctx.gap("nt {0}: {1} recorded vote(s) called, {2} read".format(day["date"], called, len(divisions)))
-    for d in divisions:
+    for i, d in enumerate(divisions):
         dkey = ps.division_key(PROV, leg, sess, day["date"], d["seq"])
         votes, ok, note = resolve_division(d, resolver)
+        if not ok:
+            second = second_record(ctx, day, divisions, i, resolver, note)
+            if second:
+                votes, ok, note = second
         bkey = ps.bill_key(PROV, leg, sess, d["bill_number"]) if d["bill_number"] else None
         # The heading and the motion as moved: a heading alone ("MEDICAL
         # TRAVEL COVERAGE FOR FERTILITY TREATMENTS") says too little.
