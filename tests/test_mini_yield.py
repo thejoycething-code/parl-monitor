@@ -73,11 +73,12 @@ class WaitingJobTests(unittest.TestCase):
 
 
 class RequeueTests(unittest.TestCase):
-    """Step 5c: a backfill that yielded starts mini_run again, same env."""
+    """Step 5c (from cleanup): a backfill that yielded starts mini_run again, same env."""
 
     def block(self):
         src = open(os.path.join(ROOT, "tools", "mini_run.sh"), encoding="utf-8").read()
-        return src[src.index("# 5c. A backfill"):src.index("# 6. Heartbeat.")]
+        start = src.index("requeue_yielded() {")
+        return src[start:src.index("\n}\n", start) + 3] + "requeue_yielded\n"
 
     def run_block(self, flag, count=0):
         tmp = tempfile.mkdtemp()
@@ -120,6 +121,11 @@ class RequeueTests(unittest.TestCase):
 
 
 class WiringTests(unittest.TestCase):
+    def test_requeue_runs_on_every_exit_even_a_failure(self):
+        src = open(os.path.join(ROOT, "tools", "mini_run.sh"), encoding="utf-8").read()
+        cleanup = src[src.index("cleanup() {"):src.index("trap cleanup EXIT")]
+        self.assertIn("requeue_yielded", cleanup)
+
     def test_only_backfills_get_the_queue(self):
         src = open(os.path.join(ROOT, "tools", "mini_run.sh"), encoding="utf-8").read()
         block = src[src.index("# 2b. A backfill"):src.index("# 3. The job")]
