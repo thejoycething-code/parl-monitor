@@ -113,7 +113,7 @@ Schedule 7 to the European Union (Withdrawal) Act 2018, a draft of this instrume
 approved by a resolution of each House of Parliament.</Text></Para></EnactingText></SecondaryPrelims></Legislation>"""
 
 ITEM_1180 = """<Legislation><ukm:Metadata><ukm:SecondaryMetadata><ukm:Made Date="2026-11-10"/>
-<ukm:Laid Date="2026-11-11" Class="UKParliament"/>
+<ukm:Laid Date="2026-11-11" Class="UnitedKingdomParliament"/>
 <ukm:ComingIntoForce><ukm:DateTime Date="2026-12-01"/></ukm:ComingIntoForce></ukm:SecondaryMetadata></ukm:Metadata>
 <SecondaryPrelims><LaidDate><Text>Laid before Parliament</Text></LaidDate><EnactingText><Text>The Secretary of
 State makes these Regulations in exercise of the powers conferred by section 2 of the Abortion Act 1967.
