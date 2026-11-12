@@ -11,6 +11,10 @@
 #   cd ~ && JOB_TIMEOUT=7200 nohup ~/runner/parl-monitor/tools/mini_run.sh \
 #     uk-fill-backfill >> ~/runner/logs/uk-fill-backfill.log 2>&1 &
 #
+# Statements read from 1 July 2024 (the tool's start when empty): on 12
+# November the hand Sunday pull stopped inside them with 75 stored, and the
+# tool's default (newest stored less three weeks) would never go back.
+#
 # Re-running it is safe: a filled table is skipped (--if-empty), and the
 # weekly feeds below read only what is new.
 set -o pipefail
@@ -48,6 +52,7 @@ for s in \
   "python3 tools/pull_councils.py --if-empty" \
   "python3 tools/pull_elections.py --if-empty" \
   "python3 tools/pull_sis.py --if-empty" \
+  "python3 tools/pull_statements.py --since 2024-07-01" \
   "python3 tools/pull_pbc_attendance.py" \
   "python3 tools/load_appgs.py" \
   "python3 tools/pull_interests.py" \
