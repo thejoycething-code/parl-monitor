@@ -285,3 +285,57 @@ class SundayPullDeadlineTests(unittest.TestCase):
         self.assertIn("first=0", out)                       # ran inside the time
         self.assertIn("out of time, left for next Sunday: true", out)
         self.assertIn("after=1", out)
+
+
+class ReadOnlyJobTests(unittest.TestCase):
+    """Read-only jobs run in their own clone under their own lock
+    (tools/mini_run.sh step 0, 12 November 2026): only a job that never
+    publishes may say so."""
+
+    MARK = "# mini_run: read-only"
+
+    def test_the_read_only_jobs(self):
+        marked = sorted(os.path.basename(p)[:-3] for p in glob.glob(os.path.join(ROOT, "jobs", "*.sh"))
+                        if self.MARK in open(p, encoding="utf-8").read().splitlines())
+        self.assertEqual(marked, ["coverage", "health", "mcp-sync"])
+        for job in marked:
+            text = open(os.path.join(ROOT, "jobs", job + ".sh"), encoding="utf-8").read()
+            for writer in ("--push", "db_state.py --pull", "raw_state.py", "store_compact",
+                           "votes_intern"):
+                self.assertNotIn(writer, text, "{0} must not publish or convert".format(job))
+
+    def test_wrapper_gives_them_their_own_clone_and_queue(self):
+        src = open(os.path.join(ROOT, "tools", "mini_run.sh"), encoding="utf-8").read()
+        zero = src[src.index("# 0. READ-ONLY jobs"):src.index("# 1. The lock")]
+        self.assertIn('CLONE="$RUNNER/readonly"', zero)
+        self.assertIn('LOCK="$RUNNER/locks/state$LOCK_SUFFIX"', zero)
+        self.assertIn('QUEUE="$RUNNER/locks/queue${LOCK_SUFFIX:-}"', src)
+        # Step 0 decides before the lock is taken.
+        self.assertLess(src.index("# 0. READ-ONLY jobs"), src.index('STAGE=lock'))
+
+
+class DeployStepTimesTests(unittest.TestCase):
+    """jobs/deploy-tracker.sh times every step (12 November 2026); the timer
+    keeps each step's exit code, so `|| exit 1` still stops the deploy."""
+
+    def test_timer_keeps_exit_codes_and_lists_steps(self):
+        import subprocess
+        import tempfile
+        src = open(os.path.join(ROOT, "jobs", "deploy-tracker.sh"), encoding="utf-8").read()
+        funcs = src[src.index("STEP_TIMES="):src.index("\n}\n", src.index("slowest() {")) + 3]
+        with tempfile.TemporaryDirectory() as d:
+            script = os.path.join(d, "s.sh")
+            with open(script, "w", encoding="utf-8") as h:
+                h.write(funcs + '\nt true\nt bash -c "exit 3"\necho "rc=$?"\n'
+                        't false || echo stopped\nslowest\n')
+            out = subprocess.run(["bash", script], capture_output=True, text=True).stdout
+        self.assertIn("rc=3", out)
+        self.assertIn("stopped", out)
+        self.assertIn("[time]", out)
+        self.assertIn("slowest steps so far (of 3", out)
+
+    def test_every_step_is_timed(self):
+        src = open(os.path.join(ROOT, "jobs", "deploy-tracker.sh"), encoding="utf-8").read()
+        bare = [ln for ln in src.splitlines()
+                if re.match(r"^(python3 (tools/|-c |-m )|npx --yes vercel@latest deploy )", ln)]
+        self.assertEqual(bare, [])
