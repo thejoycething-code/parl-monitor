@@ -317,3 +317,18 @@ class FortyFifthParliamentTests(unittest.TestCase):
         a = conn.execute("SELECT answer_text, reader_version FROM pq_answers WHERE question_key='45-1/q-1600'"
                          ).fetchone()
         self.assertEqual(tuple(a), (None, "1"))
+
+
+class RefreshTests(unittest.TestCase):
+    def test_refresh_reads_again_the_sittings_done_before_today(self):
+        conn = store()
+        run(self, conn)
+        n = conn.execute("SELECT COUNT(*) FROM ca_openparl_qbackfill").fetchone()[0]
+        self.assertGreater(n, 0)
+        r, _ = run(self, conn)
+        self.assertEqual(r["sittings"], 0)
+        # Same day: nothing forgotten, so a stopped refresh carries on.
+        self.assertEqual(op.forget_done(conn, SESSIONS, TODAY), 0)
+        self.assertEqual(op.forget_done(conn, SESSIONS, "2026-10-23"), n)
+        r, _ = run(self, conn)
+        self.assertEqual(r["sittings"], n)

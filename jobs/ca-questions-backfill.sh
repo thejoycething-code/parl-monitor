@@ -10,6 +10,7 @@
 #     CA_QB_SINCE=YYYY-MM-DD   sittings from this date (default 2010-01-01, where
 #                              our stored House Hansard starts)
 #     CA_QB_SESSIONS="45-1"  only these sessions (default: 44-1 back to 40-3)
+#     CA_QB_REFRESH=1         read again sittings marked done before today
 #     CA_QB_MINUTES=N          the clock, checked between sittings (default 300);
 #                              keep JOB_TIMEOUT above it with room to publish
 #
@@ -34,6 +35,7 @@ python3 tools/raw_state.py --pull || exit 1
 rc=0
 python3 tools/ca_openparliament.py --backfill-questions --since "${CA_QB_SINCE:-2010-01-01}" \
   ${CA_QB_SESSIONS:+--backfill-sessions $CA_QB_SESSIONS} \
+  ${CA_QB_REFRESH:+--refresh} \
   --minutes "${CA_QB_MINUTES:-300}" || rc=$?
 
 # The archive before the store; both merge, never clobber. A failed publish
