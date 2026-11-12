@@ -431,3 +431,17 @@ class BackfillForms(unittest.TestCase):
         body = ("YELLOWKNIFE, NORTHWEST TERRITORIES\nFriday, February 26, 2010\n"
                 "MR. SPEAKER: Please be seated.\n---PROROGATION\nThe House prorogued at 1:15 p.m.\n")
         self.assertEqual(len(h.parse_day(body)), 1)
+
+    def test_unnamed_first_call_and_in_favour_result(self):
+        # 5 March 2026: "All those, please stand." names no side, and "results
+        # of the recorded vote, 2 in favour. Opposed, zero. Abstentions, two."
+        (got,) = self.read("MR. SPEAKER: The Member for Monfwi has asked for a recorded vote. "
+                           "All those, please stand.\nRECORDED VOTE\n"
+                           "CLERK OF THE HOUSE (Mr. Harjot Sidhu): The Member for Frame Lake. "
+                           "The Member for Yellowknife Centre.\n"
+                           "MR. SPEAKER: All those opposed, please stand. All those abstaining, please stand.\n"
+                           "CLERK OF THE HOUSE (Mr. Harjot Sidhu): The Member for Yellowknife South. "
+                           "The Member for Inuvik Twin Lakes.\n"
+                           "MR. SPEAKER: Colleagues, results of the recorded vote, 2 in favour. Opposed, zero. "
+                           "Abstentions, two. Motion has carried.\n---Carried\n")
+        self.assertEqual(got, ((2, 0, 2), {"c": "Yea", "d": "Yea", "a": "Abstain", "b": "Abstain"}))

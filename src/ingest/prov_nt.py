@@ -269,7 +269,7 @@ def _unpaged(text):
 # and "... are 3 yes. No, 11. Zero abstentions." (29 October 2026): each
 # count before or after its side, in any order.
 _RESULT_HEAD = re.compile(r"\bresults?\s+of\s+the\s+(?:recorded\s+)?vote\s*(?:are|is|were)?\s*[:,]?\s*", re.I)
-_SIDE_WORD = r"(yes|yeas?|no|nays?|" + _ABS + r")"
+_SIDE_WORD = r"(yes|yeas?|no|nays?|(?:in\s+)?favou?r|opposed|" + _ABS + r")"   # "11 in favour. Opposed, zero" (5 March 2026)
 _COUNT_PART = re.compile(r"\s*(?:and\s+)?(?:" + _N + r"\s+" + _SIDE_WORD + r"|" + _SIDE_WORD + r"\s*[,:]?\s*" + _N +
                          r")\s*[.,;]?", re.I)
 
@@ -292,7 +292,7 @@ class _Spoken:
 
 def _side_of(word):
     w = re.sub(r"\s", "", word.lower())
-    return 0 if w.startswith("y") else 1 if w.startswith("n") else 2
+    return 0 if w.startswith(("y", "infav", "fav")) else 1 if w.startswith(("n", "opp")) else 2
 
 
 def _spoken_results(text, pos):
@@ -484,7 +484,9 @@ def parse_votes(text):
             spoke = list(_LABEL.finditer(call))
             if spoke:
                 call = call[spoke[-1].start():]
-            sides = _side(call) or (pending[-1] if pending else set())
+            # The first call names no side at times ("All those, please
+            # stand.", 5 March 2026): the first list is always those in favour.
+            sides = _side(call) or (pending[-1] if pending else {"Yea"})
             nxt = _LABEL.search(window, clerk.end())
             body = window[clerk.end():nxt.start() if nxt else len(window)]
             names = [_flat(m) for m in _MEMBER.findall(_flat(body))] or _by_surname(_flat(body))
