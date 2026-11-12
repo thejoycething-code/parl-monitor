@@ -67,6 +67,7 @@ sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 from src import db, intel, prov_noise  # noqa: E402
+from src import prov_store as ps  # noqa: E402
 import prov_5ca as p5  # noqa: E402
 
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
@@ -649,7 +650,9 @@ def division_lines(conn, prov, divs, scores, titles, entries, names, mutes=None,
             split = party_split(conn, d["division_key"])
             if split:
                 out.append("  Party split (Yea-Nay): {0}.{1}".format(
-                    split, "" if d["positions_ok"] == 1 else
+                    split, (" \\* _One member's vote unknown (the names fall one short of the printed "
+                            "totals); the printed names are trusted._" if ps.is_partial(d["tally_note"]) else "")
+                    if d["positions_ok"] == 1 else
                     " _Names did not account for the printed totals: not trusted, places nobody._"))
         if d["question"] and not bills:
             out.append("  Question: “{0}”".format(clip(d["question"], 220)))

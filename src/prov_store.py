@@ -41,7 +41,8 @@ THE TALLY CHECK. Every provincial source prints its totals. A division whose
 labels, once resolved, do not account for the printed totals one member per
 label is a GAP: `positions_ok = 0`, a row in `gaps`, and the votes are kept
 for inspection but never trusted for placement. Only `positions_ok = 1`
-places anyone.
+places anyone. One exception, asterisked wherever it is shown: a division
+exactly ONE member short is trusted for the names printed (PARTIAL, below).
 
 A VOICE VOTE IS NOT AN EMPTY ROLL-CALL. A decision taken without a recorded
 division is stored with `kind = 'voice'`, NULL totals, NULL positions_ok and
@@ -124,8 +125,8 @@ SCHEMA = (
         matched_terms TEXT,
         tier         INTEGER,
         excerpt      TEXT,
-        positions_ok INTEGER,            -- 1 tally matched, 0 gap, NULL voice
-        tally_note   TEXT,               -- why it did not match
+        positions_ok INTEGER,            -- 1 tally matched (or one member unknown, note '*...'), 0 gap, NULL voice
+        tally_note   TEXT,               -- why it did not match; '*' first: one member unknown
         first_seen   TEXT,
         last_seen    TEXT
     )""",
@@ -357,6 +358,57 @@ def tally(printed, votes):
     return (not problems), "; ".join(problems) or None
 
 
+# ONE MEMBER UNKNOWN (12 November 2026, Chris: "Add the untrusted votes rule
+# but asterisk it so that's known when looking up data"). A division whose
+# names fall exactly ONE member short of the printed totals -- one name
+# missing, one label that resolves to nobody, or one member printed twice on
+# the same side (another left out) -- is trusted for the names that ARE
+# printed, and that one member's vote is unknown. The readers still see the
+# tally fail (tally() is unchanged: the sitting stays owed, so a later read
+# or roster fix can settle the missing name); store_division() then stores
+# it with positions_ok = 1 and a tally_note that starts with PARTIAL ("*"),
+# but only when the note is the tally check's own (a reader's other doubts,
+# Quebec's body against annex say, keep it untrusted). Every
+# place that shows its votes (the 5CA sheets, the member profiles, the
+# monitor's division lines; the MCP reads the note itself) carries the
+# asterisk. Two or more unknown, a member on both sides, a side with more
+# members than its total, or no printed totals: still not trusted.
+PARTIAL = "*"
+PARTIAL_WORDS = "one member's vote unknown, the printed names trusted"
+PARTIAL_FOOTNOTE = "* One member's vote on this division is unknown (the names printed fall one short of the Clerk's count); the printed names are trusted."
+
+
+def is_partial(note):
+    """True for a division trusted under the one-member-unknown rule."""
+    return bool(note) and str(note).startswith(PARTIAL)
+
+
+def one_unknown(printed, votes):
+    """True when the division's names account for every printed total but
+    exactly one member (see PARTIAL)."""
+    if not printed or any(printed.get(p) is None and any(v["position"] == p for v in votes)
+                          for p in POSITIONS):
+        return False
+    if all(printed.get(p) is None for p in POSITIONS):
+        return False
+    sides = {}
+    for v in votes:
+        if v.get("member_key"):
+            sides.setdefault(v["member_key"], set()).add(v["position"])
+    if any(len(s) > 1 for s in sides.values()):
+        return False                    # a member on two sides: not one unknown
+    unknown = 0
+    for position in POSITIONS:
+        want = printed.get(position)
+        if want is None:
+            continue
+        known = {k for k, s in sides.items() if position in s}
+        if len(known) > want:
+            return False
+        unknown += want - len(known)
+    return unknown == 1
+
+
 def sitting_count(conn, prov):
     return conn.execute("SELECT COUNT(*) FROM prov_members WHERE prov=? AND sitting=1",
                         (prov,)).fetchone()[0]
@@ -473,6 +525,7 @@ def store_division(conn, d, when=None):
     Re-reading a record replaces the division's votes wholesale, so a roster
     fix that resolves a label is picked up by the next read."""
     when = when or today()
+    d = partial_trust(d)
     conn.execute(
         "INSERT INTO prov_divisions (division_key, prov, legislature, session, date, "
         "seq, kind, question, vote_on, bill_key, stage, result, yeas, nays, "
@@ -507,6 +560,23 @@ def store_division(conn, d, when=None):
             "member_key, how, party_at_vote) VALUES (?,?,?,?,?,?,?)",
             (d["division_key"], v["position"], v["ordinal"], v["raw_label"],
              v.get("member_key"), v.get("how"), v.get("party_at_vote")))
+
+
+def partial_trust(d):
+    """The division, positions_ok 1 and its note asterisked, when its tally
+    failed only for ONE unknown member (PARTIAL); else unchanged."""
+    if d.get("kind") != "recorded" or d.get("positions_ok") != 0:
+        return d
+    votes = d.get("votes") or []
+    note = d.get("tally_note") or ""
+    full = {"Yea": d.get("yeas"), "Nay": d.get("nays"), "Abstain": d.get("abstentions")}
+    # The reader's own check: with the abstentions, or (Alberta, Manitoba
+    # and others) on the Yeas and Nays alone.
+    for printed in (full, dict(full, Abstain=None)):
+        ok, own = tally(printed, votes)
+        if not ok and own and note.startswith(own) and one_unknown(printed, votes):
+            return dict(d, positions_ok=1, tally_note="{0} {1}: {2}".format(PARTIAL, PARTIAL_WORDS, note))
+    return d
 
 
 def store_bill(conn, b, when=None):
@@ -584,6 +654,8 @@ def summary(conn, prov):
         "sittings": one("SELECT COUNT(*) FROM prov_sittings WHERE prov=?"),
         "recorded": one("SELECT COUNT(*) FROM prov_divisions WHERE prov=? AND kind='recorded'"),
         "recorded_ok": one("SELECT COUNT(*) FROM prov_divisions WHERE prov=? AND kind='recorded' AND positions_ok=1"),
+        "recorded_partial": one("SELECT COUNT(*) FROM prov_divisions WHERE prov=? AND kind='recorded' "
+                                "AND positions_ok=1 AND tally_note LIKE '*%'"),
         # A division whose source prints totals and no names (Ontario's
         # dilatory motions) is untrusted but is not a gap: no re-read can
         # resolve it. Counted apart so a gap count means "owed".

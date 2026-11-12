@@ -149,6 +149,63 @@ class TallyTests(unittest.TestCase):
         self.assertFalse(ok)
 
 
+class OneMemberUnknownTests(unittest.TestCase):
+    """12 November 2026, Chris: a division one member short is trusted for
+    the names printed, asterisked wherever it is shown."""
+
+    def v(self, pos, label, key, n=0):
+        return {"position": pos, "raw_label": label, "member_key": key, "ordinal": n}
+
+    def store(self, printed, votes):
+        conn = _conn()
+        ok, note = ps.tally(printed, votes)
+        ps.store_division(conn, {"division_key": "ab-31-1-2026-01-01-1", "prov": "ab", "kind": "recorded",
+                                 "yeas": printed.get("Yea"), "nays": printed.get("Nay"),
+                                 "abstentions": printed.get("Abstain"),
+                                 "positions_ok": 1 if ok else 0, "tally_note": note, "votes": votes})
+        return ok, conn.execute("SELECT positions_ok, tally_note FROM prov_divisions").fetchone()
+
+    def test_one_name_short_is_trusted_with_an_asterisk(self):
+        ok, row = self.store({"Yea": 3, "Nay": 1}, [self.v("Yea", "Smith", "a", 1), self.v("Yea", "Amery", "b", 2),
+                                                    self.v("Nay", "Notley", "c", 1)])
+        self.assertFalse(ok)                      # the reader still sees a gap: the sitting stays owed
+        self.assertEqual(row[0], 1)
+        self.assertTrue(ps.is_partial(row[1]))
+        self.assertIn("Yea: 2 name(s) read, 3 printed", row[1])
+
+    def test_one_unresolved_name_is_trusted_with_an_asterisk(self):
+        _ok, row = self.store({"Yea": 1, "Nay": 1}, [self.v("Yea", "Smith", "a"), self.v("Nay", "Nobody", None)])
+        self.assertEqual(row[0], 1)
+        self.assertTrue(ps.is_partial(row[1]))
+
+    def test_one_member_printed_twice_on_one_side_is_one_unknown(self):
+        _ok, row = self.store({"Yea": 2, "Nay": 1}, [self.v("Yea", "Smith", "a", 1), self.v("Yea", "Smith", "a", 2),
+                                                     self.v("Nay", "Notley", "c")])
+        self.assertEqual(row[0], 1)
+
+    def test_two_unknown_or_a_member_on_both_sides_stays_untrusted(self):
+        for printed, votes in (
+                ({"Yea": 4, "Nay": 1}, [self.v("Yea", "Smith", "a"), self.v("Nay", "Notley", "c")]),
+                ({"Yea": 2, "Nay": 2}, [self.v("Yea", "Smith", "a"), self.v("Nay", "Notley", "c")]),
+                ({"Yea": 1, "Nay": 1}, [self.v("Yea", "Who", None), self.v("Nay", "Nobody", None)]),
+                ({"Yea": 1, "Nay": 2}, [self.v("Yea", "Sig", "a"), self.v("Nay", "Sig", "a", 1),
+                                        self.v("Nay", "Notley", "c", 2)]),
+                ({"Yea": 1, "Nay": 1}, [self.v("Yea", "Smith", "a"), self.v("Yea", "Amery", "b", 1)]),
+                ({}, [self.v("Yea", "Smith", "a")])):
+            _ok, row = self.store(printed, votes)
+            self.assertEqual(row[0], 0, printed)
+            self.assertFalse(ps.is_partial(row[1]))
+
+    def test_a_readers_other_doubt_keeps_it_untrusted(self):
+        conn = _conn()
+        votes = [self.v("Yea", "Smith", "a"), self.v("Yea", "Amery", "b", 1), self.v("Nay", "Notley", "c")]
+        _ok, note = ps.tally({"Yea": 3, "Nay": 1}, votes)
+        ps.store_division(conn, {"division_key": "qc-1", "prov": "qc", "kind": "recorded", "yeas": 3, "nays": 1,
+                                 "positions_ok": 0, "tally_note": "annex Yea 3 against body 4; " + note,
+                                 "votes": votes})
+        self.assertEqual(conn.execute("SELECT positions_ok FROM prov_divisions").fetchone()[0], 0)
+
+
 class LabelTests(unittest.TestCase):
     def test_the_forms_that_occur(self):
         lab = pn.parse_label("Sigurdson (Highwood)")

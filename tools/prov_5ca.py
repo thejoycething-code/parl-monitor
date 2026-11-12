@@ -25,6 +25,9 @@ What never places anyone:
     ("SPEECH x12"), quoting the first, so a day-long Committee of the Whole
     does not bury the votes. A former member with only speeches is not
     listed (everyone who VOTED is);
+  * (an exception, marked "*" on the vote line and footnoted: a division
+    exactly ONE member short of its totals places the members printed;
+    prov_store.PARTIAL);
   * a division with positions_ok = 0: its names did not account for the
     printed totals, so its positions are not trusted. Counted in the log,
     never shown against a member;
@@ -211,9 +214,10 @@ def build_rows(conn, prov, area, entries, bill_entries, amendments=None, party_c
         # Every bill the division decided (prov_division_bills): one question
         # on two bills names both, so the line reads true under either.
         bills = " + ".join(ps.linked_bills(conn, d["division_key"]))
-        base = "{0} {1}{2} ({3} {4}-{5})".format(
+        base = "{0} {1}{2} ({3} {4}-{5}){6}".format(
             d["date"], (bills + " " if bills else ""), d["stage"] or d["vote_on"] or "",
-            d["result"] or "?", d["yeas"], d["nays"])
+            d["result"] or "?", d["yeas"], d["nays"],
+            ps.PARTIAL if ps.is_partial(d["tally_note"]) else "")
         for key, (position, party) in votes[d["division_key"]].items():
             r = rec(key)
             r["voted"] = True
@@ -344,7 +348,7 @@ def speech_lines(conn, prov, area):
     return out
 
 
-def write_sheet(path, rows, voice, untrusted, footer=None):
+def write_sheet(path, rows, voice, untrusted, footer=None, partial=False):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     tally = {c: 0 for c in stance.COLUMNS}
     sitting = sum(1 for r in rows if r["sitting"])
@@ -369,6 +373,8 @@ def write_sheet(path, rows, voice, untrusted, footer=None):
                 d["division_key"] for d in untrusted)] + [""] * (len(HEADER) - 1))
         if footer:
             w.writerow([footer] + [""] * (len(HEADER) - 1))
+        if partial:
+            w.writerow([ps.PARTIAL_FOOTNOTE] + [""] * (len(HEADER) - 1))
     return tally
 
 
@@ -381,7 +387,8 @@ def run(conn, prov, area, entries, bill_entries, names, out_dir, log=print, auto
     path = os.path.join(out_dir, "prov-5ca-{0}-{1}.csv".format(prov, slug))
     auto = r5.automatic_count([d["division_key"] for d in trusted], entries, automatic, status)
     tally = write_sheet(path, rows, voice, untrusted, "{0} recorded division(s) here carry an AUTOMATIC "
-                        "verdict. {1}".format(auto, r5.AUTO_NOTE) if auto else None)
+                        "verdict. {1}".format(auto, r5.AUTO_NOTE) if auto else None,
+                        partial=any(ps.is_partial(d["tally_note"]) for d in trusted))
     log("{0} {1}: {2} trusted division(s){7}, {3} voice, {4} untrusted; {5} sitting placed -> {6}".format(
         prov, names.get(area, area), len(trusted), len(voice), len(untrusted),
         sum(1 for r in rows if r["column"] != "0" and r["sitting"]), path,
