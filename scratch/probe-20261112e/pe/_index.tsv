@@ -1,0 +1,9 @@
+name	status	bytes	final_url	note
+pe-robots.txt	200	2027	https://www.assembly.pe.ca/robots.txt	
+pe-sitemap.xml	404	34252	https://www.assembly.pe.ca/sitemap.xml	fetch failed after 1 attempt(s) for probe-20261112e/pe-sitemap.xml: https://www.assembly.pe.ca/sitemap.xml (HTTP Error 404: Not Found)
+pe-files-dir	404	1595	https://www.assembly.pe.ca/sites/www.assembly.pe.ca/files/	fetch failed after 1 attempt(s) for probe-20261112e/pe-files-dir: https://www.assembly.pe.ca/sites/www.assembly.pe.ca/files/ (HTTP Error 404: Not Found)
+pe-rss	404	34248	https://www.assembly.pe.ca/rss.xml	fetch failed after 1 attempt(s) for probe-20261112e/pe-rss: https://www.assembly.pe.ca/rss.xml (HTTP Error 404: Not Found)
+docs-home	404	103	https://docs.assembly.pe.ca/	fetch failed after 1 attempt(s) for probe-20261112e/docs-home: https://docs.assembly.pe.ca/ (HTTP Error 404: Not Found)
+pe-home.html	robots-refused	0	-	challenge redirect to https://validate.perfdrive.com/?ssa=176fbec1-62cf-4f44-a4b4-7102e7270f49&ssb=63783267093&ssc=https%3A%2F%2Fwww.assembly.pe.ca%2F&ssi=42b4efcb-djty-43a4-8b3f-25fd710afcc9&ssk=botmanager_support@radware.com&ssm=63059046874600316106910002128060&ssn=e820efeee0a4e3792db73ef17875df55
+pe-wayback-cdx.txt	200	115054	https://web.archive.org/cdx/search/cdx?url=assembly.pe.ca/sites/www.assembly.pe.ca/files/&matchType=prefix&filter=mimetype:application/pdf&collapse=urlkey&fl=original,timestamp&limit=2000	
+pe-wayback-cdx-docs.txt	503	11832	https://web.archive.org/cdx/search/cdx?url=docs.assembly.pe.ca&matchType=domain&collapse=urlkey&fl=original,timestamp,mimetype&limit=3000	fetch failed after 1 attempt(s) for probe-20261112e/pe-wayback-cdx-docs.txt: https://web.archive.org/cdx/search/cdx?url=docs.assembly.pe.ca&matchType=domain&collapse=urlkey&fl=original,timestamp,mimetype&limit=3000 (HTTP Error 503: Service Unavailable)
