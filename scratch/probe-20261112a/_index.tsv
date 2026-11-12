@@ -1,0 +1,7 @@
+name	source	bytes	url	note
+yt-hansard-2006-11-23.pdf	fetched	67386	https://yukonassembly.ca/sites/default/files/hansard/32-1-001.pdf	first sitting of 32-1
+yt-hansard-2011-12-01.pdf	archive data/raw/2026-11-10/prov-yt-speeches_hansard-yt-yt-33-1-2011-12-01.json.gz	72734	https://yukonassembly.ca/sites/default/files/hansard/33-1-001.pdf	first sitting of 33-1
+yt-hansard-2011-03-28.pdf	archive data/raw/2026-11-10/prov-yt-speeches_hansard-yt-yt-32-1-2011-03-28.json.gz	328251	https://yukonassembly.ca/sites/default/files/hansard/32-1-283.pdf	last 32nd-Legislature sitting in 2011 (no sitting in June 2011; the 32nd ended its sittings on 2011-03-28)
+nt-hansard-2017-06-02.pdf	archive data/raw/2026-11-11/prov-nt_hansard-nt-2017-06-02.json.gz			resolved twice
+nt-hansard-2021-12-01.pdf	archive data/raw/2026-11-11/prov-nt_hansard-nt-2021-12-01.json.gz			resolved twice
+nt-hansard-2026-03-05.pdf	archive data/raw/2026-11-11/prov-nt_hansard-nt-2026-03-05.json.gz			resolved twice
