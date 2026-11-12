@@ -4,12 +4,12 @@
   "bytes": 2566979584,
   "form": "shards",
   "gz_bytes": 63403776,
-  "gz_total_bytes": 578777294,
-  "manifest_sha256": "8db2441e818a37d49f31f5d06fb8b6d8fcd870e98432acc14ba38b65fedfe728",
+  "gz_total_bytes": 578777192,
+  "manifest_sha256": "c30e87eccc43a8fc98df6fc7177060bf5b6a15cf13eaa7c78c05cffaac19ef21",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-11-12T19:20:57Z",
-  "sha256": "5a37a8e3aca99a44d4d4d22dd46e4566ad0be8a22c0c3d7a5fee7ecece5a49eb",
+  "published_utc": "2026-11-12T19:52:55Z",
+  "sha256": "fbceaefe1040c909f4d5fc643173e244feaba7ae8b64e15bf830334f94b021b7",
   "shards": {
     "ar": {
       "asset": "store-ar-13a9be747c5357fb.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "862c9f4af0cf6c2725bfe4193e0019ee17d1ea779d566d1af2495674f434cc89"
     },
     "core": {
-      "asset": "store-core-722227d785d1fbe3.db.gz",
-      "bytes": 153878528,
-      "gz_bytes": 27699219,
-      "gz_sha256": "722227d785d1fbe3617c16fb2c403359f4c357d55b2a261e20d23fb15c2e6e52",
-      "sha256": "71cb2422239b6da75c26b3e331b2753e71230e033ec113d867c5f5c5dcbbbbed"
+      "asset": "store-core-ea33537ffa2e2441.db.gz",
+      "bytes": 153882624,
+      "gz_bytes": 27699145,
+      "gz_sha256": "ea33537ffa2e244117b1c273d7475ee2df001391934624d3e4d5e7a1e09f8c4e",
+      "sha256": "219904c0a85040a1fcec8fd19aa8c248aaa1caf07310766dd0c71fda136ae2f8"
     },
     "de": {
       "asset": "store-de-75b66fa838d18573.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "90fbc44f7ac56d314da28d1e2959fda98f7f46e407122e14f99f682389590795"
     },
     "runs": {
-      "asset": "store-runs-55c0609ed9d77c56.db.gz",
+      "asset": "store-runs-353c5b1b14340f07.db.gz",
       "bytes": 20480,
       "gz_bytes": 3599,
-      "gz_sha256": "55c0609ed9d77c5696add42e99ad512e402a4f108e9958d3d6701aba57ee478a",
-      "sha256": "4598fc21e05617eb3ada5f56aa1c60819225cddff529b718e585df4520fe645f"
+      "gz_sha256": "353c5b1b14340f0736d835be9e75659fcb61c0df379dbaa9327137f51a4c3d28",
+      "sha256": "f65edf7fc64c0a89341d8c22b823a8a1b787fbcbae016b7f9f702b9ff7f054f5"
     },
     "sk": {
       "asset": "store-sk-c9351105c71f0dbb.db.gz",
@@ -306,11 +306,11 @@
       "sha256": "1782f14dbd53101e00d4b20f4e15eafb36178f84b4af7e3fdd2e14b984f843d8"
     },
     "uk": {
-      "asset": "store-uk-d04da5d02e1f68f4.db.gz",
+      "asset": "store-uk-bf4ff489a6d64a37.db.gz",
       "bytes": 188153856,
-      "gz_bytes": 46224751,
-      "gz_sha256": "d04da5d02e1f68f4f75e8f92d08fbcc18caf2f7de90a19c74a1de706fd59bb9a",
-      "sha256": "8ed740f4bc4ae74964b3b7308d01c7452f1a56430b3e6e3600ee0c2130d63f2d"
+      "gz_bytes": 46224723,
+      "gz_sha256": "bf4ff489a6d64a375d26a5c08c1aaabedb34a0ad1fd31551c25fe98dc0dda45e",
+      "sha256": "f1c3f94d55453842c5ef4f0265e6b6514dafc8cd850933ef2bb1007f9c41ea04"
     },
     "un": {
       "asset": "store-un-f37d74a56cc7ab7b.db.gz",
@@ -348,7 +348,7 @@
       "sha256": "ca8f99289072c7c36cf754d3e8c115017f63f875e8a1db6a13d6fdb2d7ac2212"
     }
   },
-  "store_sha": "865b0a84a520aa0cf7af3dda97266a7a5938824b7b1c6221966b1b366411cec0",
+  "store_sha": "26fa306ecd1f7d035859d5913bf6f1135f0faff6b25994ef051e4ff0b9e39e7b",
   "tables": {
     "amendment_text": 59841,
     "api_spend": 5416,
@@ -663,8 +663,8 @@
     "gov_posts_intl": 366,
     "gov_posts_intl_reads": 227,
     "gov_responsibilities": 139,
-    "govuk_docs": 178,
-    "govuk_text_reads": 5444,
+    "govuk_docs": 179,
+    "govuk_text_reads": 5466,
     "gt_divisions": 2694,
     "gt_initiatives": 541,
     "gt_members": 160,
