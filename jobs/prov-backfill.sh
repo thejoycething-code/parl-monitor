@@ -169,6 +169,9 @@ PY
     if [ "$SECONDS" -ge $(( MINUTES * 60 - 600 )) ]; then
       echo "clock spent: $done_n of $n day(s) re-read; run again for the rest"; gaps=1; break
     fi
+    if python3 tools/mini_yield.py; then
+      echo "yielded the lock: $done_n of $n day(s) re-read; the rest on the next run"; gaps=1; break
+    fi
     # Quebec's and Nova Scotia's rosters (1,083 member pages; profiles at a
     # 10-second crawl-delay) spend the whole 300 seconds before the day is
     # reached (10 November 2026: 21 days, records_read=0). Their members are
@@ -189,6 +192,7 @@ if [ -n "${SPEECHES_SINCE:-}" ]; then
   [[ "$SPEECHES_SINCE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "SPEECHES_SINCE must be YYYY-MM-DD"; exit 2; }
   echo "speeches backfill: $# province(s) from $SPEECHES_SINCE, ${PER}s of clock each"
   for p in "$@"; do
+    if python3 tools/mini_yield.py; then echo "yielded the lock before $p; the rest on the next run"; gaps=1; break; fi
     case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt|nt|nu) ;; *) echo "$p has no Hansard reader (ab sk bc mb on nb nl qc ns yt nt nu)"; rc=1; continue ;; esac
     step python3 tools/prov_speeches.py --prov "$p" --all-sessions --since "$SPEECHES_SINCE" $refresh_flag --budget-seconds "$PER"
   done
@@ -197,6 +201,7 @@ else
   [[ "$SINCE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "SINCE must be YYYY-MM-DD"; exit 2; }
   echo "backfill: $# province(s) from $SINCE, ${PER}s of clock each"
   for p in "$@"; do
+    if python3 tools/mini_yield.py; then echo "yielded the lock before $p; the rest on the next run"; gaps=1; break; fi
     case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt|nt|nu) ;; *) echo "$p is not a built province (ab sk bc mb on nb nl qc ns yt nt nu)"; rc=1; continue ;; esac
     step python3 tools/prov_collect.py --prov "$p" --all-sessions --since "$SINCE" $refresh_flag --budget-seconds "$PER"
   done
