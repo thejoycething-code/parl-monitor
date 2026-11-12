@@ -287,6 +287,32 @@ class SundayPullDeadlineTests(unittest.TestCase):
         self.assertIn("after=1", out)
 
 
+class GapExitTests(unittest.TestCase):
+    """A province reader that stored what it could and recorded gaps exits 3,
+    and prov-backfill lists it as [gap] rather than failing (12 November 2026)."""
+
+    def test_backfill_counts_exit_3_as_gaps(self):
+        import subprocess
+        import tempfile
+        src = open(os.path.join(ROOT, "jobs", "prov-backfill.sh"), encoding="utf-8").read()
+        self.assertEqual(re.findall(r"python3 tools/prov_(?:collect|speeches)\.py[^\n]*\|\| rc=1", src), [])
+        func = src[src.index("gaps=0"):src.index("\n}\n", src.index("step() {")) + 3]
+        with tempfile.TemporaryDirectory() as d:
+            script = os.path.join(d, "s.sh")
+            with open(script, "w", encoding="utf-8") as h:
+                h.write("rc=0\n" + func + 'step bash -c "exit 3"\necho "rc=$rc gaps=$gaps"\n'
+                        'step bash -c "exit 1"\necho "rc=$rc gaps=$gaps"\n')
+            out = subprocess.run(["bash", script], capture_output=True, text=True).stdout
+        self.assertIn("rc=0 gaps=1", out)
+        self.assertIn("rc=1 gaps=1", out)
+
+    def test_readers_exit_3_on_unreviewed_gaps(self):
+        for name in ("prov_collect.py", "prov_speeches.py"):
+            src = open(os.path.join(ROOT, "tools", name), encoding="utf-8").read()
+            self.assertNotIn("return 1 if unknown else 0", src)
+            self.assertIn("return 3", src)
+
+
 class ReadOnlyJobTests(unittest.TestCase):
     """Read-only jobs run in their own clone under their own lock
     (tools/mini_run.sh step 0, 12 November 2026): only a job that never

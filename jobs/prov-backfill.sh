@@ -92,6 +92,17 @@ fi
 python3 tools/raw_state.py --pull || exit 1
 
 rc=0
+# A reader that stored what it could and recorded gaps exits 3 (12 November
+# 2026, Chris: "Fix 2"): the gaps stay in the gaps table and in this log, and
+# the run still publishes, but it is not a failure. Until then every such
+# run exited 1 after a good publish, sent a failure DM and counted as failed
+# on the health DM (18 of 63 failed Mini runs, 5-12 November). Any other
+# non-zero exit is still a failure.
+gaps=0
+step() {
+  "$@"
+  case $? in 0) ;; 3) gaps=1 ;; *) rc=1 ;; esac
+}
 if [ "${ONE_OFF:-}" = "nb-56-4" ]; then
   # New Brunswick 56-4 (docs/mac-mini.md, "New Brunswick 56-4"). Sittings
   # already read cleanly are skipped; the roster comes from
@@ -99,16 +110,16 @@ if [ "${ONE_OFF:-}" = "nb-56-4" ]; then
   # is checked against the store (all 11 must be there).
   [ "$MINUTES" -ge 30 ] || { echo "ONE_OFF=nb-56-4 needs MINUTES of at least 30"; exit 2; }
   echo "one-off nb-56-4: ${MINUTES} minutes of clock"
-  python3 tools/prov_collect.py --prov nb --session 56-4 --since 2009-11-17 --until 2010-04-16 \
-    --budget-seconds $(( MINUTES * 60 - 900 )) || rc=1
-  python3 tools/prov_speeches.py --prov nb --session 61-2 --since 2026-05-28 --until 2026-05-28 \
-    --budget-seconds 300 || rc=1
-  python3 tools/prov_collect.py --prov nl --session 50-1 --since 2022-10-03 --until 2022-10-03 \
-    --no-bills --budget-seconds 300 || rc=1
-  python3 tools/prov_speeches.py --prov nl --session 50-1 --since 2022-10-03 --until 2022-10-03 \
-    --budget-seconds 300 || rc=1
-  python3 tools/prov_speeches.py --prov mb --session 43-1 --since 2024-05-10 --until 2024-05-10 \
-    --budget-seconds 300 || rc=1
+  step python3 tools/prov_collect.py --prov nb --session 56-4 --since 2009-11-17 --until 2010-04-16 \
+    --budget-seconds $(( MINUTES * 60 - 900 ))
+  step python3 tools/prov_speeches.py --prov nb --session 61-2 --since 2026-05-28 --until 2026-05-28 \
+    --budget-seconds 300
+  step python3 tools/prov_collect.py --prov nl --session 50-1 --since 2022-10-03 --until 2022-10-03 \
+    --no-bills --budget-seconds 300
+  step python3 tools/prov_speeches.py --prov nl --session 50-1 --since 2022-10-03 --until 2022-10-03 \
+    --budget-seconds 300
+  step python3 tools/prov_speeches.py --prov mb --session 43-1 --since 2024-05-10 --until 2024-05-10 \
+    --budget-seconds 300
   set -- nb nl mb
 elif [ "${ONE_OFF:-}" = "on-v128" ]; then
   # Taxonomy v1.28 (19 October 2026): "forced conversion*" is vetoed by
@@ -116,8 +127,8 @@ elif [ "${ONE_OFF:-}" = "on-v128" ]; then
   # freedom of religion. Re-reading the day re-tags its speeches; then
   # Ontario's 5CA sheets.
   echo "one-off on-v128: Ontario Hansard of 9 March 2020 re-read"
-  python3 tools/prov_speeches.py --prov on --session 42-1 --since 2020-03-09 --until 2020-03-09 \
-    --refresh --budget-seconds 600 || rc=1
+  step python3 tools/prov_speeches.py --prov on --session 42-1 --since 2020-03-09 --until 2020-03-09 \
+    --refresh --budget-seconds 600
   set -- on
 elif [ "${ONE_OFF:-}" = "on-closure" ] || [ "${ONE_OFF:-}" = "on-untrusted" ] || [ "${ONE_OFF:-}" = "untrusted" ]; then
   if [ "${ONE_OFF}" = "untrusted" ]; then
@@ -156,15 +167,15 @@ PY
   while read -r prov sess day; do
     [ -n "$day" ] || continue
     if [ "$SECONDS" -ge $(( MINUTES * 60 - 600 )) ]; then
-      echo "clock spent: $done_n of $n day(s) re-read; run again for the rest"; rc=1; break
+      echo "clock spent: $done_n of $n day(s) re-read; run again for the rest"; gaps=1; break
     fi
     # Quebec's and Nova Scotia's rosters (1,083 member pages; profiles at a
     # 10-second crawl-delay) spend the whole 300 seconds before the day is
     # reached (10 November 2026: 21 days, records_read=0). Their members are
     # in the store already, so a re-read skips them.
     case "$prov" in qc|ns) roster_flag=--no-roster ;; *) roster_flag= ;; esac
-    python3 tools/prov_collect.py --prov "$prov" --session "$sess" --since "$day" --until "$day" \
-      --refresh --no-bills $roster_flag --budget-seconds 300 || rc=1
+    step python3 tools/prov_collect.py --prov "$prov" --session "$sess" --since "$day" --until "$day" \
+      --refresh --no-bills $roster_flag --budget-seconds 300
     done_n=$(( done_n + 1 ))
   done <<< "$DAYS"
   echo "${ONE_OFF}: $done_n of $n day(s) re-read"
@@ -179,7 +190,7 @@ if [ -n "${SPEECHES_SINCE:-}" ]; then
   echo "speeches backfill: $# province(s) from $SPEECHES_SINCE, ${PER}s of clock each"
   for p in "$@"; do
     case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt|nt|nu) ;; *) echo "$p has no Hansard reader (ab sk bc mb on nb nl qc ns yt nt nu)"; rc=1; continue ;; esac
-    python3 tools/prov_speeches.py --prov "$p" --all-sessions --since "$SPEECHES_SINCE" $refresh_flag --budget-seconds "$PER" || rc=1
+    step python3 tools/prov_speeches.py --prov "$p" --all-sessions --since "$SPEECHES_SINCE" $refresh_flag --budget-seconds "$PER"
   done
 else
   SINCE="${SINCE:-2010-01-01}"
@@ -187,7 +198,7 @@ else
   echo "backfill: $# province(s) from $SINCE, ${PER}s of clock each"
   for p in "$@"; do
     case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt|nt|nu) ;; *) echo "$p is not a built province (ab sk bc mb on nb nl qc ns yt nt nu)"; rc=1; continue ;; esac
-    python3 tools/prov_collect.py --prov "$p" --all-sessions --since "$SINCE" $refresh_flag --budget-seconds "$PER" || rc=1
+    step python3 tools/prov_collect.py --prov "$p" --all-sessions --since "$SINCE" $refresh_flag --budget-seconds "$PER"
   done
 fi
 fi
@@ -200,4 +211,7 @@ done
 # The archive before the store; both merge, never clobber.
 python3 tools/raw_state.py --push || rc=1
 python3 tools/db_state.py --push || rc=1
+if [ "$gaps" -eq 1 ]; then
+  echo "  [gap] gaps were recorded (gaps table, lines above); a day read badly stays owed for the next run. Not a failure."
+fi
 exit $rc

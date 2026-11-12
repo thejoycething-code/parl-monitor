@@ -320,7 +320,13 @@ def main(argv=None):
     unknown = [g for g in gaps if not known_gap(args.prov, g)]
     if gaps and not unknown:
         print("  every gap is a reviewed known gap (config/prov_known_gaps.yaml): not a failure")
-    return 1 if unknown else 0
+    if unknown:
+        # 3, not 1: stored what it could and recorded gaps (jobs/*-weekly.sh
+        # convention). prov-weekly still counts it a failure (`|| rc=1`);
+        # prov-backfill lists it as [gap] (12 November 2026).
+        print("  {0} unreviewed gap(s): exit 3".format(len(unknown)))
+        return 3
+    return 0
 
 
 if __name__ == "__main__":
