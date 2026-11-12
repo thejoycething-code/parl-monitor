@@ -3,12 +3,13 @@
 
 > **How to read this edition.** Areas come from the shared taxonomy (v1.32), with Canadian names it cannot read added by key (config/watchlist-ca.yaml); its Canadian terms have not yet been reviewed by anyone who campaigns in Canada. Bills are matched on their long and short titles. A division can take its bill's areas, so every division says whether its **own** text matched or only its **bill** did. Results, tallies and party splits are the record; whether a vote helped or hurt is a human call and is never made here. Scores [0-3] and why-lines on petitions and Supreme Court judgments come from the judge (tools/ca_triage.py, Canadian frame); on divisions, bills, debates and written questions from the free session judge (tools/edition_judge.py). Testimony, committee reports and the Gazette are unscored.
 
-*Sitting this week:* House sitting (plenary Mon 16, Tue 17, Wed 18, Thu 19 and Fri 20 Nov) · Senate sitting (plenary Tue 17 Nov)
+*Sitting this week:* House sitting (plenary Mon 16, Tue 17, Wed 18, Thu 19 and Fri 20 Nov) · Senate sitting (plenary Tue 17 Nov) · Ontario Legislature: on its agenda Mon 16, Tue 17, Wed 18 and Thu 19 Nov
 
 ## This week · Tue 10 to Sun 22 November
 
 | When | Where | What | Issue |
 |---|---|---|---|
+| Mon 16 Nov | ONTARIO LEGISLATURE | [Second Reading: Bill 132, An Act to provide for the development of a provincial paediatric hospice palliative care strategy](https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-11-16/orders-notices), bill stage, Legislative Assembly; also on the agenda: Second Reading: Bill 137, An Act to create a committee respecting the online safety of; Second Reading: Bill 15, An Act to proclaim the month of October as Kids’ Online Safety | assisted dying · free speech and civil liberties |
 | Tue 17 Nov | SENATE | [Resuming debate on the motion of the Honourable Senator Wallin, seconded by the Honourable Senator Quinn, for the second reading of Bill S-231, An Act to amend the Criminal Code. -](https://sencanada.ca/en/content/sen/chamber/451/orderpaper/102op_2026-11-17-e), Senate (Order Paper); also on the agenda: Second reading of Bill S-240, An Act to amend the Criminal Code of the Charter; Second reading of Bill S-252, An Act to amend the Criminal Code. -. *Watched: Senate MAID bill.* | assisted dying · parental rights and education · free speech and civil liberties |
 
 ## Further afield · Mon 23 November to 17 January
@@ -21,8 +22,7 @@
 
 *Presented to the House this week, or opened for signature. One line per text: a drive presented by many members is one line. The takeaway is the judge's why-line where scored. Presenting a petition does not mean a member endorses it.*
 
-*None this week at the bar (judged 2+, or unjudged on a tier-1 term).*
-- *1 text(s) held back: judged below 2, or unjudged and matched only on a tier-2 term.*
+- **[2]** [e-7916](https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7916), e-petition, 84 signature(s): Backs a new Criminal Code offence for downplaying residential schools in public statements, a free speech precedent that belongs in the weekly edition and should be tracked as the bill advances. *Presented by Leah Gazan. Areas: Free speech, privacy and civil liberties.*
 
 ## Decisions needed
 
@@ -86,6 +86,7 @@
 ### Top lines
 
 - **Parliament held no recorded division on our ground this week.** The House last held one on our ground on 2026-10-07, the Senate on 2026-06-18.
+- **Petitions:** 1 text(s) at the bar this week. The most presented, [e-7916](https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7916), came 1 time(s) from 1 member(s), 84 signature(s) in all.
 
 ### Dates that matter
 
@@ -212,12 +213,12 @@
 
 ### Coverage
 
-- Countdown: the tables read the shared agenda (country_agenda, src/agendas/ca.py: the House's committee notices, Projected Order of Business and sitting calendar; the Senate's committee schedule and Order Paper), 2 row(s) on our ground or watched to Sun 17 Jan; agenda read Tue 10 Nov (agenda run 2026-11-10), 80 point(s), 3 on our ground or watched.
+- Countdown: the tables read the shared agenda (country_agenda, src/agendas/ca.py: the House's committee notices, Projected Order of Business and sitting calendar; the Senate's committee schedule and Order Paper), 3 row(s) on our ground or watched to Sun 17 Jan; agenda read Tue 10 Nov (agenda run 2026-11-10), 80 point(s), 3 on our ground or watched.
 - The agenda's own state: House committees: 2 meeting(s) noticed to 2026-11-16; the House's latest Projected Order of Business is for 2026-11-06, past; the House sits on 20 day(s) to 2027-01-12; Senate committees: 6 meeting(s) scheduled; the Senate's Order Paper for 2026-11-17: 52 bill item(s) that may be called.
 - Left out of the tables: 1 item the judge scored 0.
-- Big dates are rows the free session judge scored 3 (0 of 2 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (0 of 3 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - **Secondary legislation:** Canada Gazette Parts I and II (mirrored) and the Scrutiny of Regulations committee's minutes: read 2026-11-10, 408 in the window, 10 on our ground (gap: www.parl.ca refuses our address (403 since 21 October 2026), so the Scrutiny of Regulations committee's minutes are not asked for; no committee step is recorded).
-- **Collected:** 4139 House and 404 Senate divisions (154 on our ground, members' votes with their caucus at the vote), 2907 bills (198 this session), 1818 House and 1181 Senate sittings read, 4032 committee meetings read, House and Senate (7543 witness testimonies on our ground; 93 committee reports), 6431 petitions (1689 judged), 1528 Gazette issues, 1017 Supreme Court judgments and 160 leave decisions. Last pull: 2026-11-03.
+- **Collected:** 4139 House and 404 Senate divisions (154 on our ground, members' votes with their caucus at the vote), 2907 bills (198 this session), 1818 House and 1181 Senate sittings read, 4032 committee meetings read, House and Senate (7543 witness testimonies on our ground; 93 committee reports), 6431 petitions (1694 judged), 1528 Gazette issues, 1017 Supreme Court judgments and 160 leave decisions. Last pull: 2026-11-10.
 - **Read with a lag:** the Debates (Hansard) are read when the House publishes them, so the last sitting or two of a week can arrive next week; the Supreme Court's pages stop at Lexum's bot check and resume next run.
 - **Not collected:** the full House Order Paper (only the next sitting's Projected Order of Business), bill texts (PDF), the text of written-question responses, provincial legislatures and courts (CanLII needs a key).
 - **Unscored:** testimony, committee reports and the Gazette. The judge scores petitions and Supreme Court judgments (tools/ca_triage.py) and, since 22 October 2026, divisions, bills, debates and written questions (tools/edition_judge.py).

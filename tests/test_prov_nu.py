@@ -179,3 +179,34 @@ class OlderCover(unittest.TestCase):
         self.assertEqual(cover["speaker"]["key"], "james-arreak")
         self.assertEqual([m["key"] for m in cover["members"]], ["eva-aariak", "james-arvaluk", "lorne-kusugak"])
         self.assertNotIn("john-quirke", {m["key"] for m in cover["members"]})
+
+
+class CommitteeClauseVote(unittest.TestCase):
+    """26 October 2023: the Chair's clause vote on Bill 35, an abstention
+    called as "Anyone standing up for abstentions?", the result said
+    against-first, and the cover's "P.J. Akeeagok" read as "Pauloosie"."""
+
+    COVER = ("Legislative Assembly of Nunavut \n \nSpeaker \nHon. Tony Akoak \n (Gjoa Haven) \nOfficers  \n"
+             "Clerk \nJohn Quirke \nBox 1200 \nTel (867) 975-5000 Fax (867) 975-5190 Toll-Free (877) 334-7266  \n"
+             "Hon. David Akeeagok \n(Quttiktuq)  \nMinister of Economic Development \n \nHon. P.J. Akeeagok \n"
+             "(Iqaluit-Niaqunnguu) \nPremier \n \nJanet Brewster \n(Iqaluit-Sinaa) \n \nLorne Kusugak \n"
+             "(Rankin Inlet South) \n \n=====PAGE\nTable of Contents\n")
+    BODY = ("Bill 35 - An Act Respecting the Constituencies of Nunavut - Consideration in Committee\n"
+            "Hon. Lorne Kusugak: Thank you, Mr. Chairman. I request a recorded vote. Chairman: Thank you. "
+            "So that it's very clear, all those that are in favour of clause 2, please stand. Okay. Ms. Brewster. "
+            "Mr. Pauloosie Akeeagok. All those opposed to clause 2, please stand up. Mr. David Akeeagok. "
+            "Mr. Kusugak. We’re just tallying up the vote. Sorry, Mr. Speaker, Mr. Akoak. Anyone standing up "
+            "for abstentions? Mr. Akoak. Abstentions. I had to make sure that this is right. There are 2 against "
+            "clause 2; 2 for clause 2, and 1 abstention. Therefore, clause 2 is defeated.\n")
+
+    def test_the_vote(self):
+        text = self.COVER + self.BODY
+        cover = nu.parse_cover(text)
+        self.assertEqual(len(cover["members"]), 4)
+        (d,) = nu.parse_votes(text)
+        self.assertEqual((d["yeas"], d["nays"], d["abstentions"], d["result"]), (2, 2, 1, "defeated"))
+        votes, ok, note = nu.nt.resolve_division(d, nu.SurnameResolver(cover))
+        self.assertTrue(ok, note)
+        self.assertEqual({v["member_key"]: v["position"] for v in votes},
+                         {"janet-brewster": "Yea", "p-j-akeeagok": "Yea", "david-akeeagok": "Nay",
+                          "lorne-kusugak": "Nay", "tony-akoak": "Abstain"})

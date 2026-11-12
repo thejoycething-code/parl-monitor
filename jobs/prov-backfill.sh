@@ -11,6 +11,10 @@
 #     PROVINCES       space-separated: ab sk bc mb on nb nl qc ns yt nt nu (required)
 #     SINCE           votes backfill from this date (default 2010-01-01)
 #     SPEECHES_SINCE  Hansard SPEECHES from this date instead of votes
+#     REFRESH=1       PROVINCES mode only (11 November 2026): re-read days
+#                     already read cleanly (--refresh), for a reader fix that
+#                     finds what an earlier read missed (Nunavut's recorded
+#                     votes, PR #602). Narrow it with SINCE or SPEECHES_SINCE.
 #     MINUTES         one clock shared by the provinces (default 280; no cap
 #                     here, but give mini_run.sh a JOB_TIMEOUT above it)
 #     ONE_OFF         a named one-off instead of PROVINCES (13 October 2026):
@@ -168,12 +172,14 @@ PY
 else
 set -- $PROVINCES
 PER=$(( MINUTES * 60 / $# ))
+case "${REFRESH:-}" in "") refresh_flag= ;; 1) refresh_flag=--refresh; echo "REFRESH=1: days read before are read again" ;;
+  *) echo "REFRESH must be 1 or unset, not '${REFRESH}'"; exit 2 ;; esac
 if [ -n "${SPEECHES_SINCE:-}" ]; then
   [[ "$SPEECHES_SINCE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "SPEECHES_SINCE must be YYYY-MM-DD"; exit 2; }
   echo "speeches backfill: $# province(s) from $SPEECHES_SINCE, ${PER}s of clock each"
   for p in "$@"; do
     case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt|nt|nu) ;; *) echo "$p has no Hansard reader (ab sk bc mb on nb nl qc ns yt nt nu)"; rc=1; continue ;; esac
-    python3 tools/prov_speeches.py --prov "$p" --all-sessions --since "$SPEECHES_SINCE" --budget-seconds "$PER" || rc=1
+    python3 tools/prov_speeches.py --prov "$p" --all-sessions --since "$SPEECHES_SINCE" $refresh_flag --budget-seconds "$PER" || rc=1
   done
 else
   SINCE="${SINCE:-2010-01-01}"
@@ -181,7 +187,7 @@ else
   echo "backfill: $# province(s) from $SINCE, ${PER}s of clock each"
   for p in "$@"; do
     case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt|nt|nu) ;; *) echo "$p is not a built province (ab sk bc mb on nb nl qc ns yt nt nu)"; rc=1; continue ;; esac
-    python3 tools/prov_collect.py --prov "$p" --all-sessions --since "$SINCE" --budget-seconds "$PER" || rc=1
+    python3 tools/prov_collect.py --prov "$p" --all-sessions --since "$SINCE" $refresh_flag --budget-seconds "$PER" || rc=1
   done
 fi
 fi
