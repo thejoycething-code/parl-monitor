@@ -334,6 +334,24 @@ class DeployStepTimesTests(unittest.TestCase):
         self.assertIn("[time]", out)
         self.assertIn("slowest steps so far (of 3", out)
 
+    def test_timer_never_logs_the_token(self):
+        import subprocess
+        import tempfile
+        src = open(os.path.join(ROOT, "jobs", "deploy-tracker.sh"), encoding="utf-8").read()
+        start = src.index("STEP_TIMES=")
+        funcs = src[start:src.index("\n}\n", src.index("slowest() {")) + 3]
+        with tempfile.TemporaryDirectory() as d:
+            script = os.path.join(d, "s.sh")
+            with open(script, "w", encoding="utf-8") as h:
+                h.write(funcs + '\nVERCEL_TOKEN=s3cr3tvalue\n'
+                        't true deploy --token "$VERCEL_TOKEN" --yes\n'
+                        't true --token=s3cr3tvalue\n'
+                        't true "x$VERCEL_TOKEN"\nslowest\n')
+            out = subprocess.run(["bash", script], capture_output=True, text=True).stdout
+        self.assertNotIn("s3cr3t", out)
+        self.assertIn("--token *** --yes", out)
+        self.assertIn("true ***", out)
+
     def test_every_step_is_timed(self):
         src = open(os.path.join(ROOT, "jobs", "deploy-tracker.sh"), encoding="utf-8").read()
         bare = [ln for ln in src.splitlines()
