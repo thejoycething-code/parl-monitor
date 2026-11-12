@@ -898,6 +898,19 @@ def pull_bills(conn, client, today, session=CURRENT_SESSION, tax=None, wl=None, 
 
 ORDER_PAPER = "questions on the order paper"
 RETURNS = "questions passed as orders for returns"
+
+
+def qa_section(h2):
+    """The written-question rubric an h2 names, or None. The Hansard prints
+    the returns heading both ways: "Questions Passed as Orders for Returns"
+    and, in the 45th Parliament, "... Orders for Return" (4 November 2026),
+    which was skipped whole until 12 November 2026."""
+    h = " ".join((h2 or "").split()).casefold()
+    if h == ORDER_PAPER:
+        return ORDER_PAPER
+    if re.fullmatch(r"questions passed as orders? for returns?", h):
+        return RETURNS
+    return None
 QNUM = re.compile(r"Question\s+No\.?\s*(\d+)", re.I)
 # "the following questions will be answered today: Nos. 1525 to 1528, 1531
 # ... and 1691." / "if the government's responses to Questions Nos. 1529,
@@ -946,8 +959,8 @@ def written_questions(statements):
         return by_num[(num, section)]
 
     for st in statements:
-        section = (st.get("h2") or "").strip().casefold()
-        if section not in (ORDER_PAPER, RETURNS):
+        section = qa_section(st.get("h2"))
+        if section is None:
             continue
         kind = "return" if section == RETURNS else "answer"
         text = (st.get("text") or "").strip()
@@ -978,11 +991,17 @@ class OpenparliamentAnswers(pqa.CanadaReader):
 
 
 def _house_answer(conn, key):
-    """True when the House's own reader already holds an answer for `key`
-    (pq_answers from tools/ca_chamber.py): never overwritten from here."""
-    row = conn.execute("SELECT reader_version, status FROM pq_answers WHERE cc='ca' AND question_key=?",
-                       (key,)).fetchone()
-    return bool(row) and str(row[0]) != OpenparliamentAnswers.version and row[1] == "answered"
+    """The House's own answer row for `key` (pq_answers from
+    tools/ca_chamber.py, status answered) as (answer_text, refs, ministry),
+    or None. Never overwritten from here, except that the 45th Parliament's
+    House pages hold no answer text (it is not on ourcommons.ca), so a text
+    the Hansard prints fills that one gap (12 November 2026: Chris, find
+    another way to the answers)."""
+    row = conn.execute("SELECT reader_version, status, answer_text, refs, ministry FROM pq_answers "
+                       "WHERE cc='ca' AND question_key=?", (key,)).fetchone()
+    if not row or str(row[0]) == OpenparliamentAnswers.version or row[1] != "answered":
+        return None
+    return row[2], row[3], row[4]
 
 
 def store_written(conn, found, session, date, today, slugs=None, taxes=None):
@@ -1008,6 +1027,7 @@ def store_written(conn, found, session, date, today, slugs=None, taxes=None):
     taxes = taxes if taxes is not None else cs.load_taxonomies("ca")
     for q in found:
         key = "{0}-{1}/q-{2}".format(parl, sess, q["number"])
+        house = None
         stored = conn.execute("SELECT answered, source FROM ca_questions WHERE question_id=?",
                               (key,)).fetchone()
         if q["text"]:
@@ -1035,9 +1055,12 @@ def store_written(conn, found, session, date, today, slugs=None, taxes=None):
                 r = conn.execute("SELECT date, title, areas FROM ca_questions WHERE question_id=?",
                                  (key,)).fetchone()
                 row = {"key": key, "date": r[0], "title": r[1], "areas": r[2]}
-                if stored[1] != SOURCE and _house_answer(conn, key):
+                house = _house_answer(conn, key) if stored[1] != SOURCE else None
+                if house is not None and (house[0] or not q["answer"]):
                     counts["ours"] += 1
                     continue
+                if house is not None:
+                    keep_refs, keep_ministry = json.loads(house[1] or "[]"), house[2]
             counts["ours"] += 1
             a = pq_answers.Answer(
                 "answered", question_text=q["text"],
@@ -1045,6 +1068,10 @@ def store_written(conn, found, session, date, today, slugs=None, taxes=None):
                 answered=date, answered_by=q["answerer"], asker=q["asker"], asker_id=pid, url=url,
                 refs=["Q-{0}".format(q["number"])] + (["Order for Return"] if q["section"] == "return"
                                                        else []), language="en")
+            if house is not None:
+                # The House's sessional paper number and institution stay.
+                a.refs = list(dict.fromkeys(list(keep_refs) + a.refs))
+                a.ministry = keep_ministry
             pq_answers.process(conn, reader, row, a, taxes, cs.empty_watchlist(), None, apply=True,
                                today=today)
         elif stored is not None and stored[0] is None:
@@ -1371,8 +1398,11 @@ def pull_business(conn, client, today, log=print, budget=None, days=BUSINESS_DAY
 # ------------------------------------------------------------------- 8. the written-question backfill
 
 # The sessions before the 45th Parliament since 2010 (our stored House
-# Hansard starts with 40-3 on 3 March 2010), newest first. The 45th
-# Parliament's Hansard prints numbers only, and the weekly reads its sittings.
+# Hansard starts with 40-3 on 3 March 2010), newest first. The weekly reads
+# the 45th Parliament's sittings as they come; its Hansard prints the answers
+# given in the House in full (88 on 15 September 2025) and the returns as
+# numbers. To re-read 45-1's written questions after a reader fix:
+# --backfill-sessions 45-1 (CA_QB_SESSIONS=45-1 in the job).
 BACKFILL_SESSIONS = ("44-1", "43-2", "43-1", "42-1", "41-2", "41-1", "40-3")
 BACKFILL_SINCE = "2010-01-01"
 BACKFILL_MINUTES = 300
@@ -1391,8 +1421,8 @@ def qa_statements(client, url, slug):
         pages += 1
         got = client.get_json(next_url, FEED, "{0}-p{1}".format(slug, pages), archive=False) or {}
         for s in got.get("objects") or []:
-            h1, h2 = (en(s.get("h1")) or "").strip(), (en(s.get("h2")) or "").strip().casefold()
-            if h2 in QA_SECTIONS:
+            h1 = (en(s.get("h1")) or "").strip()
+            if qa_section(en(s.get("h2"))):
                 out.append(statement(s))
                 qa_h1 = qa_h1 or h1 or None
             elif out and qa_h1 and h1 and h1 != qa_h1:

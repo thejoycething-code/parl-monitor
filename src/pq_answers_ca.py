@@ -37,6 +37,15 @@ with the link; no key line. Asking the House for a documented route (an
 export, or written permission for the file-content requests) is drafted
 in the report of 19 October 2026; nothing is sent.
 
+12 November 2026: the answered pages checked from the Mini carry no token
+form; the "Response" link goes to the Library of Parliament's catalogue
+(Primo), whose robots.txt disallows its search and API, so the text is not
+read there either. An answer given in the House is printed in full in the
+Hansard, and tools/ca_openparliament.py fills this row's empty text from
+openparliament.ca's copy, keeping the House's status, date, institution and
+sessional paper number. A return ("Return tabled") has no text anywhere we
+may read.
+
 THE LINK is the House's own: session and question number (the key,
 '45-1/q-1200', is the page's path); the sessional paper number is kept in
 refs. Never a title.

@@ -255,3 +255,65 @@ class JobTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FortyFifthParliamentTests(unittest.TestCase):
+    """12 November 2026: the 45th Parliament's Hansard heads the returns
+    "Questions Passed as Orders for Return" (singular), and the House's own
+    pages hold no answer text, so a text the Hansard prints fills that gap."""
+
+    def test_the_singular_returns_heading_is_read(self):
+        for h2 in ("Questions Passed as Orders for Return", "Questions Passed as Orders for Returns",
+                   "questions passed as order for return"):
+            self.assertEqual(op.qa_section(h2), op.RETURNS, h2)
+        self.assertEqual(op.qa_section("Questions on the Order Paper"), op.ORDER_PAPER)
+        self.assertIsNone(op.qa_section("Petitions"))
+        st = {"h2": "Questions Passed as Orders for Return", "h3": "Question No. 1416",
+              "text": "Return tabled", "label": None, "slug": None, "procedural": False}
+        got = op.written_questions([st])
+        self.assertEqual([(g["number"], g["section"], g["returned"]) for g in got], [(1416, "return", True)])
+
+    def house_row(self, conn, text=None):
+        conn.execute("INSERT INTO ca_questions (question_id, kind, date, title, text, asker, url, areas, "
+                     "tier) VALUES ('45-1/q-1600','written','2026-09-01','With regard to MAID',"
+                     "'With regard to medical assistance in dying: what?','Ana Ames',"
+                     "'https://www.ourcommons.ca/written-questions/45-1/q-1600','[2]',1)")
+        conn.execute("INSERT INTO pq_answers (cc, question_key, status, answer_text, answered, ministry, refs, "
+                     "fetched_at, checked_at, reader_version) VALUES ('ca','45-1/q-1600','answered',?,"
+                     "'2026-11-04','Health Canada','[\"Q-1600\", \"8555-451-1600\"]','2026-11-05',"
+                     "'2026-11-05','1')", (text,))
+        conn.commit()
+
+    def found(self, answer):
+        return [{"number": 1600, "section": "answer", "asker": "Ms. Ana Ames", "slug": None,
+                 "text": "With regard to medical assistance in dying: what?", "answerer": "Mr. Bo Bell",
+                 "answer": answer, "returned": False, "listed": False, "url": "/debates/2026/11/4/x/"}]
+
+    def test_a_house_answer_without_text_gains_the_printed_text_and_keeps_its_paper(self):
+        conn = store()
+        self.house_row(conn)
+        op.store_written(conn, self.found("Mr. Speaker, the department holds no such data."), "45-1",
+                         "2026-11-04", "2026-11-12")
+        a = conn.execute("SELECT answer_text, refs, ministry, answered FROM pq_answers "
+                         "WHERE question_key='45-1/q-1600'").fetchone()
+        self.assertEqual(a[0], "Mr. Speaker, the department holds no such data.")
+        self.assertIn("8555-451-1600", json.loads(a[1]))
+        self.assertEqual((a[2], a[3]), ("Health Canada", "2026-11-04"))
+
+    def test_a_house_answer_with_text_is_left_alone(self):
+        conn = store()
+        self.house_row(conn, "The House answer.")
+        op.store_written(conn, self.found("Another text."), "45-1", "2026-11-04", "2026-11-12")
+        a = conn.execute("SELECT answer_text, reader_version FROM pq_answers WHERE question_key='45-1/q-1600'"
+                         ).fetchone()
+        self.assertEqual(tuple(a), ("The House answer.", "1"))
+
+    def test_a_return_does_not_touch_a_house_answer(self):
+        conn = store()
+        self.house_row(conn)
+        f = self.found(None)
+        f[0].update(section="return", returned=True)
+        op.store_written(conn, f, "45-1", "2026-11-04", "2026-11-12")
+        a = conn.execute("SELECT answer_text, reader_version FROM pq_answers WHERE question_key='45-1/q-1600'"
+                         ).fetchone()
+        self.assertEqual(tuple(a), (None, "1"))
