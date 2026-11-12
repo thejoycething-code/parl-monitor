@@ -3466,7 +3466,7 @@
       "sha256": "0dc6ca6f1ccf20198f187b3936a936eb513e6212e0669df9dd8c0dec6b9840f3"
     },
     "2026-11-12": {
-      "bytes": 181662110,
+      "bytes": 183423849,
       "feeds": [
         "attendance",
         "bills",
@@ -3511,10 +3511,10 @@
         "whatson",
         "wms"
       ],
-      "files": 2670,
+      "files": 2676,
       "published_by": "local",
-      "published_utc": "2026-11-12T15:01:55Z",
-      "sha256": "8420e8cbfd26e83a519af3d467df0c8b53feea60ea7b2336e576fe1c4092d16c"
+      "published_utc": "2026-11-12T15:27:09Z",
+      "sha256": "d24c95c8b243e845ed210877cc075140d35a207f56d0ecf3e102d8d607a47f7d"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
