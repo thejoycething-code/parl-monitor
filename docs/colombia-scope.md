@@ -712,7 +712,7 @@ per-member record.
 | Format of the vote | **text**: "Votación nominal a ..." + "Por el Sí" / "Por el No", one senator per line, surname first (same form as `ucmr-52df`) | the electronic register is a **scanned 1-bit picture** (about 1700x2800 px a page); text has only the hand votes and the totals |
 | Measured | Gaceta 769 of 2026 (Acta 74, 3 June 2025): 15 headings, 10 votes; Gaceta 815 (Acta 48, 7 April 2026): 1 vote | Gacetas 366, 464, 738 of 2026: 4 to 9 registers each |
 | Lag | 3 to 13 months (3 June 2025 printed 22 June 2026) | about 3 to 4 months |
-| Read by | `tools/co_gaceta.py` | not yet (needs OCR and a roster match; Tesseract is not installed on the Air) |
+| Read by | `tools/co_gaceta.py` | `tools/co_camara_ocr.py` (OCR, on the Mini only; below) |
 
 **Source.** redjurista.com keeps every issue keyless at
 `/Compilaciones2018/gacetasCongreso/<year>/gc_<NNNN>_<year>.pdf` (robots.txt
@@ -759,3 +759,51 @@ stored senator fits. Measured on four actas: 89 of 109 printed names matched
 exactly; 14 of the other 20 were spelling variants of a stored senator.
 Senators seated after September 2024 (Muñoz Lopera, Andrade Serrano, Bitar
 Castilla, Ortega Narváez, ...) get keys of their own.
+
+## Cámara roll calls since September 2024, by OCR of the Gaceta (13 November 2026)
+
+The Cámara's plenary actas print each electronic register as a picture:
+"Nombre de la votación: PL.510/25 SUBSIDIO DE VIVIENDA ... / Inicio de la
+votación: 18/03/2026 14:05:45 / Resultados de la Votación: No 65 74,31% / Si
+22 25,29%", then one row per representative, "1 ACOSTA INFANTE YENICA SUGEIN
+Si", surnames first, alphabetical. `tools/co_camara_ocr.py` reads them with
+Tesseract (spa) on the Mini, through `tools/co_gaceta.py`: the nightly
+backfill downloads each Cámara acta it has classified and OCRs every
+picture in it (a machine without Tesseract leaves them owed and says so).
+
+**OCR.** Three readings a picture (psm 6 and psm 4 at native size, psm 4
+at twice the size by macOS `sips`), keeping the one with the most rows that
+end in a readable vote. Measured on the Mini: the shaded sheets (Gaceta
+738) read best at native size and lose rows when enlarged; a clean sheet
+(464) read 41 rows of about 45 enlarged against 34 native. About a second a
+picture. Hand-kept sheets ("TEMA A VOTAR", X marks in columns) are never
+stored: the OCR loses which column a mark is in.
+
+**Nothing is guessed.** A register is stored only when the totals are read
+(a count the OCR broke, "Si 2 25,29%", is restored from the other side's
+count and the percentages only when the result gives the printed percentage
+to the hundredth), every row read resolves to exactly one representative, no
+one appears twice, and the rows' tally equals the totals, or is exactly one
+short (stored with an asterisk note, as for the Senate). A unanimous register
+("si 109 100%") needs only the names. Everything else stays in
+`co_registers` with its reason, and every run settles the open ones again
+(no download) as the roster grows.
+
+**Who is who.** The store's Cámara roster (`co_members`, from the attendance
+file 48i3-vuny) is the 2026-2030 Cámara only, and no open list of the
+2022-2026 Cámara was found (datos.gov.co, camara.gov.co, 13 November 2026).
+So representatives are learned from the registers: a name printed
+identically in three registers is a representative, unless it is a stored
+member spelled another way ("John"/"Jhon") or a near spelling of a name
+printed three times as often. A row is matched by spelling similarity and
+must beat the next candidate clearly. A learned member gets a key of its own
+(`co_members.source = 'gaceta-ocr'`).
+
+**Measured on three issues (fixtures, 13 November 2026).** Gacetas 366, 464
+and 738 of 2026 hold 8 registers: 3 hand-kept, 1 with no totals read, 4
+electronic. With the names learned, only the unanimous title-and-question
+vote of 18 March 2026 (79 Sí) reads whole; the others lose 3 to 11 rows
+(unreadable vote cells, rows the OCR drops on shaded sheets) and are kept
+as gaps. Expect a minority of registers to be stored, with unanimous
+votes stored far more often than split ones.
+

@@ -787,11 +787,17 @@ def make_client(raw_dir=None):
     return client
 
 
-def _camara_file(conn, raw, year, number, today, dry_run):
+def _camara_file(conn, raw, year, number, today, dry_run, save_ocr=None):
     """--file on a Cámara acta: OCR its registers and settle them against
     the store's roster (--db; a scratch copy for a test)."""
     from tools import co_camara_ocr as cam
-    texts, capped = cam.ocr_issue(raw)
+    if raw[:1] in (b"[", b"{"):                     # a saved reading: no Tesseract
+        texts, capped = [tuple(t[:1] + t[-1:]) for t in json.loads(raw.decode("utf-8"))], False
+    else:
+        texts, capped = cam.ocr_issue(raw)
+        if save_ocr:
+            with open(save_ocr, "w", encoding="utf-8") as fh:
+                json.dump(texts, fh, ensure_ascii=False)
     registers = cam.parse_registers(texts)
     cam.save_registers(conn, gaceta_key(year, number), registers, today)
     known = cam.all_registers(conn)
@@ -833,13 +839,19 @@ def main():
     conn = db.init_db(db.connect(":memory:" if args.dry_run else args.db))
     if args.file:
         raw = open(args.file, "rb").read()
-        text = raw.decode("utf-8") if args.file.endswith(".txt") else all_text(raw)
+        if args.file.endswith(".json"):
+            text = ""
+        else:
+            text = raw.decode("utf-8") if args.file.endswith(".txt") else all_text(raw)
         hit = re.search(r"gc_(\d+)_(\d{4})", os.path.basename(args.file))
         number, year = (int(hit.group(1)), int(hit.group(2))) if hit else (0, 0)
         kind = classify(text.split("=== page 2 ===")[0])
+        if args.file.endswith(".json"):            # an OCR reading saved by a --file run
+            return _camara_file(conn, raw, year, number, today, args.dry_run)
         print("page 1 is:", kind)
         if kind == "camara_acta" and not args.file.endswith(".txt"):
-            return _camara_file(conn, raw, year, number, today, args.dry_run)
+            return _camara_file(conn, raw, year, number, today, args.dry_run,
+                                save_ocr=re.sub(r"\.pdf$", "", args.file) + ".ocr.json")
         divisions, notes = divisions_of(text, year, number)
         for d in divisions:
             print("  {0} acta {1}{5}: {2} yes / {3} no: {4}".format(
