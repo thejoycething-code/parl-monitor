@@ -3550,7 +3550,7 @@
       "sha256": "59d87e796eb1507c4d38cf720474a540c02e868a5776a3357fcf5731efb78b24"
     },
     "2026-11-13": {
-      "bytes": 12650511,
+      "bytes": 13780068,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -3598,6 +3598,7 @@
         "nl-sweep",
         "pe-rollcalls",
         "pga",
+        "prov-pe",
         "pt-govdocs",
         "pt-rollcalls",
         "sk-rollcalls",
@@ -3608,10 +3609,11 @@
         "us-senate-record",
         "whatson"
       ],
-      "files": 504,
+      "files": 506,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-13T09:17:45Z",
-      "sha256": "babc8a3428b676e54c4ba3afed4f39540f1569cb85d7b31d31473936c59e55b9"
+      "published_utc": "2026-11-13T09:23:32Z",
+      "sha256": "8679e5846e96b3c54ccc296c59624c1ed7edb41a7841b8b2ee7cd2dc9a25cc60"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
