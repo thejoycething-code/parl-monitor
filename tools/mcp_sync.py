@@ -65,6 +65,10 @@ FIVECA_DIR = os.path.join(ROOT, "data", "5ca")
 EU_SHEET = os.path.join(ROOT, "briefs", "eu-5ca.csv")
 EU_KEY = ("eu:ep-all-issues", "eu", "ep", "all-issues", None)
 PROFILES_DIR = os.path.join(ROOT, "profiles")
+# The UK, devolved, US, Irish and Australian members (src/mcp_profiles.py,
+# 13 November 2026), rendered by tools/mcp_profiles.py just before the sync
+# from the staff site's Politician Profiles data; not kept in git.
+MCP_PROFILES_DIR = os.path.join(ROOT, "data", "mcp-profiles")
 EDITIONS_DIR = os.path.join(ROOT, "editions")
 
 SCHEMA = "pm"
@@ -322,8 +326,14 @@ def fiveca_rows(directory=FIVECA_DIR):
                        json.dumps({k: clean(v) for k, v in row.items() if k}, ensure_ascii=False))
 
 
-def profile_rows(directory=PROFILES_DIR):
-    for path in sorted(glob.glob(os.path.join(directory, "*", "*.md"))):
+def profile_paths(directories=(PROFILES_DIR, MCP_PROFILES_DIR)):
+    """[(directory, path)] of every profile file, the repo's first."""
+    return [(d, p) for d in directories for p in sorted(glob.glob(os.path.join(d, "*", "*.md")))]
+
+
+def profile_rows(directory=None):
+    dirs = (directory,) if directory else (PROFILES_DIR, MCP_PROFILES_DIR)
+    for directory, path in profile_paths(dirs):
         cc = os.path.basename(os.path.dirname(path))
         if cc == "samples" or os.path.basename(path) == "index.md":
             continue
@@ -493,7 +503,7 @@ FILE_SETS = (
      ("sheet", "country", "chamber", "issue", "sheet_date", "row_no", "decision_maker",
       "placement", "target", "based_on", "confidence", "evidence_items", "data"),
      fiveca_rows),
-    ("_profiles", lambda: glob.glob(os.path.join(PROFILES_DIR, "*", "*.md")),
+    ("_profiles", lambda: [p for _d, p in profile_paths()],
      ("country", "file", "name", "body"), profile_rows),
     ("_editions", lambda: glob.glob(os.path.join(EDITIONS_DIR, "**", "*.md"), recursive=True),
      ("file", "country", "published", "body"), edition_rows),
