@@ -39,7 +39,10 @@ exists only when `Text` contains `[NAM]`** (name list published):
 |---|---|---|
 | FS14 (4912) | 127 | 43 |
 | WS15 (5001) | 104 | 46 |
+| FS17 (5007) | 105 | 50 |
 | SoSe19 (5018) | 130 | 54 |
+| WS19 (5101) | 128 | 57 |
+| HS20 (5105) | 272 | 107 |
 | WS21 (5112) | 181 | 68 |
 | FS22 (5113) | 96 | 96 (all published from FS22) |
 
@@ -66,13 +69,17 @@ columns of `Lastname Firstname <sym> <canton>`, where the symbols are
 "Bedeutung Ja/Nein", and footer `Ref. : Erfassung-Nr. : <VoteId>` and
 `identif. : <leg>.<session> / <timestamp>` (e.g. `50.18`).
 
-* **Names and canton only, no PersonNumber.** Mapping needs name + canton
-  against MemberCouncil (Council 2) for the date; 46 seats, so this is safe,
-  but watch double-barrelled names.
-* Text extracts cleanly with pypdf (`extract_text()`), two members per line;
-  a canton at the line end can be clipped in extraction ("Maury Pasquier
-  Liliane + G" in 2882), so parse by the symbol and take the canton from the
-  member list, not the PDF.
+* **Names and canton only, no PersonNumber.** Match `LastName FirstName` +
+  canton against MemberCouncilHistory (`CouncilAbbreviation eq 'SR'`; 'S' returns
+  nothing), saved here as member_council_history_sr.json.gz: one request, 202
+  mandate rows, 101 persons, every SR mandate since 1 January 2014. Against it,
+  all 46 names in each of the five PDFs here match exactly on name + canton,
+  except one wrapped name (below).
+* Text extracts cleanly with pypdf (`extract_text()`), two members per line,
+  pattern `<name> <sym> <canton>`. A long name wraps across lines:
+  `'Gmür-'`, `'Schönenberger'`, `'Andrea + LU Stark Jakob + TG'` (3671, 4737),
+  so join preceding name-only lines. (The first version of this note said a
+  canton is clipped, "+ G"; that was my own print truncation, not the PDF.)
 * 2014-early 2015 files are ~15 KB; from WS15 ~510-580 KB (embedded fonts).
 
 ## Coverage and refusals
@@ -97,6 +104,10 @@ columns of `Lastname Firstname <sym> <canton>`, where the symbols are
 
 * `Abstimmung_49_747.pdf` - FS15, 20 March 2015, 10.467 Konsumkredit, Vote final (31:11:1)
 * `Abstimmung_50_2882.pdf` - SoSe19, 3 June 2019, 18.047 KVG Zulassung, Vote sur l'ensemble
+* `Abstimmung_50_1851.pdf` - FS17, 27 February 2017, 16.486
+* `Abstimmung_51_3671.pdf` - HS20, 7 September 2020, 20.055
 * `Abstimmung_51_4737.pdf` - WS21, 29 November 2021, 21.035 Art. 1, Ausgabenbremse
 * `transcript_sr_votes_5112.json.gz` - the discovery listing: OData Transcript, all SR vote rows of WS21 (181, 68 `[NAM]`)
+* `transcript_sr_votes_5101.json.gz` - discovery listing for WS19 (session 5101, first of legislature 51): 128 SR vote rows, 57 `[NAM]`
+* `member_council_history_sr.json.gz` - MemberCouncilHistory, SR mandates since 2014 (202 rows)
 * `abstimmungen_de.html.gz` - www.parlament.ch/de/ratsbetrieb/abstimmungen (format/coverage table)
