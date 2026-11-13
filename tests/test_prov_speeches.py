@@ -34,7 +34,7 @@ from src.prov_fetch import Context  # noqa: E402
 
 FIX = os.path.join(ROOT, "tests", "fixtures", "prov")
 WORKFLOW = os.path.join(ROOT, ".github", "workflows", "prov-weekly.yml")
-BUILT = ("ab", "sk", "bc", "mb", "on", "nb", "nl", "qc", "ns", "yt", "nt", "nu")
+BUILT = ("ab", "sk", "bc", "mb", "on", "nb", "nl", "qc", "ns", "yt", "nt", "nu", "pe")
 
 
 def fx(name, encoding="utf-8"):
@@ -527,7 +527,7 @@ class ToolTests(unittest.TestCase):
         self.assertEqual(sorted(self.tool.READERS),
                          sorted(set(self.tool.collector.MODULES) - no_reader_yet))
         with self.assertRaises(SystemExit):
-            self.tool.reader_for("pe")
+            self.tool.reader_for("zz")
 
     def test_a_run_reads_the_days_stamps_its_heartbeat_and_records_its_gaps(self):
         conn = _conn()

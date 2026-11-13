@@ -1,0 +1,150 @@
+"""Prince Edward Island: members from each Hansard's cover, recorded
+divisions from the Clerk's roll call, bills from the Order Paper, speeches
+from the Hansard and the Question Period transcript (src/ingest/prov_pe.py,
+src/ingest/prov_pe_hansard.py). Fixtures, as prov_fetch.pdf_text reads them:
+the Hansard of 8 April 2026 (67th General Assembly, 3rd Session: one
+division, Bill 104 at report stage), the Tuesday Order Paper and the
+Question Period transcript of 10 November 2026."""
+
+import gzip
+import os
+import sqlite3
+import sys
+import tempfile
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+from src.ingest import prov_pe as pe  # noqa: E402
+from src.ingest import prov_pe_hansard as ph  # noqa: E402
+
+FIX = os.path.join(ROOT, "tests", "fixtures", "prov")
+
+
+def fxz(name):
+    with gzip.open(os.path.join(FIX, name), "rt", encoding="utf-8") as fh:
+        return fh.read()
+
+
+HANSARD = fxz("pe_hansard_20260408.txt.gz")
+ORDER_PAPER = fxz("pe_order_paper_20261110.txt.gz")
+QP = fxz("pe_qp_20261110.txt.gz")
+
+
+class Index(unittest.TestCase):
+    def test_the_listed_days_load_oldest_first(self):
+        days = pe.load_index()
+        self.assertGreaterEqual(len(days), 8)
+        self.assertEqual([d["date"] for d in days], sorted(d["date"] for d in days))
+        self.assertIn("2026-04-08", [d["date"] for d in pe.listed_days("2026-01-01", "2026-12-31")])
+
+    def test_anything_but_a_dms_link_is_refused(self):
+        with tempfile.NamedTemporaryFile("w", suffix=".yaml", delete=False) as fh:
+            fh.write("hansard:\n  - {date: 2026-04-08, url: 'https://www.assembly.pe.ca/x.pdf'}\n")
+        try:
+            with self.assertRaises(ValueError):
+                pe.load_index(fh.name)
+        finally:
+            os.unlink(fh.name)
+
+    def test_a_missing_index_is_no_days(self):
+        self.assertEqual(pe.load_index("/nonexistent/prov_pe_hansard.yaml"), [])
+
+
+class Cover(unittest.TestCase):
+    def test_session_and_date(self):
+        self.assertEqual(pe.session_of(HANSARD), (67, 3))
+        self.assertEqual(pe.day_date(HANSARD[:3000]), "2026-04-08")
+        self.assertEqual(pe.session_of(QP), (67, 3))
+        self.assertEqual(pe.day_date(QP[:1500]), "2026-11-10")
+
+    def test_the_days_members_with_their_parties(self):
+        cover = pe.parse_cover(HANSARD)
+        self.assertEqual(cover["speaker"]["key"], "brad-trivers")
+        self.assertEqual(len(cover["members"]), 25)
+        by = {m["key"]: m for m in cover["members"]}
+        self.assertEqual(by["rob-lantz"]["party"], "PC")
+        self.assertEqual(by["rob-lantz"]["role"], "Premier")
+        self.assertEqual(by["hal-perry"]["party"], "Liberal")
+        self.assertEqual(by["peter-bevan-baker"]["party"], "Green")
+        self.assertEqual(by["gilles-arsenault"]["party"], "Independent")
+        # A name never runs across lines into the next column.
+        self.assertTrue(all("\n" not in m["name"] for m in cover["members"]))
+
+
+class Divisions(unittest.TestCase):
+    def test_the_roll_call_of_bill_104(self):
+        votes = pe.parse_votes(HANSARD)
+        self.assertEqual(len(votes), 1)
+        v = votes[0]
+        self.assertEqual((v["bill_number"], v["stage"], v["result"]), ("104", "Report of the Committee", "carried"))
+        self.assertEqual((v["yeas"], v["nays"]), (24, 0))
+        self.assertEqual(len(v["yea_labels"]), 24)
+        self.assertIn("Bevan-Baker", v["yea_labels"])
+
+    def test_every_name_resolves_and_the_roll_call_is_the_count(self):
+        raw = pe.parse_votes(HANSARD)[0]
+        rows, ok, note = pe.resolve_division(raw, pe.SurnameResolver(pe.parse_cover(HANSARD)))
+        self.assertTrue(ok)
+        self.assertEqual(note, pe.ROLL_NOTE)
+        self.assertTrue(all(r["member_key"] for r in rows))
+
+    def test_two_members_of_one_surname_are_ambiguous(self):
+        cover = {"speaker": None, "members": [
+            {"key": "matthew-mackay", "surname": "MacKay"}, {"key": "jane-mackay", "surname": "MacKay"}]}
+        key, how = pe.SurnameResolver(cover).resolve("MacKay")
+        self.assertIsNone(key)
+        self.assertTrue(how.startswith("ambiguous: "))
+
+
+class OrderPaper(unittest.TestCase):
+    def test_the_bills_before_the_house(self):
+        op = pe.parse_order_paper(ORDER_PAPER)
+        self.assertEqual((op["legislature"], op["session"]), (67, 3))
+        self.assertEqual(len(op["bills"]), 24)
+        first = op["bills"][0]
+        self.assertEqual(first, {"number": "34", "title": "An Act to Amend the Registered Health Professions Act",
+                                 "promoter": "Hon. Cory Deagle", "stage": "3rd Reading", "government": True})
+        self.assertEqual(len({b["number"] for b in op["bills"]}), 24)
+
+
+class Speeches(unittest.TestCase):
+    def test_the_hansard_day(self):
+        turns = ph.parse_day(HANSARD)
+        self.assertGreater(len(turns), 300)
+        self.assertIn("Statements by Members", {t["rubric"] for t in turns})
+        self.assertIn("C. Simpson", {t["label"] for t in turns})
+
+    def test_the_question_period_transcript(self):
+        turns = ph.parse_day(QP)
+        self.assertGreater(len(turns), 100)
+        self.assertIn("Hon. C. Deagle", {t["label"] for t in turns})
+
+    def test_subjects_from_the_table_of_contents(self):
+        subjects = ph.toc_subjects(HANSARD)
+        self.assertIn("Bill 104 – Disclosure to Protect Against Intimate Partner Violence Act", subjects)
+        self.assertTrue(any(s.endswith(" (further)") for s in subjects) or "Affordable housing" in subjects)
+
+    def test_the_question_period_address(self):
+        self.assertEqual(ph.qp_url("2026-11-10"), pe.FILES + "OQP%20Transcripts/QP-10%20November%202026.pdf")
+
+    def test_an_initial_and_a_surname_name_one_member(self):
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE prov_members (prov, member_key, given, surname)")
+        conn.executemany("INSERT INTO prov_members VALUES ('pe', ?, ?, ?)", [
+            ("carolyn-simpson", "Carolyn", "Simpson"), ("matthew-mackay", "Matthew", "MacKay"),
+            ("matthew-macfarlane", "Matthew", "MacFarlane")])
+
+        class Inner:
+            def resolve(self, raw, date, legislature=None):
+                return None, "inner"
+
+        r = ph._Initialled(Inner(), conn)
+        self.assertEqual(r.resolve("C. Simpson", "2026-04-08")[0], "carolyn-simpson")
+        self.assertEqual(r.resolve("Hon. M. MacKay", "2026-04-08")[0], "matthew-mackay")
+        self.assertEqual(r.resolve("Speaker", "2026-04-08"), (None, "inner"))
+
+
+if __name__ == "__main__":
+    unittest.main()

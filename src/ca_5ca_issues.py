@@ -114,13 +114,16 @@ LEGISLATURES = {
     "nt": ("Legislative Assembly of the Northwest Territories", "MLAs", "Member of the Legislative Assembly (MLA)",
            "electoral district"),
     "nu": ("Legislative Assembly of Nunavut", "MLAs", "Member of the Legislative Assembly (MLA)", "constituency"),
+    "pe": ("Legislative Assembly of Prince Edward Island", "MLAs", "Member of the Legislative Assembly (MLA)",
+           "electoral district"),
 }
 PROVINCE = {"ab": "Alberta", "bc": "British Columbia", "mb": "Manitoba", "nb": "New Brunswick",
             "nl": "Newfoundland and Labrador", "ns": "Nova Scotia", "on": "Ontario", "qc": "Quebec",
             "sk": "Saskatchewan", "yt": "Yukon", "nt": "Northwest Territories",
-            "nu": "Nunavut"}
+            "nu": "Nunavut", "pe": "Prince Edward Island"}
 NOT_COLLECTED = (
-    ("Legislative Assembly of Prince Edward Island", "its site answers with a CAPTCHA, which we never get round"),
+    ("most recorded divisions of the Legislative Assembly of Prince Edward Island",
+     "its document lists answer a CAPTCHA, which we never get round; we read the Hansard days we can find"),
 )
 
 # The party labels the sheets print -> (registered name, short tag, colour).

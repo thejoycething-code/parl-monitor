@@ -93,14 +93,14 @@ MODULES = {
     "yt": "src.ingest.prov_yt",
     "nt": "src.ingest.prov_nt",
     "nu": "src.ingest.prov_nu",
+    "pe": "src.ingest.prov_pe",
 }
 NOT_BUILT = {p: "not built yet (docs/canada-provinces-scope.md, build order)"
              for p in prov_store.PROVINCES if p not in MODULES}
-# Out of reach, not merely unbuilt: the legislature answers our honest UA
-# with a bot challenge, from a GitHub runner as from the laptop. We never
-# solve or work around one (docs/canada-provinces-scope.md).
-NOT_BUILT["pe"] = ("not built, and out of reach: every inner page of assembly.pe.ca redirects to a Radware CAPTCHA "
-                   "(validate.perfdrive.com), from CI too (docs/canada-provinces-scope.md, PEI)")
+# Prince Edward Island (13 November 2026): assembly.pe.ca answers a Radware
+# challenge we never solve, but the Hansard PDFs (docs.assembly.pe.ca), the
+# Order Papers and the Question Period transcripts are open; the Hansard days
+# are listed by hand in config/prov_pe_hansard.yaml (src/ingest/prov_pe.py).
 # Yukon (9 November 2026): yukonassembly.ca answers a Cloudflare challenge to
 # every address but the Mac Mini's, which the Assembly allowlisted; collected
 # from the Mini (src/ingest/prov_yt.py).
