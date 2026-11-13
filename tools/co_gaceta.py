@@ -87,6 +87,7 @@ COVERED_UNTIL = "2024-09-25"     # ucmr-52df's last sitting: older votes are ski
 MISS_RUN = 25                    # consecutive 404s that mean "the year ends here (for now)"
 BUDGET_S = 600
 GAPS_EXIT = 3
+NOTHING_EXIT = 10                # --quiet-exit: the backfill skips its publish
 
 MONTHS = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio": 6,
           "julio": 7, "agosto": 8, "septiembre": 9, "setiembre": 9, "octubre": 10,
@@ -165,7 +166,7 @@ _FURNITURE = re.compile(
 _PARTICLES = {"de", "del", "la", "las", "los", "y", "e", "san", "da", "van", "von", "di", "el"}
 _HEADING = re.compile(r"Votaci[oó]n\s+nominal\s+(?:a|al|a\s+la|a\s+los|a\s+las|de|del|de\s+la|sobre)\b", re.I)
 _SIDE = re.compile(r"^Por\s+el\s+(S[ií]|No)\s*:?\s*$", re.I)
-_TOTAL = re.compile(r"Por\s+el\s+(S[ií]|No)\s*:\s*0*(\d+)", re.I)
+_TOTAL = re.compile(r"Por\s+el\s+(S[ií]|No)\s*:?\s*0*(\d+)", re.I)
 
 
 def is_name(line):
@@ -212,10 +213,12 @@ def votes_in(text):
         hon = re.search(r"^\s*Honorables\s+Senador(?:es|as)\s*$", body, re.I | re.M)
         if not hon:
             continue
-        question = re.sub(r"\s+", " ", body[:hon.start()]).strip()
+        question = " ".join(_clean_lines(body[:hon.start()]))   # a page break can fall inside it
         lines = _clean_lines(body[hon.end():])
         yes, no, side = [], [], None
         for ln in lines:
+            if re.match(r"^Honorables\s+Senador(?:es|as)$", ln, re.I):
+                continue                       # repeated before the other side's list
             hit = _SIDE.match(ln)
             if hit:
                 side = "yes" if hit.group(1).lower().startswith("s") else "no"
@@ -227,14 +230,19 @@ def votes_in(text):
                 continue
             break                              # the list has ended
         said = {}
-        before = text[max(0, m.start() - 1500):m.start()]
+        # The totals read out since the previous heading, never further back
+        # (a vote whose totals are missing must not borrow the last vote's).
+        since = heads[i - 1].end() if i else 0
+        before = text[max(since, m.start() - 1500):m.start()]
         for side_word, n in _TOTAL.findall(before):
             said["yes" if side_word.lower().startswith("s") else "no"] = int(n)
         prev = out[-1] if out else None
         # The acta prints each side of a vote as a block of its own under the
         # same heading ("Votación Nominal a los Impedimentos ..." / Por el Sí /
-        # names, then the heading again / Por el No / names): one vote.
-        if prev and _same(prev["question"], question) and not (
+        # names, then the heading again / Por el No / names): one vote. A
+        # block with totals of its own above it is a new vote, even under the
+        # same words (two impedimentos on one bill read alike).
+        if prev and not said and _same(prev["question"], question) and not (
                 (yes and prev["yes"]) or (no and prev["no"])):
             prev["yes"] += yes
             prev["no"] += no
@@ -245,9 +253,18 @@ def votes_in(text):
 
 
 def _same(a, b):
-    def norm(q):
-        return re.sub(r"[^a-z0-9]", "", co_store_deaccent(q).lower())
-    return norm(a) == norm(b)
+    """The same heading printed twice. The two copies can differ by a word
+    ("Proyecto de Ley" / "Proyecto Ley") or a stray quote, so compare the
+    words up to the bill's number and allow one word's difference."""
+    def words(q):
+        return re.sub(r"[^a-z0-9 ]", " ", co_store_deaccent(q).lower()).split()
+    wa, wb = words(a), words(b)
+    if wa == wb:
+        return True
+    import difflib
+    ops = difflib.SequenceMatcher(None, wa, wb, autojunk=False).get_opcodes()
+    changed = sum(max(i2 - i1, j2 - j1) for tag, i1, i2, j1, j2 in ops if tag != "equal")
+    return changed <= 2
 
 
 def tally(v):
@@ -260,19 +277,22 @@ def tally(v):
     of 83 for the omission vote on Acto Legislativo 27 of 2025."""
     if not (v["yes"] or v["no"]):
         return None
-    names = v["yes"] + v["no"]
-    if len(set(names)) != len(names):
-        return None
+    if set(v["yes"]) & set(v["no"]):
+        return None                            # someone on both sides
+    # A name printed twice on one side stands for one member printed twice
+    # and another left out (Gaceta 778 of 2026 prints 'Farelo Daza Carlos
+    # Mario' twice under 'Por el No'): one member unknown, as below.
     short = 0
     for side in ("yes", "no"):
         said = v["said_" + side]
+        names = len(set(v[side]))
         if said is None:
             if v[side]:
                 return None
             continue
-        if said == len(v[side]):
+        if said == names:
             continue
-        if said == len(v[side]) + 1:
+        if said == names + 1:
             short += 1
             continue
         return None
@@ -329,10 +349,98 @@ def divisions_of(text, year, number):
     return out, notes
 
 
+# --- one senator, one key -----------------------------------------------------
+
+# The open-data file prefixed two senators' names with their office
+# ("2do Vicepresidente Barrera Rodríguez Josué Alirio"), and the Gaceta and
+# the file spell some names differently ("Laura Ester" / "Laura Esther",
+# "Edwing" / "Edwin", "Blel Scaf" / "Blel Scaff"), and the Gaceta has its
+# own typos ("Vaga Pérez" for "Vega Pérez"). Measured on the Mini, 13
+# November 2026: 89 of 109 senators in four actas matched a stored key as
+# printed; at least 14 of the other 20 were the same senator spelled
+# another way. A name is matched to a stored senator when, office words
+# aside, the two surnames are each within one letter and the first given
+# names agree (within one letter, or the shorter a prefix of the longer:
+# "Claudia" / "Claudia María" is "claudia" / "claudia"), and exactly one
+# stored senator fits. Otherwise the name is a new key.
+_OFFICE = re.compile(r"^(?:\d+\s*(?:er|ro|do|to|ra|da)?\s+)?(?:vice)?presidente?a?\s+", re.I)
+
+
+def _plain(key):
+    return _OFFICE.sub("", key.split("/", 1)[1]).split()
+
+
+def _near(a, b):
+    """Within one edit (insert, delete or substitute)."""
+    if a == b:
+        return True
+    if abs(len(a) - len(b)) > 1:
+        return False
+    if len(a) > len(b):
+        a, b = b, a
+    i = 0
+    while i < len(a) and a[i] == b[i]:
+        i += 1
+    return a[i:] == b[i + 1:] or a[i + 1:] == b[i + 1:]
+
+
+def _given(a, b):
+    return _near(a, b) or (a[0] == b[0] and (a.startswith(b) or b.startswith(a)))
+
+
+class Senators:
+    """The stored senators, to resolve a printed name to the key it already has."""
+
+    def __init__(self, conn):
+        self.keys = [r[0] for r in conn.execute(
+            "SELECT member_key FROM co_members WHERE chamber='senado'")]
+        self.exact = {}
+        for k in self.keys:
+            self.exact.setdefault(" ".join(_plain(k)), k)
+
+    def resolve(self, key):
+        words = _plain(key)
+        hit = self.exact.get(" ".join(words))
+        if hit:
+            return hit
+        if len(words) < 3:
+            return key
+        fits = set()
+        for k in self.keys:
+            other = _plain(k)
+            if len(other) < 3:
+                continue
+            if _near(words[0], other[0]) and _near(words[1], other[1]) and _given(words[2], other[2]):
+                fits.add(self.exact.get(" ".join(other), k))
+        return fits.pop() if len(fits) == 1 else key
+
+    def add(self, key):
+        if key not in self.exact.values():
+            self.keys.append(key)
+            self.exact.setdefault(" ".join(_plain(key)), key)
+
+
+def resolve_names(conn, divisions):
+    """Rewrite each division's member keys to the stored senator's key."""
+    senators = Senators(conn)
+    for d in divisions:
+        votes, names = {}, {}
+        for mk, pos in d["votes"].items():
+            key = senators.resolve(mk)
+            if key in votes:                   # two printed names, one senator: keep both as printed
+                key = mk
+            senators.add(key)
+            votes[key] = pos
+            names[key] = d["names"][mk]
+        d["votes"], d["names"] = votes, names
+    return divisions
+
+
 # --- storing ------------------------------------------------------------------
 
 def store_divisions(conn, divisions, today):
     from tools.co_rollcalls import _bill_areas
+    resolve_names(conn, divisions)
     for d in divisions:
         for mk, name in d["names"].items():
             conn.execute("INSERT INTO co_members (member_key, chamber, name, source, first_seen, "
@@ -381,7 +489,11 @@ def _status(exc):
 
 
 def pdf_pages(raw):
+    import logging
     import pypdf
+    # A ranged head and tail is a broken file by design: pypdf warns about
+    # every object it cannot place (1,600 lines in a 42-issue run on the Mini).
+    logging.getLogger("pypdf").setLevel(logging.ERROR)
     reader = pypdf.PdfReader(io.BytesIO(raw), strict=False)
     return reader
 
@@ -475,7 +587,7 @@ def next_number(conn, year):
     return max(start, (row[0] or 0) + 1)
 
 
-def scan_year(conn, client, year, today, budget, closed, log=print):
+def scan_year(conn, client, year, today, budget, closed, log=print, read=True):
     """Ask for each number after the highest known one until MISS_RUN 404s
     in a row. 404s below a later hit are holes ('missing'); the trailing ones
     are not recorded, so next week asks again (the year may not be over)."""
@@ -491,7 +603,9 @@ def scan_year(conn, client, year, today, budget, closed, log=print):
                 ledger(conn, year, m, "missing", today)
             misses = []
             found += 1
-            if kind == "senado_acta":
+            if kind == "senado_acta" and not read:
+                ledger(conn, year, number, kind, today)          # read_at NULL: owed
+            elif kind == "senado_acta":
                 try:
                     s, g = read_and_store(conn, client, year, number, today, log=log)
                     stored += s
@@ -519,13 +633,16 @@ def owed(conn):
         "ORDER BY year, number")]
 
 
-def run(conn, client, today, budget, log=print, reread=False, years=None):
+def run(conn, client, today, budget, log=print, reread=False, years=None, read=True):
     """One pull: issues classified but not read, then each year's new numbers
-    (`years` limits the scan, for a scratch test)."""
+    (`years` limits the scan, for a scratch test). read=False classifies
+    only: a Senate acta is a 15 to 130 MB download at about 250 KB/s (100 to
+    500 s, measured on the Mini 13 November 2026), too long for the weekly's
+    hour, so the weekly lists them and jobs/co-gaceta-backfill.sh reads them."""
     gaps = 0
     if reread:
         conn.execute("UPDATE co_gacetas SET read_at=NULL WHERE kind='senado_acta'")
-    for year, number in owed(conn):
+    for year, number in (owed(conn) if read else []):
         if budget.exhausted():
             break
         try:
@@ -541,7 +658,7 @@ def run(conn, client, today, budget, log=print, reread=False, years=None):
         # A past year is closed once its issues are all up (redjurista had
         # 2025's last issue up by 30 December): trailing 404s are recorded.
         closed = today >= "{0}-03-01".format(year + 1)
-        found, stored, g = scan_year(conn, client, year, today, budget, closed, log=log)
+        found, stored, g = scan_year(conn, client, year, today, budget, closed, log=log, read=read)
         gaps += g
         if found:
             log("co-gaceta: {0}: {1} new issue(s), {2} vote(s) stored".format(year, found, stored))
@@ -573,6 +690,10 @@ def main():
     ap.add_argument("--raw-dir", default=None)
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
     ap.add_argument("--reread", action="store_true", help="read every Senate acta again")
+    ap.add_argument("--no-read", action="store_true",
+                    help="classify new issues only; Senate actas stay owed (the weekly)")
+    ap.add_argument("--quiet-exit", action="store_true",
+                    help="exit 10, writing nothing, when no acta is owed and no new issue exists")
     ap.add_argument("--file", help="parse one local PDF (or its .txt extract); with --dry-run stores nothing")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--year", type=int, help="scan this year only (a scratch test)")
@@ -601,11 +722,16 @@ def main():
             conn.commit()
         return 0
     client = make_client(args.raw_dir)
+    before = conn.execute("SELECT COUNT(*), COUNT(read_at) FROM co_gacetas").fetchone()
     gaps = run(conn, client, today, drain.Budget(args.budget_seconds), reread=args.reread,
-               years=[args.year] if args.year else None)
+               years=[args.year] if args.year else None, read=not args.no_read)
+    after = conn.execute("SELECT COUNT(*), COUNT(read_at) FROM co_gacetas").fetchone()
     conn.commit()
     summary(conn)
     conn.close()
+    if args.quiet_exit and tuple(before) == tuple(after) and not gaps and not args.reread:
+        print("co-gaceta: nothing new and nothing owed")
+        return NOTHING_EXIT
     return GAPS_EXIT if gaps else 0
 
 

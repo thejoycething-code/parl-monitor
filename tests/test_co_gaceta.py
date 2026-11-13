@@ -10,6 +10,8 @@ plain extract_text() of issues downloaded from redjurista.com on 13 November
   gc_0309_2026.txt  Cámara plenary Acta 292 (page 1)
   gc_0337_2026.txt  joint Comisiones Segundas (page 1)
   gc_0307 / 0334 / 0316  a ponencia, a committee text, a Comisión Quinta acta (page 1)
+  gc_0776 / 0778 / 0782  Senate Actas 46 (24 March 2026), 75 (4 June 2025), 55 (18 March
+                         2025): page 1 and the pages around each "Votación nominal"
 """
 
 import importlib.util
@@ -107,6 +109,22 @@ class VoteTests(unittest.TestCase):
         self.assertEqual(divisions[0]["bill_key"], "senado/2024/367")
         self.assertEqual(divisions[0]["other_key"], "camara/2024/92")
 
+    def test_actas_46_75_55(self):
+        """Totals without a colon (Acta 55), 'Honorables Senadores' again
+        before the No list, a page break inside the repeated heading, one
+        senator printed twice on a side (Acta 75), one on both sides (Acta 55,
+        refused)."""
+        want = {776: [(6, 58, True), (5, 62, False), (63, 0, False), (55, 0, False)],
+                778: [(1, 56, False), (1, 54, True)],
+                782: [(3, 73, False), (4, 64, False), (27, 31, False), (48, 6, False)]}
+        for number, rows in want.items():
+            divisions, notes = g.divisions_of(fixture(number), 2026, number)
+            got = [(sum(p == "yes" for p in d["votes"].values()),
+                    sum(p == "no" for p in d["votes"].values()), bool(d["tally_note"]))
+                   for d in divisions]
+            self.assertEqual(got, rows, number)
+            self.assertEqual(len(notes), 1 if number == 782 else 0, (number, notes))
+
     def test_names_against_totals(self):
         v = {"yes": ["A B", "C D"], "no": [], "said_yes": 2, "said_no": None}
         self.assertEqual(g.tally(v), "ok")
@@ -115,6 +133,7 @@ class VoteTests(unittest.TestCase):
         self.assertIsNone(g.tally(dict(v, said_yes=1)))                  # one too many
         self.assertIsNone(g.tally(dict(v, said_no=1, said_yes=3)))       # one short on each side
         self.assertIsNone(g.tally(dict(v, no=["A B"], said_no=1)))       # on both sides
+        self.assertEqual(g.tally(dict(v, yes=["A B", "C D", "C D"], said_yes=3)), "partial")  # printed twice
         self.assertIsNone(g.tally(dict(v, said_yes=None)))               # names, no total
 
     def test_disagreement_is_a_note_and_not_stored(self):
@@ -144,8 +163,42 @@ class StoreTests(unittest.TestCase):
         self.assertEqual(tuple(row), ("senado_acta", 10, 10, TODAY))
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM co_divisions WHERE tally_note LIKE '*%'")
                          .fetchone()[0], 1)
+        # 97 spellings, 92 senators: 'Nestrada Cordero' is 'Estrada Cordero', and so on
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM co_members WHERE source='gaceta/2026/0769'")
-                         .fetchone()[0], 97)
+                         .fetchone()[0], 92)
+
+
+class NameTests(unittest.TestCase):
+    STORED = ["senado/2do vicepresidente barrera rodriguez josue alirio",
+              "senado/fortich sanchez laura ester", "senado/blel scaf nadya georgette",
+              "senado/perez giraldo claudia maria", "senado/diaz plata edwing fabian",
+              "senado/vega perez alejandro alberto",
+              "senado/gomez lopez ana maria", "senado/gomez lopez andrea"]
+
+    def senators(self):
+        conn = store()
+        conn.executemany("INSERT INTO co_members (member_key, chamber, name) VALUES (?, 'senado', '')",
+                         [(k,) for k in self.STORED])
+        return g.Senators(conn)
+
+    def test_the_spellings_measured_on_the_mini(self):
+        s = self.senators()
+        for printed, stored in (
+                ("barrera rodriguez josue alirio", "2do vicepresidente barrera rodriguez josue alirio"),
+                ("fortich sanchez laura esther", "fortich sanchez laura ester"),
+                ("blel scaff nadia georgette", "blel scaf nadya georgette"),
+                ("perez giraldo claudia", "perez giraldo claudia maria"),
+                ("diaz plata edwin fabian", "diaz plata edwing fabian"),
+                ("vaga perez alejandro alberto", "vega perez alejandro alberto")):
+            self.assertEqual(s.resolve("senado/" + printed), "senado/" + stored, printed)
+
+    def test_no_guessing(self):
+        s = self.senators()
+        # two stored senators fit 'Gómez López A...': a key of its own
+        self.assertEqual(s.resolve("senado/gomez lopez a"), "senado/gomez lopez a")
+        self.assertEqual(s.resolve("senado/bitar castilla liliana esther"),
+                         "senado/bitar castilla liliana esther")
+        self.assertEqual(s.resolve("senado/perez giraldo carlos"), "senado/perez giraldo carlos")
 
 
 class FakeClient:
@@ -203,6 +256,18 @@ class ScanTests(unittest.TestCase):
         self.assertEqual(sum(1 for n, p in client.sent if p == "head" and n > 4), g.MISS_RUN)
         # the next run starts after the highest issue that exists
         self.assertEqual(g.next_number(conn, 2026), 5)
+
+    def test_the_weekly_classifies_only(self):
+        client = FakeClient({(2026, 1): b"%PDF-acta"})
+        conn = store()
+        g.START[2026] = 1
+        self.addCleanup(g.START.pop, 2026)
+        g.run(conn, client, TODAY, drain.Budget(60), log=lambda *_: None, years=[2026], read=False)
+        self.assertNotIn((1, "whole"), client.sent)
+        self.assertEqual(g.owed(conn), [(2026, 1)])
+        g.run(conn, client, TODAY, drain.Budget(60), log=lambda *_: None, years=[2026])
+        self.assertEqual(g.owed(conn), [])
+        self.assertEqual(client.sent.count((1, "whole")), 1)
 
     def test_a_closed_year_records_its_trailing_misses(self):
         client = FakeClient({(2025, 1): b"%PDF-other"})
