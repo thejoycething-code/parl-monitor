@@ -30,6 +30,7 @@ data/parl-monitor.db.vacuum
 # downloads, and the record of what this copy's file hashes to.
 data/parl-monitor.db.shards/
 data/parl-monitor.db.shards-in/
+data/.shard-cache/
 data/.store-local.json
 config/secrets.yaml
 data/pull-logs/

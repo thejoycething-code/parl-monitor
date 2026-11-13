@@ -325,6 +325,39 @@ class ShardPublishTests(Base):
         self.assertTrue(db_state.already_current(db=other, sidecar=self.paths["SIDECAR"],
                                                  pulled=pulled, log=lambda *a: None))
 
+    def test_second_pull_downloads_only_the_changed_shards(self):
+        """13 November 2026: the shards of the last pull stay in a cache."""
+        self.push()
+        other = self.p("other.db")
+        fetched = []
+        rel = self.rel
+
+        def counting(asset, dest, tok):
+            fetched.append(asset["name"])
+            return rel.fetch(asset, dest, tok)
+
+        def pull():
+            side = db_state.read_sidecar(self.paths["SIDECAR"])
+            with mock.patch.multiple(db_state, have_gh=lambda: False, _fetch_asset=counting):
+                return db_state.pull_shards(side, "t", db=other, pulled=other + ".pulled",
+                                            log=lambda *a: None, assets=rel.by_name()), side
+        rc, first = pull()
+        self.assertEqual(rc, 0)
+        self.assertEqual(len(fetched), len(first["shards"]))
+        conn = sqlite3.connect(self.db)
+        conn.execute("INSERT INTO it_votes (member, vote) VALUES ('z', 'no')")
+        conn.commit()
+        conn.close()
+        self.push()
+        fetched.clear()
+        rc, side = pull()
+        self.assertEqual(rc, 0)
+        self.assertEqual(fetched, [side["shards"]["it"]["asset"]])
+        self.assertTrue(ss.same_content(self.db, other))
+        cache = db_state.shard_cache_dir(other)
+        self.assertEqual(sorted(os.listdir(cache)),
+                         sorted(m["asset"] for m in side["shards"].values()))
+
     def test_a_pull_whose_counts_disagree_leaves_the_store_alone(self):
         self.push()
         side = db_state.read_sidecar(self.paths["SIDECAR"])
