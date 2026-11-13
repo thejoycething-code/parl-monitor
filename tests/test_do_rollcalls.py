@@ -316,5 +316,57 @@ class ResumeTests(unittest.TestCase):
         self.assertTrue(client.calls[0].startswith(API + "iniciativa/getIniciativas?page=7&"))
 
 
+class PastPeriodVotesTests(unittest.TestCase):
+    """13 November 2026: --period 2020-2024 (DO4, and the history plan's
+    period-2020-2024) read that period's iniciativas only, so no 2020-2024
+    vote was ever asked for and the history drain would have marked the
+    period done with none. A past period's votes now come before its
+    iniciativas, after the current period's."""
+
+    def run_collect(self, periods, **kw):
+        routes = vote_routes()
+        routes[API + "iniciativa/getIniciativas?page=1&"] = fx("bills_2024-2028_p1.json")
+        routes[API + "iniciativa/getIniciativas?page=2&"] = empty()
+        client = FakeClient(routes)
+        conn = store()
+        gaps = dor.collect(conn, client, TODAY, periods=periods, tax=TAX, wl=WL, watch={},
+                           log=lambda *_a: None, **kw)
+        return conn, client, gaps
+
+    def calls(self, client, path, pid):
+        return [i for i, u in enumerate(client.calls)
+                if u.startswith(API + path) and u.endswith("periodoId={0}".format(pid))]
+
+    def test_past_period_votes_are_read(self):
+        _conn, client, _g = self.run_collect(["2020-2024"])
+        self.assertTrue(self.calls(client, "sesion/sesiones", 2760))
+        self.assertTrue(self.calls(client, "sesion/votaciones", 2760))
+
+    def test_order_current_bills_votes_then_past_votes_then_past_bills(self):
+        _conn, client, _g = self.run_collect(["2020-2024"])
+        cur_bills = self.calls(client, "iniciativa/getIniciativas", 2761)
+        cur_votes = self.calls(client, "sesion/sesiones", 2761)
+        past_votes = self.calls(client, "sesion/sesiones", 2760)
+        past_bills = self.calls(client, "iniciativa/getIniciativas", 2760)
+        self.assertLess(max(cur_bills), min(cur_votes))
+        self.assertLess(max(cur_votes), min(past_votes))
+        self.assertLess(max(past_votes), min(past_bills))
+
+    def test_past_sessions_are_stored_under_their_period(self):
+        conn = store()
+        dor.pull_votes(conn, FakeClient(vote_routes()), TODAY, period="2020-2024", tax=TAX,
+                       wl=WL, watch={}, log=lambda *_a: None)
+        periods = {p for (p,) in conn.execute("SELECT DISTINCT period FROM do_sessions")}
+        self.assertIn("2020-2024", periods)
+
+    def test_no_period_reads_the_current_period_only(self):
+        _conn, client, _g = self.run_collect(None)
+        self.assertFalse([u for u in client.calls if u.endswith("periodoId=2760")])
+
+    def test_no_votes_skips_past_votes_too(self):
+        _conn, client, _g = self.run_collect(["2020-2024"], votes=False)
+        self.assertFalse([u for u in client.calls if "sesion/" in u])
+
+
 if __name__ == "__main__":
     unittest.main()
