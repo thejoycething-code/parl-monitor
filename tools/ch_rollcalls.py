@@ -1034,7 +1034,15 @@ def backfill_positions(conn, client, today, sessions, cache, log=print, budget=N
     todo = ([r for r in rows if on_our_ground(json.loads(r[4] or "[]"))]
             + [r for r in rows if not on_our_ground(json.loads(r[4] or "[]"))])
     names = SrNames(conn)
-    by_id = {s["id"]: s for s in sessions}
+    # Every session the store knows, not only this run's legislature: the
+    # history backfill (--period 51, 24 October 2026) stored the Spring and
+    # Summer 2022 Staenderat votes and ran out of time before their
+    # positions, and the weekly (current legislature) then could not find
+    # their sheets and recorded all 250 as "not in its session sheet" every
+    # week (13 November 2026).
+    by_id = {sid: {"id": sid, "name": name} for sid, name in
+             conn.execute("SELECT session_id, name FROM ch_sessions")}
+    by_id.update({s["id"]: s for s in sessions})
     filled = gaps = 0
     for key, council, vote_id, session_id, _areas in todo:
         if limit is not None and filled >= limit:
