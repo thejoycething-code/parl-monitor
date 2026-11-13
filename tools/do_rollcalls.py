@@ -4,7 +4,7 @@ from the Chamber's SIL Ciudadano. Built 9 October 2026; see
 docs/dominican-republic-scope.md for every number behind it.
 
     python3 tools/do_rollcalls.py                    # bills, sessions, votes, members
-    python3 tools/do_rollcalls.py --period 2020-2024 # also that period's iniciativas
+    python3 tools/do_rollcalls.py --period 2020-2024 # also that period's votes and iniciativas
     python3 tools/do_rollcalls.py --reclassify       # offline, after a taxonomy change
 
 SOURCE: the JSON API behind the SIL Ciudadano front end
@@ -689,12 +689,56 @@ def summary(conn, log=print):
             n("SELECT COUNT(*) FROM do_members")))
 
 
+def collect(conn, client, today, periods=None, tax=None, wl=None, watch=None, budget=None,
+            bills=True, votes=True, contested_days=CONTESTED_DAYS, log=print):
+    """One run's reading, in order; returns the gaps recorded.
+
+    The order (13 November 2026): the current period's iniciativas, then its
+    votes, then each past period's VOTES and only then its iniciativas, so a
+    backfill spends what the current votes leave and never starves them.
+    Until 13 November a past period (--period 2020-2024, DO4 and the history
+    plan) read its iniciativas only: no 2020-2024 vote was ever asked for,
+    and the history plan would have marked the period done with none. A
+    past period's sessions are walked oldest first like the current one's
+    (sessions_to_read), so a budget cut resumes where it stopped; positions
+    are read on our ground and watched bills (wants_positions)."""
+    gaps = 0
+    past = [p for p in dict.fromkeys(periods or []) if p != CURRENT_PERIOD]
+
+    def read_bills(period):
+        start = resume_page(conn, period)
+        read, ours, g = pull_bills(conn, client, today, period=period, tax=tax, wl=wl,
+                                   watch=watch, budget=budget, start_page=start)
+        log("do-rollcalls: {0} iniciativa(s) of {1} read from page {2}, {3} on our "
+            "ground, {4} gap(s)".format(read, period, start, ours, g))
+        return g
+
+    def read_votes(period):
+        stored, ours, pos, g = pull_votes(conn, client, today, period=period, tax=tax, wl=wl,
+                                          watch=watch, log=log, budget=budget,
+                                          contested_days=contested_days)
+        log("do-rollcalls: {0} vote(s) of {1} stored, {2} on our ground, {3} with positions "
+            "read, {4} gap(s)".format(stored, period, ours, pos, g))
+        return g
+
+    if bills:
+        gaps += read_bills(CURRENT_PERIOD)
+    if votes:
+        gaps += read_votes(CURRENT_PERIOD)
+    for period in past:
+        if votes:
+            gaps += read_votes(period)
+        if bills:
+            gaps += read_bills(period)
+    return gaps
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--period", action="append", choices=sorted(PERIODS),
-                    help="also read this period's iniciativas (2020-2024: the last Congress)")
+                    help="also read this period's votes and iniciativas (2020-2024: the last Congress)")
     ap.add_argument("--no-members", action="store_true")
     ap.add_argument("--no-bills", action="store_true")
     ap.add_argument("--no-votes", action="store_true")
@@ -717,30 +761,9 @@ def main():
     wl = empty_watchlist()
     watch = do_store.watchlist()
     budget = drain.Budget(args.budget_seconds)
-    gaps = 0
-
-    def bills(period):
-        start = resume_page(conn, period)
-        read, ours, g = pull_bills(conn, client, today, period=period, tax=tax, wl=wl,
-                                   watch=watch, budget=budget, start_page=start)
-        print("do-rollcalls: {0} iniciativa(s) of {1} read from page {2}, {3} on our "
-              "ground, {4} gap(s)".format(read, period, start, ours, g))
-        return g
-
-    # The order (13 November 2026): the current period's iniciativas, then the
-    # votes, and only then a past period's backfill, so the backfill spends
-    # what the votes leave and never starves them.
-    if not args.no_bills:
-        gaps += bills(CURRENT_PERIOD)
-    if not args.no_votes:
-        stored, ours, pos, g = pull_votes(conn, client, today, tax=tax, wl=wl, watch=watch,
-                                          budget=budget, contested_days=args.contested_days)
-        gaps += g
-        print("do-rollcalls: {0} vote(s) stored, {1} on our ground, {2} with positions read, "
-              "{3} gap(s)".format(stored, ours, pos, g))
-    if not args.no_bills:
-        for period in [p for p in (args.period or []) if p != CURRENT_PERIOD]:
-            gaps += bills(period)
+    gaps = collect(conn, client, today, periods=args.period, tax=tax, wl=wl, watch=watch,
+                   budget=budget, bills=not args.no_bills, votes=not args.no_votes,
+                   contested_days=args.contested_days)
     if not args.no_members:
         _n, g = pull_members(conn, client, today)
         gaps += g

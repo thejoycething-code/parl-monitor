@@ -38,7 +38,9 @@ fi
 rc=0
 # DO4 (Chris, 10 October 2026): backfill the 2020-2024 period's votes too.
 # The current period's iniciativas and then the votes are read first
-# (tools/do_rollcalls.py), so the backfill only spends what the budget leaves,
+# (tools/do_rollcalls.py), then the 2020-2024 votes (until 13 November 2026
+# --period read that period's iniciativas only, never its votes), then its
+# iniciativas, so the backfill only spends what the budget leaves,
 # and it resumes where it stopped (13 November 2026: it restarted from page 1
 # each week and starved the votes; none after 8 July 2025 was stored).
 # DO_BACKFILL=false turns it off.

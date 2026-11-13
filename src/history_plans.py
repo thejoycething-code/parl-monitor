@@ -438,7 +438,8 @@ VOTES = [
          est_requests=15000),
     Plan("do", "votes", "ready", "SIL API by period", "2020",
          "The SIL holds the 2020-2024 period and the current one only; nothing older exists. "
-         "Positions as the weekly reads them (on our ground, watched, contested).",
+         "Positions as the weekly reads them (on our ground, watched, contested). Until 13 "
+         "November 2026 --period read that period's iniciativas only, never its votes.",
          periods=(Period("period-2020-2024", "2020-08-16", "2024-08-15",
                          ("tools/do_rollcalls.py", "--period", "2020-2024", "--budget-seconds", B),
                          2000),),
