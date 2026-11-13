@@ -480,9 +480,9 @@ def items_pa(conn, since, until, wl):
 
 
 def items_pa_tallies(conn, since, until, wl):
-    """Panama's plenary tallies on a bill on our ground (tools/pa_tallies.py,
-    20 October 2026): the totals the acta prints, no member positions (the
-    Asamblea publishes none)."""
+    """Panama's plenary (and, since 13 November 2026, committee) tallies on a
+    bill on our ground (tools/pa_tallies.py, 20 October 2026): the totals the
+    acta prints, no member positions (the Asamblea publishes none)."""
     out = []
     for r in rows(conn, "SELECT t.*, b.title, b.areas, b.tier, b.matched_terms, b.doc_url FROM pa_tallies t "
                         "JOIN pa_bills b USING (ficha) WHERE " + _win("t.date")
@@ -490,13 +490,23 @@ def items_pa_tallies(conn, since, until, wl):
         w = str(r["ficha"]) in wl
         if not on_ground(r["areas"], w):
             continue
-        stage = " ({0} debate)".format(r["stage"]) if r["stage"] else ""
+        body = r["body"] if "body" in r.keys() else None
+        if body:
+            # A committee's count (13 November 2026): a prohijamiento or a
+            # first debate, by show of hands.
+            number = ("Proyecto de Ley {0}".format(r["proyecto"]) if r["proyecto"]
+                      else "Anteproyecto de Ley {0}".format(r["anteproyecto"]))
+            label = "{0} ({1}, committee {2})".format(number, r["motion"], body.title())
+            matched = ("Totals as the committee's acta prints them (show of hands); the Asamblea "
+                       "publishes no member's vote.")
+        else:
+            stage = " ({0} debate)".format(r["stage"]) if r["stage"] else ""
+            label = "Proyecto de Ley {0}{1}".format(r["proyecto"], stage)
+            matched = "Totals as the plenary's acta prints them; the Asamblea publishes no member's vote."
         out.append(vote_item("pa", "{0}#{1}".format(r["acta"], r["seq"]), r["date"],
-                             "Proyecto de Ley {0}{1}: {2}".format(r["proyecto"], stage, r["title"]),
+                             "{0}: {1}".format(label, r["title"]),
                              r["areas"], r["tier"], w, r["favor"], r["contra"], r["abstencion"],
-                             url=r["url"], terms=r["matched_terms"],
-                             matched="Totals as the plenary's acta prints them; the Asamblea publishes "
-                                     "no member's vote."))
+                             url=r["url"], terms=r["matched_terms"], matched=matched))
     return out
 
 

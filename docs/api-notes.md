@@ -1755,6 +1755,56 @@ the newest archived day's reads when the list cannot be read at all
 (`--from-raw <day dir>` does it by hand), so uk_sis keeps the instruments as
 of that day instead of nothing.
 
+## Panama: segLegis robots.txt still 500; Legispan has no bills (13 November 2026)
+
+Probed from a GitHub runner (probe-hosts.yml on branch claude/project-thread-7ekb4m):
+
+- `sistemas.asamblea.gob.pa/robots.txt` still answers HTTP 500, as since 12
+  October 2026; two emails to the Asamblea (12 and 27 October) have had no
+  reply. On 9 October the file had no rules (404 or the app shell). From 13
+  November the robots guard reads a robots.txt unreachable for 30 days as
+  unavailable, no rules (RFC 9309 2.3.1.4), so segLegis is read again.
+- Legispan (`legispan.asamblea.gob.pa/api`, answers GitHub's runners and the
+  Mini) has three sections only: norms (laws), gazettes and actas. Its
+  endpoint map (`/record`, `/commission`, `/type-commission`, `/type-norm`,
+  `/norm-status`, `/gazette`, ...) has no bill or anteproyecto list. The
+  record search takes `type=PLENARY` (7,141 actas) or `type=COMMISSION`
+  (6,307; newest 21 October 2026); any other type answers an empty list.
+  Committee actas carry the committees' counts ("Con 7 votos a favor, 0 en
+  contra, 0 abstenciones"), now read by tools/pa_tallies.py.
+- `www.asamblea.gob.pa` fails TLS verification from GitHub's runners (an
+  incomplete certificate chain); the Mini reads it.
+- The open-data portal's CKAN API (`www.datosabiertos.gob.pa/api/`) is
+  disallowed by its robots.txt; its "Anteproyectos y Proyectos de Ley" set
+  stops in March 2025 anyway.
+
+## The Belgian Chamber's plenary record: three layouts the readers missed (13 November 2026)
+
+Measured on the archived records of the 52nd to 56th legislatures (950 files
+from the published raw archive):
+
+- The PROVISIONAL record (Voorlopig Verslag) opens with a table of contents
+  that names the annex, "DETAIL VAN DE NAAMSTEMMINGEN 107 DÉTAIL DES VOTES
+  NOMINATIFS 107", before any business. tools/be_rollcalls.py split the record
+  at the first such heading, so the body was empty and every vote of sittings
+  56/144 to 56/148 was "in the annex but not the body" (no outcome, no
+  dossier). The annex now starts at the first heading no vote mark follows.
+- When the chair speaks French the vote mark is printed the other way round,
+  "(Vote/stemming 5)", and its counts French first, "Oui 110 Ja Non 0 Nee";
+  "(Stemming/vote (2)" and "(Stemming/vote 25 F Tot." (a language-group table
+  with no closing bracket) occur too, and a count can be cancelled, "Le
+  comptage est annulé (n° 6)". With these, 260 of the 273 "annex but not the
+  body" votes are read; the 13 left are named in the annex only.
+- From 2024 the Word export opens with a style sheet longer than 200,000
+  characters, so tools/be_chamber.py, which looked for the date only before
+  it, read 55/284 and 55/295 as "no record" and the 55th's speeches stopped
+  at the first sitting. A few 52nd records break the French month ("13 d É
+  cembre 2007"); the Dutch heading is read then (51 divisions had no date).
+- The QRVA search for legislature 55 answered "Pas de résultat" to every
+  45-day slice asked with "(accepted)<in>STATUS_SL", the filter the current
+  legislature is asked with. NOT PROBED (this cloud machine is refused
+  www.lachambre.be): an earlier legislature's empty slice is now asked again
+  without the filter, and the archived "-any" replies say whether that works.
 ## Argentina: the Boletín Oficial refuses the Mini, answers GitHub (13 November 2026)
 
 `www.boletinoficial.gob.ar` timed out at robots.txt from the Mac Mini on every Argentina weekly from 24 October 2026 (`<urlopen error timed out>`). A GitHub runner read robots.txt (200, 103 bytes) and `/seccion/primera` (200, 151 KB) on 13 November. `www.saij.gob.ar` answered the runner too, although it timed out once from the Mini on 31 October. datos.hcdn.gob.ar answered the Mini's one request a run on 29 and 31 October and refused it on 17 October and 7 November. The Argentina weekly now asks GitHub for a half (docs/argentina-scope.md, "Bills stale, Boletín blocked, two speeches").

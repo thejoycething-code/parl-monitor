@@ -38,8 +38,9 @@ rc=0
 # the later steps, at most 45 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
 python3 tools/pa_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS")" || rc=$?
-# The plenary's vote tallies (20 October 2026, branch gaps-latam): the totals
-# each plenary acta prints, from Legispan's plenary records
+# The plenary's vote tallies (20 October 2026, branch gaps-latam), and the
+# committees' counts on prohijamientos and first debates (13 November 2026):
+# the totals each acta prints, from Legispan's plenary and committee records
 # (tools/pa_tallies.py; the Asamblea publishes no member positions), tied to
 # the bill the acta names. A few pages of about 3 MB; gaps go to the store;
 # a failure never stops the run.

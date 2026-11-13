@@ -320,6 +320,57 @@ class PositionOrderTests(unittest.TestCase):
         self.assertEqual([u.split("/")[-2] for u in client.asked], ["9-3", "9-4", "9-2", "9-1"])
 
 
+    def test_this_legislature_first_and_likely_symbolic_committee_votes_last(self):
+        # 13 November 2026: 154 committee roll calls of 2023-2026 waited
+        # behind 470 plenary votes of 2010-2015, and 1,166 committee votes
+        # with no Sim (nearly all symbolic) sat among them.
+        conn = store()
+        self._division(conn, "8-1", "2012-05-02", "PLEN", 250, 30)
+        self._division(conn, "8-2", "2026-11-04", "CCJC", 12, 3)
+        self._division(conn, "8-3", "2019-06-11", "CSAUDE", 0, 2)
+        self._division(conn, "8-4", "2025-03-12", "PLEN", 300, 90)
+        self._division(conn, "8-5", "2014-04-08", "CFT", 9, 1)
+        client = FakeClient({})
+        brr.pull_camara_positions(conn, client, TODAY, log=quiet)
+        self.assertEqual([u.split("/")[-2] for u in client.asked],
+                         ["8-4", "8-2", "8-1", "8-5", "8-3"])
+
+
+class LockTests(unittest.TestCase):
+    """13 November 2026: no request is ever made with a write open."""
+
+    class Watching(FakeClient):
+        def __init__(self, pages, conn):
+            super().__init__(pages)
+            self.conn, self.open_at = conn, []
+
+        def get_json(self, url, feed, slug, archive=True, **kw):
+            if self.conn.in_transaction:
+                self.open_at.append(url)
+            return super().get_json(url, feed, slug, archive=archive, **kw)
+
+    def test_failed_fetches_never_hold_the_write_lock_into_the_next_request(self):
+        pages = camara_pages()
+        for url in list(pages):
+            if "/votos" in url or "/proposicoes/" in url:
+                pages[url] = FetchError(url, "f", "s", 4, "timed out")
+        conn = store()
+        client = self.Watching(pages, conn)
+        self.assertGreater(brr.run(conn, client, TODAY, [2026], log=quiet), 1)
+        self.assertEqual(client.open_at, [])
+
+    def test_an_empty_plenary_answer_never_holds_the_write_lock(self):
+        conn = store()
+        PositionOrderTests._division(None, conn, "19319-71", "2015-10-20", "PLEN", 318, 79)
+        PositionOrderTests._division(None, conn, "19319-72", "2015-10-20", "PLEN", 300, 70)
+        conn.commit()
+        empty = {"dados": []}
+        client = self.Watching({"{0}/votacoes/19319-71/votos".format(brr.CAMARA_API): empty,
+                                "{0}/votacoes/19319-72/votos".format(brr.CAMARA_API): empty}, conn)
+        self.assertEqual(brr.pull_camara_positions(conn, client, TODAY, log=quiet), (0, 2))
+        self.assertEqual(client.open_at, [])
+
+
 class RenumberTests(unittest.TestCase):
     def test_a_bill_seen_under_a_new_number_moves_with_its_divisions(self):
         # PL 3179/2012 became PL 1338/2022 on reaching the Senate; the Câmara

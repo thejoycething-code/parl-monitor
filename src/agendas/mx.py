@@ -33,7 +33,7 @@ archive of the 21 October run), they reach one to seven days ahead.
 
 THE WALK. Issues from tomorrow (the orden del día of a sitting appears the
 night before) back LOOKBACK_DAYS, one request a day plus one per Anexo O/OV:
-about 15 requests a run. A Saturday run (the Mini's slot) therefore sees the
+about 22 requests a run. A Saturday run (the Mini's slot) therefore sees the
 last sitting's orden del día (dated in the past: stored, not "ahead") and the
 convocatorias for the next week's committee meetings. The issues read are
 kept in ISSUES for tools/mx_gaceta.py's other readers (proposiciones and the
@@ -64,7 +64,10 @@ BILLS = None
 FEED = "mx-agenda"
 BASE = "https://gaceta.diputados.gob.mx"
 LEGISLATURE = 66
-LOOKBACK_DAYS = 10
+# 16, not 10 (13 November 2026): Mexico runs fortnightly (X9), so a ten-day
+# walk left four days of every fortnight unread, and their proposiciones with
+# them. Sixteen covers the fortnight with two days to spare.
+LOOKBACK_DAYS = 16
 MONTH_PATH = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
 MONTHS = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio": 6, "julio": 7,
           "agosto": 8, "septiembre": 9, "setiembre": 9, "octubre": 10, "noviembre": 11,

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- The history drain on the Mac Mini (jobs/history-backfill.sh with HB_PLANS=auto): every
+     night at 00:20 London (13 November 2026; Chris: "close gaps in all countries where they
+     remain"). It backfills what is still owed back to 2010, votes first, then speeches,
+     questions and the rest (tools/history_backfill.py auto_keys), up to four plans side by
+     side on different sites for four hours, then publishes the archive and the store. Like
+     every *-backfill it yields the lock to any scheduled job waiting (src/drain.py) and is
+     queued again behind it. When nothing is owed it exits at once with no pull and no
+     publish: then remove this plist. Mac Mini only: no GitHub workflow, no mini-check gate.
+     Install: cp to ~/Library/LaunchAgents, then
+     launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.history-backfill.plist -->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>net.citizengo.parlmonitor.history-backfill</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/christopherjoyce/runner/parl-monitor/tools/mini_run.sh</string>
+    <string>history-backfill</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>HB_PLANS</key>
+    <string>auto</string>
+    <key>HB_MINUTES</key>
+    <string>240</string>
+    <key>JOB_TIMEOUT</key>
+    <string>15600</string>
+  </dict>
+  <key>StartCalendarInterval</key>
+  <dict><key>Hour</key><integer>0</integer><key>Minute</key><integer>20</integer></dict>
+  <key>StandardOutPath</key>
+  <string>/Users/christopherjoyce/runner/logs/history-backfill.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/christopherjoyce/runner/logs/history-backfill.log</string>
+</dict>
+</plist>

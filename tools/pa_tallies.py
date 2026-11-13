@@ -34,6 +34,21 @@ transcript), read newest first until an acta a month older than the newest store
 the --days window on a first read). Not archived: the acta's text is the
 record and its id the provenance.
 
+COMMITTEES (13 November 2026). The same search with type=COMMISSION
+returns the committees' actas (6,307 on 13 November 2026; the newest, of 21
+October, three weeks after the sitting), full text in `content` and the
+committee in `Commission.commission`. A committee votes by show of hands and
+the Secretaria reads the count without the plenary's parentheses: "Con 7
+votos a favor, 0 en contra, 0 abstenciones, ha sido aprobado" (the OCR
+sometimes prints the 0 as a letter O). Only the bill-level motions are kept:
+the question the chair puts just before the count ("¿Quieren los
+comisionados que el Anteproyecto de Ley 189 sea prohijado?") must speak of
+prohijamiento or of a debate; the article-by-article votes of a first debate
+("¿Artículo 1, modificado?") and procedural votes (a subcommittee, the order
+of the day) are left out. While segLegis was out of reach (12 October to 13
+November 2026) these were the only record of bills moving in committee, and
+they carry the committee's own count, which segLegis never had.
+
 ONE WRITER AT A TIME on data/parl-monitor.db. Exit 3: stored what it could
 and recorded gaps.
 """
@@ -55,7 +70,8 @@ from src.robots_guard import guard  # noqa: E402
 
 FEED = "pa-tallies"
 API = ("https://legispan.asamblea.gob.pa/api/search/record?page={0}&limit={1}"
-       "&sortKey=publishedAt&sortOrder=desc&type=PLENARY")
+       "&sortKey=publishedAt&sortOrder=desc&type={2}")
+KINDS = ("PLENARY", "COMMISSION")
 LIMIT = 20
 MAX_PAGES = 15
 DAYS = 120
@@ -69,6 +85,14 @@ CONTRA = re.compile(r"\((\d{1,2})\)\s*(?:votos?\s+)?en\s+contra", re.I)
 ABST = re.compile(r"\((\d{1,2})\)\s*(?:votos?\s+(?:de\s+)?)?abstenci", re.I)
 BILL = re.compile(r"Proyecto\s+de\s+Ley\s+(?:N\.?\s*[oº°]\.?\s*)?(\d{1,4})", re.I)
 STAGE = re.compile(r"(primer|segundo|tercer)\s+debate", re.I)
+# Committee counts: "Con 7 votos a favor, 0 en contra y 1 abstención", "Son 7
+# votos a favor"; the OCR reads a 0 as O now and then.
+C_NUM = r"(\d{1,2}|[Oo])"
+C_FAVOR = re.compile(r"\b(?:[Cc]on|[Ss]on)\s+(\d{1,2})\s+votos?\s+a\s+favor")
+C_CONTRA = re.compile(r"\b" + C_NUM + r"\s+(?:votos?\s+)?en\s+contra")
+C_ABST = re.compile(r"\b" + C_NUM + r"\s+(?:votos?\s+(?:de\s+)?)?abstenci")
+C_BILL = re.compile(r"\b(Anteproyecto|Proyecto)\s+(?:de\s+Ley\s+)?(?:N\.?\s*[oº°]\.?\s*)?(\d{1,4})", re.I)
+QUESTION = re.compile(r"¿([^?¿]{3,600})\?")
 
 
 def tallies(content):
@@ -92,58 +116,141 @@ def tallies(content):
     return out
 
 
-def records(reply):
-    """[(id, title, date, pdf, content)] from a search reply."""
+def _c_int(value):
+    return 0 if value in ("O", "o") else int(value)
+
+
+def motion_of(question):
+    """'prohijamiento', 'primer debate', 'segundo debate' or None (an
+    article, a subcommittee, the order of the day: not a bill-level vote)."""
+    # The bill's title, between « », may itself speak of articles or debates.
+    q = re.sub(r"«[^»]*»?", " ", question or "").lower()
+    if re.search(r"\bart[ií]culo", q):
+        return None
+    if "prohij" in q:
+        return "prohijamiento"
+    m = STAGE.search(q)
+    return "{0} debate".format(m.group(1).lower()) if m else None
+
+
+def committee_tallies(content):
+    """A committee acta's bill-level tallies, in order:
+    [{favor, contra, abstencion, proyecto, anteproyecto, motion, stage, bill_title, snippet}]."""
+    t = WS.sub(" ", content or "")
     out = []
-    for row in (reply or {}).get("data") or []:
-        o = row.get("original") or {}
-        if o.get("id") and o.get("type") == "PLENARY":
-            out.append((o["id"], o.get("title"), (o.get("publishedAt") or "")[:10] or None,
-                        o.get("recordUrl"), o.get("content") or ""))
+    for m in C_FAVOR.finditer(t):
+        before = t[max(0, m.start() - 700):m.start()]
+        qs = QUESTION.findall(before)
+        if not qs:
+            continue
+        question = qs[-1]
+        motion = motion_of(question)
+        if not motion:
+            continue
+        bills = C_BILL.findall(question) or C_BILL.findall(t[max(0, m.start() - 3000):m.start()])
+        if not bills:
+            continue
+        kind, number = bills[-1][0].lower(), int(bills[-1][1])
+        after = t[m.end():m.end() + 120]
+        nxt = C_FAVOR.search(after)
+        if nxt:
+            after = after[:nxt.start()]
+        con, abst = C_CONTRA.search(after), C_ABST.search(after)
+        # The bill's title, the first «...» after a mention of its number.
+        title = None
+        tm = re.search(r"{0}\s+(?:de\s+Ley\s+)?(?:N\.?\s*[oº°]\.?\s*)?{1}\b[^«]{{0,40}}«([^»]{{5,600}})»".format(
+            "Anteproyecto" if kind == "anteproyecto" else "Proyecto", number), t, re.I)
+        if tm:
+            title = tm.group(1).strip()
+        out.append({"favor": int(m.group(1)),
+                    "contra": _c_int(con.group(1)) if con else None,
+                    "abstencion": _c_int(abst.group(1)) if abst else None,
+                    "proyecto": number if kind == "proyecto" else None,
+                    "anteproyecto": number if kind == "anteproyecto" else None,
+                    "motion": motion,
+                    "stage": motion.split()[0] if motion.endswith("debate") else None,
+                    "bill_title": title,
+                    "snippet": t[max(0, m.start() - 200):m.end() + 100]})
     return out
 
 
+def records(reply, kind="PLENARY"):
+    """[(id, title, date, pdf, content, body)] from a search reply; body is
+    None for the plenary, the committee's name for a committee acta."""
+    out = []
+    for row in (reply or {}).get("data") or []:
+        o = row.get("original") or {}
+        if o.get("id") and o.get("type") == kind:
+            body = None
+            if kind == "COMMISSION":
+                body = ((o.get("Commission") or {}).get("commission") or "").strip() or "COMISION"
+            out.append((o["id"], o.get("title"), (o.get("publishedAt") or "")[:10] or None,
+                        o.get("recordUrl"), o.get("content") or "", body))
+    return out
+
+
+def _ficha(conn, column, number):
+    if not number:
+        return None
+    hit = conn.execute("SELECT ficha FROM pa_bills WHERE term=? AND {0}=?".format(column),
+                       (TERM, number)).fetchall()
+    return hit[0][0] if len(hit) == 1 else None
+
+
 def store(conn, rec, today):
-    acta_id, title, date, pdf, content = rec
-    got = tallies(content)
+    acta_id, title, date, pdf, content, body = rec
+    got = committee_tallies(content) if body else tallies(content)
     for i, t in enumerate(got, 1):
-        ficha = None
-        if t["proyecto"]:
-            hit = conn.execute("SELECT ficha FROM pa_bills WHERE term=? AND proyecto=?",
-                               (TERM, t["proyecto"])).fetchall()
-            ficha = hit[0][0] if len(hit) == 1 else None
+        ficha = _ficha(conn, "proyecto", t["proyecto"]) or _ficha(conn, "anteproyecto", t.get("anteproyecto"))
         conn.execute(
             "INSERT INTO pa_tallies (acta_id, seq, acta, date, favor, contra, abstencion, proyecto, stage, "
-            "ficha, snippet, url, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?) "
+            "ficha, snippet, url, first_seen, last_seen, body, anteproyecto, motion, bill_title) "
+            "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) "
             "ON CONFLICT(acta_id, seq) DO UPDATE SET favor=excluded.favor, contra=excluded.contra, "
             "abstencion=excluded.abstencion, proyecto=excluded.proyecto, stage=excluded.stage, "
-            "ficha=excluded.ficha, snippet=excluded.snippet, last_seen=excluded.last_seen",
+            "ficha=excluded.ficha, snippet=excluded.snippet, last_seen=excluded.last_seen, "
+            "body=excluded.body, anteproyecto=excluded.anteproyecto, motion=excluded.motion, "
+            "bill_title=excluded.bill_title",
             (acta_id, i, title, date, t["favor"], t["contra"], t["abstencion"], t["proyecto"], t["stage"],
-             ficha, t["snippet"], pdf, today, today))
+             ficha, t["snippet"], pdf, today, today, body, t.get("anteproyecto"), t.get("motion"),
+             t.get("bill_title")))
     conn.commit()
     return got
 
 
-def pull(conn, client, today, days=DAYS, log=print):
-    """(actas read, tallies stored, gaps)."""
-    # Re-read a month under the newest stored acta: an acta published late for
-    # an earlier sitting is still met (the upsert is idempotent).
-    newest = conn.execute("SELECT MAX(date) FROM pa_tallies").fetchone()[0]
+def pull(conn, client, today, days=DAYS, log=print, kinds=KINDS):
+    """(actas read, tallies stored, gaps), over the plenary's actas and then
+    the committees'."""
+    read = stored = gaps = 0
+    for kind in kinds:
+        r, s, g = pull_kind(conn, client, today, kind, days, log)
+        read, stored, gaps = read + r, stored + s, gaps + g
+    return read, stored, gaps
+
+
+def pull_kind(conn, client, today, kind="PLENARY", days=DAYS, log=print):
+    label = "plenary" if kind == "PLENARY" else "committee"
+    # Re-read a month under the newest stored acta of this kind: an acta
+    # published late for an earlier sitting is still met (the upsert is
+    # idempotent). Committee actas are tracked apart: the plenary's newest
+    # date says nothing of the committees' (13 November 2026).
+    newest = conn.execute("SELECT MAX(date) FROM pa_tallies WHERE body IS {0} NULL".format(
+        "" if kind == "PLENARY" else "NOT")).fetchone()[0]
     stop = ((datetime.date.fromisoformat(newest) - datetime.timedelta(days=OVERLAP)).isoformat() if newest
             else (datetime.date.fromisoformat(today) - datetime.timedelta(days=days)).isoformat())
     read = stored = gaps = 0
     for page in range(1, MAX_PAGES + 1):
         try:
-            reply = client.get_json(API.format(page, LIMIT), FEED, "plenary-p{0}".format(page),
+            reply = client.get_json(API.format(page, LIMIT, kind), FEED, "{0}-p{1}".format(label, page),
                                     archive=False, timeout=TIMEOUT)
         except (FetchError, ValueError) as exc:
-            db.record_gap(conn, FEED, "Legispan plenary actas page {0} unreadable: {1}".format(
-                page, str(exc)[:120]), today)
+            db.record_gap(conn, FEED, "Legispan {0} actas page {1} unreadable: {2}".format(
+                label, page, str(exc)[:120]), today)
             return read, stored, gaps + 1
-        recs = records(reply)
+        recs = records(reply, kind)
         if not recs:
             if page == 1:
-                db.record_gap(conn, FEED, "Legispan answered with no plenary acta", today)
+                db.record_gap(conn, FEED, "Legispan answered with no {0} acta".format(label), today)
                 gaps += 1
             break
         for rec in recs:

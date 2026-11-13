@@ -198,7 +198,9 @@ class Prober:
 def links(base, body):
     html = body.decode("utf-8", "replace")
     out = []
-    for href in re.findall(r'href\s*=\s*["\']([^"\'#][^"\']*)["\']', html, re.I):
+    # src= too (13 November 2026): an app shell's scripts are its only
+    # links, and its API paths live in them.
+    for href in re.findall(r'(?:href|src)\s*=\s*["\']([^"\'#][^"\']*)["\']', html, re.I):
         u = urldefrag(urljoin(base, href.strip()))[0]
         if u.startswith("http") and u not in out:
             out.append(u)
@@ -216,6 +218,29 @@ def grep_lines(text):
             out.append(line)
         else:
             out.extend(p for p in re.split(r"(?=<(?:div|p|h[1-6]|tr|td|th|li|table)\b)", line) if p.strip())
+    return out
+
+
+GREP_HITS_PER_LINE = 60
+
+
+def grep_hits(grep, line, chars):
+    """What --grep prints for one line: the line itself (cut at `chars`)
+    when it is short, else each match with the text around it. A minified
+    script is one line of hundreds of KB (Legispan's Angular bundle, 13
+    November 2026), so its first `chars` characters say nothing; each
+    match's own neighbourhood, at most GREP_HITS_PER_LINE of them, does."""
+    flat = " ".join(line.split())
+    if not grep.search(flat):
+        return []
+    if len(flat) <= chars:
+        return [flat]
+    side = max(20, (chars - 20) // 2)
+    out = []
+    for m in grep.finditer(flat):
+        out.append("...{0}...".format(flat[max(0, m.start() - side):m.end() + side]))
+        if len(out) >= GREP_HITS_PER_LINE:
+            break
     return out
 
 
@@ -254,8 +279,8 @@ def main(argv=None):
         if grep:
             print("  lines of {0} matching {1!r}:".format(final, a.grep))
             for i, line in enumerate(grep_lines(body.decode("utf-8", "replace")), 1):
-                if grep.search(line):
-                    print("    {0}: {1}".format(i, " ".join(line.split())[:a.grep_chars]))
+                for shown in grep_hits(grep, line, a.grep_chars):
+                    print("    {0}: {1}".format(i, shown))
         if status == 200 and "html" in ctype.lower():
             ls = links(final, body)
             if url in seeds:

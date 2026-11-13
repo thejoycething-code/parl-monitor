@@ -56,8 +56,10 @@ fi
 # (mx_seat_events: oaths, leaves, returns); and, every 28 days, each sitting
 # deputy's SITL curricula (mx_profiles; 499 pages at one a second, its own
 # ten-minute budget). Before the length-of-service step, which reads the oaths.
-# About 50 requests a run besides the curricula. Exit 3 is gaps recorded;
-# never fatal.
+# About 60 requests a run besides the curricula, then (13 November 2026) the
+# older issues' proposiciones back to the LXVI's start, newest first, on their
+# own 15-minute clock (--backlog-seconds) until none is owed. Exit 3 is gaps
+# recorded; never fatal.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/mx_gaceta.py --profiles --budget-seconds 300 --profile-budget-seconds 600 \
     || echo "  [gap] mx-gaceta recorded gaps or failed; the next run retries"
@@ -70,7 +72,9 @@ fi
 # speeches on our ground into mx_speeches. Five minutes at most; exit 3 is gaps
 # recorded; never fatal.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
-  python3 tools/mx_chamber.py --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+  # 15 minutes, not 5 (13 November 2026): the LXVI's older sittings drain too
+  # (tools/mx_chamber.py LXVI_FROM), at about two seconds a sitting.
+  python3 tools/mx_chamber.py --budget-seconds "$(bash tools/collector_budget.sh 900 "$SECONDS")" \
     || echo "  [gap] mx-chamber recorded gaps or failed; the next run retries"
 fi
 # Length of service (tools/member_service.py, src/member_service.py): every period each
