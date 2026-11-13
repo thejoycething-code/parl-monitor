@@ -396,10 +396,13 @@ VOTES = [
          periods=(Period("body-votes-2026-11", "2007-06-28", "",
                          ("tools/be_rollcalls.py", "--reparse-archived", "--from-release"), 0),
                   # 13 November 2026 (later): three more aliases tied (Dedry, Van
-                  # Biesen). NOT queued: the offline repair of the annex notes the
-                  # parser stored as voters (be_rollcalls --repair-annex
-                  # --from-release; 10 divisions, 202 rows out, 160 in, listed in
-                  # PR #674) rewrites stored votes, so Chris decides on it first.
+                  # Biesen), and the offline repair of the annex notes the parser
+                  # stored as voters (be_rollcalls --repair-annex --from-release;
+                  # 10 divisions, 202 rows out, 160 in, listed in PR #674). It
+                  # rewrites stored votes: Chris chose "Yes, replace them" at 22:20
+                  # London on 13 November 2026.
+                  Period("annex-repair-2026-11", "2007-06-28", "",
+                         ("tools/be_rollcalls.py", "--repair-annex", "--from-release"), 0),
                   ) + tuple(Period("legislature-{0}-names-r3".format(leg), s0, e0,
                                    ("tools/be_rollcalls.py", "--legislature", str(leg), "--reresolve",
                                     "--no-members"), 0)
