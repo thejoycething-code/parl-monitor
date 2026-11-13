@@ -182,6 +182,83 @@ class StoreSideTests(unittest.TestCase):
         self.assertIsNone(mcp_sync.text_value(None))
 
 
+class _Copy:
+    def __init__(self, out):
+        self.out = out
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *a):
+        return False
+
+    def write_row(self, row):
+        self.out.append(list(row))
+
+
+class _Cur:
+    def __init__(self, pg):
+        self.pg = pg
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *a):
+        return False
+
+    def copy(self, sql):
+        self.pg.sql.append(sql)
+        return _Copy(self.pg.rows)
+
+
+class _Pg:
+    def __init__(self):
+        self.sql, self.rows = [], []
+
+    def cursor(self):
+        return _Cur(self)
+
+
+class AppendRowsTests(unittest.TestCase):
+    """A table that only grew gets just its new rows (13 November 2026)."""
+
+    def setUp(self):
+        self.path = os.path.join(tempfile.mkdtemp(), "s.db")
+        c = sqlite3.connect(self.path)
+        c.executescript("CREATE TABLE v (id INTEGER PRIMARY KEY, s TEXT);"
+                        "INSERT INTO v VALUES (1, 'a'), (2, 'b');")
+        c.commit()
+        self.old = mcp_sync.fingerprint(mcp_sync.open_store(self.path), "v")[1]
+        self.c = c
+
+    def test_only_new_rows_are_sent_and_the_fingerprint_matches_a_full_read(self):
+        self.c.execute("INSERT INTO v VALUES (3, 'c'), (4, 'd')")
+        self.c.commit()
+        store = mcp_sync.open_store(self.path)
+        cols = mcp_sync.columns(store, "v")
+        pg = _Pg()
+        got = mcp_sync.append_rows(pg, store, "v", cols, self.old)
+        self.assertEqual(got, mcp_sync.fingerprint(store, "v"))
+        self.assertEqual(pg.rows, [[3, "c"], [4, "d"]])
+        self.assertIn('COPY pm."v"', pg.sql[0])
+
+    def test_a_changed_row_means_a_whole_copy(self):
+        self.c.execute("UPDATE v SET s = 'z' WHERE id = 1")
+        self.c.execute("INSERT INTO v VALUES (3, 'c')")
+        self.c.commit()
+        store = mcp_sync.open_store(self.path)
+        pg = _Pg()
+        self.assertIsNone(mcp_sync.append_rows(pg, store, "v", mcp_sync.columns(store, "v"), self.old))
+        self.assertEqual(pg.rows, [])
+
+    def test_a_removed_row_means_a_whole_copy(self):
+        self.c.execute("DELETE FROM v WHERE id = 1")
+        self.c.execute("INSERT INTO v VALUES (3, 'c'), (4, 'd')")
+        self.c.commit()
+        store = mcp_sync.open_store(self.path)
+        self.assertIsNone(mcp_sync.append_rows(_Pg(), store, "v", mcp_sync.columns(store, "v"), self.old))
+
+
 @unittest.skipUnless(os.environ.get("PM_SYNC_TEST_DSN"), "PM_SYNC_TEST_DSN not set")
 class WholeSyncTests(unittest.TestCase):
     """A disposable database with setup.sql applied (see the module notes)."""
