@@ -194,6 +194,19 @@ section 70(2) of the Children’s Wellbeing and Schools Act 2026.</Text></Enacti
         self.assertEqual((row["bill_id"], row["laid"], row["procedure"]), (3909, "2026-11-06", None))
         self.assertIn(row["reason"], ("act", "both"))      # the watchlist also names the Act
 
+    def test_archived_instrument_is_not_fetched_again(self):
+        raw = os.path.join(self.tmp.name, "raw")
+        os.makedirs(os.path.join(raw, "2026-11-12"))
+        with gzip.open(os.path.join(raw, "2026-11-12", "legislation-gov-uk_uksi-2026-1180.json.gz"), "wb") as h:
+            h.write(ITEM_1180.encode("utf-8"))
+        client = FakeLgu()
+        client.raw_dir = raw
+        got = pull_sis.from_legislation_gov_uk(self.conn, client, self.tax, self.wl, "2026-11-10",
+                                               today="2026-11-12", log=lambda *_: None)
+        self.assertEqual(got["stored"], 1)
+        self.assertFalse(any("/1180/" in u for u in client.urls))
+        self.assertTrue(any("/1186/" in u for u in client.urls))
+
     def test_affirmative_words_name_the_procedure(self):
         from src.secondary_leg_sources import _lgu
         self.assertTrue(_lgu.parse_item(ITEM_1186)["affirmative"])

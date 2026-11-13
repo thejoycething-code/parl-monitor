@@ -451,6 +451,26 @@ def gather(conn, cc, today, site_dir, prefix=False):
         people.sort(key=lambda p: (p["name"].split()[-1].lower() if p["name"] else "", p["name"]))
         ch["people"] = people
         out.append(ch)
+    return drop_shadow_chambers(out)
+
+
+def drop_shadow_chambers(chambers):
+    """Leave out a chamber whose members all have pages in another one (13
+    November 2026). The member list names a house by its own code ("camara",
+    "kamer", "congreso") and the vote data by its name ("Câmara dos
+    Deputados"), so the same house was built twice: 940 orphan pages in
+    Brazil, Belgium and Spain that no index linked. Two real chambers never
+    share a member key."""
+    keys = [{p["key"] for p in ch["people"]} for ch in chambers]
+    out = []
+    for i, ch in enumerate(chambers):
+        shadow = any(j != i and keys[i] <= keys[j] and (keys[i] < keys[j] or j < i)
+                     for j in range(len(chambers)))
+        if shadow:
+            print("  {0} politicians: {1} ({2} page(s)) left out, every member is under another chamber".format(
+                ch["code"], ch["slug"], len(ch["people"])))
+            continue
+        out.append(ch)
     return out
 
 

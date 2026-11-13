@@ -246,6 +246,30 @@ def enabling_from_text(text):
     return out
 
 
+def archived_item(raw_dir, ref):
+    """An instrument's made/data.xml from the raw archive, newest copy, or None.
+
+    The made text does not change once registered, and each run lists about a
+    month of instruments at the host's 5 s Crawl-delay: reading the archive
+    first (13 November 2026) turns ten minutes of re-fetching into seconds."""
+    if not raw_dir:
+        return None
+    name = "legislation-gov-uk_{0}.json.gz".format(slugify(ref.replace("/", "-")))
+    try:
+        days = sorted((d for d in os.listdir(raw_dir) if re.match(r"^\d{4}-\d{2}-\d{2}$", d)), reverse=True)
+    except OSError:
+        return None
+    for d in days:
+        path = os.path.join(raw_dir, d, name)
+        if os.path.exists(path):
+            try:
+                with gzip.open(path, "rb") as handle:
+                    return handle.read().decode("utf-8", errors="replace")
+            except (OSError, EOFError):
+                continue
+    return None
+
+
 def from_legislation_gov_uk(conn, client, tax, wl, since, today=None, log=print):
     """Stand-in rows for UK SIs published on legislation.gov.uk since `since`.
 
@@ -282,14 +306,16 @@ def from_legislation_gov_uk(conn, client, tax, wl, since, today=None, log=print)
             log("  [gap] {0}: read next run (at most {1} a run)".format(ref, LGU_MAX_ITEMS))
             gaps += 1
             continue
-        reads += 1
-        try:
-            text = client.get_text(_lgu.XML_URL.format(type="uksi", year=e["year"], number=e["number"]),
-                                   "legislation-gov-uk", ref.replace("/", "-"))
-        except FetchError as exc:
-            log("  [gap] {0}: {1}".format(ref, exc))
-            gaps += 1
-            continue
+        text = archived_item(getattr(client, "raw_dir", None), ref)
+        if text is None:
+            reads += 1
+            try:
+                text = client.get_text(_lgu.XML_URL.format(type="uksi", year=e["year"], number=e["number"]),
+                                       "legislation-gov-uk", ref.replace("/", "-"))
+            except FetchError as exc:
+                log("  [gap] {0}: {1}".format(ref, exc))
+                gaps += 1
+                continue
         item = _lgu.parse_item(text)
         m = re.search(r"(?s)<EnactingText>(.*?)</EnactingText>", text)
         enabling = enabling_from_text(m.group(1) if m else "")

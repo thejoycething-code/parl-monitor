@@ -306,6 +306,19 @@ class GapExitTests(unittest.TestCase):
         self.assertIn("rc=0 gaps=1", out)
         self.assertIn("rc=1 gaps=1", out)
 
+    def test_no_5ca_for_consensus_legislatures(self):
+        """prov_5ca.py exits 1 for nt and nu (no 5CA there): the backfill must
+        not ask, or every run reading them fails after a good publish."""
+        src = open(os.path.join(ROOT, "jobs", "prov-backfill.sh"), encoding="utf-8").read()
+        at = src.index('python3 tools/prov_5ca.py --prov "$p"')
+        loop = src[src.rindex('for p in "$@"; do', 0, at):at]
+        case = re.search(r'case "\$p" in ([a-z|]+)\)', loop).group(1).split("|")
+        self.assertNotIn("nt", case)
+        self.assertNotIn("nu", case)
+        self.assertIn("yt", case)
+        tool = open(os.path.join(ROOT, "tools", "prov_5ca.py"), encoding="utf-8").read()
+        self.assertIn('CONSENSUS = ("nt", "nu")', tool)
+
     def test_readers_exit_3_on_unreviewed_gaps(self):
         for name in ("prov_collect.py", "prov_speeches.py"):
             src = open(os.path.join(ROOT, "tools", name), encoding="utf-8").read()

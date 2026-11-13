@@ -13,7 +13,8 @@ READ-ONLY on the store: opened with mode=ro, so the run can never change
 what the jobs publish. Writes go only to schema pm, as the pm_sync role
 (mcp_server/sql/setup.sql), which owns that schema and nothing else.
 
-EVERY TABLE, copied only when it changed. Each table's fingerprint is its row
+EVERY TABLE, copied only when it changed; a table that only GREW gets just
+its new rows (append_rows, 13 November 2026). Each table's fingerprint is its row
 count plus a BLAKE2 hash of every row in the order SQLite returns them; an
 unchanged table is skipped, so a quiet night moves almost nothing over the
 Mini's home connection. A changed table is loaded beside the live one
@@ -396,6 +397,64 @@ def known_fingerprints(pg):
         return dict(cur.fetchall())
 
 
+def known_columns(pg):
+    """{table: [(name, type)]} as each copy was made."""
+    with pg.cursor() as cur:
+        cur.execute("SELECT name, columns FROM pm._tables")
+        out = {}
+        for name, cols in cur.fetchall():
+            try:
+                got = json.loads(cols) if isinstance(cols, str) else (cols or [])
+                out[name] = [(c.get("name"), c.get("type")) for c in got]
+            except (TypeError, ValueError, AttributeError):
+                continue
+        return out
+
+
+def append_rows(pg, store, table, cols, old_fp):
+    """Add only the new rows when a table has only grown (13 November 2026).
+
+    A changed table used to be copied whole: it_votes, 3.9 million rows, 92 s
+    for a night's few hundred new votes; 15 minutes a day in all. The rows
+    are read in the order the fingerprint reads them; when the first N hash
+    to the copy's fingerprint (N its row count), everything after them is new
+    and is COPYed into the live table in the caller's transaction. Returns
+    (rows, fingerprint), or None when the table did not only grow (a row
+    changed or went), and the caller copies it whole as before."""
+    try:
+        old_n = int(str(old_fp).split(":", 1)[0])
+    except (TypeError, ValueError):
+        return None
+    if old_n <= 0:
+        return None
+    h = hashlib.blake2b(digest_size=16)
+    text_cols = [i for i, (_, t, _) in enumerate(cols) if t == "text"]
+    rows = store.execute("SELECT * FROM {0}".format(q(table)))
+    n = 0
+    for row in rows:
+        h.update(repr(row).encode("utf-8", "surrogatepass"))
+        n += 1
+        if n == old_n:
+            break
+    if n < old_n or "{0}:{1}".format(n, h.hexdigest()) != old_fp:
+        return None
+    added = 0
+    with pg.cursor() as cur:
+        with cur.copy("COPY {0}.{1} ({2}) FROM STDIN".format(
+                SCHEMA, q(table), ", ".join(q(c) for c, _, _ in cols))) as cp:
+            for row in rows:
+                h.update(repr(row).encode("utf-8", "surrogatepass"))
+                n += 1
+                added += 1
+                out = list(row)
+                for i in text_cols:
+                    out[i] = text_value(out[i])
+                cp.write_row(out)
+    if not added:
+        return None
+    return n, "{0}:{1}".format(n, h.hexdigest())
+
+
 def reload_set(pg, table, cols, rows):
     """Replace a bookkeeping table's contents whole, in the caller's transaction."""
     with pg.cursor() as cur:
@@ -439,6 +498,7 @@ def sync(dsn, store_path=STORE, only=None):
     with psycopg.connect(dsn, autocommit=False) as pg:
         pg.execute("SET statement_timeout = 0")
         known = known_fingerprints(pg)
+        known_cols = known_columns(pg)
         pg.commit()
         tables = store_tables(store)
         for table in tables:
@@ -452,6 +512,24 @@ def sync(dsn, store_path=STORE, only=None):
             cols = columns(store, table)
             if not cols:
                 continue
+            if rows > int(str(known.get(table) or "0:").split(":", 1)[0] or 0) and \
+                    known_cols.get(table) == [(c, t) for c, t, _ in cols]:
+                try:
+                    got = append_rows(pg, store, table, cols, known.get(table))
+                except Exception as exc:   # noqa: BLE001 - a refused row (a key clash): copy it whole
+                    pg.rollback()
+                    print("  {0}: could not add rows ({1}); copying whole".format(
+                        table, str(exc).splitlines()[0] if str(exc) else exc))
+                    got = None
+                if got is not None:
+                    n, fp = got
+                    record_table(pg, table, n, fp, cols, create_sql(store, table))
+                    pg.commit()
+                    loaded += 1
+                    print("  {0}: {1:,} new row(s) added, {2:,} in all, in {3:.0f}s".format(
+                        table, rows - int(str(known.get(table)).split(":", 1)[0]), n, time.time() - t0))
+                    continue
+                pg.rollback()
             n = copy_table(pg, store, table, cols)
             finish_table(pg, table, cols, indexes(store, table), run_tag)
             record_table(pg, table, n, fp, cols, create_sql(store, table))
