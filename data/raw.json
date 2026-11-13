@@ -3550,14 +3550,16 @@
       "sha256": "59d87e796eb1507c4d38cf720474a540c02e868a5776a3357fcf5731efb78b24"
     },
     "2026-11-13": {
-      "bytes": 953036,
+      "bytes": 953534,
       "feeds": [
-        "eu-texts"
+        "eu-texts",
+        "whatson"
       ],
-      "files": 13,
+      "files": 14,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-13T00:04:30Z",
-      "sha256": "21a8ca1766c7ad9c80699c76185170ee100b93866d2551b1f09f966793fc59ee"
+      "published_utc": "2026-11-13T00:13:35Z",
+      "sha256": "ffb71c2555c399ca616ed3a4380d933c88eb6d4b008b8c5c68db0d657470a9af"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
