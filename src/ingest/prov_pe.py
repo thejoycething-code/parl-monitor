@@ -1,0 +1,422 @@
+"""Legislative Assembly of Prince Edward Island: members, recorded votes and bills.
+
+Driven by tools/prov_collect.py --prov pe (13 November 2026: Chris, "Yes
+build a PEI reader ... Suggest ways of getting votes as they are key").
+Scope: docs/canada-provinces-scope.md (Prince Edward Island).
+
+WHAT IS OPEN. www.assembly.pe.ca puts its House Records pages behind a
+Radware challenge, from every address we have (we never solve or work round
+one). Two other places answer our honest User-Agent with no challenge:
+
+  * THE ORDERS OF THE DAY, /sites/test.assembly.pe.ca/files/<Weekday>-Order-
+    Paper.pdf (Tuesday to Friday, each overwritten every sitting week):
+    the session ("67/3 [2026]"), the date, and every bill on the paper with
+    its promoter and what it is ordered for ("3rd Reading", "In committee").
+    That is PEI's bills and their stages, a week at a time.
+  * THE HANSARD, docs.assembly.pe.ca/download/dms?objectId=<uuid>&fileName=
+    Hansard-<D Month YYYY>.pdf: the day's members on page 2 ("Bell, Hon. Zack
+    (PC) Charlottetown-Winsloe (10)"), the debates, and every recorded
+    division as the Clerk calls the roll ("[The Clerk calls the roll] YEAS
+    Bell Bernard ..."). The document server lists nothing and answers only a
+    file's exact objectId, which only the challenged pages carry, so the days
+    we can read are those in config/prov_pe_hansard.yaml (found by web search
+    or given by the Assembly), never a URL built or guessed.
+
+  * DIVISIONS. "Recorded division has been requested", the Speaker calls
+    each side, and the Clerk prints the names of each side that stood under
+    YEAS or NAYS, surnames only. PEI PRINTS NO TOTALS: the Clerk's roll call
+    is the count (a side the Speaker calls and nobody stands for is "zero"
+    and has no list). So the tally check here is that every surname resolves
+    to exactly one of the day's members and nobody is on the list twice; the
+    note says the count is the roll call's own (13 November 2026, flagged to
+    Chris).
+"""
+
+from __future__ import annotations
+
+import datetime
+import os
+import re
+from urllib.parse import quote
+
+import yaml
+
+from src import prov_classify as pc, prov_names as pn, prov_store as ps
+from src.prov_fetch import Unreadable, pdf_text
+
+PROV = "pe"
+CURRENT_SESSION = "67-3"
+DATE_DRIVEN = True
+DEFAULT_WINDOW_DAYS = 60
+BASE = "https://www.assembly.pe.ca"
+FILES = BASE + "/sites/test.assembly.pe.ca/files/"
+ORDER_PAPERS = [FILES + "{0}-Order-Paper.pdf".format(d) for d in ("Tuesday", "Wednesday", "Thursday", "Friday")]
+INDEX = os.path.join(os.path.dirname(__file__), "..", "..", "config", "prov_pe_hansard.yaml")
+ROLL_NOTE = "PEI prints no totals: the count is the Clerk's roll call"
+
+MONTHS = ("january", "february", "march", "april", "may", "june", "july", "august",
+          "september", "october", "november", "december")
+ORDINALS = {"first": 1, "second": 2, "third": 3, "fourth": 4, "fifth": 5, "sixth": 6}
+
+
+def parse_session(code):
+    a, b = str(code).split("-")
+    return int(a), int(b)
+
+
+def slug(name):
+    return re.sub(r"[^a-z0-9]+", "-", pn.fold(name)).strip("-")
+
+
+def day_date(text):
+    """'8 April 2026', 'November 10, 2026' -> ISO; None otherwise."""
+    m = re.search(r"\b(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})\b", text or "")
+    if m and m.group(2).lower() in MONTHS:
+        return datetime.date(int(m.group(3)), MONTHS.index(m.group(2).lower()) + 1, int(m.group(1))).isoformat()
+    m = re.search(r"\b([A-Za-z]+)\s+(\d{1,2}),\s*(\d{4})\b", text or "")
+    if m and m.group(1).lower() in MONTHS:
+        return datetime.date(int(m.group(3)), MONTHS.index(m.group(1).lower()) + 1, int(m.group(2))).isoformat()
+    return None
+
+
+# -- the Hansard index ---------------------------------------------------------
+
+def load_index(path=INDEX):
+    """[{date, url}] from config/prov_pe_hansard.yaml, oldest first. Each url
+    must be a docs.assembly.pe.ca download link with its objectId."""
+    try:
+        with open(path, encoding="utf-8") as fh:
+            data = yaml.safe_load(fh) or {}
+    except FileNotFoundError:
+        return []
+    out = []
+    for row in data.get("hansard") or []:
+        url, date = str(row.get("url") or ""), str(row.get("date") or "")
+        if not re.match(r"^https://docs\.assembly\.pe\.ca/download/dms\?objectId=[0-9a-f-]{36}&", url):
+            raise ValueError("config/prov_pe_hansard.yaml: not a dms link: {0!r}".format(url))
+        datetime.date.fromisoformat(date)
+        out.append({"date": date, "url": url})
+    return sorted(out, key=lambda r: r["date"])
+
+
+def listed_days(since, until, path=INDEX):
+    return [d for d in load_index(path) if since <= d["date"] <= until]
+
+
+# -- one day's Hansard ---------------------------------------------------------
+
+_COVER = re.compile(r"(First|Second|Third|Fourth|Fifth|Sixth)\s+Session\s+of\s+the\s+(\d+)(?:st|nd|rd|th)\s+"
+                    r"General\s+Assembly", re.I)
+# "Bell, Hon. Zack (PC) Charlottetown-Winsloe (10) Minister of ..."; the
+# Speaker prints no party: "Trivers, Hon. Brad Rustico-Emerald (18) Speaker".
+_ROSTER = re.compile(r"^[ \t]*([A-Z][A-Za-z'’\-]+(?:[ \t]+[A-Z][A-Za-z'’\-]+)?),[ \t]+(Hon\.[ \t]+)?"
+                     r"([A-Z][A-Za-z'’.\-]+(?:[ \t]+[A-Z][A-Za-z'’.\-]+)?)[ \t]+(?:\(([A-Z]{1,4})\)[ \t]+)?"
+                     r"(\S[^()\n]*?)[ \t]+\((\d{1,2})\)(.*)$", re.M)
+PARTIES = {"PC": "PC", "L": "Liberal", "G": "Green", "IND": "Independent", "NDP": "NDP"}
+
+
+def session_of(text):
+    m = _COVER.search((text or "")[:3000])
+    return (int(m.group(2)), ORDINALS[m.group(1).lower()]) if m else (None, None)
+
+
+def parse_cover(text):
+    """{'speaker': member or None, 'members': [member]} from the members table
+    ('Member and Party / Constituency (District) / Other Responsibilities')."""
+    t = text or ""
+    start = t.find("Member and Party")
+    if start < 0:
+        return {"speaker": None, "members": []}
+    end = t.find("=====PAGE", t.find("Vacant", start) if t.find("Vacant", start) > 0 else start)
+    region = t[start:]
+    stop = re.search(r"\[The Legislature met", region)
+    region = region[:stop.start()] if stop else region[:8000]
+    members, speaker = [], None
+    for m in _ROSTER.finditer(region):
+        surname, given = m.group(1).strip(), m.group(3).strip()
+        full = "{0} {1}".format(given, surname)
+        member = {"key": slug(full), "name": full, "given": given, "surname": surname,
+                  "riding": m.group(5).strip(), "party": PARTIES.get(m.group(4) or "", m.group(4)),
+                  "role": m.group(7).strip()}
+        if re.match(r"^Speaker\b", member["role"]):
+            speaker = member
+        else:
+            members.append(member)
+    return {"speaker": speaker, "members": members}
+
+
+_TRIGGER = re.compile(r"Recorded\s+(?:division|vote)\s+(?:has\s+been\s+|is\s+|was\s+)?(?:requested|called)", re.I)
+_LIST_HEAD = re.compile(r"^\s*(YEAS|NAYS)\s*$", re.M)
+_SURNAME_LINE = re.compile(r"^\s*([A-Z][A-Za-z'’\-]+(?:\s+[A-Z][A-Za-z'’\-]+)?)\s*$")
+
+
+def _list_after(text, pos):
+    """The surnames on the lines after a YEAS/NAYS head, to the first line
+    that is not one (a speaker's label, a bracket, prose)."""
+    names = []
+    for line in text[pos:pos + 3000].splitlines()[1:]:
+        s = line.strip()
+        if not s:
+            continue
+        if s.startswith("=====PAGE") or s.startswith("HANSARD") or re.fullmatch(r"\d{1,4}", s):
+            continue
+        m = _SURNAME_LINE.match(s)
+        if not m or m.group(1) in ("YEAS", "NAYS"):
+            break
+        names.append(m.group(1))
+    return names
+
+
+def parse_votes(text):
+    """[division]: {seq, yeas, nays, yea_labels, nay_labels, question,
+    motion_text, result, stage, bill_number, vote_on, problem}."""
+    text = text or ""
+    trigs = list(_TRIGGER.finditer(text))
+    out = []
+    for i, trig in enumerate(trigs):
+        end = trigs[i + 1].start() if i + 1 < len(trigs) else len(text)
+        window = text[trig.end():min(end, trig.end() + 12000)]
+        heads = list(_LIST_HEAD.finditer(window))
+        if not heads:
+            continue                                   # requested, then withdrawn or not taken
+        lists = {"YEAS": [], "NAYS": []}
+        for h in heads:
+            lists[h.group(1)] += _list_after(window, h.start())
+        last = heads[-1].start()
+        after = window[last:last + 4000]
+        said = re.search(r"Speaker:\s*(.{0,400})", after, re.S)
+        tail = said.group(1) if said else ""
+        result = None
+        if re.search(r"\b(carried|passed|carries|adopted)\b", tail, re.I):
+            result = "carried"
+        elif re.search(r"\b(defeated|lost|fails|negatived)\b", tail, re.I):
+            result = "defeated"
+        before = text[max(0, trig.start() - 6000):trig.start()]
+        moved = list(re.finditer(r"I\s+move[^.]{0,40}?that\s[^.]{5,500}\.", before, re.S))
+        question = " ".join(moved[-1].group(0).split()) if moved else None
+        # The bill is named where its order was called, often long before
+        # the division (a committee's whole debate between).
+        bills = list(re.finditer(r"\bBill\s+(?:No\.\s*)?(\d{1,3})\b", text[max(0, trig.start() - 60000):trig.start()]))
+        bill = bills[-1].group(1) if bills else None
+        q = (question or "") + " " + " ".join(before[-1500:].split())
+        stage = None
+        if re.search(r"report\s+of\s+the\s+committee\s+be\s+adopted", q, re.I):
+            stage = "Report of the Committee"
+        elif re.search(r"read\s+a\s+third\s+time|third\s+reading", q, re.I):
+            stage = "Third Reading"
+        elif re.search(r"read\s+a\s+second\s+time|second\s+reading", q, re.I):
+            stage = "Second Reading"
+        out.append({
+            "seq": len(out) + 1, "yeas": len(lists["YEAS"]), "nays": len(lists["NAYS"]),
+            "yea_labels": lists["YEAS"], "nay_labels": lists["NAYS"], "abs_labels": [],
+            "question": question, "motion_text": " ".join(before[-2500:].split()),
+            "result": result, "stage": stage, "bill_number": bill,
+            "vote_on": "amendment" if re.search(r"\bamendment\b", question or "", re.I) else "motion",
+            "problem": None if lists["YEAS"] or lists["NAYS"] else "no names under YEAS or NAYS"})
+    return out
+
+
+class SurnameResolver:
+    """A roll-call surname ('MacKay') -> the one member of the day's list with
+    that surname; two -> 'ambiguous: k1, k2' (settled at store time by
+    exclusion when the other is identified)."""
+
+    def __init__(self, cover):
+        self.people = ([cover["speaker"]] if cover["speaker"] else []) + cover["members"]
+
+    def resolve(self, label):
+        want = pn.fold(label or "")
+        hits = [m["key"] for m in self.people if pn.fold(m["surname"]) == want]
+        if len(hits) == 1:
+            return hits[0], "surname (the day's members)"
+        return None, ("unknown: {0!r} not among the day's members".format(label) if not hits
+                      else "ambiguous: {0}".format(", ".join(hits)))
+
+
+def resolve_division(raw, resolver):
+    votes = []
+    for position, labels in (("Yea", raw["yea_labels"]), ("Nay", raw["nay_labels"])):
+        for k, label in enumerate(labels, 1):
+            key, how = resolver.resolve(label)
+            votes.append({"position": position, "ordinal": k, "raw_label": label, "member_key": key,
+                          "how": how, "party_at_vote": None})
+    ok, note = ps.tally({"Yea": raw["yeas"], "Nay": raw["nays"], "Abstain": None}, votes)
+    if raw.get("problem"):
+        ok, note = False, "; ".join(x for x in (raw["problem"], note) if x)
+    return votes, ok, (note if not ok else ROLL_NOTE)
+
+
+def fetch_day(ctx, day):
+    raw = ctx.bytes(day["url"], "hansard-pe-{0}".format(day["date"]), archive=True)
+    if raw is None:
+        return None
+    text = pdf_text(raw)
+    if not re.search(r"Legislature\s+adjourned|House\s+adjourned|stands?\s+adjourned", text, re.I):
+        raise Unreadable("the Hansard PDF ends before the House adjourned")
+    leg, sess = session_of(text)
+    if leg is None:
+        raise Unreadable("no General Assembly and session on the cover")
+    cover = parse_cover(text)
+    if not cover["members"]:
+        raise Unreadable("no members table on the Hansard's second page")
+    return text, cover, leg, sess
+
+
+def store_cover(ctx, cover, legislature, current):
+    people = ([cover["speaker"]] if cover["speaker"] else []) + cover["members"]
+    if current:
+        ctx.conn.execute("UPDATE prov_members SET sitting=0 WHERE prov=?", (PROV,))
+    for m in people:
+        ps.upsert_member(ctx.conn, PROV, m["key"], name=m["name"], surname=m["surname"], given=m["given"],
+                         riding=m["riding"], party=m["party"], sitting=1 if current else None)
+        ps.replace_terms(ctx.conn, PROV, m["key"], [{
+            "legislature": legislature, "party": m["party"], "riding": m["riding"],
+            "start": None, "end": None, "party_dated": 0}], "hansard-cover", legislature=legislature)
+    return len(people)
+
+
+def read_day(ctx, day, wl, newest):
+    try:
+        got = fetch_day(ctx, day)
+    except Unreadable as exc:
+        ctx.gap("pe {0}: {1}".format(day["url"], exc))
+        return 0, 1
+    if got is None:
+        return 0, 1
+    text, cover, leg, sess = got
+    party = {m["key"]: m["party"] for m in ([cover["speaker"]] if cover["speaker"] else []) + cover["members"]}
+    store_cover(ctx, cover, leg, current=(day["date"] == newest and (leg, sess) == parse_session(CURRENT_SESSION)))
+    resolver = SurnameResolver(cover)
+    gaps = 0
+    divisions = parse_votes(text)
+    for d in divisions:
+        dkey = ps.division_key(PROV, leg, sess, day["date"], d["seq"])
+        votes, ok, note = resolve_division(d, resolver)
+        for v in votes:
+            v["party_at_vote"] = party.get(v["member_key"])
+        bkey = ps.bill_key(PROV, leg, sess, d["bill_number"]) if d["bill_number"] else None
+        res = pc.classify(ctx.tax, wl, PROV, texts=[d["question"] or "", d.get("motion_text") or ""],
+                          bill_key=bkey)
+        if not ok:
+            gaps += 1
+            ctx.gap("{0}: tally check failed ({1}); positions not trusted".format(dkey, note))
+        ps.store_division(ctx.conn, {
+            "division_key": dkey, "prov": PROV, "legislature": leg, "session": sess,
+            "date": day["date"], "seq": d["seq"], "kind": "recorded", "question": d["question"],
+            "vote_on": d["vote_on"], "bill_key": bkey, "also_bill_keys": [],
+            "stage": d["stage"], "result": d["result"],
+            "yeas": d["yeas"], "nays": d["nays"], "abstentions": None,
+            "source_url": day["url"], "areas": res.areas, "matched_terms": res.terms, "tier": res.tier,
+            "excerpt": res.excerpt, "positions_ok": 1 if ok else 0, "tally_note": note, "votes": votes})
+    ps.store_sitting(ctx.conn, PROV, ps.sitting_key(PROV, leg, sess, day["date"]), day["date"], day["url"],
+                     divisions=len(divisions), status="gap" if gaps else "ok")
+    ctx.conn.commit()
+    return len(divisions), gaps
+
+
+# -- the Orders of the Day: bills and their stages ------------------------------
+
+_OP_SESSION = re.compile(r"(\d{2})/(\d)\s*\[(\d{4})\]")
+_ITEM = re.compile(r"(?m)^\s*(\d{1,3})\.\s")
+_BILL = re.compile(r"\(Bill\s+No\.\s*(\d{1,3})\)")
+_STAGE = re.compile(r"\b(1st\s+Reading|2nd\s+Reading|3rd\s+Reading|In\s+[Cc]ommittee)\b")
+_PROMOTER = re.compile(r"\b((?:Hon\.\s+)?[A-Z][a-z]+(?:\s+[A-Z]\.)?\s+(?:Mac|Mc|De)?[A-Z][A-Za-z'’\-]+)\s*(?=\n|$|\s+(?:1st|2nd|3rd|In\s+[Cc]ommittee))")
+
+
+def parse_order_paper(text):
+    """{'legislature', 'session', 'date', 'bills': [{number, title, promoter,
+    stage, government}]} from one Orders of the Day; bills only (the motions
+    are not stored)."""
+    t = text or ""
+    m = _OP_SESSION.search(t[:600])
+    date = day_date(t[:600])
+    if not m or not date:
+        raise Unreadable("no session or date on the Orders of the Day")
+    out = {"legislature": int(m.group(1)), "session": int(m.group(2)), "date": date, "bills": []}
+    gov_end = re.search(r"Orders\s+other\s+than\s+Government", t, re.I)
+    motions = re.search(r"Notice\s+of\s+Motion|Motions?\s+other\s+than\s+Government", t, re.I)
+    body = t[:motions.start()] if motions else t
+    starts = [x for x in _ITEM.finditer(body)]
+    for i, it in enumerate(starts):
+        chunk = body[it.start():starts[i + 1].start() if i + 1 < len(starts) else len(body)]
+        chunk = re.sub(r"=====PAGE.*?Ordered\s+for", " ", chunk, flags=re.S)
+        chunk = re.sub(r"Order\s*\n?\s*Number\s+Item\s+Promoter\s+Ordered\s+for", " ", chunk)
+        nums = _BILL.findall(chunk)
+        if not nums:
+            continue
+        stages = _STAGE.findall(chunk)
+        pieces = _BILL.split(chunk)
+        titles = []
+        for k in range(len(nums)):
+            pre = pieces[2 * k]
+            pre = re.sub(r"^\s*\d{1,3}\.\s*", "", pre.strip())
+            pre = _PROMOTER.sub("", pre) if k else pre
+            pre = _STAGE.sub("", pre)
+            titles.append(" ".join(re.sub(r"^\s*\d{1,3}\.\s*", "", pre).split()).strip(" .") or None)
+        after = " ".join(pieces[2 * len(nums):])
+        promoters = _PROMOTER.findall(after) or _PROMOTER.findall(chunk)
+        for k, num in enumerate(nums):
+            out["bills"].append({
+                "number": num, "title": titles[k],
+                "promoter": " ".join(promoters[k].split()) if k < len(promoters) else None,
+                "stage": " ".join(stages[k].split()).replace("In committee", "In Committee") if k < len(stages) else None,
+                "government": not (gov_end and it.start() > gov_end.start())})
+    return out
+
+
+def collect_bills(ctx, wl):
+    """Every bill on this week's Orders of the Day, newest paper last, so the
+    stage stored is the latest."""
+    papers = []
+    for url in ORDER_PAPERS:
+        raw = ctx.bytes(url, "order-paper-" + url.rsplit("/", 1)[-1][:-4].lower(), archive=True)
+        if raw is None:
+            continue
+        try:
+            papers.append((parse_order_paper(pdf_text(raw)), url))
+        except Unreadable as exc:
+            ctx.gap("pe {0}: {1}".format(url, exc))
+    stored = 0
+    for op, url in sorted(papers, key=lambda p: p[0]["date"]):
+        for b in op["bills"]:
+            key = ps.bill_key(PROV, op["legislature"], op["session"], b["number"])
+            res = pc.classify(ctx.tax, wl, PROV, title=b["title"] or "", texts=[], bill_key=key)
+            stage = "Ordered for {0}".format(b["stage"]) if b["stage"] else None
+            ps.store_bill(ctx.conn, {
+                "bill_key": key, "prov": PROV, "legislature": op["legislature"], "session": op["session"],
+                "number": b["number"], "title_en": b["title"], "sponsor": b["promoter"],
+                "is_government": 1 if b["government"] else 0,
+                "stages": [{"stage": stage, "date": op["date"]}] if stage else None,
+                "latest_stage": stage, "page_url": url, "text_read": 0,
+                "areas": res.areas, "matched_terms": res.terms, "tier": res.tier, "excerpt": res.excerpt})
+            stored += 1
+    ctx.conn.commit()
+    return {"order_papers": len(papers), "bills": stored}
+
+
+def collect(ctx, session=None, roster=True, bills=True):
+    ctx.tax = pc.load_taxonomy()
+    wl = pc.load_watchlist(PROV)
+    until = ctx.until or datetime.date.today().isoformat()
+    since = ctx.since or (datetime.date.fromisoformat(until)
+                          - datetime.timedelta(days=DEFAULT_WINDOW_DAYS)).isoformat()
+    days = listed_days(since, until)
+    stats = {"days_listed": len(days)}
+    if ctx.dry_run:
+        return stats
+    if bills:
+        stats.update(collect_bills(ctx, wl))
+    newest = load_index()[-1]["date"] if load_index() else None
+    read = divs = gaps = 0
+    for day in days:
+        if not ctx.refresh and ps.sitting_done(ctx.conn, day["url"]):
+            continue
+        if ctx.stop():
+            break
+        ctx.records_read += 1
+        n, g = read_day(ctx, day, wl, newest)
+        read += 1
+        divs += n
+        gaps += g
+    stats.update({"days_read": read, "divisions": divs, "tally_gaps": gaps})
+    return stats

@@ -653,7 +653,19 @@ Every one of the 22 divisions in the 25 sittings sampled (2010–2026) reads exa
 - **Speeches:** the same PDF; "Hon. John Main (interpretation):" labels, rubrics "Item N: ...", resolved through the day's members. Every member turn on 5 November 2026 resolved.
 - **Run:** weekly from the Mini, DATE_DRIVEN like the Northwest Territories. Chris's decision of 2 October to leave Nunavut and the Northwest Territories out was revisited on 10 November ("build the current gaps").
 
-### Prince Edward Island: not built, out of reach
+### Prince Edward Island: built from the open files (13 November 2026)
+
+Chris (13 November): "Yes build a PEI reader." The pages that list documents on assembly.pe.ca still answer a Radware challenge, which we never solve or work around, but three kinds of file are open to a plain request:
+
+- **The Hansard PDFs** on `docs.assembly.pe.ca/download/dms?objectId=<uuid>`. The gateway has no listing and serves a file only by its exact objectId, so the days we can read are listed by hand in `config/prov_pe_hansard.yaml` (8 days on 13 November, found in the open). Each Hansard carries the day's members and parties on its cover and the Clerk's roll call of every recorded division (`src/ingest/prov_pe.py`).
+- **The Order Paper** (`/sites/test.assembly.pe.ca/files/<Weekday>-Order-Paper.pdf`, one per sitting weekday, overwritten): every bill before the House, its number, promoter and stage. Read each week, so bills and their stages stay current.
+- **The Question Period transcript** (`files/OQP Transcripts/QP-<D Month YYYY>.pdf`), published the same day: the first part of a sitting. Asked for by date, Tuesday to Friday; a 404 is a day the House did not sit. Speeches only; a day read from it is read again from the Hansard once that day is listed (`src/ingest/prov_pe_hansard.py`).
+
+**Counts.** PEI prints no division totals. The count stored is the length of the Clerk's YEAS and NAYS lists, noted "PEI prints no totals: the count is the Clerk's roll call", so a division is trusted when every name on the lists resolves to one member of that day's cover.
+
+**What is still missing:** the divisions of days not in the index. The fix is the Clerk: a list of the Hansard and Journal links (or the objectIds) since 2010, or an allowlist for our User-Agent.
+
+### Prince Edward Island: the 2 October probe (history)
 
 From a GitHub runner on 2 October 2026 (`probe-hosts.yml`, honest UA): the home page answers 200 but carries Radware's bot manager (`stormcaster.js`, `validate.perfdrive.com`), and the first inner page asked, `/legislative-business/house-records`, **302s to the Radware CAPTCHA** at `validate.perfdrive.com`. The probe stopped on the host there, as it must: we never solve or work around a challenge. `peildo.ca` (PEI Legislative Documents Online) answers, but lists the Journals of the 32nd to 43rd General Assemblies only, which run 1894 to 1939 (corrected 28 October 2026: an earlier note read them as running to 2010). `docs.assembly.pe.ca` serves PDFs by UUID, and the UUIDs are only on the challenged pages. `tools/prov_collect.py --prov pe` says so. **Next step:** ask the Clerk of the Legislative Assembly of PEI to allowlist the CitizenGO User-Agent or provide the Journals and division records since 2010.
 

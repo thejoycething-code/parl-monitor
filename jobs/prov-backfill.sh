@@ -8,7 +8,7 @@
 #     nohup ~/runner/parl-monitor/tools/mini_run.sh prov-backfill \
 #     >> ~/runner/logs/prov-backfill.log 2>&1 &
 #
-#     PROVINCES       space-separated: ab sk bc mb on nb nl qc ns yt nt nu (required)
+#     PROVINCES       space-separated: ab sk bc mb on nb nl qc ns yt nt nu pe (required)
 #     SINCE           votes backfill from this date (default 2010-01-01)
 #     SPEECHES_SINCE  Hansard SPEECHES from this date instead of votes
 #     REFRESH=1       PROVINCES mode only (11 November 2026): re-read days
@@ -196,7 +196,7 @@ if [ -n "${SPEECHES_SINCE:-}" ]; then
   echo "speeches backfill: $# province(s) from $SPEECHES_SINCE, ${PER}s of clock each"
   for p in "$@"; do
     if python3 tools/mini_yield.py; then echo "yielded the lock before $p; the rest on the next run"; gaps=1; break; fi
-    case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt|nt|nu) ;; *) echo "$p has no Hansard reader (ab sk bc mb on nb nl qc ns yt nt nu)"; rc=1; continue ;; esac
+    case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt|nt|nu|pe) ;; *) echo "$p has no Hansard reader (ab sk bc mb on nb nl qc ns yt nt nu pe)"; rc=1; continue ;; esac
     step python3 tools/prov_speeches.py --prov "$p" --all-sessions --since "$SPEECHES_SINCE" $refresh_flag --budget-seconds "$PER"
   done
 else
@@ -205,14 +205,14 @@ else
   echo "backfill: $# province(s) from $SINCE, ${PER}s of clock each"
   for p in "$@"; do
     if python3 tools/mini_yield.py; then echo "yielded the lock before $p; the rest on the next run"; gaps=1; break; fi
-    case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt|nt|nu) ;; *) echo "$p is not a built province (ab sk bc mb on nb nl qc ns yt nt nu)"; rc=1; continue ;; esac
+    case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt|nt|nu|pe) ;; *) echo "$p is not a built province (ab sk bc mb on nb nl qc ns yt nt nu pe)"; rc=1; continue ;; esac
     step python3 tools/prov_collect.py --prov "$p" --all-sessions --since "$SINCE" $refresh_flag --budget-seconds "$PER"
   done
 fi
 fi
 # The 5CA sheets of the backfilled provinces, as the workflow does.
 for p in "$@"; do
-  case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt|nt|nu) ;; *) continue ;; esac
+  case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt|nt|nu|pe) ;; *) continue ;; esac
   python3 tools/prov_5ca.py --prov "$p" --all || rc=1
 done
 

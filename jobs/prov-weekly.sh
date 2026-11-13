@@ -43,6 +43,8 @@ python3 tools/prov_collect.py --prov yt --resume --budget-seconds 300 || rc=1
 # Northwest Territories (10 November 2026): votes and members from the Hansard PDFs.
 python3 tools/prov_collect.py --prov nt --resume --budget-seconds 300 || rc=1
 python3 tools/prov_collect.py --prov nu --resume --budget-seconds 300 || rc=1
+# Prince Edward Island (13 November 2026): listed Hansard days and the Order Paper.
+python3 tools/prov_collect.py --prov pe --resume --budget-seconds 300 || rc=1
 python3 tools/prov_collect.py --prov qc --roster-only --budget-seconds 600 || rc=1
 python3 tools/prov_collect.py --prov qc --resume --budget-seconds 900 || rc=1
 python3 tools/prov_speeches.py --prov ab --resume --budget-seconds 600 || rc=1
@@ -57,6 +59,7 @@ python3 tools/prov_speeches.py --prov qc --resume --budget-seconds 600 || rc=1
 python3 tools/prov_speeches.py --prov yt --resume --budget-seconds 600 || rc=1
 python3 tools/prov_speeches.py --prov nt --resume --budget-seconds 300 || rc=1
 python3 tools/prov_speeches.py --prov nu --resume --budget-seconds 300 || rc=1
+python3 tools/prov_speeches.py --prov pe --resume --budget-seconds 300 || rc=1
 # Forward regional agendas (tools/regional_agenda_step.sh, 16 October 2026):
 # the provincial and territorial legislatures' upcoming plenary and committee agendas into regional_agenda,
 # for the countdown. At most five minutes (order papers,
@@ -85,6 +88,7 @@ python3 tools/prov_5ca.py --prov ns --all || rc=1
 python3 tools/prov_5ca.py --prov yt --all || rc=1
 python3 tools/prov_5ca.py --prov nt --all || rc=1
 python3 tools/prov_5ca.py --prov nu --all || rc=1
+python3 tools/prov_5ca.py --prov pe --all || rc=1
 python3 tools/prov_5ca.py --prov qc --all || rc=1
 
 # Member profiles (tools/prov_profiles.py, 10 November 2026): one per

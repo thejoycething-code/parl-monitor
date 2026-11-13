@@ -218,6 +218,12 @@ jobs:
         if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
         timeout-minutes: 10
         run: python3 tools/prov_collect.py --prov nu --resume --budget-seconds 300 | tee /tmp/prov-nu.log
+      - name: Prince Edward Island
+        # The Hansard days listed in config/prov_pe_hansard.yaml and the Order
+        # Paper (13 November 2026). Parity with jobs/prov-weekly.sh.
+        if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
+        timeout-minutes: 10
+        run: python3 tools/prov_collect.py --prov pe --resume --budget-seconds 300 | tee /tmp/prov-pe.log
       - name: Quebec roster (read again every week)
         # The general election of 5 October 2026: election.html closes the
         # 43rd legislature's terms once it lists the poll, and the 44th
@@ -298,6 +304,10 @@ jobs:
         if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
         timeout-minutes: 10
         run: python3 tools/prov_speeches.py --prov nu --resume --budget-seconds 300 | tee /tmp/prov-sp-nu.log
+      - name: Hansard speeches, Prince Edward Island
+        if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
+        timeout-minutes: 10
+        run: python3 tools/prov_speeches.py --prov pe --resume --budget-seconds 300 | tee /tmp/prov-sp-pe.log
       # Forward regional agendas (16 October 2026), as jobs/prov-weekly.sh runs
       # them: order papers, calendars and committee notices into
       # regional_agenda for the countdown, at most five minutes, never fatal.
@@ -411,6 +421,9 @@ jobs:
       - name: 5CA sheets, Nunavut
         if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
         run: python3 tools/prov_5ca.py --prov nu --all | tee /tmp/prov-5ca-nu.log
+      - name: 5CA sheets, Prince Edward Island
+        if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
+        run: python3 tools/prov_5ca.py --prov pe --all | tee /tmp/prov-5ca-pe.log
       - name: 5CA sheets, Quebec
         if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
         run: python3 tools/prov_5ca.py --prov qc --all | tee /tmp/prov-5ca-qc.log

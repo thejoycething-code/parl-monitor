@@ -190,7 +190,7 @@ class Page(Fixture):
         for uk in ("/5ca-peers.html", '"Labour","Conservative"', "devolved-seat", "a free vote or a vote corroborated",
                    "sitting MPs carry", "__DATA__", "__WEEK__", "/*__CA_JS__*/"):
             self.assertNotIn(uk, page)
-        self.assertIn("Legislative Assembly of Prince Edward Island", page)   # named as not collected
+        self.assertIn("most recorded divisions of the Legislative Assembly of Prince Edward Island", page)
         self.assertNotIn("Nunavut (", page)                                   # collected since 10 November 2026
         self.assertIn("<title>5CA · Canada · Parliamentary Monitor</title>", page)
         for sort in ('["name", "Name"]', '["party", "Party"]', '["seat", "Province / riding"]', '["place", "Placement"]'):

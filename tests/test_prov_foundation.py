@@ -516,8 +516,8 @@ class RunnerTests(unittest.TestCase):
     def test_an_unbuilt_province_says_so(self):
         runner = _load_runner()
         with self.assertRaises(SystemExit) as cm:
-            runner.module_for("pe")
-        self.assertIn("not built", str(cm.exception))
+            runner.module_for("zz")
+        self.assertIn("not a province code", str(cm.exception))
 
     def test_gaps_reach_the_gaps_table(self):
         runner = _load_runner()

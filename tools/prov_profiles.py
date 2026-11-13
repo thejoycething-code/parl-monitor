@@ -30,7 +30,7 @@ WHAT A PROFILE HOLDS, as the federal ones do (src/member_profiles.py):
     Activity, not a stance.
 Nothing personal is stored or shown: no birth, family, address or photo.
 
-Consensus legislatures (none built) and PEI (not collected) have none.
+Consensus legislatures (none built) have none.
 """
 
 from __future__ import annotations

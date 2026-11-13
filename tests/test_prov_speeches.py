@@ -527,7 +527,7 @@ class ToolTests(unittest.TestCase):
         self.assertEqual(sorted(self.tool.READERS),
                          sorted(set(self.tool.collector.MODULES) - no_reader_yet))
         with self.assertRaises(SystemExit):
-            self.tool.reader_for("pe")
+            self.tool.reader_for("zz")
 
     def test_a_run_reads_the_days_stamps_its_heartbeat_and_records_its_gaps(self):
         conn = _conn()
