@@ -34,7 +34,7 @@ from src.prov_fetch import Context  # noqa: E402
 
 FIX = os.path.join(ROOT, "tests", "fixtures", "prov")
 WORKFLOW = os.path.join(ROOT, ".github", "workflows", "prov-weekly.yml")
-BUILT = ("ab", "sk", "bc", "mb", "on", "nb", "nl", "qc", "ns", "yt", "nt", "nu")
+BUILT = ("ab", "sk", "bc", "mb", "on", "nb", "nl", "qc", "ns", "yt", "nt", "nu", "pe")
 
 
 def fx(name, encoding="utf-8"):
