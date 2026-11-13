@@ -1,0 +1,22 @@
+A1	https://legis.senado.leg.br/robots.txt	403	93	text/html
+A2	https://legis.senado.leg.br/dadosabertos/plenario/lista/discursos/20261001/20261031	200	568286	application/xml
+A3	https://legis.senado.leg.br/dadosabertos/plenario/lista/discursos/20261001/20261031.json	200	491902	application/json
+A4	https://legis.senado.leg.br/dadosabertos/senador/5672/discursos?dataInicio=20260101&dataFim=20261031	200	29977	application/xml
+A5	https://legis.senado.leg.br/dadosabertos/senador/5672/discursos.json?dataInicio=20260101&dataFim=20261031	200	23422	application/json
+A6	https://legis.senado.leg.br/dadosabertos/v3/api-docs	200	215672	application/json
+B1	https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=EMS&numero=2159&ano=2021	200	987	application/json
+B2	https://dadosabertos.camara.leg.br/api/v2/proposicoes/257161/relacionadas	200	86070	application/json
+B5a1	https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=EMS&numero=93&ano=2023	200	1130	application/json
+B5a2	https://dadosabertos.camara.leg.br/api/v2/proposicoes/2357053/relacionadas	200	78732	application/json
+B5b1	https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=EMS&numero=3626&ano=2023	200	978	application/json
+B5b2	https://dadosabertos.camara.leg.br/api/v2/proposicoes/2374400/relacionadas	200	41556	application/json
+A7a	https://legis.senado.leg.br/dadosabertos/discurso/texto-integral/524604	200	2440	text/plain;charset=UTF-8
+A7b	https://legis.senado.leg.br/dadosabertos/discurso/texto-binario/524604	200	15686	application/msword
+A7c	https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524604	302	0	text/html;charset=UTF-8
+B4	https://legis.senado.leg.br/dadosabertos/processo/emenda?codigoMateria=148785	200	220956	application/json
+B3a	https://dadosabertos.camara.leg.br/api/v2/proposicoes/2516579	200	3296	application/json
+B5a3	https://dadosabertos.camara.leg.br/api/v2/proposicoes/2371217	200	2321	application/json
+B5b3	https://dadosabertos.camara.leg.br/api/v2/proposicoes/2413662	200	1992	application/json
+B3pdf	https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2918126	200	183597	application/pdf	https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2918126
+B5a_pdf	https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2292726	200	127299	application/pdf	https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2292726
+B5b_pdf	https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2376820	200	187689	application/pdf	https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2376820
