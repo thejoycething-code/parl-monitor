@@ -421,7 +421,7 @@ class BelgiumTests(unittest.TestCase):
                "</body></html>").encode("cp1252")
         self.assertEqual(be_chamber.parse_record(raw)[0], "2024-03-21")
 
-    def test_an_earlier_legislatures_questions_are_asked_again_without_the_status(self):
+    def test_an_earlier_legislatures_questions_are_asked_without_the_status(self):
         import be_chamber
         from types import SimpleNamespace
         found = ('<tr valign="top"><td><a href="x?dossierID=55-B012-1101-0042-2019202001234.xml">'
@@ -443,9 +443,28 @@ class BelgiumTests(unittest.TestCase):
         run.read = lambda *a: None
         be_chamber.questions(run)
         self.assertEqual(run.gaps, [])
-        # The first slice is asked both ways; after that, without the status only.
-        self.assertEqual([s for s, _ in asked], [True, False, False])
-        self.assertTrue(asked[1][1].endswith("-any"))
+        # Probed 13 November 2026: only the search without the status answers.
+        self.assertEqual([s for s, _ in asked], [False, False])
+        self.assertTrue(asked[0][1].endswith("-any"))
+
+    def test_the_current_legislatures_empty_slice_is_asked_again_without_the_status(self):
+        import be_chamber
+        from types import SimpleNamespace
+        asked = []
+
+        class Client:
+            def get_bytes(self, url, feed, name):
+                asked.append("STATUS_SL" in url)
+                return b"<br />\tPas de r&eacute;sultat"
+
+        run = SimpleNamespace(client=Client(), since="2026-11-01", until=None,
+                              today="2026-11-13", term=None, taxes=cs.load_taxonomies("be"),
+                              gaps=[], log=lambda *_: None)
+        run.gap = run.gaps.append
+        run.question = lambda rec, m: None
+        run.read = lambda *a: None
+        be_chamber.questions(run)
+        self.assertEqual(asked, [True, False, True, False])
 
     def test_a_maintenance_page_is_not_a_record(self):
         import be_chamber

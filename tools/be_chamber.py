@@ -301,16 +301,16 @@ def questions(run):
     slices = windows(run.since, until or run.today)
     if until and slices:
         slices[0] = (slices[0][0], until)
-    # An earlier legislature's search found nothing with the "accepted"
+    # An earlier legislature's search finds nothing with the "accepted"
     # status the current one is asked with (legislature 55, 23 October 2026:
-    # all 82 slices "Pas de résultat"; the closed legislature's questions are
-    # presumably filed under other statuses). When a slice of an earlier
-    # legislature is empty with it, the slice is asked again without it,
-    # and the rest of the run asks without it once that finds questions.
-    accepted = True
+    # all 82 slices "Pas de résultat"). Probed 13 November 2026: 1 March to
+    # 15 April 2024 gave 0 with it and 514 questions without it. So an
+    # earlier legislature is asked without it; if the current one's slice is
+    # ever empty with it, that slice is asked again without it.
+    accepted = leg == LEG
     for start, end in slices:
         for lang in ("fr", "nl"):
-            tries = (accepted, False) if accepted and leg != LEG else (accepted,)
+            tries = (accepted, False) if accepted else (accepted,)
             for status in tries:
                 try:
                     raw = run.client.get_bytes(
