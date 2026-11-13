@@ -9,16 +9,17 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68458`
 
-## Votes on our ground (4)
+## Votes on our ground (5)
 
-Recorded positions (4): “yes” 2, “no” 1, “no\_show” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “no\_show” 1.
+Recorded positions (5): “no\_show” 2, “yes” 2, “no” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “no\_show” 1; marriage and family: “no\_show” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 12 Nov 2026 | no\_show | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Kindergeld beim Unterhaltsvorschuss nur zur Hälfte anrechnen](https://dserver.bundestag.de/btd/21/090/2109070.pdf) | marriage and family, tier 2 |
 | 8 Oct 2026 | yes | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 29 Jan 2026 | no | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
@@ -53,9 +54,9 @@ Every vote:
 | 23 May 2025 | [Bereitstellung der Funktion zur automatischen Verarbeitung des Geschlechtseintrags "unbestimmt/divers" im IT-Fachverfahren ALLEGRO](https://dip.bundestag.de/vorgang/-/322132) | 322132 | Schriftliche Frage: named by DIP | sex-based rights |
 | 25 Apr 2025 | [Einreise in die USA für nichtbinäre Personen](https://dip.bundestag.de/vorgang/-/321596) | 321596 | Schriftliche Frage: named by DIP | sex-based rights |
 
-## Committees and groups (5)
+## Committees and groups (4)
 
-- **Committees:** **Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend (stellvertretendes Mitglied)** (on our ground: the family committee (Bildung, Familie, Senioren, Frauen und Jugend)); **Ausschuss für Gesundheit (stellvertretendes Mitglied)** (on our ground: the health committee (abortion, assisted dying, gender medicine, embryology)); Ausschuss für die Angelegenheiten der Europäischen Union (ordentliches Mitglied); Ausschuss für Kultur und Medien (stellvertretendes Mitglied).
+- **Committees:** **Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend (stellvertretendes Mitglied)** (on our ground: the family committee (Bildung, Familie, Senioren, Frauen und Jugend)); **Ausschuss für Gesundheit (stellvertretendes Mitglied)** (on our ground: the health committee (abortion, assisted dying, gender medicine, embryology)); Ausschuss für die Angelegenheiten der Europäischen Union (ordentliches Mitglied).
 - **Cross-party groups:** Deutsch-Kanadische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

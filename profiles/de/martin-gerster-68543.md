@@ -9,16 +9,17 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68543`
 
-## Votes on our ground (4)
+## Votes on our ground (5)
 
-Recorded positions (4): “no\_show” 3, “no” 1.
-By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “no” 1, “no\_show” 1.
+Recorded positions (5): “no\_show” 4, “no” 1.
+By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “no” 1, “no\_show” 1; marriage and family: “no\_show” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 12 Nov 2026 | no\_show | SPD (the Fraktion at the member's latest recorded vote, X6) | [Kindergeld beim Unterhaltsvorschuss nur zur Hälfte anrechnen](https://dserver.bundestag.de/btd/21/090/2109070.pdf) | marriage and family, tier 2 |
 | 8 Oct 2026 | no\_show | SPD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | no\_show | SPD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 29 Jan 2026 | no | SPD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
@@ -30,9 +31,9 @@ Every vote:
 |---|---|---|---|---|
 | 28 Jan 2026 | [Kassenzulassung des nicht-invasiven Pränataltests - Monitoring der Konsequenzen und Einrichtung eines Gremiums](https://dip.bundestag.de/vorgang/-/330644) | 330644 | Antrag: co-signed (the signature block) | abortion |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
-- **Committees:** Ausschuss für Digitales und Staatsmodernisierung (stellvertretendes Mitglied); Haushaltsausschuss (ordentliches Mitglied).
+- **Committees:** Ausschuss für Digitales und Staatsmodernisierung (stellvertretendes Mitglied); Haushaltsausschuss (ordentliches Mitglied); Innenausschuss (stellvertretendes Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -9,16 +9,17 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68592`
 
-## Votes on our ground (4)
+## Votes on our ground (5)
 
-Recorded positions (4): “yes” 3, “no” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “yes” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+Recorded positions (5): “yes” 3, “no” 2.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “yes” 1; marriage and family: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 12 Nov 2026 | no | AfD (the Fraktion at the member's latest recorded vote, X6) | [Kindergeld beim Unterhaltsvorschuss nur zur Hälfte anrechnen](https://dserver.bundestag.de/btd/21/090/2109070.pdf) | marriage and family, tier 2 |
 | 8 Oct 2026 | yes | AfD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | AfD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 29 Jan 2026 | yes | AfD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
@@ -42,16 +43,16 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 |  | Fraktionsvorsitzender, Stadt Lehrte |  |  |  |
-|  | Mitglied der Regionsversammlung, Region Hannover |  |  |  |
+|  | Mitglied der Regionsversammlung (bis 31.10.2026), Region Hannover |  |  |  |
 |  | Mitglied des Stadtrates, Stadt Lehrte |  |  |  |
 |  | Strategische Planung und Strategie (bis Mai 2025), AfD Fraktion der Region Hannover |  |  |  |
 |  | Strategische Planung und Strategie (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), AfD Fraktion der Region Hannover |  |  |  |
-| Einkommen im Jahr 2025 | Mitglied der Regionsversammlung, Region Hannover |  |  |  |
+| Einkommen im Jahr 2025 | Mitglied der Regionsversammlung (bis 31.10.2026), Region Hannover |  |  |  |
 | Einkommen im Jahr 2025 | Mitglied des Stadtrates, Stadt Lehrte |  |  |  |
-| Einkommen im Jahr 2026 | Mitglied der Regionsversammlung, Region Hannover |  |  |  |
+| Einkommen im Jahr 2026 | Mitglied der Regionsversammlung (bis 31.10.2026), Region Hannover |  |  |  |
 | Einkommen im Jahr 2026 | Mitglied des Stadtrates, Stadt Lehrte |  |  |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 28 October 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 13 November 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 

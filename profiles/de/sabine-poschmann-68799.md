@@ -9,22 +9,23 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68799`
 
-## Votes on our ground (4)
+## Votes on our ground (5)
 
-Recorded positions (4): “yes” 3, “no” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “yes” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+Recorded positions (5): “yes” 3, “no” 2.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “yes” 1; marriage and family: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 12 Nov 2026 | no | SPD (the Fraktion at the member's latest recorded vote, X6) | [Kindergeld beim Unterhaltsvorschuss nur zur Hälfte anrechnen](https://dserver.bundestag.de/btd/21/090/2109070.pdf) | marriage and family, tier 2 |
 | 8 Oct 2026 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 29 Jan 2026 | no | SPD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 | 6 Nov 2025 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Änderung der internationalen Gesundheitsvorschriften](https://dserver.bundestag.de/btd/21/015/2101508.pdf) · **watched** | free speech and civil liberties |
 
-## Declared interests (6)
+## Declared interests (7)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -32,10 +33,11 @@ Every vote:
 |  | Mitglied des Aufsichtsrates, ehrenamtlich (bis 04.06.2025), Nationale Anti-Doping Agentur Deutschland (NADA) |  |  |  |
 |  | Mitglied des Kuratoriums, ehrenamtlich, aidshilfe dortmund e.V. |  |  |  |
 |  | Mitglied des Kuratoriums, ehrenamtlich, Max-Planck-Institut für molekulare Physiologie |  |  |  |
+|  | Mitglied des Parlamentarischen Beirates, ehrenamtlich (ab 08.09.2026), Teamsport Deutschland |  |  |  |
 |  | Stellv. Vorsitzende des Aufsichtsrates, ehrenamtlich (ab 10.03.2026), Zukunftszentrum für Deutsche Einheit und Europäische Transformation gemeinnützige GmbH |  |  |  |
 |  | Vorsitzende des Vorstandes, ehrenamtlich, KINDER FERIEN PARTY Westfalen e.V. |  |  |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 18 June 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 13 November 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 
