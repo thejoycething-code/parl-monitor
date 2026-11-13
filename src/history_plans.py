@@ -395,13 +395,11 @@ VOTES = [
          # legislature; the records on the release only are copied first.
          periods=(Period("body-votes-2026-11", "2007-06-28", "",
                          ("tools/be_rollcalls.py", "--reparse-archived", "--from-release"), 0),
-                  # 13 November 2026 (later): the annex notes, footnotes and split names
-                  # the parser stored as voters, written again from the archived
-                  # records where the record now gives the stored counts
-                  # (be_rollcalls --repair-annex; offline, every legislature), then
-                  # three more aliases tied (Dedry, Van Biesen).
-                  Period("annex-repair-2026-11", "2007-06-28", "",
-                         ("tools/be_rollcalls.py", "--repair-annex", "--from-release"), 0),
+                  # 13 November 2026 (later): three more aliases tied (Dedry, Van
+                  # Biesen). NOT queued: the offline repair of the annex notes the
+                  # parser stored as voters (be_rollcalls --repair-annex
+                  # --from-release; 10 divisions, 202 rows out, 160 in, listed in
+                  # PR #674) rewrites stored votes, so Chris decides on it first.
                   ) + tuple(Period("legislature-{0}-names-r3".format(leg), s0, e0,
                                    ("tools/be_rollcalls.py", "--legislature", str(leg), "--reresolve",
                                     "--no-members"), 0)

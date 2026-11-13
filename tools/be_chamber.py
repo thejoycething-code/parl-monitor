@@ -166,7 +166,8 @@ def archived_records(run, leg):
     Chamber's firewall refused us after a day of reading, and every sitting
     of the 52nd to 55th was already archived, so their speeches need no
     request at all."""
-    roots = [getattr(run.client, "raw_dir", None) or os.path.join(ROOT, "data", "raw")]
+    raw_dir = getattr(run.client, "raw_dir", None)
+    roots = [raw_dir if isinstance(raw_dir, str) and raw_dir else os.path.join(ROOT, "data", "raw")]
     cache = record_cache()
     if cache:
         os.makedirs(cache, exist_ok=True)
