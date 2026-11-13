@@ -101,6 +101,14 @@ fi
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/country_agenda.py do || echo "  [gap] the week-ahead agenda step failed"
 fi
+# What was said in the Cámara de Diputados (tools/do_chamber.py, 13 November
+# 2026): each sitting's Debates transcript, or its Acta once that replaces
+# it, each member's contribution matched on its own words, into do_speeches.
+# Time-boxed to what is left of the hour (at most ten minutes), six
+# transcripts a run; never fatal, skipped on GitHub (tools/chamber_step.sh).
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  bash tools/chamber_step.sh do "$SECONDS"
+fi
 # Member profiles (tools/member_profiles.py, src/member_profiles.py): profiles/do/
 # rewritten from the store just collected and committed with it; never posted
 # or DMed. A failure is a [gap] line and never costs the store.
