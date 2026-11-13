@@ -343,8 +343,12 @@ channel that matters most to CitizenGO.
 
 ### Not available
 
-- **Staenderat positions before spring 2022** in machine-readable form (only
-  the Amtliches Bulletin protocols, from 2014, as PDF).
+- **Staenderat positions before spring 2014** (the council voted by show of
+  hands). From spring 2014 to winter 2021 the name-list votes are read from
+  the Bulletin's PDF protocols since 13 November 2026 (src/ch_sr_bulletin.py,
+  tests/fixtures/ch/sr_bulletin/PROBE.md): about 1,800 votes, the final
+  votes, votes on the whole, spending-brake votes and votes on request; the
+  other ~2,300 have totals only and are not stored.
 - **Petitions to Parliament** exist only as businesses (153 in the 52nd
   legislature, type "Pet."); there is no e-petition site with signature
   counts.
