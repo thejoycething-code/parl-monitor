@@ -3550,7 +3550,7 @@
       "sha256": "59d87e796eb1507c4d38cf720474a540c02e868a5776a3357fcf5731efb78b24"
     },
     "2026-11-13": {
-      "bytes": 5389897,
+      "bytes": 5618943,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -3584,6 +3584,7 @@
         "hn-rollcalls",
         "holyrood",
         "hr-rollcalls",
+        "ie-rollcalls",
         "it-agenda",
         "it-rollcalls",
         "legislation-gov-uk",
@@ -3601,11 +3602,11 @@
         "us-senate-record",
         "whatson"
       ],
-      "files": 327,
-      "parts": 2,
+      "files": 331,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-11-13T07:44:54Z",
-      "sha256": "d9311cb50840e9fbbf0343000bf50d3235dcb542aa0def71804d01cb19a4dff4"
+      "published_utc": "2026-11-13T07:50:11Z",
+      "sha256": "58dc2d2e6fe34e7139cc067a5d89a93631403726c9ec5d962d8b4e90a2cbca76"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
