@@ -33,8 +33,10 @@ collector, tools/ar_rollcalls.py, knocks on it every run). The reader is
 UNMEASURED: its parsers are written against hand-made fixtures
 (tests/fixtures/ar/hcdn_*), shaped from those notes, not from a real page.
 
-WHAT ONE RUN DOES (at most six page requests on hcdn hosts, plus robots.txt; the
-sessions page /sesiones/ is the second hop when the home page names no votes link):
+WHAT ONE RUN DOES (at most seven page requests on hcdn hosts, plus robots.txt; the
+sessions page /sesiones/ is the second hop when the home page names no votes link,
+and the newest Trámite Parlamentario linked from the home page is read last, as a
+measurement, see Probe.read_tramite):
 
   1. robots.txt of www.hcdn.gob.ar, through src/robots_guard (read once a
      run, every redirect hop asked too, a 5xx or no answer read as Disallow
@@ -144,6 +146,8 @@ MIN_POSITIONS = 100     # resolved positions before an acta is stored (the chamb
 CANDIDATES_KEEP = 6
 SESIONES = WWW + "sesiones/"   # linked from the home page; the second hop (13 November 2026)
 SESIONES_KEEP = 40
+TRAMITE_PATH = "/s_t_parlamentario/tp.html"   # the daily bulletin of new expedientes (13 November 2026)
+EXPEDIENTE = re.compile(r"\b(\d{1,5})-(D|PE|JGM|OV|P|S|CD)-(20\d{2})\b")
 
 GAPS_EXIT = 3
 
@@ -770,6 +774,7 @@ class Probe:
             self.r["home_status"] = self.r.pop("_last_status", None) or "not read"
             return None
         self.r["home_status"] = "ok"
+        self._home_page = page.decode("utf-8", errors="replace")
         cands = find_listing_links(page.decode("utf-8", errors="replace"), WWW)
         self.r["candidates"] = cands[:CANDIDATES_KEEP]
         url, votaciones = choose_listing(cands)
@@ -799,6 +804,52 @@ class Probe:
         self.r["listing_source"] = "found on the home page ({0!r})".format(cands[0]["label"][:60])
         self.say("listing found on the home page: {0}".format(url))
         return url
+
+    def stopped(self):
+        """A refusal, timeout or bot page this run stops the step (NEVER AGGRESSIVE)."""
+        return any("the step stops" in g and "answered 404" not in g for g in self.gaps)
+
+    def read_tramite(self, home):
+        """THE TRAMITE PARLAMENTARIO (13 November 2026). The Cámara's daily
+        bulletin of new expedientes, linked from the home page
+        (/secparl/dsecretaria/s_t_parlamentario/tp.html?periodo=144&numero=135
+        on 29 October). datos.hcdn.gob.ar, the register's only route so far,
+        answers a request a run now and then (docs/argentina-scope.md), so this
+        reads the newest bulletin once a run as a MEASUREMENT: the expediente
+        numbers it names (1234-D-2026), how many ar_bills lacks, and the page in
+        the raw archive, so a register reader can be fitted to the real page.
+        Nothing is stored in ar_bills from it yet. One request, robots.txt first."""
+        link = next((u for u, _lab in _links(home, WWW) if TRAMITE_PATH in u), None)
+        if not link:
+            self.r["tramite"] = {"status": "no link on the home page"}
+            self.say("trámite parlamentario: no link on the home page")
+            return
+        if not self.ask_robots(link):
+            self.r["tramite"] = {"url": link, "status": "robots.txt refuses"}
+            self.gap("trámite parlamentario {0}: robots.txt refuses us; not asked".format(link))
+            return
+        data = self.fetch(link, "tramite", "trámite parlamentario")
+        if data is None:
+            self.r["tramite"] = {"url": link, "status": "not read"}
+            return
+        text = data.decode("utf-8", errors="replace")
+        keys = sorted({"dip/{0}-{1}-{2}".format(int(n), o, y)
+                       for n, o, y in EXPEDIENTE.findall(htmllib.unescape(text))})
+        have = set()
+        if self.conn is not None and keys:
+            try:
+                have = {r[0] for r in self.conn.execute("SELECT exp_key FROM ar_bills")}
+            except Exception:                               # noqa: BLE001 - an old store
+                have = set()
+        missing = [k for k in keys if k not in have]
+        q = urllib.parse.parse_qs(urllib.parse.urlsplit(link).query)
+        self.r["tramite"] = {"url": link, "status": "ok", "bytes": len(data),
+                             "periodo": (q.get("periodo") or [None])[0],
+                             "numero": (q.get("numero") or [None])[0],
+                             "expedientes": len(keys), "not_in_store": len(missing),
+                             "sample": keys[:12]}
+        self.say("trámite parlamentario {0}: {1} expediente number(s) named, {2} not in ar_bills; "
+                 "{3} byte(s), in the raw archive".format(link, len(keys), len(missing), len(data)))
 
     def sessions_hop(self):
         """THE SESSIONS PAGE (13 November 2026). The home page names no votes
@@ -1026,6 +1077,8 @@ class Probe:
         docs = self.read_listing(url) if url else None
         if docs:
             self.read_documents(docs)
+        if getattr(self, "_home_page", None) and not self.stopped():
+            self.read_tramite(self._home_page)
         self.r["verdict"] = self.verdict()
         self.r.pop("_last_status", None)
         self.say("VERDICT {0}: listing {1} ({2}); {3} acta(s) listed, newest {4}; member-by-member "
