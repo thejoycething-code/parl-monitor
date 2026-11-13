@@ -922,7 +922,7 @@ class HttpClient:
         return raw.decode("utf-8", errors="replace")
 
     def get_bytes(self, url, feed, slug, timeout=None, first_bytes=None, archive=True,
-                  headers=None):
+                  headers=None, last_bytes=None):
         """Fetch and archive a response, returning the raw bytes.
 
         first_bytes issues a Range request. docs.un.org honours it (206 with
@@ -933,6 +933,14 @@ class HttpClient:
         is not provenance, and writing it under the document's slug would
         overwrite a real copy with a stub. archive=False for large documents
         whose URL is the provenance (a 2010 Canada Gazette issue is 1-2 MB).
+
+        last_bytes (13 November 2026) asks for the file's LAST n bytes
+        ("bytes=-n"), throttled and not archived like first_bytes. A PDF keeps
+        its page tree and cross-reference table at the end, so the first
+        256 KB plus the last 512 KB of a Gaceta del Congreso issue is enough
+        for pypdf to read page 1 (tools/co_gaceta.py), whatever the file's
+        size (0.3 to 130 MB). A server that ignores Range sends the whole
+        file with a 200, which is still a correct answer.
         """
         if headers:
             # A KEYED request (9 October 2026: Congress.gov's X-Api-Key). The
@@ -941,16 +949,18 @@ class HttpClient:
             # because the archive is published and the URL is the provenance.
             return self._request_with_retries(
                 url, feed, slug, timeout or self.default_timeout, extra_headers=headers)
-        if first_bytes:
+        if first_bytes or last_bytes:
             # Throttled like every other request (13 October 2026, additive):
             # a ranged check on legnb.ca must wait out its 10 s Crawl-delay too.
+            spec = ("bytes=0-{0}".format(int(first_bytes) - 1) if first_bytes
+                    else "bytes=-{0}".format(int(last_bytes)))
             state = self._host_state(urlsplit(url).netloc)
             with state.semaphore:
                 self._breaker_check(url, feed, slug)
                 self._throttle(state)
                 return self._request_with_retries(
                     url, feed, slug, timeout or self.default_timeout,
-                    extra_headers={"Range": "bytes=0-{0}".format(int(first_bytes) - 1)})
+                    extra_headers={"Range": spec})
         return self._fetch(url, feed, slug, timeout, archive=archive)
 
     def post_json(self, url, body, feed, slug, headers=None, timeout=None):
