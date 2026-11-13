@@ -290,6 +290,28 @@ def store_size(sidecar_path):
     return out
 
 
+RAW_WARN_BYTES = 50 * 10 ** 9
+
+
+def raw_size(sidecar_path):
+    """A line on the raw archive's size on GitHub (13 November 2026, Chris:
+    keep every day for now, look again at about 50 GB), from data/raw.json.
+    None when the sidecar cannot be read."""
+    try:
+        with open(sidecar_path, encoding="utf-8") as handle:
+            folders = (json.load(handle) or {}).get("folders") or {}
+    except (OSError, ValueError):
+        return None
+    total = sum(int((f or {}).get("bytes") or 0) for f in folders.values())
+    if not total:
+        return None
+    line = "• raw archive on GitHub: {0:.1f} GB in {1} folder(s)".format(total / 1e9, len(folders))
+    if total >= RAW_WARN_BYTES:
+        line = ("• :warning: raw archive on GitHub: {0:.1f} GB, past {1:.0f} GB: time to decide how many "
+                "days to keep (docs/mac-mini.md)").format(total / 1e9, RAW_WARN_BYTES / 1e9)
+    return [line]
+
+
 def london(when):
     try:
         from zoneinfo import ZoneInfo
@@ -449,7 +471,8 @@ def main(argv=None):
                   rest, running, None if offline else minutes_or_none(now),
                   countries=countries, moved=moved,
                   country_jobs=country_health.all_jobs() if countries else (),
-                  store=store_size(os.path.join(ROOT, "data", "parl-monitor.db.json")),
+                  store=(store_size(os.path.join(ROOT, "data", "parl-monitor.db.json")) or [])
+                  + (raw_size(os.path.join(ROOT, "data", "raw.json")) or []) or None,
                   stalls=stalls)
     print(text)
     if "--dm" in argv:

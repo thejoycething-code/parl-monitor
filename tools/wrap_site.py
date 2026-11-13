@@ -152,8 +152,21 @@ def size_line(site_dir):
     line = "deploy size: {0:,} file(s), {1:.1f} MB (Vercel limit {2:,.0f} MB of source on Pro)".format(
         files, size / 1e6, SIZE_LIMIT / 1e6)
     if size >= WARN_BYTES:
-        line = "[gap] " + line + ": near the limit; the biggest part is the Politician Profiles (src/politicians.py VOTES_JS, externalise above)"
+        # Name what is actually biggest (13 November 2026): the old fixed hint
+        # blamed the profiles' vote lists, 5.7 MB in all once externalised.
+        line = "[gap] " + line + ": near the limit; biggest folders: " + ", ".join(
+            "{0} {1:.0f} MB".format(name, b / 1e6) for name, b in biggest_folders(site_dir))
     return line
+
+
+def biggest_folders(site_dir, n=5):
+    """[(top-level folder, bytes)], the n largest."""
+    out = []
+    for name in sorted(os.listdir(site_dir)):
+        path = os.path.join(site_dir, name)
+        if os.path.isdir(path) and name not in _IGNORED:
+            out.append((name, site_size(path)[1]))
+    return sorted(out, key=lambda x: -x[1])[:n]
 
 
 def main(argv=None):
