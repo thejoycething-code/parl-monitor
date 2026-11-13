@@ -293,3 +293,24 @@ class NeverCommitted(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ShadowChamberTests(unittest.TestCase):
+    """The same house under its code and its name was built twice (13
+    November 2026: Brazil camara/camara-deputados-dos, 455 orphan pages)."""
+
+    def test_a_subset_chamber_is_dropped(self):
+        from src import country_politicians as cpol
+
+        def ch(slug, keys):
+            return {"slug": slug, "code": "br", "people": [{"key": k} for k in keys]}
+
+        got = cpol.drop_shadow_chambers([ch("camara-deputados-dos", ["a", "b", "c"]), ch("camara", ["a", "b"]),
+                                         ch("senado", ["s1", "s2"])])
+        self.assertEqual([c["slug"] for c in got], ["camara-deputados-dos", "senado"])
+
+    def test_identical_sets_keep_the_first(self):
+        from src import country_politicians as cpol
+        got = cpol.drop_shadow_chambers([{"slug": "x", "code": "es", "people": [{"key": "a"}]},
+                                         {"slug": "y", "code": "es", "people": [{"key": "a"}]}])
+        self.assertEqual([c["slug"] for c in got], ["x"])
