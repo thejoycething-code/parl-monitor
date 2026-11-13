@@ -806,17 +806,24 @@ class SkipHiddenTests(unittest.TestCase):
 
 class MixedRecordTests(unittest.TestCase):
     """Chris, 28 October and 13 November 2026: a mixed voting record is + or -
-    by the most recent vote, or 0 when the votes split evenly; ++ and -- only
+    by the majority of votes (13 November: "A compilation of votes should
+    determine the score not just the most recent"), or 0 when the votes split
+    evenly; ++ and -- only
     for members whose every vote went one way."""
 
     def test_not_mixed(self):
         self.assertIsNone(stance.mixed_record([(2, "2026-01-01"), (1, "2026-02-01"), (0, "2026-03-01")]))
 
-    def test_latest_vote_gives_direction(self):
-        col, latest, w, a = stance.mixed_record([(2, "2024-01-01"), (2, "2025-01-01"), (-2, "2026-01-01")])
-        self.assertEqual((col, latest[1], w, a), ("-", "2026-01-01", 2, 1))
+    def test_majority_of_votes_gives_direction_not_the_latest(self):
+        col, decider, w, a = stance.mixed_record([(2, "2024-01-01"), (2, "2025-01-01"), (-2, "2026-01-01")])
+        self.assertEqual((col, decider[1], w, a), ("+", "2025-01-01", 2, 1))
         col, *_ = stance.mixed_record([(-2, "2024-01-01"), (-2, "2025-01-01"), (2, "2026-01-01")])
-        self.assertEqual(col, "+")
+        self.assertEqual(col, "-")
+        # Chris's example: a decriminalisation vote and a pro-abortion vote
+        # outweigh one vote against buffer zones, so the member is not "+"
+        # (and the floor then fixes them at --).
+        col, *_ = stance.mixed_record([(-2, "2024-06-17"), (-2, "2023-03-07"), (2, "2025-11-01")])
+        self.assertEqual(col, "-")
 
     def test_even_split_is_zero(self):
         self.assertEqual(stance.mixed_record([(2, "2024-01-01"), (-2, "2026-01-01")])[0], "0")

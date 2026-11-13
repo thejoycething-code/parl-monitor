@@ -362,9 +362,8 @@ def place(items):
     strong = any(abs(e["value"]) >= 2 for e in side)
     col = ("++" if strong else "+") if positive else ("--" if strong else "-")
     best = max(side, key=lambda e: e["date"])
-    # A mixed voting record is + or -, or 0 when evenly split, the most recent
-    # vote deciding the direction (stance.mixed_record; Chris, 13 November
-    # 2026), not the side with two more votes.
+    # A mixed voting record is + or - by the majority of votes, or 0 when
+    # evenly split (stance.mixed_record; Chris, 13 November 2026), never ++/--.
     votes = [e for e in directional if e["kind"] in stance.MIXED_VOTE_KINDS]
     mixed = stance.mixed_record([(e["value"], e["date"], e) for e in votes])
     if mixed is not None:

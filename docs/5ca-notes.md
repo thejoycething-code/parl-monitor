@@ -661,11 +661,13 @@ November 2026: "Yes, everywhere but remember mixed (0) is also a score."
 sheets and the EU grid, `tools/ca_5ca.py`, `prov_5ca.py`, `ni_5ca.py`,
 `sd_5ca.py`, `sp_5ca.py`, `de_5ca.py`): a member whose votes on the issue
 (signed readings and automatic verdicts; never speeches, questions or
-signatures) point both ways is + or - in the direction of the most recent
-vote, or 0 when the votes split evenly. ++ and -- are kept for members whose
+signatures) point both ways is + or - in the direction most of those votes
+took, or 0 when they split evenly (Chris, 13 November 2026: "A compilation of
+votes should determine the score not just the most recent"). The "based on"
+item is the most recent vote on the majority side. ++ and -- are kept for members whose
 every vote went one way. Floors still fix the placement afterwards (the
 abortion decriminalisation floor keeps those members at --). Germany's
-"two more on one side" rule no longer decides a mixed voting record.
+"two more on one side" margin no longer applies: a majority of one decides.
 
 On the store of 13 November the UK sheets carry 1,603 mixed rows: 735 at +,
 670 at -, 198 at 0 (1,557 of them were ++ or -- before).

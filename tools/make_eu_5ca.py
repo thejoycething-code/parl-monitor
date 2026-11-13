@@ -13,9 +13,10 @@ spreadsheet. Since 28 October 2026 it places through readings5ca.place()
 
   ++  every signed vote they cast was with us (every signed EU reading is
       decisive, so one is enough), capped at + by the absence rule
-  +   a mixed record whose most recent signed vote was with us
+  +   a mixed record where most signed votes were with us
   0   no signed division attended, or abstained throughout
-  -   a mixed record whose most recent signed vote was against us
+  -   a mixed record where most signed votes were against us
+  0   (also) a mixed record split evenly
   --  every signed vote they cast was against us
   Automatic verdicts and speech readings (below) place only at + or -.
 
@@ -128,8 +129,9 @@ def present_on(conn, date):
 #
 # A MIXED RECORD IS + OR -, NEVER ++ OR -- (Chris, 28 October 2026: "Mixed
 # records + or -. Also I don't like the Westminster rule remove it."). The
-# most recent signed vote gives the direction; ++ and -- mean every signed
-# vote went that way. The plain rule, where the most recent vote decides
+# majority of signed votes gives the direction (13 November 2026: "A
+# compilation of votes should determine the score not just the most recent"),
+# an even split is 0; ++ and -- mean every signed vote went that way. The plain rule, where the most recent vote decides
 # outright, put 140 MEPs with a vote against us at ++ on the store of 27
 # October, and is not used.
 SIGNED_VALUE = 2
@@ -208,7 +210,7 @@ def placements(conn, divisions, automatic=(), reads=None):
                                 # 13 November 2026 (Chris: "mixed (0) is also a
                                 # score"): an even split is 0 (stance.mixed_record).
                                 "Split evenly, so 0" if col == "0" else
-                                "Placed on the most recent, {0} ({1})".format(
+                                "Placed by the majority of votes; latest on that side {0} ({1})".format(
                                     decided[2], decided[1][:10])))
         name = m.get("name")
         read = reads.get(pid) or []
