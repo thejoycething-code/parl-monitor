@@ -396,7 +396,9 @@ class EarlySessionTests(unittest.TestCase):
                   "end": "2021-10-01", "type": 2, "period": 51}]
         conn.execute("INSERT INTO ch_sessions (session_id, name, start_date, end_date) "
                      "VALUES (5111, 'Herbstsession 2021', '2021-09-13', '2021-10-01')")
-        client = FakeClient(json_routes={"Vote?": {"d": [nr_vote(30001, 20253944)]}})
+        # since spring 2014 the Bulletin's protocols stand in (SrBulletinTests); none here
+        client = FakeClient(json_routes={"Vote?": {"d": [nr_vote(30001, 20253944)]},
+                                         "Transcript?": {"d": []}, "MemberCouncilHistory?": {"d": []}})
         _nr, _sr, gaps, _cache, found, nr_gaps = chr_.pull_divisions(
             conn, client, TAX, "2026-11-13", early, log=lambda *a: None)
         self.assertEqual(gaps, 0)
@@ -404,6 +406,80 @@ class EarlySessionTests(unittest.TestCase):
         chr_.session_counts(conn, "2026-11-13", early, found, nr_gaps)
         self.assertEqual(conn.execute("SELECT complete_at FROM ch_sessions "
                                       "WHERE session_id=5111").fetchone()[0], "2026-11-13")
+
+
+SRB = os.path.join(FIX, "sr_bulletin")
+
+
+def srb_json(name):
+    with gzip.open(os.path.join(SRB, name), "rt", encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+def srb_pdf(name):
+    with open(os.path.join(SRB, name), "rb") as fh:
+        return fh.read()
+
+
+class SrBulletinTests(unittest.TestCase):
+    """Staenderat 2014-2021 from the Bulletin's vote protocols (13 November
+    2026; real files saved by the probe of that day, PROBE.md)."""
+
+    def test_every_protocol_parses_and_every_name_resolves(self):
+        from src import ch_sr_bulletin as B
+        hist = B.History(chr_.rows(srb_json("member_council_history_sr.json.gz")))
+        for name, ref, n_yes in (("Abstimmung_49_747.pdf", 747, 31), ("Abstimmung_50_1851.pdf", 1851, 38),
+                                 ("Abstimmung_50_2882.pdf", 2882, 33), ("Abstimmung_51_3671.pdf", 3671, 41),
+                                 ("Abstimmung_51_4737.pdf", 4737, 40)):
+            p = B.parse_protocol(chr_.pdf_text(srb_pdf(name)))
+            self.assertEqual(p["ref"], ref)
+            self.assertEqual(len(p["members"]), 46)
+            self.assertEqual(sum(1 for m in p["members"] if m[1] == "Ja"), n_yes)
+            self.assertEqual(p["totals"]["Ja"], n_yes)
+            self.assertEqual([m for m in p["members"] if hist.resolve(m[0], m[2], p["date"]) is None], [])
+        p = B.parse_protocol(chr_.pdf_text(srb_pdf("Abstimmung_51_4737.pdf")))
+        self.assertIn(("Gmür-Schönenberger Andrea", "Ja", "LU"), p["members"])   # a wrapped name
+        self.assertEqual((p["short_number"], p["date"]), ("21.035", "2021-11-29"))
+        self.assertEqual(p["meaning_yes"], "Lösen der Ausgabenbremse")
+
+    def test_a_session_is_read_from_its_transcript_listing(self):
+        conn = store()
+        ws21 = {"id": 5112, "name": "Wintersession 2021", "start": "2021-11-29",
+                "end": "2021-12-17", "type": 2, "period": 51}
+        conn.execute("INSERT INTO ch_sessions (session_id, name, start_date, end_date) "
+                     "VALUES (5112, 'Wintersession 2021', '2021-11-29', '2021-12-17')")
+        client = FakeClient(
+            json_routes={"Transcript?": srb_json("transcript_sr_votes_5112.json.gz"),
+                         "MemberCouncilHistory?": srb_json("member_council_history_sr.json.gz"),
+                         "Vote?": {"d": []}},
+            byte_routes={"Abstimmung_51_4737.pdf": srb_pdf("Abstimmung_51_4737.pdf")})
+        _nr, sr, gaps, _c, found, nr_gaps = chr_.pull_divisions(
+            conn, client, TAX, "2026-11-13", [ws21], log=lambda *a: None)
+        # one protocol answers; the other 67 named votes are 404s here, so gaps
+        self.assertEqual(sr, 1)
+        self.assertEqual(gaps, 67)
+        self.assertTrue(found[5112])
+        row = conn.execute("SELECT positions, yes, absent, business_id, counts_from FROM ch_divisions "
+                           "WHERE division_key='sr-4737'").fetchone()
+        self.assertEqual(row, (46, 40, 6, 20210035, "published"))
+        self.assertFalse(any("Abstimmung_51_4743" in u for u in client.calls))   # no [NAM], no PDF
+        (pos,) = conn.execute("SELECT v.position FROM ch_votes v JOIN ch_members m USING (person_number) "
+                              "WHERE v.division_key='sr-4737' AND m.last_name='Jositsch'").fetchone()
+        self.assertEqual(pos, "Entschuldigt")
+        # a second run reads only what is still missing
+        client.calls.clear()
+        chr_.pull_divisions(conn, client, TAX, "2026-11-13", [ws21], log=lambda *a: None)
+        self.assertFalse(any("Abstimmung_51_4737" in u for u in client.calls))
+
+    def test_no_protocol_is_asked_before_spring_2014(self):
+        conn = store()
+        ws13 = {"id": 4911, "name": "Wintersession 2013", "start": "2013-11-25",
+                "end": "2013-12-13", "type": 2, "period": 49}
+        client = FakeClient(json_routes={"Vote?": {"d": []}})
+        _nr, _sr, gaps, _c, found, _g = chr_.pull_divisions(conn, client, TAX, "2026-11-13", [ws13],
+                                                            log=lambda *a: None)
+        self.assertEqual(gaps, 0)
+        self.assertFalse(any("Transcript" in u for u in client.calls))
 
 
 class BatchTests(unittest.TestCase):

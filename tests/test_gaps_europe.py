@@ -254,6 +254,24 @@ class OralAnswerTests(unittest.TestCase):
         self.assertIn("answered together with 26.7624", got["refs"])
         self.assertEqual(R.oral_from_transcript("26.7620", [], tr, 20267620)[1], "0 Bulletin subject(s) for the business")
 
+    def test_ch_bulletin_president_and_absent_author(self):
+        # 13 November 2026: answers by the President ('BPR-'), Vice-President
+        # ('VPBR-') or Chancellor ('BK-') were "no Federal Council turn"; a
+        # question whose author was absent lapses and is not a gap.
+        from src import pq_answers_ch as R
+
+        def load(sid):
+            subj = json.load(open(os.path.join(F, "ch_subject_{0}.json".format(sid))))
+            tr = json.loads(text("ch_transcript_{0}.json".format(sid)))["d"]
+            return subj, tr
+        subj, tr = load(66287)
+        got, why = R.oral_from_transcript("24.7844", subj, tr, 20247844)
+        self.assertIsNone(why)
+        self.assertEqual(got["answered_by"], "Amherd Viola")
+        subj, tr = load(71813)
+        got, why = R.oral_from_transcript("26.7618", subj, tr, 20267618)
+        self.assertEqual((got, why), (None, R.LAPSED))
+
 
 class ItalyMotionTests(unittest.TestCase):
     def test_misprinted_numbers(self):

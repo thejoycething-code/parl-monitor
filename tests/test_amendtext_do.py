@@ -158,7 +158,26 @@ class FetchTests(unittest.TestCase):
         self.assertEqual(got.status, "unreadable")
 
 
+    def test_a_past_period_vote_asks_its_own_period(self):
+        # 13 November 2026: every request asked periodoId=2761; the
+        # 2020-2024 votes need 2760.
+        r = d.DominicanReader(FakeClient())
+        r.fetch(row(period="2020-2024"), r.refs(row()))
+        self.assertTrue(r.client.asked[0].endswith("periodoId=2760"))
+        r2 = d.DominicanReader(FakeClient())
+        r2.fetch(row(), r2.refs(row()))
+        self.assertTrue(r2.client.asked[0].endswith("periodoId=2761"))
+
+
 class StoreTests(unittest.TestCase):
+    def test_candidates_carry_the_session_period(self):
+        conn = db.init_db(db.connect(":memory:"))
+        conn.execute("INSERT INTO do_divisions (division_key, session_id, number, date, motion, yes, no) "
+                     "VALUES (?,?,?,?,?,?,?)", ("cd/1", 99, "002", "2022-03-01", MOTION, 100, 0))
+        conn.execute("INSERT INTO do_sessions (session_id, period) VALUES (99, '2020-2024')")
+        got = d.DominicanReader(None).candidates(conn)
+        self.assertEqual(got[0]["period"], "2020-2024")
+
     def test_candidates_from_the_store(self):
         conn = db.init_db(db.connect(":memory:"))
         ins = "INSERT INTO do_divisions (division_key, session_id, number, date, motion, yes, no) VALUES (?,?,?,?,?,?,?)"

@@ -76,6 +76,61 @@ class ItalyReaderTests(unittest.TestCase):
                          ["seduta 600", "risoluzione 6-00285"])
         self.assertEqual(it.refs_of("Articolo 1 - Votazione Articolo 1 DDL n. 2345", "camera-vs19_600_002"), [])
 
+    def test_refs_the_reader_used_to_skip(self):
+        """Titles the store holds that linked to nothing before 13 November 2026."""
+        cases = [
+            # the short order of the day numbered on its own, the act before it
+            (("DDL 2809-A - ODG 9/2 - Votazione Ordine del giorno 9/2", "camera-vs19_637_001"), "odg 9/2809/2"),
+            (("DDL 2420 - ODG N 2 - Votazione Ordine del giorno", "camera-vs19_489_001"), "odg 9/2420/2"),
+            (("DDL 2128 - ODG N. 1 - Votazione Ordine del giorno", "camera-vs19_381_025"), "odg 9/2128/1"),
+            (("DDL 2384-A - ODG 2 - Votazione Ordine del giorno", "camera-vs19_512_012"), "odg 9/2384/2"),
+            (("ODG /2225-A E ABB/1 - Votazione Ordine del giorno", "camera-vs19_714_007"), "odg 9/2225/1"),
+            (("ODG 9/1928 E ABB-A/R/11 - Votazione Ordine del giorno 9/1928 E ABB-A-R/11", "camera-vs19_621_027"),
+             "odg 9/1928/11"),
+            (("ODG 9/DOC VIII, N 6/19 - Votazione Ordine del giorno 9/DOC VIII, N 6/19", "camera-vs19_516_009"),
+             "odgdoc 8/6/19"),
+            # a bill sent back ("R") and a consolidated text ("T.U.")
+            (("Ordine del giorno n. 9/1060/R/46 APPENDINO CHIARA (M5S) - Votazione Ordine del giorno 9/1060/R/46 "
+              "DDL n. 1060", "camera-vs19_105_013"), "odg 9/1060/46"),
+            (("Ordine del giorno n. 9/T.U.384/1 QUARTINI ANDREA (M5S) - Votazione Ordine del giorno 9/T.U.384/1 "
+              "PDL n. 0384", "camera-vs19_134_068"), "odg 9/384/1"),
+            # added articles numbered with a dash, preliminary amendments, "E AB"
+            (("Articolo aggiuntivo 1-ter-01 PAVANELLI EMMA (M5S) - Votazione Emendamento 1-ter-01 DDL n. 2285",
+              "camera-vs19_449_049"), "eme 1-ter.01 ac 2285"),
+            (("Emendamento premissivo 01.01 PAGANO UBALDO (PD-IDP) - Votazione Emendamento premissivo DDL n. 2285",
+              "camera-vs19_449_001"), "eme 01.01 ac 2285"),
+            (("DDL 2423-A E AB - EM 1.134 - Votazione", "camera-vs19_564_001"), "eme 1.134 ac 2423"),
+            # the long title without its act: the recorded bill gives it
+            (("Emendamento 1.1 CASO ANTONIO (M5S)", "camera-vs19_336_002", "19/C.1415"), "eme 1.1 ac 1415"),
+        ]
+        for args, want in cases:
+            self.assertEqual(it.refs_of(*args), ["seduta {0}".format(int(args[1].split("_")[1])), want], args[0])
+        # never guessed: an order numbered on its own with no act anywhere, an amendment to a document
+        self.assertEqual(it.refs_of("ODG 9/2 - Votazione", "camera-vs19_600_001"), [])
+        self.assertEqual(it.refs_of("Emendamento 1.10 QUARTINI ANDREA (M5S) (Doc. XXII, n. 23)",
+                                    "camera-vs19_337_080", None, "23"), [])
+
+    def test_the_sittings_bill_beats_the_recorded_one(self):
+        # Sitting 714 (23 September 2026): EM 1.7 is recorded under 2628 but put on
+        # 2225, whose own amendment and orders of the day surround it.
+        rows = [("camera-vs19_714_001", "PDL 2225-A E ABB - EM 1.6 - Votazione"),
+                ("camera-vs19_714_002", "EM 1.7 - Votazione"),
+                ("camera-vs19_714_007", "ODG /2225-A E ABB/1 - Votazione Ordine del giorno"),
+                ("camera-vs19_714_008", "Istituzione del Museo per la memoria del disastro ferroviario di Viareggio"),
+                ("camera-vs19_714_009", "DDL 2628-A E ABB - ARTICOLO 1 - Votazione Articolo 1"),
+                ("camera-vs19_714_010", "ART AGG 1.01 - Votazione"),
+                ("camera-vs19_714_020", "Final vote on a bill"),
+                ("camera-vs19_714_021", "EM 3.1 - Votazione")]
+        ctx = it.context_acts(reversed(rows))
+        self.assertEqual(ctx, {"camera-vs19_714_001": "2225", "camera-vs19_714_002": "2225",
+                               "camera-vs19_714_007": "2225", "camera-vs19_714_009": "2628",
+                               "camera-vs19_714_010": "2628"})
+        self.assertEqual(it.refs_of("EM 1.7 - Votazione", "camera-vs19_714_002", "19/C.2628", ctx["camera-vs19_714_002"]),
+                         ["seduta 714", "eme 1.7 ac 2225"])
+        # after a final vote the sitting names no bill: the recorded one is used
+        self.assertEqual(it.refs_of("EM 3.1 - Votazione", "camera-vs19_714_021", "19/C.3000",
+                                    ctx.get("camera-vs19_714_021")), ["seduta 714", "eme 3.1 ac 3000"])
+
     def test_vote_parts(self):
         self.assertEqual(it.vote_part("Mozione n. 1-00245, sul capoverso settimo della parte dispositiva X"),
                          ("items", [7]))
@@ -101,6 +156,26 @@ class ItalyReaderTests(unittest.TestCase):
         lk = self.reader.fetch(row, self.reader.refs(row))
         self.assertEqual(lk.status, "unreadable")
         self.assertIn("eme 9.999 ac 977 not printed in the Allegato A", lk.gap)
+
+
+class StoreTests(unittest.TestCase):
+    def test_candidates_carry_the_sittings_bill(self):
+        from src import db
+        conn = db.init_db(db.connect(":memory:"))
+        ins = ("INSERT INTO it_divisions (division_key, chamber, legislature, sitting, number, date, title, bill_key) "
+               "VALUES (?,?,19,714,?,?,?,?)")
+        for key, title, bill in [
+                ("camera-vs19_714_001", "PDL 2225-A E ABB - EM 1.6 - Votazione", "19/C.2225"),
+                ("camera-vs19_714_002", "EM 1.7 - Votazione", "19/C.2628"),
+                ("camera-vs19_714_008", "Istituzione del Museo per la memoria del disastro ferroviario di Viareggio",
+                 "19/C.2225"),
+                ("camera-vs19_714_010", "EM 2.1 - Votazione", None)]:
+            conn.execute(ins, (key, "camera", int(key[-3:]), "2026-09-23", title, bill))
+        reader = it.ItalyReader(None)
+        got = {r["key"]: reader.refs(r) for r in reader.candidates(conn)}
+        self.assertEqual(got, {"camera-vs19_714_001": ["seduta 714", "eme 1.6 ac 2225"],
+                               "camera-vs19_714_002": ["seduta 714", "eme 1.7 ac 2225"],
+                               "camera-vs19_714_010": []})
 
 
 class OperativePartTests(unittest.TestCase):

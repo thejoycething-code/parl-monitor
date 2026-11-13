@@ -310,11 +310,20 @@ class RunTests(PdfStandIn):
 
     def test_no_link_and_404(self):
         r, inner, *_ = run(full_site(**{WWW: fx("home_no_link.html")}))
-        self.assertEqual((inner.asked, r["verdict"]), ([WWW], "not-found"))
+        # the sessions page is the second hop (13 November 2026); a 404 there stops it
+        self.assertEqual((inner.asked, r["verdict"]), ([WWW, hca.SESIONES], "not-found"))
         pages = full_site()
         del pages[LISTING]
         r, inner, *_ = run(pages)
         self.assertEqual(r["verdict"], "not-found")
+
+    def test_the_sessions_page_names_the_listing(self):
+        sessions = ('<html><body><a href="/sesiones/versiones/">Versiones taquigr&aacute;ficas</a>'
+                    '<a href="{0}">Actas de votaci&oacute;n</a></body></html>').format(LISTING)
+        r, inner, *_ = run(full_site(**{WWW: fx("home_no_link.html"), hca.SESIONES: sessions}))
+        self.assertEqual(inner.asked[:3], [WWW, hca.SESIONES, LISTING])
+        self.assertEqual(r["listing_url"], LISTING)
+        self.assertEqual(len(r["sesiones_links"]), 2)
 
     def test_a_script_listing_is_unparsed(self):
         r, inner, *_ = run(full_site(**{LISTING: fx("listing_script.html")}))
