@@ -13,7 +13,10 @@
   "https://legis.senado.leg.br/sdleg-getter/dadosabertos/documento/d8d65e5e-2463-47f8-acff-d87fb04e3b00": "2cde4e2052d2",
   "https://legis.senado.leg.br/dadosabertos/processo/emenda?codigoMateria=171683": "864fd1b91b76",
   "https://legis.senado.leg.br/sdleg-getter/dadosabertos/documento/1e93b878-ed2f-4465-a3ef-96f272e0e75b": "ef8c6bec3f95",
-  "https://dadosabertos.camara.leg.br/api/v2/votacoes/2357053-119": "077098781141"
+  "https://dadosabertos.camara.leg.br/api/v2/votacoes/2357053-119": "077098781141",
+  "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2357053/relacionadas": "dcbd4b5afaae",
+  "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2371217": "505d13677aae",
+  "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2292726": "ee0e30933174"
  },
  "rows": {
   "camara-2613731-47": {
@@ -74,7 +77,8 @@
    "description": "Rejeitada a Emenda nº 5 do Senado Federal. Sim: 176; não: 265; abstenção: 1; total: 442.",
    "bill_key": "PLP 93/2023",
    "senado_codigo": 157826,
-   "title": "Rejeitada a Emenda nº 5 do Senado Federal. Sim: 176; não: 265; abstenção: 1; total: 442. (PLP 93/2023)"
+   "title": "Rejeitada a Emenda nº 5 do Senado Federal. Sim: 176; não: 265; abstenção: 1; total: 442. (PLP 93/2023)",
+   "camara_id": 2357053
   }
  },
  "expected": {
@@ -115,9 +119,11 @@
    "gap": null
   },
   "camara-2357053-119": {
-   "status": "unreadable",
-   "labels": [],
-   "gap": "could not read amendment text (votação 2357053-119: 0 proposição(ões) EMS 5 among the vote's objetosPossiveis)"
+   "status": "ok",
+   "labels": [
+    "Emenda nº 5 do Senado Federal"
+   ],
+   "gap": null
   }
  }
 }

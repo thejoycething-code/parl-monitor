@@ -19,7 +19,7 @@ class SpeechPlanTests(unittest.TestCase):
         client = mock.Mock()
         client.get_text.side_effect = br_chamber.FetchError("u", "f", "s", 1, "stop")
         run = mock.Mock(since="2012-01-01", today="2026-10-23", until="2012-12-31", client=client)
-        br_chamber.speeches(run)
+        br_chamber.camara_speeches(run)
         urls = [c[0][0] for c in client.get_text.call_args_list]
         self.assertIn(br_chamber._br("2012-12-31"), urls[0])
         self.assertFalse(any(br_chamber._br("2026-10-23") in u for u in urls))
@@ -32,7 +32,7 @@ class SpeechPlanTests(unittest.TestCase):
         client = mock.Mock()
         client.get_text.side_effect = br_chamber.FetchError("u", "f", "s", 1, "timed out")
         run = mock.Mock(since="2026-01-01", today="2026-11-13", until="2026-12-31", client=client)
-        br_chamber.speeches(run)
+        br_chamber.camara_speeches(run)
         urls = [c[0][0] for c in client.get_text.call_args_list]
         self.assertEqual(len(urls), 12)
         self.assertIn("dataIni=" + br_chamber._br("2026-01-01"), urls[-1])

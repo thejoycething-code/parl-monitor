@@ -17,8 +17,12 @@ stored vote rows and the outcome measured live:
                       (the Senate's list of the MPV's emendas is trimmed to
                       numbers 1, 2 and 101-103 of its 428)
   senado-7099         "Emenda nº 2 ao PLP 18/2021, destacada" -> read
-  camara-2357053-119  "Rejeitada a Emenda nº 5 do Senado Federal" -> a gap: the
-                      Senate's amendments are not among the Câmara's objects
+  camara-2357053-119  "Rejeitada a Emenda nº 5 do Senado Federal": the Senate's
+                      amendments are not among the Câmara's objects; read since
+                      13 November 2026 from the bill's one EMS proposição
+                      (2371217, among PLP 93/2023's relacionadas), whose paper
+                      holds every amendment under "Emenda nº N" (captured from
+                      the Mini that day, branch claude/br-senado-probe)
 """
 
 import os
@@ -109,6 +113,28 @@ class BrazilReaderTests(unittest.TestCase):
         row = self.rows["camara-2447259-99"]
         lk = self.reader.fetch(row, self.reader.refs(row))
         self.assertEqual([t["purpose"] for t in lk.texts], [""])
+
+    def test_a_senate_amendment_comes_from_the_bills_ems_paper(self):
+        row = self.rows["camara-2357053-119"]
+        lk = self.reader.fetch(row, self.reader.refs(row))
+        text = lk.texts[0]
+        self.assertTrue(text["purpose"].startswith("(Corresponde"))
+        self.assertNotIn("Emenda nº 6", text["text"])
+        self.assertTrue(text["url"].endswith("codteor=2292726"))
+
+
+class EmsSectionTests(unittest.TestCase):
+    PAPER = ("Emendas do Senado ao PL\n   Emenda nº 1\nDê-se ao art. 1º ...\n"
+             "      EMENDA Nº 2   \n(Corresponde à Emenda nº 9 – CAE)\nSuprima-se o art. 3º.\n"
+             "Senado Federal, em 22 de junho de 2023.\nSenador Rodrigo Pacheco\n")
+
+    def test_headings_in_either_case_and_the_closing_line(self):
+        self.assertEqual(br.ems_section(self.PAPER, 1), "Emenda nº 1\nDê-se ao art. 1º ...")
+        self.assertEqual(br.ems_section(self.PAPER, 2),
+                         "EMENDA Nº 2   \n(Corresponde à Emenda nº 9 – CAE)\nSuprima-se o art. 3º.")
+        self.assertIsNone(br.ems_section(self.PAPER, 3))
+        # "Emenda nº 9" inside a line is a cross-reference, never a heading.
+        self.assertIsNone(br.ems_section(self.PAPER, 9))
 
 
 if __name__ == "__main__":
