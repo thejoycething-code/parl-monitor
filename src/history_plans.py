@@ -313,8 +313,16 @@ VOTES = [
          "current members only). The first pass ran with --no-members and stored every "
          "division short of its departed members' votes (29 October 2026: 4,821); the r2 "
          "periods pull the members and --refill re-reads those days. "
-         "Never aph.gov.au or parlinfo (WAF 403).",
+         "Never aph.gov.au or parlinfo (WAF 403). The 46th and 47th were first read for the "
+         "Senate only (the puberty blocker audit, 13 October 2026), so their House days "
+         "were never read (13 November 2026 audit: no House division from 5 April 2019 to "
+         "22 July 2025); the house periods read them, members first.",
          periods=tuple(
+             Period("{0}-house".format(parl), s0, e0,
+                    ("tools/au_rollcalls.py", "--parliament", str(parl), "--chamber", "house",
+                     "--no-acts", "--budget-seconds", B), 600)
+             for parl, s0, e0 in ((47, "2022-07-26", "2025-03-28"), (46, "2019-07-02", "2022-04-11"))
+         ) + tuple(
              Period("{0}-{1}-r2".format(parl, ch), s0, e0,
                     ("tools/au_rollcalls.py", "--parliament", str(parl), "--chamber", ch,
                      "--refill", "--no-acts", "--budget-seconds", B), 600)
