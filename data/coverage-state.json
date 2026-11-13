@@ -4,15 +4,40 @@
     "reported": "2026-11-12",
     "reported_age": 12
   },
-  "feed:bill_amendments": {
-    "first": "2026-11-05",
-    "reported": "2026-11-12",
-    "reported_age": 18
+  "feed:de_agenda": {
+    "first": "2026-11-13",
+    "reported": "2026-11-13",
+    "reported_age": 12
   },
-  "feed:govuk_docs": {
-    "first": "2026-11-09",
-    "reported": "2026-11-09",
-    "reported_age": 15
+  "feed:de_amendments": {
+    "first": "2026-11-13",
+    "reported": "2026-11-13",
+    "reported_age": 12
+  },
+  "feed:de_committee_reports": {
+    "first": "2026-11-13",
+    "reported": "2026-11-13",
+    "reported_age": 12
+  },
+  "feed:de_judgments": {
+    "first": "2026-11-13",
+    "reported": "2026-11-13",
+    "reported_age": 12
+  },
+  "feed:de_petition_snapshots": {
+    "first": "2026-11-13",
+    "reported": "2026-11-13",
+    "reported_age": 12
+  },
+  "feed:de_petitions": {
+    "first": "2026-11-13",
+    "reported": "2026-11-13",
+    "reported_age": 12
+  },
+  "feed:de_vorgaenge": {
+    "first": "2026-11-13",
+    "reported": "2026-11-13",
+    "reported_age": 12
   },
   "feed:hu_committees": {
     "first": "2026-11-02",
@@ -36,33 +61,8 @@
   },
   "feed:pa_bills": {
     "first": "2026-10-23",
-    "reported": "2026-11-06",
-    "reported_age": 26
-  },
-  "feed:petition_snapshots": {
-    "first": "2026-11-05",
-    "reported": "2026-11-12",
-    "reported_age": 18
-  },
-  "feed:petitions": {
-    "first": "2026-11-05",
-    "reported": "2026-11-12",
-    "reported_age": 18
-  },
-  "feed:stats_releases": {
-    "first": "2026-11-05",
-    "reported": "2026-11-12",
-    "reported_age": 18
-  },
-  "feed:uk_petition_counts": {
-    "first": "2026-11-05",
-    "reported": "2026-11-12",
-    "reported_age": 18
-  },
-  "feed:uk_petitions": {
-    "first": "2026-11-05",
-    "reported": "2026-11-12",
-    "reported_age": 18
+    "reported": "2026-11-13",
+    "reported_age": 33
   },
   "feed:uss_people": {
     "first": "2026-11-05",
@@ -76,12 +76,12 @@
   },
   "lost:Panama weekly:pa_bills": {
     "first": "2026-10-22",
-    "reported": "2026-11-06",
-    "reported_age": 26
+    "reported": "2026-11-13",
+    "reported_age": 33
   },
-  "pipeline:Sunday pull": {
-    "first": "2026-11-05",
-    "reported": "2026-11-12",
-    "reported_age": 18
+  "pipeline:Germany weekly": {
+    "first": "2026-11-13",
+    "reported": "2026-11-13",
+    "reported_age": 12
   }
 }
