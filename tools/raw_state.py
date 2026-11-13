@@ -123,6 +123,9 @@ PARTIAL = os.path.join(ROOT, "data", ".raw-partial.json")
 # 2026, Chris's efficiency list: today's folder went up whole 7 to 18 times a
 # day, 5.9 GB a week from the Mini's home line).
 INDEX = os.path.join(ROOT, "data", ".raw-index.json")
+# local: {abs file path: [size, mtime_ns, sha256]}, so a push hashes only the
+# files that changed (file_shas). Losing it costs one full re-hash, no more.
+STAT_CACHE = os.path.join(ROOT, "data", ".raw-stat.json")
 # A folder gathers at most this many parts; past it, the next push republishes
 # it whole (in as few parts as fit), which also drops the add-ons.
 MAX_PARTS = 32
@@ -166,16 +169,53 @@ def parts_of(meta):
         return 1
 
 
-def file_shas(path):
-    """{relative path: sha256} for every file in the folder."""
+def file_shas(path, cache=None):
+    """{relative path: sha256} for every file in the folder. With `cache`
+    ({abs path: [size, mtime_ns, sha]}, load_stat_cache), a file whose size
+    and modification time are unchanged keeps its recorded sha instead of
+    being read again (13 November 2026, Chris: "Build all": every push
+    re-hashed all 30 kept days, gigabytes, to find the one that changed;
+    since #627 an unchanged re-read leaves the file and its mtime alone)."""
     out = {}
     for rel in _files(path):
+        full = os.path.join(path, rel)
+        st = os.stat(full)
+        hit = cache.get(full) if cache is not None else None
+        if hit and hit[0] == st.st_size and hit[1] == st.st_mtime_ns:
+            out[rel] = hit[2]
+            continue
         fh = hashlib.sha256()
-        with open(os.path.join(path, rel), "rb") as handle:
+        with open(full, "rb") as handle:
             for chunk in iter(lambda: handle.read(1 << 20), b""):
                 fh.update(chunk)
         out[rel] = fh.hexdigest()
+        if cache is not None:
+            cache[full] = [st.st_size, st.st_mtime_ns, out[rel]]
     return out
+
+
+def stat_cache_path():
+    """Beside the add-on index, so a copy (or a test) that moves one moves both."""
+    return os.path.join(os.path.dirname(INDEX), os.path.basename(STAT_CACHE))
+
+
+def load_stat_cache(path=None):
+    try:
+        with open(path or stat_cache_path(), encoding="utf-8") as handle:
+            data = json.load(handle)
+        return data if isinstance(data, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def save_stat_cache(cache, path=None):
+    """Keep only the entries for files still on disk, written atomically."""
+    path = path or stat_cache_path()
+    live = {k: v for k, v in cache.items() if os.path.exists(k)}
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as handle:
+        json.dump(live, handle)
+    os.replace(tmp, path)
 
 
 def digest_of(files, path):
@@ -836,6 +876,7 @@ def push(log=print):
     held = _held()
     partial = load_partial()
     index = load_index()
+    stats = load_stat_cache()
     published = unchanged = merged = oversized = indexed = part_kept = addons = 0
     now = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
     run = os.environ.get("GITHUB_RUN_ID") and "run " + os.environ["GITHUB_RUN_ID"] or "local"
@@ -857,7 +898,7 @@ def push(log=print):
                     and local_sizes(path) == rec.get("files")):
                 part_kept += 1
                 continue
-            files = file_shas(path)
+            files = file_shas(path, stats)
             digest, n, size = digest_of(files, path)
             if n == 0:
                 continue
@@ -889,7 +930,7 @@ def push(log=print):
                         log("  {0}: merged {1} published file(s) in before uploading".format(
                             folder, added))
                     merged += 1
-                    files = file_shas(path)
+                    files = file_shas(path, stats)
                     digest, n, size = digest_of(files, path)
                 else:
                     log("  [gap] {0}: could not download the published copy to merge; "
@@ -971,6 +1012,10 @@ def push(log=print):
             log("  {0}: published ({1} files, {2:.1f} MB)".format(folder, n, size / 1e6))
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
+        try:
+            save_stat_cache(stats)
+        except OSError as exc:
+            log("  [warn] could not save the raw file cache: {0}".format(exc))
     write_sidecar(side)
     save_index({k: v for k, v in index.items() if k in side["folders"]})
     keep_days = keep_days_env()

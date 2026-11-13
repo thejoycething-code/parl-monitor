@@ -958,3 +958,34 @@ class RetentionTests(RawReleaseFixture):
         got = rs.prune_local(side, partial, 30, today=datetime.date(2026, 11, 12), log=lambda *a: None)
         self.assertEqual(got, (0, 0))
         self.assertEqual(len(self.names("2026-09-20")), 4)
+
+
+class StatCacheTests(unittest.TestCase):
+    """13 November 2026: a push re-hashed every kept day; now only changed files."""
+
+    def test_unchanged_file_is_not_read_again(self):
+        d = tempfile.mkdtemp()
+        with open(os.path.join(d, "a.json.gz"), "wb") as h:
+            h.write(b"one")
+        cache = {}
+        first = rs.file_shas(d, cache)
+        full = os.path.join(d, "a.json.gz")
+        self.assertIn(full, cache)
+        cache[full][2] = "recorded"          # a hit returns the record, unread
+        self.assertEqual(rs.file_shas(d, cache)["a.json.gz"], "recorded")
+        with open(full, "wb") as h:          # a change in size is read again
+            h.write(b"three")
+        again = rs.file_shas(d, cache)
+        self.assertNotEqual(again["a.json.gz"], "recorded")
+        self.assertNotEqual(again["a.json.gz"], first["a.json.gz"])
+
+    def test_saved_cache_drops_files_no_longer_there(self):
+        d = tempfile.mkdtemp()
+        path = os.path.join(d, ".raw-stat.json")
+        keep = os.path.join(d, "k")
+        open(keep, "w").close()
+        rs.save_stat_cache({keep: [0, 1, "x"], os.path.join(d, "gone"): [0, 1, "y"]}, path)
+        self.assertEqual(list(rs.load_stat_cache(path)), [keep])
+
+    def test_cache_lives_beside_the_index(self):
+        self.assertEqual(os.path.dirname(rs.stat_cache_path()), os.path.dirname(rs.INDEX))
