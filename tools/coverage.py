@@ -847,7 +847,7 @@ FEEDS = [
     # column.
     ("co_bills", "last_seen", 7, 4, "Cámara and Senate bill registers (Colombia weekly)"),
     ("co_members", "last_seen", 7, 4, "Cámara attendance roster and Senate roll-call names (Colombia weekly)"),
-    ("co_divisions", "last_seen", 7, 4, "Senate published roll calls, frozen at 2024-09-25 (Colombia weekly)"),
+    ("co_divisions", "last_seen", 7, 4, "Senate roll calls: open data to 2024-09-25, then the Gaceta's plenary actas, months late (Colombia weekly)"),
     # X8/CO4 (10 October 2026): the exhortations file is re-read whole and
     # every row re-stamped each run (tools/co_courts.py).
     ("co_rulings", "last_seen", 7, 4, "Corte Constitucional exhortations, datos.gov.co (Colombia weekly)"),
@@ -1456,6 +1456,11 @@ EXEMPT = {
 # get no heartbeat expectation. They still stamp one when they run, which
 # is what makes the clobber check work for them too.
 ON_DEMAND = {
+    "Colombia Gaceta backfill": "Mac Mini only (jobs/co-gaceta-backfill.sh, nightly "
+                                "20:45, 13 November 2026): reads the Senate plenary "
+                                "actas in the Gaceta del Congreso that the Colombia "
+                                "weekly finds; a night with nothing owed publishes "
+                                "nothing, so no cadence is expected.",
     "EU second pass": "Mac Mini only (jobs/eu-second-pass.sh, Saturdays 17:00 "
                       "after the EU weekly, 25 October 2026): re-asks the EU "
                       "reads a refused or failed morning run left empty; a week "

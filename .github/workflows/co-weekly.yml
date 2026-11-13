@@ -131,7 +131,7 @@ jobs:
           {
             echo "## Colombia weekly"
             echo '```'
-            grep -hE "co-rollcalls:|co-agenda:|member-intel co:|store:|\[gap\]" /tmp/co-weekly.log 2>/dev/null | head -25 || echo "(no summary lines)"
+            grep -hE "co-rollcalls:|co-gaceta:|co-agenda:|member-intel co:|store:|\[gap\]" /tmp/co-weekly.log 2>/dev/null | head -25 || echo "(no summary lines)"
             echo '```'
             TOTAL=$({ grep -hc "\[gap\]" /tmp/co-weekly.log 2>/dev/null \
                       || true; } | awk '{s+=$1} END {print s+0}')
