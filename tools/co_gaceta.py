@@ -802,7 +802,7 @@ def _camara_file(conn, raw, year, number, today, dry_run, save_ocr=None):
     cam.save_registers(conn, gaceta_key(year, number), registers, today)
     known = cam.all_registers(conn)
     ros = cam.roster(conn, known)
-    print("  {0} image(s) read, {1} register(s){2}; roster {3} names ({4} learned)".format(
+    print("  {0} image(s) read, {1} register(s){2}; roster {3} names ({4} newly learned, not yet in co_members)".format(
         len(texts), len(registers), " (image cap hit)" if capped else "", len(ros.keys), len(ros.learned)))
     for reg in known:
         if not reg["gaceta_key"] == gaceta_key(year, number):
