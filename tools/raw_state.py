@@ -722,6 +722,7 @@ def pull(log=print, since_days=None, today=None, include=None, feeds=None):
     partial = load_partial()
     keep_days = keep_days_env()
     partial_files = 0
+    mismatched = []
     tmp = tempfile.mkdtemp(prefix="raw-pull-")
     try:
         for folder in whole + filtered:
@@ -738,8 +739,16 @@ def pull(log=print, since_days=None, today=None, include=None, feeds=None):
             try:
                 dest = _fetch_verified(folder, meta, tmp, log)
             except ValueError as exc:
-                log(str(exc))
-                return 1
+                # ONE BAD FOLDER IS A GAP, NOT THE RUN'S (13 November 2026). On
+                # 8 November the Germany weekly stopped 45 seconds in because
+                # member-photos' asset and sidecar disagreed (an upload read
+                # between its asset and its pointer commit), and with no GitHub
+                # schedule behind it Germany went a fortnight without a run. The
+                # folder is left as it was and not held, so a push merges the
+                # published copy in before it uploads anything (never a clobber).
+                log("  [gap] {0}; the rest of the archive is pulled".format(exc))
+                mismatched.append(folder)
+                continue
             if dest is None:
                 continue
             try:
@@ -781,6 +790,9 @@ def pull(log=print, since_days=None, today=None, include=None, feeds=None):
         "{3}; {4}.".format(fetched, kept, len(local_folders()),
                             ", {0} file(s) held from older folders by feed".format(partial_files)
                             if filtered else "", disk_free_line()))
+    if mismatched:
+        log("  [gap] {0} folder(s) not pulled (asset and sidecar disagree): {1}; the next "
+            "pull tries again".format(len(mismatched), ", ".join(mismatched)))
     print_df(log)
     return 0
 
