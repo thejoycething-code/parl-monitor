@@ -12,6 +12,11 @@ the question and result of the divisions on our ground) for one earlier
 year, and nothing else of the states job, so the backfill's single-writer
 guard (tests/test_sqlite_lock.py) only has to vouch for that reader.
 
+--reread-before DATE reads again the year's sitting days last read before
+DATE: the r2 periods re-read 2010-2015, which the first pass read under a
+parser that missed every division of the older table of contents (13
+November 2026). Days read on or after DATE are kept, so a budget cut resumes.
+
 Exit 3 when the year was stored with gaps (a budget cut included: the next
 run reads only the days not yet stored), as the other collectors.
 """
@@ -38,10 +43,19 @@ def main(argv=None):
     ap.add_argument("--raw-dir", help="raw archive directory (default data/raw)")
     ap.add_argument("--budget-seconds", type=float, default=aus.BUDGET_S)
     ap.add_argument("--date", help="ISO date to stamp the run with (tests)")
+    ap.add_argument("--reread-before", metavar="DATE",
+                    help="read again the days of the year last read before DATE")
     args = ap.parse_args(argv)
     today = args.date or datetime.date.today().isoformat()
     tax = aus.load_taxonomy(None)
     conn = db.init_db(db.connect(args.db))
+    if args.reread_before:
+        n = conn.execute("DELETE FROM aus_hansard_days WHERE state='nsw' AND date BETWEEN ? AND ? "
+                         "AND read_on < ?", ("{0}-01-01".format(args.year),
+                                             "{0}-12-31".format(args.year),
+                                             args.reread_before)).rowcount
+        conn.commit()
+        print("au-nsw-history {0}: {1} sitting day(s) to read again".format(args.year, n))
     try:
         r, t, d, o, g = aus.pull_nsw(conn, aus.make_client(args.raw_dir), today, tax,
                                      drain.Budget(args.budget_seconds), [args.year])

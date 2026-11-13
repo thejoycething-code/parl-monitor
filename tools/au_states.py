@@ -461,9 +461,30 @@ def parse_nsw_year(data):
     return out
 
 
+def _open(tag):
+    """An opening tag with or without attributes: NSW Hansard before 2016
+    writes <division pos="240"> where later years write <division> (13
+    November 2026: 2010-2015 read 669 sitting days and found no division)."""
+    return r"<{0}(?:\s[^>]*)?>".format(re.escape(tag))
+
+
 def _texts(block, tag):
-    m = re.search(r"<{0}>(.*?)</{0}>".format(tag), block, re.S)
+    m = re.search(r"{0}(.*?)</{1}>".format(_open(tag), re.escape(tag)), block, re.S)
     return m.group(1) if m else ""
+
+
+def _all(block, tag):
+    return re.findall(r"{0}(.*?)</{1}>".format(_open(tag), re.escape(tag)), block, re.S)
+
+
+def _voter(block):
+    """A voter's id, or 'name:<name>' where the file gives id 0 and a name
+    ('Mr Anderson', NSW Hansard before 2016); store_nsw_day resolves names."""
+    mid = fold(_texts(block, "id"))
+    if mid and mid != "0":
+        return mid
+    name = fold(_texts(block, "name"))
+    return "name:" + name if name else None
 
 
 def _division(block):
@@ -472,10 +493,10 @@ def _division(block):
     for side, member, vote in (("ayes", "aye", "aye"), ("noes", "noe", "no")):
         part = _texts(block, side)
         count = re.search(r"<count>(\d+)</count>", part)
-        ids = re.findall(r"<{0}>\s*<id>(\d+)</id>".format(member), part)
+        ids = [v for v in (_voter(b) for b in _all(part, member)) if v]
         out[side] = int(count.group(1)) if count else len(ids)
         out["votes"] += [(i, vote) for i in ids]
-    pairs = re.findall(r"<pair>\s*<id>(\d+)</id>", _texts(block, "pairs"))
+    pairs = [v for v in (_voter(b) for b in _all(_texts(block, "pairs"), "pair")) if v]
     out["pairs"] = len(pairs) // 2
     out["votes"] += [(i, "pair") for i in pairs]
     return out
@@ -488,33 +509,37 @@ def parse_nsw_toc(text):
     date = iso10(_texts(text, "date"))
     chamber = fold(_texts(text, "chamber"))
     talkers = {}
-    for m in re.finditer(r"<talker>(.*?)</talker>", text, re.S):
-        t = m.group(1)
+    for t in _all(text, "talker"):
         mid = fold(_texts(t, "id"))
         name = fold(_texts(t, "name"))
-        if mid and name:
+        if mid and mid != "0" and name:
             talkers[mid] = (name, fold(_texts(t, "electorate")) or None)
     topics = []
-    for proc in re.findall(r"<proceeding>(.*?)</proceeding>", text, re.S):
+    for proc in _all(text, "proceeding"):
         pname = fold(_texts(_texts(proc, "proceedinginfo"), "text"))
-        for m in re.finditer(r'<topic uid="([^"]+)"[^>]*>(.*?)</topic>', proc, re.S):
+        for m in re.finditer(r'<topic\s[^>]*?uid="([^"]+)"[^>]*>(.*?)</topic>', proc, re.S):
             uid, body = m.group(1), m.group(2)
             info = _texts(body, "topicinfo")
-            bills = [(i, fold(t)) for i, t in re.findall(
-                r'<text id="(\d+)" type="Bill">(.*?)</text>', info, re.S)]
-            heads = [fold(t) for t in re.findall(r'<text[^>]*type="(?!Bill)[^"]*"[^>]*>(.*?)</text>',
-                                                 info, re.S)]
-            heads += [fold(t) for t in re.findall(r"<text>(.*?)</text>", info, re.S)]
+            bills, heads = [], []
+            for attrs, t in re.findall(r"<text(\s[^>]*)?>(.*?)</text>", info, re.S):
+                attrs = attrs or ""
+                bid = re.search(r'\bid="(\d+)"', attrs)
+                if re.search(r'\btype="Bill"', attrs) and bid:
+                    bills.append((bid.group(1), fold(t)))
+                else:
+                    # A bill with no id (before 2016) is heard by its title.
+                    heads.append(fold(t))
             stages, divisions = [], []
-            for sp in re.findall(r"<subproceeding>(.*?)</subproceeding>", body, re.S):
+            for sp in _all(body, "subproceeding"):
                 sname = fold(_texts(_texts(sp, "subproceedinginfo"), "text"))
                 if sname:
                     stages.append(sname)
-                for d in re.findall(r"<division>(.*?)</division>", sp, re.S):
+                for d in _all(sp, "division"):
                     divisions.append(dict(_division(d), stage=sname or None))
             # A division straight under the topic (no subproceeding).
-            rest = re.sub(r"<subproceeding>.*?</subproceeding>", "", body, flags=re.S)
-            for d in re.findall(r"<division>(.*?)</division>", rest, re.S):
+            rest = re.sub(r"{0}.*?</subproceeding>".format(_open("subproceeding")), "", body,
+                          flags=re.S)
+            for d in _all(rest, "division"):
                 divisions.append(dict(_division(d), stage=None))
             topics.append({"uid": uid, "proceeding": pname, "bills": bills,
                            "heading": "; ".join(h for h in heads if h) or None,
@@ -545,6 +570,7 @@ def store_nsw_day(conn, tax, toc, today, toc_id):
             "chamber=excluded.chamber, last_seen=MAX(aus_members.last_seen, excluded.last_seen)",
             ("nsw:" + mid, "nsw", name, electorate, chamber, date, date))
     touched, ndiv, ours = set(), 0, 0
+    resolve = nsw_name_resolver(conn, toc["talkers"], chamber, date)
     for t in toc["topics"]:
         keys = []
         for bid, title in t["bills"]:
@@ -590,13 +616,96 @@ def store_nsw_day(conn, tax, toc, today, toc_id):
                  aus.dumps(terms), today))
             conn.execute("DELETE FROM aus_votes WHERE division_key=?", (dkey,))
             conn.executemany("INSERT OR IGNORE INTO aus_votes (division_key, member_key, vote) "
-                             "VALUES (?,?,?)", [(dkey, "nsw:" + m, v) for m, v in d["votes"]])
+                             "VALUES (?,?,?)", [(dkey, "nsw:" + resolve(m), v)
+                                                for m, v in d["votes"]])
             ours += on_our_ground(areas)
     conn.execute("INSERT INTO aus_hansard_days (state, date, chamber, toc_id, draft, read_on, topics) "
                  "VALUES (?,?,?,?,?,?,?) ON CONFLICT(state, date, chamber) DO UPDATE SET "
                  "toc_id=excluded.toc_id, read_on=excluded.read_on, topics=excluded.topics",
                  ("nsw", date, chamber, toc_id, None, today, len(toc["topics"])))
     return len(touched), ndiv, ours
+
+
+HONORIFICS = {"the", "hon", "mr", "mrs", "ms", "miss", "dr", "prof", "sir", "dame", "rev"}
+FEMININE = {"mrs", "ms", "miss", "dame"}
+
+
+def _name_parts(name):
+    """(honorific set, surname-first tokens) of 'The Hon. TROY GRANT', 'Mr Grant'."""
+    toks = [t for t in re.split(r"[\s.]+", fold(name or "").lower()) if t]
+    hons = {t for t in toks if t in HONORIFICS}
+    return hons, [t for t in toks if t not in HONORIFICS]
+
+
+def _sex(hons):
+    return "f" if hons & FEMININE else "m" if "mr" in hons else None
+
+
+def nsw_name_resolver(conn, talkers, chamber, date):
+    """member id for a voter the file names but does not number (before 2016:
+    '<aye><id>0</id><name>Mr Anderson</name>'). The day's speakers first, then
+    the members already met in that House; a name matches when its words end
+    the member's name, and a woman's honorific never matches 'Mr' or the
+    reverse. A name that matches no one, or more than one member who sat on
+    the day, stays 'name:<name>' (resolve_nsw_named_votes tries again once
+    more of the year is read)."""
+    pool = {}
+    for mid, (name, _e) in talkers.items():
+        pool[mid] = (name, None, None, True)
+    for mid, name, first, last in conn.execute(
+            "SELECT member_key, name, first_seen, last_seen FROM aus_members "
+            "WHERE state='nsw' AND chamber=?", (chamber,)).fetchall():
+        mid = mid.split(":", 1)[1]
+        if mid not in pool and not mid.startswith("name:"):
+            pool[mid] = (name, first, last, False)
+
+    def resolve(voter):
+        if not voter.startswith("name:"):
+            return voter
+        hons, want = _name_parts(voter[5:])
+        if not want:
+            return voter
+        sex = _sex(hons)
+        found = []
+        for mid, (name, first, last, today_) in pool.items():
+            h, toks = _name_parts(name)
+            if toks[-len(want):] != want:
+                continue
+            if sex and _sex(h) and _sex(h) != sex:
+                continue
+            found.append((mid, today_, (first or "") <= date <= (last or "9999")))
+        for pick in (lambda f: f[1], lambda f: f[2], lambda f: True):
+            hit = [f[0] for f in found if pick(f)]
+            if len(set(hit)) == 1:
+                return hit[0]
+            if len(set(hit)) > 1:
+                return voter
+        return voter
+    return resolve
+
+
+def resolve_nsw_named_votes(conn):
+    """Give an id to votes stored under a name ('nsw:name:Mr Anderson') now
+    that more sitting days, and so more members, have been read. Returns how
+    many votes are still unnamed."""
+    rows = conn.execute(
+        "SELECT v.division_key, v.member_key, v.vote, d.chamber, d.date FROM aus_votes v "
+        "JOIN aus_divisions d ON d.division_key = v.division_key "
+        "WHERE v.member_key LIKE 'nsw:name:%'").fetchall()
+    left = 0
+    cache = {}
+    for dkey, mkey, vote, chamber, date in rows:
+        k = (chamber, date)
+        if k not in cache:
+            cache[k] = nsw_name_resolver(conn, {}, chamber, date)
+        got = cache[k](mkey[4:])
+        if got.startswith("name:"):
+            left += 1
+            continue
+        conn.execute("DELETE FROM aus_votes WHERE division_key=? AND member_key=?", (dkey, mkey))
+        conn.execute("INSERT OR IGNORE INTO aus_votes (division_key, member_key, vote) VALUES (?,?,?)",
+                     (dkey, "nsw:" + got, vote))
+    return left
 
 
 def _store_nsw_bill(conn, tax, b, today, stage, stage_date, chamber, sitting=None):
@@ -705,6 +814,10 @@ def pull_nsw(conn, client, today, tax, budget, years=None):
         ndiv += n
         ours += o
         conn.commit()
+    unnamed = resolve_nsw_named_votes(conn)
+    if unnamed:
+        print("  NSW: {0} vote(s) name a member no sitting day has numbered yet "
+              "(kept under the name; resolved as more days are read)".format(unnamed))
     gaps += pull_nsw_fragments(conn, client, today, budget)
     _read(conn, "nsw", today, read, "ok" if not gaps else "gaps")
     conn.commit()
