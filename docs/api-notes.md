@@ -1754,3 +1754,31 @@ payloads; the list pages are never archived). tools/pull_sis.py now replays
 the newest archived day's reads when the list cannot be read at all
 (`--from-raw <day dir>` does it by hand), so uk_sis keeps the instruments as
 of that day instead of nothing.
+
+## The Belgian Chamber's plenary record: three layouts the readers missed (13 November 2026)
+
+Measured on the archived records of the 52nd to 56th legislatures (950 files
+from the published raw archive):
+
+- The PROVISIONAL record (Voorlopig Verslag) opens with a table of contents
+  that names the annex, "DETAIL VAN DE NAAMSTEMMINGEN 107 DÉTAIL DES VOTES
+  NOMINATIFS 107", before any business. tools/be_rollcalls.py split the record
+  at the first such heading, so the body was empty and every vote of sittings
+  56/144 to 56/148 was "in the annex but not the body" (no outcome, no
+  dossier). The annex now starts at the first heading no vote mark follows.
+- When the chair speaks French the vote mark is printed the other way round,
+  "(Vote/stemming 5)", and its counts French first, "Oui 110 Ja Non 0 Nee";
+  "(Stemming/vote (2)" and "(Stemming/vote 25 F Tot." (a language-group table
+  with no closing bracket) occur too, and a count can be cancelled, "Le
+  comptage est annulé (n° 6)". With these, 260 of the 273 "annex but not the
+  body" votes are read; the 13 left are named in the annex only.
+- From 2024 the Word export opens with a style sheet longer than 200,000
+  characters, so tools/be_chamber.py, which looked for the date only before
+  it, read 55/284 and 55/295 as "no record" and the 55th's speeches stopped
+  at the first sitting. A few 52nd records break the French month ("13 d É
+  cembre 2007"); the Dutch heading is read then (51 divisions had no date).
+- The QRVA search for legislature 55 answered "Pas de résultat" to every
+  45-day slice asked with "(accepted)<in>STATUS_SL", the filter the current
+  legislature is asked with. NOT PROBED (this cloud machine is refused
+  www.lachambre.be): an earlier legislature's empty slice is now asked again
+  without the filter, and the archived "-any" replies say whether that works.

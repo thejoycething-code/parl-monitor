@@ -135,11 +135,12 @@ MAX_PARTS = 32
 # src/quotes.py, src/ingest/ni_hansard.py (niassembly_hansard-),
 # src/ca_member_derived.py (ca-committees_, ca-secleg-regs_), tools/retag_items.py
 # (eu-texts_), tools/backfill_whatson.py (whatson_), Slovakia's bill documents
-# (sk-rollcalls_doc-), and the GitHub runners' --feeds lists (committee_,
+# (sk-rollcalls_doc-), Belgium's plenary records (be-rollcalls_criv-,
+# tools/be_rollcalls.py --reparse-archived), and the GitHub runners' --feeds lists (committee_,
 # holyrood_, senedd_).
 KEEP_FEEDS = ("hansard_", "hansard-division_", "pq_", "edm_", "division_", "committee_",
               "holyrood_", "senedd_", "whatson_", "eu-texts_", "niassembly_hansard-",
-              "ca-committees_", "ca-secleg-regs_", "sk-rollcalls_doc-")
+              "ca-committees_", "ca-secleg-regs_", "sk-rollcalls_doc-", "be-rollcalls_criv-")
 # Never trimmed: the frozen fixtures the suite and the deploy read.
 KEEP_FOLDERS = ("2026-08-01", "2026-09-03")
 REPO = "thejoycething-code/parl-monitor"
