@@ -1,55 +1,14 @@
 {
- "agenda": [
-  {
-   "areas": [
-    8
-   ],
-   "body": "Câmara, Comissão de Desenvolvimento Urbano",
-   "time": "10:00",
-   "title": "Dá nova redação ao art. 8º da Lei nº 14.620, de 13 de julho de 2023 (Dispõe sobre o Programa Minha Casa, Minha Vida), para incluir líderes religiosos com reconhecida atuação comunitária entre os grupos prioritários de atendimento no Programa Minha Casa, Minha Vida.",
-   "url": "https://www.camara.leg.br/evento-legislativo/83166",
-   "watched": false
-  },
-  {
-   "areas": [
-    7
-   ],
-   "body": "Câmara, Comissão de Cultura",
-   "time": "13:30",
-   "title": "Autoriza a destinação de recursos oriundos de sites, redes sociais e plataformas digitais de entes públicos aos Fundos de Cultura.",
-   "url": "https://www.camara.leg.br/evento-legislativo/83167",
-   "watched": false
-  },
-  {
-   "areas": [
-    5
-   ],
-   "body": "Câmara, Comissão de Cultura",
-   "time": "13:30",
-   "title": "Inscreve Xica Manicongo, a primeira travesti brasileira, no Livro dos Heróis e Heroínas da Pátria.",
-   "url": "https://www.camara.leg.br/evento-legislativo/83167",
-   "watched": false
-  },
-  {
-   "areas": [
-    14
-   ],
-   "body": "Câmara, Comissão de Previdência, Assistência Social, Infância, Adolescência e Família",
-   "time": "14:00",
-   "title": "Altera a da Lei nº 13.756, de 12 de dezembro de 2018, para destinar percentual do produto da arrecadação dos operadores da loteria de apostas de quota fixa para o Fundo Nacional de Assistência Social - FNAS.",
-   "url": "https://www.camara.leg.br/evento-legislativo/83181",
-   "watched": false
-  }
- ],
+ "agenda": null,
  "cc": "br",
- "date": "2026-11-11",
+ "date": "2026-11-12",
  "debates": [],
- "documents": 10,
+ "documents": 3,
  "gaps": [],
  "key": null,
  "key_speakers": 5,
  "live": false,
  "published": true,
- "read_at": "2026-11-12T03:03",
+ "read_at": "2026-11-13T08:33",
  "source": "Senate shorthand notes (notas taquigráficas, legis.senado.leg.br/dadosabertos)"
 }
