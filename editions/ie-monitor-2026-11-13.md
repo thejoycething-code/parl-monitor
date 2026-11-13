@@ -47,7 +47,7 @@
 - **The Oireachtas recorded no division on our ground this week.** The Dáil last divided on 2026-11-11, the Seanad on 2026-11-03.
 - **[2]** [Broadcasting (Amendment) Bill 2026](https://www.oireachtas.ie/en/bills/bill/2026/54/): seanad committee stage.
 - · [Criminal Justice (Unborn Victims of Crime) Bill 2026](https://www.oireachtas.ie/en/bills/bill/2026/108/): dáil second stage.
-- **Debate:** 14 member(s) spoke on our ground in 5 debate(s); the most in Strategic Lawsuits against Public Participation Bill 2026 (Seanad, 2026-11-10).
+- **Debate:** 15 member(s) spoke on our ground in 6 debate(s); the most in Strategic Lawsuits against Public Participation Bill 2026 (Seanad, 2026-11-10).
 - **Questions:** 2 parliamentary question(s) on our ground of 3,370 asked.
 
 ### Dates that matter
@@ -60,7 +60,7 @@
 - **[2]** **Dáil**, [division](https://www.oireachtas.ie/en/debates/vote/dail/34/2026-10-21/232/) 2026-10-21: [Non-Binary and Intersex Recognition Bill 2026](https://www.oireachtas.ie/en/bills/bill/2026/92/), Question put. **Lost** 63-87 (Tá-Níl); FF 0-42, FG 0-31, SF 36-0, Lab 9-0, SD 11-0, II 0-3, PBP-S 3-0, Aontú 0-2, GP 1-0, RDR 1-0, Ind 2-9. *Areas: Sex based rights (matched on bill only).*
   - *Non-binary legal recognition and civil registration changes would extend gender self-identification and affect sex-based legal categories.*
 
-### Debate this week (14 member(s) in 5 debate(s))
+### Debate this week (15 member(s) in 6 debate(s))
 
 *Members whose own words in a debate matched our ground, or who spoke at length in a debate on a bill or motion whose own title is on our ground (docs/ireland-scope.md has the rule). An excerpt of what they said, never the speech; the debate is at the link.*
 
@@ -76,6 +76,8 @@
   - Carol Nolan (Ind): "The Road Traffic (Amendment) (Jax's Law) Bill 2026, introduced earlier this year excludes children before 23 weeks gestation and, unfortunately, dehumanises the unborn child by affirming that "the provisions of this Act shall not be construed to confer personhood on any unborn child". I do not beli…"
 - · **Dáil**, 2026-11-11, [Short-Term Letting and Tourism Bill 2026](https://www.oireachtas.ie/en/bills/bill/2026/101/) ([debate](https://www.oireachtas.ie/en/debates/debate/dail/2026-11-11/18/)): 1 member(s) on our ground: Peter Burke (FG). *Areas: Free speech, privacy and civil liberties (matched on own words).*
   - Peter Burke (FG): "It will go into an enforcement regime in respect of people who have registered and are not planning-compliant. To address Deputy Michael Collins's point, if someone does not have planning and they are going on to register with Fáilte Ireland, there is a box they should tick saying they are in the p…"
+- · **Dáil**, 2026-11-12, [Non-Fatal Offences against the Person (Amendment) (Spiking) Bill 2023](https://www.oireachtas.ie/en/bills/bill/2023/45/) ([debate](https://www.oireachtas.ie/en/debates/debate/dail/2026-11-12/44/)): 1 member(s) on our ground: Jim O'Callaghan (FF). *Areas: Sex based rights, Prostitution, trafficking and sexual exploitation (matched on own words).*
+  - Jim O'Callaghan (FF): "We secured increased funding of €5.3 million in last month’s budget to support Cuan and services working to combat such violence, and we now have a total budget of €84 million to deal with the scourge of domestic, sexual and gender-based violence. Among other very good work, Cuan continues to lead…"
 
 ### Bills that moved this week (2)
 
@@ -157,7 +159,7 @@
 - Big dates are rows the free session judge scored 3 (0 of 0 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - **Secondary legislation:** Irish Statute Book SIs (mirrored from gov docs): read 2026-11-13, 0 in the window, 0 on our ground; Oireachtas divisions on motions about instruments (mirrored): read 2026-11-13, 4 in the window, 0 on our ground; Instrument motions scheduled on the Dáil order paper (mirrored): read 2026-11-13, 2 in the window, 0 on our ground.
 - **Collected:** 433 bills with any event since the Dáil first met (176 alive, 37 on our ground), 458 Dáil, 227 Seanad and 68 committee divisions with every member's vote and party at the vote, 389 amendment divisions read against the transcript. Last pull: 2026-11-06.
-- **Questions and debate:** 138,100 question(s) read in 103 week(s) back to 2024-11-25, 2,594 on our ground and 25,120 member speech(es) read in 103 week(s) back to 2024-11-25, 767 on our ground. Weeks are read newest first; the backfill to the Dáil's first sitting drains over runs.
+- **Questions and debate:** 138,100 question(s) read in 103 week(s) back to 2024-11-25, 2,594 on our ground and 25,134 member speech(es) read in 103 week(s) back to 2024-11-25, 768 on our ground. Weeks are read newest first; the backfill to the Dáil's first sitting drains over runs.
 - **Committee witnesses** are collected for internal use only and never shown in an edition; members' words in committee are read as debate above.
 - **Not yet collected:** bill text (PDF only), gov.ie consultations (refused from the laptop), Iris Oifigiúil (its robots.txt forbids collection); statutory instruments are in the secondary legislation line above, without their laying or annulment (the Oireachtas laid-documents list is refused by robots.txt).
 - **Migration** is matched and stored but not shown, as in every edition here.

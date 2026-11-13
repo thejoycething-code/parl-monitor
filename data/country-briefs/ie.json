@@ -51,13 +51,14 @@
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell",
    "2026-10-30 tools/country_briefs.py refreshed by the builder",
-   "2026-11-06 tools/country_briefs.py refreshed by the builder"
+   "2026-11-06 tools/country_briefs.py refreshed by the builder",
+   "2026-11-13 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "a78295ddabcbed92511b50d4e750fda517d26af543d1376b8bd31fca9cc2a785",
+  "content": "578b0230c1c788bdaaa3f8f7bb5f2714385296c3f78ba70bc46c0d580825089b",
   "generated": "2026-10-21",
   "key": "2026/76",
   "ready": false,
-  "sha": "870dbe551d46ae1beb370865ebcd082063795b4c566f00fedc42d1ea51cc779a",
+  "sha": "29b7e29b999bd09e5cf4b3d5c7ef8e391373bbb9c1921aedb6f818585dfc9cb5",
   "title": "Strategic Lawsuits against Public Participation Bill 2026"
  }
 }

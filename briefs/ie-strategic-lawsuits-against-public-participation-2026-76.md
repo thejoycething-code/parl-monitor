@@ -33,13 +33,13 @@ Freedom
 
 ### 🔒 Background / Context
 
-What: Strategic Lawsuits against Public Participation Bill 2026. Who: [CAMPAIGNER: who brought it]. The decision lies with the Houses of the Oireachtas. Where it stands: Fifth Stage (last recorded event: 2026-11-04). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Strategic Lawsuits against Public Participation Bill 2026. Who: [CAMPAIGNER: who brought it]. The decision lies with the Houses of the Oireachtas. Where it stands: Second Stage (last recorded event: 2026-11-04). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Strategic Lawsuits against Public Participation Bill 2026 (2026/76)
 - Who: [CAMPAIGNER: who brought it]; Houses of the Oireachtas
-- Stage: Fifth Stage (2026-11-04)
+- Stage: Second Stage (2026-11-04)
 - Next date: none published
 - 5CA summary: In this edition's own 5CA sheets (data/5ca/ie-5ca-*.csv, signed readings only); not copied into this brief.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -95,7 +95,7 @@ All members of the Houses of the Oireachtas (TDs and senators).
 
 ### 🔒 What is happening that we are responding to?
 
-2026-11-04: Strategic Lawsuits against Public Participation Bill 2026, stage 'Fifth Stage'.
+2026-11-04: Strategic Lawsuits against Public Participation Bill 2026, stage 'Second Stage'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -175,3 +175,4 @@ Changelog:
 - 2026-10-21 tools/country_briefs.py drafted every cell
 - 2026-10-30 tools/country_briefs.py refreshed by the builder
 - 2026-11-06 tools/country_briefs.py refreshed by the builder
+- 2026-11-13 tools/country_briefs.py refreshed by the builder
