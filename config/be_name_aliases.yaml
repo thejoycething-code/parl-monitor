@@ -5,12 +5,15 @@
 # legislature the name was printed in. A name not here and not matched stays
 # unresolved: never a guess between members.
 #
-# Left out on purpose (no member on the list is certainly them): "Dedry
-# Marie", "Dedrij Marie" (the 54th lists only Dedry Anne), "Collignon
+# Left out on purpose (no member on the list is certainly them): "Collignon
 # Christophe", "Annane Jihane", "Ramaekers Jef" (printed in 53/001 and 53/061
-# annexes, on no member list of the 50th-55th), "Van Biesen Luc", the bare
-# "Somers" of the 52nd (Bart and Ine both sat) and "Marianne" (55/031, a
-# broken line).
+# annexes, on no member list of the 50th-55th; the Chamber's register of
+# political actors, data.lachambre.be/v0/actr, has Christophe Collignon as
+# actor 4401 and Jihane Annane as 5051, ids that are not member keys, and
+# its only Jef Ramaekers, 202, sat 1968-1987) and the bare "Somers" of the
+# 52nd (Bart and Ine both sat; the register has both, 858 and 4925).
+# "Marianne" (55/031) was a parsing fault, not a name: the record prints
+# "Verhaert, Marianne", and tools/be_rollcalls.py now reads it as one name.
 #
 # Added 13 November 2026, checked against the Chamber's member lists
 # (cvlist54.cfm?legis=N) and the record that printed the name: "Flahaux
@@ -19,6 +22,13 @@
 # Van Gool is sworn in as Antwerp's first substitute for Servais
 # Verherstraeten in 53/124 and the 53rd lists that seat's member only as
 # "Van Gool Nik" (06119), the name she uses.
+#
+# Added 13 November 2026 (later): "Dedry Marie" (54/012 and on) and "Dedrij
+# Marie" (54th, June 2014) are Anne Dedry, 06813: the 54th lists no other
+# Dedry, and the Chamber's register of political actors
+# (data.lachambre.be/v0/actr?name=Dedry) has one, Anne, actor 6813, the same
+# number as her member key. "Van Biesen Luc" (53/060, vote 2) is Luk Van
+# Biesen, 01139, on the 52nd, 53rd and 54th lists; no other Van Biesen sat.
 aliases:
   - {printed: "Arens Joseph", member_key: "00866", member: "Arens Josy", seen: "53rd"}
   - {printed: "Battheu Sabien", member_key: "01032", member: "Lahaye-Battheu Sabien", seen: "53rd, 54th"}
@@ -43,3 +53,6 @@ aliases:
   - {printed: "Bauchau Marie", member_key: "06286", member: "de Coster-Bauchau Sybille", seen: "54th"}
   - {printed: "de Coster-Bauchau Marie", member_key: "06286", member: "de Coster-Bauchau Sybille", seen: "54th"}
   - {printed: "Van Gool Dominica", member_key: "06119", member: "Van Gool Nik", seen: "53rd"}
+  - {printed: "Dedry Marie", member_key: "06813", member: "Dedry Anne", seen: "54th"}
+  - {printed: "Dedrij Marie", member_key: "06813", member: "Dedry Anne", seen: "54th"}
+  - {printed: "Van Biesen Luc", member_key: "01139", member: "Van Biesen Luk", seen: "53rd"}
