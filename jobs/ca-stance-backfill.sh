@@ -4,6 +4,8 @@
 # Mini, NIGHTLY until the backlog is read and then whatever each week adds
 # (9 November 2026; Chris: "Score everything and sign off. This should be
 # automated."). Started by hand on 7 November for the empty sheets only.
+# Since 13 November 2026 the time Canada leaves goes to the stance pass of the
+# other twenty editions (tools/stance_pass.py; see THE OTHER EDITIONS below).
 #
 #   launchd: ops/launchd/net.citizengo.parlmonitor.ca-stance-backfill.plist
 #            (23:05 London nightly, JOB_TIMEOUT 5400)
@@ -87,6 +89,46 @@ while [ "$CHUNK" -gt 0 ]; do
     break
   fi
 done
+# THE OTHER EDITIONS (13 November 2026, thread "Find gaps no thread covers
+# yet"). Canada's backlog was cleared on 11 November, so most nights this job
+# now reads a handful of items and stops. The stance pass for the other
+# twenty editions (tools/stance_pass.py: US, Ireland, Australia, the EU, the
+# European and Latin American editions) was capped at STANCE_PASS_MAX (100)
+# a WEEK in the Sunday editions-session-judge, and its backlog grew from
+# 4,870 items (23 October) to 9,393 (store of 13 November, 17:43): at 100 a
+# week, 94 weeks. Chris (9 November): "scoring of all speeches should be
+# automated". So the rest of this job's 90 minutes goes to the same pass,
+# same free judge, same prompt, in its own fair order (whole speeches, then
+# passages, then questions, the countries in turn, newest first). Its
+# readings are AUTOMATIC and place a member only where no signed reading
+# does, labelled [SPEECH READING], from each country's next weekly sheets.
+# STANCE_SB=0 turns this phase off; STANCE_SB_CHUNK sets its chunk.
+SP_CHUNK="${STANCE_SB_CHUNK:-240}"
+[ "${STANCE_SB:-1}" = 0 ] && SP_CHUNK=0
+sp_left() { python3 tools/stance_pass.py --pending | sed -n 's/^ *total queueable: \([0-9]*\).*/\1/p'; }
+while [ "$rc" -eq 0 ] && [ "$SP_CHUNK" -gt 0 ]; do
+  left="$(bash tools/collector_budget.sh 100000 "$SECONDS")"
+  if [ "$left" -lt 1200 ]; then
+    echo "  stance-pass: time budget spent; the next run goes on"
+    break
+  fi
+  if python3 tools/mini_yield.py; then
+    echo "  stance-pass: another job is waiting; the next run goes on"
+    break
+  fi
+  before="$(sp_left)"
+  [ "${before:-0}" -eq 0 ] && { echo "  stance-pass: nothing left to read"; break; }
+  SESSION_JUDGE_PROMPT="$PROMPT" \
+    bash tools/session_judge.sh tools/stance_pass.py "$SP_CHUNK" 20 || { rc=1; break; }
+  after="$(sp_left)"
+  if [ "${after:-0}" -ge "${before:-0}" ]; then
+    echo "  [gap] stance-pass: a chunk read nothing (is claude signed in?); stopping"
+    rc=1
+    break
+  fi
+  echo "  stance-pass: $((before - after)) read this chunk, $after left"
+done
+
 python3 tools/ca_5ca.py --all || { echo "  [gap] the 5CA sheets failed; last week's stand"; rc=1; }
 
 python3 tools/db_state.py --push || rc=1

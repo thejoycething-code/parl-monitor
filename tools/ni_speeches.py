@@ -5,6 +5,14 @@ Official Report's open data (the history backfill, 23 October 2026: Chris,
 day: a dedicated ni_speeches table, as uk_bills_history).
 
     python3 tools/ni_speeches.py --since 2012-09-01 --until 2026-10-20 --budget-seconds 3600
+    python3 tools/ni_speeches.py --since-days 60 --budget-seconds 600   # the NI weekly step
+
+THE WEEKLY STEP (13 November 2026, thread "Find gaps no thread covers
+yet"). Until then this ran only as a history-backfill plan, which stalled on
+27 October before reaching it, so the store held NO Assembly speech at all
+while Holyrood (sp_events) and the Senedd (sd_events) carried theirs. The NI
+weekly now reads the last 60 days' sittings not yet read; the backfill still
+owns everything older.
 
 SOURCE. data.niassembly.gov.uk's hansard.asmx (keyless, the NI weekly's
 host): GetAllHansardReports_JSON lists every report with its plenary date
@@ -122,10 +130,14 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--since", default="2012-09-01")
     ap.add_argument("--until", default=None)
+    ap.add_argument("--since-days", type=int, default=None,
+                    help="read only sittings of the last N days (overrides --since)")
     ap.add_argument("--budget-seconds", type=float, default=3600)
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
     args = ap.parse_args(argv)
+    if args.since_days is not None:
+        args.since = (datetime.date.today() - datetime.timedelta(days=args.since_days)).isoformat()
     conn = db.init_db(db.connect(args.db))
     client = HttpClient(raw_dir=args.raw_dir)
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
