@@ -66,6 +66,19 @@ fi
 # speech by speech, before the edition so it carries "Said in the chamber".
 # Time-boxed, never fatal, skipped on GitHub.
 bash tools/chamber_step.sh sk "$SECONDS"
+# Positions owed since the vote pages closed (13 November 2026): the public
+# mirror github.com/zltastopa/nrsr-dochadzka holds 765 of them but declares no
+# licence (asked 7 November, its issue #1). --if-licensed asks GitHub for the
+# licence only (one request) and, until an open one appears, records one gap
+# line; the week it does, the backlog fills here (about a minute). Only after
+# a clean collector run, never fatal.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  r=0
+  python3 tools/sk_positions_mirror.py --if-licensed --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" || r=$?
+  if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+    echo "  [gap] the positions mirror step failed (exit $r)"
+  fi
+fi
 # What a vote is ON, not just its title (19 October 2026, tools/amendment_text.py):
 # for votes that only name an amendment, minority proposal or motion, the committees' joint report (spoločná správa) of the print (src/amendtext_sk.py),
 # matched with the country's taxonomy; a tier-1 term in the text's purpose adds its
@@ -181,5 +194,6 @@ python3 tools/country_debate_packs.py --cc sk \
   || echo "  [gap] debate packs failed for sk; last week's packs stand"
 # The archive before the store: a store that cites payloads the archive
 # lacks is the worse of the two failures. Both merge, never clobber.
-python3 tools/raw_state.py --push
+python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
 python3 tools/db_state.py --push
+[ -z "${RAW_PUSH_FAILED:-}" ] || exit 1

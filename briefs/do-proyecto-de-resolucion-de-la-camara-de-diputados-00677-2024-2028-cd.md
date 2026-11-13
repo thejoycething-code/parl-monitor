@@ -35,13 +35,13 @@ Life
 
 What: Proyecto de resolución de la Cámara de Diputados mediante el cual solicita al Poder Ejecutivo la adhesión y firma de la declaración del consenso de Ginebra sobre la promoción de la salud de la mujer y el fortalecimiento de la familia. Who: [CAMPAIGNER: who brought it]. The decision lies with the Cámara de Diputados. Where it stands: Perimido (last recorded event: 2020-11-23). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 137 with us, 4 against, 83 undecided or with no record (Cámara de Diputados). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Proyecto de resolución de la Cámara de Diputados mediante el cual solicita al Poder Ejecutivo la adhesión y firma de la declaración del consenso de Ginebra sobre la promoción de la salud de la mujer y el fortalecimiento de la familia. (00677-2024-2028-CD)
 - Who: [CAMPAIGNER: who brought it]; Cámara de Diputados
 - Stage: Perimido (2020-11-23)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Cámara de Diputados: PRM 170, FP 31, PLD 12, PRSC 3, DXC 2, PLR 1, ALPAIS 1, PRD 1, PQDC 1, PCR 1, PPG 1.
+- 5CA summary: 137 with us, 4 against, 83 undecided or with no record (Cámara de Diputados).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,6 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Cámara de Diputados (diputados).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 83; allies (++): 137; firm opponents (--): 4, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -90,7 +91,7 @@ All members of the Cámara de Diputados (diputados).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Cámara de Diputados: PRM 170, FP 31, PLD 12, PRSC 3, DXC 2, PLR 1, ALPAIS 1, PRD 1, PQDC 1, PCR 1, PPG 1.
+1. **Vote arithmetic:** 137 with us, 4 against, 83 undecided or with no record (Cámara de Diputados).
 2. **Earlier votes:** 2025-04-01 'Sometido a votación el desapoderamiento de la Comisión Especial, para que fuese apodera...' (Sí 110, No 0)
 3. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 4. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
@@ -151,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Five Column Analysis (Cámara de Diputados): ++ x137  + x0  0 x83  - x0  -- x4. Targets (Y): 83. The sheet is beside this file: do-proyecto-de-resolucion-de-la-camara-de-diputados-00677-2024-2028-cd-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -166,6 +167,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-21; delivery 2026-11-11 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `00677-2024-2028-CD`. Add a `bill_directions` line (direction with/against, why) to config/do_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc do --confirm-direction 00677-2024-2028-CD --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
+- 5CA: cd abortion, from CONFIRMED readings only. Readings for area 1: 8 signed, 86 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
 - Recorded votes on the bill (1), newest last:
   - 2025-04-01 cd 'Sometido a votación el desapoderamiento de la Comisión Especial, para que fuese apodera...' Sí 110, No 0
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Spanish (Latin American, Dominican Republic).
@@ -177,3 +179,4 @@ Changelog:
 - 2026-10-18 tools/country_briefs.py drafted every cell
 - 2026-10-25 tools/country_briefs.py refreshed by the builder
 - 2026-11-01 tools/country_briefs.py refreshed by the builder
+- 2026-11-13 tools/country_briefs.py refreshed by the builder

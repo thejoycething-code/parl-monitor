@@ -260,5 +260,6 @@ if [ "${IE_PUBLISH:-true}" != "true" ]; then
 fi
 # The archive before the store: a store citing payloads the archive lacks is
 # the worse of the two failures. Both merge, never clobber.
-python3 tools/raw_state.py --push
+python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
 python3 tools/db_state.py --push
+[ -z "${RAW_PUSH_FAILED:-}" ] || exit 1

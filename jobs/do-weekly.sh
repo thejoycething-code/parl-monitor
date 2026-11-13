@@ -38,7 +38,9 @@ fi
 rc=0
 # DO4 (Chris, 10 October 2026): backfill the 2020-2024 period's votes too.
 # The current period's iniciativas and then the votes are read first
-# (tools/do_rollcalls.py), so the backfill only spends what the budget leaves,
+# (tools/do_rollcalls.py), then the 2020-2024 votes (until 13 November 2026
+# --period read that period's iniciativas only, never its votes), then its
+# iniciativas, so the backfill only spends what the budget leaves,
 # and it resumes where it stopped (13 November 2026: it restarted from page 1
 # each week and starved the votes; none after 8 July 2025 was stored).
 # DO_BACKFILL=false turns it off.
@@ -99,6 +101,14 @@ fi
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/country_agenda.py do || echo "  [gap] the week-ahead agenda step failed"
 fi
+# What was said in the Cámara de Diputados (tools/do_chamber.py, 13 November
+# 2026): each sitting's Debates transcript, or its Acta once that replaces
+# it, each member's contribution matched on its own words, into do_speeches.
+# Time-boxed to what is left of the hour (at most ten minutes), six
+# transcripts a run; never fatal, skipped on GitHub (tools/chamber_step.sh).
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  bash tools/chamber_step.sh do "$SECONDS"
+fi
 # Member profiles (tools/member_profiles.py, src/member_profiles.py): profiles/do/
 # rewritten from the store just collected and committed with it; never posted
 # or DMed. A failure is a [gap] line and never costs the store.
@@ -120,5 +130,6 @@ python3 tools/country_briefs.py --cc do \
   || echo "  [gap] country-briefs failed for do; last week's briefs stand"
 # The archive before the store: a store that cites payloads the archive
 # lacks is the worse of the two failures. Both merge, never clobber.
-python3 tools/raw_state.py --push
+python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
 python3 tools/db_state.py --push
+[ -z "${RAW_PUSH_FAILED:-}" ] || exit 1

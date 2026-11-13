@@ -36,8 +36,12 @@ words ("Sustitúyese el artículo 2° ... por el siguiente: ARTÍCULO 2°- ...")
 so an article number that appears more than once is NOT guessed: a gap, as
 is a part not found. A title or chapter is read to the next heading of its
 rank. An Orden del Día printed as scanned images (the Glaciares reform's OD
-700/2025: 11 of 14 pages are images) has no text to read: a gap, never OCR'd
-here.
+700/2025: 11 of 14 pages are images) had no text to read. Since 13 November
+2026 (Chris: "find solutions for all the remaining gaps") a page with no text
+layer is read by OCR (src/ocr.py, Tesseract 'spa', the Mini's own install):
+each page keeps its text layer when it has one, so a mixed Orden is read once,
+never twice. With no Tesseract or no Spanish data it stays a gap, as before.
+The same gate applies: a part not found or found twice is a gap.
 
 PURPOSE: the part's own text (its heading and first words, clipped by the
 gate). Applied to ar_divisions areas AND own_areas, union only, as the
@@ -211,6 +215,10 @@ class ArgentinaReader(amendtext.Reader):
             if kind == "N":
                 url = SENADO + path
             texts.append(pdf_text(data))
+            if not bill_text(texts[-1]):
+                scanned = ocr_text(data)
+                if scanned:
+                    texts[-1] = scanned
         self._ods[ref] = (url, "\n".join(texts))
         return self._ods[ref]
 
@@ -260,6 +268,26 @@ def pdf_text(data):
     logging.getLogger("pypdf").setLevel(logging.CRITICAL)
     reader = pypdf.PdfReader(io.BytesIO(data))
     return "\n".join(p.extract_text() or "" for p in reader.pages)
+
+
+def ocr_text(data, run=None):
+    """The document's text with each image-only page read by OCR (Spanish),
+    or None when OCR is unavailable or added nothing."""
+    import logging
+    import pypdf
+    from src import ocr
+    kw = {"run": run} if run else {}
+    if not ocr.available("spa", **kw):
+        return None
+    logging.getLogger("pypdf").setLevel(logging.CRITICAL)
+    layer = [p.extract_text() or "" for p in pypdf.PdfReader(io.BytesIO(data)).pages]
+    if all(t.strip() for t in layer):
+        return None
+    scanned = dict(ocr.pdf_text(data, "spa", **kw) or [])
+    if not scanned:
+        return None
+    pages = [t if t.strip() else (scanned.get(n) or "") for n, t in enumerate(layer, 1)]
+    return "\n".join(pages)
 
 
 def make_reader(client):

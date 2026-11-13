@@ -226,9 +226,21 @@ def fetch(client, today, days, log=print):
         url = DOC.format(doc_id)
         try:
             raw = client.get_bytes(url, FEED, "orden-{0}".format(doc_id), timeout=90)
+            # 13 November 2026: the host answered a listed order with a text
+            # notice ("Este ...") instead of the PDF, and pypdf's error (not a
+            # ValueError) stopped the whole step. A reply that is not a PDF is
+            # an order not served yet: skipped, read next run, not a gap.
+            if not (raw or b"")[:5].startswith(b"%PDF"):
+                log("  do-agenda: {0} is not served as a PDF yet; next run".format(name))
+                continue
             items = parse_order(pdf_text(raw))
         except (FetchError, ValueError, ImportError) as exc:
             gaps.append("order of the day {0} unreadable: {1}".format(dated, str(exc)[:120]))
+            log("  [gap] do-agenda: {0} unreadable: {1}".format(name, str(exc)[:120]))
+            continue
+        except Exception as exc:                    # noqa: BLE001 - a broken PDF is a gap
+            gaps.append("order of the day {0} unreadable: {1}: {2}".format(
+                dated, type(exc).__name__, str(exc)[:100]))
             log("  [gap] do-agenda: {0} unreadable: {1}".format(name, str(exc)[:120]))
             continue
         points += points_for(items, dated, clock, url)

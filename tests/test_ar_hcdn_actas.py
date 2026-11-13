@@ -325,6 +325,17 @@ class RunTests(PdfStandIn):
         self.assertEqual(r["listing_url"], LISTING)
         self.assertEqual(len(r["sesiones_links"]), 2)
 
+    def test_the_tramite_parlamentario_is_measured(self):
+        tp = hca.WWW + "secparl/dsecretaria/s_t_parlamentario/tp.html?periodo=144&numero=135"
+        home = ('<html><body><a href="/secparl/dsecretaria/s_t_parlamentario/tp.html?periodo=144'
+                '&amp;numero=135">Trámite Parlamentario</a></body></html>')
+        bulletin = "<p>Expediente 5346-D-2026 ...</p><p>7001-D-2026 y 12-PE-2026</p>"
+        r, inner, *_ = run({hca.WWW: home, tp: bulletin})
+        self.assertEqual(inner.asked[-1], tp)
+        self.assertEqual(r["tramite"]["expedientes"], 3)
+        self.assertEqual(r["tramite"]["numero"], "135")
+        self.assertIn("dip/7001-D-2026", r["tramite"]["sample"])
+
     def test_a_script_listing_is_unparsed(self):
         r, inner, *_ = run(full_site(**{LISTING: fx("listing_script.html")}))
         self.assertEqual((r["verdict"], r["listing_status"]), ("listing-unparsed", "script page"))

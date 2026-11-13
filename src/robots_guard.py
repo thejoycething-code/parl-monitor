@@ -278,9 +278,9 @@ PERMISSIONS = (
         "ALMG Centro de Atendimento ao Cidadão (protocolo 126599)",
         "2026-10-14",
         "At our written request ALMG changed dadosabertos.almg.gov.br/robots.txt to allow "
-        "/documentacao/, /api/ajuda/ and /api/v2/; it still disallows /api/v2/*?*p=, "
-        "/api/v2/*?*ord=, /api/v2/*?*tp= and /api/v2/*?*ordenacao= (paging and sorting). "
-        "Our question whether paging is acceptable is unanswered, so we do not page.",
+        "/documentacao/, /api/ajuda/ and /api/v2/. On 10 November 2026 it also lifted the "
+        "Disallow lines for paging and sorting (p=, tp=, ord=, ordenacao=) and asked us to "
+        "page, one request at a time at least 1.5 s apart.",
         "docs/robots-runtime.md#written-permissions",
         asks_robots=True),
     # Logius (KOOP), 22 October 2026 (Chris, 'Action 2'), melding KOOP26101236:

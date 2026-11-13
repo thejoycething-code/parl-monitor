@@ -329,3 +329,11 @@ class SwissProposalMatchTests(unittest.TestCase):
         self.assertEqual(got.status, "ok")
         self.assertIn("Art. 41d", got.texts[0]["label"])
 
+    def test_the_same_proposal_on_several_drafts_is_one_proposal(self):
+        # 30 September 2026: 'Art. 1 und 2 ... streichen' printed for each of
+        # three decrees, word for word the same.
+        got = self.read(20260023, "SR", "2026-09-30", "Art. 1 und 2",
+                        "Antrag der Mehrheit", "Antrag der Minderheit Friedli (streichen)")
+        self.assertEqual(got.status, "ok")
+        self.assertIn("Friedli Esther", got.texts[0]["label"])
+

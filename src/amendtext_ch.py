@@ -438,6 +438,11 @@ class SwitzerlandReader(amendtext.Reader):
             multi = True
         else:
             multi = False
+        if len(hits) > 1 and not multi and len({(props[i]["heading"], props[i]["text"]) for i in hits}) == 1:
+            # The same proposal on several drafts voted one after another
+            # ('Art. 1 und 2 ... Streichen' on three decrees, 30 September
+            # 2026): whichever it is, its wording is the same.
+            hits = hits[:1]
         if len(hits) != 1 and not multi:
             return amendtext.unreadable(refs, "{0} proposal(s) of the {1} '{2}' in the Bulletin of {3} ({4})".format(
                 len(hits), named[1], named[3] or named[2] or "", row["date"][:10], article[:40]))

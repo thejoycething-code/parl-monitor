@@ -78,5 +78,6 @@ python3 tools/pull_latam_seat_results.py | tee "$LOG/latam-seat-results.log" \
 
 # The raw archive before the store: a store citing payloads the archive
 # lacks is the worse failure. Both merge, never clobber.
-python3 tools/raw_state.py --push
+python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
 python3 tools/db_state.py --push
+[ -z "${RAW_PUSH_FAILED:-}" ] || exit 1

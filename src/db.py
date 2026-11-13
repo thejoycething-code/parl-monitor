@@ -2827,6 +2827,10 @@ TABLES = (
     "it_speeches",
     "it_questions",
     "it_record_reads",
+    # The Dominican Republic's Cámara de Diputados speeches (13 November 2026,
+    # tools/do_chamber.py).
+    "do_speeches",
+    "do_record_reads",
     "ar_speeches",
     "ar_questions",
     "ar_record_reads",

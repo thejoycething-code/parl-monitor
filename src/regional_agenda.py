@@ -374,6 +374,23 @@ def record_run(conn, cc, code, today, status, items=0, on_ground=0, horizon=None
         (cc, code, today, status, items, on_ground, horizon, (note or "")[:500]))
 
 
+def by_staleness(conn, cc, codes):
+    """The regions in the order they were last read, never-read first, ties
+    in the module's order (13 November 2026). The list order alone let the
+    first regions spend every run's budget: Brazil's eleven SAPL and portal
+    assemblies (ac to to) were 'not read: the step's time budget ran out' on
+    every weekly from 21 October to 7 November, while Rio and São Paulo were
+    read each time. Now the budget rotates through them."""
+    try:
+        last = dict(conn.execute(
+            "SELECT region, MAX(run_date) FROM regional_agenda_runs WHERE cc=? AND status='read' "
+            "GROUP BY region", (cc,)).fetchall())
+    except Exception:                                   # noqa: BLE001 - no table yet
+        return list(codes)
+    pos = {c: i for i, c in enumerate(codes)}
+    return sorted(codes, key=lambda c: (last.get(c) or "", pos[c]))
+
+
 def module(cc):
     return importlib.import_module("src.regional_agendas.{0}".format(cc))
 
@@ -401,6 +418,8 @@ def collect(conn, cc, client, today, days=DEFAULT_DAYS, regions=None, log=print,
         db.record_gap(conn, feed(cc), line)
 
     wanted = [r for r in (regions or mod.REGIONS) if r in mod.REGIONS]
+    if not regions:
+        wanted = by_staleness(conn, cc, wanted)
     for code in wanted:
         reg = mod.REGIONS[code]
         if reg.reader is None:

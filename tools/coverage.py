@@ -1290,6 +1290,7 @@ AWAITING_FIRST_RUN.update({
                              .format(cc.upper(), "11 October 2026" if cc in ("hr", "sk")
                                      else "21 October 2026" if cc in ("it", "ar", "hu")
                                      else "23 October 2026" if cc == "mx"
+                                     else "13 November 2026" if cc == "do"
                                      else "10 October 2026"))
     for cc in _chamber.COUNTRIES})
 

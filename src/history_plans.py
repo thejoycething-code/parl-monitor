@@ -455,9 +455,17 @@ VOTES = [
          est_requests=15000),
     Plan("do", "votes", "ready", "SIL API by period", "2020",
          "The SIL holds the 2020-2024 period and the current one only; nothing older exists. "
-         "Positions as the weekly reads them (on our ground, watched, contested).",
-         periods=(Period("period-2020-2024", "2020-08-16", "2024-08-15",
-                         ("tools/do_rollcalls.py", "--period", "2020-2024", "--budget-seconds", B),
+         "Positions as the weekly reads them (on our ground, watched, contested). Until 13 "
+         "November 2026 --period read that period's iniciativas only, never its votes, so the "
+         "label changed then: a 'done' row under the old label held no votes.",
+         periods=(Period("period-2020-2024-votes", "2020-08-16", "2024-08-15",
+                         # Votes only (13 November 2026): the weekly's full re-read of
+                         # the current iniciativas (about 11 minutes) took the budget the
+                         # votes needed, so the drain reads the current period's unread
+                         # sittings, then 2020-2024's; a vote's bill is still fetched
+                         # when it is not stored (do_rollcalls.linked_bills).
+                         ("tools/do_rollcalls.py", "--period", "2020-2024", "--no-bills",
+                          "--no-members", "--budget-seconds", B),
                          2000),),
          hosts=("www.diputadosrd.gob.do",)),
     Plan("co", "votes", "na", "datos.gov.co Senate file", "2017-02-14",
@@ -832,12 +840,13 @@ SPEECHES = [
     Plan("ch", "speeches", "ready", "ws.parlament.ch OData Transcript", "1999",
          "One window from 2010 that resumes by the days read.",
          periods=chamber_since("ch", 6000), hosts=("ws.parlament.ch",)),
-    Plan("br", "speeches", "ready", "Câmara SitCamaraWS discursos, a year at a time", "2001",
-         "--until bounds the list; on our ground only.",
+    Plan("br", "speeches", "ready", "Câmara SitCamaraWS discursos and the Senate's open-data "
+         "speech list, a year at a time (a month a request)", "2001",
+         "--until bounds the list; on our ground only. The Senate since 13 November 2026.",
          periods=years("br_chamber.py", lambda y, s0, e0: ["--only", "speeches", "--since", s0,
                                                            "--until", e0, "--budget-seconds", B],
                        per=400),
-         hosts=("www.camara.leg.br", "dadosabertos.camara.leg.br")),
+         hosts=("www.camara.leg.br", "dadosabertos.camara.leg.br", "legis.senado.leg.br")),
     Plan("ar", "speeches", "ready", "Senate versiones taquigráficas (senado.gob.ar only)", "2010",
          "A sitting at a time, resumed by the sittings read; never hcdn (AR4).",
          # 'since-2010-vt2': the first pass ('since-2010') read the first six sittings of
@@ -866,6 +875,16 @@ SPEECHES += [
                                       (7, "2011-11-08", "2015-11-11"), (6, "2007-11-05", "2011-11-07")],
                                "api.sejm.gov.pl", 20000),
          hosts=("api.sejm.gov.pl",)),
+    Plan("do", "speeches", "ready", "SIL session documents: Debates, then Actas", "2020",
+         "do_chamber: each sitting's transcript (the Acta replaces the Debates once published), "
+         "for the sittings do_sessions holds, so the 2020-2024 votes backfill comes first.",
+         periods=(Period("period-2024-2028", "2024-08-16", "2026-08-31",
+                         ("tools/do_chamber.py", "--only", "speeches", "--since", "2024-08-16",
+                          "--until", "2026-08-31", "--budget-seconds", B), 400),
+                  Period("period-2020-2024", "2020-08-16", "2024-08-15",
+                         ("tools/do_chamber.py", "--only", "speeches", "--since", "2020-08-16",
+                          "--until", "2024-08-15", "--budget-seconds", B), 600)),
+         hosts=("www.diputadosrd.gob.do", "s-sil.camaradediputados.gob.do")),
     Plan("hu", "speeches", "ready", "W-API felszólalások, a term at a time", "1990",
          "hu_chamber --term N (W-API token from ~/runner/env, never printed).",
          periods=chamber_terms("hu", [(42, "2022-05-02", "2026-05-08"), (41, "2018-05-08", "2022-05-01"),

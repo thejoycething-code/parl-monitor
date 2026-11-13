@@ -3550,7 +3550,7 @@
       "sha256": "59d87e796eb1507c4d38cf720474a540c02e868a5776a3357fcf5731efb78b24"
     },
     "2026-11-13": {
-      "bytes": 119992477,
+      "bytes": 148546292,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -3580,6 +3580,9 @@
         "de-govdocs",
         "de-ministers",
         "division",
+        "do-agenda",
+        "do-amendment-text",
+        "do-govdocs",
         "do-rollcalls",
         "ec-rollcalls",
         "eu-texts",
@@ -3599,6 +3602,7 @@
         "legislation-gov-uk",
         "member-intel",
         "member-service",
+        "mx-rollcalls",
         "niassembly",
         "nl-agenda",
         "nl-chamber",
@@ -3625,11 +3629,11 @@
         "us-states",
         "whatson"
       ],
-      "files": 2639,
-      "parts": 4,
+      "files": 6534,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-11-13T15:53:59Z",
-      "sha256": "97faf34675552c22a132872ed185da71521299ce36fd4108d64dce1ee3b5ecfd"
+      "published_utc": "2026-11-13T17:31:05Z",
+      "sha256": "14cfd4293e652ec2fb5f57fa651c362fa7333fd4e8ad8e99a73e6a517352c91c"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
