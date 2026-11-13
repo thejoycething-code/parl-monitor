@@ -501,8 +501,8 @@ def _unmarked_amendments(page):
 # amendment vote were gaps although the vote's own Allegato A prints the text:
 #   * the title drops a trailing zero: "EM 1.100" (sitting 625, A.C. 2713) and
 #     "EM 5.100" (668, A.C. 2669) are the committee's 1.1000 and 5.1000, the
-#     only ones printed; a number whose last part is three digits ending in 0
-#     is tried with one more 0, to the same act, when the exact one is absent;
+#     only ones printed; a number ending in 00 is tried with one more 0, to
+#     the same act, when the exact one is absent (PR #656 first, folded in here);
 #   * the act is the wrong one of two bills examined together: sitting 625's
 #     "EM 2.1" to "EM 2.5" and "ART AGG 2.01" are recorded under A.C. 2067,
 #     whose amendments run 1.500, 2.1000, 3.1000 ..., and are printed under
@@ -524,14 +524,15 @@ def near_miss(ref, page, added=False):
         return None
     num, ac = m.group("num"), m.group("ac")
     alts = []
-    if re.search(r"\.\d\d0$", num):
-        alts.append(num + "0")
+    if num.endswith("00"):
+        alts.append((num + "0", " (printed as {0}0: the vote's title drops its last zero)".format(num)))
     if added:
-        alts.append(re.sub(r"\.([1-9]\d*)$", r".0\1", num))
-    for alt in alts:
+        alt = re.sub(r"\.([1-9]\d*)$", r".0\1", num)
+        alts.append((alt, " (printed as {0}: the added article's title drops its leading zero)".format(alt)))
+    for alt, note in alts:
         key = "eme {0} ac {1}".format(alt, ac)
         if alt != num and key in page:
-            return key, " (printed as {0})".format(alt)
+            return key, note
     others = [k for k in page if k.startswith("eme {0} ac ".format(num)) and k != ref]
     if len(others) == 1:
         return others[0], " (printed under A.C. {0})".format(others[0].rsplit(" ", 1)[1])
@@ -795,17 +796,6 @@ class ItalyReader(amendtext.Reader):
                 page = self._page(sed)
                 found = (sed, key, page[key], [(key, page[key])])
         via = None
-        if not found and ref.startswith("eme "):
-            # THE DROPPED ZERO (13 November 2026, probed on documenti.camera.it):
-            # the open data titles the Commission's amendment 1.1000 "EM 1.100"
-            # (sitting 625: only eme.1.1000._ac.2713-A printed; sitting 668:
-            # "EM 5.100", only 5.1000). Read on the vote's own sitting only, and
-            # said so in the label.
-            num, act = ref.split()[1], ref.split()[3]
-            longer = "eme {0}0 ac {1}".format(num, act)
-            if num.endswith("00") and longer in self._page(sed):
-                found = (sed, longer, self._page(sed)[longer], [(longer, self._page(sed)[longer])])
-                via = "dropped zero"
         if not found and not ref.startswith("eme "):
             try:
                 found = self._sparql(ref)
@@ -822,10 +812,7 @@ class ItalyReader(amendtext.Reader):
         label = ref + note + (" (part put to the vote: '{0}'; whole text read)".format(part.group(0).strip(" ,"))
                               if part else "")
         limit = PURPOSE_CHARS
-        if via == "dropped zero":
-            label += " (printed as {0}: the vote's title drops its last zero)".format(ident.split()[1])
-            via = None
-        elif via:
+        if via:
             label += " (text from {0}, latest version{1})".format(via, ", sitting {0}".format(s) if s else "")
         if ref.startswith("eme "):
             kind = "amendment"

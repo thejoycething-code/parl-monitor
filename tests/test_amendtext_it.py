@@ -360,7 +360,7 @@ class OperativePartTests(unittest.TestCase):
                                          ("camera-vs19_668_091", "EM 5.100 - Votazione", "2669", "5.1000")):
             lk = self.fetch_title(key, title, act)
             self.assertEqual(lk.status, "ok", key)
-            self.assertIn("(printed as {0})".format(printed), lk.texts[0]["label"])
+            self.assertIn("(printed as {0}: the vote's title drops its last zero)".format(printed), lk.texts[0]["label"])
             self.assertIn("eme {0} ac {1}".format(printed, act), lk.refs)
 
     def test_amendment_printed_under_the_other_act(self):
@@ -382,12 +382,12 @@ class OperativePartTests(unittest.TestCase):
         lk = self.fetch_title("camera-vs19_503_110", "Articolo aggiuntivo 13-bis.1 SIMIANI MARCO (PD-IDP) - "
                                                      "Votazione Emendamento 13-bis.1 DDL n. 2482")
         self.assertEqual(lk.status, "ok")
-        self.assertIn("(printed as 13-bis.01)", lk.texts[0]["label"])
+        self.assertIn("(printed as 13-bis.01: the added article's title drops its leading zero)", lk.texts[0]["label"])
         self.assertIn("Simiani", lk.texts[0]["text"])
         # an ordinary amendment's number is never read as an added article's
         self.assertIsNone(it.near_miss("eme 13-bis.1 ac 2482", {"eme 13-bis.01 ac 2482": "x"}))
-        self.assertEqual(it.near_miss("eme 13-bis.1 ac 2482", {"eme 13-bis.01 ac 2482": "x"}, added=True),
-                         ("eme 13-bis.01 ac 2482", " (printed as 13-bis.01)"))
+        self.assertEqual(it.near_miss("eme 13-bis.1 ac 2482", {"eme 13-bis.01 ac 2482": "x"}, added=True)[0],
+                         "eme 13-bis.01 ac 2482")
 
     def test_added_article_is_read_whole(self):
         """An added article is printed under a centred heading of its own inside
