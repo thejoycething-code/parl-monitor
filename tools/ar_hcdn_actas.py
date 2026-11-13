@@ -33,7 +33,8 @@ collector, tools/ar_rollcalls.py, knocks on it every run). The reader is
 UNMEASURED: its parsers are written against hand-made fixtures
 (tests/fixtures/ar/hcdn_*), shaped from those notes, not from a real page.
 
-WHAT ONE RUN DOES (at most five page requests on hcdn hosts, plus robots.txt):
+WHAT ONE RUN DOES (at most six page requests on hcdn hosts, plus robots.txt; the
+sessions page /sesiones/ is the second hop when the home page names no votes link):
 
   1. robots.txt of www.hcdn.gob.ar, through src/robots_guard (read once a
      run, every redirect hop asked too, a 5xx or no answer read as Disallow
@@ -141,6 +142,8 @@ TIMEOUT_S = 30
 BUDGET_S = 300.0
 MIN_POSITIONS = 100     # resolved positions before an acta is stored (the chamber has 257)
 CANDIDATES_KEEP = 6
+SESIONES = WWW + "sesiones/"   # linked from the home page; the second hop (13 November 2026)
+SESIONES_KEEP = 40
 
 GAPS_EXIT = 3
 
@@ -777,14 +780,51 @@ class Probe:
                      "block (the collector knocks on it each run); not asked here".format(votaciones))
             return None
         if url is None:
+            url, votaciones = self.sessions_hop()
+            if url is None and votaciones:
+                self.r["listing_url"] = votaciones
+                self.r["listing_status"] = "on votaciones (not asked)"
+                self.say("the sessions page's votes link goes to {0}: votaciones.hcdn.gob.ar, "
+                         "the known block; not asked here".format(votaciones))
+                return None
+            if url is not None:
+                self.r["listing_source"] = "found on the sessions page"
+                self.say("listing found on the sessions page: {0}".format(url))
+                return url
             self.r["listing_status"] = "no listing link"
             self.say("no link naming 'actas de votación' or 'votaciones' on the home page "
-                     "({0} link(s) read)".format(len(_links(page.decode("utf-8", errors="replace"),
-                                                         WWW))))
+                     "({0} link(s) read) or the sessions page".format(
+                         len(_links(page.decode("utf-8", errors="replace"), WWW))))
             return None
         self.r["listing_source"] = "found on the home page ({0!r})".format(cands[0]["label"][:60])
         self.say("listing found on the home page: {0}".format(url))
         return url
+
+    def sessions_hop(self):
+        """THE SESSIONS PAGE (13 November 2026). The home page names no votes
+        link (every run from 29 October: 'no listing link'); it links /sesiones/,
+        the plenary sittings. One more request: that page's votes link, if any,
+        becomes the listing, and its links naming votes, actas or the versiones
+        taquigráficas are kept in the probe file (sesiones_links), so a
+        Diputados votes or speeches reader can be fitted to the real page.
+        (url to ask, None) / (None, votaciones URL) / (None, None)."""
+        if not self.ask_robots(SESIONES):
+            self.gap("www.hcdn.gob.ar sessions page: robots.txt refuses us; not asked")
+            return None, None
+        data = self.fetch(SESIONES, "sesiones", "www.hcdn.gob.ar sessions page")
+        if data is None:
+            self.r["sesiones_status"] = self.r.pop("_last_status", None) or "not read"
+            return None, None
+        page = data.decode("utf-8", errors="replace")
+        self.r["sesiones_status"] = "ok"
+        keep = []
+        for link, label in _links(page, SESIONES):
+            if re.search(r"(?i)votac|acta|taquigr|versi[oó]n|diario de sesiones", _fold(label) + " " + link):
+                keep.append({"url": link, "label": label[:80]})
+        self.r["sesiones_links"] = keep[:SESIONES_KEEP]
+        self.say("sessions page: {0} link(s) naming votes, actas or the record".format(len(keep)))
+        cands = find_listing_links(page, SESIONES)
+        return choose_listing(cands)
 
     def read_listing(self, url):
         self.r["listing_url"] = url
