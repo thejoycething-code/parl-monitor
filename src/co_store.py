@@ -129,6 +129,26 @@ SCHEMA = SCHEMA + (
         checked_at   TEXT,
         read_at      TEXT                 -- when the whole issue was read; NULL = owed
     )""",
+    # The Cámara's vote registers, read by OCR from the pictures in its
+    # actas (tools/co_camara_ocr.py): every register an issue gave, stored
+    # as a division or not, with the reason, so a later run can settle it
+    # again without a fresh download when the roster has grown.
+    """CREATE TABLE IF NOT EXISTS co_registers (
+        register_key TEXT PRIMARY KEY,    -- '2026/0464#2': the issue and the register's place in it
+        gaceta_key   TEXT NOT NULL,
+        ordinal      INTEGER NOT NULL,
+        pages        TEXT,                -- JSON: the issue's pages it is printed on
+        date         TEXT,                -- 'Inicio de la votación', as read
+        time         TEXT,
+        question     TEXT,                -- 'Nombre de la votación', as read (OCR)
+        totals       TEXT,                -- JSON: {"yes": [count, percent], "no": [...]}, as read
+        rows         TEXT,                -- JSON: [[printed name, vote cell], ...], as read
+        manual       INTEGER,             -- 1: a hand-kept sheet (never stored)
+        status       TEXT,                -- stored / gap / covered / unsettled
+        note         TEXT,                -- why not stored, or the asterisk note
+        division_key TEXT,                -- set when stored
+        read_at      TEXT
+    )""",
 )
 
 
