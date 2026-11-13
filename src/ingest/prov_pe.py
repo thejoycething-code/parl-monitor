@@ -105,8 +105,30 @@ def listed_days(since, until, path=INDEX):
 
 # -- one day's Hansard ---------------------------------------------------------
 
-_COVER = re.compile(r"(First|Second|Third|Fourth|Fifth|Sixth)\s+Session\s+of\s+the\s+(\d+)(?:st|nd|rd|th)\s+"
-                    r"General\s+Assembly", re.I)
+# "Third Session of the 67th General Assembly" (2025 on); "Second Session of
+# the Sixty-sixth General Assembly" (2022 and 2024 covers spell it out).
+_COVER = re.compile(r"(First|Second|Third|Fourth|Fifth|Sixth)\s+Session\s+of\s+the\s+"
+                    r"(\d+(?:st|nd|rd|th)|[A-Za-z]+(?:-[A-Za-z]+)?)\s+General\s+Assembly", re.I)
+_TENS = {"twenty": 20, "thirty": 30, "forty": 40, "fifty": 50, "sixty": 60, "seventy": 70, "eighty": 80,
+         "ninety": 90}
+_TENTHS = {"twentieth": 20, "thirtieth": 30, "fortieth": 40, "fiftieth": 50, "sixtieth": 60,
+           "seventieth": 70, "eightieth": 80, "ninetieth": 90}
+_UNITS = {"first": 1, "second": 2, "third": 3, "fourth": 4, "fifth": 5, "sixth": 6, "seventh": 7,
+          "eighth": 8, "ninth": 9}
+
+
+def ordinal_number(word):
+    """'67th' -> 67; 'Sixty-sixth' -> 66; 'Seventieth' -> 70; None otherwise."""
+    w = (word or "").strip().lower()
+    m = re.match(r"^(\d+)(?:st|nd|rd|th)$", w)
+    if m:
+        return int(m.group(1))
+    if w in _TENTHS:
+        return _TENTHS[w]
+    tens, _, unit = w.partition("-")
+    if tens in _TENS and unit in _UNITS:
+        return _TENS[tens] + _UNITS[unit]
+    return None
 # "Bell, Hon. Zack (PC) Charlottetown-Winsloe (10) Minister of ..."; the
 # Speaker prints no party: "Trivers, Hon. Brad Rustico-Emerald (18) Speaker".
 _ROSTER = re.compile(r"^[ \t]*([A-Z][A-Za-z'’\-]+(?:[ \t]+[A-Z][A-Za-z'’\-]+)?),[ \t]+(Hon\.[ \t]+)?"
@@ -117,7 +139,8 @@ PARTIES = {"PC": "PC", "L": "Liberal", "G": "Green", "IND": "Independent", "NDP"
 
 def session_of(text):
     m = _COVER.search((text or "")[:3000])
-    return (int(m.group(2)), ORDINALS[m.group(1).lower()]) if m else (None, None)
+    leg = ordinal_number(m.group(2)) if m else None
+    return (leg, ORDINALS[m.group(1).lower()]) if leg else (None, None)
 
 
 def parse_cover(text):
@@ -146,7 +169,8 @@ def parse_cover(text):
 
 
 _TRIGGER = re.compile(r"Recorded\s+(?:division|vote)\s+(?:has\s+been\s+|is\s+|was\s+)?(?:requested|called)", re.I)
-_LIST_HEAD = re.compile(r"^\s*(YEAS|NAYS)\s*$", re.M)
+# [ \t] only: "\s" would start the match on a blank line above the head.
+_LIST_HEAD = re.compile(r"^[ \t]*(YEAS|NAYS)[ \t]*$", re.M)
 _SURNAME_LINE = re.compile(r"^\s*([A-Z][A-Za-z'’\-]+(?:\s+[A-Z][A-Za-z'’\-]+)?)\s*$")
 
 
@@ -186,18 +210,30 @@ def parse_votes(text):
         after = window[last:last + 4000]
         said = re.search(r"Speaker:\s*(.{0,400})", after, re.S)
         tail = said.group(1) if said else ""
-        result = None
-        if re.search(r"\b(carried|passed|carries|adopted)\b", tail, re.I):
-            result = "carried"
-        elif re.search(r"\b(defeated|lost|fails|negatived)\b", tail, re.I):
-            result = "defeated"
+        # The first word that says which way it went: the Speaker's ruling,
+        # not a "Shall it carry? Carried." on the next item.
+        word = re.search(r"\b(carried|passed|carries|adopted|defeated|lost|fails|negatived)\b", tail, re.I)
+        result = None if not word else (
+            "defeated" if word.group(1).lower() in ("defeated", "lost", "fails", "negatived") else "carried")
         before = text[max(0, trig.start() - 6000):trig.start()]
         moved = list(re.finditer(r"I\s+move[^.]{0,40}?that\s[^.]{5,500}\.", before, re.S))
         question = " ".join(moved[-1].group(0).split()) if moved else None
         # The bill is named where its order was called, often long before
         # the division (a committee's whole debate between).
-        bills = list(re.finditer(r"\bBill\s+(?:No\.\s*)?(\d{1,3})\b", text[max(0, trig.start() - 60000):trig.start()]))
+        # A private member's motion called later than the last bill named is
+        # what is being voted on ("Committee Clerk: Motion 102: Demanding ..."),
+        # so no bill (10 April 2024 voted Motion 102, after Bill 110's report).
+        look = text[max(0, trig.start() - 60000):trig.start()]
+        bills = list(re.finditer(r"\bBill\s+(?:No\.\s*)?(\d{1,3})\b", look))
+        motions = list(re.finditer(r"\bMotion\s+(?:No\.\s*)?(\d{1,3})\b", look))
         bill = bills[-1].group(1) if bills else None
+        if motions and (not bills or motions[-1].start() > bills[-1].start()):
+            bill = None
+            if not question:
+                # Its title from the table of contents: "Motion 77 – Island-wide ... (further) .... 2139"
+                n = motions[-1].group(1)
+                toc = re.search(r"^Motion\s+{0}\s+[–-]\s+(.+?)(?:\s*\(further\))?\s*\.{{3,}}".format(n), text[:20000], re.M)
+                question = "Motion {0}{1}".format(n, ": " + " ".join(toc.group(1).split()) if toc else "")
         q = (question or "") + " " + " ".join(before[-1500:].split())
         stage = None
         if re.search(r"report\s+of\s+the\s+committee\s+be\s+adopted", q, re.I):
@@ -256,10 +292,21 @@ def fetch_day(ctx, day):
     leg, sess = session_of(text)
     if leg is None:
         raise Unreadable("no General Assembly and session on the cover")
-    cover = parse_cover(text)
-    if not cover["members"]:
-        raise Unreadable("no members table on the Hansard's second page")
-    return text, cover, leg, sess
+    # The Hansards before the 67th General Assembly's second session print no
+    # members table: the day is read against the members stored for its
+    # General Assembly (stored_cover), and names not among them stay unknown.
+    return text, parse_cover(text), leg, sess
+
+
+def stored_cover(conn, legislature):
+    """The members stored with a term in this General Assembly, as a cover."""
+    rows = conn.execute(
+        "SELECT DISTINCT m.member_key, m.name, m.given, m.surname, t.riding, t.party FROM prov_members m "
+        "JOIN prov_member_terms t ON t.prov=m.prov AND t.member_key=m.member_key "
+        "WHERE m.prov=? AND t.legislature=? ORDER BY m.member_key", (PROV, legislature)).fetchall()
+    return {"speaker": None, "members": [
+        {"key": r[0], "name": r[1], "given": r[2], "surname": r[3], "riding": r[4], "party": r[5], "role": ""}
+        for r in rows]}
 
 
 def store_cover(ctx, cover, legislature, current):
@@ -284,8 +331,11 @@ def read_day(ctx, day, wl, newest):
     if got is None:
         return 0, 1
     text, cover, leg, sess = got
+    if cover["members"]:
+        store_cover(ctx, cover, leg, current=(day["date"] == newest and (leg, sess) == parse_session(CURRENT_SESSION)))
+    else:
+        cover = stored_cover(ctx.conn, leg)
     party = {m["key"]: m["party"] for m in ([cover["speaker"]] if cover["speaker"] else []) + cover["members"]}
-    store_cover(ctx, cover, leg, current=(day["date"] == newest and (leg, sess) == parse_session(CURRENT_SESSION)))
     resolver = SurnameResolver(cover)
     gaps = 0
     divisions = parse_votes(text)

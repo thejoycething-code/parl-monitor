@@ -30,6 +30,8 @@ def fxz(name):
 HANSARD = fxz("pe_hansard_20260408.txt.gz")
 ORDER_PAPER = fxz("pe_order_paper_20261110.txt.gz")
 QP = fxz("pe_qp_20261110.txt.gz")
+H2024 = fxz("pe_hansard_20240410.txt.gz")      # 67-1: no members table, Motion 102 defeated 6-16
+H2022 = fxz("pe_hansard_20220301.txt.gz")      # 66-2: "Mr. Gallant:" labels, no brackets
 
 
 class Index(unittest.TestCase):
@@ -71,6 +73,47 @@ class Cover(unittest.TestCase):
         self.assertEqual(by["gilles-arsenault"]["party"], "Independent")
         # A name never runs across lines into the next column.
         self.assertTrue(all("\n" not in m["name"] for m in cover["members"]))
+
+
+class OlderLayouts(unittest.TestCase):
+    """The 2022 and 2024 Hansards (read on the Mini, 13 November 2026)."""
+
+    def test_the_session_spelled_out(self):
+        self.assertEqual(pe.ordinal_number("Sixty-sixth"), 66)
+        self.assertEqual(pe.ordinal_number("67th"), 67)
+        self.assertEqual(pe.ordinal_number("Seventieth"), 70)
+        self.assertIsNone(pe.ordinal_number("Many"))
+        self.assertEqual(pe.session_of(H2022), (66, 2))
+        self.assertEqual(pe.session_of(H2024), (67, 1))
+
+    def test_no_members_table_is_not_a_failure(self):
+        self.assertEqual(pe.parse_cover(H2024)["members"], [])
+
+    def test_the_stored_members_of_the_assembly_stand_in(self):
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE prov_members (prov, member_key, name, given, surname)")
+        conn.execute("CREATE TABLE prov_member_terms (prov, member_key, legislature, party, riding)")
+        conn.execute("INSERT INTO prov_members VALUES ('pe', 'zack-bell', 'Zack Bell', 'Zack', 'Bell')")
+        conn.execute("INSERT INTO prov_member_terms VALUES ('pe', 'zack-bell', 67, 'PC', 'Charlottetown-Winsloe')")
+        cover = pe.stored_cover(conn, 67)
+        self.assertEqual([m["key"] for m in cover["members"]], ["zack-bell"])
+        self.assertEqual(pe.stored_cover(conn, 66)["members"], [])
+
+    def test_a_defeated_motion_nays_first(self):
+        votes = pe.parse_votes(H2024)
+        self.assertEqual(len(votes), 1)
+        v = votes[0]
+        self.assertEqual((v["yeas"], v["nays"], v["result"]), (6, 16, "defeated"))
+        self.assertIsNone(v["bill_number"])          # Bill 110 was named earlier; Motion 102 was voted
+        self.assertTrue(v["question"].startswith("Motion 102: Demanding depth"))
+        self.assertIn("Trivers", v["nay_labels"])
+
+    def test_the_2022_speeches(self):
+        turns = ph.parse_day(H2022)
+        self.assertGreater(len(turns), 400)
+        labels = {t["label"] for t in turns}
+        self.assertIn("Premier King", labels)
+        self.assertIn("Mr. Gallant", labels)
 
 
 class Divisions(unittest.TestCase):
@@ -144,6 +187,8 @@ class Speeches(unittest.TestCase):
         self.assertEqual(r.resolve("C. Simpson", "2026-04-08")[0], "carolyn-simpson")
         self.assertEqual(r.resolve("Hon. M. MacKay", "2026-04-08")[0], "matthew-mackay")
         self.assertEqual(r.resolve("Speaker", "2026-04-08"), (None, "inner"))
+        self.assertEqual(r.resolve("Ms. Simpson", "2026-04-08")[0], "carolyn-simpson")
+        self.assertEqual(r.resolve("Mr. MacFarlane", "2026-04-08")[0], "matthew-macfarlane")
 
 
 if __name__ == "__main__":
