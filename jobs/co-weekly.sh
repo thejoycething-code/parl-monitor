@@ -44,12 +44,13 @@ fi
 rc=0
 # The Senate's roll calls since September 2024 (tools/co_gaceta.py, 13
 # November 2026): the week's new Gaceta del Congreso issues, each classified
-# from page 1, and the Senate plenary actas among them read for their
-# "Votación nominal" lists. Before co_rollcalls so its bill look-up titles
-# the new divisions in the same run. Five minutes at most (a week adds about
-# 50 issues; the backlog is jobs/co-gaceta-backfill.sh's). Never fatal: a
-# failure or a gap is a [gap] line and the issues stay owed.
-python3 tools/co_gaceta.py --budget-seconds 300 \
+# from page 1, so the nightly reader knows which are Senate actas.
+# Classified only (--no-read), five
+# minutes at most (a week adds about 50 issues): a Senate acta is a 100 to
+# 500 s download, too long for this hour, so the ones found stay owed for the
+# nightly jobs/co-gaceta-backfill.sh. Never fatal: a failure or a gap is a
+# [gap] line and the issues stay owed.
+python3 tools/co_gaceta.py --no-read --budget-seconds 300 \
   || echo "  [gap] co-gaceta recorded gaps or failed; the next run retries"
 # The collector's budget is what the job's limit leaves after the publish and
 # the later steps, at most 30 minutes (tools/collector_budget.sh): a fixed

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Colombia's Senate roll calls from the Gaceta del Congreso on the Mac Mini
+     (jobs/co-gaceta-backfill.sh): every night at 20:45 London (13 November 2026). It reads
+     the Senate plenary actas the Colombia weekly found and, while the backlog from September
+     2024 lasts, classifies the older issues, for three hours at most; then publishes. A night
+     with nothing owed and no new issue exits at once with no publish. Like every *-backfill
+     it yields the lock to any scheduled job waiting (src/drain.py). Mac Mini only: no GitHub
+     workflow, no mini-check gate.
+     Install: cp to ~/Library/LaunchAgents, then
+     launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.co-gaceta-backfill.plist -->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>net.citizengo.parlmonitor.co-gaceta-backfill</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/christopherjoyce/runner/parl-monitor/tools/mini_run.sh</string>
+    <string>co-gaceta-backfill</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>CO_GACETA_SECONDS</key>
+    <string>10800</string>
+    <key>JOB_TIMEOUT</key>
+    <string>14400</string>
+  </dict>
+  <key>StartCalendarInterval</key>
+  <dict><key>Hour</key><integer>20</integer><key>Minute</key><integer>45</integer></dict>
+  <key>StandardOutPath</key>
+  <string>/Users/christopherjoyce/runner/logs/co-gaceta-backfill.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/christopherjoyce/runner/logs/co-gaceta-backfill.log</string>
+</dict>
+</plist>

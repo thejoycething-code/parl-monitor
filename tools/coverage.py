@@ -1455,11 +1455,11 @@ EXEMPT = {
 # get no heartbeat expectation. They still stamp one when they run, which
 # is what makes the clobber check work for them too.
 ON_DEMAND = {
-    "Colombia Gaceta backfill": "Mac Mini only, by hand (jobs/co-gaceta-backfill.sh, "
-                                "13 November 2026): the Senate's roll calls since "
-                                "September 2024 from the Gaceta del Congreso's "
-                                "plenary actas, the backlog the weekly step drains "
-                                "slowly; runs when Chris asks, so no cadence is expected.",
+    "Colombia Gaceta backfill": "Mac Mini only (jobs/co-gaceta-backfill.sh, nightly "
+                                "20:45, 13 November 2026): reads the Senate plenary "
+                                "actas in the Gaceta del Congreso that the Colombia "
+                                "weekly finds; a night with nothing owed publishes "
+                                "nothing, so no cadence is expected.",
     "EU second pass": "Mac Mini only (jobs/eu-second-pass.sh, Saturdays 17:00 "
                       "after the EU weekly, 25 October 2026): re-asks the EU "
                       "reads a refused or failed morning run left empty; a week "

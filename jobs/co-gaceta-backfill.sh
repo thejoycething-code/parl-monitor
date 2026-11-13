@@ -1,18 +1,23 @@
 #!/bin/bash
-# Colombia's Senate roll calls since September 2024, the backlog, on the Mac
-# Mini BY HAND (13 November 2026): every Gaceta del Congreso issue from
-# about September 2024 to today, classified from page 1 (two Range requests
-# each, about 5,000 issues, about four hours at a request a second), the
-# Senate plenary actas among them read in full. The weekly step
-# (jobs/co-weekly.sh) does the same for a week's new issues in five minutes;
-# this is that step with a long clock. It resumes where it stopped (the
-# co_gacetas ledger), yields to scheduled jobs (src/drain.py), and runs the
-# bill look-up after, so the new divisions get their titles and areas.
+# Colombia's Senate roll calls since September 2024, read from the Gaceta
+# del Congreso's plenary actas (tools/co_gaceta.py, 13 November 2026), on the
+# Mac Mini: NIGHTLY at 20:45 London (ops/launchd/net.citizengo.parlmonitor.
+# co-gaceta-backfill.plist), or by hand.
 #
-#   cd ~ && JOB_TIMEOUT=18000 nohup ~/runner/parl-monitor/tools/mini_run.sh co-gaceta-backfill \
-#     >> ~/runner/logs/co-gaceta-backfill.log 2>&1 &
+# The weekly (jobs/co-weekly.sh) only classifies the week's new issues. This
+# job reads the Senate actas found (each a 15 to 130 MB download at about
+# 250 KB/s from redjurista.com, 100 to 500 s) and, while the backlog lasts,
+# classifies the issues from September 2024 on (about 5,000, about 15 a
+# minute). Measured backlog: about six hours of classifying and some hours
+# of downloads, so a few nights. It resumes where it stopped (the co_gacetas
+# ledger), yields the lock to any scheduled job (src/drain.py), then titles
+# the new divisions from the bill registers and publishes. On a night with
+# nothing owed and no new issue it exits at once and publishes nothing.
 #
-#     CO_GACETA_SECONDS=14400   the clock (default four hours)
+#   by hand: cd ~ && JOB_TIMEOUT=14400 nohup ~/runner/parl-monitor/tools/mini_run.sh co-gaceta-backfill \
+#              >> ~/runner/logs/co-gaceta-backfill.log 2>&1 &
+#
+#     CO_GACETA_SECONDS=10800   the clock (default three hours)
 #     CO_GACETA_REREAD=true     read every Senate acta already found again
 #                               (after a parser fix); no new issues are lost
 set -o pipefail
@@ -20,11 +25,14 @@ cd "$(dirname "$0")/.."
 # Its own heartbeat, never the weekly's (tools/coverage.py ON_DEMAND).
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Colombia Gaceta backfill}"
 export PYTHONUNBUFFERED=1
-python3 tools/raw_state.py --pull || exit 1
 rc=0
 extra=""
 [ "${CO_GACETA_REREAD:-}" = "true" ] && extra="--reread"
-python3 tools/co_gaceta.py --budget-seconds "${CO_GACETA_SECONDS:-14400}" $extra || rc=$?
+python3 tools/co_gaceta.py --quiet-exit --budget-seconds "${CO_GACETA_SECONDS:-10800}" $extra || rc=$?
+if [ "$rc" -eq 10 ]; then
+  echo "co-gaceta: nothing owed and no new issue; nothing to publish"
+  exit 0
+fi
 if [ "$rc" -eq 3 ]; then
   echo "  [gap] co-gaceta recorded gaps; publishing what it stored"
   rc=0
@@ -33,8 +41,8 @@ if [ "$rc" -ne 0 ]; then
   echo "co-gaceta failed (exit $rc); nothing published"
   exit "$rc"
 fi
-# Title and classify the new divisions from the bill registers (offline
-# except for the Cámara register request and a few Senate POSTs).
+# Title and classify the new divisions from the bill registers (the Cámara
+# register in one request, a few Senate POSTs; ucmr-52df is read again too).
 python3 tools/co_rollcalls.py --no-bills --no-attendance --budget-seconds 900 \
   || echo "  [gap] co-rollcalls bill look-up recorded gaps; publishing anyway"
 python3 tools/raw_state.py --push
