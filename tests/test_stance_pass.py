@@ -331,3 +331,15 @@ class Job(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CoSignerTests(unittest.TestCase):
+    """13 November 2026: an asker printed with co-signers matched nobody."""
+
+    def test_the_first_named_member_is_the_asker(self):
+        from src.stance_pass import _first_asker
+        self.assertEqual(_first_asker("Alicja Łepkowska-Gołaś and 3 other(s)"), "Alicja Łepkowska-Gołaś")
+        self.assertEqual(_first_asker("Blanco Y Otros"), "Blanco")
+        self.assertEqual(_first_asker("Ana Silva e outros"), "Ana Silva")
+        self.assertEqual(_first_asker("Jim and Bob"), "Jim and Bob")
+        self.assertIsNone(_first_asker(None))
