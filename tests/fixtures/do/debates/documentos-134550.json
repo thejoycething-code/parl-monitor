@@ -1,0 +1,51 @@
+{
+ "page": 1,
+ "pageSize": 10,
+ "total": 4,
+ "results": [
+  {
+   "id": 266073,
+   "documento": "Debates de la sesión 17 del miércoles 28 de octubre de 2026",
+   "descripcion": "Debates de la sesión 17 del miércoles 28 de octubre de 2026.",
+   "extension": "pdf",
+   "cargado": "2026-10-29T09:06:16.4507823",
+   "orden": null,
+   "ruta": null,
+   "tagKey": 134550,
+   "tipoAgenda": null
+  },
+  {
+   "id": 266068,
+   "documento": "Votaciones verificadas sesión 17 del miércoles 28 de octubre de 2026",
+   "descripcion": "Transcripción de las mociones sometidas a votción en la sesión 17 del 28 de octubre de 2026",
+   "extension": "pdf",
+   "cargado": "2026-10-28T16:53:45.1662775",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 134550,
+   "tipoAgenda": null
+  },
+  {
+   "id": 266067,
+   "documento": "Sesión 17 del miércoles 28 de octubre de 2026",
+   "descripcion": "Orden del día conocida por el Pleno en la sesión 17 del miércoles 28 de octubre de 2026",
+   "extension": "pdf",
+   "cargado": "2026-10-28T16:52:47.3847743",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 134550,
+   "tipoAgenda": null
+  },
+  {
+   "id": 266014,
+   "documento": "SESIÓN ORDINARIA NO.00017, MIÉRCOLES 28 DE OCTUBRE DE 2026, 10.00 AM",
+   "descripcion": "Orden del día presentado para la sesión correspondiente al miércoles 28 de octubre de 2026.",
+   "extension": "pdf",
+   "cargado": "2026-10-28T10:47:28.1452604",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 134550,
+   "tipoAgenda": 1
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "page": 1,
+ "pageSize": 10,
+ "total": 4,
+ "results": [
+  {
+   "id": 233710,
+   "documento": "Acta 43 del miércoles 09 de julio de 2025",
+   "descripcion": "Publicada 10-04-26",
+   "extension": "pdf",
+   "cargado": "2026-04-10T09:12:47.2231071",
+   "orden": null,
+   "ruta": null,
+   "tagKey": 133427,
+   "tipoAgenda": null
+  },
+  {
+   "id": 233906,
+   "documento": "Sesión 43 del miércoles 09 de julio de 2025",
+   "descripcion": "Orden del día conocido por el Pleno en la sesión 043 del miércoles 09 de julio de 2025",
+   "extension": "pdf",
+   "cargado": "2025-07-15T14:54:03.8727026",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 133427,
+   "tipoAgenda": null
+  },
+  {
+   "id": 233672,
+   "documento": "Votaciones verificadas sesión 43 del miércoles 09 de julio de 2025",
+   "descripcion": "Transcripción de las mociones sometidas a votación en la sesión 043 del miércoles 09 de julio de 2025",
+   "extension": "pdf",
+   "cargado": "2025-07-09T18:20:08.8821712",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 133427,
+   "tipoAgenda": null
+  },
+  {
+   "id": 233632,
+   "documento": "SESIÓN ORDINARIA NÚM.00043, MIÉRCOLES 09 DE JULIO DE 2025, 10.00 AM",
+   "descripcion": "Orden del día presentado para la sesión correspondiente al miércoles 9 de julio de 2025.",
+   "extension": "pdf",
+   "cargado": "2025-07-08T16:02:22.4673855",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 133427,
+   "tipoAgenda": null
+  }
+ ]
+}
