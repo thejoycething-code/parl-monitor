@@ -396,3 +396,21 @@ class DeployStepTimesTests(unittest.TestCase):
         bare = [ln for ln in src.splitlines()
                 if re.match(r"^(python3 (tools/|-c |-m )|npx --yes \S+ deploy )", ln)]
         self.assertEqual(bare, [])
+
+
+class RawPushNeverSkipsStoreTests(unittest.TestCase):
+    """11 November 2026: hu-weekly's raw push failed (a folder over the release
+    ceiling) and, under set -e, its store push never ran, so its whole run was
+    left unpublished. A failed raw push must not stop the store push."""
+
+    def test_no_bare_raw_push_before_the_store_push_under_set_e(self):
+        bad = []
+        for path in glob.glob(os.path.join(ROOT, "jobs", "*.sh")):
+            lines = open(path, encoding="utf-8").read().splitlines()
+            if not any(re.match(r"\s*set -e", ln) for ln in lines):
+                continue
+            for i, ln in enumerate(lines[:-1]):
+                if (re.match(r"^\s*python3 tools/raw_state\.py --push\s*$", ln)
+                        and "tools/db_state.py --push" in lines[i + 1]):
+                    bad.append("{0}:{1}".format(os.path.basename(path), i + 1))
+        self.assertEqual(bad, [])

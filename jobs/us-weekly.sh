@@ -137,14 +137,16 @@ if [ "${US_SENATE_ONLY:-}" = "true" ] || [ "${US_STATES_GITHUB:-}" = "true" ]; t
       --no-members --budget-seconds "${US_SENATE_BUDGET:-4500}" \
       | tee "$LOG/us-rollcalls-senate-$SENATE_CONGRESS.log" || rc=$?
     [ "$rc" -ne 0 ] && echo "  [gap] the ${SENATE_CONGRESS}th Senate read ended with gaps (exit $rc); what was read is published"
-    python3 tools/raw_state.py --push
+    python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
     python3 tools/db_state.py --push
+    [ -z "${RAW_PUSH_FAILED:-}" ] || exit 1
     exit 0
   fi
   if [ "${US_SENATE_ONLY:-}" != "true" ]; then
     gh_states_half 600
-    python3 tools/raw_state.py --push
+    python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
     python3 tools/db_state.py --push
+    [ -z "${RAW_PUSH_FAILED:-}" ] || exit 1
     exit 0
   fi
   if [ "${US_STATES_GITHUB:-}" = "true" ]; then gh_states_half 600; fi
@@ -157,8 +159,9 @@ if [ "${US_SENATE_ONLY:-}" = "true" ] || [ "${US_STATES_GITHUB:-}" = "true" ]; t
     --budget-seconds 1500 | tee "$LOG/us-rollcalls.log"
   python3 tools/us_schedule.py --senate-only | tee "$LOG/us-schedule.log" \
     || echo "  [gap] the Senate week ahead stopped early; its gaps are in the store"
-  python3 tools/raw_state.py --push
+  python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
   python3 tools/db_state.py --push
+  [ -z "${RAW_PUSH_FAILED:-}" ] || exit 1
   exit 0
 fi
 
@@ -495,5 +498,6 @@ python3 tools/country_debate_packs.py --cc us \
 
 # The raw archive before the store: a store citing payloads the archive
 # lacks is the worse failure. Both merge, never clobber.
-python3 tools/raw_state.py --push
+python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
 python3 tools/db_state.py --push
+[ -z "${RAW_PUSH_FAILED:-}" ] || exit 1

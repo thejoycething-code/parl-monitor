@@ -38,5 +38,6 @@ python3 tools/bo_questions.py --backfill || echo "  [gap] bo-questions recorded 
 python3 tools/uy_rollcalls.py --no-laws || echo "  [gap] the Uruguay Diario index was not refreshed"
 python3 tools/uy_diario.py --max 120 || echo "  [gap] uy-diario recorded gaps or failed"
 # The archive before the store; both merge, never clobber.
-python3 tools/raw_state.py --push
+python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
 python3 tools/db_state.py --push
+[ -z "${RAW_PUSH_FAILED:-}" ] || exit 1
