@@ -338,7 +338,16 @@ VOTES = [
              # cannot read is a gap, and the first run says.
              Period("nsw-{0}".format(y), "{0}-01-01".format(y), "{0}-12-31".format(y),
                     ("tools/au_nsw_history.py", "--year", str(y), "--budget-seconds", B), 400)
-             for y in range(int(TODAY[:4]) - 2, 2009, -1)),
+             for y in range(int(TODAY[:4]) - 2, 2009, -1)
+         ) + tuple(
+             # 13 November 2026: 2010-2015 were read and marked done with no
+             # division, because their tables of contents write <division pos=..>
+             # and name the voters ('Mr Anderson', id 0). The r2 periods read
+             # those years again with the fixed parser.
+             Period("nsw-{0}-r2".format(y), "{0}-01-01".format(y), "{0}-12-31".format(y),
+                    ("tools/au_nsw_history.py", "--year", str(y), "--reread-before", "2026-11-14",
+                     "--budget-seconds", B), 400)
+             for y in range(2015, 2009, -1)),
          hosts=("data.openaustralia.org.au", "api.parliament.nsw.gov.au")),
     Plan("eu", "votes", "ready", "EP open data API (documented): a year's sittings and their roll calls",
          "2019",
