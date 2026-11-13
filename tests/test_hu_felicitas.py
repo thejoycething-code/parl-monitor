@@ -3,8 +3,9 @@ tools/hu_felicitas.py; 13 November 2026), while the W-API answers 401.
 
 Fixtures: the site's own replies, captured from the Mac Mini on 13 November
 2026 (tests/fixtures/hu/felicitas/): the votes of 3 to 13 November (32, all
-on 3 November; the first page of 20), and who voted yes (115) and no (38) on
-the final vote on T/961 at 12:35:18 UTC. No network: a fake client answers
+on 3 November; the first page of 20), and every member's position on the
+final vote on T/961 at 12:35:18 UTC (199; and the yes, no, abstain, absent
+and not-voting lists asked by name). No network: a fake client answers
 from the files."""
 import json
 import os
@@ -30,19 +31,13 @@ def load(name):
 
 
 def all_positions(abstainers=True):
-    """The unfiltered voters reply for the final vote on T/961, built from the
-    captured yes and no lists (the abstainers' four rows are left out unless
-    asked for, so the tally check has something to find)."""
-    reply = load("positions-igen.json")
-    reply["rows"] = reply["rows"] + load("positions-nem.json")["rows"]
-    if abstainers:
-        for pid, name in (("a018", "Apáti István"), ("d028", "Dúró Dóra"),
-                          ("s184", "Szabadi István"), ("t999", "Teszt Elek")):
-            reply["rows"].append([pid, "Tartózkodás", name, "Mi Hazánk",
-                                  "2026-11-03T12:35:18Z", "Összesen", ""])
-        reply["rows"].append(["a011", "Jelen, nem szavazott", "Ágh Péter", "Fidesz",
-                              "2026-11-03T12:35:18Z", "Összesen", ""])
-    reply["response"]["totalSize"] = len(reply["rows"])
+    """The unfiltered voters reply for the final vote on T/961 (all 199
+    members); without its four abstainers when asked, so the tally check has
+    something to find."""
+    reply = load("positions-all.json")
+    if not abstainers:
+        reply["rows"] = [r for r in reply["rows"] if r[1] != "Tartózkodás"]
+        reply["response"]["totalSize"] = len(reply["rows"])
     return reply
 
 
@@ -108,7 +103,7 @@ class Parsing(unittest.TestCase):
                           ("Nem szavazott", "nem_szavazott"),
                           ("Előre bejelentett hiányzó", "bejelentett_hianyzo")):
             self.assertEqual(hu_store.wapi_position(word), pos)
-        row = hu_felicitas.parse_voters(all_positions())[-1]
+        row = hu_felicitas.parse_voters(all_positions())[0]
         self.assertEqual(row, ("a011", "Ágh Péter", "Fidesz", "Jelen, nem szavazott"))
 
     def test_voters(self):
@@ -162,14 +157,14 @@ class Collecting(unittest.TestCase):
                          (43, "2026-10-05", "2026-11-13"))
         row = self.one("SELECT yes, no, abstain, motion, paper_key, source, secret, positions_read "
                        "FROM hu_divisions WHERE vote_ts = '2026.11.03.13:35:18'")
-        # positions_read stays 0: the fake lists no abstainers for a tally of 4,
+        # positions_read stays 0: the fake leaves out the abstainers for a tally of 4,
         # so the vote is asked again next run
         self.assertEqual(row, (115, 38, 4, "T/961", "T/961", "felicitas", 0, 0))
         # the amendment's paper is joined through the bill the list names
         self.assertEqual(self.one("SELECT paper_key FROM hu_divisions WHERE motion = '961/2'")[0],
                          "T/961")
         n = self.one("SELECT COUNT(*) FROM hu_votes WHERE vote_ts = '2026.11.03.13:35:18'")[0]
-        self.assertEqual(n, 153)
+        self.assertEqual(n, 195)
         # a member the store did not hold is kept on the record's own id
         self.assertEqual(self.one("SELECT name, faction, source FROM hu_members WHERE "
                                   "member_id = '002M'"), ("Bakos Csaba Attila", "TISZA", "felicitas"))
@@ -183,8 +178,8 @@ class Collecting(unittest.TestCase):
         tallies = json.loads(self.one("SELECT group_tallies FROM hu_divisions WHERE vote_ts = "
                                       "'2026.11.03.13:35:18'")[0])
         self.assertEqual(tallies[0], {"faction": "TISZA", "igen": 115, "nem": 0, "tartozkodott": 0,
-                                      "jelen_nem_szavazott": 0, "nem_szavazott": 0,
-                                      "bejelentett_hianyzo": 0, "osszesen": 115})
+                                      "jelen_nem_szavazott": 5, "nem_szavazott": 16,
+                                      "bejelentett_hianyzo": 5, "osszesen": 141})
         # a secret ballot is never asked for names
         self.assertFalse(any(b.get("pSzavazasId") == hu_felicitas.rows(
             load("vote-list-2026-11-03.json"))[2]["id"] for _, b in client.posts))
@@ -206,12 +201,26 @@ class Collecting(unittest.TestCase):
         got = dict(self.conn.execute(
             "SELECT position, COUNT(*) FROM hu_votes WHERE vote_ts = '2026.11.03.13:35:18' "
             "GROUP BY position").fetchall())
-        self.assertEqual(got, {"igen": 115, "nem": 38, "tartozkodott": 4,
-                               "jelen_nem_szavazott": 1})
+        self.assertEqual(got, {"igen": 115, "nem": 38, "tartozkodott": 4, "jelen_nem_szavazott": 9,
+                               "nem_szavazott": 23, "bejelentett_hianyzo": 10})
         tallies = {t["faction"]: t for t in json.loads(self.one(
             "SELECT group_tallies FROM hu_divisions WHERE vote_ts = '2026.11.03.13:35:18'")[0])}
-        self.assertEqual((tallies["Fidesz"]["jelen_nem_szavazott"], tallies["Mi Hazánk"]["tartozkodott"]),
-                         (1, 4))
+        self.assertEqual(sum(t["osszesen"] for t in tallies.values()), 199)
+        self.assertEqual({f: t["osszesen"] for f, t in tallies.items()},
+                         {"TISZA": 141, "Fidesz": 44, "KDNP": 8, "Mi Hazánk": 6})
+        self.assertEqual(tallies["Mi Hazánk"]["tartozkodott"], 4)
+        self.assertEqual(self.one("SELECT position FROM hu_votes WHERE vote_ts = "
+                                  "'2026.11.03.13:35:18' AND member_id = 'a011'")[0],
+                         "jelen_nem_szavazott")
+
+    def test_the_by_name_lists_agree_with_the_whole_list(self):
+        whole = hu_felicitas.parse_voters(load("positions-all.json"))
+        for name, word in (("tartozkodas", "Tartózkodás"),
+                           ("jelen-nem-szavazott", "Jelen, nem szavazott"),
+                           ("nem-szavazott", "Nem szavazott"),
+                           ("elore-bejelentett-hianyzo", "Előre bejelentett hiányzó")):
+            part = {r[0] for r in hu_felicitas.parse_voters(load("positions-{0}.json".format(name)))}
+            self.assertEqual(part, {r[0] for r in whole if r[3] == word}, name)
 
     def test_a_second_run_asks_only_for_the_list(self):
         self.run_step()
