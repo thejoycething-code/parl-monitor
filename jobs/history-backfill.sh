@@ -1,13 +1,12 @@
 #!/bin/bash
 # Everything we record, back to 1 January 2010, a country and a kind at a
-# time, BY HAND on the Mac Mini, repeatedly until the log says nothing is
-# left (23 October 2026: Chris, "backfill everyone back to 2010" ... "I mean
-# votes and everything we record"). Not a feed and not scheduled (no
-# workflow): Claude or Chris starts it, one run at a time. ONE exception, a
-# drain: Belgium's votes nightly (ops/launchd/net.citizengo.parlmonitor.
-# be-history-drain.plist, 30 October 2026: Chris, "build all three as a PR"),
-# with HB_SKIP_WHEN_DONE=1, so once its plan is done it pulls and publishes
-# nothing; then remove the plist.
+# time, on the Mac Mini, repeatedly until nothing is left (23 October 2026:
+# Chris, "backfill everyone back to 2010" ... "I mean votes and everything we
+# record"). Not a feed (no workflow). By hand, or NIGHTLY since 13 November
+# 2026 as a drain: ops/launchd/net.citizengo.parlmonitor.history-backfill.plist
+# runs it with HB_PLANS=auto (what is owed, votes first) and, once nothing is
+# owed, it pulls and publishes nothing; then remove the plist. Like every
+# *-backfill it yields the lock to a scheduled job (src/drain.py).
 #
 #   cd ~ && HB_COUNTRY=pl HB_KIND=votes JOB_TIMEOUT=15600 nohup \
 #     ~/runner/parl-monitor/tools/mini_run.sh history-backfill \
@@ -23,7 +22,10 @@
 #                   22:00-06:00 London) outside them
 #     HB_SKIP_WHEN_DONE=1  with HB_COUNTRY/HB_KIND: exit 0 at once, before the
 #                   pull, when every period of the plan is done
-#     HB_PLANS      instead of HB_COUNTRY/HB_KIND: "nl:votes pl:votes uk:questions"
+#     HB_PLANS      instead of HB_COUNTRY/HB_KIND: "nl:votes pl:votes uk:questions",
+#                   or "auto" (the nightly drain: what is owed, votes first;
+#                   HB_AUTO_LIMIT plans at most, HB_AUTO_SKIP="ca au" leaves
+#                   countries out)
 #                   run side by side in THIS job, HB_WORKERS (default 4) at a
 #                   time, never two plans on one site at once; HB_MINUTES is
 #                   the clock of the whole job; one publish at the end
@@ -49,6 +51,17 @@ export PYTHONUNBUFFERED=1
 if [ -z "${HB_PLANS:-}" ]; then
   : "${HB_COUNTRY:?HB_COUNTRY=<cc> (or HB_PLANS) is required}"
   : "${HB_KIND:?HB_KIND=<kind> (or HB_PLANS) is required}"
+fi
+# HB_PLANS=auto (13 November 2026, ops/launchd/...history-backfill.plist,
+# nightly): the plans still owed, votes first (tools/history_backfill.py
+# auto_keys). Nothing owed: no pull, no publish.
+if [ "${HB_PLANS:-}" = "auto" ]; then
+  left_rc=0
+  python3 tools/history_backfill.py --plans auto --left --since "${HB_SINCE:-2010-01-01}" || left_rc=$?
+  if [ "$left_rc" = "4" ]; then
+    echo "history drain: nothing left to backfill; no pull, no publish (remove its plist)"
+    exit 0
+  fi
 fi
 if [ "${HB_SKIP_WHEN_DONE:-}" = "1" ] && [ -z "${HB_PLANS:-}" ]; then
   left_rc=0

@@ -90,11 +90,11 @@ def _text(markup):
 def parse_record(raw):
     """(date, [(item_no, debate, speaker, party, text, office)]) from one sitting."""
     markup = be.decode(raw)
-    date = None
-    m = re.search(r"du (?:lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche) (\d{1,2})(?:er)? "
-                  r"(\w+) (\d{4})", be.plain(markup[:200000]), re.I)
-    if m:
-        date = be.iso_date_fr(*m.groups())
+    # The whole record, not its first 200,000 characters: from 2024 the Word
+    # export opens with a style sheet longer than that, so the 55th's last
+    # sittings (55/284, 55/295) read as "no record" and the legislature's
+    # history run stopped at its first sitting (23 October 2026).
+    date = be.record_date(be.plain(markup))
     titles, item, out, current = {}, None, [], None
     for tag, body in BLOCK.findall(markup):
         text = _text(body)
@@ -221,13 +221,19 @@ WINDOW_DAYS = 45
 SEARCH_CAP = 2000
 
 
-def search_url(lang, since, leg=LEG, until=None):
+def search_url(lang, since, leg=LEG, until=None, accepted=True):
     from urllib.parse import quote
     query = "(DEPOTDAT>={0})".format(since.replace("-", ""))
     if until:
         query += "<and>(DEPOTDAT<={0})".format(until.replace("-", ""))
-    query += "<and>((accepted)<in>STATUS_SL)"
+    if accepted:
+        query += "<and>((accepted)<in>STATUS_SL)"
     return SEARCH.format(lang, leg, quote(query))
+
+
+def _empty_search(raw):
+    """The search's own "no result" page ("Pas de résultat", "Geen resultaat")."""
+    return bool(re.search(r"Pas de r(?:&eacute;|é)sultat|Geen resulta", be.decode(raw), re.I))
 
 
 def windows(since, until, days=WINDOW_DAYS):
@@ -295,18 +301,34 @@ def questions(run):
     slices = windows(run.since, until or run.today)
     if until and slices:
         slices[0] = (slices[0][0], until)
+    # An earlier legislature's search found nothing with the "accepted"
+    # status the current one is asked with (legislature 55, 23 October 2026:
+    # all 82 slices "Pas de résultat"; the closed legislature's questions are
+    # presumably filed under other statuses). When a slice of an earlier
+    # legislature is empty with it, the slice is asked again without it,
+    # and the rest of the run asks without it once that finds questions.
+    accepted = True
     for start, end in slices:
         for lang in ("fr", "nl"):
-            try:
-                raw = run.client.get_bytes(search_url(lang, start, leg, until=end), FEED,
-                                           "qrva-{0}{1}-{2}{3}".format(
-                                               lang, "" if leg == LEG else "-{0}".format(leg),
-                                               start, "-" + end if end else ""))
-            except FetchError as exc:
-                run.gap("written questions since {0} ({1}) unreadable: {2}".format(
-                    start, lang, str(exc)[:100]))
-                return
-            got = parse_question_list(raw)
+            tries = (accepted, False) if accepted and leg != LEG else (accepted,)
+            for status in tries:
+                try:
+                    raw = run.client.get_bytes(
+                        search_url(lang, start, leg, until=end, accepted=status), FEED,
+                        "qrva-{0}{1}-{2}{3}{4}".format(
+                            lang, "" if leg == LEG else "-{0}".format(leg), start,
+                            "-" + end if end else "", "" if status else "-any"))
+                except FetchError as exc:
+                    run.gap("written questions since {0} ({1}) unreadable: {2}".format(
+                        start, lang, str(exc)[:100]))
+                    return
+                got = parse_question_list(raw)
+                if got or not _empty_search(raw):
+                    if not status and got and accepted:
+                        accepted = False
+                        run.log("  [qrva] legislature {0}: found without the 'accepted' status; "
+                                "the rest is asked without it".format(leg))
+                    break
             if len(got) >= SEARCH_CAP:
                 run.gap("written questions {0} to {1} ({2}): {3} listed, the search's cap; "
                         "some may be missing".format(start, end or run.today, lang, len(got)))

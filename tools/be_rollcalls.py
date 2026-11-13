@@ -106,6 +106,7 @@ def classify(key, text_nl, text_fr, wl_path=None):
 HOST = "https://www.lachambre.be"
 CRAWL_DELAY_S = 5.0                 # robots.txt, measured 9 October 2026
 CURRENT_LEGISLATURE = 56            # elected 9 June 2024
+FIRST_LEGISLATURE = 52              # the earliest the history backfill reads (2007)
 CRI_LIST = (HOST + "/kvvcr/showpage.cfm?section=/cricra&language=fr&cfm=dcricra.cfm"
             "?type=plen&cricra=cri&count=all")
 # An earlier legislature's plenary list (23 October 2026: Chris, "backfill
@@ -161,8 +162,15 @@ MONTHS_FR = {"janvier": 1, "février": 2, "fevrier": 2, "mars": 3, "avril": 4, "
 # every count too ("Oui 80 Ja", "Non 0 Nee", "Abstentions 0 Onthoudingen").
 # A counted vote shares the numbering: "(Elektronische telling/comptage
 # électronique 1)" (sitting 56/96).
-VOTE_MARK = re.compile(r"\(\s*(?:Stemming\s*/\s*vote|Elektronische telling\s*/\s*comptage "
-                       r"électronique)\s*(\d+)\s*\)", re.I)
+# When the chair speaks French the record prints the pair the other way round,
+# "(Vote/stemming 5)" (sitting 53/70; 13 November 2026: 172 votes of
+# legislatures 52-55 were read from the annex only because of it). The number
+# may sit in brackets of its own, "(Stemming/vote (2)" (55/72), or run on into
+# a language-group table with no closing bracket, "(Stemming/vote 25 F Tot."
+# (54/236).
+VOTE_MARK = re.compile(r"\(\s*(?:Stemming\s*/\s*vote|Vote\s*/\s*stemming|"
+                       r"Elektronische telling\s*/\s*comptage électronique|"
+                       r"Comptage électronique\s*/\s*elektronische telling)\s*\(?(\d+)(?!\d)\)?(?:\s*\))?", re.I)
 # The annex starts at its heading; a sitting whose only recorded vote was a
 # count heads it "ELEKTRONISCHE TELLING COMPTAGE ELECTRONIQUE" (56/48).
 DETAIL_SPLIT = re.compile(r"(?i:DETAIL VAN DE NAAMSTEMMINGEN)|ELEKTRONISCHE TELLING\W+COMPTAGE ELECTRONIQUE")
@@ -176,14 +184,16 @@ DETAIL_HEAD = re.compile(r"(Naamstemming\s*-\s*Vote nominatif|Vote nominatif\s*-
                          r"Comptage électronique\s*[-\u2013]\s*Elektronische telling|"
                          r"Elektronische telling\s*[-\u2013]\s*Comptage électronique)\s*:\s*(\d+)", re.I)
 COUNTS = re.compile(r"^\s*Ja\s+(\d+)\s+Oui\s+Nee\s+(\d+)\s+Non\s+Onthoudingen\s+(\d+)\s+Abstentions")
+COUNTS_FR = re.compile(r"^\s*Oui\s+(\d+)\s+Ja\s+Non\s+(\d+)\s+Nee\s+Abstentions\s+(\d+)\s+Onthoudingen")
 SECTIONS = (("yes", re.compile(r"\b(?:Ja\s+(\d+)\s+Oui|Oui\s+(\d+)\s+Ja)\b")),
             ("no", re.compile(r"\b(?:Nee\s+(\d+)\s+Non|Non\s+(\d+)\s+Nee)\b")),
             ("abstain", re.compile(r"\b(?:Onthoudingen\s+(\d+)\s+Abstentions|"
                                    r"Abstentions\s+(\d+)\s+Onthoudingen)\b")))
 # "(Le vote n° 43 est annulé.)": the Chamber cancelled the electronic vote
 # (sitting 56/60) and took it again under the next number; the annex still
-# lists the cancelled one.
-ANNULLED = re.compile(r"Le vote n°\s*(\d+) est annulé")
+# lists the cancelled one. A count can be cancelled too: "Le comptage est
+# annulé (n° 6)" (52/105).
+ANNULLED = re.compile(r"Le vote n°\s*(\d+) est annulé|Le comptage est annulé \(n°\s*(\d+)\)")
 # "Pour des raisons techniques, le détail du vote n'est pas disponible."
 # (sitting 56/140, vote 4): the counts are printed, the names are not.
 NO_DETAIL = re.compile(r"détail du vote n'est pas disponible")
@@ -268,6 +278,46 @@ def iso_date_fr(day, month, year):
         return datetime.date(int(year), month, int(day)).isoformat()
     except ValueError:
         return None
+
+
+MONTHS_NL = {"januari": 1, "februari": 2, "maart": 3, "april": 4, "mei": 5, "juni": 6, "juli": 7,
+             "augustus": 8, "september": 9, "oktober": 10, "november": 11, "december": 12}
+DATE_FR = re.compile(r"du (?:lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche) (\d{1,2})(?:er)? "
+                     r"(\w+) (\d{4})", re.I)
+DATE_NL = re.compile(r"van (?:maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag) "
+                     r"(\d{1,2}) (\w+) (\d{4})", re.I)
+# The provisional record's cover: "Donderdag Jeudi 22-10-2026" (56/146).
+DATE_DMY = re.compile(r"(?:Maandag|Dinsdag|Woensdag|Donderdag|Vrijdag|Zaterdag|Zondag)\s+"
+                      r"(?:Lundi|Mardi|Mercredi|Jeudi|Vendredi|Samedi|Dimanche)\s+"
+                      r"(\d{1,2})-(\d{1,2})-(\d{4})", re.I)
+
+
+def record_date(text):
+    """The sitting's ISO date from a record's plain text: the French heading
+    ("du Jeudi 21 mars 2024"), else the Dutch one, which a few records of
+    the 52nd print whole when the French month is broken ("du jeudi 13 d É
+    cembre 2007", sitting 52/10; 13 November 2026: 51 divisions of the
+    52nd had no date), else the provisional record's cover."""
+    m = DATE_FR.search(text or "")
+    if m:
+        got = iso_date_fr(*m.groups())
+        if got:
+            return got
+    m = DATE_NL.search(text or "")
+    if m:
+        month = MONTHS_NL.get(m.group(2).lower())
+        if month:
+            try:
+                return datetime.date(int(m.group(3)), month, int(m.group(1))).isoformat()
+            except ValueError:
+                pass
+    m = DATE_DMY.search(text or "")
+    if m:
+        try:
+            return datetime.date(int(m.group(3)), int(m.group(2)), int(m.group(1))).isoformat()
+        except ValueError:
+            pass
+    return None
 
 
 def heading_lang(text):
@@ -386,6 +436,20 @@ def _dossier_of(legislature, headings, refs, result=None):
     return None
 
 
+def split_annex(text):
+    """(body, annex or None). The annex starts at the first annex heading
+    that no vote mark follows: the provisional record's table of contents
+    lists "DETAIL VAN DE NAAMSTEMMINGEN 107" before any business, and
+    splitting there left the body empty (sittings 56/145-148: 45 votes read
+    from the annex only, 13 November 2026)."""
+    marks = [m.start() for m in VOTE_MARK.finditer(text)]
+    last = marks[-1] if marks else -1
+    for m in DETAIL_SPLIT.finditer(text):
+        if m.start() > last:
+            return text[:m.start()], text[m.end():]
+    return text, None
+
+
 def parse_sitting(raw, legislature, number):
     """One plenary record -> {'date', 'divisions': [...], 'problems': [...]}.
 
@@ -393,14 +457,9 @@ def parse_sitting(raw, legislature, number):
     number appears in only one half of the record, is still returned and
     named in `problems`, which the caller records as a gap."""
     text = plain(decode(raw), keep_headings=True)
-    date = None
-    m = re.search(r"du (?:lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche) (\d{1,2})(?:er)? "
-                  r"(\w+) (\d{4})", text, re.I)
-    if m:
-        date = iso_date_fr(*m.groups())
-    parts = DETAIL_SPLIT.split(text, maxsplit=1)
-    body = parts[0]
-    detail = parse_detail(parts[1]) if len(parts) > 1 else {}
+    date = record_date(text)
+    body, annex = split_annex(text)
+    detail = parse_detail(annex) if annex is not None else {}
     problems = []
 
     # Walk the body in order: headings set the agenda item, vote marks close a question.
@@ -433,13 +492,13 @@ def parse_sitting(raw, legislature, number):
                                       "subjects": [], "counts": None, "result_fr": None}
         if subject:
             entry["subjects"].append(list(subject))
-        counts = COUNTS.match(after)
+        counts = COUNTS.match(after) or COUNTS_FR.match(after)
         if counts and entry["counts"] is None:
             entry["counts"] = tuple(int(c) for c in counts.groups())
         if entry["result_fr"] is None:
             entry["result_fr"] = _result_sentence(after)
 
-    annulled = {int(n) for n in ANNULLED.findall(body)}
+    annulled = {int(a or b) for a, b in ANNULLED.findall(body)}
     divisions = []
     for vote_no in sorted(set(votes) | set(detail)):
         v = votes.get(vote_no) or {"vote_no": vote_no, "heading_nl": None, "heading_fr": None,
@@ -851,33 +910,7 @@ def store_sitting(conn, legislature, number, raw, parsed, today, index=None):
     index = index if index is not None else member_index(conn, legislature)
     unresolved = set()
     for d in parsed["divisions"]:
-        areas, terms = division_areas(conn, d["dossier_key"], d.get("heading_nl"), d.get("heading_fr"))
-        conn.execute(
-            "INSERT INTO be_divisions (division_key, legislature, sitting, vote_no, date, "
-            "dossier_key, doc_refs, heading_nl, heading_fr, subjects, kind, yes, no, abstain, outcome, "
-            "result_fr, areas, matched_terms, first_seen, last_seen) "
-            "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(division_key) DO UPDATE SET "
-            "date=excluded.date, dossier_key=excluded.dossier_key, doc_refs=excluded.doc_refs, "
-            "heading_nl=excluded.heading_nl, heading_fr=excluded.heading_fr, "
-            "subjects=excluded.subjects, kind=excluded.kind, yes=excluded.yes, no=excluded.no, "
-            "abstain=excluded.abstain, outcome=excluded.outcome, result_fr=excluded.result_fr, "
-            "areas=excluded.areas, matched_terms=excluded.matched_terms, "
-            "last_seen=excluded.last_seen",
-            (d["division_key"], legislature, number, d["vote_no"], d["date"], d["dossier_key"],
-             be_store.dumps(d["doc_refs"]), d["heading_nl"], d["heading_fr"],
-             be_store.dumps(d["subjects"]), d["kind"], d["yes"], d["no"], d["abstain"], d["outcome"],
-             d["result_fr"], be_store.dumps(areas), be_store.dumps(terms), today, today))
-        conn.execute("DELETE FROM be_votes WHERE division_key=?", (d["division_key"],))
-        for name, pos in d["positions"]:
-            hit = resolve(index, name)
-            if not hit:
-                unresolved.add(name)
-            conn.execute("INSERT OR REPLACE INTO be_votes (division_key, member_name, member_key, "
-                         "position, group_seen) VALUES (?,?,?,?,?)",
-                         (d["division_key"], name, hit[0] if hit else None, pos,
-                          hit[1] if hit else None))
-        if d["dossier_key"]:
-            _upsert_dossier(conn, legislature, int(d["dossier_key"].split("/")[1]), today)
+        unresolved |= store_division(conn, legislature, number, d, today, index)
     conn.execute(
         "INSERT INTO be_sittings (sitting_key, legislature, number, date, url, divisions, sha1, "
         "read_at) VALUES (?,?,?,?,?,?,?,?) ON CONFLICT(sitting_key) DO UPDATE SET "
@@ -888,6 +921,39 @@ def store_sitting(conn, legislature, number, raw, parsed, today, index=None):
          hashlib.sha1(raw).hexdigest(), today))
     conn.commit()
     return len(parsed["divisions"]), unresolved
+
+
+def store_division(conn, legislature, number, d, today, index):
+    """Upsert one division and its positions. Returns the names no member matched."""
+    unresolved = set()
+    areas, terms = division_areas(conn, d["dossier_key"], d.get("heading_nl"), d.get("heading_fr"))
+    conn.execute(
+        "INSERT INTO be_divisions (division_key, legislature, sitting, vote_no, date, "
+        "dossier_key, doc_refs, heading_nl, heading_fr, subjects, kind, yes, no, abstain, outcome, "
+        "result_fr, areas, matched_terms, first_seen, last_seen) "
+        "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(division_key) DO UPDATE SET "
+        "date=excluded.date, dossier_key=excluded.dossier_key, doc_refs=excluded.doc_refs, "
+        "heading_nl=excluded.heading_nl, heading_fr=excluded.heading_fr, "
+        "subjects=excluded.subjects, kind=excluded.kind, yes=excluded.yes, no=excluded.no, "
+        "abstain=excluded.abstain, outcome=excluded.outcome, result_fr=excluded.result_fr, "
+        "areas=excluded.areas, matched_terms=excluded.matched_terms, "
+        "last_seen=excluded.last_seen",
+        (d["division_key"], legislature, number, d["vote_no"], d["date"], d["dossier_key"],
+         be_store.dumps(d["doc_refs"]), d["heading_nl"], d["heading_fr"],
+         be_store.dumps(d["subjects"]), d["kind"], d["yes"], d["no"], d["abstain"], d["outcome"],
+         d["result_fr"], be_store.dumps(areas), be_store.dumps(terms), today, today))
+    conn.execute("DELETE FROM be_votes WHERE division_key=?", (d["division_key"],))
+    for name, pos in d["positions"]:
+        hit = resolve(index, name)
+        if not hit:
+            unresolved.add(name)
+        conn.execute("INSERT OR REPLACE INTO be_votes (division_key, member_name, member_key, "
+                     "position, group_seen) VALUES (?,?,?,?,?)",
+                     (d["division_key"], name, hit[0] if hit else None, pos,
+                      hit[1] if hit else None))
+    if d["dossier_key"]:
+        _upsert_dossier(conn, legislature, int(d["dossier_key"].split("/")[1]), today)
+    return unresolved
 
 
 def pull_sittings(conn, client, today, legislature=CURRENT_LEGISLATURE, budget=None,
@@ -1010,10 +1076,16 @@ def relink(conn, today, legislature=None, log=print):
 
 
 def archived_sittings(raw_dir, legislature):
-    """{sitting number: path} of the newest archived record of each sitting."""
+    """{sitting number: path} of the newest archived record of each sitting.
+    `raw_dir` may be a list of archives (data/raw and a scratch copy of the
+    published one): the newest day folder across them wins."""
     out = {}
-    pattern = os.path.join(raw_dir, "*", "{0}_criv-{1}-*.json.gz".format(FEED, legislature))
-    for path in sorted(glob.glob(pattern)):       # date folders sort oldest first
+    paths = []
+    for root in ([raw_dir] if isinstance(raw_dir, str) else raw_dir):
+        pattern = os.path.join(root, "*", "{0}_criv-{1}-*.json.gz".format(FEED, legislature))
+        paths += glob.glob(pattern)
+    # Date folders sort oldest first, wherever they are held.
+    for path in sorted(paths, key=lambda p: (os.path.basename(os.path.dirname(p)), p)):
         hit = re.search(r"_criv-\d+-(\d+)\.json\.gz$", path)
         if hit:
             out[int(hit.group(1))] = path
@@ -1023,37 +1095,83 @@ def archived_sittings(raw_dir, legislature):
 def reparse_archived(conn, today, legislature, raw_dir, log=print):
     """Offline: parse every archived record of the legislature again and
     refresh each stored division's headings, subject lines, document
-    references, dossier and areas. Counts, outcomes and positions are left as
-    stored; a division the store does not hold is not added. A dossier a
-    division had keeps it unless the record now names one. Returns
+    references, dossier and areas. Counts and positions are left as stored;
+    a date, outcome or result sentence the store lacks is filled. A division
+    the store does not hold is added with whatever names its annex lists
+    (13 November 2026: votes printed "(Vote/stemming 5)" were read from the
+    annex only, and seven that were in the body alone were never stored). A
+    dossier a division had keeps it unless the record now names one. Returns
     (sittings, divisions refreshed, newly linked)."""
     paths = archived_sittings(raw_dir, legislature)
-    divisions = linked = 0
+    divisions = linked = added = filled = 0
+    index = None
     for number, path in sorted(paths.items()):
         with gzip.open(path) as fh:
-            parsed = parse_sitting(fh.read(), legislature, number)
+            raw = fh.read()
+        parsed = parse_sitting(raw, legislature, number)
         for d in parsed["divisions"]:
-            row = conn.execute("SELECT dossier_key FROM be_divisions WHERE division_key=?",
-                               (d["division_key"],)).fetchone()
+            row = conn.execute("SELECT dossier_key, date, outcome, result_fr FROM be_divisions "
+                               "WHERE division_key=?", (d["division_key"],)).fetchone()
             if row is None:
+                if index is None:
+                    index = member_index(conn, legislature)
+                store_division(conn, legislature, number, d, today, index)
+                added += 1
                 continue
             dossier = d["dossier_key"] or row[0]
             areas, terms = division_areas(conn, dossier, d["heading_nl"], d["heading_fr"])
+            filled += sum(1 for old, new in ((row[1], d["date"]), (row[2], d["outcome"]),
+                                             (row[3], d["result_fr"])) if old is None and new)
             conn.execute("UPDATE be_divisions SET heading_nl=?, heading_fr=?, subjects=?, "
-                         "doc_refs=?, dossier_key=?, areas=?, matched_terms=? "
+                         "doc_refs=?, dossier_key=?, areas=?, matched_terms=?, "
+                         "date=COALESCE(date, ?), outcome=COALESCE(outcome, ?), "
+                         "result_fr=COALESCE(result_fr, ?) "
                          "WHERE division_key=?",
                          (d["heading_nl"], d["heading_fr"], be_store.dumps(d["subjects"]),
                           be_store.dumps(d["doc_refs"]), dossier, be_store.dumps(areas),
-                          be_store.dumps(terms), d["division_key"]))
+                          be_store.dumps(terms), d["date"], d["outcome"], d["result_fr"],
+                          d["division_key"]))
             if dossier and not row[0]:
                 _upsert_dossier(conn, legislature, int(dossier.split("/")[1]), today)
                 linked += 1
             divisions += 1
         conn.commit()
     log("be-rollcalls: {0} archived sitting(s) of legislature {1} parsed again; {2} division(s) "
-        "refreshed, {3} newly linked to their dossier".format(len(paths), legislature, divisions,
-                                                             linked))
+        "refreshed, {3} newly linked to their dossier, {4} date(s)/outcome(s) filled, {5} "
+        "division(s) added".format(len(paths), legislature, divisions, linked, filled, added))
     return len(paths), divisions, linked
+
+
+def fetch_published_records(dest, log=print):
+    """Copy every archived sitting record (be-rollcalls_criv-*) the published
+    raw archive holds and data/raw does not, into dest/<day folder>/, one day
+    folder's tar at a time (the tar is deleted as soon as it is read). The
+    Mini keeps only 30 days of most feeds (tools/raw_state.py, LOCAL
+    RETENTION), so the records of the 52nd to 55th, read in October, are on
+    the release only. -> the number of records copied."""
+    import shutil
+    import tempfile
+    import raw_state
+    side = raw_state.load_sidecar()["folders"]
+    patterns = raw_state.feed_patterns([FEED + "_criv-"])
+    local = os.path.join(ROOT, "data", "raw")
+    copied = 0
+    for folder in sorted(side):
+        feeds = (side[folder] or {}).get("feeds")
+        if feeds is not None and FEED not in feeds:
+            continue
+        if glob.glob(os.path.join(local, folder, FEED + "_criv-*")):
+            continue                                    # held here: read in place
+        tmp = tempfile.mkdtemp(prefix="be-criv-", dir=dest)
+        try:
+            tars = raw_state.download_parts(folder, raw_state.parts_of(side[folder]), tmp)
+            for tar in tars or []:
+                copied += len(raw_state.extract_matching(tar, os.path.join(dest, folder), patterns))
+                os.remove(tar)
+        finally:
+            shutil.rmtree(tmp, ignore_errors=True)
+        log("  {0}: {1} record(s) so far".format(folder, copied))
+    return copied
 
 
 def reclassify(conn, log=print, wl_path=None):
@@ -1120,6 +1238,10 @@ def main():
     ap.add_argument("--reparse-archived", action="store_true",
                     help="parse the legislature's archived sitting records again, offline, "
                     "refresh the stored divisions' headings and dossiers, and stop")
+    ap.add_argument("--from-release", action="store_true",
+                    help="with --reparse-archived: also read the sitting records that are on the "
+                    "published raw archive only (a scratch copy, deleted after), and parse every "
+                    "legislature from the 52nd, not just --legislature")
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
     ap.add_argument("--limit", type=int, help="stop after this many sittings")
     ap.add_argument("--dry-run", action="store_true",
@@ -1152,7 +1274,25 @@ def main():
         conn.close()
         return 0
     if args.reparse_archived:
-        reparse_archived(conn, today, leg, args.raw_dir or os.path.join(ROOT, "data", "raw"))
+        raw_dirs = [args.raw_dir or os.path.join(ROOT, "data", "raw")]
+        legislatures = [leg]
+        scratch = None
+        if args.from_release:
+            import shutil
+            import tempfile
+            sys.path.insert(0, os.path.join(ROOT, "tools"))
+            scratch = tempfile.mkdtemp(prefix="be-criv-release-")
+            try:
+                print("be-rollcalls: {0} record(s) copied from the published raw archive".format(
+                    fetch_published_records(scratch)))
+                raw_dirs.append(scratch)
+                legislatures = list(range(FIRST_LEGISLATURE, CURRENT_LEGISLATURE + 1))
+                for n in legislatures:
+                    reparse_archived(conn, today, n, raw_dirs)
+            finally:
+                shutil.rmtree(scratch, ignore_errors=True)
+        else:
+            reparse_archived(conn, today, leg, raw_dirs)
         conn.close()
         return 0
     budget = drain.Budget(args.budget_seconds)

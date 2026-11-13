@@ -137,6 +137,53 @@ class SittingTests(unittest.TestCase):
         self.assertEqual(four["outcome"], "adopted")
         self.assertIn(("Aerts Staf", "yes"), four["positions"])  # "Aerts Staf ," trimmed
 
+    # 13 November 2026: the provisional record's table of contents names the
+    # annex before any business; a French-speaking chair prints the marker
+    # the other way round; a number in brackets of its own; a cancelled count.
+    TOC_RECORD = """<html><body>
+<p>Voorlopig Verslag Compte Rendu Provisoire Donderdag Jeudi 22-10-2026 22-10-2026</p>
+<p>Inhoud Sommaire DETAIL VAN DE NAAMSTEMMINGEN 107 DÉTAIL DES VOTES NOMINATIFS 107</p>
+<h2>05 Wetsontwerp betreffende de energienorm (1715/4)</h2>
+<h2>05 Projet de loi concernant la norme énergétique (1715/4)</h2>
+<p>Résultat du vote / Uitslag van de stemming. (Vote/stemming 1)</p>
+<p>Oui 2 Ja Non 1 Nee Abstentions 0 Onthoudingen Total 3 Totaal</p>
+<p>En conséquence, la Chambre adopte le projet de loi.</p>
+<p>(Stemming/vote (2) Ja 1 Oui Nee 2 Non Onthoudingen 0 Abstentions Totaal 3 Total</p>
+<p>En conséquence, l'amendement est rejeté.</p>
+<p>Le comptage est annulé (n° 3) De telling wordt geannuleerd (nr. 3)</p>
+<p>DETAIL VAN DE NAAMSTEMMINGEN DÉTAIL DES VOTES NOMINATIFS</p>
+<p>Naamstemming - Vote nominatif: 1</p><p>Ja 2 Oui</p><p>Aerts Staf, Merckx Sofie</p>
+<p>Nee 1 Non</p><p>Van der Donckt Wim</p><p>Onthoudingen 0 Abstentions</p>
+<p>Naamstemming - Vote nominatif: 2</p><p>Ja 1 Oui</p><p>Aerts Staf</p>
+<p>Nee 2 Non</p><p>Merckx Sofie, Van der Donckt Wim</p><p>Onthoudingen 0 Abstentions</p>
+<p>Comptage électronique - Elektronische telling: 3</p><p>Oui 2 Ja</p><p>Non 0 Nee</p>
+<p>Abstentions 0 Onthoudingen</p>
+</body></html>""".encode("cp1252")
+
+    def test_a_contents_line_naming_the_annex_does_not_end_the_body(self):
+        p = ber.parse_sitting(self.TOC_RECORD, 56, 146)
+        self.assertEqual(p["date"], "2026-10-22")
+        self.assertEqual([x for x in p["problems"] if "not the body" in x], [])
+        one, two, three = p["divisions"]
+        self.assertEqual((one["yes"], one["no"], one["outcome"], one["dossier_key"]),
+                         (2, 1, "adopted", "56/1715"))
+        self.assertEqual(len(one["positions"]), 3)
+        self.assertEqual((two["yes"], two["no"], two["outcome"]), (1, 2, "rejected"))
+        self.assertEqual(three["outcome"], "annulled")
+
+    def test_a_record_with_no_annex_keeps_its_whole_body(self):
+        body, annex = ber.split_annex("Sommaire DETAIL VAN DE NAAMSTEMMINGEN 7 (Stemming/vote 1) Ja")
+        self.assertIsNone(annex)
+        self.assertIn("(Stemming/vote 1)", body)
+
+    def test_the_sittings_date_in_every_layout(self):
+        self.assertEqual(ber.record_date("Séance plénière du Jeudi 21 mars 2024 Après-midi"),
+                         "2024-03-21")
+        self.assertEqual(ber.record_date("van donderdag 13 december 2007 Avond ______ du jeudi "
+                                         "13 d É cembre 2007 Soir"), "2007-12-13")
+        self.assertEqual(ber.record_date("Donderdag Jeudi 22-10-2026 22-10-2026"), "2026-10-22")
+        self.assertIsNone(ber.record_date("Site under maintenance!"))
+
     def test_a_count_that_disagrees_with_the_names_is_named(self):
         broken = SYNTHETIC_2024.replace(b"<p>Oui 2 Ja</p><p>Aerts Staf, Van der Donckt\nWim</p>",
                                         b"<p>Oui 2 Ja</p><p>Aerts Staf</p>")
@@ -412,6 +459,31 @@ class StoreTests(unittest.TestCase):
         # Counts are left as stored.
         self.assertEqual(conn.execute("SELECT yes FROM be_divisions WHERE vote_no=10").fetchone(), (1,))
         self.assertTrue(conn.execute("SELECT 1 FROM be_dossiers WHERE dossier_key='52/1493'").fetchone())
+
+    def test_reparse_archived_adds_body_votes_and_fills_outcomes_never_dropping_names(self):
+        import tempfile
+        conn = store()
+        conn.execute("INSERT INTO be_divisions (division_key, legislature, sitting, vote_no, "
+                     "yes, no, subjects, doc_refs) VALUES ('56/146/1', 56, 146, 1, 9, 9, '[]', '[]')")
+        conn.execute("INSERT INTO be_votes (division_key, member_name, position) "
+                     "VALUES ('56/146/1', 'Stored Name', 'yes')")
+        with tempfile.TemporaryDirectory() as a, tempfile.TemporaryDirectory() as b:
+            os.makedirs(os.path.join(b, "2026-10-23"))
+            with gzip.open(os.path.join(b, "2026-10-23", "be-rollcalls_criv-56-146.json.gz"), "wb") as fh:
+                fh.write(SittingTests.TOC_RECORD)
+            got = ber.reparse_archived(conn, TODAY, 56, [a, b], log=lambda *_: None)
+        self.assertEqual(got, (1, 1, 1))
+        rows = {r[0]: r[1:] for r in conn.execute(
+            "SELECT division_key, yes, no, outcome, date FROM be_divisions")}
+        # Counts stay as stored; the outcome and date the store lacked are filled.
+        self.assertEqual(rows["56/146/1"], (9, 9, "adopted", "2026-10-22"))
+        self.assertEqual(rows["56/146/2"], (1, 2, "rejected", "2026-10-22"))
+        self.assertEqual(rows["56/146/3"][2], "annulled")
+        names = [r[0] for r in conn.execute(
+            "SELECT member_name FROM be_votes WHERE division_key='56/146/1'")]
+        self.assertEqual(names, ["Stored Name"])
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM be_votes WHERE division_key='56/146/2'")
+                         .fetchone(), (3,))
 
     def test_the_backlog_on_our_ground_comes_before_the_rest(self):
         conn = store()

@@ -425,8 +425,56 @@ class JobTests(unittest.TestCase):
                                                      "history-backfill.plist")))
 
 
-if __name__ == "__main__":
-    unittest.main()
+class AutoDrainTests(unittest.TestCase):
+    """HB_PLANS=auto, the nightly drain (13 November 2026): what is owed,
+    votes first; a plan stuck on its owed periods is left out."""
+
+    def _load_tool(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location(
+            "history_backfill_tool", os.path.join(ROOT, "tools", "history_backfill.py"))
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        return mod
+
+    def _plans(self):
+        def mk(cc, kind, labels, status="ready"):
+            ps = tuple(hb.Period(l, "2015-01-01", "2016-01-01", ("tools/x.py",), 10)
+                       for l in labels)
+            return hb.Plan(cc, kind, status, "test", periods=ps)
+        return {("pl", "speeches"): mk("pl", "speeches", ["a"]),
+                ("pl", "votes"): mk("pl", "votes", ["a", "b"]),
+                ("fr", "votes"): mk("fr", "votes", ["a"]),
+                ("it", "votes"): mk("it", "votes", ["a"]),
+                ("de", "votes"): mk("de", "votes", ["a"]),
+                ("hn", "votes"): mk("hn", "votes", [], status="na")}
+
+    def test_votes_first_done_and_stuck_left_out(self):
+        tool = self._load_tool()
+        conn = sqlite3.connect(":memory:")
+        hb.ensure_schema(conn)
+        plans = self._plans()
+        hb.record(conn, plans[("de", "votes")], plans[("de", "votes")].periods[0], "done", 0, 1, "")
+        for _ in range(3):
+            hb.record(conn, plans[("it", "votes")], plans[("it", "votes")].periods[0],
+                      "failed", 3, 1, "refused")
+        hb.record(conn, plans[("pl", "votes")], plans[("pl", "votes")].periods[0], "done", 0, 1, "")
+        lines = []
+        keys = tool.auto_keys(conn, plans, "2010-01-01", log=lines.append)
+        self.assertEqual(keys, [("fr", "votes"), ("pl", "votes"), ("pl", "speeches")])
+        self.assertIn("it:votes", lines[0])
+        self.assertEqual(tool.auto_keys(conn, plans, "2010-01-01", limit=1), [("fr", "votes")])
+        self.assertEqual(tool.auto_keys(conn, plans, "2010-01-01", skip=("fr", "pl")), [])
+
+    def test_the_job_and_its_nightly_slot(self):
+        src = open(os.path.join(ROOT, "jobs", "history-backfill.sh"), encoding="utf-8").read()
+        self.assertIn('"${HB_PLANS:-}" = "auto"', src)
+        self.assertLess(src.index("--plans auto --left"), src.index("raw_state.py --pull"))
+        plist = open(os.path.join(ROOT, "ops", "launchd",
+                                  "net.citizengo.parlmonitor.history-backfill.plist"),
+                     encoding="utf-8").read()
+        self.assertIn("<string>auto</string>", plist)
+        self.assertIn("<string>history-backfill</string>", plist)
 
 
 class HeartbeatTests(unittest.TestCase):
@@ -455,3 +503,7 @@ class HeartbeatTests(unittest.TestCase):
                 continue
             src = open(path, encoding="utf-8").read()
             self.assertNotIn("INTO source_runs", src, name)
+
+
+if __name__ == "__main__":
+    unittest.main()

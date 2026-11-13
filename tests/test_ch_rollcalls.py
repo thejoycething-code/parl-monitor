@@ -354,6 +354,29 @@ class RunTests(unittest.TestCase):
             "SELECT complete_at, nr_votes, sr_votes FROM ch_sessions WHERE session_id=5215"
         ).fetchone(), ("2026-10-30", 2, 203))
 
+    def test_staenderat_positions_from_an_earlier_legislature_are_filled(self):
+        # 13 November 2026: the history run (--period 51) stored the 2022
+        # Staenderat votes and ran out of time before their positions; the
+        # weekly reads the current legislature only and recorded all 250 as
+        # "not in its session sheet" every week. The session's name now comes
+        # from ch_sessions, so the weekly fetches the old sheet and fills them.
+        self.conn.execute("INSERT INTO ch_sessions (session_id, name, start_date, end_date, "
+                          "legislative_period, complete_at) VALUES (5201, 'Wintersession 2023', "
+                          "'2023-12-04', '2023-12-22', 51, '2026-10-24')")
+        old = chr_.parse_sr_sheet(blob("sr_2023WS_DE.xlsx"))
+        for v in old["votes"][:3]:
+            v["session_id"] = 5201
+            v["short_number"] = None
+            chr_.store_division(self.conn, TAX, v, "2026-10-24")
+        self.conn.commit()
+        self.client.byte_routes["Abstimmungen_SR_2023WS"] = blob("sr_2023WS_DE.xlsx")
+        self.run_all("2026-11-13")
+        n = self.conn.execute("SELECT positions FROM ch_divisions WHERE division_key='sr-6170'"
+                              ).fetchone()[0]
+        self.assertEqual(n, 46)                 # the old layout carries PersonNumbers
+        self.assertIsNone(self.conn.execute(
+            "SELECT detail FROM gaps WHERE detail LIKE '%not in its session sheet%'").fetchone())
+
     def test_a_missing_staenderat_sheet_is_a_gap_only_after_the_grace(self):
         self.client.byte_routes = {}
         _nr, _sr, gaps, _cache, found, _g = chr_.pull_divisions(
@@ -364,6 +387,23 @@ class RunTests(unittest.TestCase):
         self.assertEqual(gaps, 1)
         # every spelling was tried before giving up
         self.assertTrue(any("2026Herbst" in u for u in self.client.calls))
+
+
+class EarlySessionTests(unittest.TestCase):
+    def test_no_sheet_is_asked_before_spring_2022_and_the_session_completes(self):
+        conn = store()
+        early = [{"id": 5111, "name": "Herbstsession 2021", "start": "2021-09-13",
+                  "end": "2021-10-01", "type": 2, "period": 51}]
+        conn.execute("INSERT INTO ch_sessions (session_id, name, start_date, end_date) "
+                     "VALUES (5111, 'Herbstsession 2021', '2021-09-13', '2021-10-01')")
+        client = FakeClient(json_routes={"Vote?": {"d": [nr_vote(30001, 20253944)]}})
+        _nr, _sr, gaps, _cache, found, nr_gaps = chr_.pull_divisions(
+            conn, client, TAX, "2026-11-13", early, log=lambda *a: None)
+        self.assertEqual(gaps, 0)
+        self.assertFalse(any("Abstimmungen_SR" in u for u in client.calls))
+        chr_.session_counts(conn, "2026-11-13", early, found, nr_gaps)
+        self.assertEqual(conn.execute("SELECT complete_at FROM ch_sessions "
+                                      "WHERE session_id=5111").fetchone()[0], "2026-11-13")
 
 
 class BatchTests(unittest.TestCase):

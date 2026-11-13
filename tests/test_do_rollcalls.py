@@ -292,5 +292,29 @@ class StoreTests(unittest.TestCase):
             self.assertNotIn("—", handle.read())
 
 
+class ResumeTests(unittest.TestCase):
+    """13 November 2026: the 2020-2024 walk restarted at page 1 each week,
+    spent the budget there and starved the votes (none after 8 July 2025)."""
+
+    def test_current_period_always_starts_at_page_one(self):
+        conn = store()
+        self.assertEqual(dor.resume_page(conn, dor.CURRENT_PERIOD), 1)
+
+    def test_closed_period_resumes_near_what_is_stored(self):
+        conn = store()
+        self.assertEqual(dor.resume_page(conn, "2020-2024"), 1)
+        for i in range(4123):
+            conn.execute("INSERT INTO do_bills (bill_key, period) VALUES (?, '2020-2024')",
+                         ("{0:05d}-2020-2024-CD".format(i),))
+        self.assertEqual(dor.resume_page(conn, "2020-2024"), 411)
+
+    def test_pull_bills_starts_at_the_given_page(self):
+        conn = store()
+        client = FakeClient({API + "iniciativa/getIniciativas?page=7&":
+                             fx("bills_2024-2028_p1.json")})
+        dor.pull_bills(conn, client, TODAY, tax=TAX, wl=WL, watch={}, start_page=7)
+        self.assertTrue(client.calls[0].startswith(API + "iniciativa/getIniciativas?page=7&"))
+
+
 if __name__ == "__main__":
     unittest.main()

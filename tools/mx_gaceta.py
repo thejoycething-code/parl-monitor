@@ -84,6 +84,14 @@ EXTRA_CA = os.path.join(ROOT, "config", "mx-ca-intermediates.pem")
 HOST_DELAY = 1.0
 PROFILE_DAYS = 28
 PROFILE_BUDGET_S = 600.0
+# THE PROPOSICIONES BACKLOG (13 November 2026, thread "Restore Mexico speeches
+# and questions"): the walk reads the last LOOKBACK_DAYS of issues only, so
+# the store held 13 proposiciones, all from 14 October on. After the walk, the
+# older day issues of the LXVI (from LXVI_FROM) are read newest first, on
+# their own clock, each day once: a day with no issue (404) or no Anexo III is
+# recorded in mx_record_reads too, so it is never asked again.
+LXVI_FROM = "2024-09-01"
+BACKLOG_BUDGET_S = 900.0
 
 NUMBER_WORDS = {
     "uno": 1, "primero": 1, "dos": 2, "tres": 3, "cuatro": 4, "cinco": 5, "seis": 6, "siete": 7,
@@ -227,6 +235,42 @@ def read_proposiciones(run, client, issues, wl=None):
         run.read(doc_id, "questions", iso, "Anexo III", n, matched, chars, status)
         run.log("  mx-gaceta: proposiciones of {0}: {1} read in {2} page(s), {3} on our ground"
                 .format(iso, n, len(pages), matched))
+
+
+def read_backlog(run, client, budget, floor=LXVI_FROM):
+    """Proposiciones of the day issues older than the walk, newest first, back
+    to floor, until budget runs out. Returns the days asked."""
+    if run.stopped:
+        return 0
+    main_budget, run.budget = run.budget, budget
+    day = datetime.date.fromisoformat(run.today) - datetime.timedelta(days=mxa.LOOKBACK_DAYS + 1)
+    asked = 0
+    try:
+        while day.isoformat() >= floor:
+            iso = day.isoformat()
+            day -= datetime.timedelta(days=1)
+            doc_id = "prop/{0}".format(iso)
+            if cs.read_state(run.conn, CC, doc_id)[1] == "read":
+                continue
+            if run.out_of_time("older Gaceta issues", asked):
+                break
+            asked += 1
+            url = mxa.day_url(iso)
+            try:
+                page = mxa.decode(client.get_bytes(url, FEED, "gaceta-{0}".format(iso)))
+            except FetchError as exc:
+                if cs.not_found(exc):
+                    run.read(doc_id, "questions", iso, "no issue", 0, 0, 0)
+                else:
+                    run.gap("Gaceta issue of {0} unreadable: {1}".format(iso, str(exc)[:100]))
+                continue
+            if not [c for c, _h, _t in mxa.anexos(page) if c == "III"]:
+                run.read(doc_id, "questions", iso, "no Anexo III", 0, 0, len(page))
+                continue
+            read_proposiciones(run, client, {iso: (url, page)})
+    finally:
+        run.budget = main_budget
+    return asked
 
 
 # --- seat changes from the Proyecto de Acta --------------------------------------------
@@ -403,6 +447,8 @@ def main(argv=None):
     ap.add_argument("--profiles", action="store_true",
                     help="also SITL curricula, when {0} days have passed".format(PROFILE_DAYS))
     ap.add_argument("--profile-budget-seconds", type=float, default=PROFILE_BUDGET_S)
+    ap.add_argument("--backlog-seconds", type=float, default=BACKLOG_BUDGET_S,
+                    help="for the older issues' proposiciones, back to {0} (0: none)".format(LXVI_FROM))
     ap.add_argument("--dry-run", action="store_true", help="fetch and count; store nothing")
     args = ap.parse_args(argv)
     today = datetime.date.today().isoformat()
@@ -426,6 +472,12 @@ def main(argv=None):
     issues = dict(mxa.ISSUES)
     # 2. Proposiciones.
     read_proposiciones(run, client, issues)
+    # 2b. The older issues' proposiciones, on their own clock.
+    if args.backlog_seconds > 0:
+        before = run.questions
+        asked = read_backlog(run, client, drain.Budget(args.backlog_seconds))
+        print("mx-gaceta: backlog: {0} older day(s) asked back to {1}, {2} proposición(es) on our "
+              "ground".format(asked, LXVI_FROM, run.questions - before))
     # 3. Seat changes.
     members = members_by_name(conn)
     events = []
