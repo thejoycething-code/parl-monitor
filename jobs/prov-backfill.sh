@@ -211,8 +211,11 @@ else
 fi
 fi
 # The 5CA sheets of the backfilled provinces, as the workflow does.
+# Not the Northwest Territories or Nunavut (13 November 2026): consensus
+# legislatures have no 5CA (evidence lists only), and prov_5ca.py exits 1 for
+# them, which failed every backfill that read nt or nu after a good publish.
 for p in "$@"; do
-  case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt|nt|nu|pe) ;; *) continue ;; esac
+  case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt|pe) ;; *) continue ;; esac
   python3 tools/prov_5ca.py --prov "$p" --all || rc=1
 done
 
