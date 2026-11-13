@@ -739,7 +739,10 @@ classifies the week's new issues (five minutes), and
 `ops/launchd/`, to install by hand): it reads the owed Senate actas and,
 while it lasts, works through the backlog from September 2024 (about 5,000
 issues: some six hours of classifying plus the downloads, so a few nights),
-three hours a night. A night with nothing to do publishes nothing.
+three hours a night. A night with nothing to do publishes nothing. A 404
+below a number that exists is asked again a week later (60 a run, the open
+years only): on 13 November 2026 the 21 numbers missing between 1748 and
+1782 of 2026 were the newest issues, not yet uploaded.
 
 **Measured on five actas (13 November 2026, Gacetas 769, 776, 778, 782,
 815 of 2026):** 22 nominal votes; 21 stored (3 under the asterisk rule: one

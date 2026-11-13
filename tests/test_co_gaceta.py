@@ -269,6 +269,20 @@ class ScanTests(unittest.TestCase):
         self.assertEqual(g.owed(conn), [])
         self.assertEqual(client.sent.count((1, "whole")), 1)
 
+    def test_holes_are_asked_again_a_week_later(self):
+        conn = store()
+        g.START[2026] = 1
+        self.addCleanup(g.START.pop, 2026)
+        client = FakeClient({(2026, 1): b"%PDF-other", (2026, 3): b"%PDF-other"})
+        g.scan_year(conn, client, 2026, "2026-11-01", drain.Budget(60), False, log=lambda *_: None)
+        self.assertEqual(conn.execute("SELECT kind FROM co_gacetas WHERE number=2").fetchone()[0], "missing")
+        client.files[(2026, 2)] = b"%PDF-acta"                           # uploaded late
+        g.recheck_holes(conn, client, "2026-11-03", drain.Budget(60), log=lambda *_: None)
+        self.assertEqual(client.sent.count((2, "head")), 1)              # too soon: not asked
+        g.run(conn, client, "2026-11-08", drain.Budget(60), log=lambda *_: None, years=[2026])
+        self.assertEqual(tuple(conn.execute("SELECT kind, read_at FROM co_gacetas WHERE number=2").fetchone()),
+                         ("senado_acta", "2026-11-08"))
+
     def test_a_closed_year_records_its_trailing_misses(self):
         client = FakeClient({(2025, 1): b"%PDF-other"})
         conn = store()

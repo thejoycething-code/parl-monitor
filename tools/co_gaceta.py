@@ -627,10 +627,59 @@ def scan_year(conn, client, year, today, budget, closed, log=print, read=True):
     return found, stored, gaps
 
 
+RECHECK_MAX = 60                 # holes asked again a run, oldest check first
+RECHECK_AFTER_DAYS = 6
+
+
+def recheck_holes(conn, client, today, budget, log=print, read=True):
+    """A 404 below a number that exists is usually a late upload, not a gap
+    in the series (13 November 2026: 21 holes between 1748 and 1782 of 2026,
+    the newest issues). Ask the open years' holes again, a week after their
+    last check, at most RECHECK_MAX a run. A year is open until 1 March of
+    the next (its last issues are up by then); a closed year's holes stay."""
+    year_now = int(today[:4])
+    open_years = [year_now] + ([year_now - 1] if today < "{0}-03-01".format(year_now) else [])
+    cutoff = (datetime.date.fromisoformat(today)
+              - datetime.timedelta(days=RECHECK_AFTER_DAYS)).isoformat()
+    rows = conn.execute(
+        "SELECT year, number FROM co_gacetas WHERE kind='missing' AND checked_at <= ? "
+        "AND year IN ({0}) ORDER BY checked_at, year, number LIMIT ?".format(
+            ",".join("?" * len(open_years))),
+        [cutoff] + open_years + [RECHECK_MAX]).fetchall()
+    found = 0
+    for year, number in rows:
+        if budget.exhausted():
+            break
+        kind, _ = peek(client, year, number)
+        if kind is None:
+            ledger(conn, year, number, "missing", today)
+        else:
+            found += 1
+            ledger(conn, year, number, kind, today)             # a Senate acta: read_at NULL, owed
+        conn.commit()
+    if found:
+        log("co-gaceta: {0} late upload(s) found among {1} hole(s) asked again".format(found, len(rows)))
+    return found
+
+
 def owed(conn):
     return [tuple(r) for r in conn.execute(
         "SELECT year, number FROM co_gacetas WHERE kind='senado_acta' AND read_at IS NULL "
         "ORDER BY year, number")]
+
+
+def read_owed(conn, client, today, budget, log=print):
+    gaps = 0
+    for year, number in owed(conn):
+        if budget.exhausted():
+            break
+        try:
+            gaps += read_and_store(conn, client, year, number, today, log=log)[1]
+        except (FetchError, ValueError) as exc:
+            _gap(conn, today, "gaceta {0}: {1}".format(gaceta_key(year, number), exc)[:300])
+            gaps += 1
+        conn.commit()
+    return gaps
 
 
 def run(conn, client, today, budget, log=print, reread=False, years=None, read=True):
@@ -642,15 +691,10 @@ def run(conn, client, today, budget, log=print, reread=False, years=None, read=T
     gaps = 0
     if reread:
         conn.execute("UPDATE co_gacetas SET read_at=NULL WHERE kind='senado_acta'")
-    for year, number in (owed(conn) if read else []):
-        if budget.exhausted():
-            break
-        try:
-            gaps += read_and_store(conn, client, year, number, today, log=log)[1]
-        except (FetchError, ValueError) as exc:
-            _gap(conn, today, "gaceta {0}: {1}".format(gaceta_key(year, number), exc)[:300])
-            gaps += 1
-        conn.commit()
+    if read:
+        gaps += read_owed(conn, client, today, budget, log=log)
+    if recheck_holes(conn, client, today, budget, log=log) and read:
+        gaps += read_owed(conn, client, today, budget, log=log)   # a late Senate acta
     this_year = int(today[:4])
     for year in years or range(FIRST_YEAR, this_year + 1):
         if budget.exhausted():
@@ -722,10 +766,11 @@ def main():
             conn.commit()
         return 0
     client = make_client(args.raw_dir)
-    before = conn.execute("SELECT COUNT(*), COUNT(read_at) FROM co_gacetas").fetchone()
+    snapshot = ("SELECT COUNT(*), COUNT(read_at), SUM(kind != 'missing') FROM co_gacetas")
+    before = conn.execute(snapshot).fetchone()
     gaps = run(conn, client, today, drain.Budget(args.budget_seconds), reread=args.reread,
                years=[args.year] if args.year else None, read=not args.no_read)
-    after = conn.execute("SELECT COUNT(*), COUNT(read_at) FROM co_gacetas").fetchone()
+    after = conn.execute(snapshot).fetchone()
     conn.commit()
     summary(conn)
     conn.close()
