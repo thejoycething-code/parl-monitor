@@ -2,6 +2,6 @@
  "https://sistemas.asamblea.gob.pa": {
   "first": "2026-10-12",
   "last": "2026-11-13",
-  "reason": "500 (seeded from the gaps table and docs/robots-runtime.md: HTTP 500 since 12 October 2026)"
+  "reason": "500"
  }
 }
