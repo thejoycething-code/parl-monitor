@@ -1,0 +1,125 @@
+"""The Jefe de Gabinete's informes from the Cámara's copies (13 November 2026),
+built blind: the index's links, the PREGUNTA/RESPUESTA split, the store, and
+AR4 (Mac Mini only)."""
+
+import os
+import sqlite3
+import sys
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+import ar_jgm_informes as jgm  # noqa: E402
+from src import chamber_store as cs, db  # noqa: E402
+
+INDEX_PAGE = """<html><body><table>
+<tr><td>145</td><td>23/04/2025</td><td><a href="/dependencias/x/informe_145.pdf">descargar</a></td></tr>
+<tr><td><a href="https://www3.hcdn.gob.ar/dependencias/secparl/dgral_info_parlamentaria/dip/informes/informe_142.pdf">Informe N° 142</a></td></tr>
+<tr><td><a href="https://www3.hcdn.gob.ar/dependencias/secparl/dgral_info_parlamentaria/dip/informes/informe-32.pdf">32</a></td></tr>
+<tr><td><a href="https://example.org/informe_150.pdf">elsewhere</a></td></tr>
+<tr><td><a href="https://www3.hcdn.gob.ar/x/Informe-89-Senadores.pdf">Informe 89</a></td></tr>
+</table></body></html>"""
+
+INFORME = """INFORME N° 145
+JEFATURA DE GABINETE DE MINISTROS
+Honorable Cámara de Diputados de la Nación
+23 de abril de 2025
+
+BLOQUE UNIÓN POR LA PATRIA
+PREGUNTA N° 1
+Informe sobre la cantidad de prácticas de aborto realizadas en 2024.
+RESPUESTA
+El Ministerio de Salud informa que se registraron los datos del aborto en el sistema.
+
+PREGUNTA N° 2
+Informe sobre las obras viales en la provincia.
+RESPUESTA
+Las obras continúan.
+
+BLOQUE PRO
+PREGUNTA N° 3
+¿Qué medidas prevé respecto de la educación sexual integral en las escuelas?
+"""
+
+
+class IndexTests(unittest.TestCase):
+    def test_links_by_number_on_hcdn_hosts_only(self):
+        links = jgm.informe_links(INDEX_PAGE)
+        self.assertEqual(sorted(links), [32, 89, 142, 145])
+        self.assertTrue(links[145].startswith("https://www.hcdn.gob.ar/"))
+        self.assertNotIn(150, links)
+
+    def test_due_newest_first_back_to_2010(self):
+        links = {32: "a", 89: "b", 142: "c", 145: "d"}
+        self.assertEqual(jgm.due(links, {}), [145, 142])
+        self.assertEqual(jgm.due(links, {"145": {}}), [142, 89])
+        self.assertEqual(jgm.due(links, {"145": {}, "142": {}, "89": {}}), [])
+
+
+class ParseTests(unittest.TestCase):
+    def test_questions_answers_and_blocs(self):
+        got = jgm.questions_in(INFORME)
+        self.assertEqual([g["n"] for g in got], [1, 2, 3])
+        self.assertEqual(got[0]["bloc"], "UNIÓN POR LA PATRIA")
+        self.assertIn("aborto", got[0]["question"])
+        self.assertTrue(got[0]["answer"].startswith("El Ministerio de Salud"))
+        self.assertNotIn("BLOQUE PRO", got[1]["answer"])
+        self.assertEqual(got[2]["bloc"], "PRO")
+        self.assertIsNone(got[2]["answer"])
+
+    def test_date(self):
+        self.assertEqual(jgm.informe_date(INFORME, "2026-11-13"), "2025-04-23")
+        self.assertEqual(jgm.informe_date("no date", "2026-11-13"), "2026-11-13")
+
+
+class StoreTests(unittest.TestCase):
+    def test_on_ground_questions_with_answers(self):
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        conn.row_factory = sqlite3.Row
+        cs.ensure_schema(conn, ["ar"])
+        items = jgm.questions_in(INFORME)
+        kept = jgm.store(conn, 145, "https://www3.hcdn.gob.ar/x/informe_145.pdf", "2025-04-23",
+                         items, cs.load_taxonomies("ar"), "2026-11-13", log=lambda *a: None)
+        rows = {r["question_id"]: dict(r) for r in conn.execute("SELECT * FROM ar_questions")}
+        self.assertIn("JGM-145-1", rows)
+        self.assertNotIn("JGM-145-2", rows)                 # roads: not our ground
+        self.assertEqual(kept, len(rows))
+        self.assertEqual(rows["JGM-145-1"]["kind"], "jgm-informe")
+        self.assertEqual(rows["JGM-145-1"]["answered"], "2025-04-23")
+        self.assertEqual(rows["JGM-145-1"]["asker"], "UNIÓN POR LA PATRIA")
+        ans = conn.execute("SELECT status, answer_text, reader_version FROM pq_answers "
+                           "WHERE cc='ar' AND question_key='JGM-145-1'").fetchone()
+        self.assertEqual(ans["status"], "answered")
+        self.assertIn("Ministerio de Salud", ans["answer_text"])
+        self.assertEqual(ans["reader_version"], jgm.READER)
+
+    def test_senate_reader_skips_informe_rows(self):
+        from src import pq_answers_ar
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        cs.ensure_schema(conn, ["ar"])
+        conn.execute("INSERT INTO ar_questions (question_id, kind, areas) VALUES "
+                     "('JGM-1-1', 'jgm-informe', '[\"abortion\"]'), "
+                     "('S-1/26', 'request', '[\"abortion\"]')")
+        keys = [r["key"] for r in pq_answers_ar.ArgentinaReader(None).candidates(conn)]
+        self.assertNotIn("JGM-1-1", keys)
+
+
+class WiringTests(unittest.TestCase):
+    def test_mini_only(self):
+        job = open(os.path.join(ROOT, "jobs", "ar-weekly.sh"), encoding="utf-8").read()
+        line = [l for l in job.splitlines() if "ar_jgm_informes.py" in l and "python3" in l][0]
+        before = job[:job.index(line)]
+        self.assertTrue(before.rstrip().endswith('if [ "${GITHUB_ACTIONS:-}" != "true" ]; then'))
+        half = job.split('if [ "${AR_GITHUB_HALF:-}" = "true" ]; then', 1)[1].split("\nfi\n", 1)[0]
+        self.assertNotIn("ar_jgm_informes", half)
+        os.environ["GITHUB_ACTIONS"] = "true"
+        try:
+            self.assertEqual(jgm.main(["--db", "/nonexistent/x.db"]), 0)
+        finally:
+            del os.environ["GITHUB_ACTIONS"]
+
+
+if __name__ == "__main__":
+    unittest.main()

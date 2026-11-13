@@ -33,10 +33,10 @@ collector, tools/ar_rollcalls.py, knocks on it every run). The reader is
 UNMEASURED: its parsers are written against hand-made fixtures
 (tests/fixtures/ar/hcdn_*), shaped from those notes, not from a real page.
 
-WHAT ONE RUN DOES (at most seven page requests on hcdn hosts, plus robots.txt; the
+WHAT ONE RUN DOES (at most twelve page requests on hcdn hosts, plus robots.txt; the
 sessions page /sesiones/ is the second hop when the home page names no votes link,
-and the newest Trámite Parlamentario linked from the home page is read last, as a
-measurement, see Probe.read_tramite):
+and the newest Trámite Parlamentario linked from the home page is read last, then up
+to five older ones while they name bills ar_bills lacks, see Probe.fill_tramites):
 
   1. robots.txt of www.hcdn.gob.ar, through src/robots_guard (read once a
      run, every redirect hop asked too, a 5xx or no answer read as Disallow
@@ -148,6 +148,10 @@ SESIONES = WWW + "sesiones/"   # linked from the home page; the second hop (13 N
 SESIONES_KEEP = 40
 TRAMITE_PATH = "/s_t_parlamentario/tp.html"   # the daily bulletin of new expedientes (13 November 2026)
 EXPEDIENTE = re.compile(r"\b(\d{1,5})-(D|PE|JGM|OV|P|S|CD)-(20\d{2})\b")
+MAX_TRAMITES = 6        # Trámites Parlamentarios read a run (the newest, then back) (13 November 2026)
+TRAMITE_ORIGINS = ("D", "PE", "JGM")   # Diputados' own numbering; S and CD are the Senate's
+_TIPO = re.compile(r"(?i)proyecto\s+de\s+(ley|resoluci[oó]n|declaraci[oó]n)")
+_AUTHOR = re.compile(r"(?i)\bautor(?:es|a|as)?\s*:\s*([^\n;]{3,160}?)(?:\s*[-–.;]\s|$)")
 
 GAPS_EXIT = 3
 
@@ -655,6 +659,42 @@ def _status_code(exc):
     return getattr(getattr(exc, "cause", None), "code", None)
 
 
+def tramite_entries(page):
+    """[{exp_key, number, origin, year, tipo, title, author}] from a Trámite
+    Parlamentario page, built blind (13 November 2026): the page's text is cut
+    at each expediente number it names, and what follows a number up to the
+    next is that expediente's entry (its type, authors and extracto). A key
+    named twice keeps its longer entry. Only Diputados' own numbering
+    (TRAMITE_ORIGINS)."""
+    text = _text(page)
+    marks = list(EXPEDIENTE.finditer(text))
+    out = {}
+    for i, m in enumerate(marks):
+        n, origin, year = m.groups()
+        if origin not in TRAMITE_ORIGINS:
+            continue
+        end = marks[i + 1].start() if i + 1 < len(marks) else min(len(text), m.end() + 1200)
+        body = text[m.end():end].strip(" .:-–|")[:1200]
+        tipo = _TIPO.search(body)
+        author = _AUTHOR.search(body)
+        title = _squash(body[tipo.end():] if tipo else body).strip(" .:-–|")
+        key = "dip/{0}-{1}-{2}".format(int(n), origin, year)
+        rec = {"exp_key": key, "chamber": "diputados", "number": int(n), "origin": origin,
+               "year": int(year), "tipo": _upper(tipo.group(1)) if tipo else None,
+               "title": title[:600] or None, "author": _squash(author.group(1)) if author else None}
+        if key not in out or len(rec["title"] or "") > len(out[key]["title"] or ""):
+            out[key] = rec
+    return list(out.values())
+
+
+def tramite_url(link, numero):
+    """The same bulletin URL with another numero."""
+    parts = urllib.parse.urlsplit(link)
+    q = urllib.parse.parse_qs(parts.query)
+    q["numero"] = [str(numero)]
+    return urllib.parse.urlunsplit(parts._replace(query=urllib.parse.urlencode(q, doseq=True)))
+
+
 class Probe:
     """One run. `client` is the guarded HttpClient (src/robots_guard)."""
 
@@ -818,7 +858,7 @@ class Probe:
         reads the newest bulletin once a run as a MEASUREMENT: the expediente
         numbers it names (1234-D-2026), how many ar_bills lacks, and the page in
         the raw archive, so a register reader can be fitted to the real page.
-        Nothing is stored in ar_bills from it yet. One request, robots.txt first."""
+        One request, robots.txt first; then fill_tramites stores what it names."""
         link = next((u for u, _lab in _links(home, WWW) if TRAMITE_PATH in u), None)
         if not link:
             self.r["tramite"] = {"status": "no link on the home page"}
@@ -850,6 +890,62 @@ class Probe:
                              "sample": keys[:12]}
         self.say("trámite parlamentario {0}: {1} expediente number(s) named, {2} not in ar_bills; "
                  "{3} byte(s), in the raw archive".format(link, len(keys), len(missing), len(data)))
+        self.fill_tramites(link, text, have)
+
+    def fill_tramites(self, link, text, have):
+        """THE REGISTER FROM THE BULLETINS (13 November 2026: Chris, "explore
+        all other options"). datos.hcdn.gob.ar refuses the Mini most weeks and
+        nothing published after 6 October was stored, so the Trámites
+        Parlamentarios themselves fill ar_bills: the newest (already read
+        above), then numero-1, numero-2 ... while a bulletin still names
+        expedientes ar_bills lacks, at most MAX_TRAMITES a run, one request each
+        at the host's interval. Each entry (tramite_entries) is stored through
+        ar_rollcalls.store_bill with the bulletin's date as `published` and
+        'HCDN<periodo>TP<numero>' as publication; the register, when it
+        answers, overwrites the title and author with its own. An entry with
+        no readable extracto (under 15 characters) is counted, not stored.
+        Built blind: the counts and a sample go to the probe file's
+        'tramite'."""
+        tr = self.r.get("tramite") or {}
+        try:
+            numero = int(tr.get("numero"))
+        except (TypeError, ValueError):
+            return
+        periodo = tr.get("periodo")
+        stored, unparsed, pages, newest_missing = 0, 0, 0, None
+        arr = _rollcalls() if self.parse and self.conn is not None else None
+        samples = []
+        page, n = text, numero
+        while True:
+            pages += 1
+            date = iso_date(page[:20000]) or self.today
+            fresh = [e for e in tramite_entries(page) if e["exp_key"] not in have]
+            for e in fresh:
+                if len(e["title"] or "") < 15:
+                    unparsed += 1
+                    continue
+                e.update(published=date, publication="HCDN{0}TP{1}".format(periodo, n))
+                if len(samples) < 5:
+                    samples.append({k: e[k] for k in ("exp_key", "tipo", "author", "title")})
+                if arr is not None:
+                    arr.store_bill(self.conn, self.tax, self.wl, e, self.today)
+                    have.add(e["exp_key"])
+                    stored += 1
+            if arr is not None:
+                self.conn.commit()
+            if not fresh or pages >= MAX_TRAMITES or n <= 1 or self.stopped():
+                break
+            n -= 1
+            url = tramite_url(link, n)
+            data = self.fetch(url, "tramite-{0}".format(n), "trámite parlamentario N° {0}".format(n))
+            if data is None:
+                break
+            page = data.decode("utf-8", errors="replace")
+        tr.update({"bulletins_read": pages, "oldest_numero": n, "bills_stored": stored,
+                   "entries_unparsed": unparsed, "stored_sample": samples})
+        self.r["tramite"] = tr
+        self.say("trámites parlamentarios N° {0} to {1}: {2} bill(s) stored in ar_bills, {3} "
+                 "entr(y/ies) with no readable extracto".format(numero, n, stored, unparsed))
 
     def sessions_hop(self):
         """THE SESSIONS PAGE (13 November 2026). The home page names no votes
