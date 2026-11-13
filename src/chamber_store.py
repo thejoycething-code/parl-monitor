@@ -105,6 +105,14 @@ COUNTRIES["pt"] = ("questions", "speeches")
 COUNTRIES["mx"] = ("questions", "speeches")
 
 
+# The Dominican Republic (13 November 2026: Chris, "proceed filling other
+# gaps"): the Cámara de Diputados' Debates and Actas (tools/do_chamber.py).
+COUNTRIES["do"] = ("speeches",)
+# Countries with no src/editions/<cc>.py: the taxonomy files their chamber
+# collector reads (as their vote collector does).
+NO_EDITION_TAXONOMIES = {"do": (("taxonomy-es.yaml", "do"),)}
+
+
 def heartbeat(cc):
     return "{0} chamber".format(cc.upper())
 
@@ -271,9 +279,14 @@ def load_taxonomies(cc, by_file=False):
     speech to the list of its language (Switzerland)."""
     from src import filter as filt
     import importlib
-    country = importlib.import_module("src.editions.{0}".format(cc)).COUNTRY
+    try:
+        pairs = importlib.import_module("src.editions.{0}".format(cc)).COUNTRY.taxonomies
+    except ImportError:
+        # A country with no edition adapter (the Dominican Republic, 13
+        # November 2026): the list its own collector already reads.
+        pairs = NO_EDITION_TAXONOMIES[cc]
     out = {}
-    for fname, code in country.taxonomies:
+    for fname, code in pairs:
         path = os.path.join(ROOT, "config", fname)
         if os.path.exists(path):
             out[fname] = filt.load_taxonomy(path, country=code)

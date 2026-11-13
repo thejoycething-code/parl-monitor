@@ -543,3 +543,5 @@ candidate votes, 46 read, 29 gaps (25 with no modification found before the
 vote, 2 sessions with no acta yet, 1 tally mismatch, 1 numbering); none of
 the texts read touches our ground (they correct wording and data). Actas
 are published two to nine months after the sitting.
+
+**Speeches (13 November 2026).** `tools/do_chamber.py` (shared chamber layer, tables `do_speeches`, `do_record_reads`), a step of `jobs/do-weekly.sh` through `tools/chamber_step.sh`: for each sitting in `do_sessions`, the SIL's session documents; the "Debates de la sesión" transcript while it is listed, the Acta once it replaces it (every sitting from June 2026 back to July 2022 lists only the Acta). Debates open each contribution on a "Diputado/Diputada [office] Name:" heading; Actas introduce it in the third person ("el diputado X expresó: “...”"). The chair and Secretaría are never stored; speakers join `do_members` by name with spaces and accents removed. Six transcripts a weekly run, back to 1 January of last year; the history plan `do/speeches` reads the 2024-2028 sittings and then 2020-2024 (after the votes backfill stores those sittings). Samples: `tests/fixtures/do/debates/`.
