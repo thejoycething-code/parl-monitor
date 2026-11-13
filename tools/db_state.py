@@ -1329,6 +1329,32 @@ def swap_in_asset(upload, api_tok=None, log=print, asset=ASSET, prev=PREV, verif
     return True
 
 
+class publish_guard:
+    """While a publish runs, a file named by PUBLISH_GUARD (tools/mini_run.sh
+    sets it) holds this process's pid, and tools/timelimit.pl waits for it to
+    clear (up to PUBLISH_GRACE seconds) before stopping a job that ran out of
+    time (13 November 2026: sp-weekly hit its limit mid-publish, its manifest
+    went live without its sidecar, and every later publish refused)."""
+
+    def __enter__(self):
+        self.path = os.environ.get("PUBLISH_GUARD")
+        if self.path:
+            try:
+                with open(self.path, "w", encoding="utf-8") as handle:
+                    handle.write(str(os.getpid()))
+            except OSError:
+                self.path = None
+        return self
+
+    def __exit__(self, *exc):
+        if self.path:
+            try:
+                os.remove(self.path)
+            except OSError:
+                pass
+        return False
+
+
 def chain_deferred():
     """True inside a chained Mini job (jobs/*-chain.sh, MINI_CHAIN_DEFER=1):
     each member's publish waits for the chain's one publish at its end."""
@@ -1897,7 +1923,8 @@ def main():
     if "--pull" in sys.argv:
         return pull()
     if "--push" in sys.argv:
-        return push()
+        with publish_guard():
+            return push()
     if "--check" in sys.argv:
         ok, _counts = check_counts(accept_loss=False)
         try:

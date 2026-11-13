@@ -33,7 +33,40 @@ setpgrp($pid, $pid);   # also from here, so the group exists before any kill
 for my $sig (qw(TERM INT HUP)) {
     $SIG{$sig} = sub { kill $sig, -$pid; };
 }
+# A publish in flight is never cut (13 November 2026): tools/db_state.py and
+# tools/raw_state.py --push hold the file named by PUBLISH_GUARD (their pid)
+# while they upload, and a job out of time waits up to PUBLISH_GRACE seconds
+# (default 900) for it to clear. sp-weekly was stopped mid-publish that
+# morning: its manifest went live without its sidecar, and every later
+# publish refused until the sidecar was adopted by hand.
+sub publishing {
+    my $guard = $ENV{PUBLISH_GUARD};
+    return 0 unless $guard && open(my $fh, '<', $guard);
+    my $holder = <$fh>;
+    close $fh;
+    return 0 unless defined $holder && $holder =~ /^(\d+)/;
+    return kill(0, $1) ? 1 : 0;
+}
 $SIG{ALRM} = sub {
+    my $grace = $ENV{PUBLISH_GRACE} // 900;
+    if (publishing()) {
+        print STDERR "timelimit: out of time, but a publish is in flight; waiting up to ${grace}s for it\n";
+        my $waited = 0;
+        while (publishing() && $waited < $grace) {
+            last if waitpid($pid, 1) > 0;    # WNOHANG: the job finished on its own
+            sleep 2;
+            $waited += 2;
+        }
+        # The job's own last lines after its publish (the exit code): a few
+        # seconds to finish on its own, rather than a false "timed out".
+        for (publishing() ? () : (1 .. 10)) {
+            if (waitpid($pid, 1) > 0) {
+                my $st = $?;
+                exit(($st & 127) ? 128 + ($st & 127) : ($st >> 8));
+            }
+            sleep 1;
+        }
+    }
     kill 'TERM', -$pid;
     sleep 5;
     kill 'KILL', -$pid;

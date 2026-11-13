@@ -871,6 +871,32 @@ def tar_digest(tar_paths):
     return h.hexdigest()
 
 
+class publish_guard:
+    """While a publish runs, a file named by PUBLISH_GUARD (tools/mini_run.sh
+    sets it) holds this process's pid, and tools/timelimit.pl waits for it to
+    clear (up to PUBLISH_GRACE seconds) before stopping a job that ran out of
+    time (13 November 2026: sp-weekly hit its limit mid-publish, its manifest
+    went live without its sidecar, and every later publish refused)."""
+
+    def __enter__(self):
+        self.path = os.environ.get("PUBLISH_GUARD")
+        if self.path:
+            try:
+                with open(self.path, "w", encoding="utf-8") as handle:
+                    handle.write(str(os.getpid()))
+            except OSError:
+                self.path = None
+        return self
+
+    def __exit__(self, *exc):
+        if self.path:
+            try:
+                os.remove(self.path)
+            except OSError:
+                pass
+        return False
+
+
 def push(log=print):
     if os.environ.get("MINI_CHAIN_DEFER") == "1":
         log("raw archive publish deferred to the end of the chain")
@@ -1149,7 +1175,8 @@ def main():
         since_days, include, feeds = pull_args(sys.argv)
         return pull(since_days=since_days, include=include, feeds=feeds)
     if "--push" in sys.argv:
-        return push()
+        with publish_guard():
+            return push()
     print(__doc__)
     return 1
 

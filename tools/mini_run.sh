@@ -302,6 +302,10 @@ requeue_yielded() {
 # failure DM quotes.
 STAGE="jobs/$JOB.sh"
 JOBLOG="$RUNNER/logs/$JOB.last"
+# A publish that is running when the time runs out finishes first
+# (tools/timelimit.pl, PUBLISH_GUARD; 13 November 2026).
+export PUBLISH_GUARD="$RUNNER/locks/publishing-$JOB"
+rm -f "$PUBLISH_GUARD"
 perl tools/timelimit.pl "$JOB_TIMEOUT" bash "jobs/$JOB.sh" 2>&1 | tee "$JOBLOG"
 rc=${PIPESTATUS[0]}
 job_failed=
