@@ -96,16 +96,20 @@ class DigestAndTarTests(unittest.TestCase):
             rs._hold = lambda *a, **k: None
             rs.local_folders = lambda *a, **k: ["2026-09-29"]
             rs.download_asset = lambda folder, dest: shutil.copy(tar, dest) or True
-            def up(folder, path):
+            def up(folder, path, part=1):
                 import tarfile
                 with tarfile.open(path) as t:
-                    uploaded[folder] = sorted(m.name.lstrip("./") for m in t.getmembers() if m.isfile())
+                    uploaded[(folder, part)] = sorted(m.name.lstrip("./") for m in t.getmembers() if m.isfile())
             rs.upload_asset = up
             rs.push(log=lambda *a: None)
         finally:
             for k, v in saved.items():
                 setattr(rs, k, v)
-        self.assertEqual(uploaded["2026-09-29"], ["ci-only.json.gz", "laptop-only.json.gz"])
+        # The published part stays and only the laptop's file goes up beside
+        # it (13 November 2026: a merged folder sends an add-on, not itself whole).
+        self.assertEqual(uploaded, {("2026-09-29", 2): ["laptop-only.json.gz"]})
+        self.assertEqual(side["folders"]["2026-09-29"]["parts"], 2)
+        self.assertTrue(os.path.exists(os.path.join(raw, "2026-09-29", "ci-only.json.gz")))
 
     def test_a_tar_over_the_asset_ceiling_is_never_uploaded(self):
         """2 October 2026: GitHub refuses a release asset of 2 GiB or more, and
@@ -408,10 +412,11 @@ class FeedPullAndPushTests(unittest.TestCase):
             shutil.copy(self.today_tar if folder == "2026-10-24" else self.tar, dest)
             return True
 
-        def upload(folder, path):
+        def upload(folder, path, part=1):
             import tarfile
             with tarfile.open(path) as t:
-                self.uploads[folder] = sorted(m.name for m in t.getmembers() if m.isfile())
+                names = sorted(m.name for m in t.getmembers() if m.isfile())
+            self.uploads[folder if part == 1 else (folder, part)] = names
         rs.download_asset, rs.upload_asset = download, upload
 
     def tearDown(self):
@@ -453,8 +458,11 @@ class FeedPullAndPushTests(unittest.TestCase):
         with open(os.path.join(self.raw, "2026-10-05", "late.json.gz"), "wb") as fh:
             fh.write(b"late")
         rs.push(log=self.lines.append)
-        self.assertEqual(self.uploads["2026-10-05"],
-                         sorted(list(self.OLD) + ["late.json.gz"]))
+        # The published whole is merged in, so only the late file goes up,
+        # as the next part (13 November 2026).
+        self.assertEqual(self.uploads, {("2026-10-05", 2): ["late.json.gz"]})
+        for rel in self.OLD:
+            self.assertTrue(os.path.exists(os.path.join(self.raw, "2026-10-05", rel)), rel)
 
     def test_a_push_indexes_an_unchanged_folder_published_before_the_index(self):
         os.makedirs(os.path.join(self.raw, "2026-10-05"))
@@ -841,12 +849,68 @@ class AddOnTests(RawReleaseFixture):
         self.assertNotIn("parts", entry)
         self.assertEqual(entry["sha256"], rs.folder_digest(self.folder)[0])
 
-    def test_a_folder_another_writer_moved_is_merged_whole(self):
+    def test_a_folder_another_writer_moved_sends_only_this_copys_files(self):
+        # 13 November 2026: after GitHub's US-weekly half republished the
+        # day's folder, every Mini push sent it whole (453 MB an afternoon).
         self.push()
         self.held["2026-11-10"] = []          # this copy never saw what is published
         self.add("f.json.gz")
         entry = self.push()
+        self.assertEqual(entry["parts"], 2)
+        self.assertEqual(rs._tar_names_of(self.store[rs.asset_name("2026-11-10", 2)]),
+                         ["f.json.gz"])
+        self.assertEqual(entry["sha256"], rs.folder_digest(self.folder)[0])
+
+    def other_writer_adds(self, name, data):
+        """Another checkout publishes the folder whole with one more file."""
+        other = tempfile.mkdtemp(dir=self.tmp)
+        shutil.copytree(self.folder, os.path.join(other, "f"))
+        with open(os.path.join(other, "f", name), "wb") as fh:
+            fh.write(data)
+        tar = os.path.join(other, "t.tar")
+        rs.make_tar(os.path.join(other, "f"), tar)
+        with open(tar, "rb") as fh:
+            self.store = {rs.asset_name("2026-11-10"): fh.read()}
+        digest = rs.folder_digest(os.path.join(other, "f"))[0]
+        entry = dict(self.side["folders"]["2026-11-10"], sha256=digest)
+        entry.pop("parts", None)
+        origin = {"2026-11-10": entry}
+        rs.origin_sidecar = lambda: {k: dict(v) for k, v in origin.items()}
+        return digest
+
+    def test_another_writers_files_are_merged_and_only_ours_go_up(self):
+        self.push()
+        self.other_writer_adds("github.json.gz", b"from github")
+        self.add("mini.json.gz", b"from the mini")
+        entry = self.push()
+        self.assertEqual(entry["parts"], 2)
+        self.assertEqual(rs._tar_names_of(self.store[rs.asset_name("2026-11-10", 2)]),
+                         ["mini.json.gz"])
+        self.assertTrue(os.path.exists(os.path.join(self.folder, "github.json.gz")))
+        digest = rs.folder_digest(self.folder)[0]
+        self.assertEqual(entry["sha256"], digest)
+        self.assertEqual(self.deleted, [])
+        self.pull_fresh()
+        self.assertEqual(rs.folder_digest(self.folder)[0], digest)
+
+    def test_a_merged_folder_with_a_clashing_file_goes_up_whole(self):
+        self.push()
+        self.other_writer_adds("both.json.gz", b"github's copy")
+        self.add("both.json.gz", b"the mini's copy")
+        entry = self.push()
         self.assertNotIn("parts", entry)
+        self.assertEqual(entry["sha256"], rs.folder_digest(self.folder)[0])
+
+    def test_nothing_new_after_the_merge_adopts_the_published_entry(self):
+        self.push()
+        digest = self.other_writer_adds("github.json.gz", b"from github")
+        before = dict(self.store)
+        entry = self.push()
+        self.assertEqual(entry["sha256"], digest)
+        self.assertEqual(self.store, before)          # nothing uploaded
+        self.add("mini.json.gz")
+        rs.origin_sidecar = lambda: {k: dict(v) for k, v in self.side["folders"].items()}
+        self.assertEqual(self.push()["parts"], 2)     # and the next push is an add-on
 
     def test_past_the_part_limit_it_is_republished_whole(self):
         rs.MAX_PARTS, saved = 3, rs.MAX_PARTS
