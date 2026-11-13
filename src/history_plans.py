@@ -392,7 +392,15 @@ VOTES = [
          # 7 were not stored and 51 of the 52nd no date. One run for every
          # legislature; the records on the release only are copied first.
          periods=(Period("body-votes-2026-11", "2007-06-28", "",
-                         ("tools/be_rollcalls.py", "--reparse-archived", "--from-release"), 0),)
+                         ("tools/be_rollcalls.py", "--reparse-archived", "--from-release"), 0),
+                  # 13 November 2026: five more checked aliases (config/be_name_aliases.yaml);
+                  # offline, the member lists are already stored.
+                  ) + tuple(Period("legislature-{0}-names-r2".format(leg), s0, e0,
+                                   ("tools/be_rollcalls.py", "--legislature", str(leg), "--reresolve",
+                                    "--no-members"), 0)
+                            for leg, s0, e0 in ((55, "2019-06-20", "2024-06-09"),
+                                                (54, "2014-06-19", "2019-05-26"),
+                                                (53, "2010-07-06", "2014-05-25")))
          + tuple(Period("legislature-{0}-headings".format(leg), s0, e0,
                               ("tools/be_rollcalls.py", "--legislature", str(leg),
                                "--reparse-archived"), 0)
@@ -684,7 +692,10 @@ QUESTIONS = [
          "be_chamber --only questions --term N: the legislature's search in 45-day slices "
          "(the search answers 2,000 at most; a slice at the cap is a gap); the answers from "
          "each question's stored page (pq_answers_be). Crawl-delay 5 s.",
-         periods=tuple(Period("leg-{0}".format(leg), s0, e0,
+         # 13 November 2026: legislature 55 failed three times (an earlier
+         # legislature's search answers only without the "accepted" status, and
+         # the Chamber's firewall refused us once); "-r2" gives it a fresh start.
+         periods=tuple(Period("leg-{0}{1}".format(leg, "-r2" if leg == 55 else ""), s0, e0,
                               ("tools/be_chamber.py", "--only", "questions", "--term", str(leg),
                                "--since", s0, "--until", e0, "--budget-seconds", B), 90)
                        for leg, s0, e0 in ((55, "2019-06-20", "2024-06-09"), (54, "2014-06-19", "2019-05-26"),
@@ -894,7 +905,10 @@ SPEECHES.append(
          "be_chamber --only speeches --term N: the legislature's plenary list (legislat=N), "
          "200 sittings a run. The records' layout before the 56th is untested: a record it "
          "cannot read is a gap, and the first run says. Crawl-delay 5 s.",
-         periods=tuple(Period("leg-{0}".format(leg), s0, e0,
+         # 13 November 2026: legislature 55's records were read as "no record"
+         # (the date was looked for only in the first 200,000 characters) and it
+         # failed three times; "-r2" gives it a fresh start.
+         periods=tuple(Period("leg-{0}{1}".format(leg, "-r2" if leg == 55 else ""), s0, e0,
                               ("tools/be_chamber.py", "--only", "speeches", "--term", str(leg),
                                "--since", s0, "--until", e0, "--budget-seconds", B), 220)
                        for leg, s0, e0 in ((55, "2019-06-20", "2024-06-09"), (54, "2014-06-19", "2019-05-26"),
