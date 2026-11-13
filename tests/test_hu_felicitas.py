@@ -29,10 +29,29 @@ def load(name):
         return json.load(f)
 
 
+def all_positions(abstainers=True):
+    """The unfiltered voters reply for the final vote on T/961, built from the
+    captured yes and no lists (the abstainers' four rows are left out unless
+    asked for, so the tally check has something to find)."""
+    reply = load("positions-igen.json")
+    reply["rows"] = reply["rows"] + load("positions-nem.json")["rows"]
+    if abstainers:
+        for pid, name in (("a018", "Apáti István"), ("d028", "Dúró Dóra"),
+                          ("s184", "Szabadi István"), ("t999", "Teszt Elek")):
+            reply["rows"].append([pid, "Tartózkodás", name, "Mi Hazánk",
+                                  "2026-11-03T12:35:18Z", "Összesen", ""])
+        reply["rows"].append(["a011", "Jelen, nem szavazott", "Ágh Péter", "Fidesz",
+                              "2026-11-03T12:35:18Z", "Összesen", ""])
+    reply["response"]["totalSize"] = len(reply["rows"])
+    return reply
+
+
 class FakeClient:
     """Answers the list query with the captured page (once, as if complete),
-    and the voters query for the final vote on T/961 from the captured lists;
-    any other vote's list is empty, which the step must report, not hide."""
+    and the unfiltered voters query for the final vote on T/961; any other
+    vote's list is empty, which the step must report, not hide."""
+
+    abstainers = False
 
     def __init__(self):
         self.posts = []
@@ -44,10 +63,8 @@ class FakeClient:
             reply["response"]["totalSize"] = len(reply["rows"])
             return reply
         b = json.loads(body)
-        if b["pSzavazasId"] == FINAL_ID and b["pSzavazatErtek"] == "IGEN":
-            return load("positions-igen.json")
-        if b["pSzavazasId"] == FINAL_ID and b["pSzavazatErtek"] == "NEM":
-            return load("positions-nem.json")
+        if b["pSzavazasId"] == FINAL_ID and b["pSzavazatErtek"] is None:
+            return all_positions(self.abstainers)
         return {"metadata": load("positions-igen.json")["metadata"], "rows": [],
                 "response": {"totalSize": 0}}
 
@@ -85,6 +102,15 @@ class Parsing(unittest.TestCase):
         v = hu_felicitas.parse_vote(hu_felicitas.rows(load("vote-header.json"))[0])
         self.assertEqual(v["total"], 157)
 
+    def test_position_words(self):
+        for word, pos in (("Igen", "igen"), ("Nem", "nem"), ("Tartózkodás", "tartozkodott"),
+                          ("Jelen, nem szavazott", "jelen_nem_szavazott"),
+                          ("Nem szavazott", "nem_szavazott"),
+                          ("Előre bejelentett hiányzó", "bejelentett_hianyzo")):
+            self.assertEqual(hu_store.wapi_position(word), pos)
+        row = hu_felicitas.parse_voters(all_positions())[-1]
+        self.assertEqual(row, ("a011", "Ágh Péter", "Fidesz", "Jelen, nem szavazott"))
+
     def test_voters(self):
         yes = hu_felicitas.parse_voters(load("positions-igen.json"))
         no = hu_felicitas.parse_voters(load("positions-nem.json"))
@@ -116,8 +142,9 @@ class Collecting(unittest.TestCase):
         row = self.conn.execute(sql, a).fetchone()
         return tuple(row) if row is not None else None
 
-    def run_step(self, budget=600):
+    def run_step(self, budget=600, abstainers=False):
         client = FakeClient()
+        client.abstainers = abstainers
         site = hu_felicitas.Felicitas(client)
         s = tool.run(self.conn, site, "2026-11-13", drain.Budget(budget), self.tax, self.wl,
                      log=lambda *a: None)
@@ -155,17 +182,36 @@ class Collecting(unittest.TestCase):
                                   "'2026.11.03.13:35:18' AND member_id = 'b007'")[0], "nem")
         tallies = json.loads(self.one("SELECT group_tallies FROM hu_divisions WHERE vote_ts = "
                                       "'2026.11.03.13:35:18'")[0])
-        self.assertEqual(tallies[0], {"faction": "TISZA", "igen": 115, "nem": 0, "tartozkodott": 0})
+        self.assertEqual(tallies[0], {"faction": "TISZA", "igen": 115, "nem": 0, "tartozkodott": 0,
+                                      "jelen_nem_szavazott": 0, "nem_szavazott": 0,
+                                      "bejelentett_hianyzo": 0, "osszesen": 115})
         # a secret ballot is never asked for names
         self.assertFalse(any(b.get("pSzavazasId") == hu_felicitas.rows(
             load("vote-list-2026-11-03.json"))[2]["id"] for _, b in client.posts))
         # the abstainers' list came back empty for a tally of 4: a gap, said
         gaps = [r[0] for r in self.conn.execute("SELECT detail FROM gaps WHERE feed = ?",
                                                 (tool.FEED,))]
-        self.assertTrue(any("2026.11.03.13:35:18 TARTOZKODAS: 0 name(s) listed for a tally of 4" in g
-                            for g in gaps))
+        self.assertTrue(any("2026.11.03.13:35:18 tartozkodott: 0 name(s) listed for a tally of 4"
+                            in g for g in gaps))
+        # one call per vote: no list is asked for by name
+        self.assertTrue(all(b.get("pSzavazatErtek") is None for _, b in client.posts[1:]))
         self.assertEqual(self.one("SELECT source FROM hu_sources WHERE source = 'felicitas'")[0],
                          "felicitas")
+
+    def test_every_position_is_stored_and_a_whole_list_is_read_once(self):
+        s, _ = self.run_step(abstainers=True)
+        self.assertEqual(s["mismatch"], 0)
+        self.assertEqual(self.one("SELECT positions_read FROM hu_divisions WHERE vote_ts = "
+                                  "'2026.11.03.13:35:18'")[0], 1)
+        got = dict(self.conn.execute(
+            "SELECT position, COUNT(*) FROM hu_votes WHERE vote_ts = '2026.11.03.13:35:18' "
+            "GROUP BY position").fetchall())
+        self.assertEqual(got, {"igen": 115, "nem": 38, "tartozkodott": 4,
+                               "jelen_nem_szavazott": 1})
+        tallies = {t["faction"]: t for t in json.loads(self.one(
+            "SELECT group_tallies FROM hu_divisions WHERE vote_ts = '2026.11.03.13:35:18'")[0])}
+        self.assertEqual((tallies["Fidesz"]["jelen_nem_szavazott"], tallies["Mi Hazánk"]["tartozkodott"]),
+                         (1, 4))
 
     def test_a_second_run_asks_only_for_the_list(self):
         self.run_step()

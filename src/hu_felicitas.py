@@ -30,10 +30,16 @@ THE QUERIES (POST, JSON body; paging and order in the URL):
       -> the members who voted that way: kepviseloId (the W-API's p_azon,
          'b007', '0032'), nev, frakcioNev, szavazatErtek ('Igen').
 
-The site offers the three ways of voting only (IGEN, NEM, TARTOZKODAS, as the
-votes page links them): who was absent or present without voting is not
-listed, so a vote read here has yes, no and abstain positions and group
-tallies of those three, nothing more.
+With pSzavazatErtek null the same query lists every member with their
+position in szavazatTipus (szavazatErtek then reads 'Összesen'): 'Igen',
+'Nem', 'Tartózkodás', 'Jelen, nem szavazott', 'Nem szavazott', 'Előre
+bejelentett hiányzó' (measured from the Mini on 13 November 2026 on the final
+vote on T/961: 199 rows, 115/38/4/9/23/10, matching the vote's header). The
+parameter's other values (ELORE_BEJELENTETT_HIANYZO, NEM_SZAVAZOTT,
+JELEN_NEM_SZAVAZOTT, NEM_ERTEKU_FRAKCIO_ELLENI_SZAVAZAT, ...) filter that
+list; NEM_ERTEKU_FRAKCIO_ELLENI_SZAVAZAT is everyone who voted no or
+abstained, not members breaking with their group, so it is not used. One
+unfiltered call per vote reads all six positions.
 
 Every reply is {metadata: {fields: [{name, ...}]}, groups, response: {page,
 pageSize, totalSize, ...}, rows: [[...]]}; a row is a list in the fields'
@@ -63,10 +69,9 @@ TERM = 43
 TERM_START = "2026-05-09"
 BUDAPEST = ZoneInfo("Europe/Budapest")
 
-# The ways of voting the site lists, and the store's position for each
-# (src/hu_store.POSITIONS).
-VOTE_TYPES = (("IGEN", "igen", "igen"), ("NEM", "nem", "nem"),
-              ("TARTOZKODAS", "tartozkodas", "tartozkodott"))
+# The positions the unfiltered list carries, as the store names them
+# (src/hu_store.POSITIONS), and the vote's tally each must match.
+TALLIED = (("igen", "yes"), ("nem", "no"), ("tartozkodott", "abstain"))
 
 
 def rows(reply):
@@ -143,12 +148,14 @@ def parse_vote(d):
 
 
 def parse_voters(reply):
-    """A voters reply -> [(p_azon, name, faction, the record's word)]."""
+    """A voters reply -> [(p_azon, name, faction, the record's word)]; the
+    word is szavazatTipus, the member's own position even in the unfiltered
+    list, where szavazatErtek reads 'Összesen'."""
     out = []
     for d in rows(reply):
         out.append((_t(d.get("kepviseloId")) or None, _t(d.get("nev")),
                     _t(d.get("frakcioNev")) or None,
-                    _t(d.get("szavazatErtek") or d.get("szavazatTipus"))))
+                    _t(d.get("szavazatTipus") or d.get("szavazatErtek"))))
     return out
 
 
@@ -189,7 +196,9 @@ class Felicitas:
             if not got or size is None or len(out) >= size or page > 50:
                 return out
 
-    def voters(self, vote_id, value):
+    def voters(self, vote_id, value=None):
+        """Every member's position on the vote (value None), or those who voted
+        `value`: ([(p_azon, name, faction, word)], the reply's totalSize)."""
         reply = self._post(VOTERS_QUERY, "page=0&size=-1", voters_body(vote_id, value),
-                           "voters-{0}-{1}".format(vote_id, value.lower()))
+                           "voters-{0}-{1}".format(vote_id, (value or "all").lower()))
         return parse_voters(reply), total_size(reply)

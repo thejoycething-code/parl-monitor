@@ -9,18 +9,22 @@ The W-API (tools/hu_rollcalls.py) has answered HTTP 401 since 4 November
 2026. This step reads the same record from the JSON service behind the
 site's votes page (src/hu_felicitas.py): every vote from the last fully read
 sitting day (less RECHECK_DAYS) to today, and for each vote the store lacks,
-or holds without positions, the members who voted yes, no and abstained.
+or holds without positions, every member's position (one call: yes, no,
+abstain, present not voting, not voting, absence announced in advance).
 
 It only fills. A vote the W-API already stored with its positions is left as
 it is: the W-API's record is richer (absences, the split by group). Votes
-stored here carry source = 'felicitas' and positions_read = 1; their group
-tallies count yes, no and abstain only, because the site lists no one else.
+stored here carry source = 'felicitas' and positions_read = 1 once the list
+is whole and its yes, no and abstain counts match the vote's tally; their
+group tallies count each of the six positions and the group's total.
 When the W-API answers again its upsert takes the row over and re-reads the
 positions (tools/hu_rollcalls.store_division).
 
 Members are keyed on the record's own id (kepviseloId, the W-API's p_azon);
-an id the store does not hold is joined by name, else kept as 'hu-name:<name>'
-and reported, never guessed. Secret ballots and quorum calls have no names.
+an id the store does not hold is added as a member from the record's name; a
+row with no id is joined by name, else kept as 'hu-name:<name>' and reported,
+never guessed. A position word the store does not know is kept verbatim and
+reported. Secret ballots and quorum calls have no names.
 
 Requests: the site's own queries, POST with a JSON body, at least 2 s apart,
 through the robots-guarded client (robots.txt allows everything), archived.
@@ -49,6 +53,11 @@ BUDGET_S = 600
 RECHECK_DAYS = 14
 NAME = "the Országgyűlés's public votes pages (www.parlament.hu/web/guest/szavazasok)"
 ATTRIBUTION = "From the Országgyűlés's own record, through its public votes pages (www.parlament.hu)"
+
+
+# A group's tally: every position the site lists (src/hu_store.POSITIONS).
+GROUP_POSITIONS = ("igen", "nem", "tartozkodott", "jelen_nem_szavazott", "nem_szavazott",
+                   "bejelentett_hianyzo")
 
 
 def _gap(conn, today, detail):
@@ -126,13 +135,14 @@ def store_positions(conn, ts, voters, index, today, complete=True):
             known[mid] = name
         stored = known.get(mid) or getattr(index, "names", {}).get(mid) or name
         rows.append((ts, mid, stored, faction, position, SOURCE, today))
-        g = groups.setdefault(faction or "", {"faction": faction, "igen": 0, "nem": 0,
-                                              "tartozkodott": 0})
+        g = groups.setdefault(faction or "", dict({"faction": faction, "osszesen": 0},
+                                                  **{p: 0 for p in GROUP_POSITIONS}))
         g[position] = g.get(position, 0) + 1
+        g["osszesen"] += 1
     conn.execute("DELETE FROM hu_votes WHERE vote_ts = ?", (ts,))
     conn.executemany("INSERT OR REPLACE INTO hu_votes (vote_ts, member_id, name, faction, position, "
                      "source, as_of) VALUES (?,?,?,?,?,?,?)", rows)
-    tallies = sorted(groups.values(), key=lambda g: -(g["igen"] + g["nem"] + g["tartozkodott"]))
+    tallies = sorted(groups.values(), key=lambda g: -g["osszesen"])
     # positions_read stays 0 while a list fell short of its tally, so the vote
     # is asked again while it is inside the window (RECHECK_DAYS).
     conn.execute("UPDATE hu_divisions SET positions_read = ?, group_tallies = ? WHERE vote_ts = ?",
@@ -186,26 +196,30 @@ def run(conn, site, today, budget, tax, wl, since=None, until=None, log=print):
         if budget.exhausted():
             s["left"] += 1
             continue
-        voters, ok, complete = [], True, True
-        for value, field, position in hu_felicitas.VOTE_TYPES:
-            expected = v.get({"igen": "yes", "nem": "no", "tartozkodas": "abstain"}[field])
-            if not expected:
-                continue
-            try:
-                got, size = site.voters(v["felicitas_id"], value)
-            except (FetchError, ValueError) as exc:
-                gap("felicitas voters {0} ({1}) {2} failed: {3}".format(v["ts"], v["felicitas_id"],
-                                                                         value, exc))
-                ok = False
-                break
-            if len(got) != expected:
+        try:
+            got, size = site.voters(v["felicitas_id"])
+        except (FetchError, ValueError) as exc:
+            gap("felicitas voters {0} ({1}) failed: {2}".format(v["ts"], v["felicitas_id"], exc))
+            continue
+        voters = [(pid, name, faction, hu_store.wapi_position(word))
+                  for pid, name, faction, word in got]
+        if not voters:
+            # an empty list never replaces positions the store holds
+            gap("felicitas {0}: no members listed".format(v["ts"]))
+            continue
+        complete = size is None or size == len(voters)
+        if not complete:
+            gap("felicitas {0}: {1} of {2} member(s) listed".format(v["ts"], len(voters), size))
+        unknown = sorted({p for _, _, _, p in voters if p not in hu_store.POSITIONS.values()})
+        if unknown:
+            gap("felicitas {0}: unknown position word(s) {1}".format(v["ts"], ", ".join(unknown)))
+        for position, field in hu_felicitas.TALLIED:
+            listed = sum(1 for _, _, _, p in voters if p == position)
+            if v.get(field) is not None and listed != v[field]:
                 complete = False
                 s["mismatch"] += 1
                 gap("felicitas {0} {1}: {2} name(s) listed for a tally of {3}".format(
-                    v["ts"], value, len(got), expected))
-            voters += [(pid, name, faction, position) for pid, name, faction, _w in got]
-        if not ok:
-            continue
+                    v["ts"], position, listed, v[field]))
         n, unplaced, _ = store_positions(conn, v["ts"], voters, index, today, complete)
         s["positions_read"] += 1
         s["positions"] += n
