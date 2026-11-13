@@ -359,19 +359,6 @@ class SwitzerlandReader(amendtext.Reader):
                     texts.append((int(r.get("SortOrder") or 0), _clean(r.get("Text"))))
         return " [VS] ".join(t for _, t in sorted(texts))
 
-    def _days(self, business, council, before):
-        """The council's other days on a business before `before`, newest first
-        (read after _day, which loads the business's Bulletin items)."""
-        days = set()
-        for sid in self._subjects.get(business, []):
-            for r in self._texts.get(sid, []):
-                d = str(r.get("MeetingDate") or "")
-                if len(d) == 8 and int(r.get("CouncilId") or 0) == COUNCIL_ID[council]:
-                    iso = "{0}-{1}-{2}".format(d[:4], d[4:6], d[6:])
-                    if iso < before:
-                        days.add(iso)
-        return sorted(days, reverse=True)
-
     def _business(self, business):
         """The Curia Vista record of a business (DE), asked BUSINESS_BATCH at a time."""
         cache = self.__dict__.setdefault("_records", {})
@@ -456,17 +443,6 @@ class SwitzerlandReader(amendtext.Reader):
             # ('Art. 1 und 2 ... Streichen' on three decrees, 30 September
             # 2026): whichever it is, its wording is the same.
             hits = hits[:1]
-        if len(hits) == 0 and not multi:
-            # Proposals not printed in that day's text (a second reading
-            # works from the fold-out): the same proposal, at the same place,
-            # in the council's earlier days on the business.
-            for when in self._days(row["business"], row["council"], row["date"][:10]):
-                earlier = proposals(self._day(row["business"], row["council"], when))
-                found = [p for p in earlier if fits(p, named) and _same_place(p["heading"], where, p["text"])]
-                if len(found) == 1 or (found and len({(p["heading"], p["text"]) for p in found}) == 1):
-                    props = earlier
-                    hits = [earlier.index(found[0])]
-                    break
         if len(hits) != 1 and not multi:
             return amendtext.unreadable(refs, "{0} proposal(s) of the {1} '{2}' in the Bulletin of {3} ({4})".format(
                 len(hits), named[1], named[3] or named[2] or "", row["date"][:10], article[:40]))
