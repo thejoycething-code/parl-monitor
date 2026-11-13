@@ -281,6 +281,12 @@ def deputies(conn):
 
 
 def speeches(run):
+    """The Câmara's plenary speeches, then the Senate's (13 November 2026)."""
+    camara_speeches(run)
+    senado_speeches(run)
+
+
+def camara_speeches(run):
     from src.noise import fold
     # A past period's end (the history backfill's --until, 23 October 2026).
     until = getattr(run, "until", None) or run.today
@@ -373,6 +379,147 @@ def speeches(run):
             "by the Câmara's summary, read whole; {4} on our ground in their own words".format(
                 len(listed), run.since, len(sessions), sum(s["pre"] for s in sessions.values()),
                 sum(s["matched"] for s in sessions.values())))
+
+
+# --- the Senate's speeches (13 November 2026) -----------------------------------------
+#
+# Probed from the Mini on 13 November 2026 (branch claude/br-senado-probe): the
+# Senate's open-data API lists every plenary speech in a date range in one
+# request (/plenario/lista/discursos/<ini>/<fim>.json; October 2026: 13
+# sessions, 244 speeches, 492 KB), each with the Senate's own summary
+# (Resumo) and index terms (Indexacao), the speaker's CodigoParlamentar,
+# party and state, and TextoIntegralTxt, the full transcript as plain text
+# over the same API (/discurso/texto-integral/<id>, about 2 KB). The same
+# pre-filter as the Câmara's: a speech whose summary or index is on our
+# ground is read whole and stored only if its own words match. A guest
+# ("Autor Externo") is stored with no person_id, as a Câmara guest is.
+
+SENADO_LIST = "https://legis.senado.leg.br/dadosabertos/plenario/lista/discursos/{0}/{1}.json"
+SENADO_TEXT = "https://legis.senado.leg.br/dadosabertos/discurso/texto-integral/{0}"
+
+
+def _many(x):
+    return x if isinstance(x, list) else ([x] if x else [])
+
+
+def listed_senado_speeches(obj):
+    """[{sessao, data, sessao_desc, id, fase, nome, tipo, codigo, partido, uf,
+    indexacao, sumario, text_url}] from the Senate's DiscursosSessao JSON."""
+    out = []
+    sessoes = (((obj or {}).get("DiscursosSessao") or {}).get("Sessoes") or {}).get("Sessao")
+    for s in _many(sessoes):
+        for p in _many((s.get("Pronunciamentos") or {}).get("Pronunciamento")):
+            uso = p.get("TipoUsoPalavra") or {}
+            pid = str(p.get("CodigoPronunciamento") or p.get("id") or "").strip()
+            if not pid:
+                continue
+            out.append({
+                "sessao": str(s.get("CodigoSessao") or "").strip(),
+                "sessao_desc": " ".join(x for x in (s.get("DescricaoSessao"),
+                                                    s.get("NumeroSessao")) if x),
+                "data": (p.get("Data") or s.get("DataSessao") or "")[:10] or None,
+                "id": pid, "fase": (uso.get("Descricao") or uso.get("Sigla") or "").strip(),
+                "nome": (p.get("NomeAutor") or "").strip(),
+                "tipo": (p.get("TipoAutor") or "").strip(),
+                "codigo": str(p.get("CodigoParlamentar") or "").strip() or None,
+                "partido": (p.get("Partido") or "").strip() or None,
+                "uf": (p.get("UF") or "").strip() or None,
+                "indexacao": (p.get("Indexacao") or "").strip(),
+                "sumario": (p.get("Resumo") or "").strip(),
+                "text_url": (p.get("TextoIntegralTxt") or "").strip()
+                or SENADO_TEXT.format(pid)})
+    return out
+
+
+def _ymd(iso):
+    return iso.replace("-", "")
+
+
+def senado_speeches(run):
+    until = getattr(run, "until", None) or run.today
+    listed, failed = [], 0
+    for start, end in windows(run.since, until, SPEECH_WINDOW_DAYS):
+        try:
+            obj = run.client.get_json(SENADO_LIST.format(_ymd(start), _ymd(end)), FEED,
+                                      "senado-discursos-{0}-{1}".format(start, end), timeout=120)
+            listed += listed_senado_speeches(obj)
+        except (FetchError, ValueError) as exc:
+            failed += 1
+            run.gap("Senate speech list {0} to {1} unreadable: {2}".format(start, end,
+                                                                         str(exc)[:100]))
+    if failed and not listed:
+        return
+    seen = set()
+    listed = [sp for sp in listed if not (sp["id"] in seen or seen.add(sp["id"]))]
+    known = set()
+    try:
+        known = {r[0] for r in run.conn.execute(
+            "SELECT member_key FROM br_members WHERE chamber = 'senado'")}
+    except Exception:                               # noqa: BLE001
+        pass
+    sessions = {}
+    for sp in listed:
+        sessions.setdefault((sp["sessao"], sp["data"]), {"n": 0, "pre": 0, "matched": 0,
+                                                         "chars": 0, "done": 0})["n"] += 1
+    fetched = 0
+    for sp in listed:
+        sess = sessions[(sp["sessao"], sp["data"])]
+        if not cs.classify_question(run.taxes, sp["sumario"], sp["indexacao"]):
+            sess["done"] += 1
+            continue
+        sess["pre"] += 1
+        sid = "sf-{0}".format(sp["id"])
+        if cs.read_state(run.conn, CC, sid)[1] == "read":
+            sess["done"] += 1
+            continue
+        if run.out_of_time("Senate speeches", fetched):
+            break
+        url = https_url(sp["text_url"])
+        try:
+            page = run.client.get_text(url, FEED, "senado-texto-{0}".format(sp["id"]))
+        except FetchError as exc:
+            run.gap("Senate speech {0} unreadable: {1}".format(sp["id"], str(exc)[:80]))
+            continue
+        fetched += 1
+        sess["done"] += 1
+        words = speech_words(page)
+        sess["chars"] += len(words)
+        debate = "{0}, {1}".format(sp["sessao_desc"] or "Sessão", sp["fase"]).strip(", ")
+        title = cs.classify_title(run.taxes, debate)
+        m = cs.classify_speech(run.taxes, words, title)
+        hit = 0
+        if m:
+            hit = 1
+            sess["matched"] += 1
+            key = "senado-{0}".format(sp["codigo"]) if sp["codigo"] else None
+            if key and known and key not in known:
+                key = None
+            run.speech({"speech_id": sid, "doc_id": "senado-sessao-{0}".format(sp["sessao"]),
+                        "date": sp["data"], "chamber": "Senado Federal",
+                        "debate_id": cs.short_id("sf", sp["sessao"]), "debate": debate,
+                        "speaker": sp["nome"], "party": sp["partido"],
+                        "role": "member" if key else "not a senator on the roster",
+                        "person_id": key, "text": words,
+                        "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/"
+                               "pronunciamento/{0}".format(sp["id"]),
+                        "title_areas": title.areas}, m)
+        if not run.dry_run:
+            cs.mark_read(run.conn, CC, sid, "speech-file", sp["data"], None, 1, hit, len(words),
+                         run.today)
+            run.conn.commit()
+    for (sessao, data), s in sorted(sessions.items(), key=lambda x: (x[0][1] or "", x[0][0])):
+        run.read("senado-sessao-{0}".format(sessao), "speeches", data,
+                 "{0} pre-filtered on the summary".format(s["pre"]), s["n"], s["matched"],
+                 s["chars"], "read" if s["done"] >= s["n"] else "partial")
+    run.log("  [senado discursos] {0} plenary speech(es) since {1} in {2} session(s); {3} on our "
+            "ground by the Senate's summary, read whole; {4} on our ground in their own words"
+            .format(len(listed), run.since, len(sessions),
+                    sum(s["pre"] for s in sessions.values()),
+                    sum(s["matched"] for s in sessions.values())))
+
+
+def https_url(url):
+    return "https://" + url[len("http://"):] if url.startswith("http://") else url
 
 
 if __name__ == "__main__":

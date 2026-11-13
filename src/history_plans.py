@@ -840,12 +840,13 @@ SPEECHES = [
     Plan("ch", "speeches", "ready", "ws.parlament.ch OData Transcript", "1999",
          "One window from 2010 that resumes by the days read.",
          periods=chamber_since("ch", 6000), hosts=("ws.parlament.ch",)),
-    Plan("br", "speeches", "ready", "Câmara SitCamaraWS discursos, a year at a time", "2001",
-         "--until bounds the list; on our ground only.",
+    Plan("br", "speeches", "ready", "Câmara SitCamaraWS discursos and the Senate's open-data "
+         "speech list, a year at a time (a month a request)", "2001",
+         "--until bounds the list; on our ground only. The Senate since 13 November 2026.",
          periods=years("br_chamber.py", lambda y, s0, e0: ["--only", "speeches", "--since", s0,
                                                            "--until", e0, "--budget-seconds", B],
                        per=400),
-         hosts=("www.camara.leg.br", "dadosabertos.camara.leg.br")),
+         hosts=("www.camara.leg.br", "dadosabertos.camara.leg.br", "legis.senado.leg.br")),
     Plan("ar", "speeches", "ready", "Senate versiones taquigráficas (senado.gob.ar only)", "2010",
          "A sitting at a time, resumed by the sittings read; never hcdn (AR4).",
          # 'since-2010-vt2': the first pass ('since-2010') read the first six sittings of
