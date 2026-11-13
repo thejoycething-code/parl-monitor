@@ -81,6 +81,20 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
     echo "  [gap] hu-rollcalls failed (exit $r); the votes stored so far stand"
   fi
 fi
+# The public votes pages (tools/hu_felicitas.py, src/hu_felicitas.py; 13
+# November 2026): while the W-API refuses our access code (HTTP 401 since 4
+# November), the votes and who voted yes, no and abstain come from the JSON
+# service behind www.parlament.hu/web/guest/szavazasok, which needs no token
+# and answers the Mini. It only fills: a vote the W-API stored with its
+# positions is left alone, so with the W-API back it costs one request. At
+# most ten minutes of what the hour leaves; never fatal.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  r=0
+  python3 tools/hu_felicitas.py --budget-seconds "$(bash tools/collector_budget.sh 600 "$SECONDS")" || r=$?
+  if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+    echo "  [gap] hu-felicitas failed (exit $r); the votes stored so far stand"
+  fi
+fi
 # What an amendment vote is ON (tools/amendment_text.py, src/amendtext_hu.py):
 # the amendment's PDF beside its paper (the link the W-API gives), its
 # purpose from "Módosító javaslat" to "Indokolás", matched with taxonomy-hu;
