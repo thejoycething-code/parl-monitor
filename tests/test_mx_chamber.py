@@ -266,15 +266,36 @@ class Speeches(unittest.TestCase):
         self.assertIn(1, json.loads(by["Federico Döring Casar"][4]))
         reads = dict(conn.execute("SELECT doc_id, status FROM mx_record_reads").fetchall())
         self.assertEqual(reads["cronica/estenografia/lxvi/2026/oct/20261028.html"], "read")
-        # The August sitting is before the window: never asked.
-        self.assertNotIn("https://cronica.diputados.gob.mx/Estenografia/LXVI/2026/ago/20260820.html",
-                         client.asked)
+        # The August sitting is before the window but in the LXVI: read after
+        # the window's sittings, as the backlog (13 November 2026).
+        aug = "https://cronica.diputados.gob.mx/Estenografia/LXVI/2026/ago/20260820.html"
+        self.assertIn(aug, client.asked)
+        self.assertLess(client.asked.index(DOC), client.asked.index(aug))
         self.assertIn(INDEX, state["indexes"])
         # Next run: the home page is not asked again, read sittings are not re-read.
         client2 = Client({INDEX: page("index"), DOC: page("doc"), DOC2: b"<html></html>"})
         mc.collect(make_run(conn, client2), state)
         self.assertNotIn(mc.CRONICA, client2.asked)
         self.assertNotIn(DOC, client2.asked)
+
+    def test_backlog_is_read_after_the_window_newest_first_and_never_before_the_lxvi(self):
+        # 7 November 2026: the first run read 8 of 36 sittings and the next
+        # run's window would have started past the other 28. They stay owed.
+        base = "https://cronica.diputados.gob.mx/Estenografia/LXVI/"
+        listing = ('<html><body><a href="2026/oct/20261028.html">a</a>'
+                   '<a href="2026/sep/20260916.html">b</a><a href="2026/sep/20260930.html">c</a>'
+                   '<a href="2024/abr/20240430.html">LXV</a></body></html>').encode()
+        quiet = b"<html><p>La presidenta diputada Kenia L\xc3\xb3pez Rabad\xc3\xa1n: Se abre.</p></html>"
+        client = Client({INDEX: listing, DOC: quiet, base + "2026/sep/20260916.html": quiet,
+                         base + "2026/sep/20260930.html": quiet})
+        conn = store()
+        mc.collect(make_run(conn, client), {"indexes": [INDEX]})
+        docs = [u for u in client.asked if u != INDEX]
+        self.assertEqual(docs, [DOC, base + "2026/sep/20260930.html", base + "2026/sep/20260916.html"])
+        # Every one is read once: the next run asks only the index.
+        client2 = Client({INDEX: listing})
+        mc.collect(make_run(conn, client2), {"indexes": [INDEX]})
+        self.assertEqual(client2.asked, [INDEX])
 
     def test_a_long_page_with_no_turn_is_a_gap(self):
         conn = store()

@@ -128,6 +128,8 @@ jobs:
     # minutes on its own clock. The Gaceta walk (tools/mx_gaceta.py, 23 October
     # 2026) adds about two minutes a run and, every 28 days, up to ten for the
     # SITL curricula, inside this timeout (the 21 October run took 28 minutes).
+    # The speeches and proposiciones backlogs (13 November 2026) add up to 25
+    # minutes more until the LXVI is read (the 7 November run took 15).
     timeout-minutes: 95
     env:
       PYTHONUNBUFFERED: "1"
@@ -142,7 +144,10 @@ jobs:
         with:
           python-version: "3.11"
       - name: Install dependencies
-        run: pip install pyyaml
+        # pypdf pinned as in co-weekly.yml (13 November 2026): the Campeche
+        # gazette reader (src/ingest/mxs_cam_gazette.py) read no PDF on 7
+        # November ("No module named 'pypdf'").
+        run: pip install pyyaml pypdf==6.14.2
       - name: Fetch the store
         id: fetch
         env:

@@ -25,8 +25,9 @@ host, the house rule):
      not be read from anywhere we run until a runner reads it.
   2. READS EACH SITTING ONCE. Documents dated from the window's start (the
      first run: chamber_store.FIRST_RUN_FROM; then 21 days back), not read yet
-     (mx_record_reads, doc 'cronica/<path>'), oldest first, at most MAX_DOCS a
-     run and within the time budget: incremental after the first run, and the
+     (mx_record_reads, doc 'cronica/<path>'), oldest first; then the older
+     unread sittings of the LXVI (from LXVI_FROM) newest first; at most
+     MAX_DOCS a run and within the time budget: incremental after the first run, and the
      raw archive keeps every page (data/raw/<date>/mx-chamber_*).
   3. SPLITS SPEECHES. Fitted to the second sample (run 40957297719, 29 October
      2026): the home page is two frames, /indice.html and /hoy.html, and
@@ -94,7 +95,17 @@ CRONICA = "https://cronica.diputados.gob.mx/"
 STATE = os.path.join(ROOT, "data", "mx-chamber-state.json")
 LOOKBACK_DAYS = 21
 INDEX_PAGES = 6         # frame and index pages asked a run (besides the home page)
-MAX_DOCS = 8            # sitting documents read a run, oldest unread first
+MAX_DOCS = 80           # sitting documents read a run; the time budget is the real bound
+# THE BACKLOG (13 November 2026, thread "Restore Mexico speeches and questions").
+# The first run (7 November) read 8 of the 36 sittings since 1 September and
+# stopped at the old cap of 8; the next run's window starts 21 days back, so
+# the 28 sittings between 15 September and mid-October would never have been
+# asked again, and at 8 a fortnight the cap could not keep up with a chamber
+# that sits three times a week. Now every run reads the window's unread
+# sittings oldest first, then every older unread sitting of the LXVI (from
+# LXVI_FROM) newest first, until the cap or the clock stops it. The 8 read on
+# 7 November took 16 seconds of a 300-second budget.
+LXVI_FROM = "2024-09-01"
 RECENT_DAYS = 60       # a listing page with a sitting this recent ends the walk
 HOST_DELAY = 1.0        # one a second per host, as the Chamber's other readers (no 429 met)
 SAMPLE_MAX = 20
@@ -618,8 +629,11 @@ def read_sitting(run, url, date, members, parties):
 
 def collect(run, state):
     docs = find_documents(run, state)
-    todo = sorted((d, u) for u, d in docs.items()
-                  if d >= run.since and cs.read_state(run.conn, CC, doc_id(u))[1] != "read")
+    unread = [(d, u) for u, d in docs.items()
+              if d >= LXVI_FROM and cs.read_state(run.conn, CC, doc_id(u))[1] != "read"]
+    window = sorted((d, u) for d, u in unread if d >= run.since)
+    backlog = sorted(((d, u) for d, u in unread if d < run.since), reverse=True)
+    todo = window + backlog
     for u, d in docs.items():
         if cs.read_state(run.conn, CC, doc_id(u))[1] == "read":
             cs.seen(run.conn, CC, doc_id(u), run.today)
@@ -632,9 +646,10 @@ def collect(run, state):
             break
         if read_sitting(run, url, date, members, parties):
             done += 1
-    print("mx-chamber: {0} sitting document(s) listed, {1} to read since {2}, {3} read this run"
-          "{4}".format(len(docs), len(todo), run.since, done,
-                       "; the rest next run" if len(todo) > done else ""))
+    print("mx-chamber: {0} sitting document(s) listed, {1} to read since {2} and {3} older "
+          "unread since {4}, {5} read this run{6}".format(
+              len(docs), len(window), run.since, len(backlog), LXVI_FROM, done,
+              "; the rest next run" if len(todo) > done else ""))
     state["last_run"] = run.today
     state["listed"] = len(docs)
     return done
