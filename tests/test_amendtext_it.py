@@ -326,6 +326,22 @@ class OperativePartTests(unittest.TestCase):
                 ("items", [14, 20, 27]),
             "Risoluzione n. 6-00070, ad eccezione dell'impegno n. 20, BRUNO RAFFAELE": ("except", [20]),
             "Mozione n. 1-00244, sul primo capoverso delle premesse X": ("premise", []),
+            # premise paragraphs by number (13 November 2026: the last 8 Italian gaps)
+            "Risoluzione n. 6-00012, limitatemente alla premessa, ad eccezione del capoverso tredicesimo, "
+            "SERRACCHIANI DEBORA (PD-IDP) ed altri - Votazione Risoluzione 6_00012": ("premise", []),
+            "Mozione n. 1-00122, congiuntemente, sui capoversi diciottesimo, ventiaquattresimo, ventisettesimo e "
+            "trentatreesimo della premessa, DI SANZO CHRISTIAN DIEGO (PD-IDP) ed altri": ("premise", []),
+            "Mozione n. 1-00144, sulla premessa, ad eccezione dei capoversi 20) e 21) e sul capoverso 2) della "
+            "parte dispositiva, DE MARIA ANDREA (PD-IDP) ed altri": ("items", [2]),
+            "Mozione n. 1-00144, sui capoversi 20) e 21) della premessa e sul capoverso 1) della parte "
+            "dispositiva, DE MARIA ANDREA (PD-IDP) ed altri": ("items", [1]),
+            "Mozione n. 1-00226 (Nuova formulazione), sulla premessa, ad eccezione dei capoversi diciassettesimo, "
+            "ventesimo e ventitreesimo, RICCIARDI MARIANNA (M5S) ed altri": ("premise", []),
+            "Mozione n. 1-00226 (Nuova formulazione), sulla premessa, sui capoversi diciassettesimo, ventesimo e "
+            "ventitreesimo, RICCIARDI MARIANNA (M5S) ed altri": ("premise", []),
+            "Risoluzione n. 6-00091 BRAGA CHIARA (PD-IDP) ed altri, sulle premesse, ad eccezione del capoverso "
+            "diciottesimo relativo all'Agenzia delle Nazioni Unite (Doc. XVI, n. 2)": ("premise", []),
+            "MOZ 1-344 PREMESSA RIF, NO CPV 13 - Votazione": ("premise", []),
         }
         for title, want in cases.items():
             self.assertEqual(it.vote_part(title), want, title)
