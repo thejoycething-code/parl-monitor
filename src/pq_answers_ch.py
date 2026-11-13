@@ -322,7 +322,16 @@ class SwitzerlandReader(pq_answers.Reader):
 
 # -- Fragestunde answers given orally: the Amtliches Bulletin's transcript --------------
 
-GOVERNMENT_FUNCTION = ("BR-",)
+# A Federal Councillor's turn: 'BR-M'/'BR-F', and the year's President and
+# Vice-President, 'BPR-'/'VPBR-', and the Federal Chancellor, 'BK-' (who
+# answers for the Chancellery). Until 13 November 2026 only 'BR-' was read,
+# so every question the President, Vice-President or Chancellor answered
+# was "no Federal Council turn" (24.7844, answered by the President).
+GOVERNMENT_FUNCTION = ("BR-", "BPR-", "VPBR-", "BK-")
+# The chair's note for a question the author was not there to put: it lapses
+# unanswered ("Frage wird nicht beantwortet (Urheberin/Urheber abwesend)").
+AUTHOR_ABSENT = re.compile(r"nicht beantwortet\s*\(Urheber|l'auteur est absent|pas répondu", re.I)
+LAPSED = "not answered: the author was absent"
 
 
 def _bulletin_date(value):
@@ -344,6 +353,8 @@ def oral_from_transcript(short_number, subject_rows, transcript_rows, business_i
     if not turns:
         return None, "no Bulletin transcript yet for subject {0}".format(sid)
     gov = [t for t in turns if (t.get("Function") or "").startswith(GOVERNMENT_FUNCTION)]
+    if not gov and any(AUTHOR_ABSENT.search(t.get("Text") or "") for t in turns):
+        return None, LAPSED
     if not gov:
         written = any("Schriftliche Antwort" in (t.get("Text") or "") for t in turns)
         return None, ("answered in writing (Beilage) but the service holds no response text" if written
@@ -396,6 +407,12 @@ class _OralSwitzerland(SwitzerlandReader):
             return pq_answers.unreadable("{0}: the Bulletin transcript unreadable ({1})".format(
                 row["key"], str(exc)[:120]), a.refs)
         got, why = oral_from_transcript(str(row["key"]), subj, tr, bid)
+        if why == LAPSED:
+            # Lapsed in the Fragestunde: no answer exists, so not a gap.
+            return pq_answers.Answer("withdrawn", question_text=a.question_text, ministry=a.ministry,
+                                     asker=a.asker, asker_id=a.asker_id,
+                                     refs=list(a.refs or [str(row["key"])]) + [LAPSED + " (Bulletin)"],
+                                     url=CURIA.format("de", bid), language="de")
         if got is None:
             return pq_answers.unreadable("{0}: closed with no response text; {1}".format(row["key"], why), a.refs)
         return pq_answers.Answer("answered", answer_text=got["answer_text"], answered=got["answered"],

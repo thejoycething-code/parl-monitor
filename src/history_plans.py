@@ -204,12 +204,14 @@ VOTES = [
     Plan("ch", "votes", "ready", "ws.parlament.ch OData: National Council votes by period",
          "2003-12-01",
          "Businesses of an earlier period are read whole by their submission period. Council "
-         "of States votes (xlsx per session) are not in the period read.",
+         "of States: name-list votes from spring 2014 to winter 2021 from the Bulletin's PDF "
+         "protocols (about 1,800, one request each; src/ch_sr_bulletin.py), the xlsx sheets "
+         "from spring 2022; none before 2014.",
          periods=terms("ch_rollcalls.py", "--period",
                        [(51, "2019-12-02", "2023-12-03", 3000), (50, "2015-11-30", "2019-12-01", 3000),
                         (49, "2011-12-05", "2015-11-29", 3000), (48, "2007-12-03", "2011-12-04", 3000)],
                        ),
-         hosts=("ws.parlament.ch",)),
+         hosts=("ws.parlament.ch", "www.parlament.ch")),
     Plan("it", "votes", "ready",
          "Senate: dati.senato.it SPARQL; Camera: Openpolis (18th), dati.camera.it SPARQL (16th, 17th)",
          "2008-04-29",

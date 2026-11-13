@@ -54,6 +54,7 @@ tools/ch_rollcalls.py loads them for 'ch'.
 
 from __future__ import annotations
 
+import difflib
 import html
 import os
 import re
@@ -176,10 +177,24 @@ def _article(subject):
 _PLACE = re.compile(r"\bArt\.?\s*(\d+[a-z]*)|\b([A-Z]\d{3}\.\d{4})\b|\b(?:Ziff|Ch|Chiffre\s+romain)\.?\s+([IVX]+)\b", re.I)
 
 
-def places(text):
+_SUFFIX = re.compile(r"\b(\d+[a-z]?)\s+(bis|ter|quater|quinquies|sexies|septies|octies|novies|decies)\b", re.I)
+# The amended law's number in a bill's annex: the vote says 'Annexe, 3 Loi ...'
+# or 'Anhang 4', the Bulletin's heading 'Ch. 3' or 'Ziff. 4' (13 November 2026).
+_ANNEX_SUBJECT = re.compile(r"\b(?:Annexe|Anhang|Allegato)\s*,?\s*(?:ch\.|Ziff\.)?\s*(\d+)\b", re.I)
+_ANNEX_HEADING = re.compile(r"^\s*(?:Ch|Ziff|Chiff|n)\.\s*(\d+)\b", re.I)
+
+
+def places(text, heading=False):
     """The article numbers and budget positions a subject or heading names:
-    'Chiffre romain II, Art. 75a' -> {'art 75a', 'ziff ii'}."""
+    'Chiffre romain II, Art. 75a' -> {'art 75a', 'ziff ii'}; an annex's
+    numbered law as 'annex 3'."""
     out = set()
+    text = _SUFFIX.sub(r"\1\2", text or "")
+    # 'Art. 41 d Abs. 1' is Art. 41d
+    text = re.sub(r"\b(Art\.?\s*\d+) ([a-z])(?=\s|$)", r"\1\2", text, flags=re.I)
+    m = (_ANNEX_HEADING if heading else _ANNEX_SUBJECT).search(text)
+    if m:
+        out.add("annex " + m.group(1))
     for m in _PLACE.finditer(text or ""):
         if m.group(1):
             out.add("art " + m.group(1).lower())
@@ -190,15 +205,42 @@ def places(text):
     return out
 
 
-def _same_place(heading, article):
+_LEAD_ARTICLE = re.compile(r"((?:\bArt\.?|art\.)\s*\d+[a-z]*(?:\s+(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|decies))?)")
+
+
+def _same_place(heading, article, text=""):
     """A proposal's heading names an article (or budget position) the vote's
-    subject names; a 'Ziff.' both name must agree too."""
-    h, a = places(heading), places(article)
-    arts_h, arts_a = {x for x in h if not x.startswith("ziff")}, {x for x in a if not x.startswith("ziff")}
+    subject names; a 'Ziff.' or an annex's law number both name must agree
+    too. In a bill's annex the heading is only the law's number ('Ch. 3') and
+    the article opens the proposal's own text ('Art. 3 let. c ...'), so that
+    leading article counts as the heading's (13 November 2026)."""
+    lead = _LEAD_ARTICLE.search((text or "")[:80])
+    h = places(heading, heading=True) | places(lead.group(1) if lead else "")
+    a = places(article)
+    kind = lambda xs, k: {x for x in xs if x.startswith(k)}  # noqa: E731
+    arts_h = {x for x in h if not x.startswith(("ziff", "annex"))}
+    arts_a = {x for x in a if not x.startswith(("ziff", "annex"))}
     if not arts_h & arts_a:
         return False
-    zh, za = {x for x in h if x.startswith("ziff")}, {x for x in a if x.startswith("ziff")}
-    return not (zh and za) or bool(zh & za)
+    for k in ("ziff", "annex"):
+        if kind(h, k) and kind(a, k) and not kind(h, k) & kind(a, k):
+            return False
+    return True
+
+
+def _name_fits(printed, wanted):
+    """The Bulletin's first signatory against the name a vote's meaning gives:
+    'Stettler-Riem Katja' is the vote's 'Riem', 'Meyer Mattea' its 'Meyer';
+    one slip of the record's typing ('Heimgarnter') is forgiven."""
+    if not wanted:
+        return True
+    printed, wanted = (printed or "").lower(), wanted.lower()
+    if printed.startswith(wanted):
+        return True
+    surname = printed.split()[0] if printed.split() else ""
+    if any(part == wanted for part in surname.split("-")):
+        return True
+    return len(wanted) >= 6 and difflib.SequenceMatcher(None, surname, wanted).ratio() >= 0.85
 
 
 class SwitzerlandReader(amendtext.Reader):
@@ -379,20 +421,34 @@ class SwitzerlandReader(amendtext.Reader):
                 return False
             if s[1] == "minority" and (s[2] or None) != (p["roman"] or None):
                 return False
-            if s[3] and not (p["first"] or "").lower().startswith(s[3].lower()):
+            if s[3] and not _name_fits(p["first"], s[3]):
                 return False
             return True
         hits = [i for i, p in enumerate(props) if fits(p, named)]
+        # The place a vote names, without what it "also counts for" ('(le vote
+        # vaut également pour l'art. 4 ...)'): that is the proposal voted.
+        where = re.sub(r"\([^)]*\)", " ", article)
         if len(hits) > 1:
-            hits = [i for i in hits if _same_place(props[i]["heading"], article)] or hits
-        if len(hits) != 1:
+            hits = [i for i in hits if _same_place(props[i]["heading"], where, props[i]["text"])] or hits
+        if len(hits) > 1 and len({props[i]["heading"] for i in hits}) == len(hits) and \
+                len(places(where) - {x for x in places(where) if x.startswith(("ziff", "annex"))}) >= len(hits):
+            # One vote on several articles ('Art. 11 Abs. 5 und 6 und Art. 11a'),
+            # one proposal under each: the named side is all of them.
+            hits = hits[:1] + [i for i in hits[1:]]
+            multi = True
+        else:
+            multi = False
+        if len(hits) != 1 and not multi:
             return amendtext.unreadable(refs, "{0} proposal(s) of the {1} '{2}' in the Bulletin of {3} ({4})".format(
                 len(hits), named[1], named[3] or named[2] or "", row["date"][:10], article[:40]))
-        chosen = [props[hits[0]]]
+        chosen = []
         other = [s for s in sides if s is not named][0]
-        same = [p for p in props if p["lang"] == lang and p["heading"] == chosen[0]["heading"] and fits(p, other)]
-        if len(same) == 1:
-            chosen.append(same[0])
+        for i in hits:
+            chosen.append(props[i])
+            same = [p for p in props if p["lang"] == lang and p["heading"] == props[i]["heading"]
+                    and fits(p, other)]
+            if len(same) == 1:
+                chosen.append(same[0])
         texts = []
         for p in chosen:
             who = " ({0})".format(p["names"]) if p["names"] else ""

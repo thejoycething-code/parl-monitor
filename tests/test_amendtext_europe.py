@@ -267,3 +267,65 @@ class RegistrationTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SwissProposalMatchTests(unittest.TestCase):
+    """13 November 2026: votes of the Herbstsession 2026 the reader could not
+    tie to their proposal, on the Bulletin text saved that day
+    (tests/fixtures/ch/amendtext)."""
+
+    def reader(self):
+        import gzip
+        import json
+        import re
+        from src import amendtext_ch as A
+        fix = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures", "ch", "amendtext")
+
+        class Client:
+            def get_json(self, url, feed, slug, archive=True, **kw):
+                m = re.search(r"BusinessNumber%20eq%20(\d+)", url)
+                if m:
+                    return json.load(gzip.open(os.path.join(fix, "subjects_{0}.json.gz".format(m.group(1)))))
+                m = re.search(r"IdSubject%20eq%20(\d+)L", url)
+                path = os.path.join(fix, "transcript_{0}.json.gz".format(m.group(1)))
+                return json.load(gzip.open(path)) if os.path.exists(path) else {"d": []}
+        return A.make_reader(Client())
+
+    def read(self, business, council, date, subject, yes, no):
+        r = self.reader()
+        row = {"key": "x", "business": business, "council": council, "date": date, "subject": subject,
+               "yes": yes, "no": no}
+        return r.fetch(row, r.refs(row))
+
+    def test_a_double_surname_and_an_annexed_law(self):
+        got = self.read(20260029, "NR", "2026-09-21",
+                        "Annexe, 2 loi fédérale sur l'assurance-invalidité, art. 42sexies, al. 4, let. a ",
+                        "Proposition de la majorité", "Proposition de la minorité II Riem (biffer = selon droit en vigueur)")
+        self.assertEqual(got.status, "ok")
+        self.assertIn("Stettler-Riem Katja", got.texts[0]["label"])
+        got = self.read(20260029, "NR", "2026-09-21",
+                        "Annexe, 3 Loi fédérale sur l’élimination des inégalités frappant les personnes "
+                        "handicapées, art. 3, let. c\r\n",
+                        "Proposition de la majorité", "Proposition de la minorité I Brizzi")
+        self.assertEqual(got.status, "ok")
+        self.assertIn("aux habitations collectives", got.texts[0]["text"])
+
+    def test_what_a_vote_also_counts_for_is_not_its_place(self):
+        got = self.read(20260040, "NR", "2026-09-30",
+                        "Art. 1, let. i (vaut également pour l'art. 4, al.1,let. f et al. 2 et sur le projet II)",
+                        "Proposition de la majorité", "Proposition de la minorité II Götte")
+        self.assertEqual(got.status, "ok")
+        self.assertIn("Art. 1", got.texts[0]["label"])
+
+    def test_one_vote_on_two_articles_reads_both_proposals(self):
+        got = self.read(20260027, "SR", "2026-09-23", "Art. 11 Abs. 5 und 6 und Art. 11a",
+                        "Antrag der Mehrheit", "Antrag der Minderheit Bischof (streichen)")
+        self.assertEqual(got.status, "ok")
+        labels = [t["label"] for t in got.texts]
+        self.assertTrue(any(lb.endswith("Art. 11") for lb in labels))
+        self.assertTrue(any(lb.endswith("Art. 11a") for lb in labels))
+        got = self.read(20260023, "SR", "2026-09-29", "Anhang 4\nAusländer- und Integrationsgesetz\nArt. 41 d Abs. 1 und 2",
+                        "Antrag der Mehrheit der SPK und Antrag der APK (gem. BR)", "Antrag der Minderheit Friedli")
+        self.assertEqual(got.status, "ok")
+        self.assertIn("Art. 41d", got.texts[0]["label"])
+
