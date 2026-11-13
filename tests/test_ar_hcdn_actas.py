@@ -331,10 +331,46 @@ class RunTests(PdfStandIn):
                 '&amp;numero=135">Trámite Parlamentario</a></body></html>')
         bulletin = "<p>Expediente 5346-D-2026 ...</p><p>7001-D-2026 y 12-PE-2026</p>"
         r, inner, *_ = run({hca.WWW: home, tp: bulletin})
-        self.assertEqual(inner.asked[-1], tp)
+        self.assertIn(tp, inner.asked)
+        # it names bills the store lacks, so the bulletin before it is asked too
+        self.assertEqual(inner.asked[-1], tp.replace("numero=135", "numero=134"))
         self.assertEqual(r["tramite"]["expedientes"], 3)
         self.assertEqual(r["tramite"]["numero"], "135")
         self.assertIn("dip/7001-D-2026", r["tramite"]["sample"])
+
+    def test_the_bulletins_fill_the_register(self):
+        tp = hca.WWW + "secparl/dsecretaria/s_t_parlamentario/tp.html?periodo=144&numero=135"
+        home = ('<html><body><a href="/secparl/dsecretaria/s_t_parlamentario/tp.html?periodo=144'
+                '&amp;numero=135">Trámite Parlamentario</a></body></html>')
+        b135 = ("<h1>Trámite Parlamentario N° 135</h1><p>Buenos Aires, 4 de noviembre de 2026</p>"
+                "<p>5346-D-2026 - PROYECTO DE LEY - AUTOR: Pérez, Juan - Derogación de la ley "
+                "27.610 de interrupción voluntaria del embarazo y protección del aborto.</p>"
+                "<p>5347-D-2026 - PROYECTO DE RESOLUCIÓN - AUTOR: Gómez, Ana - Pedido de informes "
+                "sobre rutas nacionales en Salta.</p><p>88-S-2026 - en revisión</p>")
+        b134 = "<p>Buenos Aires, 3 de noviembre de 2026</p><p>5300-D-2026 - PROYECTO DE LEY - Rutas.</p>"
+        conn = store()
+        conn.execute("INSERT INTO ar_bills (exp_key, chamber) VALUES ('dip/5300-D-2026', 'diputados')")
+        tp134 = tp.replace("numero=135", "numero=134")
+        r, inner, _s, conn, *_ = run({hca.WWW: home, tp: b135, tp134: b134}, conn=conn)
+        rows = {k: (t, ty, pub, publ, au, areas) for k, t, ty, pub, publ, au, areas in conn.execute(
+            "SELECT exp_key, title, tipo, published, publication, author, areas FROM ar_bills")}
+        self.assertEqual(rows["dip/5346-D-2026"][1:5],
+                         ("LEY", "2026-11-04", "HCDN144TP135", "Pérez, Juan"))
+        self.assertIn("interrupción voluntaria", rows["dip/5346-D-2026"][0])
+        self.assertNotEqual(rows["dip/5346-D-2026"][5], "[]")
+        self.assertEqual(rows["dip/5347-D-2026"][1], "RESOLUCION")
+        self.assertNotIn("sen/88-S-2026", rows)
+        self.assertNotIn("dip/88-S-2026", rows)
+        self.assertEqual(r["tramite"]["bills_stored"], 2)
+        self.assertEqual(inner.asked[-1], tp134)     # 134 named nothing new: the walk stops
+
+    def test_tramite_entries_cut_at_each_number(self):
+        got = {e["exp_key"]: e for e in hca.tramite_entries(
+            "<p>12-PE-2026 PROYECTO DE LEY Presupuesto 2027 de la Administración Nacional</p>"
+            "<p>13-CD-2026 comunicación</p>")}
+        self.assertEqual(sorted(got), ["dip/12-PE-2026"])
+        self.assertEqual(got["dip/12-PE-2026"]["tipo"], "LEY")
+        self.assertTrue(got["dip/12-PE-2026"]["title"].startswith("Presupuesto 2027"))
 
     def test_a_script_listing_is_unparsed(self):
         r, inner, *_ = run(full_site(**{LISTING: fx("listing_script.html")}))
