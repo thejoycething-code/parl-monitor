@@ -395,6 +395,18 @@ VOTES = [
          # legislature; the records on the release only are copied first.
          periods=(Period("body-votes-2026-11", "2007-06-28", "",
                          ("tools/be_rollcalls.py", "--reparse-archived", "--from-release"), 0),
+                  # 13 November 2026 (later): the annex notes, footnotes and split names
+                  # the parser stored as voters, written again from the archived
+                  # records where the record now gives the stored counts
+                  # (be_rollcalls --repair-annex; offline, every legislature), then
+                  # three more aliases tied (Dedry, Van Biesen).
+                  Period("annex-repair-2026-11", "2007-06-28", "",
+                         ("tools/be_rollcalls.py", "--repair-annex", "--from-release"), 0),
+                  ) + tuple(Period("legislature-{0}-names-r3".format(leg), s0, e0,
+                                   ("tools/be_rollcalls.py", "--legislature", str(leg), "--reresolve",
+                                    "--no-members"), 0)
+                            for leg, s0, e0 in ((54, "2014-06-19", "2019-05-26"),
+                                                (53, "2010-07-06", "2014-05-25"))) + (
                   # 13 November 2026: five more checked aliases (config/be_name_aliases.yaml);
                   # offline, the member lists are already stored.
                   ) + tuple(Period("legislature-{0}-names-r2".format(leg), s0, e0,
@@ -698,19 +710,25 @@ QUESTIONS = [
                                  ("XIV", "2019-10-25", "2022-03-28"), ("XIII", "2015-10-23", "2019-10-24"),
                                  ("XII", "2011-06-20", "2015-10-22"), ("XI", "2009-10-15", "2011-06-19"))),
          hosts=("www.parlamento.pt", "app.parlamento.pt"), after=answers("pt")),
-    Plan("be", "questions", "ready", "La Chambre QRVA search, a legislature at a time", "1995",
-         "be_chamber --only questions --term N: the legislature's search in 45-day slices "
-         "(the search answers 2,000 at most; a slice at the cap is a gap); the answers from "
-         "each question's stored page (pq_answers_be). Crawl-delay 5 s.",
-         # 13 November 2026: legislature 55 failed three times (an earlier
-         # legislature's search answers only without the "accepted" status, and
-         # the Chamber's firewall refused us once); "-r2" gives it a fresh start.
-         periods=tuple(Period("leg-{0}{1}".format(leg, "-r2" if leg == 55 else ""), s0, e0,
+    Plan("be", "questions", "ready", "La Chambre's open data (data.lachambre.be/v0/qrva), a legislature at a time", "1995",
+         "be_chamber --only questions --term N: an earlier legislature's whole list from the "
+         "open data, ten a page, each page marked read so a stopped run resumes; for each "
+         "question on our ground its one record (texts and answers, to pq_answers at once). "
+         "No request to www.lachambre.be. 5 s between requests.",
+         # 13 November 2026: legislature 55 failed three times on the main
+         # site (an earlier legislature's search answers only without the
+         # "accepted" status, and the Chamber's firewall refused us); "-od":
+         # every earlier legislature now from the open data (tools/be_chamber.py
+         # questions_od), a fresh start for each.
+         periods=tuple(Period("leg-{0}-od".format(leg), s0, e0,
                               ("tools/be_chamber.py", "--only", "questions", "--term", str(leg),
-                               "--since", s0, "--until", e0, "--budget-seconds", B), 90)
+                               "--since", s0, "--until", e0, "--budget-seconds", B), 2600)
                        for leg, s0, e0 in ((55, "2019-06-20", "2024-06-09"), (54, "2014-06-19", "2019-05-26"),
                                  (53, "2010-07-06", "2014-05-25"), (52, "2007-06-28", "2010-05-06"))),
-         hosts=("www.lachambre.be",), after=answers("be")),
+         # The answers step reads the current legislature's questions from the
+         # main site (their pages); the earlier ones' re-checks go to the open
+         # data by the id the collector kept (src/pq_answers_be).
+         hosts=("data.lachambre.be", "www.lachambre.be"), after=answers("be")),
     Plan("hr", "questions", "ready", "e-Doc question cards, walked down by id", "2011",
          "hr_chamber --only questions --since 2010-01-01 --until <the weekly's window>: a walk "
          "that resumes below the lowest id reached (the 'pitanja-floor' read), 3,000 cards a "
