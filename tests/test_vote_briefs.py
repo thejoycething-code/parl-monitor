@@ -406,13 +406,23 @@ class WiringTests(unittest.TestCase):
         6 November 2026 (PR #568: the Mini briefs Senate votes from the
         Congressional Record), so no division watch has a GitHub cron."""
         import plistlib
+        # The US and Australian watches run inside the Mini's chained jobs
+        # since 13 November 2026 (jobs/evening-chain.sh, jobs/overnight-watch.sh).
+        chained = set()
+        for chain in ("evening-chain", "overnight-watch"):
+            src = open(os.path.join(ROOT, "jobs", chain + ".sh"), encoding="utf-8").read()
+            chained.update(re.search(r"^# mini_run: chain (.+)$", src, re.M).group(1).split())
         for cc in WATCHES:
-            with open(os.path.join(ROOT, "ops", "launchd",
-                                   "net.citizengo.parlmonitor.{0}-division-watch.plist".format(cc)), "rb") as fh:
-                plist = plistlib.load(fh)
-            self.assertEqual(plist["ProgramArguments"][-1], "{0}-division-watch".format(cc))
-            self.assertTrue(plist["ProgramArguments"][1].startswith("/Users/christopherjoyce/runner/"))
-            self.assertTrue(plist["StartCalendarInterval"], cc)
+            path = os.path.join(ROOT, "ops", "launchd",
+                                "net.citizengo.parlmonitor.{0}-division-watch.plist".format(cc))
+            if not os.path.exists(path):
+                self.assertIn("{0}-division-watch".format(cc), chained, cc)
+            else:
+                with open(path, "rb") as fh:
+                    plist = plistlib.load(fh)
+                self.assertEqual(plist["ProgramArguments"][-1], "{0}-division-watch".format(cc))
+                self.assertTrue(plist["ProgramArguments"][1].startswith("/Users/christopherjoyce/runner/"))
+                self.assertTrue(plist["StartCalendarInterval"], cc)
             left = [c for c in _crons(self._flow(cc)) if not c.startswith("50 0,3")]
             self.assertEqual(left, [], cc)
         self.assertEqual(_crons(self._flow("us")), [])

@@ -1,0 +1,32 @@
+#!/bin/bash
+# The overnight division watches, paired (13 November 2026, Chris: "Build
+# all"): the US and Australian watches woke separately within 20 minutes of
+# each other (us 01:40 and 04:40, au 01:20 and 06:20), each with its own lock,
+# clone update and raw publish. Now one job at 01:35 and 06:15 London,
+# Tuesday to Saturday: the US watch every time (the House's last vote fell
+# 21:00-01:00 London on 45 of 72 days, 02:00-04:00 on 5), the Australian one
+# Tuesday to Friday (OpenAustralia posts a sitting day 22:05-00:05 London).
+# Each member's raw publish is deferred to the one at the end
+# (MINI_CHAIN_DEFER=1); a failed member does not stop the other.
+#
+# mini_run: no-store   (neither watch reads or writes the store)
+# mini_run: chain au-division-watch us-division-watch
+set -o pipefail
+cd "$(dirname "$0")/.."
+DOW="${CHAIN_WEEKDAY:-$(TZ=Europe/London date +%u)}"
+failed=
+member() {
+  local name=$1 started=$SECONDS
+  echo "== $name"
+  env -u GITHUB_WORKFLOW MINI_CHAIN_DEFER=1 bash "jobs/$name.sh"
+  local rc=$?
+  echo "== $name: exit $rc in $(( SECONDS - started ))s"
+  [ "$rc" -eq 0 ] || failed="$failed $name"
+}
+case "$DOW" in 2|3|4|5) member au-division-watch ;; esac
+member us-division-watch
+python3 tools/raw_state.py --push || failed="$failed raw-publish"
+if [ -n "$failed" ]; then
+  echo "overnight watch: failed:$failed"
+  exit 1
+fi

@@ -860,6 +860,9 @@ def tar_digest(tar_paths):
 
 
 def push(log=print):
+    if os.environ.get("MINI_CHAIN_DEFER") == "1":
+        log("raw archive publish deferred to the end of the chain")
+        return 0
     folders = local_folders()
     if not folders:
         log("no raw folders to publish under {0}".format(RAW))

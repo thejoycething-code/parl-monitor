@@ -677,7 +677,7 @@ class WiringTests(unittest.TestCase):
             return out
         mine = os.path.join(ROOT, "ops", "launchd", "net.citizengo.parlmonitor.vote-briefs-daily.plist")
         ours = slots(mine)
-        self.assertEqual(len(ours), 10)
+        self.assertEqual(len(ours), 5)   # the 21:40 slots joined the evening chain (13 Nov 2026)
         for path in glob.glob(os.path.join(ROOT, "ops", "launchd", "*.plist")):
             if path != mine:
                 self.assertFalse(ours & slots(path), os.path.basename(path))

@@ -1329,10 +1329,23 @@ def swap_in_asset(upload, api_tok=None, log=print, asset=ASSET, prev=PREV, verif
     return True
 
 
+def chain_deferred():
+    """True inside a chained Mini job (jobs/*-chain.sh, MINI_CHAIN_DEFER=1):
+    each member's publish waits for the chain's one publish at its end."""
+    return os.environ.get("MINI_CHAIN_DEFER") == "1"
+
+
 def push():
     if not os.path.exists(DB):
         print("no store to publish at {0}".format(DB))
         return 1
+    if chain_deferred():
+        # The member's heartbeat goes in now, under its own pipeline name;
+        # the chain's own --push at its end publishes the bytes once.
+        stamp_heartbeat()
+        print("store publish deferred to the end of the chain ({0} stamped)".format(
+            os.environ.get("GITHUB_WORKFLOW") or "local"))
+        return 0
     if not check_lineage():
         return 1
     ok, counts = check_counts(accept_loss="--accept-loss" in sys.argv)
