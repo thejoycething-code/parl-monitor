@@ -1,6 +1,8 @@
 #!/bin/bash
-# Colombia weekly: both chambers' bill registers, Cámara plenary attendance
-# and the Senate's published roll calls (tools/co_rollcalls.py), both
+# Colombia weekly: the Senate's roll calls printed in the Gaceta del Congreso
+# since September 2024 (tools/co_gaceta.py), both chambers' bill registers,
+# Cámara plenary attendance and the Senate's published roll calls
+# (tools/co_rollcalls.py), both
 # chambers' committee seats and their sittings ahead (since 21 October 2026),
 # then publish the raw archive and the store.
 #
@@ -40,6 +42,15 @@ if [ "${CO_RECLASSIFY:-}" = "true" ]; then
   python3 tools/co_rollcalls.py --reclassify
 fi
 rc=0
+# The Senate's roll calls since September 2024 (tools/co_gaceta.py, 13
+# November 2026): the week's new Gaceta del Congreso issues, each classified
+# from page 1, and the Senate plenary actas among them read for their
+# "Votación nominal" lists. Before co_rollcalls so its bill look-up titles
+# the new divisions in the same run. Five minutes at most (a week adds about
+# 50 issues; the backlog is jobs/co-gaceta-backfill.sh's). Never fatal: a
+# failure or a gap is a [gap] line and the issues stay owed.
+python3 tools/co_gaceta.py --budget-seconds 300 \
+  || echo "  [gap] co-gaceta recorded gaps or failed; the next run retries"
 # The collector's budget is what the job's limit leaves after the publish and
 # the later steps, at most 30 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
