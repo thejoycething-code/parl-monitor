@@ -228,8 +228,10 @@ class AbsenceRuleTests(unittest.TestCase):
         same_day = [{"vote_id": "D", "short": "d", "our_side": "against", "date": "2026-09-17"},
                     {"vote_id": "C", "short": "c", "our_side": "against", "date": "2026-09-17"}]
         rows = {r["name"]: r for r in fca.placements(self.store(), same_day)}
-        self.assertEqual(rows["Sat, skipped"]["column"], "+")
-        self.assertIn("most recent, c (2026-09-17)", rows["Sat, skipped"]["comments"])
+        # One vote each way is an even split: 0 (Chris, 13 November 2026:
+        # "mixed (0) is also a score").
+        self.assertEqual(rows["Sat, skipped"]["column"], "0")
+        self.assertIn("Split evenly, so 0", rows["Sat, skipped"]["comments"])
 
 
 if __name__ == "__main__":

@@ -168,7 +168,9 @@ def place(scored):
         return "0", False, None
     best = max(real, key=lambda s: (abs(s[0] or 0), KIND_WEIGHT.get(s[3], 0), s[1] or ""))
     signs = {(1 if s[0] > 0 else -1) for s in real if s[0]}
-    return stance.stance_to_column(best[0]), len(signs) > 1, best
+    # A mixed voting record is + or -, or 0 when evenly split (stance.place_mixed).
+    column, best, _note = stance.place_mixed(stance.stance_to_column(best[0]), best, real)
+    return column, len(signs) > 1, best
 
 
 def _in_area(areas, area):

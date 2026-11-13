@@ -201,11 +201,15 @@ def placements(conn, divisions, automatic=(), reads=None):
                                     latest["date"], "abstained" if got else "cast no vote",
                                     latest["short"], latest["vote_id"]))
         if conflict:
-            notes.insert(0, "MIXED RECORD: with us on {0}; against us on {1}. Placed on the most "
-                            "recent, {2} ({3}): read the acts, not the column".format(
+            notes.insert(0, "MIXED RECORD: with us on {0}; against us on {1}. {2}: read the "
+                            "acts, not the column".format(
                                 ", ".join(s[2] for s in scored if s[0] > 0),
                                 ", ".join(s[2] for s in scored if s[0] < 0),
-                                decided[2], decided[1][:10]))
+                                # 13 November 2026 (Chris: "mixed (0) is also a
+                                # score"): an even split is 0 (stance.mixed_record).
+                                "Split evenly, so 0" if col == "0" else
+                                "Placed on the most recent, {0} ({1})".format(
+                                    decided[2], decided[1][:10])))
         name = m.get("name")
         read = reads.get(pid) or []
         rcol = None

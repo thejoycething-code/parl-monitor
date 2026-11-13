@@ -454,7 +454,10 @@ class AssistedSuicideCapTests(unittest.TestCase):
         root = _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
         cfg = stance.load_overrides(_os.path.join(root, "config", "stance_overrides.yaml"))
         row = stance.suggest_rows(conn, 2, full_roster=True, overrides_cfg=cfg, house="Commons")[0]
-        self.assertEqual(row["column"], "+")
+        # 13 November 2026 (Chris: "mixed (0) is also a score"): one vote each
+        # way is an even split, 0, below the cap's +.
+        self.assertEqual(row["column"], "0")
+        self.assertIn("MIXED RECORD: 1 vote with us, 1 against; split evenly, so 0", row["comments"])
         self.assertIn("CAPPED at + : voted for the assisted suicide Bill", row["comments"])
         self.assertTrue(row["conflict"])
 
@@ -542,7 +545,9 @@ class DecriminalisationFloorTests(unittest.TestCase):
         self.assertEqual(self._row((self.NI_2021_AYE,))["column"], "--")
 
     def test_mixed_rule_applies_only_on_its_area(self):
-        self.assertNotEqual(self._row((self.NC1_NO, self.NI_2021_AYE), area=2)["column"], "0")
+        # Off its area the floor never fires (the votes there are a mixed
+        # record, so the stance.mixed_record rule places them instead).
+        self.assertNotEqual(self._row((self.NC1_NO, self.NI_2021_AYE), area=2)["column"], "--")
 
 
 class ExcludedAreaTests(unittest.TestCase):
@@ -797,3 +802,49 @@ class SkipHiddenTests(unittest.TestCase):
         intel.record_event(conn, 3, "2019-07-09", "debate", "hansard:C", "Spoke: C", areas=[7, 11])
         self.assertEqual(sorted(r["ref"] for r in stance.unscored_refs(conn)), ["hansard:A", "hansard:B", "hansard:C"])
         self.assertEqual(sorted(r["ref"] for r in stance.unscored_refs(conn, skip_hidden=True)), ["hansard:A", "hansard:C"])
+
+
+class MixedRecordTests(unittest.TestCase):
+    """Chris, 28 October and 13 November 2026: a mixed voting record is + or -
+    by the most recent vote, or 0 when the votes split evenly; ++ and -- only
+    for members whose every vote went one way."""
+
+    def test_not_mixed(self):
+        self.assertIsNone(stance.mixed_record([(2, "2026-01-01"), (1, "2026-02-01"), (0, "2026-03-01")]))
+
+    def test_latest_vote_gives_direction(self):
+        col, latest, w, a = stance.mixed_record([(2, "2024-01-01"), (2, "2025-01-01"), (-2, "2026-01-01")])
+        self.assertEqual((col, latest[1], w, a), ("-", "2026-01-01", 2, 1))
+        col, *_ = stance.mixed_record([(-2, "2024-01-01"), (-2, "2025-01-01"), (2, "2026-01-01")])
+        self.assertEqual(col, "+")
+
+    def test_even_split_is_zero(self):
+        self.assertEqual(stance.mixed_record([(2, "2024-01-01"), (-2, "2026-01-01")])[0], "0")
+
+    def test_place_mixed_counts_only_votes(self):
+        scored = [(2, "2026-01-01", "a", "vote"), (-2, "2026-02-01", "b", "debate")]
+        self.assertEqual(stance.place_mixed("++", scored[0], scored), ("++", scored[0], None))
+        scored.append((-1, "2026-03-01", "c", "automatic"))
+        col, best, note = stance.place_mixed("++", scored[0], scored)
+        self.assertEqual(col, "0")
+        self.assertIs(best, scored[0])
+        self.assertIn("split evenly", note)
+
+    def test_uk_sheet_caps_a_mixed_record(self):
+        import sqlite3
+        from src import db, members
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        conn.row_factory = sqlite3.Row
+        members.cache_put(conn, members.Member(id=1, name="Mixed MP", party="X", seat="S", house="Commons", since="2010-05-06"))
+        conn.execute("UPDATE members SET current_mp = 1")
+        stance.ensure_table(conn)
+        for ref, date, sc in (("div:c1:aye", "2013-05-21", -2), ("div:c2:no", "2020-01-01", 2),
+                              ("div:c3:no", "2022-01-01", 2)):
+            conn.execute("INSERT INTO mp_events (member_id, date, kind, ref, line, areas) "
+                         "VALUES (1, ?, 'vote', ?, 'Voted', '[9]')", (date, ref))
+            conn.execute("INSERT INTO stance (ref, stance, why, model, scored_at) VALUES (?, ?, 'w', 'm', '2026-09-12')", (ref, sc))
+        conn.commit()
+        row = stance.suggest_rows(conn, 9, full_roster=True, overrides_cfg={}, house="Commons")[0]
+        self.assertEqual(row["column"], "+")
+        self.assertIn("MIXED RECORD: 2 votes with us, 1 against", row["comments"])
+        self.assertEqual(row["decided_ref"], "div:c3:no")

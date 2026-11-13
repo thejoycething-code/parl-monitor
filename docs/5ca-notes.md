@@ -648,3 +648,24 @@ euthanasia) as positions, so the free judge offers its UNCLEAR answers on
 areas 2, 6, 8 and 9 again. "Children online: against" was left out: it
 points the other way from the signed UK issue on children's social media,
 and is on the decisions page for Chris.
+
+## Mixed voting records on every sheet (2026-11-13)
+
+Checked against CitizenGO's Campaigns Brief Cheat Sheet and the filled-in
+5CA examples (Ireland, Hungary, Austria): the sheet layout matches, but the
+28 October rule ("Mixed records + or -") lived only in the EU grid. Chris, 13
+November 2026: "Yes, everywhere but remember mixed (0) is also a score."
+
+`stance.mixed_record` / `stance.place_mixed` now apply in every placer
+(UK and devolved `stance.suggest_rows`, `readings5ca.place` for the country
+sheets and the EU grid, `tools/ca_5ca.py`, `prov_5ca.py`, `ni_5ca.py`,
+`sd_5ca.py`, `sp_5ca.py`, `de_5ca.py`): a member whose votes on the issue
+(signed readings and automatic verdicts; never speeches, questions or
+signatures) point both ways is + or - in the direction of the most recent
+vote, or 0 when the votes split evenly. ++ and -- are kept for members whose
+every vote went one way. Floors still fix the placement afterwards (the
+abortion decriminalisation floor keeps those members at --). Germany's
+"two more on one side" rule no longer decides a mixed voting record.
+
+On the store of 13 November the UK sheets carry 1,603 mixed rows: 735 at +,
+670 at -, 198 at 0 (1,557 of them were ++ or -- before).

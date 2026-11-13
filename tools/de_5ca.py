@@ -83,7 +83,7 @@ import tempfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db, de_names, intel  # noqa: E402
+from src import db, de_names, intel, stance  # noqa: E402
 from src import core_votes as cv  # noqa: E402
 from src import readings5ca as r5  # noqa: E402
 
@@ -362,6 +362,16 @@ def place(items):
     strong = any(abs(e["value"]) >= 2 for e in side)
     col = ("++" if strong else "+") if positive else ("--" if strong else "-")
     best = max(side, key=lambda e: e["date"])
+    # A mixed voting record is + or -, or 0 when evenly split, the most recent
+    # vote deciding the direction (stance.mixed_record; Chris, 13 November
+    # 2026), not the side with two more votes.
+    votes = [e for e in directional if e["kind"] in stance.MIXED_VOTE_KINDS]
+    mixed = stance.mixed_record([(e["value"], e["date"], e) for e in votes])
+    if mixed is not None:
+        col = mixed[0]
+        if col != "0":
+            best = mixed[1][2]
+            positive = best["value"] > 0
     against = [e for e in directional if (e["value"] > 0) != positive]
     if against:
         conf = "conflicting ({0} item{1} point the other way)".format(
