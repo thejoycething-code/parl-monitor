@@ -386,7 +386,14 @@ VOTES = [
          # (<p class=Titre2FR>) link ~3,300 divisions of the 52nd-55th to their
          # dossier. No requests; before the dossier pages, which read voted
          # dossiers first.
-         periods=tuple(Period("legislature-{0}-headings".format(leg), s0, e0,
+         # 13 November 2026: every archived record parsed again with the body's
+         # vote marks read in both orders and the contents line no longer taken
+         # for the annex: ~260 votes of the 52nd-56th had no outcome or dossier,
+         # 7 were not stored and 51 of the 52nd no date. One run for every
+         # legislature; the records on the release only are copied first.
+         periods=(Period("body-votes-2026-11", "2007-06-28", "",
+                         ("tools/be_rollcalls.py", "--reparse-archived", "--from-release"), 0),)
+         + tuple(Period("legislature-{0}-headings".format(leg), s0, e0,
                               ("tools/be_rollcalls.py", "--legislature", str(leg),
                                "--reparse-archived"), 0)
                        for leg, s0, e0 in ((55, "2019-06-20", "2024-06-09"),
