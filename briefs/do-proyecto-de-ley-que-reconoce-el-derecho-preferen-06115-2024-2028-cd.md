@@ -33,13 +33,13 @@ Family & Education
 
 ### 🔒 Background / Context
 
-What: Proyecto de ley que reconoce el derecho preferente de los padres, madres o tutores a elegir la educación sexual de sus hijos y prohíbe la educación sexual integral, la sexualización prematura y la ideología de género en el sistema educativo dominicano. Who: [CAMPAIGNER: who brought it]. The decision lies with the Cámara de Diputados. Where it stands: Depositado (last recorded event: 2026-08-12). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Proyecto de ley que reconoce el derecho preferente de los padres, madres o tutores a elegir la educación sexual de sus hijos y prohíbe la educación sexual integral, la sexualización prematura y la ideología de género en el sistema educativo dominicano. Who: [CAMPAIGNER: who brought it]. The decision lies with the Cámara de Diputados. Where it stands: Depositado (last recorded event: 2026-07-27). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
 
 - What: Proyecto de ley que reconoce el derecho preferente de los padres, madres o tutores a elegir la educación sexual de sus hijos y prohíbe la educación sexual integral, la sexualización prematura y la ideología de género en el sistema educativo dominicano. (06115-2024-2028-CD)
 - Who: [CAMPAIGNER: who brought it]; Cámara de Diputados
-- Stage: Depositado (2026-08-12)
+- Stage: Depositado (2026-07-27)
 - Next date: none published
 - 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Cámara de Diputados: PRM 170, FP 31, PLD 12, PRSC 3, DXC 2, PLR 1, ALPAIS 1, PRD 1, PQDC 1, PCR 1, PPG 1.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -96,7 +96,7 @@ All members of the Cámara de Diputados (diputados).
 
 ### 🔒 What is happening that we are responding to?
 
-2026-08-12: Proyecto de ley que reconoce el derecho preferente de los padres, madres o tutores a elegir la educación sexual de su..., stage 'Depositado'.
+2026-07-27: Proyecto de ley que reconoce el derecho preferente de los padres, madres o tutores a elegir la educación sexual de su..., stage 'Depositado'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -161,7 +161,7 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the DO store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: WATCHED `06115-2024-2028-CD`, no link, areas 5 (sex-based rights), 6 (parental rights and education).
 - Watchlist note: Recognises parents' prior right to choose their children's sex education; bans comprehensive sexuality education and gender ideology in schools. Deposited 27 July 2026.
-- Key dates: introduced 2026-07-27; last recorded event 2026-08-12; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Key dates: introduced 2026-07-27; last recorded event 2026-07-27; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: bill direction `06115-2024-2028-CD` = with is a DRAFT (Recognises parents' prior right to choose their children's sex education; bans comprehensive sexuality education and gender ideology in schools. Deposited 27...). Confirm with `python3 tools/country_5ca.py --cc do --confirm-direction 06115-2024-2028-CD --by NAME`; the ask, the storytelling line and the campaign name wait for it.
 - No watched or tier-1 vote on this bill in the store yet.
@@ -174,3 +174,4 @@ Changelog:
 - 2026-10-11 tools/country_briefs.py drafted every cell
 - 2026-10-25 tools/country_briefs.py refreshed by the builder
 - 2026-11-01 tools/country_briefs.py refreshed by the builder
+- 2026-11-13 tools/country_briefs.py refreshed by the builder

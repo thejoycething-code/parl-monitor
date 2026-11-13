@@ -13,18 +13,29 @@ Dominican Republic, Diputada. From the parliamentary monitor's store; positions 
 
 ## Party history
 
-- Recorded at votes in the store: PRM (first 26 August 2024, last 8 July 2025).
+- Recorded at votes in the store: PRM (first 26 August 2024, last 23 July 2025).
 
-## Votes on our ground (17)
+## Votes on our ground (28)
 
-Recorded positions (17): “SI” 10, “Ausente para esta votación” 7.
-By area (every vote): abortion: “Ausente para esta votación” 6, “SI” 2; religious freedom: “SI” 1; marriage and family: “Ausente para esta votación” 1, “SI” 1; prostitution and trafficking: “SI” 7, “Ausente para esta votación” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
+Recorded positions (28): “SI” 16, “Ausente para esta votación” 12.
+By area (every vote): abortion: “Ausente para esta votación” 11, “SI” 2; religious freedom: “SI” 2; marriage and family: “SI” 2, “Ausente para esta votación” 1; prostitution and trafficking: “SI” 11, “Ausente para esta votación” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 16 vote(s): with their party's majority 16, against it 0.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 23 Jul 2025 | Ausente para esta votación | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el conocimiento del proyecto de ley fuese declarado de urgencia. · **watched** | abortion |
+| 23 Jul 2025 | Ausente para esta votación | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese liberado de los trámites correspondientes. · **watched** | abortion |
+| 23 Jul 2025 | Ausente para esta votación | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley y el informe fuesen liberados del trámite de la disponibilidad p… · **watched** | abortion |
+| 23 Jul 2025 | Ausente para esta votación | PRM (at the vote) | El diputado presidente propuso y sometió una modificación al orden del día para que fuesen incorporadas las iniciativas números: 04557-2024… · **watched** | abortion |
+| 23 Jul 2025 | Ausente para esta votación | PRM (at the vote) | Sometido a votación el proyecto de ley (contentivo del informe presentado por la Comisión Bicameral, que fusiona esta iniciativa con las nú… · **watched** | abortion |
+| 22 Jul 2025 | SI | PRM (at the vote) | (Se continúa la numeración del archivo de votación iniciado en la sesión ordinaria No.52 de este día). El diputado presidente propuso y som… | religious freedom |
+| 22 Jul 2025 | SI | PRM (at the vote) | (Se continúa la numeración del archivo de votación iniciado en la sesión ordinaria No.52 de este día). El diputado presidente propuso y som… | marriage and family |
+| 16 Jul 2025 | SI | PRM (at the vote) | Sometido a votación el proyecto de ley, con su informe, en segunda discusión. | prostitution and trafficking |
+| 9 Jul 2025 | SI | PRM (at the vote) | Sometido a votación el proyecto de ley, en primera discusión. Nota de la Relatora-Taquígrafa Parlamentaria: En la curul del diputado Julio… | prostitution and trafficking |
+| 9 Jul 2025 | SI | PRM (at the vote) | Sometido a votación el informe presentado por la Comisión Permanente de Asuntos Migratorios. Nota de la Relatora-Taquígrafa Parlamentaria:… | prostitution and trafficking, tier 2 |
+| 9 Jul 2025 | SI | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese liberado del trámite de debates. Nota de la Relatora-Taquí… | prostitution and trafficking |
 | 10 Jun 2025 | Ausente para esta votación | PRM (at the vote) | (Se continúa la numeración del archivo de votación iniciado en la sesión ordinaria No.29 de este día). Sometida a votación la solicitud del… | prostitution and trafficking |
 | 13 May 2025 | SI | PRM (at the vote) | Sometido a votación el procedimiento solicitado por la diputada Estamy Rafaela Colón Tatis para que el proyecto de ley fuese remitido a est… | prostitution and trafficking |
 | 23 Apr 2025 | Ausente para esta votación | PRM (at the vote) | La diputada vicepresidenta en funciones de presidenta propuso y sometió a votación, por segunda vez, que el proyecto de ley fuese remitido… | abortion, tier 2 |
@@ -34,20 +45,14 @@ Every vote:
 | 18 Mar 2025 | SI | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese remitido a estudio de la Comisión Bicameral que estudia la… | abortion, tier 2 |
 | 13 Mar 2025 | Ausente para esta votación | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese remitido a estudio de la misma Comisión Bicameral a la que… | abortion |
 | 13 Mar 2025 | Ausente para esta votación | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese remitido a estudio de una Comisión Bicameral. Nota de la R… | abortion |
-| 3 Dec 2024 | SI | PRM (at the vote) | Votación 021 (Se continúa la numeración del archivo de votación iniciado en la sesión ordinaria No.25 de este día). El diputado presidente… | religious freedom |
-| 12 Nov 2024 | SI | PRM (at the vote) | Sometida a votación la licencia por maternidad presentada por la diputada Daritza Felicidad Zapata Díaz. Nota de la Relatora-Taquígrafa Par… | abortion, marriage and family, tier 2 |
-| 23 Oct 2024 | SI | PRM (at the vote) | El diputado presidente propuso y sometió a votación las modificaciones introducidas por el Senado de la República al proyecto de ley, en ún… | prostitution and trafficking |
-| 2 Oct 2024 | SI | PRM (at the vote) | Sometido a votación, por segunda vez, el proyecto de ley, con su informe, en segunda discusión. | prostitution and trafficking |
-| 2 Oct 2024 | SI | PRM (at the vote) | Sometido a votación el proyecto de ley, con su informe, en segunda discusión. | prostitution and trafficking |
-| 26 Sep 2024 | SI | PRM (at the vote) | Sometido a votación el proyecto de ley, con su informe, en primera discusión. Nota de la Relatora-Taquígrafa Parlamentaria: En la curul del… | prostitution and trafficking |
-| 26 Sep 2024 | SI | PRM (at the vote) | Sometido a votación el informe presentado por la Comisión Permanente de Asuntos Migratorios. Nota de la Relatora-Taquígrafa Parlamentaria:… | prostitution and trafficking, tier 2 |
-| 26 Aug 2024 | SI | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese remitido a estudio de la Comisión Permanente de Asuntos Mi… | prostitution and trafficking, tier 2 |
+
+8 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 17 of 28 recorded vote(s) (11 absent), 2024-08-26 to 2025-07-08.
+- **Plenary votes** (derived): cast a vote in 23 of 40 recorded vote(s) (17 absent), 2024-08-26 to 2025-07-23.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Chamber's records list AU (absent for this vote) and SV (present, no vote)); the 365 days to 2025-07-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Chamber's records list AU (absent for this vote) and SV (present, no vote)); the 365 days to 2025-07-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 
