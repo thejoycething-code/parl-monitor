@@ -333,12 +333,11 @@ VOTES = [
              # New South Wales, both Houses, a Hansard year at a time (13 November
              # 2026 audit: the states held nothing before 2025, so the 2019 abortion
              # vote was missing). The weekly reads this year and last; these
-             # periods read back to 2010 through the same API. Whether the API's
+             # periods read back to 2010 through the same reader (tools/au_nsw_history.py). Whether the API's
              # older years carry the same table of contents is untested: a year it
              # cannot read is a gap, and the first run says.
              Period("nsw-{0}".format(y), "{0}-01-01".format(y), "{0}-12-31".format(y),
-                    ("tools/au_states.py", "--sources", "nsw", "--nsw-years", str(y),
-                     "--budget-seconds", B), 400)
+                    ("tools/au_nsw_history.py", "--year", str(y), "--budget-seconds", B), 400)
              for y in range(int(TODAY[:4]) - 2, 2009, -1)),
          hosts=("data.openaustralia.org.au", "api.parliament.nsw.gov.au")),
     Plan("eu", "votes", "ready", "EP open data API (documented): a year's sittings and their roll calls",
