@@ -11,6 +11,7 @@ everyone back to 2010" ... "I mean votes and everything we record").
     python3 tools/history_backfill.py --country be --kind votes --left         # exit 0 if periods are left, 4 if none
     python3 tools/history_backfill.py --plans "nl:votes pl:votes" --workers 4  # side by side
     python3 tools/history_backfill.py --plans "..." --dry-run                  # the waves it would run
+    python3 tools/history_backfill.py --plans auto --left                      # what the nightly drain would pick
 
 On the Mini, through mini_run (jobs/history-backfill.sh: pulls the archive,
 runs this, publishes the archive and the store):
@@ -39,6 +40,47 @@ sys.path.insert(0, ROOT)
 from src import backfill_pool, db, history_backfill as hb, history_inventory, history_plans  # noqa: E402
 
 NOTHING_LEFT = 4         # --left: every period of the plan is done
+
+# THE NIGHTLY DRAIN (13 November 2026: Chris, "close gaps in all countries
+# where they remain"). The backfill was started by hand from 23 to 27
+# October, then nobody did: on 13 November the votes of 2010 onward were
+# still owed in 16 parliaments (es fr it pl pt nl ie us eu hr ch gt sv ec do
+# hu), periods 'pending', never asked. HB_PLANS=auto lets a launchd slot
+# pick them itself: READY plans with periods left, votes first, then
+# speeches, questions and the rest; a plan whose every owed period has
+# already run AUTO_MAX_RUNS times without finishing is left out (a host that
+# refuses us, a reader that needs a fix) and listed, so the drain never
+# loops on it.
+KIND_ORDER = ("votes", "speeches", "questions", "members", "bills", "committees",
+              "secondary", "petitions", "registers")
+AUTO_LIMIT = 12
+AUTO_MAX_RUNS = 3
+
+
+def auto_keys(conn, plans, since, limit=AUTO_LIMIT, max_runs=AUTO_MAX_RUNS, now=None,
+              skip=(), log=None):
+    """[(cc, kind)] for HB_PLANS=auto, in priority order, at most `limit`."""
+    rows = hb.progress(conn)
+    order = {k: i for i, k in enumerate(KIND_ORDER)}
+    out, stuck = [], []
+    for (cc, kind), plan in sorted(plans.items(),
+                                   key=lambda kv: (order.get(kv[0][1], len(order)), kv[0])):
+        if plan.status != "ready" or cc in skip:
+            continue
+        if plan.quiet_hours and not hb.in_quiet_hours(plan, now):
+            continue
+        left = hb.due(plan, since, rows)
+        if not left:
+            continue
+        tries = [(rows.get((cc, kind, p.label)) or {}).get("runs") or 0 for p in left]
+        if min(tries) >= max_runs:
+            stuck.append("{0}:{1}".format(cc, kind))
+            continue
+        out.append((cc, kind))
+    if stuck and log:
+        log("auto: left out, every owed period already ran {0} times without finishing "
+            "(a refusal or a reader to fix): {1}".format(max_runs, " ".join(stuck)))
+    return out[:limit]
 
 
 def status_lines(conn, plans, since):
@@ -91,12 +133,28 @@ def main(argv=None):
                     help="with --country/--kind: print what is left; exit 0 if any, 4 if none")
     # 23 October 2026: Chris, "expedite ... running concurrently on the Mini"
     # (src/backfill_pool.py): several plans in one job, never two on one site.
-    ap.add_argument("--plans", help='"cc:kind cc:kind ..." run side by side (HB_PLANS)')
+    ap.add_argument("--plans", help='"cc:kind cc:kind ..." run side by side (HB_PLANS), '
+                    'or "auto": what is owed, votes first (the nightly drain)')
     ap.add_argument("--workers", type=int, default=backfill_pool.WORKERS_DEFAULT,
                     help="--plans: how many at once (HB_WORKERS)")
     args = ap.parse_args(argv)
     plans = history_plans.all_plans()
 
+    if args.plans and args.plans.strip().lower() == "auto":
+        conn = db.connect(args.db)
+        hb.ensure_schema(conn)
+        skip = tuple((os.environ.get("HB_AUTO_SKIP") or "").replace(",", " ").split())
+        keys = auto_keys(conn, plans, args.since,
+                         limit=int(os.environ.get("HB_AUTO_LIMIT") or AUTO_LIMIT),
+                         skip=skip, log=print)
+        conn.close()
+        if not keys:
+            print("auto: nothing left to backfill")
+            return NOTHING_LEFT
+        print("auto: " + " ".join("{0}:{1}".format(*k) for k in keys))
+        if args.left:
+            return 0
+        args.plans = " ".join("{0}:{1}".format(*k) for k in keys)
     if args.plans:
         try:
             keys = backfill_pool.parse_plans(args.plans, plans)
