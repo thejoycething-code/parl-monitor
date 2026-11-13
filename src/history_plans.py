@@ -459,7 +459,13 @@ VOTES = [
          "November 2026 --period read that period's iniciativas only, never its votes, so the "
          "label changed then: a 'done' row under the old label held no votes.",
          periods=(Period("period-2020-2024-votes", "2020-08-16", "2024-08-15",
-                         ("tools/do_rollcalls.py", "--period", "2020-2024", "--budget-seconds", B),
+                         # Votes only (13 November 2026): the weekly's full re-read of
+                         # the current iniciativas (about 11 minutes) took the budget the
+                         # votes needed, so the drain reads the current period's unread
+                         # sittings, then 2020-2024's; a vote's bill is still fetched
+                         # when it is not stored (do_rollcalls.linked_bills).
+                         ("tools/do_rollcalls.py", "--period", "2020-2024", "--no-bills",
+                          "--no-members", "--budget-seconds", B),
                          2000),),
          hosts=("www.diputadosrd.gob.do",)),
     Plan("co", "votes", "na", "datos.gov.co Senate file", "2017-02-14",
