@@ -378,6 +378,17 @@ class OperativePartTests(unittest.TestCase):
         # never another sitting's page, nor another act when the exact one is there
         self.assertIsNone(it.near_miss("eme 2.1 ac 2304", {"eme 2.1 ac 2304": "x", "eme 2.1 ac 2067": "y"}))
 
+    def test_added_article_title_drops_the_leading_zero(self):
+        lk = self.fetch_title("camera-vs19_503_110", "Articolo aggiuntivo 13-bis.1 SIMIANI MARCO (PD-IDP) - "
+                                                     "Votazione Emendamento 13-bis.1 DDL n. 2482")
+        self.assertEqual(lk.status, "ok")
+        self.assertIn("(printed as 13-bis.01)", lk.texts[0]["label"])
+        self.assertIn("Simiani", lk.texts[0]["text"])
+        # an ordinary amendment's number is never read as an added article's
+        self.assertIsNone(it.near_miss("eme 13-bis.1 ac 2482", {"eme 13-bis.01 ac 2482": "x"}))
+        self.assertEqual(it.near_miss("eme 13-bis.1 ac 2482", {"eme 13-bis.01 ac 2482": "x"}, added=True),
+                         ("eme 13-bis.01 ac 2482", " (printed as 13-bis.01)"))
+
     def test_added_article_is_read_whole(self):
         """An added article is printed under a centred heading of its own inside
         the amendment; its text runs to the bold number, not to the heading."""

@@ -508,18 +508,30 @@ def _unmarked_amendments(page):
 #     whose amendments run 1.500, 2.1000, 3.1000 ..., and are printed under
 #     A.C. 2304, which has exactly 2.1 to 2.5 and 2.01. The number is taken
 #     under another act only when exactly one act on the page has it.
-# Only the vote's own sitting is read for either, and the label says which.
-def near_miss(ref, page):
+#   * an added article's title drops the leading zero: "Articolo aggiuntivo
+#     13-bis.1 SIMIANI" (sitting 503) is 13-bis.01, Simiani's; tried only for
+#     a title that says it is an added article (ART AGG, Articolo aggiuntivo).
+# Only the vote's own sitting is read for any of these, and the label says which.
+_ADDED_TITLE = re.compile(r"^\s*(?:ART\.?\s*AGG|Articol[oi]\s+aggiuntiv)", re.I)
+
+
+def near_miss(ref, page, added=False):
     """(identifier, label note) of the text a vote names under a misprinted
-    number or the other act of its sitting, or None."""
+    number or the other act of its sitting, or None. added: the vote's title
+    names an added article."""
     m = re.match(r"^eme (?P<num>\S+) ac (?P<ac>\d+)$", ref)
     if not m or ref in page:
         return None
     num, ac = m.group("num"), m.group("ac")
+    alts = []
     if re.search(r"\.\d\d0$", num):
-        key = "eme {0}0 ac {1}".format(num, ac)
-        if key in page:
-            return key, " (printed as {0}0)".format(num)
+        alts.append(num + "0")
+    if added:
+        alts.append(re.sub(r"\.([1-9]\d*)$", r".0\1", num))
+    for alt in alts:
+        key = "eme {0} ac {1}".format(alt, ac)
+        if alt != num and key in page:
+            return key, " (printed as {0})".format(alt)
     others = [k for k in page if k.startswith("eme {0} ac ".format(num)) and k != ref]
     if len(others) == 1:
         return others[0], " (printed under A.C. {0})".format(others[0].rsplit(" ", 1)[1])
@@ -777,7 +789,7 @@ class ItalyReader(amendtext.Reader):
             return amendtext.unreadable(refs, "Allegato A unavailable: {0}".format(str(exc)[:140]))
         note = ""
         if not found and ref.startswith("eme "):
-            near = near_miss(ref, self._page(sed))
+            near = near_miss(ref, self._page(sed), bool(_ADDED_TITLE.match(row.get("title") or "")))
             if near:
                 key, note = near
                 page = self._page(sed)
