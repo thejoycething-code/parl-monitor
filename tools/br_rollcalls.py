@@ -138,8 +138,15 @@ def years_to_read(conn, today, from_year=None):
 
 
 def _gap(conn, today, detail):
+    """Record a gap and commit it at once. Every caller goes on to its next
+    request, and an uncommitted gap row holds the store's write lock across
+    that request (13 November 2026: four paths did, a failed position or
+    bill-record fetch among them, while the history backfill ran other
+    countries' collectors beside this one; Brazil's votes plan died on
+    "database is locked" on 23 October)."""
     conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)",
                  (today, FEED, detail))
+    conn.commit()
 
 
 # --- parsing: Câmara ---------------------------------------------------------
@@ -427,12 +434,24 @@ def pull_camara_positions(conn, client, today, log=print, limit=None, budget=Non
     # each (30 October 2026). Newest first alone left 55 votes on our ground
     # (35 of them plenary roll calls of 2010-2016 whose positions the API
     # holds) behind 1,165 committee votes, because the budget ran out first.
+    #
+    # Then this legislature's votes before older ones, and committee votes the
+    # year file records with no Sim last of all (13 November 2026). The 2010
+    # backfill left 470 plenary votes of 2010-2015 and 1,166 such committee
+    # votes waiting (1,107 of them symbolic, with no roll call: 342 of the 349
+    # "no positions returned" gaps of 29 October), and 154 committee roll
+    # calls of this legislature, the newest of 4 November, sat behind them.
     rows = conn.execute(
-        "SELECT division_key, source_id, date, areas, organ FROM br_divisions WHERE chamber='camara' "
-        "AND COALESCE(positions_fetched, 0)=0 ORDER BY date DESC, division_key").fetchall()
-    pending = sorted(rows, key=lambda r: (not on_our_ground(json.loads(r[3] or "[]")), r[4] != "PLEN"))
+        "SELECT division_key, source_id, date, areas, organ, yes FROM br_divisions "
+        "WHERE chamber='camara' AND COALESCE(positions_fetched, 0)=0 "
+        "ORDER BY date DESC, division_key").fetchall()
+    current = "{0}-01-01".format(LEGISLATURE_START_YEAR)
+    pending = sorted(rows, key=lambda r: (not on_our_ground(json.loads(r[3] or "[]")),
+                                          r[4] != "PLEN" and not r[5],
+                                          (r[2] or "") < current,
+                                          r[4] != "PLEN"))
     done = gaps = 0
-    for dkey, sid, date, _areas, _organ in pending:
+    for dkey, sid, date, _areas, _organ, _yes in pending:
         if limit is not None and done >= limit:
             log("  fetch cap ({0}) reached; {1} vote(s) left for the next run "
                 "-- disclosed, not silent".format(limit, len(pending) - done))
