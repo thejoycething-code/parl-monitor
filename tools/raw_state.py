@@ -73,8 +73,12 @@ one this copy published itself and every one of those files is still here
 unchanged, only the new files go up, as the next part
 (raw-<folder>.part<n>.tar); the parts already there stay. Parts never
 overlap, so the digest over every part is still the folder's. Anything else
-(a changed file, a folder another writer moved, more than MAX_PARTS parts)
+(a changed file, more than MAX_PARTS parts)
 sends the folder whole, as before, which also drops the add-on parts.
+Since 13 November 2026 a folder another writer moved is merged first (as
+above) and then, when every published file is here unchanged, only the files
+this copy alone holds go up as the add-on: the downloaded parts name the
+published file set.
 
 LOCAL RETENTION (12 November 2026, Chris: "Do 1 and 2"). The Mini held every
 day folder since August (12 GB, 95 folders) on top of the published copy.
@@ -849,6 +853,33 @@ def _tar_names(tar_path):
         return [m.name for m in tar.getmembers() if m.isfile()]
 
 
+def tar_files(tar_paths):
+    """{member name: sha256} over a tar's files (or every part's): the file
+    set an asset holds, independent of any local file."""
+    if isinstance(tar_paths, str):
+        tar_paths = [tar_paths]
+    out = {}
+    for tar_path in tar_paths:
+        with tarfile.open(tar_path, "r") as tar:
+            for m in tar.getmembers():
+                if not m.isfile():
+                    continue
+                fh = hashlib.sha256()
+                src = tar.extractfile(m)
+                for chunk in iter(lambda: src.read(1 << 20), b""):
+                    fh.update(chunk)
+                out[m.name] = fh.hexdigest()
+    return out
+
+
+def map_digest(files):
+    """digest_of's digest for a {rel: sha} map, without reading any file."""
+    h = hashlib.sha256()
+    for rel in sorted(files):
+        h.update(rel.encode("utf-8") + b"\0" + files[rel].encode() + b"\n")
+    return h.hexdigest()
+
+
 def tar_digest(tar_paths):
     """The same content digest folder_digest() gives, computed from a tar's
     members (or every part's, for a folder published in parts): what the
@@ -920,6 +951,7 @@ def push(log=print):
     index = load_index()
     stats = load_stat_cache()
     published = unchanged = merged = oversized = indexed = part_kept = addons = 0
+    moved_record = {}     # {folder: the published file set}, for a folder merged this run
     now = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
     run = os.environ.get("GITHUB_RUN_ID") and "run " + os.environ["GITHUB_RUN_ID"] or "local"
     tmp = tempfile.mkdtemp(prefix="raw-push-")
@@ -964,6 +996,16 @@ def push(log=print):
                     log("  [gap] {0}; NOT uploading, so it is not replaced".format(exc))
                     continue
                 if dest is not None:
+                    # The exact file set behind the published digest, read
+                    # from the parts just downloaded: with it the files only
+                    # this copy holds go up as an add-on, not the folder
+                    # whole (13 November 2026, Chris: "I do still want that
+                    # fix": after GitHub's US-weekly half republished the
+                    # day's folder, every Mini push sent it whole, 7 runs
+                    # and 453 MB in an afternoon).
+                    theirs_files = tar_files(dest)
+                    if map_digest(theirs_files) == published_sha:
+                        moved_record[folder] = {"sha256": published_sha, "files": theirs_files}
                     added = 0
                     for part in dest:
                         added += extract_union(part, path)
@@ -978,6 +1020,14 @@ def push(log=print):
                     log("  [gap] {0}: could not download the published copy to merge; "
                         "NOT uploading, so it is not replaced".format(folder))
                     continue
+            if remote and digest == remote and remote != current:
+                # Nothing here beyond what another writer published: adopt its
+                # entry rather than upload the same content again.
+                side["folders"][folder] = dict(theirs[folder])
+                index[folder] = {"sha256": digest, "files": files}
+                _hold(folder, digest)
+                unchanged += 1
+                continue
             if digest == current and digest == (remote or current):
                 unchanged += 1
                 # This copy IS the published content, so its files are the
@@ -999,7 +1049,13 @@ def push(log=print):
             # add-on numbered past the real last part would leave a gap no
             # pull can fill.
             have = parts_of(theirs.get(folder) if remote else side["folders"].get(folder))
-            new = added_files(files, index.get(folder), published_sha, held.get(folder))
+            if folder in moved_record:
+                # Merged from another writer's copy: every published file is
+                # here (the merge never overwrites, so a local file that
+                # differs keeps its own content and added_files refuses).
+                new = added_files(files, moved_record[folder], published_sha, [published_sha])
+            else:
+                new = added_files(files, index.get(folder), published_sha, held.get(folder))
             addon = new is not None and have + len(plan_parts(path, None, new)) <= MAX_PARTS
             if addon:
                 tars = make_tars(path, folder, tmp, rels=new, first=have + 1)
