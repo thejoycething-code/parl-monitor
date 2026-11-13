@@ -21,7 +21,10 @@
 # ANTHROPIC_AUTH_TOKEN are removed from claude's environment, so a key in
 # ~/runner/env can never turn this into API spend.
 #
-# Optional: CLAUDE_MODEL (default sonnet, the API judge's family),
+# Optional: CLAUDE_MODEL (default haiku since 13 November 2026: Chris, "Run it
+# all on Haiku and users can submit errors as and when", after a ten-speech
+# Haiku/Sonnet comparison, /mnt/project-files/model-test/results-10.md; it was
+# sonnet, the API judge's family),
 # CLAUDE_ROUND_TIMEOUT (seconds per session, default 900),
 # SESSION_JUDGE_PROMPT (additive, 11 October 2026): the instruction given to
 # each session, for a queue that is not SCORE/WHY (tools/vote_meanings.py
@@ -41,7 +44,7 @@ MAX="${2:-100}"
 CHUNK="${3:-25}"
 shift; shift; shift 2>/dev/null
 TOOL_ARGS=("$@")                     # e.g. --db for a test store
-MODEL="${CLAUDE_MODEL:-sonnet}"
+MODEL="${CLAUDE_MODEL:-haiku}"
 ROUND_TIMEOUT="${CLAUDE_ROUND_TIMEOUT:-900}"
 TIMELIMIT="$(cd "$(dirname "$0")" && pwd)/timelimit.pl"   # absolute: each session cds away
 [[ "$MAX" =~ ^[0-9]+$ && "$CHUNK" =~ ^[1-9][0-9]*$ ]] || { echo "max and chunk must be numbers"; exit 2; }

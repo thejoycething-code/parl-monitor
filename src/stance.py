@@ -869,6 +869,64 @@ def stance_to_column(stance):
     return {2: "++", 1: "+", 0: "0", -1: "-", -2: "--"}[max(-2, min(2, stance or 0))]
 
 
+# MIXED RECORDS (Chris, 28 October 2026 for the EU grid; 13 November 2026 for
+# every sheet: "Yes, everywhere but remember mixed (0) is also a score").
+# A member whose recorded votes on the issue point BOTH ways is never ++ or
+# --: they are + or - in the direction most of their votes took, or 0 when
+# the votes split evenly (Chris, 13 November 2026: "A compilation of votes
+# should determine the score not just the most recent"). The deciding item is
+# the most recent vote on the majority side. ++ and -- mean every vote went
+# that way. Only votes
+# count (a signed reading or an automatic verdict on a recorded vote), never
+# a speech, question or signature, and a floor (config/stance_overrides.yaml)
+# still fixes the placement after this rule.
+MIXED_VOTE_KINDS = ("vote", "automatic")
+
+
+def mixed_record(votes):
+    """(column, decider, n_with, n_against) for a mixed record, else None.
+
+    `votes`: [(value, date, ...)] -- the member's directional and undirected
+    votes on one issue (value None or 0 is ignored). The column follows the
+    majority of votes (0 on a tie); the decider is the most recent vote on the
+    majority side, or the most recent vote overall on a tie (the greatest date
+    string: sheets encode the sitting order after the date where two votes
+    share a day)."""
+    real = [v for v in votes if v[0]]
+    n_with = sum(1 for v in real if v[0] > 0)
+    n_against = sum(1 for v in real if v[0] < 0)
+    if not (n_with and n_against):
+        return None
+    if n_with == n_against:
+        column, side = "0", real
+    else:
+        column = "+" if n_with > n_against else "-"
+        side = [v for v in real if (v[0] > 0) == (column == "+")]
+    decider = max(side, key=lambda v: v[1] or "")
+    return column, decider, n_with, n_against
+
+
+def mixed_note(n_with, n_against, column):
+    how = ("split evenly, so 0" if column == "0" else
+           "most of their votes went that way, so {0}".format(column))
+    return ("MIXED RECORD: {0} vote{1} with us, {2} against; {3} (++ and -- are kept for "
+            "members whose every vote went one way)".format(
+                n_with, "" if n_with == 1 else "s", n_against, how))
+
+
+def place_mixed(column, best, scored, kinds=MIXED_VOTE_KINDS):
+    """Apply the mixed-record rule to a (column, deciding item) placement over
+    [(value, date, line, kind)] items -> (column, deciding item, note or None).
+    The deciding item of a mixed record is its most recent vote on the
+    majority side; of an even split (0), the act that decided before, so
+    "based on" still names it."""
+    got = mixed_record([s for s in scored if (s[3] if len(s) > 3 else "vote") in kinds])
+    if got is None:
+        return column, best, None
+    col, decider, n_with, n_against = got
+    return col, (best if col == "0" else decider), mixed_note(n_with, n_against, col)
+
+
 WAVER_MAJORITY = 5000
 WAVER_MIN_GOOD_VOTES = 2
 _TARGET_RE = re.compile(r"^(?:Tell|Urge|Ask)\s+(?:Sir\s+|Dame\s+|Dr\s+)?([A-Z][a-z'\-]+(?:\s+[A-Z][A-Za-z'\-]+){0,2}?)(?::|\s+to\b|\s+is\b|\s+knows\b|\s+No\b|\s*[-–—])")
@@ -1009,6 +1067,14 @@ def suggest_rows(conn, area, full_roster=False, overrides_cfg=None,
                 stance = ceiling
                 if note:
                     cap_notes.append(note)
+        # A mixed voting record is + or -, or 0 when evenly split
+        # (stance.place_mixed), before any floor fixes the placement.
+        mixed = mixed_record([(r["stance"], r["date"]) for r in evs if r["kind"] == "vote"])
+        if mixed is not None:
+            stance = {"+": 1, "-": -1, "0": 0}[mixed[0]]
+            best = best if mixed[0] == "0" else next(r for r in evs if r["kind"] == "vote" and r["stance"] == mixed[1][0]
+                        and r["date"] == mixed[1][1])
+            cap_notes = [mixed_note(mixed[2], mixed[3], mixed[0])] + cap_notes
         floor = applicable_floor(evs, (overrides_cfg or {}).get("floors"), area)
         if floor is not None:
             # When the floor changes the placement, the floor vote is what

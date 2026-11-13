@@ -204,7 +204,9 @@ def place(scored, weights):
         return "0", False, None
     best = max(real, key=lambda s: (abs(s[0] or 0), weights.get(s[3], 0), s[1] or ""))
     signs = {(1 if s[0] > 0 else -1) for s in real if s[0]}
-    return stance.stance_to_column(best[0]), len(signs) > 1, best
+    # A mixed voting record is + or -, or 0 when evenly split (stance.place_mixed).
+    column, best, _note = stance.place_mixed(stance.stance_to_column(best[0]), best, real)
+    return column, len(signs) > 1, best
 
 
 def decisive(divisions, entries):
@@ -241,8 +243,11 @@ def finish_row(pid, lines, scored, weights, name, party, where, sitting, cap_not
         column, capped = "+", True
         comments.insert(0, cap_note)
     if conflict:
-        comments.insert(0, "MIXED RECORD: directional evidence on both sides -- read the acts, "
-                           "not the column")
+        got = stance.mixed_record([s for s in scored if s[0] is not None
+                                   and s[3] in stance.MIXED_VOTE_KINDS])
+        comments.insert(0, stance.mixed_note(got[2], got[3], got[0]) if got else
+                        "MIXED RECORD: directional evidence on both sides -- read the acts, "
+                        "not the column")
     if decided:
         kind = {"vote": "vote", "sponsored": "a bill sponsored",
                 "cosponsored": "a bill cosponsored"}.get(decided[3], decided[3])
