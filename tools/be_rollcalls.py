@@ -1151,14 +1151,26 @@ def fetch_published_records(dest, log=print):
     the release only. -> the number of records copied."""
     import shutil
     import tempfile
+    if os.path.join(ROOT, "tools") not in sys.path:
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
     import raw_state
     side = raw_state.load_sidecar()["folders"]
     patterns = raw_state.feed_patterns([FEED + "_criv-"])
     local = os.path.join(ROOT, "data", "raw")
+    # A lasting dest (the Mini's record cache) remembers the folders it
+    # copied, by their published digest, so a later run downloads nothing.
+    done_path = os.path.join(dest, ".copied.json")
+    try:
+        with open(done_path, encoding="utf-8") as fh:
+            done = json.load(fh)
+    except (OSError, ValueError):
+        done = {}
     copied = 0
     for folder in sorted(side):
         feeds = (side[folder] or {}).get("feeds")
         if feeds is not None and FEED not in feeds:
+            continue
+        if done.get(folder) == (side[folder] or {}).get("sha256"):
             continue
         if glob.glob(os.path.join(local, folder, FEED + "_criv-*")):
             continue                                    # held here: read in place
@@ -1168,6 +1180,9 @@ def fetch_published_records(dest, log=print):
             for tar in tars or []:
                 copied += len(raw_state.extract_matching(tar, os.path.join(dest, folder), patterns))
                 os.remove(tar)
+            done[folder] = (side[folder] or {}).get("sha256")
+            with open(done_path, "w", encoding="utf-8") as fh:
+                json.dump(done, fh, indent=1, sort_keys=True)
         finally:
             shutil.rmtree(tmp, ignore_errors=True)
         log("  {0}: {1} record(s) so far".format(folder, copied))
