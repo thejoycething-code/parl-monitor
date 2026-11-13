@@ -50,6 +50,11 @@ def mini_taxonomy():
         os.remove(path)
 
 
+def cs_conn():
+    from src import db
+    return db.init_db(db.connect(":memory:"))
+
+
 class FakeClient:
     """Answers by URL fragment; counts the documents fetched."""
 
@@ -422,31 +427,29 @@ class BelgiumTests(unittest.TestCase):
                "</body></html>").encode("cp1252")
         self.assertEqual(be_chamber.parse_record(raw)[0], "2024-03-21")
 
-    def test_an_earlier_legislatures_questions_are_asked_without_the_status(self):
+    def test_an_earlier_legislatures_questions_never_ask_the_main_site(self):
+        # 13 November 2026: the main site's firewall refused our crawl of the
+        # 55th; an earlier legislature is read from data.lachambre.be only
+        # (tests/test_history_backfill_be.py has the whole route).
         import be_chamber
         from types import SimpleNamespace
-        found = ('<tr valign="top"><td><a href="x?dossierID=55-B012-1101-0042-2019202001234.xml">'
-                 '</a></td></tr><tr valign="top"><td><i>Titre</i></td><td>Euthanasie</td></tr>')
         asked = []
 
         class Client:
             def get_bytes(self, url, feed, name):
-                asked.append(("STATUS_SL" in url, name))
-                if "STATUS_SL" in url:
-                    return b"<br />\tPas de r&eacute;sultat"
-                return found.encode()
+                asked.append(url)
+                return b"<result><start>0</start><total>0</total><items></items></result>"
 
         run = SimpleNamespace(client=Client(), since="2024-05-01", until="2024-06-09",
                               today="2026-11-13", term=55, taxes=cs.load_taxonomies("be"),
-                              gaps=[], log=lambda *_: None)
-        run.gap = run.gaps.append
+                              gaps=[], log=lambda *_: None, conn=cs_conn(), dry_run=True)
+        run.gap = lambda *a, **k: run.gaps.append(a)
+        run.out_of_time = lambda *a: False
         run.question = lambda rec, m: None
         run.read = lambda *a: None
         be_chamber.questions(run)
+        self.assertEqual(asked, ["https://data.lachambre.be/v0/qrva?leg=55&start=0"])
         self.assertEqual(run.gaps, [])
-        # Probed 13 November 2026: only the search without the status answers.
-        self.assertEqual([s for s, _ in asked], [False, False])
-        self.assertTrue(asked[0][1].endswith("-any"))
 
     def test_the_current_legislatures_empty_slice_is_asked_again_without_the_status(self):
         import be_chamber

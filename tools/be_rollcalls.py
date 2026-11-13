@@ -180,9 +180,15 @@ NO_ANNEX = re.compile(r"Ce compte rendu n'a pas d'annexe")
 # Some votes are counted, not named: "Comptage électronique - Elektronische
 # telling: 2 Oui 128 Ja" (sitting 56/12), "Elektronische telling - comptage
 # électronique: 1" (56/80). Their annex entry has counts only.
+# The 52nd prints a count with its names too: "Telling - Comptage: 034 Ja 081
+# Oui Annemans, ..." (52/36, 13 November 2026); before, that head was not
+# seen and its names ran into the vote above it ("Vissers Telling - Comptage:
+# 034 Ja 081 Oui Annemans" stored as one voter). It is a named list: only the
+# electronic counts of the 56th ("Comptage électronique") have no names.
 DETAIL_HEAD = re.compile(r"(Naamstemming\s*-\s*Vote nominatif|Vote nominatif\s*-\s*Naamstemming|"
                          r"Comptage électronique\s*[-\u2013]\s*Elektronische telling|"
-                         r"Elektronische telling\s*[-\u2013]\s*Comptage électronique)\s*:\s*(\d+)", re.I)
+                         r"Elektronische telling\s*[-\u2013]\s*Comptage électronique|"
+                         r"Telling\s*[-\u2013]\s*Comptage|Comptage\s*[-\u2013]\s*Telling)\s*:\s*(\d+)", re.I)
 COUNTS = re.compile(r"^\s*Ja\s+(\d+)\s+Oui\s+Nee\s+(\d+)\s+Non\s+Onthoudingen\s+(\d+)\s+Abstentions")
 COUNTS_FR = re.compile(r"^\s*Oui\s+(\d+)\s+Ja\s+Non\s+(\d+)\s+Nee\s+Abstentions\s+(\d+)\s+Onthoudingen")
 SECTIONS = (("yes", re.compile(r"\b(?:Ja\s+(\d+)\s+Oui|Oui\s+(\d+)\s+Ja)\b")),
@@ -335,13 +341,38 @@ def parse_sitting_list(markup, legislature):
         r"/doc/PCRI/html/{0}/ip(\d+)x\.html".format(legislature), markup)})
 
 
+# Notes the annex prints among the names (13 November 2026; every one was
+# stored as a voter): a bracketed remark after a name, "Wiaux (Ingevolge een
+# technisch mankement werd de stemming van mevrouw Inge Vervotte, afwezig,
+# opgenomen.)" (52/78), "Yalçin (De heer Guido De Padt heeft gestemd vanop
+# de bank van ...)" (52/30); footnotes after the last name, "Carcaci Aldo [1]
+# E.H.R.M., arrest-Le Compte, ... 23 juin 1981, n°43." (54/222); a stray
+# full stop, "Van Bossuyt Anneleen,." (55/35); and a comma inside a name,
+# "Verhaert, Marianne" (55/31: the 55th prints "Surname Forename", so the
+# two halves were two voters, and "Verhaert" alone was tied to her).
+NOTE = re.compile(r"\([^()]*\)")
+FOOTNOTE = re.compile(r"\s\[\d+\]\s")
+
+
 def _names(chunk):
-    out = []
-    for name in chunk.split(","):
-        name = _squash(name)
-        if name:
-            out.append(name)
-    return out
+    chunk = FOOTNOTE.split(chunk, maxsplit=1)[0]
+    prev = None
+    while prev != chunk:
+        prev, chunk = chunk, NOTE.sub(" ", chunk)
+    chunk = chunk.split("(", 1)[0]                   # a note the record never closes
+    parts = [_squash(name).rstrip(".").strip() for name in chunk.split(",")]
+    parts = [p for p in parts if re.search(r"[^\W\d_]", p)]
+    # In a list of "Surname Forename" names, two one-word parts in a row are
+    # one name printed with a comma. The 52nd prints surnames alone: no merge.
+    if sum(1 for p in parts if " " in p) * 2 > len(parts):
+        merged = []
+        for p in parts:
+            if merged and " " not in p and " " not in merged[-1]:
+                merged[-1] = merged[-1] + " " + p
+            else:
+                merged.append(p)
+        parts = merged
+    return parts
 
 
 def parse_detail(text):
@@ -357,7 +388,7 @@ def parse_detail(text):
             if m:
                 found.append((m.start(), m.end(), pos, int(m.group(1) or m.group(2))))
         found.sort()
-        counted = "telling" in head.group(1).lower()
+        counted = bool(re.search(r"(?i)lectronique|elektronische", head.group(1)))
         entry = {"yes": [], "no": [], "abstain": [], "counts": {},
                  "kind": "count" if counted else "nominal",
                  "no_detail": counted or bool(NO_DETAIL.search(block))}
@@ -1042,6 +1073,78 @@ def reresolve(conn, legislature=None, log=print):
     return fixed, left
 
 
+def repair_annex(conn, legislature, raw_dir, apply=True, log=print):
+    """Offline: the stored positions of a division whose annex the parser
+    used to misread (13 November 2026: a note or footnote stored as a voter,
+    a count's names run into the vote above it, "Verhaert, Marianne" split in
+    two), written again from the archived record.
+
+    Touched only when ALL hold: the division has a stored position no
+    member matched that the record, parsed now, does not print; the record
+    prints no name twice; and it gives exactly the yes, no and abstain
+    counts the store holds for it (the counts the Chamber printed).
+    Anything else is left as stored and said. Every name removed and added
+    is logged. Returns (divisions repaired, positions removed, positions
+    added)."""
+    paths = archived_sittings(raw_dir, legislature)
+    index = None
+    repaired = removed = added = skipped = 0
+    for number, path in sorted(paths.items()):
+        with gzip.open(path) as fh:
+            raw = fh.read()
+        for d in parse_sitting(raw, legislature, number)["divisions"]:
+            key = d["division_key"]
+            stored = conn.execute("SELECT member_name, position, member_key FROM be_votes "
+                                  "WHERE division_key=?", (key,)).fetchall()
+            if not stored or all(r[2] is not None for r in stored):
+                continue
+            old = {(r[0], r[1]) for r in stored}
+            new = set(d["positions"])
+            unmatched = {(r[0], r[1]) for r in stored if r[2] is None}
+            # Only a division the misreading touched: a stored name no member
+            # matched that the record, read now, does not print.
+            if not new or not (unmatched - new):
+                continue
+            if len({n for n, _p in new}) != len(new):
+                skipped += 1
+                log("  {0}: left as stored (the record prints a name twice)".format(key))
+                continue
+            counts = conn.execute("SELECT yes, no, abstain FROM be_divisions WHERE division_key=?",
+                                  (key,)).fetchone()
+            got = tuple(sum(1 for _n, p in new if p == pos) for pos in ("yes", "no", "abstain"))
+            if counts is None or tuple(counts) != got:
+                skipped += 1
+                log("  {0}: left as stored (the record now gives {1}, the store holds {2})".format(
+                    key, "-".join(map(str, got)), "-".join(map(str, counts or ()))))
+                continue
+            gone, came = sorted(old - new), sorted(new - old)
+            log("  {0}: {1} {2} position(s) for {3}".format(
+                key, "replace" if apply else "would replace", len(gone), len(came)))
+            for name, pos in gone:
+                log("    - {0} [{1}]".format(name, pos))
+            for name, pos in came:
+                log("    + {0} [{1}]".format(name, pos))
+            repaired += 1
+            removed += len(gone)
+            added += len(came)
+            if not apply:
+                continue
+            if index is None:
+                index = member_index(conn, legislature)
+            conn.execute("DELETE FROM be_votes WHERE division_key=?", (key,))
+            for name, pos in d["positions"]:
+                hit = resolve(index, name)
+                conn.execute("INSERT OR REPLACE INTO be_votes (division_key, member_name, "
+                             "member_key, position, group_seen) VALUES (?,?,?,?,?)",
+                             (key, name, hit[0] if hit else None, pos, hit[1] if hit else None))
+        if apply:
+            conn.commit()
+    log("be-rollcalls: legislature {0}: {1} division(s) {2} from the archived record "
+        "({3} position(s) out, {4} in); {5} left as stored".format(
+            legislature, repaired, "repaired" if apply else "to repair", removed, added, skipped))
+    return repaired, removed, added
+
+
 def relink(conn, today, legislature=None, log=print):
     """Offline: give every stored division without a dossier the one its
     stored headings and subject lines name (_dossier_of), store the bare
@@ -1254,9 +1357,15 @@ def main():
                     help="parse the legislature's archived sitting records again, offline, "
                     "refresh the stored divisions' headings and dossiers, and stop")
     ap.add_argument("--from-release", action="store_true",
-                    help="with --reparse-archived: also read the sitting records that are on the "
+                    help="with --reparse-archived or --repair-annex: also read the sitting records that are on the "
                     "published raw archive only (a scratch copy, deleted after), and parse every "
                     "legislature from the 52nd, not just --legislature")
+    ap.add_argument("--repair-annex", action="store_true",
+                    help="offline: write again, from the archived record, the positions of the "
+                    "divisions whose annex was misread (a note stored as a voter), only where the "
+                    "record now gives the stored counts; with --from-release every legislature")
+    ap.add_argument("--report-only", action="store_true",
+                    help="with --repair-annex: list what would change, change nothing")
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
     ap.add_argument("--limit", type=int, help="stop after this many sittings")
     ap.add_argument("--dry-run", action="store_true",
@@ -1288,7 +1397,12 @@ def main():
         summary(conn)
         conn.close()
         return 0
-    if args.reparse_archived:
+    if args.reparse_archived or args.repair_annex:
+        def step(n, dirs):
+            if args.repair_annex:
+                repair_annex(conn, n, dirs, apply=not args.report_only)
+            else:
+                reparse_archived(conn, today, n, dirs)
         raw_dirs = [args.raw_dir or os.path.join(ROOT, "data", "raw")]
         legislatures = [leg]
         scratch = None
@@ -1303,11 +1417,11 @@ def main():
                 raw_dirs.append(scratch)
                 legislatures = list(range(FIRST_LEGISLATURE, CURRENT_LEGISLATURE + 1))
                 for n in legislatures:
-                    reparse_archived(conn, today, n, raw_dirs)
+                    step(n, raw_dirs)
             finally:
                 shutil.rmtree(scratch, ignore_errors=True)
         else:
-            reparse_archived(conn, today, leg, raw_dirs)
+            step(leg, raw_dirs)
         conn.close()
         return 0
     budget = drain.Budget(args.budget_seconds)

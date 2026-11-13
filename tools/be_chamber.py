@@ -47,6 +47,27 @@ changes when it is printed; the serial is shared by a question put to two
 ministers): one row per minister asked. The question's text and the answer
 are read by src/pq_answers_be.py from the question's own page. The oral
 questions are in this record, as the agenda items above.
+
+EARLIER LEGISLATURES' QUESTIONS: THE OPEN DATA AGAIN (13 November 2026).
+For --term below the current legislature (the history backfill), the main
+site is not asked at all: its firewall refused our crawl of the 55th's
+search and question pages on 13 November 2026 (HTTP 403, "Request
+Rejected"), and an earlier legislature's search answers only without the
+status filter. data.lachambre.be/v0/qrva?leg=N does answer for those
+legislatures (probed that evening: 25,336 questions of the 55th, ten a page,
+newest first; its /archive zip is empty for them, 204). Its title filters
+(titf=, titn=) match whole words only and miss "l'euthanasie" (7 French
+titles against 13 Dutch for "euthanasie"), so the list is read WHOLE, a
+page at a time, each page marked read (be_record_reads "qrva-od:<leg>:<start>")
+once every question on it is stored, so a run stopped by its budget resumes
+where it stopped. Each question is classified on its two titles exactly as
+the main site's list is; for each on our ground the one record of it
+(/v0/qrva/<SDOCNAME>) is read for its deposit date, department number,
+author, texts and answers, and handed to src/pq_answers.process (no second
+read: src/pq_answers_be.od_answer). The key is the main site's
+("<legislature>-<DEPTNUM>-<QUESTNUM>") and the stored link the main site's
+question page, so the edition links what it always linked. The host has no
+robots.txt (404); five seconds between requests, as on the main site.
 """
 
 from __future__ import annotations
@@ -145,7 +166,8 @@ def archived_records(run, leg):
     Chamber's firewall refused us after a day of reading, and every sitting
     of the 52nd to 55th was already archived, so their speeches need no
     request at all."""
-    roots = [getattr(run.client, "raw_dir", None) or os.path.join(ROOT, "data", "raw")]
+    raw_dir = getattr(run.client, "raw_dir", None)
+    roots = [raw_dir if isinstance(raw_dir, str) and raw_dir else os.path.join(ROOT, "data", "raw")]
     cache = record_cache()
     if cache:
         os.makedirs(cache, exist_ok=True)
@@ -236,7 +258,9 @@ def speeches(run):
 
 
 def configure(client):
+    from src import pq_answers_be as pqa
     client.set_host_throttle("www.lachambre.be", be.CRAWL_DELAY_S)
+    client.set_host_throttle(pqa.OD_HOST, pqa.OD_THROTTLE_S)
 
 
 # --- written questions --------------------------------------------------------------
@@ -334,8 +358,147 @@ def parse_question_list(raw):
     return out
 
 
+OD_LIST = "https://data.lachambre.be/v0/qrva?leg={0}&start={1}"
+OD_PAGE = 10
+OD_TOTAL = re.compile(r"<total>(\d+)</total>")
+
+
+def _od_known(conn):
+    """Open-data ids whose question is already stored with its answer."""
+    try:
+        rows = conn.execute("SELECT refs FROM pq_answers WHERE cc=?", (CC,)).fetchall()
+    except Exception:                                   # noqa: BLE001 - pre-migration store
+        return set()
+    from src import pq_answers_be as pqa
+    out = set()
+    for (refs,) in rows:
+        got = pqa.od_id_of(cs_json_list(refs))
+        if got:
+            out.add(got)
+    return out
+
+
+def cs_json_list(raw):
+    import json
+    try:
+        val = json.loads(raw or "[]")
+    except (TypeError, ValueError):
+        return []
+    return val if isinstance(val, list) else []
+
+
+def od_record(doc, leg):
+    """The be_questions record for one open-data question record."""
+    from src import pq_answers_be as pqa
+    au = AUTHOR.match(doc.get("AUT") or "")
+    lang = "fr" if (doc.get("LANG") or "").upper().startswith("F") else "nl"
+    title_nl, title_fr = doc.get("TITN") or None, doc.get("TITF") or None
+    return {"question_id": pqa.od_key(doc), "kind": "written", "date": pqa._iso8(doc.get("DEPOTDAT")),
+            "title": title_nl or title_fr, "text": title_fr if title_nl and title_fr else None,
+            "asker": " ".join(au.group(1).split()) if au else doc.get("AUT") or None,
+            "party": (au.group(2) or None) if au else None,
+            "addressee": doc.get("DEPTN") or doc.get("DEPTF") or None,
+            "answered": None,
+            "url": QRVA_PAGE.format(lang, leg, pqa.od_page_id(doc))}
+
+
+def questions_od(run, leg):
+    """An earlier legislature's written questions from data.lachambre.be (docstring)."""
+    from src import pq_answers
+    from src import pq_answers_be as pqa
+    reader = pqa.make_reader(run.client)
+    taxes, wl, mask = reader.taxonomy()
+    since, until = run.since, getattr(run, "until", None) or run.today
+    known = _od_known(run.conn)
+    start, total = 0, None
+    listed = matched = docs = pages = skipped = outside = 0
+    while total is None or start < total:
+        page_id = "qrva-od:{0}:{1}".format(leg, start)
+        if total is not None and cs.read_state(run.conn, CC, page_id)[1] == "read":
+            skipped += 1
+            start += OD_PAGE
+            continue
+        if run.out_of_time("open-data page(s) of legislature {0}".format(leg), pages):
+            break
+        try:
+            raw = run.client.get_bytes(OD_LIST.format(leg, start), FEED,
+                                       "qrva-od-{0}-{1:05d}".format(leg, start))
+        except FetchError as exc:
+            run.gap("written questions of legislature {0} (open data, from {1}) unreadable: "
+                    "{2}".format(leg, start, str(exc)[:100]))
+            break
+        got = OD_TOTAL.search(pqa._decode(raw or b""))
+        if not got:
+            run.gap("written questions of legislature {0} (open data, from {1}): the reply has "
+                    "no total".format(leg, start))
+            break
+        total = int(got.group(1))
+        recs = pqa.od_records(raw)
+        if not recs:
+            if start < total:
+                run.gap("written questions of legislature {0} (open data, from {1}): an empty "
+                        "page below the total {2}".format(leg, start, total))
+            break
+        pages += 1
+        complete, on_page = True, 0
+        for rec in recs:
+            listed += 1
+            m = cs.classify_question(run.taxes, rec.get("TITN"), rec.get("TITF"))
+            if not m:
+                continue
+            on_page += 1
+            od_id = rec.get("SDOCNAME")
+            if not od_id or od_id in known:
+                matched += bool(od_id)
+                continue
+            if run.out_of_time("open-data question record(s) of legislature {0}".format(leg), docs):
+                complete = False
+                break
+            try:
+                doc = pqa.od_fields(run.client.get_bytes(pqa.OD_DOC.format(od_id), FEED,
+                                                         "qrva-od-doc-{0}".format(od_id)) or b"")
+            except FetchError as exc:
+                run.gap("open-data record {0} unreadable: {1}".format(od_id, str(exc)[:100]))
+                complete = False
+                continue
+            docs += 1
+            q = od_record(doc, leg)
+            if not q["question_id"] or not q["date"]:
+                run.gap("open-data record {0} has no department, number or date".format(od_id),
+                        permanent=True)
+                continue
+            if q["date"] < since or q["date"] > until:
+                outside += 1
+                continue
+            a = pqa.od_answer(doc, q["url"])
+            q["answered"] = "yes" if a.status == "answered" else None
+            run.question(q, m)
+            matched += 1
+            known.add(od_id)
+            if not run.dry_run:
+                row = {"key": q["question_id"], "date": q["date"], "title": q["title"],
+                       "areas": cs.dumps(m.areas), "url": q["url"]}
+                o = pq_answers.process(run.conn, reader, row, a, taxes, wl, mask, apply=True,
+                                       today=run.today)
+                if o.gap:
+                    run.gap("written question {0}: {1}".format(q["question_id"], o.gap))
+                run.conn.commit()
+        if not complete:
+            break
+        run.read(page_id, "questions", None, str(total), len(recs), on_page, 0)
+        start += OD_PAGE
+    run.log("  [qrva open data] legislature {0}: {1} question(s) listed on {2} page(s) read "
+            "({3} page(s) read before), {4} on our ground stored or held, {5} record(s) read, "
+            "{6} outside {7}..{8}; {9}".format(
+                leg, listed, pages, skipped, matched, docs, outside, since, until,
+                "the whole list ({0}) read".format(total) if total is not None and start >= total
+                else "the rest next run"))
+
+
 def questions(run):
     leg = leg_of(run)
+    if leg != LEG:
+        return questions_od(run, leg)
     until = getattr(run, "until", None)
     lists = {"fr": {}, "nl": {}}
     slices = windows(run.since, until or run.today)

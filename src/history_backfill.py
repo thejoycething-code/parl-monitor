@@ -95,6 +95,7 @@ SLOW_HOSTS = {
     "www.abgeordnetenwatch.de": 3.0,   # its permission: 1 request a second at most (fair use)
     "api.openparliament.ca": 3.0,      # Canada's only House source now; never lose it
     "www.lachambre.be": 5.0,           # robots.txt Crawl-delay 5
+    "data.lachambre.be": 5.0,          # the Chamber's open data: no robots.txt; its firewall, 13 Nov 2026
     "debates.parlamento.pt": 20.0,     # robots.txt Crawl-delay 20
     "www.impo.com.uy": 10.0,           # robots.txt Crawl-delay 10
     ".nrsr.sk": 5.0,                   # BunkerWeb bans an address after about 25 4xx answers

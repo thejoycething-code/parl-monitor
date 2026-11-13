@@ -194,6 +194,108 @@ class SittingTests(unittest.TestCase):
         self.assertEqual(ber.parse_sitting_list(text("cri_list.html.gz"), 56), list(range(1, 144)))
 
 
+# 13 November 2026: what the annexes of the 52nd to 55th print among the
+# names, abridged from the archived records 52/36, 52/78, 54/222, 55/31 and
+# 55/35 (every one of these was stored as a voter before).
+NOTES_RECORD = """<html><body>
+<p>Séance plénière du Jeudi 22 janvier 2009 Après-midi</p>
+<h2>05 Wetsontwerp houdende diverse bepalingen (1234/4)</h2>
+<h2>05 Projet de loi portant des dispositions diverses (1234/4)</h2>
+<p>(Stemming/vote 1)</p><p>Ja 1 Oui Nee 2 Non Onthoudingen 0 Abstentions Totaal 3 Total</p>
+<p>En conséquence, l'amendement est rejeté.</p>
+<p>(Stemming/vote 2)</p><p>Ja 1 Oui Nee 1 Non Onthoudingen 0 Abstentions Totaal 2 Total</p>
+<p>En conséquence, l'amendement est rejeté.</p>
+<p>DETAIL VAN DE NAAMSTEMMINGEN DETAIL DES VOTES NOMINATIFS</p>
+<p>Naamstemming - Vote nominatif: 001 Ja 001 Oui Almaci Nee 002 Non Vervotte, Wiaux
+(Ingevolge een technisch mankement werd de stemming van mevrouw Inge Vervotte, afwezig,
+opgenomen.) (A la suite d&#8217;une erreur technique, le vote de Mme Inge Vervotte, absente,
+a été enregistré.) Onthoudingen 000 Abstentions</p>
+<p>Telling - Comptage: 002 Ja 001 Oui Annemans Nee 001 Non Arens Onthoudingen 000 Abstentions</p>
+</body></html>""".encode("cp1252")
+
+
+class AnnexNoteTests(unittest.TestCase):
+    def test_a_bracketed_note_is_not_a_voter(self):
+        p = ber.parse_sitting(NOTES_RECORD, 52, 78)
+        self.assertEqual(p["problems"], [])
+        one = p["divisions"][0]
+        self.assertEqual(one["positions"], [("Almaci", "yes"), ("Vervotte", "no"), ("Wiaux", "no")])
+
+    def test_the_52nds_named_count_is_its_own_vote(self):
+        one, two = ber.parse_sitting(NOTES_RECORD, 52, 78)["divisions"]
+        self.assertNotIn(("Annemans", "yes"), one["positions"])
+        self.assertEqual((two["kind"], two["positions"]),
+                         ("nominal", [("Annemans", "yes"), ("Arens", "no")]))
+
+    def test_footnotes_a_stray_full_stop_and_a_comma_inside_a_name(self):
+        self.assertEqual(ber._names(" Wouters Veerle, Carcaci Aldo [1] E.H.R.M., arrest-Le Compte, "
+                                    "23 juin 1981, n°43. [2] Cass., 14 avril 1983, Pas., 1983, I"),
+                         ["Wouters Veerle", "Carcaci Aldo"])
+        self.assertEqual(ber._names("Liekens Goedele, Van Bossuyt Anneleen,. "),
+                         ["Liekens Goedele", "Van Bossuyt Anneleen"])
+        self.assertEqual(ber._names("Vanrobaeys Anja, Verduyckt Kris, Verhaert, Marianne, "
+                                    "Verhelst Kathleen"),
+                         ["Vanrobaeys Anja", "Verduyckt Kris", "Verhaert Marianne",
+                          "Verhelst Kathleen"])
+        # The 52nd prints surnames alone: no two of them are ever joined, even
+        # beside the two Ducarmes it prints with their forenames.
+        self.assertEqual(ber._names("Ducarme Daniel, Ducarme Denis, Eerdekens, Frédéric"),
+                         ["Ducarme Daniel", "Ducarme Denis", "Eerdekens", "Frédéric"])
+
+    def _stored(self):
+        conn = store()
+        conn.execute("INSERT INTO be_members (member_key, name, legislature) VALUES "
+                     "('00001', 'Almaci', 52), ('00002', 'Vervotte', 52), ('00003', 'Wiaux', 52)")
+        conn.executemany("INSERT INTO be_member_terms (member_key, legislature) VALUES (?, 52)",
+                         [("00001",), ("00002",), ("00003",)])
+        conn.execute("INSERT INTO be_divisions (division_key, legislature, sitting, vote_no, yes, "
+                     "no, abstain, subjects, doc_refs) VALUES ('52/78/1', 52, 78, 1, 1, 2, 0, '[]', '[]')")
+        rows = [("Almaci", "00001", "yes"), ("Vervotte", "00002", "no"),
+                ("Wiaux (Ingevolge een technisch mankement werd de stemming van mevrouw Inge Vervotte",
+                 None, "no"), ("afwezig", None, "no"), ("a été enregistré.)", None, "no")]
+        conn.executemany("INSERT INTO be_votes (division_key, member_name, member_key, position) "
+                         "VALUES ('52/78/1', ?, ?, ?)", rows)
+        return conn
+
+    def _repair(self, conn, apply, record=NOTES_RECORD):
+        import tempfile
+        lines = []
+        with tempfile.TemporaryDirectory() as raw:
+            os.makedirs(os.path.join(raw, "2026-10-23"))
+            with gzip.open(os.path.join(raw, "2026-10-23", "be-rollcalls_criv-52-78.json.gz"), "wb") as fh:
+                fh.write(record)
+            got = ber.repair_annex(conn, 52, raw, apply=apply, log=lines.append)
+        return got, lines
+
+    def test_repair_writes_the_division_again_only_where_the_counts_agree(self):
+        conn = self._stored()
+        got, lines = self._repair(conn, apply=False)
+        self.assertEqual(got, (1, 3, 1))
+        self.assertIn("    - afwezig [no]", lines)
+        self.assertIn("    + Wiaux [no]", lines)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM be_votes").fetchone(), (5,))  # report only
+        self.assertEqual(self._repair(conn, apply=True)[0], (1, 3, 1))
+        rows = sorted(conn.execute("SELECT member_name, member_key, position FROM be_votes"))
+        self.assertEqual(rows, [("Almaci", "00001", "yes"), ("Vervotte", "00002", "no"),
+                                ("Wiaux", "00003", "no")])
+        # Nothing left to repair: a second run changes nothing.
+        self.assertEqual(self._repair(conn, apply=True)[0], (0, 0, 0))
+
+    def test_repair_leaves_a_division_whose_counts_disagree(self):
+        conn = self._stored()
+        conn.execute("UPDATE be_divisions SET no=3 WHERE division_key='52/78/1'")
+        got, lines = self._repair(conn, apply=True)
+        self.assertEqual(got, (0, 0, 0))
+        self.assertTrue(any("left as stored" in ln for ln in lines))
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM be_votes").fetchone(), (5,))
+
+    def test_repair_never_touches_a_division_with_every_name_matched(self):
+        conn = self._stored()
+        conn.execute("DELETE FROM be_votes WHERE member_key IS NULL")
+        self.assertEqual(self._repair(conn, apply=True)[0], (0, 0, 0))
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM be_votes").fetchone(), (2,))
+
+
 class IndexTests(unittest.TestCase):
     def test_members_carry_the_site_keys_as_printed(self):
         current = ber.parse_members(text("members_current.html.gz"))
