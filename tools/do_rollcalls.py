@@ -4,7 +4,7 @@ from the Chamber's SIL Ciudadano. Built 9 October 2026; see
 docs/dominican-republic-scope.md for every number behind it.
 
     python3 tools/do_rollcalls.py                    # bills, sessions, votes, members
-    python3 tools/do_rollcalls.py --period 2020-2024 # also that period's iniciativas
+    python3 tools/do_rollcalls.py --period 2020-2024 # also that period's votes and iniciativas
     python3 tools/do_rollcalls.py --reclassify       # offline, after a taxonomy change
 
 SOURCE: the JSON API behind the SIL Ciudadano front end
@@ -206,15 +206,32 @@ def store_bill(conn, b, res, today):
          res.tier, today, today))
 
 
+def resume_page(conn, period):
+    """Where a closed period's walk picks up again (13 November 2026).
+
+    A closed Congress adds no iniciativas, so its list (newest first) is
+    stable: the pages already stored are not walked again. Before this, each
+    weekly re-read pages 1 to ~410 of 2020-2024 from the top, spent the whole
+    budget there, and never reached the votes: no vote after 8 July 2025 was
+    stored (127 sessions owed on 13 November 2026). Two pages back, so a
+    shifted boundary is read twice rather than skipped."""
+    if period == CURRENT_PERIOD:
+        return 1
+    stored = conn.execute("SELECT COUNT(*) FROM do_bills WHERE period=?",
+                          (period,)).fetchone()[0]
+    return max(1, stored // PAGE - 1)
+
+
 def pull_bills(conn, client, today, period=CURRENT_PERIOD, tax=None, wl=None, watch=None,
-               log=print, budget=None):
-    """Every iniciativa of a period, newest first. Returns (read, ours, gaps)."""
+               log=print, budget=None, start_page=1):
+    """Every iniciativa of a period, newest first, from start_page.
+    Returns (read, ours, gaps)."""
     tax = tax if tax is not None else load_taxonomy()
     wl = wl if wl is not None else empty_watchlist()
     watch = watch if watch is not None else do_store.watchlist()
     pid = PERIODS[period]
     read = ours = gaps = 0
-    page, total = 1, None
+    page, total = max(1, int(start_page or 1)), None
     while total is None or (page - 1) * PAGE < total:
         if budget is not None and budget.exhausted():
             log(budget.disclose("iniciativa pages", page - 1))
@@ -672,12 +689,56 @@ def summary(conn, log=print):
             n("SELECT COUNT(*) FROM do_members")))
 
 
+def collect(conn, client, today, periods=None, tax=None, wl=None, watch=None, budget=None,
+            bills=True, votes=True, contested_days=CONTESTED_DAYS, log=print):
+    """One run's reading, in order; returns the gaps recorded.
+
+    The order (13 November 2026): the current period's iniciativas, then its
+    votes, then each past period's VOTES and only then its iniciativas, so a
+    backfill spends what the current votes leave and never starves them.
+    Until 13 November a past period (--period 2020-2024, DO4 and the history
+    plan) read its iniciativas only: no 2020-2024 vote was ever asked for,
+    and the history plan would have marked the period done with none. A
+    past period's sessions are walked oldest first like the current one's
+    (sessions_to_read), so a budget cut resumes where it stopped; positions
+    are read on our ground and watched bills (wants_positions)."""
+    gaps = 0
+    past = [p for p in dict.fromkeys(periods or []) if p != CURRENT_PERIOD]
+
+    def read_bills(period):
+        start = resume_page(conn, period)
+        read, ours, g = pull_bills(conn, client, today, period=period, tax=tax, wl=wl,
+                                   watch=watch, budget=budget, start_page=start)
+        log("do-rollcalls: {0} iniciativa(s) of {1} read from page {2}, {3} on our "
+            "ground, {4} gap(s)".format(read, period, start, ours, g))
+        return g
+
+    def read_votes(period):
+        stored, ours, pos, g = pull_votes(conn, client, today, period=period, tax=tax, wl=wl,
+                                          watch=watch, log=log, budget=budget,
+                                          contested_days=contested_days)
+        log("do-rollcalls: {0} vote(s) of {1} stored, {2} on our ground, {3} with positions "
+            "read, {4} gap(s)".format(stored, period, ours, pos, g))
+        return g
+
+    if bills:
+        gaps += read_bills(CURRENT_PERIOD)
+    if votes:
+        gaps += read_votes(CURRENT_PERIOD)
+    for period in past:
+        if votes:
+            gaps += read_votes(period)
+        if bills:
+            gaps += read_bills(period)
+    return gaps
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--period", action="append", choices=sorted(PERIODS),
-                    help="also read this period's iniciativas (2020-2024: the last Congress)")
+                    help="also read this period's votes and iniciativas (2020-2024: the last Congress)")
     ap.add_argument("--no-members", action="store_true")
     ap.add_argument("--no-bills", action="store_true")
     ap.add_argument("--no-votes", action="store_true")
@@ -700,20 +761,9 @@ def main():
     wl = empty_watchlist()
     watch = do_store.watchlist()
     budget = drain.Budget(args.budget_seconds)
-    gaps = 0
-    if not args.no_bills:
-        for period in [CURRENT_PERIOD] + [p for p in (args.period or []) if p != CURRENT_PERIOD]:
-            read, ours, g = pull_bills(conn, client, today, period=period, tax=tax, wl=wl,
-                                       watch=watch, budget=budget)
-            gaps += g
-            print("do-rollcalls: {0} iniciativa(s) of {1} read, {2} on our ground, "
-                  "{3} gap(s)".format(read, period, ours, g))
-    if not args.no_votes:
-        stored, ours, pos, g = pull_votes(conn, client, today, tax=tax, wl=wl, watch=watch,
-                                          budget=budget, contested_days=args.contested_days)
-        gaps += g
-        print("do-rollcalls: {0} vote(s) stored, {1} on our ground, {2} with positions read, "
-              "{3} gap(s)".format(stored, ours, pos, g))
+    gaps = collect(conn, client, today, periods=args.period, tax=tax, wl=wl, watch=watch,
+                   budget=budget, bills=not args.no_bills, votes=not args.no_votes,
+                   contested_days=args.contested_days)
     if not args.no_members:
         _n, g = pull_members(conn, client, today)
         gaps += g

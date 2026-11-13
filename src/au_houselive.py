@@ -176,7 +176,8 @@ def _published(markup):
 def fetch(client, today, days=63, log=print):
     """(days ahead, items, next sitting, programs read, gaps). One calendar
     request, then the Daily Program and Notice Paper of the next
-    PROGRAM_DAYS sitting days (only those already published give items)."""
+    PROGRAM_DAYS sitting days (only those already published give items;
+    each document on its own)."""
     gaps, items = [], []
     cal = client.get_text(CALENDAR, FEED, "houselive-calendar")
     dates = sitting_dates(cal)
@@ -187,20 +188,28 @@ def fetch(client, today, days=63, log=print):
     nxt = next((d for d in dates if d > today), None)
     read = 0
     for d in [d for d in ahead if d <= until][:PROGRAM_DAYS]:
+        # The Notice Paper is read whether or not the day's Daily Program is
+        # up (13 November 2026 audit: au_house_business had never held a
+        # row). The weekly runs on Friday, Canberra's lunchtime, when the
+        # next sitting's Daily Program is never yet published, and the daily
+        # sweep that does see it stores into a throwaway store. A Notice
+        # Paper not yet up (a soft or hard 404) is not a gap.
+        dp_up = False
         try:
             dp = client.get_text(DAILY_PROGRAM.format(d), FEED, "houselive-dp-" + d)
         except FetchError as exc:
             gaps.append("HouseLive Daily Program {0}: {1}".format(d, str(exc)[:120]))
-            continue
-        if not _published(dp):
-            continue
-        got, _nxt = parse_daily_program(dp, d)
-        items += got
-        read += 1
+            dp = None
+        if dp is not None and _published(dp):
+            got, _nxt = parse_daily_program(dp, d)
+            items += got
+            read += 1
+            dp_up = True
         try:
             npaper = client.get_text(NOTICE_PAPER.format(d), FEED, "houselive-np-" + d)
             if _published(npaper):
                 items += parse_notice_paper(npaper, d)
         except FetchError as exc:
-            gaps.append("HouseLive Notice Paper {0}: {1}".format(d, str(exc)[:120]))
+            if dp_up:
+                gaps.append("HouseLive Notice Paper {0}: {1}".format(d, str(exc)[:120]))
     return ahead, items, nxt, read, gaps

@@ -3550,7 +3550,7 @@
       "sha256": "59d87e796eb1507c4d38cf720474a540c02e868a5776a3357fcf5731efb78b24"
     },
     "2026-11-13": {
-      "bytes": 19631406,
+      "bytes": 119992477,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -3579,6 +3579,7 @@
         "de-agenda",
         "de-govdocs",
         "de-ministers",
+        "division",
         "do-rollcalls",
         "ec-rollcalls",
         "eu-texts",
@@ -3597,6 +3598,8 @@
         "it-rollcalls",
         "legislation-gov-uk",
         "member-intel",
+        "member-service",
+        "niassembly",
         "nl-agenda",
         "nl-chamber",
         "nl-rollcalls",
@@ -3606,19 +3609,27 @@
         "prov-pe",
         "pt-govdocs",
         "pt-rollcalls",
+        "sk-positions-mirror",
         "sk-rollcalls",
         "uncal",
+        "us-courts",
         "us-division-brief",
+        "us-elections",
+        "us-federal-register",
+        "us-ministers",
         "us-record",
+        "us-regional-agenda",
         "us-schedule",
+        "us-seats",
         "us-senate-record",
+        "us-states",
         "whatson"
       ],
-      "files": 538,
+      "files": 2639,
       "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-11-13T09:38:56Z",
-      "sha256": "6a34005f8f2ef8b30256246e90ea6ff93599f32f02be28c36efb869e5c2e93ed"
+      "published_utc": "2026-11-13T15:53:59Z",
+      "sha256": "97faf34675552c22a132872ed185da71521299ce36fd4108d64dce1ee3b5ecfd"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

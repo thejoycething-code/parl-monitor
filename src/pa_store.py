@@ -126,12 +126,33 @@ SCHEMA = SCHEMA + (
     )""",
 )
 
+# 13 November 2026: committee actas too (Legispan type COMMISSION). The
+# committees vote by show of hands and the Secretaria reads the count ("Con 7
+# votos a favor, 0 en contra, 0 abstenciones"); tools/pa_tallies.py keeps the
+# bill-level motions only (prohijamiento of an anteproyecto, first debate),
+# never the article-by-article votes. Plenary rows keep body NULL.
+TALLY_COLUMNS = (
+    ("body", "TEXT"),          # NULL = the plenary; else the committee, 'EDUCACION, CULTURA Y DEPORTES'
+    ("anteproyecto", "INTEGER"),  # the Anteproyecto de Ley the motion names (committee prohijamiento)
+    ("motion", "TEXT"),        # committee rows: 'prohijamiento', 'primer debate', 'segundo debate'
+    ("bill_title", "TEXT"),    # the title the acta gives the bill, between « »
+)
+
+
+def _add_columns(conn, table, columns):
+    have = {r[1] for r in conn.execute("PRAGMA table_info({0})".format(table))}
+    for name, kind in columns:
+        if name not in have:
+            conn.execute("ALTER TABLE {0} ADD COLUMN {1} {2}".format(table, name, kind))
+
+
 TABLES = ("pa_members", "pa_bills", "pa_bill_stages", "pa_agenda", "pa_agenda_items", "pa_tallies")
 
 
 def ensure_schema(conn):
     for stmt in SCHEMA:
         conn.execute(stmt)
+    _add_columns(conn, "pa_tallies", TALLY_COLUMNS)
     conn.commit()
     return conn
 

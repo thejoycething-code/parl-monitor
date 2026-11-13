@@ -458,7 +458,11 @@ def collect(ctx, session=None, roster=True, bills=True):
         stats.update(collect_bills(ctx, wl))
     newest = load_index()[-1]["date"] if load_index() else None
     read = divs = gaps = 0
-    for day in days:
+    # Newest first: the days with a members table (the 67th General
+    # Assembly's second session on) store the members that the older days,
+    # which print none, are then read against (10 April 2024 failed oldest
+    # first on the Mini, 13 November 2026, with no members stored yet).
+    for day in sorted(days, key=lambda d: d["date"], reverse=True):
         if not ctx.refresh and ps.sitting_done(ctx.conn, day["url"]):
             continue
         if ctx.stop():

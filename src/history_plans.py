@@ -204,12 +204,14 @@ VOTES = [
     Plan("ch", "votes", "ready", "ws.parlament.ch OData: National Council votes by period",
          "2003-12-01",
          "Businesses of an earlier period are read whole by their submission period. Council "
-         "of States votes (xlsx per session) are not in the period read.",
+         "of States: name-list votes from spring 2014 to winter 2021 from the Bulletin's PDF "
+         "protocols (about 1,800, one request each; src/ch_sr_bulletin.py), the xlsx sheets "
+         "from spring 2022; none before 2014.",
          periods=terms("ch_rollcalls.py", "--period",
                        [(51, "2019-12-02", "2023-12-03", 3000), (50, "2015-11-30", "2019-12-01", 3000),
                         (49, "2011-12-05", "2015-11-29", 3000), (48, "2007-12-03", "2011-12-04", 3000)],
                        ),
-         hosts=("ws.parlament.ch",)),
+         hosts=("ws.parlament.ch", "www.parlament.ch")),
     Plan("it", "votes", "ready",
          "Senate: dati.senato.it SPARQL; Camera: Openpolis (18th), dati.camera.it SPARQL (16th, 17th)",
          "2008-04-29",
@@ -313,15 +315,42 @@ VOTES = [
          "current members only). The first pass ran with --no-members and stored every "
          "division short of its departed members' votes (29 October 2026: 4,821); the r2 "
          "periods pull the members and --refill re-reads those days. "
-         "Never aph.gov.au or parlinfo (WAF 403).",
+         "Never aph.gov.au or parlinfo (WAF 403). The 46th and 47th were first read for the "
+         "Senate only (the puberty blocker audit, 13 October 2026), so their House days "
+         "were never read (13 November 2026 audit: no House division from 5 April 2019 to "
+         "22 July 2025); the house periods read them, members first.",
          periods=tuple(
+             Period("{0}-house".format(parl), s0, e0,
+                    ("tools/au_rollcalls.py", "--parliament", str(parl), "--chamber", "house",
+                     "--no-acts", "--budget-seconds", B), 600)
+             for parl, s0, e0 in ((47, "2022-07-26", "2025-03-28"), (46, "2019-07-02", "2022-04-11"))
+         ) + tuple(
              Period("{0}-{1}-r2".format(parl, ch), s0, e0,
                     ("tools/au_rollcalls.py", "--parliament", str(parl), "--chamber", ch,
                      "--refill", "--no-acts", "--budget-seconds", B), 600)
              for parl, s0, e0 in ((45, "2016-08-30", "2019-04-11"), (44, "2013-11-12", "2016-05-09"),
                                   (43, "2010-09-28", "2013-08-05"), (42, "2008-02-12", "2010-07-19"))
-             for ch in ("house", "senate")),
-         hosts=("data.openaustralia.org.au",)),
+             for ch in ("house", "senate")
+         ) + tuple(
+             # New South Wales, both Houses, a Hansard year at a time (13 November
+             # 2026 audit: the states held nothing before 2025, so the 2019 abortion
+             # vote was missing). The weekly reads this year and last; these
+             # periods read back to 2010 through the same reader (tools/au_nsw_history.py). Whether the API's
+             # older years carry the same table of contents is untested: a year it
+             # cannot read is a gap, and the first run says.
+             Period("nsw-{0}".format(y), "{0}-01-01".format(y), "{0}-12-31".format(y),
+                    ("tools/au_nsw_history.py", "--year", str(y), "--budget-seconds", B), 400)
+             for y in range(int(TODAY[:4]) - 2, 2009, -1)
+         ) + tuple(
+             # 13 November 2026: 2010-2015 were read and marked done with no
+             # division, because their tables of contents write <division pos=..>
+             # and name the voters ('Mr Anderson', id 0). The r2 periods read
+             # those years again with the fixed parser.
+             Period("nsw-{0}-r2".format(y), "{0}-01-01".format(y), "{0}-12-31".format(y),
+                    ("tools/au_nsw_history.py", "--year", str(y), "--reread-before", "2026-11-14",
+                     "--budget-seconds", B), 400)
+             for y in range(2015, 2009, -1)),
+         hosts=("data.openaustralia.org.au", "api.parliament.nsw.gov.au")),
     Plan("eu", "votes", "ready", "EP open data API (documented): a year's sittings and their roll calls",
          "2019",
          "eu_rollcalls --year: every sitting of the year, the roll calls of the votes on our "
@@ -359,7 +388,22 @@ VOTES = [
          # (<p class=Titre2FR>) link ~3,300 divisions of the 52nd-55th to their
          # dossier. No requests; before the dossier pages, which read voted
          # dossiers first.
-         periods=tuple(Period("legislature-{0}-headings".format(leg), s0, e0,
+         # 13 November 2026: every archived record parsed again with the body's
+         # vote marks read in both orders and the contents line no longer taken
+         # for the annex: ~260 votes of the 52nd-56th had no outcome or dossier,
+         # 7 were not stored and 51 of the 52nd no date. One run for every
+         # legislature; the records on the release only are copied first.
+         periods=(Period("body-votes-2026-11", "2007-06-28", "",
+                         ("tools/be_rollcalls.py", "--reparse-archived", "--from-release"), 0),
+                  # 13 November 2026: five more checked aliases (config/be_name_aliases.yaml);
+                  # offline, the member lists are already stored.
+                  ) + tuple(Period("legislature-{0}-names-r2".format(leg), s0, e0,
+                                   ("tools/be_rollcalls.py", "--legislature", str(leg), "--reresolve",
+                                    "--no-members"), 0)
+                            for leg, s0, e0 in ((55, "2019-06-20", "2024-06-09"),
+                                                (54, "2014-06-19", "2019-05-26"),
+                                                (53, "2010-07-06", "2014-05-25")))
+         + tuple(Period("legislature-{0}-headings".format(leg), s0, e0,
                               ("tools/be_rollcalls.py", "--legislature", str(leg),
                                "--reparse-archived"), 0)
                        for leg, s0, e0 in ((55, "2019-06-20", "2024-06-09"),
@@ -411,8 +455,10 @@ VOTES = [
          est_requests=15000),
     Plan("do", "votes", "ready", "SIL API by period", "2020",
          "The SIL holds the 2020-2024 period and the current one only; nothing older exists. "
-         "Positions as the weekly reads them (on our ground, watched, contested).",
-         periods=(Period("period-2020-2024", "2020-08-16", "2024-08-15",
+         "Positions as the weekly reads them (on our ground, watched, contested). Until 13 "
+         "November 2026 --period read that period's iniciativas only, never its votes, so the "
+         "label changed then: a 'done' row under the old label held no votes.",
+         periods=(Period("period-2020-2024-votes", "2020-08-16", "2024-08-15",
                          ("tools/do_rollcalls.py", "--period", "2020-2024", "--budget-seconds", B),
                          2000),),
          hosts=("www.diputadosrd.gob.do",)),
@@ -650,7 +696,10 @@ QUESTIONS = [
          "be_chamber --only questions --term N: the legislature's search in 45-day slices "
          "(the search answers 2,000 at most; a slice at the cap is a gap); the answers from "
          "each question's stored page (pq_answers_be). Crawl-delay 5 s.",
-         periods=tuple(Period("leg-{0}".format(leg), s0, e0,
+         # 13 November 2026: legislature 55 failed three times (an earlier
+         # legislature's search answers only without the "accepted" status, and
+         # the Chamber's firewall refused us once); "-r2" gives it a fresh start.
+         periods=tuple(Period("leg-{0}{1}".format(leg, "-r2" if leg == 55 else ""), s0, e0,
                               ("tools/be_chamber.py", "--only", "questions", "--term", str(leg),
                                "--since", s0, "--until", e0, "--budget-seconds", B), 90)
                        for leg, s0, e0 in ((55, "2019-06-20", "2024-06-09"), (54, "2014-06-19", "2019-05-26"),
@@ -860,7 +909,10 @@ SPEECHES.append(
          "be_chamber --only speeches --term N: the legislature's plenary list (legislat=N), "
          "200 sittings a run. The records' layout before the 56th is untested: a record it "
          "cannot read is a gap, and the first run says. Crawl-delay 5 s.",
-         periods=tuple(Period("leg-{0}".format(leg), s0, e0,
+         # 13 November 2026: legislature 55's records were read as "no record"
+         # (the date was looked for only in the first 200,000 characters) and it
+         # failed three times; "-r2" gives it a fresh start.
+         periods=tuple(Period("leg-{0}{1}".format(leg, "-r2" if leg == 55 else ""), s0, e0,
                               ("tools/be_chamber.py", "--only", "speeches", "--term", str(leg),
                                "--since", s0, "--until", e0, "--budget-seconds", B), 220)
                        for leg, s0, e0 in ((55, "2019-06-20", "2024-06-09"), (54, "2014-06-19", "2019-05-26"),

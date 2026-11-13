@@ -656,6 +656,64 @@ class PatientReadTests(unittest.TestCase):
         self.assertEqual(saved["fetched_at"], self.clock.wall)
         self.assertIn("Disallow: /x/", saved["text"])
 
+    # RFC 9309 2.3.1.4 (13 November 2026): 30 days unreachable = no rules.
+    def _seed_ledger(self, first):
+        from src import prov_fetch
+        with open(prov_fetch.unreachable_ledger_path(self.cache), "w") as fh:
+            json.dump({"https://" + self.HOST: {"first": first, "last": first, "reason": "500"}}, fh)
+
+    def _ledger(self):
+        from src import prov_fetch
+        try:
+            with open(prov_fetch.unreachable_ledger_path(self.cache)) as fh:
+                return json.load(fh)
+        except OSError:
+            return {}
+
+    def _day(self, days_ago):
+        import time as _t
+        return _t.strftime("%Y-%m-%d", _t.gmtime(self.clock.wall - days_ago * 86400))
+
+    def test_first_failure_is_noted_and_still_disallows(self):
+        g, client = self.guard([500, 500])
+        self.assertTrue(g.refusal(self.PAGE)[1])
+        entry = self._ledger()["https://" + self.HOST]
+        self.assertEqual(entry["first"], self._day(0))
+
+    def test_unreachable_29_days_still_disallows(self):
+        self._seed_ledger(self._day(29))
+        g, client = self.guard([500, 500])
+        self.assertTrue(g.refusal(self.PAGE)[1])
+        self.assertEqual(self._ledger()["https://" + self.HOST]["first"], self._day(29))
+
+    def test_unreachable_30_days_reads_as_no_rules(self):
+        self._seed_ledger(self._day(32))
+        g, client = self.guard([500, 500])
+        self.assertIsNone(g.refusal(self.PAGE))
+        self.assertEqual(g.gaps, [])
+        self.assertTrue(any("for 32 days; read as unavailable" in l for l in self.logs))
+
+    def test_long_unreachable_by_timeout_too(self):
+        self._seed_ledger(self._day(40))
+        g, client = self.guard(["timeout"] * 3)
+        self.assertIsNone(g.refusal(self.PAGE))
+
+    def test_429_is_never_long_unreachable(self):
+        self._seed_ledger(self._day(40))
+        g, client = self.guard([429])
+        self.assertTrue(g.refusal(self.PAGE)[1])
+
+    def test_a_good_read_clears_the_ledger(self):
+        self._seed_ledger(self._day(10))
+        g, client = self.guard(["User-agent: *\nAllow: /\n"])
+        self.assertIsNone(g.refusal(self.PAGE))
+        self.assertNotIn("https://" + self.HOST, self._ledger())
+
+    def test_ledger_sits_beside_the_cache(self):
+        from src import prov_fetch
+        self.assertEqual(prov_fetch.unreachable_ledger_path("/srv/pm/data/robots-cache"),
+                         "/srv/pm/data/robots-unreachable.json")
+
     def test_cache_dir_sits_beside_data_raw_only(self):
         from src import prov_fetch
 

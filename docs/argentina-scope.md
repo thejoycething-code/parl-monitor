@@ -968,3 +968,21 @@ A page that parses to nothing is a gap (`agenda-unparsed`), never a crash; fit t
 on that copy. Cost: 2 to 14 requests a week on the Mini, about 20 s to 2.5 minutes at the
 10 s floor; no Actions minutes.
 
+
+## Bills stale, Boletín blocked, two speeches (13 November 2026, the all-countries audit)
+
+**What the store showed.** No Diputados expediente published after 6 October 2026 (212 stored); the Boletín Oficial unread since at least 19 October; 2 Senate speeches.
+
+- **The register.** The Mini's one datos.hcdn.gob.ar request a run was answered twice in five weekly runs (29 October, the watched keys; 31 October, the decrees' join). The turns that were answered went to the roster, the watched keys and the decrees, and the register's turns (17 October, 7 November) were refused. So the register was last read on 10 October. The Bicameral's dictámenes step was also making four attempts (the client's retry ladder) where its docstring promised one. It now makes one (`src/secondary_leg_sources/ar.py`).
+- **The Boletín Oficial.** `www.boletinoficial.gob.ar/robots.txt` timed out from the Mini on every weekly from 24 October (gaps `ar-govdocs-bo`). A GitHub runner read it, and `/seccion/primera`, on 13 November (probe-hosts run 43447151110). So it blocks the Mini, not GitHub.
+- **The GitHub half** (`jobs/ar-weekly.sh`, `tools/github_half.sh`, input `github_half` on `ar-weekly.yml`). The Mini asks for the half when the Boletín does not answer it, or when the newest stored Diputados expediente is older than 14 days (`tools/ar_register_age.py`, `AR_REGISTER_STALE_DAYS`). The half reads the Boletín Oficial's week and takes one datos.hcdn.gob.ar turn from GitHub's address (`ar_rollcalls.py --no-senate --no-members`). The Mini then takes its own one turn, and reads only the consultations when GitHub had the Boletín. That makes one request a run from each address. www.hcdn.gob.ar is never read from GitHub (AR4).
+- **Speeches.** The weekly's 60-day window started with the reader in late October, so the 2026 sittings before mid-September were never read, and the history backfill walks forward from 2010. The weekly now reaches back to 1 January of the year before, newest first, six records a run (`tools/ar_chamber.py`, `SPEECH_YEARS_BACK`). History before that stays with the nightly drain.
+- **HCDN.** A chaser to the Dirección de Información Parlamentaria (TE 516) asks about the datos.hcdn.gob.ar refusals as well as votaciones.hcdn.gob.ar. It is drafted in Chris's Gmail and has not been sent.
+
+### Follow-up, same day (Chris: "find solutions for all the remaining gaps")
+
+- **Senate amendment texts from scanned Órdenes del Día** (64 votes unreadable): a page with no text layer is now read by OCR (Tesseract 'spa' on the Mini, `src/amendtext_ar.ocr_text`). A page with a text layer keeps it. Without Spanish OCR data it stays a gap. Unreadable reads are not cached, so the next weekly retries them.
+- **Diputados roll calls and speeches**: the Mini's probe now also asks `/sesiones/` (PR #648) and records its links to votes, actas and versiones taquigráficas.
+- **The register's second route**: the probe reads the newest Trámite Parlamentario linked from the home page once a run, as a measurement: expediente numbers named and how many ar_bills lacks (`tramite` in `data/ar-hcdn-actas-probe.json`), with the page in the raw archive. Nothing is stored from it until a reader is fitted to the real page.
+- **Third-party mirrors checked**: FFA-Argentina/HCDN-votaciones (GitHub) holds roll calls from 10 December 2025, last updated 13 March 2026, with no licence. It is stale and not used. No other maintained mirror was found.
+- **Jefatura de Gabinete written answers**: still blocked by argentina.gob.ar's robots.txt (`Disallow: /*.pdf$`). Reading them needs the Jefatura's permission.

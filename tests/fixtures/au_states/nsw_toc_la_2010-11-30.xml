@@ -1,0 +1,2995 @@
+<hansard.toc sid="HANSARD-1323879322-43015" pid="HANSARD-1323879322-61892">
+  <hansard.header>
+    <date>2010-11-30T00:00:00+11:00</date>
+    <parliament.number></parliament.number>
+    <session.number></session.number>
+    <parliament.session.name></parliament.session.name>
+    <chamber>Legislative Assembly</chamber>
+    <draft>false</draft>
+  </hansard.header>
+  <proceeding pos="0">
+    <proceedinginfo>
+      <text>Start of Day</text>
+    </proceedinginfo>
+    <topic pdfid="" pos="0" uid="HANSARD-1323879322-43016" ref="1">
+      <topicinfo>
+        <text>Start of Day</text>
+      </topicinfo>
+    </topic>
+  </proceeding>
+  <proceeding pos="5">
+    <proceedinginfo>
+      <text>Business of the House</text>
+    </proceedinginfo>
+    <topic pdfid="" pos="5" uid="HANSARD-1323879322-43017" ref="2">
+      <topicinfo>
+        <text>Notices of Motions</text>
+      </topicinfo>
+    </topic>
+  </proceeding>
+  <proceeding pos="10">
+    <proceedinginfo>
+      <text>Private Members' Statements</text>
+    </proceedinginfo>
+    <topic pdfid="" pos="10" uid="HANSARD-1323879322-43018" ref="3">
+      <topicinfo>
+        <text>Cessnock Electorate Roads</text>
+        <text>Cessnock Electorate Roads</text>
+      </topicinfo>
+      <speech pos="11">
+        <talk.start>
+          <talker>
+            <talk.time>2010-11-30T13:02:00+11:00</talk.time>
+            <id>2149</id>
+            <name>Mr Kerry Hickey</name>
+            <electorate id="27">Cessnock</electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </speech>
+    </topic>
+    <topic pdfid="" pos="19" uid="HANSARD-1323879322-43019" ref="4">
+      <topicinfo>
+        <text>Port Stephens Electorate Projects and Services</text>
+      </topicinfo>
+      <speech pos="19">
+        <talk.start>
+          <talker>
+            <talk.time>2010-11-30T13:07:00+11:00</talk.time>
+            <id>2186</id>
+            <name>Mr Craig Baumann</name>
+            <electorate id="73">Port Stephens</electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </speech>
+      <speech pos="25">
+        <talk.start>
+          <talker>
+            <talk.time>2010-11-30T13:12:00+11:00</talk.time>
+            <id>2169</id>
+            <name>Ms Angela D'amore</name>
+            <electorate id="2">Drummoyne</electorate>
+            <portfolios>
+              <portfolio>Parliamentary Secretary</portfolio>
+            </portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </speech>
+    </topic>
+    <topic pdfid="" pos="28" uid="HANSARD-1323879322-43020" ref="5">
+      <topicinfo>
+        <text>Engadine Lions Club</text>
+      </topicinfo>
+      <speech pos="28">
+        <talk.start>
+          <talker>
+            <talk.time>2010-11-30T13:14:00+11:00</talk.time>
+            <id>2170</id>
+            <name>Mr Paul McLeay</name>
+            <electorate id="42">Heathcote</electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </speech>
+    </topic>
+    <topic pdfid="" pos="34" uid="HANSARD-1323879322-43021" ref="6">
+      <topicinfo>
+        <text>Schools Spectacular</text>
+      </topicinfo>
+      <speech pos="34">
+        <talk.start>
+          <talker>
+            <talk.time>2010-11-30T13:19:00+11:00</talk.time>
+            <id>36</id>
+            <name>Mr Geoff Provest</name>
+            <electorate id="86">Tweed</electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </speech>
+    </topic>
+    <topic pdfid="" pos="39" uid="HANSARD-1323879322-43022" ref="7">
+      <topicinfo>
+        <text>Newcastle Youth Accommodation Services Ltd</text>
+      </topicinfo>
+      <speech pos="39">
+        <talk.start>
+          <talker>
+            <talk.time>2010-11-30T13:24:00+11:00</talk.time>
+            <id>37</id>
+            <name>Ms Jodi McKay</name>
+            <electorate id="62">Newcastle</electorate>
+            <portfolios>
+              <portfolio>Minister for Tourism</portfolio>
+              <portfolio>Minister for the Hunter</portfolio>
+              <portfolio>Minister for Science and Medical Research</portfolio>
+              <portfolio>Minister for Women</portfolio>
+            </portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </speech>
+      <speech pos="45">
+        <talk.start>
+          <talker>
+            <talk.time>2010-11-30T13:28:00+11:00</talk.time>
+            <id>2169</id>
+            <name>Ms Angela D'amore</name>
+            <electorate id="2">Drummoyne</electorate>
+            <portfolios>
+              <portfolio>Parliamentary Secretary</portfolio>
+            </portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </speech>
+    </topic>
+    <topic pdfid="" pos="48" uid="HANSARD-1323879322-43023" ref="8">
+      <topicinfo>
+        <text>Emu Plains Train Stabling Yard</text>
+      </topicinfo>
+      <speech pos="48">
+        <talk.start>
+          <talker>
+            <talk.time>2010-11-30T13:30:00+11:00</talk.time>
+            <id>51</id>
+            <name>Mr Stuart Ayres</name>
+            <electorate id="70">Penrith</electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </speech>
+      <speech pos="53">
+        <talk.start>
+          <talker>
+            <talk.time>2010-11-30T13:35:00+11:00</talk.time>
+            <id>2169</id>
+            <name>Ms Angela D'amore</name>
+            <electorate id="2">Drummoyne</electorate>
+            <portfolios>
+              <portfolio>Parliamentary Secretary</portfolio>
+            </portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </speech>
+    </topic>
+    <topic pdfid="" pos="56" uid="HANSARD-1323879322-43024" ref="9">
+      <topicinfo>
+        <text>Sri Lanka and Tamil Conflict</text>
+      </topicinfo>
+      <speech pos="56">
+        <talk.start>
+          <talker>
+            <talk.time>2010-11-30T13:36:00+11:00</talk.time>
+            <id>2174</id>
+            <name>Ms Virginia Judge</name>
+            <electorate id="79">Strathfield</electorate>
+            <portfolios>
+              <portfolio>Minister for Fair Trading</portfolio>
+              <portfolio>Minister for the Arts</portfolio>
+            </portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </speech>
+    </topic>
+    <topic pdfid="" pos="63" uid="HANSARD-1323879322-43025" ref="10">
+      <topicinfo>
+        <text>Electricity Price Rises</text>
+      </topicinfo>
+      <speech pos="63">
+        <talk.start>
+          <talker>
+            <talk.time>2010-11-30T13:41:00+11:00</talk.time>
+            <id>2193</id>
+            <name>Mr John Williams</name>
+            <electorate id="6">Murray</electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </speech>
+    </topic>
+    <topic pdfid="" pos="72" uid="HANSARD-1323879322-43026" ref="11">
+      <topicinfo>
+        <text>Ottoman Turkish Empire Genocide</text>
+      </topicinfo>
+      <speech pos="72">
+        <talk.start>
+          <talker>
+            <talk.time>2010-11-30T13:46:00+11:00</talk.time>
+            <id>2221</id>
+            <name>Ms Cherie Burton</name>
+            <electorate id="48">Kogarah</electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </speech>
+    </topic>
+    <topic pdfid="" pos="79" uid="HANSARD-1323879322-43027" ref="12">
+      <topicinfo>
+        <text>Tamworth Electorate Rail Services</text>
+      </topicinfo>
+      <speech pos="79">
+        <talk.start>
+          <talker>
+            <talk.time>2010-11-30T13:51:00+11:00</talk.time>
+            <id>2177</id>
+            <name>Mr Peter Draper</name>
+            <electorate id="83">Tamworth</electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </speech>
+      <speech pos="86">
+        <talk.start>
+          <talker>
+            <talk.time>2010-11-30T13:56:00+11:00</talk.time>
+            <id>2136</id>
+            <name>Mr Tony Stewart</name>
+            <electorate id="17">Bankstown</electorate>
+            <portfolios>
+              <portfolio>Parliamentary Secretary</portfolio>
+            </portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </speech>
+    </topic>
+    <topic pdfid="" pos="88" uid="HANSARD-1323879322-43028" ref="13">
+      <topicinfo>
+        <text>Mums@ryde Website</text>
+      </topicinfo>
+      <speech pos="88">
+        <talk.start>
+          <talker>
+            <talk.time>2010-11-30T13:57:00+11:00</talk.time>
+            <id>47</id>
+            <name>Mr Victor Dominello</name>
+            <electorate id="76">Ryde</electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </speech>
+    </topic>
+    <topic pdfid="" pos="95" uid="HANSARD-1323879322-43029" ref="14">
+      <topicinfo>
+        <text>Lake Innes</text>
+      </topicinfo>
+      <speech pos="95">
+        <talk.start>
+          <talker>
+            <talk.time>2010-11-30T14:01:00+11:00</talk.time>
+            <id>2196</id>
+            <name>Mr Peter Besseling</name>
+            <electorate id="72">Port Macquarie</electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </speech>
+      <speech pos="101">
+        <talk.start>
+          <talker>
+            <talk.time>2010-11-30T14:06:00+11:00</talk.time>
+            <id>2136</id>
+            <name>Mr Tony Stewart</name>
+            <electorate id="17">Bankstown</electorate>
+            <portfolios>
+              <portfolio>Parliamentary Secretary</portfolio>
+            </portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </speech>
+    </topic>
+  </proceeding>
+  <proceeding pos="104">
+    <proceedinginfo>
+      <text>Distinguished Visitors</text>
+    </proceedinginfo>
+    <topic pdfid="" pos="104" uid="HANSARD-1323879322-43030" ref="15">
+      <topicinfo>
+        <text>Distinguished Visitors</text>
+      </topicinfo>
+    </topic>
+  </proceeding>
+  <proceeding pos="106">
+    <proceedinginfo>
+      <text>Bills</text>
+    </proceedinginfo>
+    <topic pdfid="" pos="106" uid="HANSARD-1323879322-43031" ref="16">
+      <topic.data>
+        <type>Bill</type>
+        <id></id>
+      </topic.data>
+      <topicinfo>
+        <text>Assent</text>
+      </topicinfo>
+    </topic>
+  </proceeding>
+  <proceeding pos="127">
+    <proceedinginfo>
+      <text>Governor</text>
+    </proceedinginfo>
+    <topic pdfid="" pos="127" uid="HANSARD-1323879322-43032" ref="17">
+      <topicinfo>
+        <text>Administration of the Government of the State</text>
+      </topicinfo>
+    </topic>
+  </proceeding>
+  <proceeding pos="131">
+    <proceedinginfo>
+      <text>Business of the House</text>
+    </proceedinginfo>
+    <topic pdfid="" pos="131" uid="HANSARD-1323879322-43033" ref="18">
+      <topicinfo>
+        <text>Notices of Motions</text>
+      </topicinfo>
+    </topic>
+  </proceeding>
+  <proceeding pos="137">
+    <proceedinginfo>
+      <text>Question Time</text>
+    </proceedinginfo>
+    <topic pdfid="" pos="137" uid="HANSARD-1323879322-43034" ref="19">
+      <topicinfo>
+        <text>Question Time</text>
+      </topicinfo>
+    </topic>
+    <topic pdfid="" pos="139" uid="HANSARD-1323879322-43035" ref="20">
+      <topicinfo>
+        <text>Surgery Waiting Lists</text>
+      </topicinfo>
+      <question pos="139">
+        <talk.start>
+          <talker>
+            <talk.time></talk.time>
+            <id>2132</id>
+            <name>Mr Barry O'Farrell</name>
+            <electorate id=""></electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </question>
+      <answer pos="140">
+        <talk.start>
+          <talker>
+            <talk.time></talk.time>
+            <id>2171</id>
+            <name>Ms Kristina Keneally</name>
+            <electorate id=""></electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </answer>
+    </topic>
+    <topic pdfid="" pos="149" uid="HANSARD-1323879322-43036" ref="21">
+      <topicinfo>
+        <text>National Health Reforms</text>
+      </topicinfo>
+      <question pos="149">
+        <talk.start>
+          <talker>
+            <talk.time></talk.time>
+            <id>2197</id>
+            <name>Mr Robert Furolo</name>
+            <electorate id=""></electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </question>
+      <answer pos="150">
+        <talk.start>
+          <talker>
+            <talk.time></talk.time>
+            <id>2171</id>
+            <name>Ms Kristina Keneally</name>
+            <electorate id=""></electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </answer>
+    </topic>
+    <topic pdfid="" pos="168" uid="HANSARD-1323879322-43037" ref="22">
+      <topicinfo>
+        <text>Traffic Congestion</text>
+      </topicinfo>
+      <question pos="168">
+        <talk.start>
+          <talker>
+            <talk.time></talk.time>
+            <id>2148</id>
+            <name>Mr Andrew Stoner</name>
+            <electorate id=""></electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </question>
+      <answer pos="170">
+        <talk.start>
+          <talker>
+            <talk.time></talk.time>
+            <id>2171</id>
+            <name>Ms Kristina Keneally</name>
+            <electorate id=""></electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </answer>
+    </topic>
+    <topic pdfid="" pos="183" uid="HANSARD-1323879322-43038" ref="23">
+      <topicinfo>
+        <text>Political Donations</text>
+      </topicinfo>
+      <question pos="183">
+        <talk.start>
+          <talker>
+            <talk.time></talk.time>
+            <id>2187</id>
+            <name>Dr Andrew McDonald</name>
+            <electorate id=""></electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </question>
+      <answer pos="184">
+        <talk.start>
+          <talker>
+            <talk.time></talk.time>
+            <id>2171</id>
+            <name>Ms Kristina Keneally</name>
+            <electorate id=""></electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </answer>
+    </topic>
+    <topic pdfid="" pos="201" uid="HANSARD-1323879322-43039" ref="24">
+      <topicinfo>
+        <text>Transport Policy</text>
+      </topicinfo>
+      <question pos="201">
+        <talk.start>
+          <talker>
+            <talk.time></talk.time>
+            <id>21</id>
+            <name>Ms Gladys Berejiklian</name>
+            <electorate id=""></electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </question>
+      <answer pos="204">
+        <talk.start>
+          <talker>
+            <talk.time></talk.time>
+            <id>2171</id>
+            <name>Ms Kristina Keneally</name>
+            <electorate id=""></electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </answer>
+    </topic>
+    <topic pdfid="" pos="216" uid="HANSARD-1323879322-43040" ref="25">
+      <topicinfo>
+        <text>Caring Together Health Reforms</text>
+      </topicinfo>
+      <question pos="216">
+        <talk.start>
+          <talker>
+            <talk.time></talk.time>
+            <id>2169</id>
+            <name>Ms Angela D'amore</name>
+            <electorate id=""></electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </question>
+      <answer pos="217">
+        <talk.start>
+          <talker>
+            <talk.time></talk.time>
+            <id>2119</id>
+            <name>Ms Carmel Tebbutt</name>
+            <electorate id=""></electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </answer>
+    </topic>
+    <topic pdfid="" pos="226" uid="HANSARD-1323879322-43041" ref="26">
+      <topicinfo>
+        <text>Recidivism</text>
+      </topicinfo>
+      <question pos="226">
+        <talk.start>
+          <talker>
+            <talk.time></talk.time>
+            <id>2191</id>
+            <name>Mr Greg Smith</name>
+            <electorate id=""></electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </question>
+      <answer pos="228">
+        <talk.start>
+          <talker>
+            <talk.time></talk.time>
+            <id>2171</id>
+            <name>Ms Kristina Keneally</name>
+            <electorate id=""></electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </answer>
+    </topic>
+    <topic pdfid="" pos="240" uid="HANSARD-1323879322-43042" ref="27">
+      <topicinfo>
+        <text>Smoking and Health</text>
+      </topicinfo>
+      <question pos="240">
+        <talk.start>
+          <talker>
+            <talk.time></talk.time>
+            <id>31</id>
+            <name>Mr David Harris</name>
+            <electorate id=""></electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </question>
+      <answer pos="241">
+        <talk.start>
+          <talker>
+            <talk.time></talk.time>
+            <id>2175</id>
+            <name>Mr Frank Sartor</name>
+            <electorate id=""></electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </answer>
+    </topic>
+    <topic pdfid="" pos="251" uid="HANSARD-1323879322-43043" ref="28">
+      <topicinfo>
+        <text>Child Protection</text>
+      </topicinfo>
+      <question pos="251">
+        <talk.start>
+          <talker>
+            <talk.time></talk.time>
+            <id>34</id>
+            <name>Ms Pru Goward</name>
+            <electorate id=""></electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </question>
+      <answer pos="257">
+        <talk.start>
+          <talker>
+            <talk.time></talk.time>
+            <id>2171</id>
+            <name>Ms Kristina Keneally</name>
+            <electorate id=""></electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </answer>
+    </topic>
+    <topic pdfid="" pos="263" uid="HANSARD-1323879322-43044" ref="29">
+      <topicinfo>
+        <text>Athletes and Coaches</text>
+      </topicinfo>
+      <question pos="263">
+        <talk.start>
+          <talker>
+            <talk.time></talk.time>
+            <id>2170</id>
+            <name>Mr Paul McLeay</name>
+            <electorate id=""></electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </question>
+      <answer pos="264">
+        <talk.start>
+          <talker>
+            <talk.time></talk.time>
+            <id>2146</id>
+            <name>Mr Kevin Greene</name>
+            <electorate id=""></electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </answer>
+    </topic>
+  </proceeding>
+  <proceeding pos="272">
+    <proceedinginfo>
+      <text>Documents</text>
+    </proceedinginfo>
+    <topic pdfid="" pos="272" uid="HANSARD-1323879322-43045" ref="30">
+      <topicinfo>
+        <text>Unproclaimed Legislation</text>
+      </topicinfo>
+    </topic>
+  </proceeding>
+  <proceeding pos="274">
+    <proceedinginfo>
+      <text>Committees</text>
+    </proceedinginfo>
+    <topic pdfid="" pos="274" uid="HANSARD-1323879322-43046" ref="31">
+      <topicinfo>
+        <text>Committee on the Office of the Ombudsman and the Police Integrity Commission</text>
+      </topicinfo>
+      <subproceeding pos="274">
+        <subproceedinginfo>
+          <text>Government Response to Report</text>
+        </subproceedinginfo>
+      </subproceeding>
+    </topic>
+  </proceeding>
+  <proceeding pos="277">
+    <proceedinginfo>
+      <text>Documents</text>
+    </proceedinginfo>
+    <topic pdfid="" pos="277" uid="HANSARD-1323879322-43047" ref="32">
+      <topicinfo>
+        <text>Auditor-General's Report</text>
+      </topicinfo>
+    </topic>
+  </proceeding>
+  <proceeding pos="279">
+    <proceedinginfo>
+      <text>Committees</text>
+    </proceedinginfo>
+    <topic pdfid="" pos="279" uid="HANSARD-1323879322-43048" ref="33">
+      <topicinfo>
+        <text>Legislation Review Committee</text>
+      </topicinfo>
+      <subproceeding pos="279">
+        <subproceedinginfo>
+          <text>Report</text>
+        </subproceedinginfo>
+      </subproceeding>
+    </topic>
+  </proceeding>
+  <proceeding pos="283">
+    <proceedinginfo>
+      <text>Petitions</text>
+    </proceedinginfo>
+    <topic pdfid="" pos="283" uid="HANSARD-1323879322-43049" ref="34">
+      <topicinfo>
+        <text>Petitions</text>
+      </topicinfo>
+    </topic>
+    <topic pdfid="" pos="285" uid="HANSARD-1323879322-43050" ref="35">
+      <topicinfo>
+        <text>Alcohol and Drug Services</text>
+      </topicinfo>
+    </topic>
+    <topic pdfid="" pos="287" uid="HANSARD-1323879322-43051" ref="36">
+      <topicinfo>
+        <text>Sydney Harbour Planning</text>
+      </topicinfo>
+    </topic>
+    <topic pdfid="" pos="289" uid="HANSARD-1323879322-43052" ref="37">
+      <topicinfo>
+        <text>Pet Shops</text>
+      </topicinfo>
+    </topic>
+    <topic pdfid="" pos="291" uid="HANSARD-1323879322-43053" ref="38">
+      <topicinfo>
+        <text>Mental Health Services</text>
+      </topicinfo>
+    </topic>
+  </proceeding>
+  <proceeding pos="293">
+    <proceedinginfo>
+      <text>Petitions</text>
+    </proceedinginfo>
+    <topic pdfid="" pos="293" uid="HANSARD-1323879322-43054" ref="39">
+      <topicinfo>
+        <text>Petitions</text>
+      </topicinfo>
+    </topic>
+  </proceeding>
+  <proceeding pos="295">
+    <proceedinginfo>
+      <text>Business of the House</text>
+    </proceedinginfo>
+    <topic pdfid="" pos="295" uid="HANSARD-1323879322-43055" ref="40">
+      <topicinfo>
+        <text>Business Lapsed</text>
+      </topicinfo>
+    </topic>
+    <topic pdfid="" pos="298" uid="HANSARD-1323879322-43056" ref="41">
+      <topicinfo>
+        <text>Suspension of Standing Orders: Routine of Business</text>
+      </topicinfo>
+    </topic>
+  </proceeding>
+  <proceeding pos="321">
+    <proceedinginfo>
+      <text>Motions Accorded Priority</text>
+    </proceedinginfo>
+    <topic pdfid="" pos="321" uid="HANSARD-1323879322-43057" ref="42">
+      <topicinfo>
+        <text>Consideration of Motions to be Accorded Priority</text>
+      </topicinfo>
+      <subproceeding pos="321">
+        <subproceedinginfo>
+          <text>Water Policy</text>
+        </subproceedinginfo>
+        <speech pos="322">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T15:25:00+11:00</talk.time>
+              <id>2147</id>
+              <name>Mr Matt Brown</name>
+              <electorate id="47">Kiama</electorate>
+              <portfolios></portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+      </subproceeding>
+      <subproceeding pos="323">
+        <subproceedinginfo>
+          <text>Government Performance</text>
+        </subproceedinginfo>
+        <speech pos="324">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T15:25:00+11:00</talk.time>
+              <id>2148</id>
+              <name>Mr Andrew Stoner</name>
+              <electorate id="68">Oxley</electorate>
+              <portfolios>
+                <portfolio>Leader of The Nationals</portfolio>
+              </portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <division pos="340">
+          <ayes>
+            <text>Ayes, 48</text>
+            <count>48</count>
+            <aye>
+              <id>0</id>
+              <name>Mr Amery</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms Andrews</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Aquilina</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms Beamer</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Borger</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Brown</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms Burney</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms Burton</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Campbell</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Collier</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Coombs</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Corrigan</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Costa</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms D'Amore</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms Firth</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Furolo</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms Gadiel</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Gibson</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Greene</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Harris</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms Hay</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Hickey</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms Hornery</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms Judge</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Khoshaba</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Koperberg</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Lalich</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Lynch</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr McBride</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Dr McDonald</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms McKay</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr McLeay</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms McMahon</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms Megarrity</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Morris</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Pearce</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mrs Perry</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Rees</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Sartor</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Shearan</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Stewart</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms Tebbutt</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Terenzini</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Tripodi</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr West</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Whan</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Ashton</name>
+              <teller>true</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Martin</name>
+              <teller>true</teller>
+            </aye>
+          </ayes>
+          <noes>
+            <text>Noes, 40</text>
+            <count>40</count>
+            <noe>
+              <id>0</id>
+              <name>Mr Aplin</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Ayres</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Baird</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Baumann</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Ms Berejiklian</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Besseling</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Cansdell</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Constance</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Dominello</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Draper</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mrs Fardell</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Fraser</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Ms Goward</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mrs Hancock</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Hartcher</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Hazzard</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Ms Hodgkinson</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mrs Hopwood</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Humphries</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Merton</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Ms Moore</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr O'Dea</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr O'Farrell</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Page</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Piccoli</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Piper</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Provest</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Richardson</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Roberts</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mrs Skinner</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Smith</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Souris</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Stokes</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Stoner</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr J. H. Turner</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr R. W. Turner</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr J. D. Williams</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr R. C. Williams</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr George</name>
+              <teller>true</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Maguire</name>
+              <teller>true</teller>
+            </noe>
+          </noes>
+          <pairs />
+          <questionresolved>Question resolved in the affirmative.</questionresolved>
+        </division>
+      </subproceeding>
+    </topic>
+    <topic pdfid="" pos="434" uid="HANSARD-1323879322-43058" ref="43">
+      <topicinfo>
+        <text>Water Policy</text>
+      </topicinfo>
+      <subproceeding pos="434">
+        <subproceedinginfo>
+          <text>Motion Accorded Priority</text>
+        </subproceedinginfo>
+        <speech pos="435">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T15:37:00+11:00</talk.time>
+              <id>2147</id>
+              <name>Mr Matt Brown</name>
+              <electorate id="47">Kiama</electorate>
+              <portfolios></portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="448">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T15:44:00+11:00</talk.time>
+              <id>10</id>
+              <name>Ms Katrina Hodgkinson</name>
+              <electorate id="">Burrinjuck</electorate>
+              <portfolios></portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="463">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T15:51:00+11:00</talk.time>
+              <id>2166</id>
+              <name>Mr Matthew Morris</name>
+              <electorate id="28">Charlestown</electorate>
+              <portfolios>
+                <portfolio>Parliamentary Secretary</portfolio>
+              </portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="469">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T15:56:00+11:00</talk.time>
+              <id>39</id>
+              <name>Mr Ray Williams</name>
+              <electorate id="3">Hawkesbury</electorate>
+              <portfolios></portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="488">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T16:01:00+11:00</talk.time>
+              <id>2147</id>
+              <name>Mr Matt Brown</name>
+              <electorate id="47">Kiama</electorate>
+              <portfolios></portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <division pos="495">
+          <ayes>
+            <text>Ayes, 40</text>
+            <count>40</count>
+            <aye>
+              <id>0</id>
+              <name>Mr Aplin</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Ayres</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Baird</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Baumann</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms Berejiklian</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Besseling</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Cansdell</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Constance</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Dominello</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Draper</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mrs Fardell</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Fraser</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms Goward</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mrs Hancock</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Hartcher</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Hazzard</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms Hodgkinson</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mrs Hopwood</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Humphries</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Merton</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms Moore</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr O'Dea</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr O'Farrell</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Page</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Piccoli</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Piper</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Provest</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Richardson</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Roberts</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mrs Skinner</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Smith</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Souris</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Stokes</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Stoner</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr J. H. Turner</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr R. W. Turner</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr J. D. Williams</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr R. C. Williams</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr George</name>
+              <teller>true</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Maguire</name>
+              <teller>true</teller>
+            </aye>
+          </ayes>
+          <noes>
+            <text>Noes, 48</text>
+            <count>48</count>
+            <noe>
+              <id>0</id>
+              <name>Mr Amery</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Ms Andrews</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Aquilina</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Ms Beamer</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Borger</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Brown</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Ms Burney</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Ms Burton</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Campbell</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Collier</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Coombs</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Corrigan</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Costa</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Ms D'Amore</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Ms Firth</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Furolo</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Ms Gadiel</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Gibson</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Greene</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Harris</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Ms Hay</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Hickey</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Ms Hornery</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Ms Judge</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Khoshaba</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Koperberg</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Lalich</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Lynch</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr McBride</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Dr McDonald</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Ms McKay</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr McLeay</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Ms McMahon</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Ms Megarrity</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Morris</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Pearce</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mrs Perry</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Rees</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Sartor</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Shearan</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Stewart</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Ms Tebbutt</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Terenzini</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Tripodi</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr West</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Whan</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Ashton</name>
+              <teller>true</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Martin</name>
+              <teller>true</teller>
+            </noe>
+          </noes>
+          <pairs />
+          <questionresolved>Question resolved in the negative.</questionresolved>
+        </division>
+      </subproceeding>
+    </topic>
+  </proceeding>
+  <proceeding pos="592">
+    <proceedinginfo>
+      <text>Bills</text>
+    </proceedinginfo>
+    <topic pdfid="" pos="592" uid="HANSARD-1323879322-43059" ref="44">
+      <topic.data>
+        <type>Bill</type>
+        <id></id>
+      </topic.data>
+      <topicinfo>
+        <text>Road Transport (Driver Licensing) Amendment Bill 2010</text>
+      </topicinfo>
+      <subproceeding pos="592">
+        <subproceedinginfo>
+          <text>Agreement in Principle</text>
+        </subproceedinginfo>
+        <speech pos="594">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T16:15:00+11:00</talk.time>
+              <id>2148</id>
+              <name>Mr Andrew Stoner</name>
+              <electorate id="68">Oxley</electorate>
+              <portfolios>
+                <portfolio>Leader of The Nationals</portfolio>
+              </portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="606">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T16:25:00+11:00</talk.time>
+              <id>31</id>
+              <name>Mr David Harris</name>
+              <electorate id="10">Wyong</electorate>
+              <portfolios>
+                <portfolio>Parliamentary Secretary</portfolio>
+              </portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="612">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T16:30:00+11:00</talk.time>
+              <id>32</id>
+              <name>Mr Jonathan O'Dea</name>
+              <electorate id="34">Davidson</electorate>
+              <portfolios></portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="619">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T16:37:00+11:00</talk.time>
+              <id>2147</id>
+              <name>Mr Matt Brown</name>
+              <electorate id="47">Kiama</electorate>
+              <portfolios></portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="625">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T16:43:00+11:00</talk.time>
+              <id>12</id>
+              <name>Mr Daryl Maguire</name>
+              <electorate id="88">Wagga Wagga</electorate>
+              <portfolios></portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="640">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T16:49:00+11:00</talk.time>
+              <id>2183</id>
+              <name>Mrs Dawn Fardell</name>
+              <electorate id="35">Dubbo</electorate>
+              <portfolios></portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="644">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T16:52:00+11:00</talk.time>
+              <id>2134</id>
+              <name>Mr Michael Richardson</name>
+              <electorate id="26">Castle Hill</electorate>
+              <portfolios></portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="651">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T16:59:00+11:00</talk.time>
+              <id>2192</id>
+              <name>Mr David Borger</name>
+              <electorate id="41">Granville</electorate>
+              <portfolios>
+                <portfolio>Minister for Roads</portfolio>
+                <portfolio>Minister for Western Sydney</portfolio>
+              </portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+      </subproceeding>
+      <subproceeding pos="670">
+        <subproceedinginfo>
+          <text>Passing of the Bill</text>
+        </subproceedinginfo>
+      </subproceeding>
+    </topic>
+    <topic pdfid="" pos="673" uid="HANSARD-1323879322-43060" ref="45">
+      <topic.data>
+        <type>Bill</type>
+        <id></id>
+      </topic.data>
+      <topicinfo>
+        <text>Wagering Legislation Amendment Bill 2010</text>
+      </topicinfo>
+      <subproceeding pos="673">
+        <subproceedinginfo>
+          <text>Agreement in Principle</text>
+        </subproceedinginfo>
+        <speech pos="675">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T17:10:00+11:00</talk.time>
+              <id>2135</id>
+              <name>Mr George Souris</name>
+              <electorate id="87">Upper Hunter</electorate>
+              <portfolios></portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="682">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T17:19:00+11:00</talk.time>
+              <id>51</id>
+              <name>Mr Stuart Ayres</name>
+              <electorate id="70">Penrith</electorate>
+              <portfolios></portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="685">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T17:23:00+11:00</talk.time>
+              <id>2146</id>
+              <name>Mr Kevin Greene</name>
+              <electorate id="66">Oatley</electorate>
+              <portfolios>
+                <portfolio>Minister for Gaming and Racing</portfolio>
+                <portfolio>Minister for Sport and Recreation</portfolio>
+                <portfolio>Minister for Major Events</portfolio>
+              </portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+      </subproceeding>
+      <subproceeding pos="696">
+        <subproceedinginfo>
+          <text>Passing of the Bill</text>
+        </subproceedinginfo>
+      </subproceeding>
+    </topic>
+    <topic pdfid="" pos="699" uid="HANSARD-1323879322-43061" ref="46">
+      <topic.data>
+        <type>Bill</type>
+        <id></id>
+      </topic.data>
+      <topicinfo>
+        <text>Workers' Compensation (Dust Diseases) Amendment Bill 2010</text>
+      </topicinfo>
+      <subproceeding pos="700">
+        <subproceedinginfo>
+          <text>Agreement in Principle</text>
+        </subproceedinginfo>
+        <speech pos="701">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T17:31:00+11:00</talk.time>
+              <id>2143</id>
+              <name>Mr John Aquilina</name>
+              <electorate id="74">Riverstone</electorate>
+              <portfolios>
+                <portfolio>Parliamentary Secretary</portfolio>
+              </portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+      </subproceeding>
+    </topic>
+    <topic pdfid="" pos="721" uid="HANSARD-1323879322-43062" ref="47">
+      <topic.data>
+        <type>Bill</type>
+        <id></id>
+      </topic.data>
+      <topicinfo>
+        <text>Public Health Bill 2010</text>
+      </topicinfo>
+      <subproceeding pos="721">
+        <subproceedinginfo>
+          <text>Agreement in Principle</text>
+        </subproceedinginfo>
+        <speech pos="723">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T17:46:00+11:00</talk.time>
+              <id>8</id>
+              <name>Mrs Jillian Skinner</name>
+              <electorate id="64">North Shore</electorate>
+              <portfolios>
+                <portfolio>Deputy Leader of the Opposition</portfolio>
+              </portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="742">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T17:59:00+11:00</talk.time>
+              <id>2150</id>
+              <name>Mr Alan Ashton</name>
+              <electorate id="36">East Hills</electorate>
+              <portfolios></portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="753">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T18:07:00+11:00</talk.time>
+              <id>2191</id>
+              <name>Mr Greg Smith</name>
+              <electorate id="37">Epping</electorate>
+              <portfolios></portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="764">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T18:15:00+11:00</talk.time>
+              <id>31</id>
+              <name>Mr David Harris</name>
+              <electorate id="10">Wyong</electorate>
+              <portfolios>
+                <portfolio>Parliamentary Secretary</portfolio>
+              </portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="770">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T18:21:00+11:00</talk.time>
+              <id>2187</id>
+              <name>Dr Andrew McDonald</name>
+              <electorate id="55">Macquarie Fields</electorate>
+              <portfolios>
+                <portfolio>Parliamentary Secretary</portfolio>
+              </portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+      </subproceeding>
+      <subproceeding pos="786">
+        <subproceedinginfo>
+          <text>Passing of the Bill</text>
+        </subproceedinginfo>
+      </subproceeding>
+    </topic>
+    <topic pdfid="" pos="790" uid="HANSARD-1323879322-43063" ref="48">
+      <topic.data>
+        <type>Bill</type>
+        <id></id>
+      </topic.data>
+      <topicinfo>
+        <text>Education Amendment (Ethics) Bill 2010</text>
+      </topicinfo>
+      <subproceeding pos="790">
+        <subproceedinginfo>
+          <text>Agreement in Principle</text>
+        </subproceedinginfo>
+        <speech pos="792">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T19:30:00+11:00</talk.time>
+              <id>9</id>
+              <name>Mr Adrian Piccoli</name>
+              <electorate id="">Murrumbidgee</electorate>
+              <portfolios>
+                <portfolio>Deputy Leader of The Nationals</portfolio>
+              </portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="875">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T20:11:00+11:00</talk.time>
+              <id>31</id>
+              <name>Mr David Harris</name>
+              <electorate id="10">Wyong</electorate>
+              <portfolios>
+                <portfolio>Parliamentary Secretary</portfolio>
+              </portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="891">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T20:26:00+11:00</talk.time>
+              <id>38</id>
+              <name>Mr Rob Stokes</name>
+              <electorate id="71">Pittwater</electorate>
+              <portfolios></portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="916">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T20:39:00+11:00</talk.time>
+              <id>2166</id>
+              <name>Mr Matthew Morris</name>
+              <electorate id="28">Charlestown</electorate>
+              <portfolios>
+                <portfolio>Parliamentary Secretary</portfolio>
+              </portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="924">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T20:48:00+11:00</talk.time>
+              <id>2131</id>
+              <name>Ms Clover Moore</name>
+              <electorate id="82">Sydney</electorate>
+              <portfolios></portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="938">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T20:53:00+11:00</talk.time>
+              <id>2170</id>
+              <name>Mr Paul McLeay</name>
+              <electorate id="42">Heathcote</electorate>
+              <portfolios></portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="942">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T20:56:00+11:00</talk.time>
+              <id>2176</id>
+              <name>Mr Steve Whan</name>
+              <electorate id="59">Monaro</electorate>
+              <portfolios>
+                <portfolio>Minister for Primary Industries</portfolio>
+                <portfolio>Minister for Emergency Services</portfolio>
+                <portfolio>Minister for Rural Affairs</portfolio>
+              </portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="963">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T21:04:00+11:00</talk.time>
+              <id>2145</id>
+              <name>Mr Gerard Martin</name>
+              <electorate id="1">Bathurst</electorate>
+              <portfolios></portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <division pos="967">
+          <ayes>
+            <text>Ayes, 38</text>
+            <count>38</count>
+            <aye>
+              <id>0</id>
+              <name>Mr Amery</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms Andrews</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Aquilina</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Borger</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms Burton</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Campbell</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Collier</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Corrigan</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Costa</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Daley</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms D'Amore</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Draper</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mrs Fardell</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms Firth</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms Gadiel</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Harris</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms Hay</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms Hornery</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms Judge</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Khoshaba</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Lynch</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Dr McDonald</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms McKay</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr McLeay</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms McMahon</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms Megarrity</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms Moore</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Morris</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Pearce</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mrs Perry</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Piper</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Rees</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Sartor</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Shearan</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Terenzini</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Whan</name>
+              <teller>false</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Ms Beamer</name>
+              <teller>true</teller>
+            </aye>
+            <aye>
+              <id>0</id>
+              <name>Mr Martin</name>
+              <teller>true</teller>
+            </aye>
+          </ayes>
+          <noes>
+            <text>Noes, 30</text>
+            <count>30</count>
+            <noe>
+              <id>0</id>
+              <name>Mr Aplin</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Ayres</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Baird</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Baumann</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Ms Berejiklian</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Besseling</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Constance</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Fraser</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Ms Goward</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mrs Hancock</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Hazzard</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Ms Hodgkinson</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mrs Hopwood</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Humphries</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Merton</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr O'Dea</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr O'Farrell</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Page</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Piccoli</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Provest</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Richardson</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Roberts</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mrs Skinner</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Smith</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Stokes</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr J. H. Turner</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr R. W. Turner</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr J. D. Williams</name>
+              <teller>false</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr George</name>
+              <teller>true</teller>
+            </noe>
+            <noe>
+              <id>0</id>
+              <name>Mr Maguire</name>
+              <teller>true</teller>
+            </noe>
+          </noes>
+          <pairs />
+          <questionresolved>Question resolved in the affirmative.</questionresolved>
+        </division>
+      </subproceeding>
+    </topic>
+    <topic pdfid="" pos="1043" uid="HANSARD-1323879322-43064" ref="49">
+      <topic.data>
+        <type>Bill</type>
+        <id></id>
+      </topic.data>
+      <topicinfo>
+        <text>Crimes (Serious Sex Offenders) Amendment Bill 2010</text>
+      </topicinfo>
+    </topic>
+    <topic pdfid="" pos="1046" uid="HANSARD-1323879322-43065" ref="50">
+      <topic.data>
+        <type>Bill</type>
+        <id></id>
+      </topic.data>
+      <topicinfo>
+        <text>Courts and Crimes Legislation Further Amendment Bill 2010</text>
+      </topicinfo>
+    </topic>
+    <topic pdfid="" pos="1049" uid="HANSARD-1323879322-43066" ref="51">
+      <topic.data>
+        <type>Bill</type>
+        <id></id>
+      </topic.data>
+      <topicinfo>
+        <text>Vocational Education and Training (Commonwealth Powers) Bill 2010</text>
+      </topicinfo>
+      <subproceeding pos="1049">
+        <subproceedinginfo>
+          <text>Agreement in Principle</text>
+        </subproceedinginfo>
+        <speech pos="1051">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T21:17:00+11:00</talk.time>
+              <id>9</id>
+              <name>Mr Adrian Piccoli</name>
+              <electorate id="">Murrumbidgee</electorate>
+              <portfolios>
+                <portfolio>Deputy Leader of The Nationals</portfolio>
+              </portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="1075">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T21:27:00+11:00</talk.time>
+              <id>2166</id>
+              <name>Mr Matthew Morris</name>
+              <electorate id="28">Charlestown</electorate>
+              <portfolios>
+                <portfolio>Parliamentary Secretary</portfolio>
+              </portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="1078">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T21:30:00+11:00</talk.time>
+              <id>31</id>
+              <name>Mr David Harris</name>
+              <electorate id="10">Wyong</electorate>
+              <portfolios>
+                <portfolio>Parliamentary Secretary</portfolio>
+              </portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="1084">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T21:35:00+11:00</talk.time>
+              <id>2194</id>
+              <name>Ms Verity Firth</name>
+              <electorate id="16">Balmain</electorate>
+              <portfolios>
+                <portfolio>Minister for Education and Training</portfolio>
+              </portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+      </subproceeding>
+      <subproceeding pos="1102">
+        <subproceedinginfo>
+          <text>Passing of the Bill</text>
+        </subproceedinginfo>
+      </subproceeding>
+    </topic>
+    <topic pdfid="" pos="1105" uid="HANSARD-1323879322-43067" ref="52">
+      <topic.data>
+        <type>Bill</type>
+        <id></id>
+      </topic.data>
+      <topicinfo>
+        <text>Contract Cleaning Industry (Portable Long Service Leave Scheme) Bill 2010</text>
+        <text>Long Service Corporation Bill 2010</text>
+      </topicinfo>
+      <subproceeding pos="1106">
+        <subproceedinginfo>
+          <text>Agreement in Principle</text>
+        </subproceedinginfo>
+        <speech pos="1108">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T21:43:00+11:00</talk.time>
+              <id>20</id>
+              <name>Mr Anthony Roberts</name>
+              <electorate id="51">Lane Cove</electorate>
+              <portfolios></portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="1112">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T21:47:00+11:00</talk.time>
+              <id>2166</id>
+              <name>Mr Matthew Morris</name>
+              <electorate id="28">Charlestown</electorate>
+              <portfolios>
+                <portfolio>Parliamentary Secretary</portfolio>
+              </portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="1119">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T21:52:00+11:00</talk.time>
+              <id>6</id>
+              <name>Mr Brad Hazzard</name>
+              <electorate id="89">Wakehurst</electorate>
+              <portfolios></portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="1123">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T21:56:00+11:00</talk.time>
+              <id>31</id>
+              <name>Mr David Harris</name>
+              <electorate id="10">Wyong</electorate>
+              <portfolios>
+                <portfolio>Parliamentary Secretary</portfolio>
+              </portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="1129">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T22:03:00+11:00</talk.time>
+              <id>7</id>
+              <name>Mr Paul Lynch</name>
+              <electorate id="53">Liverpool</electorate>
+              <portfolios>
+                <portfolio>Minister for Industrial Relations</portfolio>
+                <portfolio>Minister for Commerce</portfolio>
+                <portfolio>Minister for Energy</portfolio>
+                <portfolio>Minister for Public Sector Reform</portfolio>
+                <portfolio>Minister for Aboriginal Affairs</portfolio>
+              </portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+      </subproceeding>
+      <subproceeding pos="1136">
+        <subproceedinginfo>
+          <text>Consideration in Detail</text>
+        </subproceedinginfo>
+        <speech pos="1139">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T22:06:00+11:00</talk.time>
+              <id>7</id>
+              <name>Mr Paul Lynch</name>
+              <electorate id="53">Liverpool</electorate>
+              <portfolios>
+                <portfolio>Minister for Industrial Relations</portfolio>
+                <portfolio>Minister for Commerce</portfolio>
+                <portfolio>Minister for Energy</portfolio>
+                <portfolio>Minister for Public Sector Reform</portfolio>
+                <portfolio>Minister for Aboriginal Affairs</portfolio>
+              </portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="1144">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T22:07:00+11:00</talk.time>
+              <id>12</id>
+              <name>Mr Daryl Maguire</name>
+              <electorate id="88">Wagga Wagga</electorate>
+              <portfolios></portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+      </subproceeding>
+      <subproceeding pos="1153">
+        <subproceedinginfo>
+          <text>Passing of the Bills</text>
+        </subproceedinginfo>
+      </subproceeding>
+    </topic>
+    <topic pdfid="" pos="1158" uid="HANSARD-1323879322-77828" ref="53">
+      <topic.data>
+        <type>Bill</type>
+        <id></id>
+      </topic.data>
+      <topicinfo>
+        <text>Public Sector Employment and Management Amendment Bill 2010</text>
+        <text>Wagering Legislation Amendment Bill 2010</text>
+        <text>Water Management Amendment Bill 2010</text>
+      </topicinfo>
+    </topic>
+    <topic pdfid="" pos="1162" uid="HANSARD-1323879322-77829" ref="54">
+      <topic.data>
+        <type>Bill</type>
+        <id></id>
+      </topic.data>
+      <topicinfo>
+        <text>Courts and Crimes Legislation Further Amendment Bill 2010</text>
+      </topicinfo>
+      <subproceeding pos="1162">
+        <subproceedinginfo>
+          <text>Agreement in Principle</text>
+        </subproceedinginfo>
+        <speech pos="1163">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T22:10:00+11:00</talk.time>
+              <id>2163</id>
+              <name>Mr Barry Collier</name>
+              <electorate id="58">Miranda</electorate>
+              <portfolios>
+                <portfolio>Parliamentary Secretary</portfolio>
+              </portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="1166">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T22:10:00+11:00</talk.time>
+              <id>2191</id>
+              <name>Mr Greg Smith</name>
+              <electorate id="37">Epping</electorate>
+              <portfolios></portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+        <speech pos="1219">
+          <talk.start>
+            <talker>
+              <talk.time>2010-11-30T22:38:00+11:00</talk.time>
+              <id>2163</id>
+              <name>Mr Barry Collier</name>
+              <electorate id="58">Miranda</electorate>
+              <portfolios>
+                <portfolio>Parliamentary Secretary</portfolio>
+              </portfolios>
+              <question.number></question.number>
+              <question.date></question.date>
+            </talker>
+          </talk.start>
+        </speech>
+      </subproceeding>
+      <subproceeding pos="1237">
+        <subproceedinginfo>
+          <text>Passing of the Bill</text>
+        </subproceedinginfo>
+      </subproceeding>
+    </topic>
+  </proceeding>
+  <proceeding pos="1241">
+    <proceedinginfo>
+      <text>Matter of Public Importance</text>
+    </proceedinginfo>
+    <topic pdfid="" pos="1241" uid="HANSARD-1323879322-77830" ref="55">
+      <topicinfo>
+        <text>Rural Health Services</text>
+      </topicinfo>
+      <speech pos="1242">
+        <talk.start>
+          <talker>
+            <talk.time>2010-11-30T22:52:00+11:00</talk.time>
+            <id>36</id>
+            <name>Mr Geoff Provest</name>
+            <electorate id="86">Tweed</electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </speech>
+      <speech pos="1250">
+        <talk.start>
+          <talker>
+            <talk.time>2010-11-30T22:59:00+11:00</talk.time>
+            <id>2187</id>
+            <name>Dr Andrew McDonald</name>
+            <electorate id="55">Macquarie Fields</electorate>
+            <portfolios>
+              <portfolio>Parliamentary Secretary</portfolio>
+            </portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </speech>
+      <speech pos="1263">
+        <talk.start>
+          <talker>
+            <talk.time>2010-11-30T23:06:00+11:00</talk.time>
+            <id>2193</id>
+            <name>Mr John Williams</name>
+            <electorate id="6">Murray</electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </speech>
+      <speech pos="1268">
+        <talk.start>
+          <talker>
+            <talk.time>2010-11-30T23:11:00+11:00</talk.time>
+            <id>36</id>
+            <name>Mr Geoff Provest</name>
+            <electorate id="86">Tweed</electorate>
+            <portfolios></portfolios>
+            <question.number></question.number>
+            <question.date></question.date>
+          </talker>
+        </talk.start>
+      </speech>
+    </topic>
+  </proceeding>
+</hansard.toc>

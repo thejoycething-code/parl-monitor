@@ -31,8 +31,20 @@ closed").
 
 LICENCE. The repository declares none. What it republishes is the Národná
 rada's own public record of how its members voted, collected while the
-pages were open to programs. Chris decides whether to run this; a request
-to the maintainers to state a licence is drafted, not sent (the PR).
+pages were open to programs. Chris decides whether to run this. He asked
+the maintainers on 7 November 2026 to state a licence or consent
+(github.com/zltastopa/nrsr-dochadzka/issues/1) and said we would not use
+the data without one.
+
+LICENCE WATCH (13 November 2026). With --if-licensed the run first asks
+GitHub's licence endpoint for the repository (one request). Unless it
+declares one of OPEN_LICENCES, nothing else is asked and the votes the
+mirror could fill are ONE gap line saying they wait on the licence. The
+Slovak weekly runs it so, every Tuesday: the day the maintainers add an
+open licence the backlog fills by itself. A share-alike or unknown licence
+is not taken as consent (Chris decides). Consent given another way (a
+reply on the issue) is Chris's SK_POSITIONS_MIRROR=true on the backfill
+job, which skips this check.
 
 NEVER GUESSED. Only exact keys, and a vote is stored only when ALL hold:
   * every row's vote_id, term, meeting and vote number agree with the
@@ -92,6 +104,13 @@ FEED = "sk-positions-mirror"
 REPO = "zltastopa/nrsr-dochadzka"
 BRANCH = "data"
 BRANCH_API = "https://api.github.com/repos/{0}/branches/{1}".format(REPO, BRANCH)
+LICENCE_API = "https://api.github.com/repos/{0}/license".format(REPO)
+LICENCE_ASKED = "https://github.com/{0}/issues/1".format(REPO)
+# Licences that let us reuse the data with credit and no further terms
+# (SPDX ids, lower case). Share-alike and "other" are Chris's call.
+OPEN_LICENCES = frozenset((
+    "cc-by-4.0", "cc0-1.0", "odc-by-1.0", "pddl-1.0", "mit", "apache-2.0",
+    "bsd-2-clause", "bsd-3-clause", "isc", "unlicense"))
 SHARD = ("https://raw.githubusercontent.com/{0}/{1}/data/processed/mp_votes/"
          "term={2}/meeting={3}.jsonl")
 CODES = frozenset(skr.sk_store.POSITIONS)
@@ -183,6 +202,20 @@ def store(conn, vid, positions, today, src):
                  "WHERE voting_id=? AND positions_at IS NULL", (today, src, vid))
 
 
+def licence(client):
+    """The repository's declared licence as a lower-case SPDX id, or None
+    when it declares none (GitHub answers 404). Any other failure raises
+    FetchError."""
+    try:
+        doc = client.get_json(LICENCE_API, FEED, "licence", archive=False)
+    except FetchError as exc:
+        if getattr(exc.cause, "code", None) == 404:
+            return None
+        raise
+    spdx = ((doc or {}).get("license") or {}).get("spdx_id") or ""
+    return spdx.strip().lower() or "noassertion"
+
+
 def owed(conn, term):
     """Open votes with no positions yet, our ground first, then newest first
     (sk_rollcalls.pending_positions), with what the checks need."""
@@ -196,12 +229,36 @@ def owed(conn, term):
     return pending
 
 
-def run(conn, client, today, term=skr.CURRENT_TERM, budget=None, dry_run=False, log=print):
-    """Fill what the mirror has. Returns (stored, gaps, not_in_mirror)."""
+def run(conn, client, today, term=skr.CURRENT_TERM, budget=None, dry_run=False, log=print,
+        if_licensed=False):
+    """Fill what the mirror has. Returns (stored, gaps, not_in_mirror).
+
+    if_licensed: read the mirror only when its repository declares one of
+    OPEN_LICENCES; otherwise record one gap line and ask nothing more."""
     pending = owed(conn, term)
     if not pending:
         log("sk-positions-mirror: no vote owed positions")
         return 0, 0, 0
+    if if_licensed:
+        try:
+            lic = licence(client)
+        except FetchError as exc:
+            lic, why = None, "its licence was not read ({0})".format(str(exc)[:120])
+        else:
+            why = ("it declares no licence" if lic is None
+                   else "its licence, {0}, is not one we take as consent".format(lic))
+        if lic not in OPEN_LICENCES:
+            detail = ("positions of {0} owed vote(s) not read from the mirror {1}: {2}; asked "
+                      "7 November 2026 ({3}). They fill by themselves once it states an open "
+                      "licence, or with SK_POSITIONS_MIRROR=true on "
+                      "jobs/sk-positions-backfill.sh if the maintainers consent another way"
+                      ).format(len(pending), REPO, why, LICENCE_ASKED)
+            if not dry_run:
+                _gap(conn, today, detail)
+                conn.commit()
+            log("  [gap] " + detail)
+            return 0, 1, 0
+        log("sk-positions-mirror: {0} declares {1}".format(REPO, lic))
     try:
         sha = client.get_json(BRANCH_API, FEED, "branch", archive=False)["commit"]["sha"]
     except (FetchError, KeyError, TypeError) as exc:
@@ -291,13 +348,17 @@ def main(argv=None):
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
     ap.add_argument("--dry-run", action="store_true",
                     help="read and check everything, store nothing (gaps neither)")
+    ap.add_argument("--if-licensed", action="store_true",
+                    help="read the mirror only if its repository declares an open licence "
+                         "(OPEN_LICENCES); otherwise one gap line, nothing else asked")
     args = ap.parse_args(argv)
     client = guard(HttpClient(raw_dir=os.path.join(ROOT, "data", "raw")), FEED)
     client.set_host_throttle("raw.githubusercontent.com", 1.0)
     today = datetime.date.today().isoformat()
     conn = db.init_db(db.connect(args.db))
     stored, gaps, missing = run(conn, client, today, args.term,
-                                budget=drain.Budget(args.budget_seconds), dry_run=args.dry_run)
+                                budget=drain.Budget(args.budget_seconds), dry_run=args.dry_run,
+                                if_licensed=args.if_licensed)
     print("sk-positions-mirror: {0} vote(s) {1}, {2} not in the mirror, {3} gap line(s)".format(
         stored, "would be stored (dry run)" if args.dry_run else "stored", missing, gaps))
     if not args.dry_run:

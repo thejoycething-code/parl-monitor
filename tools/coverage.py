@@ -1460,6 +1460,11 @@ ON_DEMAND = {
                       "reads a refused or failed morning run left empty; a week "
                       "the morning run was not refused publishes nothing, so no "
                       "cadence is expected; mini_run.sh DMs its failures.",
+    "Mexico history": "dispatched by the Mac Mini by hand (jobs/mx-history-backfill.sh "
+                      "-> .github/workflows/mx-history.yml, 13 November 2026): "
+                      "the Chamber of Deputies' LXV and LXIV, on GitHub because "
+                      "diputados.gob.mx refuses UK addresses; runs only when "
+                      "Chris asks, so no cadence is expected.",
     "Historic backfill": "workflow_dispatch only: a sweep run by hand "
                          "when the taxonomy or the cutoff changes.",
     "Score stance": "workflow_dispatch only: scores outstanding refs "

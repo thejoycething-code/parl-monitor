@@ -8,6 +8,7 @@ an Anexo III index (20251202-III), a group's proposiciones (20250423-III-2)
 and a SITL curricula (curricula-102, e-mail, telephone and birth date
 removed)."""
 
+import datetime
 import os
 import sqlite3
 import sys
@@ -155,6 +156,60 @@ class Proposiciones(unittest.TestCase):
         reads = conn.execute("SELECT doc_id, feed, segments, matched FROM mx_record_reads"
                              ).fetchall()
         self.assertEqual(reads, [("prop/2026-10-13", "questions", 1, 1)])
+
+
+class Backlog(unittest.TestCase):
+    """The older issues' proposiciones (13 November 2026): newest first, each
+    day once, a day with no issue remembered, stopped by its own clock."""
+
+    def run_for(self, conn, today, exhausted=lambda: False):
+        return cs.Run("mx", conn, mock.Mock(), today, today, mock.Mock(exhausted=lambda: False),
+                      cs.load_taxonomies("mx"), log=lambda *a: None)
+
+    def test_reads_back_to_the_floor_once(self):
+        conn = sqlite3.connect(":memory:")
+        cs.ensure_schema(conn, ("mx",))
+        today = "2026-10-30"
+        first = (datetime.date(2026, 10, 30) - datetime.timedelta(days=mx.LOOKBACK_DAYS + 1))
+        issue_day = (first - datetime.timedelta(days=1)).isoformat()
+        floor = (first - datetime.timedelta(days=3)).isoformat()
+        issue = raw("day-2026-10-13.html")
+        pages = {mx.day_url(issue_day): issue}
+        asked = []
+
+        def get_bytes(url, feed, slug, **_):
+            asked.append(url)
+            if url in pages:
+                return pages[url]
+            if "-III" in url:
+                return raw("20251202-III.html") if url.endswith("-III.html") else raw(
+                    "20250423-III-2.html")
+            raise FetchError(url, feed, slug, 1, "HTTP Error 404: Not Found")
+        client = mock.Mock(get_bytes=get_bytes)
+        run = self.run_for(conn, today)
+        n = g.read_backlog(run, client, mock.Mock(exhausted=lambda: False), floor=floor)
+        self.assertEqual(n, 4)                                  # floor..first, inclusive
+        days = [u for u in asked if "-III" not in u]
+        self.assertEqual(days, [mx.day_url((first - datetime.timedelta(days=i)).isoformat())
+                                for i in range(4)])
+        reads = dict(conn.execute("SELECT doc_id, version FROM mx_record_reads").fetchall())
+        self.assertEqual(reads["prop/" + first.isoformat()], "no issue")
+        self.assertIn("prop/" + issue_day, reads)
+        # The next run asks nothing: every day is remembered.
+        asked.clear()
+        self.assertEqual(g.read_backlog(self.run_for(conn, today), client,
+                                        mock.Mock(exhausted=lambda: False), floor=floor), 0)
+        self.assertEqual(asked, [])
+
+    def test_stops_on_its_own_clock_and_restores_the_runs(self):
+        conn = sqlite3.connect(":memory:")
+        cs.ensure_schema(conn, ("mx",))
+        run = self.run_for(conn, "2026-10-30")
+        main_budget = run.budget
+        client = mock.Mock(get_bytes=mock.Mock(side_effect=AssertionError("no fetch")))
+        self.assertEqual(g.read_backlog(run, client, mock.Mock(exhausted=lambda: True)), 0)
+        self.assertIs(run.budget, main_budget)
+        self.assertTrue(run.stopped)
 
 
 class SeatChanges(unittest.TestCase):

@@ -117,10 +117,12 @@ PURPOSE_CHARS = amendtext.TEXT_CHARS   # a whole operative part (or amendment) i
 
 _KEY = re.compile(r"^camera-vs(?P<leg>\d+)_(?P<sed>\d+)_\d+$")
 _DDL = re.compile(r"\b(?:DDL|PDL|DOC|C\.)\s*n\.?\s*0*(?P<n>\d+)", re.I)
-_AMD_NUM = r"\d+(?:-[a-z]+)*(?:\.\d+(?:-[a-z]+)*)+"
-_AMEND = re.compile(r"^(?:Identici\s+)?(?:emendament[oi]|articol[oi]\s+aggiuntiv[oi]|subemendament[oi])\s+"
-                    r"(?:n\.\s*)?(?P<num>{0})".format(_AMD_NUM), re.I)
-_ODG = re.compile(r"^Ordine del giorno n\.\s*9/0*(?P<act>\d+)[^/]*/(?P<n>\d+)", re.I)
+_AMD_NUM = r"\d+(?:-[a-z]+)*(?:\.\d+(?:-[a-z]+)*)+|\d+(?:-[a-z]+)+-0\d+"
+_AMEND = re.compile(r"^(?:Identici\s+)?(?:emendament[oi](?:\s+premissiv[oi])?|articol[oi]\s+aggiuntiv[oi]|"
+                    r"subemendament[oi])\s+(?:n\.\s*)?(?P<num>{0})".format(_AMD_NUM), re.I)
+_ADDED_DASH = re.compile(r"^(?P<art>\d+(?:-[a-z]+)+)-(?P<n>0\d+)$")   # "1-ter-01": article 1-ter, added 01
+# "9/1060/R/10" (a bill sent back, 'R'), "9/T.U.384/1" (a consolidated text): the act and the item's number.
+_ODG = re.compile(r"^Ordine del giorno n\.\s*9/(?:T\.\s*U\.\s*)?0*(?P<act>\d+)[^/]*(?:/R)?/(?P<n>\d+)", re.I)
 _ODG_DOC = re.compile(r"^Ordine del giorno n\.\s*9/Doc\.\s*(?P<roman>[IVXLC]+)\s*,\s*n\.\s*0*(?P<num>\d+)"
                       r"\s*/\s*0*(?P<n>\d+)", re.I)
 _ATTO = re.compile(r"^(?P<kind>Mozione|Risoluzione) n\.\s*(?P<t>[16])-0*(?P<n>\d{1,5})\b", re.I)
@@ -155,14 +157,33 @@ _SIGNED = re.compile(r"^(?:\((?:[16]-\d{3,5}|\d+/)|9/\d)", re.M)     # "(1-00191
 # from the title's own "DDL/PDL n" or, when the title names none, from the bill the
 # vote was recorded under (it_divisions.bill_key '19/C.3118'); with neither, an
 # amendment is not read (its number alone is not unique).
-_SHORT_ACT = re.compile(r"^(?:DDL|PDL|DOC)\s+0*(?P<act>\d+)(?:-[A-Z]+)?(?:\s+E\s+ABB\.?)?\s+-\s+", re.I)
+_SHORT_ACT = re.compile(r"^(?:DDL|PDL|DOC)\s+0*(?P<act>\d+)(?:-[A-Z]+)?(?:\s+E\s+ABB?\.?)?\s+-\s+", re.I)
 _SHORT = re.compile(r"^(?P<code>EM|SUBEM|ART\.?\s*AGG\.?|ODG)\s+(?P<rest>\S.*)$")
 _SHORT_WORDS = {"EM": "Emendamento", "SUBEM": "Subemendamento", "ODG": "Ordine del giorno n."}
 _BILL_ACT = re.compile(r"(?:^|/)C\.\s*0*(?P<act>\d+)", re.I)
 
 
-def expand_short(title, bill_key=None):
-    """A short Camera title in the long form refs_of reads, or the title as it was."""
+# THE SHORT ORDERS OF THE DAY (13 November 2026). The open data also titles an
+# order of the day by its own number alone, the act only before it: "DDL 2809-A
+# - ODG 9/2 - Votazione Ordine del giorno 9/2" (read as order 2 of act 2 before),
+# "DDL 2420 - ODG N 2", "DDL 2384-A - ODG 2", "ODG /2225-A E ABB/1" (the 9
+# dropped), "ODG 9/DOC VIII, N 6/19" (the Camera's internal budget).
+_ODG_OWN_N = re.compile(r"^(?:9/|N\.?\s*)?(?P<n>\d+)(?=\s+-\s|\s*$)", re.I)
+_ODG_SHORT_DOC = re.compile(r"^9/DOC\.?\s*(?P<roman>[IVXLC]+)\s*,\s*N\.?\s*(?P<num>\d+)\s*/\s*(?P<n>\d+)", re.I)
+
+
+def bill_act(bill_key):
+    """The A.C. number of a store bill key ('19/C.3118' -> '3118'), or None."""
+    b = _BILL_ACT.search(str(bill_key or ""))
+    return b.group("act") if b else None
+
+
+def expand_short(title, bill_key=None, context_act=None):
+    """A short Camera title in the long form refs_of reads, or the title as it was.
+
+    The act is the title's own; else the one the sitting's earlier votes named
+    for the bill under examination (context_act, see context_acts); else the
+    bill the vote was recorded under."""
     t = " ".join((title or "").split())
     act = None
     m = _SHORT_ACT.match(t)
@@ -174,23 +195,99 @@ def expand_short(title, bill_key=None):
     code = re.sub(r"[\s.]", "", s.group("code").upper())
     word = _SHORT_WORDS.get(code, "Articolo aggiuntivo")
     rest = s.group("rest")
-    if act is None and bill_key:
-        b = _BILL_ACT.search(str(bill_key))
-        act = b.group("act") if b else None
-    return "{0} {1}{2}".format(word, rest, " DDL n. {0}".format(act) if act and code != "ODG" else "")
+    act = act or context_act or bill_act(bill_key)
+    if code == "ODG":
+        d = _ODG_SHORT_DOC.match(rest)
+        if d:
+            return "{0} 9/Doc. {1}, n. {2}/{3}".format(word, d.group("roman"), d.group("num"), d.group("n"))
+        if rest.startswith("/"):
+            rest = "9" + rest
+        own = _ODG_OWN_N.match(rest)
+        if own:
+            if not act:
+                return title
+            rest = "9/{0}/{1}{2}".format(act, own.group("n"), rest[own.end():])
+        return "{0} {1}".format(word, rest)
+    return "{0} {1}{2}".format(word, rest, " DDL n. {0}".format(act) if act else "")
 
 
-def refs_of(title, key, bill_key=None):
+# THE SITTING'S BILL (13 November 2026). 3,602 short amendment votes name no act
+# ("EM 1.7 - Votazione"), and the bill they are recorded under is missing for
+# 788 of them and, at a bill's edges, sometimes the neighbouring bill (sitting
+# 714: "EM 1.7" to "EM 1.51" sit between "PDL 2225-A E ABB - EM 1.6" and
+# 2225's own orders of the day, recorded under 2628). The sitting's own titles
+# say which bill is under examination: the act the nearest earlier vote named,
+# until a final vote (a bill's own title) closes it. Measured on the store of 13
+# November 2026: where both exist they agree on every one of the 2,392 votes
+# already read, and the context names an act for 693 of the 788 without one.
+_NAMED = re.compile(r"^(?:EM|SUBEM|ART\.?\s*AGG|ODG|ARTICOL[OI]|DDL|PDL|DOC|Emendament|Identic|Articol|"
+                    r"Subemendament|Ordine del giorno|Ordini del giorno|Mozione|Risoluzione|MOZ|RIS|Tab)\b", re.I)
+_ODG_ACT = re.compile(r"^(?:ODG|Ordine del giorno n\.)\s*9/(?:T\.\s*U\.\s*)?0*(?P<act>\d+)"
+                      r"(?:-[A-Z]+)?(?:\s+E\s+ABB?\.?)?(?:-[A-Z]+)?(?:/R)?/\d", re.I)   # never "9/2 - ..." (own number)
+
+
+def title_act(title):
+    """The A.C. number a vote's own title names, or None."""
+    t = " ".join((title or "").split())
+    for rx in (_SHORT_ACT, _ODG_ACT, _DDL_ONLY):
+        m = rx.match(t) if rx is not _DDL_ONLY else rx.search(t)
+        if m:
+            return str(int(m.group("act" if rx is not _DDL_ONLY else "n")))
+    return None
+
+
+def context_acts(rows):
+    """{division key: the act under examination} from a sitting's votes in order.
+
+    rows: (key, title) of the Camera's votes, any order. A vote whose title
+    names an act sets it; a vote whose title is none of the item codes (a
+    final vote on a bill, a procedural question) ends it."""
+    by_sed = {}
+    for key, title in rows:
+        m = re.match(r"^camera-vs(\d+)_(\d+)_(\d+)$", key or "")
+        if m:
+            by_sed.setdefault((m.group(1), m.group(2)), []).append((int(m.group(3)), key, title))
+    out = {}
+    for votes in by_sed.values():
+        act = None
+        for _, key, title in sorted(votes):
+            own = title_act(title)
+            if own:
+                act = own
+            elif not _NAMED.match((title or "").strip()):
+                act = None
+                continue
+            if act:
+                out[key] = act
+    return out
+
+
+def refs_of(title, key, bill_key=None, context_act=None):
     """The Camera identifiers a vote names: ['seduta 554', 'eme 7-bis.1 ac 2662'] etc., or []."""
     m = _KEY.match(key or "")
     if not m or int(m.group("leg")) != LEGISLATURE:
         return []
-    t = " ".join(expand_short(title, bill_key).split())
+    t = " ".join(expand_short(title, bill_key, context_act).split())
     sed = "seduta {0}".format(int(m.group("sed")))
     a = _AMEND.match(t)
     if a:
+        num = a.group("num").lower()
+        dash = _ADDED_DASH.match(num)
+        if dash:
+            num = "{0}.{1}".format(dash.group("art"), dash.group("n"))
         ddl = _DDL.search(t)
-        return [sed, "eme {0} ac {1}".format(a.group("num").lower(), int(ddl.group("n")))] if ddl else []
+        if ddl:
+            act = int(ddl.group("n"))
+        elif "(Doc." in t:
+            return []                     # an amendment to a document (Doc. XXII), not to a bill
+        else:
+            # "Emendamento 1.1 CASO ANTONIO (M5S)": the long title without its act
+            # (13 November 2026), which the sitting or the recorded bill gives.
+            act = context_act or bill_act(bill_key)
+            if not act:
+                return []
+            act = int(act)
+        return [sed, "eme {0} ac {1}".format(num, act)]
     d = _ODG_DOC.match(t)
     if d:
         return [sed, "odgdoc {0}/{1}/{2}".format(roman(d.group("roman")), int(d.group("num")),
@@ -528,10 +625,14 @@ class ItalyReader(amendtext.Reader):
             "OR title LIKE 'PDL % - SUBEM %' OR title LIKE 'DDL % - ART AGG %' OR title LIKE 'PDL % - ART AGG %' "
             "OR title LIKE 'DDL % - ODG %' OR title LIKE 'PDL % - ODG %') "
             "ORDER BY date DESC, division_key DESC")
-        return [dict(zip(("key", "date", "title", "areas", "bill_key"), r)) for r in rows]
+        out = [dict(zip(("key", "date", "title", "areas", "bill_key"), r)) for r in rows]
+        ctx = context_acts(conn.execute("SELECT division_key, title FROM it_divisions WHERE chamber='camera'"))
+        for row in out:
+            row["context_act"] = ctx.get(row["key"])
+        return out
 
     def refs(self, row):
-        return refs_of(row.get("title"), row.get("key"), row.get("bill_key"))
+        return refs_of(row.get("title"), row.get("key"), row.get("bill_key"), row.get("context_act"))
 
     def _page(self, sed):
         if sed not in self._pages:

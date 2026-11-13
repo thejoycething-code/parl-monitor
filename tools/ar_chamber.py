@@ -110,6 +110,13 @@ MAX_PDFS = 6              # versiones taquigráficas read in one weekly run, at 
 # speeches step reads back SPEECH_LOOKBACK_DAYS instead; a sitting already read is
 # only re-stamped (due()), so the wider window costs no request.
 SPEECH_LOOKBACK_DAYS = 60
+# THIS YEAR AND LAST (13 November 2026: the all-countries audit found 2 speeches
+# stored). The 60-day window began with the reader in late October, so the 2026
+# sittings before mid-September (11 with roll calls, February to August) were never
+# read, and the history backfill walks forward from 2010. The weekly now reaches back
+# to 1 January of the year before, newest first, MAX_PDFS a run, so the current and
+# previous year fill within weeks; a sitting read once is only re-stamped (due()).
+SPEECH_YEARS_BACK = 1
 # What a sitting's record was read with: a read by an older reader (or none) is read
 # again. 'vt-2' reads the older layout too (SUMARIO, an item's number on its own line,
 # "Sr. Senador Pichetto. –"): every record before about 2011 read as 0 contributions.
@@ -274,7 +281,9 @@ def sittings(run, since=None):
         if date and url and date >= since and (not run.until or date <= run.until):
             out.append((date, url, (r.get("TIPO DE SESION") or "").strip(),
                         (r.get("NRO DE REUNION") or "").strip()))
-    return sorted(set(out))
+    # Newest first: with MAX_PDFS a run, the latest sittings come before the
+    # year-and-more of unread ones behind them.
+    return sorted(set(out), reverse=True)
 
 
 def due(conn, doc_id, date, today):
@@ -286,11 +295,13 @@ def due(conn, doc_id, date, today):
 
 
 def speech_since(run):
-    """The weekly's window, widened to SPEECH_LOOKBACK_DAYS (the record comes late);
-    an explicit earlier --since (the history backfill) stands."""
-    back = (datetime.date.fromisoformat(run.today)
-            - datetime.timedelta(days=SPEECH_LOOKBACK_DAYS)).isoformat()
-    return min(run.since, back)
+    """The weekly's window, widened to SPEECH_LOOKBACK_DAYS (the record comes late)
+    and to 1 January of the year before (SPEECH_YEARS_BACK); an explicit earlier
+    --since (the history backfill) stands."""
+    today = datetime.date.fromisoformat(run.today)
+    back = (today - datetime.timedelta(days=SPEECH_LOOKBACK_DAYS)).isoformat()
+    floor = "{0}-01-01".format(today.year - SPEECH_YEARS_BACK)
+    return min(run.since, back, floor)
 
 
 def speeches(run):

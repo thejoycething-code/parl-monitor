@@ -25,3 +25,21 @@ class GrepLinesTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_grep_hits_long_line_prints_each_match_in_context():
+    import re
+    p = ph
+    line = "a" * 5000 + '"/api/search/record"' + "b" * 5000 + '"/api/norms"'
+    hits = p.grep_hits(re.compile(r"/api/[a-z/]+"), line, 120)
+    assert len(hits) == 2
+    assert "/api/search/record" in hits[0] and len(hits[0]) < 140
+    assert p.grep_hits(re.compile("zzz"), line, 120) == []
+    assert p.grep_hits(re.compile("short"), "a short line", 120) == ["a short line"]
+
+
+def test_links_include_script_src():
+    p = ph
+    body = b'<script src="main.abc.js"></script><a href="/x">x</a>'
+    got = p.links("https://legispan.example/", body)
+    assert "https://legispan.example/main.abc.js" in got

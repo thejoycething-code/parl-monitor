@@ -52,7 +52,12 @@ import re
 from src import amendtext
 
 FEED = "do-amendment-text"
-DOCS = "https://www.diputadosrd.gob.do/sil/api/sesion/documentos?page=1&id={0}&periodoId=2761"
+DOCS = "https://www.diputadosrd.gob.do/sil/api/sesion/documentos?page=1&id={0}&periodoId={1}"
+# The SIL's periodoId for the session's period (tools/do_rollcalls.PERIODS).
+# Until 13 November 2026 every request asked for 2761 (2024-2028); the
+# 2020-2024 votes (PR #641) need their own period's id.
+PERIOD_IDS = {"2024-2028": 2761, "2020-2024": 2760}
+DEFAULT_PERIOD_ID = 2761
 DOC_URL = "https://s-sil.camaradediputados.gob.do:8095/ReportesGenerales/VerDocumento?documentoId={0}"
 # A vote on modifications read out or proposed (not "con sus modificaciones",
 # a group voted with modifications already decided; not the Senate's
@@ -221,10 +226,13 @@ class DominicanReader(amendtext.Reader):
 
     def candidates(self, conn):
         out = []
-        for r in conn.execute("SELECT division_key, session_id, number, date, motion, yes, no, areas "
-                              "FROM do_divisions WHERE motion LIKE '%modificaci%' "
-                              "ORDER BY date DESC, division_key DESC"):
-            d = dict(zip(("key", "session_id", "number", "date", "motion", "yes", "no", "areas"), r))
+        for r in conn.execute("SELECT d.division_key, d.session_id, d.number, d.date, d.motion, "
+                              "d.yes, d.no, d.areas, s.period FROM do_divisions d "
+                              "LEFT JOIN do_sessions s ON s.session_id = d.session_id "
+                              "WHERE d.motion LIKE '%modificaci%' "
+                              "ORDER BY d.date DESC, d.division_key DESC"):
+            d = dict(zip(("key", "session_id", "number", "date", "motion", "yes", "no", "areas",
+                          "period"), r))
             if not CANDIDATE.search(d["motion"] or "") or SENATE.search(d["motion"] or "") \
                     or AGENDA.search(d["motion"] or ""):
                 continue
@@ -237,10 +245,11 @@ class DominicanReader(amendtext.Reader):
             return []
         return ["sesion {0}".format(row["session_id"]), "votación {0}".format(row["number"])]
 
-    def _acta(self, session_id):
+    def _acta(self, session_id, period=None):
         if session_id in self._actas:
             return self._actas[session_id]
-        listing = self.client.get_json(DOCS.format(session_id), FEED, "sesion-docs-{0}".format(session_id))
+        listing = self.client.get_json(DOCS.format(session_id, PERIOD_IDS.get(period, DEFAULT_PERIOD_ID)),
+                                       FEED, "sesion-docs-{0}".format(session_id))
         doc = acta_doc(listing)
         got = (None, None)
         if doc:
@@ -253,7 +262,7 @@ class DominicanReader(amendtext.Reader):
 
     def fetch(self, row, refs):
         try:
-            doc, text = self._acta(row["session_id"])
+            doc, text = self._acta(row["session_id"], row.get("period"))
         except Exception as exc:                        # noqa: BLE001
             return amendtext.unreadable(refs, "{0}: {1}".format(type(exc).__name__, str(exc)[:160]))
         if not doc:

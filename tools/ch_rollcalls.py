@@ -87,7 +87,7 @@ import zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import ch_store, db, drain, filter as filt  # noqa: E402
+from src import ch_sr_bulletin as srb, ch_store, db, drain, filter as filt  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 
@@ -112,6 +112,12 @@ BUDGET_S = drain.DEFAULT_S
 # is marked complete and never fetched again. The Staenderat's Herbstsession
 # 2026 spreadsheet was up a week after the session closed.
 SESSION_GRACE_DAYS = 21
+# The Staenderat publishes its vote spreadsheets from the Fruehjahrssession
+# 2022 (docs/switzerland-scope.md); before that only the Amtliches Bulletin's
+# PDF protocols. An earlier session is not asked for a sheet: until 13
+# November 2026 the 51st legislature's 2019-2021 sessions asked every run,
+# recorded "not published" each time and so could never be marked complete.
+SR_SHEETS_FROM = "2022-02-01"
 # Migration is collated, never campaigned (src/partner.py HIDDEN_AREAS).
 HIDDEN_AREAS = (11,)
 
@@ -600,6 +606,11 @@ def sr_spellings(session_name):
     return []
 
 
+def sr_sheet_expected(session):
+    """True when the Staenderat publishes a spreadsheet for this session's era."""
+    return bool(session.get("start")) and session["start"] >= SR_SHEETS_FROM
+
+
 # --- divisions ---------------------------------------------------------------------
 
 def classify_own(tax, d):
@@ -1003,6 +1014,94 @@ def pull_sr_session(conn, client, tax, session, today, cache, log=print):
     return new, gaps, True
 
 
+# --- Staenderat, spring 2014 to winter 2021: the Bulletin's vote protocols ----------
+
+def _sr_history(client):
+    """MemberCouncilHistory's Staenderat mandates since 2014, read once a run
+    (kept on the run's client)."""
+    if getattr(client, "_sr_history", None) is None:
+        client._sr_history = srb.History(fetch_all(client, odata_url(
+            "MemberCouncilHistory", srb.HISTORY_FILTER), "sr-history"))
+    return client._sr_history
+
+
+def pdf_text(blob):
+    import pypdf
+    return "\n".join(page.extract_text() or "" for page in pypdf.PdfReader(io.BytesIO(blob)).pages)
+
+
+def pull_sr_bulletin_session(conn, client, tax, session, today, budget=None, log=print,
+                             history=None):
+    """Every name-list Staenderat vote of a session before spring 2022, with
+    every member's position (src/ch_sr_bulletin.py). Returns (new, gaps,
+    finished): finished is False when the listing failed or the budget ran
+    out, so the session is asked again on the next run."""
+    try:
+        listing = srb.votes(fetch_all(client, odata_url(
+            "Transcript", srb.transcript_filter(session["id"]), srb.TRANSCRIPT_FIELDS),
+            "sr-transcript-{0}".format(session["id"])))
+        history = history or _sr_history(client)
+    except (FetchError, ValueError) as exc:
+        _gap(conn, today, "sr bulletin {0}: {1}".format(session["name"], exc))
+        log("  [gap] SR Bulletin, {0}: {1}".format(session["name"], str(exc)[:70]))
+        return 0, 1, False
+    have = {k for (k,) in conn.execute(
+        "SELECT division_key FROM ch_divisions WHERE council='SR' AND session_id=? AND "
+        "COALESCE(positions, 0) > 0", (session["id"],))}
+    new = gaps = 0
+    leg = int(session.get("period") or 0)
+    for v in listing:
+        key = "sr-{0}".format(v["vote_id"])
+        if not v["named"] or key in have:
+            continue
+        if budget is not None and budget.exhausted():
+            log(budget.disclose("SR protocols", new))
+            conn.commit()
+            return new, gaps, False
+        url = srb.PDF_URL.format(leg, v["vote_id"])
+        try:
+            # A protocol is ~550 KB of embedded fonts for one page of names:
+            # not archived, its URL is the provenance (as for the Gazettes).
+            p = srb.parse_protocol(pdf_text(client.get_bytes(url, FEED, key, archive=False)))
+        except FetchError as exc:
+            _gap(conn, today, "sr protocol {0}: {1}".format(url, exc))
+            gaps += 1
+            continue
+        except Exception as exc:                          # noqa: BLE001 - a bad PDF is a gap
+            _gap(conn, today, "sr protocol {0}: unreadable ({1})".format(url, str(exc)[:100]))
+            gaps += 1
+            continue
+        positions, unknown = [], []
+        for name, pos, canton in p["members"]:
+            m = history.resolve(name, canton, v["date"] or p["date"])
+            if m is None:
+                unknown.append("{0} ({1})".format(name, canton))
+                continue
+            store_member(conn, {"person_number": m["person_number"], "first_name": m["first_name"],
+                                "last_name": m["last_name"], "canton": m["canton"]}, today)
+            positions.append({"person_number": m["person_number"], "position": pos,
+                              "parl_group": m["parl_group"], "canton": m["canton"]})
+        t = p["totals"]
+        d = {"key": key, "council": "SR", "vote_id": v["vote_id"], "session_id": session["id"],
+             "date": v["date"] or p["date"], "business_id": v["business_id"],
+             "short_number": (ch_store.short_number(v["business_id"]) if v["business_id"]
+                              else p["short_number"]),
+             "draft_title": p["draft"], "subject": p["subject"],
+             "meaning_yes": p["meaning_yes"], "meaning_no": p["meaning_no"],
+             "yes": t.get("Ja"), "no": t.get("Nein"), "abstain": t.get("Enthaltung"),
+             "absent": (None if "Entschuldigt" not in t and "Nicht teilgenommen" not in t
+                        else t.get("Entschuldigt", 0) + t.get("Nicht teilgenommen", 0)),
+             "counts_from": "published"}
+        store_division(conn, tax, d, today)
+        store_positions(conn, key, positions)
+        if unknown:
+            _gap(conn, today, "sr {0}: no PersonNumber for {1}".format(key, "; ".join(unknown)))
+            gaps += 1
+        conn.commit()
+        new += 1
+    return new, gaps, True
+
+
 # --- the run -----------------------------------------------------------------------
 
 def derive_division_areas(conn, tax):
@@ -1034,7 +1133,15 @@ def backfill_positions(conn, client, today, sessions, cache, log=print, budget=N
     todo = ([r for r in rows if on_our_ground(json.loads(r[4] or "[]"))]
             + [r for r in rows if not on_our_ground(json.loads(r[4] or "[]"))])
     names = SrNames(conn)
-    by_id = {s["id"]: s for s in sessions}
+    # Every session the store knows, not only this run's legislature: the
+    # history backfill (--period 51, 24 October 2026) stored the Spring and
+    # Summer 2022 Staenderat votes and ran out of time before their
+    # positions, and the weekly (current legislature) then could not find
+    # their sheets and recorded all 250 as "not in its session sheet" every
+    # week (13 November 2026).
+    by_id = {sid: {"id": sid, "name": name} for sid, name in
+             conn.execute("SELECT session_id, name FROM ch_sessions")}
+    by_id.update({s["id"]: s for s in sessions})
     filled = gaps = 0
     for key, council, vote_id, session_id, _areas in todo:
         if limit is not None and filled >= limit:
@@ -1090,7 +1197,8 @@ def session_counts(conn, today, sessions, sr_found, nr_gaps):
         done = None
         ended = s["end"] and (datetime.date.fromisoformat(today) -
                               datetime.date.fromisoformat(s["end"])).days > SESSION_GRACE_DAYS
-        sr_needed = bool(sr_spellings(s["name"]))
+        sr_needed = bool(sr_spellings(s["name"])) and (sr_sheet_expected(s) or
+                                                      (s["start"] or "") >= srb.PDF_FROM)
         if ended and s["id"] not in nr_gaps and (sr_found.get(s["id"]) or not sr_needed):
             done = today
         conn.execute("UPDATE ch_sessions SET nr_votes=?, sr_votes=?, "
@@ -1118,7 +1226,18 @@ def pull_divisions(conn, client, tax, today, sessions, log=print, budget=None):
         if g:
             nr_gap_ids.add(s["id"])
         sr_note = "no Staenderat sitting"
-        if sr_spellings(s["name"]):
+        if sr_spellings(s["name"]) and not sr_sheet_expected(s):
+            if (s["start"] or "") >= srb.PDF_FROM:
+                n_sr, g, found = pull_sr_bulletin_session(conn, client, tax, s, today, budget=budget,
+                                                          log=log)
+                sr_new += n_sr
+                gaps += g
+                sr_found[s["id"]] = found
+                sr_note = "{0} new SR from the Bulletin's protocols{1}".format(
+                    n_sr, "" if found else " (not finished)")
+            else:
+                sr_note = "no Staenderat names before spring 2014"
+        elif sr_spellings(s["name"]):
             n_sr, g, found = pull_sr_session(conn, client, tax, s, today, cache, log=log)
             sr_new += n_sr
             gaps += g

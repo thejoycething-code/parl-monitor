@@ -333,7 +333,7 @@ class ArgentinaSpeechesWindowTests(unittest.TestCase):
     def test_window_reaches_the_late_record(self):
         run = Recorder("ar", store())
         run.today, run.since = "2026-10-24", "2026-10-03"
-        self.assertEqual(self.ar.speech_since(run), "2026-08-25")    # 24 September is in
+        self.assertEqual(self.ar.speech_since(run), "2025-01-01")    # this year and last
         run.since = "2010-01-01"
         self.assertEqual(self.ar.speech_since(run), "2010-01-01")    # the backfill's stands
 
@@ -369,7 +369,9 @@ class ArgentinaSpeechesWindowTests(unittest.TestCase):
         run, asked, logs, conn = self.run_with("2026-10-03")
         self.assertEqual(len(asked), 1 + self.ar.MAX_PDFS)
         self.assertTrue(any("next run" in ln for ln in logs))
-        self.assertEqual(cs.read_state(conn, "ar", "senado/2026-09-01/1"), (self.ar.VT_READER, "read"))
+        # newest first: the latest sittings are read, the oldest wait for the next run
+        self.assertEqual(cs.read_state(conn, "ar", "senado/2026-09-08/8"), (self.ar.VT_READER, "read"))
+        self.assertEqual(cs.read_state(conn, "ar", "senado/2026-09-01/1")[1], None)
         run, asked, logs, conn = self.run_with("2010-01-01")            # the history backfill
         self.assertEqual(len(asked), 1 + 8)
 

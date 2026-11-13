@@ -310,11 +310,31 @@ class RunTests(PdfStandIn):
 
     def test_no_link_and_404(self):
         r, inner, *_ = run(full_site(**{WWW: fx("home_no_link.html")}))
-        self.assertEqual((inner.asked, r["verdict"]), ([WWW], "not-found"))
+        # the sessions page is the second hop (13 November 2026); a 404 there stops it
+        self.assertEqual((inner.asked, r["verdict"]), ([WWW, hca.SESIONES], "not-found"))
         pages = full_site()
         del pages[LISTING]
         r, inner, *_ = run(pages)
         self.assertEqual(r["verdict"], "not-found")
+
+    def test_the_sessions_page_names_the_listing(self):
+        sessions = ('<html><body><a href="/sesiones/versiones/">Versiones taquigr&aacute;ficas</a>'
+                    '<a href="{0}">Actas de votaci&oacute;n</a></body></html>').format(LISTING)
+        r, inner, *_ = run(full_site(**{WWW: fx("home_no_link.html"), hca.SESIONES: sessions}))
+        self.assertEqual(inner.asked[:3], [WWW, hca.SESIONES, LISTING])
+        self.assertEqual(r["listing_url"], LISTING)
+        self.assertEqual(len(r["sesiones_links"]), 2)
+
+    def test_the_tramite_parlamentario_is_measured(self):
+        tp = hca.WWW + "secparl/dsecretaria/s_t_parlamentario/tp.html?periodo=144&numero=135"
+        home = ('<html><body><a href="/secparl/dsecretaria/s_t_parlamentario/tp.html?periodo=144'
+                '&amp;numero=135">Trámite Parlamentario</a></body></html>')
+        bulletin = "<p>Expediente 5346-D-2026 ...</p><p>7001-D-2026 y 12-PE-2026</p>"
+        r, inner, *_ = run({hca.WWW: home, tp: bulletin})
+        self.assertEqual(inner.asked[-1], tp)
+        self.assertEqual(r["tramite"]["expedientes"], 3)
+        self.assertEqual(r["tramite"]["numero"], "135")
+        self.assertIn("dip/7001-D-2026", r["tramite"]["sample"])
 
     def test_a_script_listing_is_unparsed(self):
         r, inner, *_ = run(full_site(**{LISTING: fx("listing_script.html")}))

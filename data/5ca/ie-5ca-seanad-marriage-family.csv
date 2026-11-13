@@ -49,6 +49,7 @@ Pat Casey (Fianna Fáil) - Labour Panel,,,1,,,,no evidence,,0,,No recorded activ
 Patricia Stephenson (Social Democrats) - Labour Panel,,,1,,,,no evidence,,0,,No recorded activity on this area,Social Democrats,Labour Panel
 Paul Daly (Fianna Fáil) - Agricultural Panel,,,1,,,,no evidence,,0,,No recorded activity on this area,Fianna Fáil,Agricultural Panel
 Pauline Tully (Sinn Féin) - Cultural and Educational Panel,,,1,,,,no evidence,,0,,No recorded activity on this area,Sinn Féin,Cultural and Educational Panel
+Ray McAdam (Fine Gael) - Cultural and Educational Panel,,,1,,,,no evidence,,0,,No recorded activity on this area,Fine Gael,Cultural and Educational Panel
 Robbie Gallagher (Fianna Fáil) - Labour Panel,,,1,,,,no evidence,,0,,No recorded activity on this area,Fianna Fáil,Labour Panel
 Rónán Mullen (Independent) - National University of Ireland,,,1,,,,no evidence,,0,,No recorded activity on this area,Independent,National University of Ireland
 Sarah O'Reilly (Aontú) - Agricultural Panel,,,1,,,,no evidence,,0,,No recorded activity on this area,Aontú,Agricultural Panel
@@ -58,5 +59,5 @@ Teresa Costello (Fianna Fáil) - Agricultural Panel,,,1,,,,no evidence,,0,,No re
 Tom Clonan (Independent) - University of Dublin,,,1,,,,no evidence,,0,,No recorded activity on this area,Independent,University of Dublin
 Victor Boyhan (Independent) - Agricultural Panel,,,1,,,,no evidence,,0,,No recorded activity on this area,Independent,Agricultural Panel
 Joe Flaherty (Fianna Fáil) - Nominated by the Taoiseach [SPEECH READING],,,,1,,,"a reading of a speech's matched passage (stance pass, automatic, not signed off), 6 months ago",thin (only 1 evidence item on record),1,,"2026-05-19 SPEECH (passage) An tOrd Gnó - Order of Business: ""The Senator is an insult to women. If she had her way, we would have a marriage bar. We would not ha"" [stance pass -1: Attacks a colleague as hostile to women, invoking same-sex marriage approvingly, which leans against CitizenGO's marriag; automatic, not signed off]",Fianna Fáil,Nominated by the Taoiseach
-"Totals - 59 sitting decision-makers (0 former listed, not counted)",0,0,58,1,0,,,,,,,,
+"Totals - 60 sitting decision-makers (0 former listed, not counted)",0,0,59,1,0,,,,,,,,
 "NO SIGNED READINGS for Marriage family: 0 drafted, 0 signed. No member is placed; every row sits at 0 and the sheet is an evidence list. Sign readings in the sign-off guide to fill the columns. Rows marked [SPEECH READING] are placed by the stance pass's AUTOMATIC readings of the member's own speeches or questions (src/stance_pass.py, the free session judge, not signed off), only where no signed reading places them.",,,,,,,,,,,,,

@@ -53,6 +53,15 @@ ROBOTS_5XX_WAIT = 5.0
 ROBOTS_HOST_BUDGET = 150.0     # at most 2.5 minutes per host, all attempts
 ROBOTS_MIN_ATTEMPT = 5.0       # no attempt with less time left than this
 ROBOTS_CACHE_MAX_AGE = 24 * 3600.0   # RFC 9309 2.4: never older than 24 h
+# RFC 9309 2.3.1.4: a robots.txt unreachable "for a reasonably long period of
+# time (for example, 30 days)" MAY be read as unavailable (2.3.1.3: no rules).
+# 13 November 2026 (Chris): segLegis's robots.txt (sistemas.asamblea.gob.pa)
+# answered HTTP 500 from 12 October; the file had no rules before it broke.
+# The first day each host was found unreachable is kept in a small ledger
+# committed with data/ (UNREACHABLE_LEDGER beside data/robots-cache), and a
+# good read removes the host from it.
+ROBOTS_LONG_UNREACHABLE_DAYS = 30
+UNREACHABLE_LEDGER = "robots-unreachable.json"
 AUTO = object()                # cache_dir: data/robots-cache beside data/raw
 
 DISALLOW_ALL = "User-agent: *\nDisallow: /\n"
@@ -124,6 +133,59 @@ def _save_cache(cache_dir, scheme, host, text, status, now):
         os.replace(tmp, path)
     except OSError:
         pass        # the cache is a convenience; never fail a run on it
+    # A host that answered (2xx, or a 4xx: no rules) is no longer unreachable.
+    _ledger_clear(cache_dir, scheme, host)
+
+
+def unreachable_ledger_path(cache_dir):
+    """data/robots-unreachable.json beside data/robots-cache (committed with
+    data/, unlike the cache, so the first day a host failed survives a fresh
+    clone)."""
+    return os.path.join(os.path.dirname(os.path.normpath(cache_dir)), UNREACHABLE_LEDGER)
+
+
+def _ledger_load(cache_dir):
+    try:
+        with open(unreachable_ledger_path(cache_dir), encoding="utf-8") as fh:
+            got = json.load(fh)
+        return got if isinstance(got, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def _ledger_save(cache_dir, ledger):
+    path = unreachable_ledger_path(cache_dir)
+    try:
+        tmp = path + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as fh:
+            json.dump(ledger, fh, indent=1, sort_keys=True)
+            fh.write("\n")
+        os.replace(tmp, path)
+    except OSError:
+        pass
+
+
+def _ledger_clear(cache_dir, scheme, host):
+    ledger = _ledger_load(cache_dir)
+    if ledger.pop("{0}://{1}".format(scheme, host), None) is not None:
+        _ledger_save(cache_dir, ledger)
+
+
+def _ledger_note(cache_dir, scheme, host, reason, now):
+    """Record today's failure; return the days since the first one."""
+    key = "{0}://{1}".format(scheme, host)
+    ledger = _ledger_load(cache_dir)
+    today = time.strftime("%Y-%m-%d", time.gmtime(now))
+    entry = ledger.get(key) if isinstance(ledger.get(key), dict) else {}
+    first = entry.get("first") or today
+    ledger[key] = {"first": first, "last": today, "reason": str(reason)[:120]}
+    _ledger_save(cache_dir, ledger)
+    try:
+        t0 = time.mktime(time.strptime(first, "%Y-%m-%d"))
+        t1 = time.mktime(time.strptime(today, "%Y-%m-%d"))
+    except ValueError:
+        return 0
+    return int(round((t1 - t0) / 86400.0))
 
 
 def _load_cache(cache_dir, scheme, host, now):
@@ -285,6 +347,14 @@ def read_robots(client, scheme, host, feed, log=print, budget=None, cache_dir=AU
             log("  {0}: robots.txt unreachable ({1}); using the copy read {2:.1f} h ago "
                 "(RFC 9309 2.4: under 24 h)".format(host, last, age / 3600.0))
             return text, None
+        days = _ledger_note(cache_dir, scheme, host, last, wall())
+        if days >= ROBOTS_LONG_UNREACHABLE_DAYS:
+            # RFC 9309 2.3.1.4: unreachable for 30 days or more, so read as
+            # unavailable (2.3.1.3): no rules. Logged every run, so the log
+            # says why the host is being read again.
+            log("  {0}: robots.txt unreachable ({1}) for {2} days; read as unavailable, "
+                "no rules (RFC 9309 2.3.1.4: 30 days)".format(host, last, days))
+            return "", None
     return DISALLOW_ALL, ("robots.txt for {0} unreachable ({1}); host skipped until "
                           "it answers".format(host, last))
 

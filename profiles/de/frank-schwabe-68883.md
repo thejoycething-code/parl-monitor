@@ -9,16 +9,17 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68883`
 
-## Votes on our ground (4)
+## Votes on our ground (5)
 
-Recorded positions (4): “yes” 3, “no” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “yes” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+Recorded positions (5): “yes” 3, “no” 2.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “yes” 1; marriage and family: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 12 Nov 2026 | no | SPD (the Fraktion at the member's latest recorded vote, X6) | [Kindergeld beim Unterhaltsvorschuss nur zur Hälfte anrechnen](https://dserver.bundestag.de/btd/21/090/2109070.pdf) | marriage and family, tier 2 |
 | 8 Oct 2026 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 29 Jan 2026 | no | SPD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
@@ -31,18 +32,19 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (6)
+## Declared interests (7)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 |  | Gästeführer (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Castrop-Rauxel |  |  |  |
 |  | Mitglied des Kuratoriums (bis Juni 2025), Stiftung House of One - Bet- und Lehrhaus Berlin |  |  |  |
+|  | Mitglied des Stiftungsrates (ab 28.10.2026), Bundesstiftung zur Aufarbeitung der SED-Diktatur |  |  |  |
 |  | Mitglied des Stiftungsrates, Bürgerstiftung AGORA für die Region Ruhrgebiet |  |  |  |
 |  | Mitglied im Kammernetzwerk (ab 25.03.2025), Evangelische Kirche in Deutschland (EKD) |  |  |  |
 |  | Vorsitzender des Vorstandes, Deutsch-Türkisch-Griechischer Städtepartnerschaftsverein Castrop-Rauxel e.V. |  |  |  |
 | Einkommen im Jahr 2026 | Freiburger Kant-Weltbürger-Preis, Immanuel Kant-Stiftung |  | income level 3 |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 17 June 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 11 November 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 
