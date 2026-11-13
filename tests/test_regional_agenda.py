@@ -230,6 +230,44 @@ class CoreTest(unittest.TestCase):
         self.assertTrue(json.loads(row["areas"]))
 
 
+class RotationTest(unittest.TestCase):
+    """13 November 2026: Brazil's eleven assemblies after Rio and São Paulo
+    were never reached; the budget now goes to the least recently read."""
+
+    def test_the_least_recently_read_regions_go_first(self):
+        conn = store()
+        asked = []
+
+        def reader(code):
+            def r(client, ctx):
+                asked.append(code)
+                return ra.RegionRead([], [ra.window(ctx.today, ctx.until)], source="t")
+            return r
+        regions = {c: ra.region(c, reader(c)) for c in ("AA", "BB", "CC", "DD")}
+        for code, day in (("AA", "2026-11-07"), ("BB", "2026-10-31")):
+            ra.record_run(conn, "xx", code, day, "read")
+        ra.record_run(conn, "xx", "CC", "2026-11-07", "gap", note="time budget ran out")
+        ra.collect(conn, "xx", FakeClient({}), "2026-11-14", mod=fake_module(regions),
+                   log=lambda *a: None)
+        self.assertEqual(asked, ["CC", "DD", "BB", "AA"])
+
+    def test_named_regions_keep_the_order_asked(self):
+        conn = store()
+        ra.record_run(conn, "xx", "BB", "2026-11-07", "read")
+        self.assertEqual(ra.by_staleness(conn, "xx", ["BB", "AA"]), ["AA", "BB"])
+        asked = []
+
+        def r(code):
+            def f(client, ctx):
+                asked.append(code)
+                return ra.RegionRead([], [], source="t")
+            return f
+        ra.collect(conn, "xx", FakeClient({}), "2026-11-14",
+                   mod=fake_module({"AA": ra.region("A", r("AA")), "BB": ra.region("B", r("BB"))}),
+                   regions=["BB", "AA"], log=lambda *a: None)
+        self.assertEqual(asked, ["BB", "AA"])
+
+
 class ModulesTest(unittest.TestCase):
     """Every country module that exists declares its regions properly."""
 

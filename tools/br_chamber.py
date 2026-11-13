@@ -112,6 +112,7 @@ def author(run, pid):
 # questions' one-off backfill, src/chamber_store.QUESTIONS_FROM) is asked in
 # slices of at most WINDOW_DAYS, newest first.
 WINDOW_DAYS = 90
+SPEECH_WINDOW_DAYS = 31
 
 
 def windows(since, until, days=WINDOW_DAYS):
@@ -283,13 +284,27 @@ def speeches(run):
     from src.noise import fold
     # A past period's end (the history backfill's --until, 23 October 2026).
     until = getattr(run, "until", None) or run.today
-    try:
-        raw = run.client.get_text(LIST.format(_br(run.since), _br(until)), FEED,
-                                  "discursos-{0}-{1}".format(run.since, until), timeout=120)
-        listed = listed_speeches(raw)
-    except (FetchError, ValueError, SyntaxError) as exc:
-        run.gap("speech list since {0} unreadable: {1}".format(run.since, str(exc)[:100]))
+    # The list a month at a time, newest first (13 November 2026). The
+    # history backfill asked for all of 2026 in one request on 23 October;
+    # it failed twice (one attempt, 120 s) and no speech before 13 October
+    # was ever stored. A month is about 250 speeches and 300 KB; a window
+    # that fails is a gap and the others are still read.
+    listed = []
+    failed = 0
+    for start, end in windows(run.since, until, SPEECH_WINDOW_DAYS):
+        try:
+            raw = run.client.get_text(LIST.format(_br(start), _br(end)), FEED,
+                                      "discursos-{0}-{1}".format(start, end), timeout=120)
+            listed += listed_speeches(raw)
+        except (FetchError, ValueError, SyntaxError) as exc:
+            failed += 1
+            run.gap("speech list {0} to {1} unreadable: {2}".format(start, end, str(exc)[:100]))
+    if failed and not listed:
         return
+    # A speech is listed once, whatever window answered it.
+    seen = set()
+    listed = [sp for sp in listed if not ((sp["sessao"], sp["quarto"], sp["insercao"]) in seen
+                                          or seen.add((sp["sessao"], sp["quarto"], sp["insercao"])))]
     members = deputies(run.conn)
     ementas = {}
     sessions = {}
