@@ -352,9 +352,11 @@ recess: no bill since 14 August); a busy week adds a few splits and up to
 unreachable or refusing, or the host down), the website search below is
 read instead and one gap line says so.
 
-If ALMG confirms paging and lifts the Disallow lines, the date splitting
-and the number walk can give way to ordinary paging (`p=`), and the page
-size could be raised (`tp=`).
+ALMG lifted the Disallow lines on 10 November 2026 and asked us to page.
+Since 13 November the reader searches a week at a time and reads every page
+(`p=2, 3, ...`); the date splitting and the number walk are gone. Days the
+old walk left unfinished are searched again with paging. `tp=` (page size)
+and sorting are still not sent.
 
 ### ALMG (Minas Gerais): the website's bill search (fallback)
 
