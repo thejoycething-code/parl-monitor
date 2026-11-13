@@ -3550,7 +3550,7 @@
       "sha256": "59d87e796eb1507c4d38cf720474a540c02e868a5776a3357fcf5731efb78b24"
     },
     "2026-11-13": {
-      "bytes": 113155859,
+      "bytes": 113155903,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -3579,6 +3579,7 @@
         "de-agenda",
         "de-govdocs",
         "de-ministers",
+        "division",
         "do-rollcalls",
         "ec-rollcalls",
         "eu-texts",
@@ -3623,10 +3624,11 @@
         "us-states",
         "whatson"
       ],
-      "files": 2605,
+      "files": 2607,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-13T13:45:05Z",
-      "sha256": "a067aa0b243e72bb2e42ea24d839772d92f874b5c07874636423f91d21c08519"
+      "published_utc": "2026-11-13T14:00:08Z",
+      "sha256": "bd4a52afd4b5ac8f1fc77e98ebb333e6eb956e29947026cc79cb3ce0889e5307"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
