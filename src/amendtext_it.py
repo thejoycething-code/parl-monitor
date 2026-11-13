@@ -680,6 +680,17 @@ class ItalyReader(amendtext.Reader):
         except Exception as exc:                        # noqa: BLE001 - fail loud
             return amendtext.unreadable(refs, "Allegato A unavailable: {0}".format(str(exc)[:140]))
         via = None
+        if not found and ref.startswith("eme "):
+            # THE DROPPED ZERO (13 November 2026, probed on documenti.camera.it):
+            # the open data titles the Commission's amendment 1.1000 "EM 1.100"
+            # (sitting 625: only eme.1.1000._ac.2713-A printed; sitting 668:
+            # "EM 5.100", only 5.1000). Read on the vote's own sitting only, and
+            # said so in the label.
+            num, act = ref.split()[1], ref.split()[3]
+            longer = "eme {0}0 ac {1}".format(num, act)
+            if num.endswith("00") and longer in self._page(sed):
+                found = (sed, longer, self._page(sed)[longer], [(longer, self._page(sed)[longer])])
+                via = "dropped zero"
         if not found and not ref.startswith("eme "):
             try:
                 found = self._sparql(ref)
@@ -696,7 +707,10 @@ class ItalyReader(amendtext.Reader):
         label = ref + (" (part put to the vote: '{0}'; whole text read)".format(part.group(0).strip(" ,"))
                        if part else "")
         limit = PURPOSE_CHARS
-        if via:
+        if via == "dropped zero":
+            label += " (printed as {0}: the vote's title drops its last zero)".format(ident.split()[1])
+            via = None
+        elif via:
             label += " (text from {0}, latest version{1})".format(via, ", sitting {0}".format(s) if s else "")
         if ref.startswith("eme "):
             kind = "amendment"

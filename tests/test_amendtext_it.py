@@ -178,6 +178,30 @@ class StoreTests(unittest.TestCase):
                                "camera-vs19_714_010": []})
 
 
+class DroppedZeroTests(unittest.TestCase):
+    """"EM 1.100" is the Commission's 1.1000 (sitting 625, probed 13 November 2026)."""
+
+    def reader(self):
+        r = it.ItalyReader(None)
+        text = "Al comma 1, sostituire le parole: X con le seguenti: Y.\n1. 1000. La Commissione."
+        r._pages = {s: {} for s in range(600, 626)}
+        r._pages[625] = {"eme 1.1000 ac 2713": text}
+        return r
+
+    def test_the_longer_number_on_the_votes_own_sitting(self):
+        r = self.reader()
+        row = {"key": "camera-vs19_625_003", "title": "EM 1.100 - Votazione", "bill_key": "19/C.2713"}
+        lk = r.fetch(row, r.refs(row))
+        self.assertEqual(lk.status, "ok", lk.gap)
+        self.assertIn("printed as 1.1000", lk.texts[0]["label"])
+
+    def test_only_numbers_ending_in_00(self):
+        r = self.reader()
+        r._pages[625] = {"eme 1.10 ac 2713": "x"}
+        row = {"key": "camera-vs19_625_003", "title": "EM 1.1 - Votazione", "bill_key": "19/C.2713"}
+        self.assertEqual(r.fetch(row, r.refs(row)).status, "unreadable")
+
+
 class OperativePartTests(unittest.TestCase):
     """The purpose is the operative part, whole (17 October 2026)."""
 
