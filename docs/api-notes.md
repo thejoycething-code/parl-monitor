@@ -1816,3 +1816,18 @@ from the published raw archive):
 ## Argentina: the Boletín Oficial refuses the Mini, answers GitHub (13 November 2026)
 
 `www.boletinoficial.gob.ar` timed out at robots.txt from the Mac Mini on every Argentina weekly from 24 October 2026 (`<urlopen error timed out>`). A GitHub runner read robots.txt (200, 103 bytes) and `/seccion/primera` (200, 151 KB) on 13 November. `www.saij.gob.ar` answered the runner too, although it timed out once from the Mini on 31 October. datos.hcdn.gob.ar answered the Mini's one request a run on 29 and 31 October and refused it on 17 October and 7 November. The Argentina weekly now asks GitHub for a half (docs/argentina-scope.md, "Bills stale, Boletín blocked, two speeches").
+
+## Colombia: the Gaceta del Congreso on redjurista.com (13 November 2026)
+
+- `https://www.redjurista.com/Compilaciones2018/gacetasCongreso/<year>/gc_<NNNN>_<year>.pdf`:
+  IIS 10, keyless. HEAD gives Content-Length, Last-Modified, `Accept-Ranges: bytes`;
+  a missing number is a clean 404; the year folder's listing is 403. Range works
+  (`bytes=0-262143` and `bytes=-524288` both answer 206).
+- pypdf cannot read page 1 from the first 256 KB alone ("Invalid object in /Pages"):
+  the page tree and xref are at the end. Head plus the last 512 KB, concatenated,
+  read page 1 on all five issues tried (0.3 to 130 MB).
+- The Senate masthead is letter-spaced ("S E N A D O D E L A R E P Ú B L I C A");
+  running heads read "G aceta del Congreso" on even pages; "V otos" and
+  "Epiey ú" are pypdf's kerning splits.
+- `svrpubindc.imprenta.gov.co/senado/index.xhtml` timed out (http and https) from
+  the home line, 13 November 2026.
