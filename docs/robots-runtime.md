@@ -555,6 +555,7 @@ stored this week.
 | hr | www.sabor.hr | scraper | yes | allowed |
 | hu | www.parlament.hu/cgi-bin/web-api-pub/ | API | API | the W-API, keyed; registered with the Office of the National Assembly (see "Hungary's W-API") |
 | hu | www.parlament.hu/irom43/ (papers' PDFs, by tools/amendment_text.py --cc hu) | scraper | yes | robots.txt `Disallow:` (empty): allowed (read from the Mini, 20 October 2026) |
+| hu | www.parlament.hu/felicitas/api/query/ (the public votes pages' JSON, by tools/hu_felicitas.py) | scraper | yes | robots.txt `Disallow:` (empty): allowed (read from the Mini, 13 November 2026); no token; the Mini's address is exempt from the CAPTCHA |
 | ie | api.oireachtas.ie | API | no | API only |
 | it | dati.camera.it/sparql, dati.senato.it/sparql, service.opdm.openpolis.io | API | no | API only |
 | mx | sitl.diputados.gob.mx, gaceta.diputados.gob.mx | scraper | yes | unreachable from the laptop (see above) |
