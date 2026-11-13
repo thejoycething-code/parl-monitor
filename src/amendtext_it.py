@@ -338,6 +338,16 @@ _ALINEA = re.compile(r"\bpremessa\s+(?:della|alla)\s+parte\s+dispositiva\b", re.
 _DISPOSITIVE = re.compile(r"\b(?:dispositiv[oa]|impegn[oi]|IMP|CPV|capovers[oi])\b", re.I)
 
 
+_DISP_ITEM = re.compile(r"\bsul\s+capoverso\s+(?P<n>\d+|{0})\)?\s+della\s+parte\s+dispositiva\b".format(
+    "|".join(sorted(ORDINALS, key=len, reverse=True))), re.I)
+# the premises named first, then the paragraphs: "sulla premessa, ad eccezione dei capoversi", "PREMESSA RIF, NO CPV"
+_PREMISE_FIRST = re.compile(r"\b(?:sull[ae]\s+premess[ae]|limitat\w*\s+alla\s+premessa|PREMESSA\s+RIF)\s*,?\s+"
+                            r"(?:ad\s+eccezione|eccetto|NO\b|sui\s+capoversi|sul\s+capoverso)", re.I)
+# "sui capoversi diciottesimo, ventiaquattresimo (sic), ... della premessa": a misspelt ordinal breaks the list
+_PREMISE_PARAS = re.compile(r"\bsu[il]\s+capovers[oi]\b[^()]*?\bdell[ae]\s+premess[ae]\b", re.I)
+_DISPOSITIVE_WORD = re.compile(r"\bdispositiv|\bDISP\b", re.I)
+
+
 def vote_part(title):
     """What part of a motion or resolution a vote put: ('whole', []), ('premise', []),
     ('alinea', []), ('part', []) (named but not locatable: review only), ('items', [n, ...]) or ('except', [n, ...]), from the Camera's
@@ -351,6 +361,18 @@ def vote_part(title):
         return "alinea", []
     if _UNLOCATED.search(head):
         return "part", []
+    # PREMISE PARAGRAPHS BY NUMBER (13 November 2026). "sulla premessa, ad eccezione
+    # dei capoversi diciassettesimo ...", "sulle premesse, ad eccezione del capoverso
+    # diciottesimo", "MOZ 1-344 PREMESSA RIF, NO CPV 13": the numbers are premise
+    # paragraphs, never commitments, so the vote is on the premises (context only).
+    # With "e sul capoverso 2) della parte dispositiva" the commitment named there
+    # is what the vote decided.
+    disp = _DISP_ITEM.search(head)
+    if disp and _PREMISE.search(head[:disp.start()]):
+        n = disp.group("n").lower()
+        return "items", [int(n) if n.isdigit() else ORDINALS[n]]
+    if (_PREMISE_FIRST.search(head) or _PREMISE_PARAS.search(head)) and not _DISPOSITIVE_WORD.search(head):
+        return "premise", []
     m = _ITEMS.search(head) or _ITEMS_AFTER.search(head)       # "CPV 4", "al ventunesimo capoverso"
     nums = []
     if m:

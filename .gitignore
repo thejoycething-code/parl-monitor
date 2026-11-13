@@ -116,3 +116,6 @@ partner_site/statements.html
 partner_site/courts.html
 # The Committees page (src/committees_page.py, 26 Oct 2026): built every deploy
 partner_site/committees.html
+# The MCP's UK, devolved, US, Irish and Australian profiles, rebuilt before each
+# sync by tools/mcp_profiles.py (src/mcp_profiles.py). Never committed.
+data/mcp-profiles/

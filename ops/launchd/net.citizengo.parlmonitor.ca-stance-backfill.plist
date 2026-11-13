@@ -5,7 +5,8 @@
      the 22:00 day sweep and the 22:40/22:50 division watches, done before 01:40. Claude Code reads
      the sitting members' and senators' own speeches and written questions first, then everyone
      else's, newest first, in chunks of 60 while its 90 minutes allow, on the plan allowance of
-     Chris's claude.ai account, never the API; then rebuilds the federal 5CA sheets and publishes
+     Chris's claude.ai account, never the API; since 13 November 2026 the time left goes to the
+     other editions' stance pass (tools/stance_pass.py); then rebuilds the federal 5CA sheets and publishes
      the store. Mac Mini only: no GitHub workflow and no mini-check gate. Needs Claude Code
      installed and signed in (claude auth login).
      Install: cp to ~/Library/LaunchAgents, then

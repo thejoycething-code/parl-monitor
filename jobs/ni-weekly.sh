@@ -28,6 +28,11 @@ rc=0
   python3 tools/ni_classify.py --apply
 ) || rc=1
 python3 tools/ni_committees.py || rc=1
+# The Assembly's own words (13 November 2026): plenary speeches on our ground
+# from the Official Report's open data, the last 60 days' sittings not yet
+# read (tools/ni_speeches.py). Before this the store held none; the history
+# backfill owns the years before.
+python3 tools/ni_speeches.py --since-days 60 --budget-seconds 600 || rc=1
 python3 tools/dg_consultations.py --nation ni || rc=1
 python3 tools/devolved_score.py --nation ni --apply || rc=1
 python3 tools/devolved_5ca.py --nation ni || rc=1

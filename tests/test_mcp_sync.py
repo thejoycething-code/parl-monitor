@@ -83,6 +83,18 @@ class LatestSheetTests(unittest.TestCase):
         names = [r[6] for r in mcp_sync.fiveca_rows(self.dir)]
         self.assertEqual(names, ["Batters (C)"])
 
+    def test_the_eu_grid_is_a_sheet_with_its_placement_in_one_column(self):
+        # 13 November 2026: briefs/eu-5ca.csv was never synced, so the MCP had no EU sheet.
+        touch(self.dir, "eu-5ca.csv",
+              "Decision-Maker,Country,Group,Column,Comments,Evidence: x\n"
+              "Christine ANDERSON,Germany,ESN,++,,\n"
+              "Someone ELSE,France,Renew,-,MIXED RECORD,\n")
+        got = mcp_sync.latest_sheets(self.dir)
+        self.assertEqual(list(got), ["eu:ep-all-issues"])
+        rows = list(mcp_sync.fiveca_rows(self.dir))
+        self.assertEqual([(r[1], r[2], r[6], r[7]) for r in rows],
+                         [("eu", "ep", "Christine ANDERSON", "++"), ("eu", "ep", "Someone ELSE", "-")])
+
     def test_rows_carry_placement_and_every_column(self):
         touch(self.dir, "5ca-abortion-2026-10-20.csv",
               "Decision-Maker,++,+,0,-,--,Target (Y/N),Based on,Confidence,Evidence items,Comments\n"
@@ -106,6 +118,17 @@ class RepoFileTests(unittest.TestCase):
         touch(d, "samples/x.md", "# sample")
         self.assertEqual([r[:3] for r in mcp_sync.profile_rows(d)],
                          [("de", "de/aaron-valent-68944.md", "Aaron Valent")])
+
+    def test_profiles_come_from_the_repo_and_the_rendered_folder(self):
+        # 13 November 2026: UK, devolved, US, IE and AU profiles are rendered into
+        # data/mcp-profiles by tools/mcp_profiles.py, not kept in profiles/.
+        repo, built = tempfile.mkdtemp(), tempfile.mkdtemp()
+        touch(repo, "de/a-1.md", "# A\n")
+        touch(built, "uk/mps-5131.md", "# Jack Abbott\n")
+        touch(built, "uk/index.md", "# index")
+        rows = [r[:3] for d in (repo, built) for r in mcp_sync.profile_rows(d)]
+        self.assertEqual(rows, [("de", "de/a-1.md", "A"), ("uk", "uk/mps-5131.md", "Jack Abbott")])
+        self.assertEqual(len(mcp_sync.profile_paths((repo, built))), 3)
 
     def test_editions_get_their_country_and_date(self):
         d = tempfile.mkdtemp()

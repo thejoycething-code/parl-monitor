@@ -165,7 +165,9 @@ class ArgentinaReader(pq_answers.Reader):
     def candidates(self, conn):
         return pq_answers.on_ground_rows(
             conn, "SELECT question_id AS key, date, title, text, asker, addressee, url, areas "
-                  "FROM ar_questions")
+                  "FROM ar_questions WHERE COALESCE(kind, '') <> 'jgm-informe'")
+        # The Jefe de Gabinete's informes (tools/ar_jgm_informes.py, 13 November
+        # 2026) carry their answers in the informe itself and have no Senate page.
 
     def _page(self, url, slug):
         raw = self.client.get_bytes(url, FEED, slug, archive=False)
