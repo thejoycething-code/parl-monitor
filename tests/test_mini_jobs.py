@@ -394,5 +394,5 @@ class DeployStepTimesTests(unittest.TestCase):
     def test_every_step_is_timed(self):
         src = open(os.path.join(ROOT, "jobs", "deploy-tracker.sh"), encoding="utf-8").read()
         bare = [ln for ln in src.splitlines()
-                if re.match(r"^(python3 (tools/|-c |-m )|npx --yes vercel@latest deploy )", ln)]
+                if re.match(r"^(python3 (tools/|-c |-m )|npx --yes \S+ deploy )", ln)]
         self.assertEqual(bare, [])

@@ -43,6 +43,17 @@ def _workflows():
     return paths
 
 
+def _chained():
+    """Jobs run inside a chained Mini job (jobs/*.sh with "# mini_run: chain")."""
+    import glob as _glob
+    out = set()
+    for path in _glob.glob(os.path.join(ROOT, "jobs", "*.sh")):
+        for line in open(path, encoding="utf-8"):
+            if line.startswith("# mini_run: chain "):
+                out.update(line.split()[3:])
+    return out
+
+
 class NoSchedulesTests(unittest.TestCase):
     def test_no_workflow_but_the_github_only_list_has_a_schedule(self):
         for path in _workflows():
@@ -75,6 +86,8 @@ class NoSchedulesTests(unittest.TestCase):
             if job == "deploy-tracker":
                 continue          # no slot of its own: queued by the Monday publish, or by hand
             plist = os.path.join(ROOT, "ops", "launchd", "net.citizengo.parlmonitor.{0}.plist".format(job))
+            if job in _chained():
+                continue          # its clock is a chained Mini job (13 November 2026)
             self.assertTrue(os.path.exists(plist), base)
             with open(plist, encoding="utf-8") as fh:
                 self.assertIn("<string>{0}</string>".format(job), fh.read(), base)

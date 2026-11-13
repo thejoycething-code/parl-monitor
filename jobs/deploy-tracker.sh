@@ -89,6 +89,9 @@ export TRACKER_COUNTRIES="${TRACKER_COUNTRIES-all}"
 export VERCEL_ORG_ID="${VERCEL_ORG_ID:-team_rpnwoDBcJ5Wz1K5P8UCTGY2k}"
 export VERCEL_PROJECT_ID="${VERCEL_PROJECT_ID:-prj_S8GXaZdccVrPLzoXQdWaiq1MyZGr}"
 RUNNER="${RUNNER_HOME:-$HOME/runner}"
+# The CLI is pinned (13 November 2026): vercel@latest looked the newest one
+# up on npm every deploy and could change under us. Raise VERCEL_CLI on purpose.
+VERCEL_CLI="${VERCEL_CLI:-vercel@65.8.0}"
 
 # ~/runner/env holds plain assignments and tools/mini_run.sh sources it
 # without exporting (jobs/hu-weekly.sh, 21 October 2026), so read the token
@@ -201,11 +204,30 @@ t python3 tools/make_country_votes.py || echo "[gap] the new-country vote pages 
 # 2026). Keep the whole log; on red show the verdict, the failing tests and
 # their assertions (18 Sept 2026: `| tail -3` hid the failure).
 # -p no:cacheprovider: no .pytest_cache in the tree the deploy commits.
+# The whole suite only when the CODE changed (13 November 2026, Chris: "Build
+# all"). The code's fingerprint is the git trees of src, tools, tests, config,
+# jobs and the top-level scripts; once the whole suite has passed on one, a
+# later deploy on the same code runs only the tests that read the built site
+# or the repo's data (partner_site, data/, profiles/), which are what a
+# day's new data can break. FULL_SUITE=1 runs it all regardless.
+SUITE_STAMP="$RUNNER/cache/suite-green"
+CODE_KEY=$( { for p in src tools tests config jobs; do git rev-parse "HEAD:$p" 2>/dev/null; done
+              git ls-files -s -- '*.py' ':!:*/*'; git diff HEAD -- src tools tests config jobs '*.py'; } \
+            | shasum | cut -c1-40)
+SUITE_TARGETS=tests
+if [ "${FULL_SUITE:-}" != 1 ] && [ -f "$SUITE_STAMP" ] && [ "$(cat "$SUITE_STAMP")" = "$CODE_KEY" ]; then
+  SUITE_TARGETS=$(grep -lE 'partner_site|"data"|'"'"'data'"'"'|data/|profiles/' tests/test_*.py | tr '\n' ' ')
+  echo "  code unchanged since the last green suite: the site and data tests only ($(echo $SUITE_TARGETS | wc -w | tr -d ' ') files)"
+fi
 if [ "${SKIP_SUITE:-}" = "true" ]; then
   echo "test gate SKIPPED (SKIP_SUITE=true): the suite ran elsewhere on this commit"
 else
-  t python3 -m pytest -q -n auto -p no:cacheprovider --tb=short tests > "$WORK/suite.log" 2>&1
+  # shellcheck disable=SC2086
+  t python3 -m pytest -q -n auto -p no:cacheprovider --tb=short $SUITE_TARGETS > "$WORK/suite.log" 2>&1
   rc=$?
+  if [ $rc -eq 0 ] && [ "$SUITE_TARGETS" = tests ]; then
+    mkdir -p "$(dirname "$SUITE_STAMP")" && echo "$CODE_KEY" > "$SUITE_STAMP"
+  fi
   grep -E "^[0-9]+ (passed|failed|errors?)|[0-9]+ (passed|failed|errors?).* in [0-9.]+s" "$WORK/suite.log" | tail -1
   if [ $rc -ne 0 ]; then
     echo "test gate red: nothing deployed"
@@ -221,7 +243,7 @@ fi
 # never stops a deploy.
 (
   set +e
-  npx --yes vercel@latest env pull "$WORK/site.env" --environment=production --yes \
+  npx --yes "$VERCEL_CLI" env pull "$WORK/site.env" --environment=production --yes \
     --token "$VERCEL_TOKEN" >/dev/null 2>&1
   BLOB_READ_WRITE_TOKEN=$(grep '^BLOB_READ_WRITE_TOKEN=' "$WORK/site.env" 2>/dev/null | cut -d= -f2- | tr -d '"')
   rm -f "$WORK/site.env"
@@ -293,9 +315,35 @@ t python3 tools/wrap_site.py partner_site || exit 1
 # are kept (7 Sept 2026); the summary line never fails a deploy that happened.
 # --archive=tgz (25 October 2026): the site passed the CLI's 15,000-file limit
 # when the seat pages arrived (15,356); one archive upload has no file count.
+# Only the new files (13 November 2026, Chris: "Build all"):
+# tools/vercel_deploy.py sends Vercel the list of file shas and uploads only
+# what it lacks, instead of the 200 MB archive. VERCEL_API_DEPLOY in
+# ~/runner/env: unset or 0, the archive as before; "preview", the archive goes
+# live and the API deploys a preview beside it, a test that never fails the
+# deploy; 1, the API deploys production, and if Vercel refuses it before a
+# deployment exists (exit 3: a file limit, an API change) the archive goes up.
+archive_deploy() {
+  t npx --yes "$VERCEL_CLI" deploy partner_site --prod --yes --archive=tgz --token "$VERCEL_TOKEN" 2>&1 | tee "$WORK/deploy.log"
+  [ "${PIPESTATUS[0]}" -eq 0 ] || { echo "vercel deploy failed"; exit 1; }
+}
 slowest
-t npx --yes vercel@latest deploy partner_site --prod --yes --archive=tgz --token "$VERCEL_TOKEN" 2>&1 | tee "$WORK/deploy.log"
-[ "${PIPESTATUS[0]}" -eq 0 ] || { echo "vercel deploy failed"; exit 1; }
+case "${VERCEL_API_DEPLOY:-0}" in
+  1)
+    t python3 tools/vercel_deploy.py partner_site --prod 2>&1 | tee "$WORK/deploy.log"
+    rc=${PIPESTATUS[0]}
+    if [ "$rc" -eq 3 ]; then
+      echo "  [gap] Vercel refused the file-by-file deploy; the archive goes up instead"
+      archive_deploy
+    elif [ "$rc" -ne 0 ]; then
+      echo "vercel deploy failed"; exit 1
+    fi ;;
+  preview)
+    archive_deploy
+    t python3 tools/vercel_deploy.py partner_site 2>&1 | tee "$WORK/preview.log" \
+      || echo "  [gap] the file-by-file preview deploy did not finish (see above); the site is live from the archive" ;;
+  *)
+    archive_deploy ;;
+esac
 grep -E "Production" "$WORK/deploy.log" | tail -1 || echo "deployed (see log)"
 
 # A division payload fetched for a newly configured id lands here.

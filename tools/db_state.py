@@ -1329,10 +1329,23 @@ def swap_in_asset(upload, api_tok=None, log=print, asset=ASSET, prev=PREV, verif
     return True
 
 
+def chain_deferred():
+    """True inside a chained Mini job (jobs/*-chain.sh, MINI_CHAIN_DEFER=1):
+    each member's publish waits for the chain's one publish at its end."""
+    return os.environ.get("MINI_CHAIN_DEFER") == "1"
+
+
 def push():
     if not os.path.exists(DB):
         print("no store to publish at {0}".format(DB))
         return 1
+    if chain_deferred():
+        # The member's heartbeat goes in now, under its own pipeline name;
+        # the chain's own --push at its end publishes the bytes once.
+        stamp_heartbeat()
+        print("store publish deferred to the end of the chain ({0} stamped)".format(
+            os.environ.get("GITHUB_WORKFLOW") or "local"))
+        return 0
     if not check_lineage():
         return 1
     ok, counts = check_counts(accept_loss="--accept-loss" in sys.argv)
@@ -1584,6 +1597,32 @@ def _fetch_asset(asset, dest, tok):
 SHARD_PULL_WORKERS = 6
 
 
+def shard_cache_dir(db=None):
+    """Where a pull keeps the compressed shards it used (beside the store)."""
+    return os.path.join(os.path.dirname(db or DB), ".shard-cache")
+
+
+def _same_device(a, b):
+    try:
+        return os.stat(a).st_dev == os.stat(b).st_dev
+    except OSError:
+        return False
+
+
+def prune_shard_cache(cache, keep):
+    """Remove cached shards the current manifest no longer names."""
+    try:
+        names = os.listdir(cache)
+    except OSError:
+        return
+    for name in names:
+        if name not in keep:
+            try:
+                os.remove(os.path.join(cache, name))
+            except OSError:
+                pass
+
+
 def pull_shards(side, tok, db=None, pulled=None, log=print, assets=None):
     """Download the shards the sidecar names, verify each, rebuild the store
     beside the working one and install it only once its row counts match the
@@ -1609,28 +1648,46 @@ def pull_shards(side, tok, db=None, pulled=None, log=print, assets=None):
     shutil.rmtree(work, ignore_errors=True)
     os.makedirs(work)
     got_path = db + ".download"
+    # THE SHARD CACHE (13 November 2026, Chris: "Build all"): the compressed
+    # shards of the last pull stay beside the store, named by their content,
+    # so the next pull downloads only the shards that changed (usually 3 of
+    # 48) instead of all 579 MB. A cached shard is used only if it still
+    # hashes to the manifest's sha; the cache keeps only the current shards.
+    cache = shard_cache_dir(db)
+    os.makedirs(cache, exist_ok=True)
     started = time.time()
+    fetched = []
     try:
         def fetch(shard):
             meta = shards[shard]
             dest = os.path.join(work, shard + ".db.gz")
+            kept = os.path.join(cache, meta["asset"])
+            if os.path.exists(kept) and sha256(kept) == meta["gz_sha256"]:
+                os.link(kept, dest) if _same_device(kept, work) else shutil.copyfile(kept, dest)
+                return shard
             _fetch_asset(assets[meta["asset"]], dest, tok)
             if sha256(dest) != meta["gz_sha256"]:
                 raise IOError("shard {0}: the download does not match its sha".format(shard))
+            fetched.append(shard)
             return shard
 
         with concurrent.futures.ThreadPoolExecutor(max_workers=SHARD_PULL_WORKERS) as pool:
             for future in [pool.submit(fetch, s) for s in sorted(shards)]:
                 future.result()
-        total = sum(m["gz_bytes"] for m in shards.values())
-        log("  downloaded {0} shards, {1:.0f} MB, in {2:.0f}s".format(
-            len(shards), total / 1e6, time.time() - started))
+        total = sum(shards[s]["gz_bytes"] for s in fetched)
+        log("  downloaded {0} of {1} shards ({2} unchanged, from the cache), {3:.0f} MB, "
+            "in {4:.0f}s".format(len(fetched), len(shards), len(shards) - len(fetched),
+                                 total / 1e6, time.time() - started))
 
         def prepare(shard):
             gz = os.path.join(work, shard + ".db.gz")
             path = os.path.join(work, shard + ".db")
             got = store_shards.decompress(gz, path)
-            os.remove(gz)
+            keep = os.path.join(cache, shards[shard]["asset"])
+            try:
+                os.replace(gz, keep)
+            except OSError:
+                os.remove(gz)
             if got != shards[shard]["sha256"]:
                 raise IOError("shard {0}: decompressed to {1}, the manifest says {2}".format(
                     shard, got[:12], shards[shard]["sha256"][:12]))
@@ -1646,6 +1703,7 @@ def pull_shards(side, tok, db=None, pulled=None, log=print, assets=None):
                 "({1}). The working copy is UNTOUCHED.".format(len(wrong), ", ".join(wrong[:5])))
             return 1
         log("  rebuilt the store from its shards in {0:.0f}s".format(time.time() - started))
+        prune_shard_cache(cache, {m["asset"] for m in shards.values()})
         manifest = side.get("manifest_sha256")
         return install_rebuilt(got_path, side["sha256"], sha256(got_path), db=db,
                                pulled=pulled, log=log,

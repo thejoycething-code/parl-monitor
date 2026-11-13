@@ -30,6 +30,7 @@ data/parl-monitor.db.vacuum
 # downloads, and the record of what this copy's file hashes to.
 data/parl-monitor.db.shards/
 data/parl-monitor.db.shards-in/
+data/.shard-cache/
 data/.store-local.json
 config/secrets.yaml
 data/pull-logs/
@@ -48,6 +49,7 @@ data/.raw-pulled
 # What this copy published per raw folder (tools/raw_state.py add-ons).
 data/.raw-index.json
 data/.raw-partial.json
+data/.raw-stat.json*
 # Debate pack footage: large, licensed, local
 data/packs/*/clips/
 # Speech clips, new countries (tools/country_clips.py): source windows and
