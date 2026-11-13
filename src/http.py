@@ -1476,6 +1476,22 @@ class HttpClient:
         directory = os.path.join(self.raw_dir, date)
         os.makedirs(directory, exist_ok=True)
         path = os.path.join(directory, "{feed}_{slug}.json.gz".format(feed=feed, slug=slugify(slug)))
-        with gzip.open(path, "wb") as handle:
+        # Same content, same bytes (13 November 2026): gzip.open stamped the
+        # write time into every header, so re-reading a page already archived
+        # that day changed the file though nothing in it had, and
+        # tools/raw_state.py then re-sent the whole day folder (about 185 MB)
+        # instead of an add-on part: 39 of 51 pushes, 14 GB in two days. Now
+        # the header carries no time or name, and a reply identical to the
+        # archived one leaves the file untouched.
+        if os.path.exists(path):
+            try:
+                with gzip.open(path, "rb") as handle:
+                    if handle.read() == raw:
+                        return path
+            except (OSError, EOFError):
+                pass                            # a damaged copy: write it again
+        tmp = path + ".tmp"
+        with open(tmp, "wb") as out, gzip.GzipFile(filename="", mode="wb", fileobj=out, mtime=0) as handle:
             handle.write(raw)
+        os.replace(tmp, path)
         return path
