@@ -1754,3 +1754,7 @@ payloads; the list pages are never archived). tools/pull_sis.py now replays
 the newest archived day's reads when the list cannot be read at all
 (`--from-raw <day dir>` does it by hand), so uk_sis keeps the instruments as
 of that day instead of nothing.
+
+## Argentina: the Boletín Oficial refuses the Mini, answers GitHub (13 November 2026)
+
+`www.boletinoficial.gob.ar` timed out at robots.txt from the Mac Mini on every Argentina weekly from 24 October 2026 (`<urlopen error timed out>`). A GitHub runner read robots.txt (200, 103 bytes) and `/seccion/primera` (200, 151 KB) on 13 November. `www.saij.gob.ar` answered the runner too, although it timed out once from the Mini on 31 October. datos.hcdn.gob.ar answered the Mini's one request a run on 29 and 31 October and refused it on 17 October and 7 November. The Argentina weekly now asks GitHub for a half (docs/argentina-scope.md, "Bills stale, Boletín blocked, two speeches").

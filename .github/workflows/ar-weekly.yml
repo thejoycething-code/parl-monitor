@@ -20,6 +20,13 @@ on:
         description: "Also read the 2024 and 2025 Senate actas (AR6 one-off backfill)"
         type: boolean
         default: false
+      github_half:
+        # The Mini asking (jobs/ar-weekly.sh, 13 November 2026), holding its
+        # lock: the Boletín Oficial's week and one datos.hcdn.gob.ar turn, the
+        # two hosts that answer GitHub's runners and not the Mini. Never by hand.
+        description: "The Mini's half only: the Boletín Oficial and one register turn"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -45,6 +52,8 @@ jobs:
     with:
       job: AR_WEEKLY
       grace-minutes: 200
+      # github_half is only ever the Mini asking, holding its lock.
+      from-mini: ${{ inputs.github_half == true && 'true' || 'false' }}
 
   # The second slot is a retry, not a second pass (copied from us-weekly.yml):
   # when the 18:30 backup already ran today, 20:30 has nothing to do.
@@ -128,6 +137,7 @@ jobs:
           AR_PUBLISH: "false"
           AR_RECLASSIFY: ${{ inputs.reclassify }}
           AR_SENATE_BACKFILL: ${{ inputs.senate_backfill }}
+          AR_GITHUB_HALF: ${{ inputs.github_half }}
           # The edition DMs Chris alone (src/country_edition.py forces his id).
           SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
           SLACK_DM_USER_ID: U05LJP0BT61

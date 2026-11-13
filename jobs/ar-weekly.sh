@@ -53,6 +53,53 @@ if [ "${AR_RECLASSIFY:-}" = "true" ]; then
   python3 tools/ar_regions.py --reclassify
   python3 tools/ar_chamber.py --reclassify
 fi
+# THE GITHUB HALF (13 November 2026: the all-countries audit, "Argentina bills
+# 13 days stale"). Two Argentine hosts answer GitHub's runners and not the Mini:
+# www.boletinoficial.gob.ar timed out at robots.txt on every weekly from 24
+# October (GitHub's runner read it on 13 November), and datos.hcdn.gob.ar
+# answered the Mini's one request a run twice in five weeks (the register,
+# whose turn the roster, the watched keys and the decrees took in between,
+# was read once: nothing published after 6 October was stored). So when the
+# Boletín does not answer here, or the newest stored Diputados expediente is
+# older than AR_REGISTER_STALE_DAYS, the Mini asks GitHub for a half
+# (tools/github_half.sh: it holds its lock and waits; GitHub's run is the only
+# store writer meanwhile): the Boletín Oficial's week and ONE datos.hcdn.gob.ar
+# turn from GitHub's address, then the Mini takes its own one turn as before.
+# Still one request a run from each address; never www.hcdn.gob.ar (AR4).
+if [ "${AR_GITHUB_HALF:-}" = "true" ]; then
+  echo "ar-weekly: the GitHub half: one datos.hcdn.gob.ar turn and the Boletín Oficial's week"
+  r=0
+  python3 tools/ar_rollcalls.py --no-senate --no-members --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" || r=$?
+  if [ "$r" -ne 0 ]; then echo "  [gap] ar-rollcalls (GitHub half) exited $r; what it stored stands"; fi
+  r=0
+  python3 tools/country_gov_docs.py ar --sources bo || r=$?
+  if [ "$r" -ne 0 ]; then echo "  [gap] ar-govdocs-bo (GitHub half) exited $r; what it read is stored"; fi
+  # The workflow publishes (AR_PUBLISH=false there); gaps are in the store.
+  exit 0
+fi
+GOVDOCS_ARGS=()
+if [ -z "${GITHUB_ACTIONS:-}" ]; then
+  NEED_BO=false
+  NEED_REGISTER=false
+  BO_ROBOTS="https://www.boletinoficial.gob.ar/robots.txt"
+  if ! curl -fsS -o /dev/null -m 30 -A "CitizenGO-ParlMonitor/1.0" "$BO_ROBOTS" 2>/dev/null; then
+    echo "ar-weekly: the Boletín Oficial does not answer this machine"
+    NEED_BO=true
+  fi
+  if python3 tools/ar_register_age.py --stale-days "${AR_REGISTER_STALE_DAYS:-14}"; then
+    NEED_REGISTER=true
+  fi
+  if [ "$NEED_BO" = "true" ] || [ "$NEED_REGISTER" = "true" ]; then
+    source tools/github_half.sh
+    if github_half ar-weekly.yml -f github_half=true; then
+      echo "GitHub published its half (Boletín $NEED_BO, register $NEED_REGISTER)"
+      # The Boletín is GitHub's this week: the Mini reads the consultations only.
+      if [ "$NEED_BO" = "true" ]; then GOVDOCS_ARGS=(--sources cp); fi
+    else
+      echo "  [gap] the Argentina half on GitHub failed, never started or could not be asked for; the Boletín Oficial and GitHub's register turn are missing this week"
+    fi
+  fi
+fi
 rc=0
 # AR6 (10 October 2026): AR_SENATE_BACKFILL=true also reads the 2024 and 2025
 # Senate actas. Since 21 October 2026 the weekly does this on its own: after
@@ -160,7 +207,7 @@ python3 tools/country_courts.py ar --budget-seconds "$(bash tools/collector_budg
 # country's government consultations and publications on our ground into
 # gov_docs, before the edition, so the countdown's deadline rows are this
 # week's. Never fatal: a source that failed is a [gap] line and a gaps row.
-bash tools/gov_docs_step.sh ar
+bash tools/gov_docs_step.sh ar "${GOVDOCS_ARGS[@]}"
 # Secondary legislation (tools/secondary_leg_step.sh, src/secondary_leg.py,
 # 19 October 2026): regulations on our ground and their stages, after
 # gov docs (which it mirrors), so comment and disallowance deadlines are
