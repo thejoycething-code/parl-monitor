@@ -217,12 +217,33 @@ fi
 STAGE="fetch the store"
 GH_TOKEN=$(gh auth token) || fail "gh is not signed in"
 export GH_TOKEN
-# The store is 895MB and every pull downloads it whole, so a job that never
-# touches it says so with a "mini_run: no-store" line in its script.
+# A job that never touches the store says so with a "mini_run: no-store"
+# line in its script, and runs without one. Its store is set ASIDE, not
+# deleted (13 November 2026): deleting it made the next job download all 48
+# shards (579 MB, 2.5 min) even when nothing had been published since, as the
+# 06:45 deploy did after vote-briefs-daily. The next job that wants the store
+# puts it back, and db_state --pull keeps it only if it still hashes to the
+# published store (already_current); anything else is pulled as before.
+KEPT="$RUNNER/cache/store-kept"
+STORE_FILES="parl-monitor.db .store-pulled .store-local.json"
 if grep -q '^# mini_run: no-store' "jobs/$JOB.sh"; then
   echo "  no store needed"
+  if [ -f data/parl-monitor.db ]; then
+    rm -rf "$KEPT" && mkdir -p "$KEPT"
+    for f in $STORE_FILES; do
+      [ -e "data/$f" ] && mv -f "data/$f" "$KEPT/$f"
+    done
+    echo "  the store waits in cache/store-kept for the next job"
+  fi
   rm -f data/.store-pulled data/parl-monitor.db
 else
+  if [ ! -e data/parl-monitor.db ] && [ -f "$KEPT/parl-monitor.db" ]; then
+    for f in $STORE_FILES; do
+      [ -e "$KEPT/$f" ] && mv -f "$KEPT/$f" "data/$f"
+    done
+    echo "  put back the store a no-store job set aside"
+  fi
+  rm -rf "$KEPT"
   python3 tools/db_state.py --pull || fail "db_state --pull"
 fi
 
