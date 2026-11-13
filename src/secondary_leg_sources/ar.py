@@ -288,10 +288,19 @@ def read_dnu(conn, client, today, log):
     if client is not None:
         client.set_host_throttle("datos.hcdn.gob.ar", DATOS_THROTTLE_S)
         url = DATOS + "?" + urllib.parse.urlencode({"sql": dictamenes_sql(since)})
+        # ONE request, never retried (the docstring): the client's own ladder made
+        # it four on 7 November 2026 ("fetch failed after 4 attempt(s)"), on a
+        # host that turns a client away after a few.
+        held = getattr(client, "max_retries", None)
         try:
+            if held is not None:
+                client.max_retries = 0
             dictamenes = parse_dictamenes(client.get_json(url, FEED, "hcdn-dictamenes-bicameral"))
         except Exception as exc:                            # noqa: BLE001
             gaps.append("HCDN dictámenes of the Comisión Bicameral unreadable: {0}".format(str(exc)[:140]))
+        finally:
+            if held is not None:
+                client.max_retries = held
     bills = _rows(conn, "SELECT exp_key, origin, tipo, title, published, proyecto_id, areas, matched_terms, tier "
                         "FROM ar_bills WHERE (origin IN ('JGM', 'PE') OR tipo LIKE 'RESOLUC%') AND "
                         "(title LIKE '%DECRETO%' OR title LIKE '%DNU%' OR title LIKE '%decreto%')")
