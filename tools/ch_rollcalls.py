@@ -112,6 +112,12 @@ BUDGET_S = drain.DEFAULT_S
 # is marked complete and never fetched again. The Staenderat's Herbstsession
 # 2026 spreadsheet was up a week after the session closed.
 SESSION_GRACE_DAYS = 21
+# The Staenderat publishes its vote spreadsheets from the Fruehjahrssession
+# 2022 (docs/switzerland-scope.md); before that only the Amtliches Bulletin's
+# PDF protocols. An earlier session is not asked for a sheet: until 13
+# November 2026 the 51st legislature's 2019-2021 sessions asked every run,
+# recorded "not published" each time and so could never be marked complete.
+SR_SHEETS_FROM = "2022-02-01"
 # Migration is collated, never campaigned (src/partner.py HIDDEN_AREAS).
 HIDDEN_AREAS = (11,)
 
@@ -598,6 +604,11 @@ def sr_spellings(session_name):
         if (session_name or "").startswith(word):
             return [year.group(1) + s for s in spellings]
     return []
+
+
+def sr_sheet_expected(session):
+    """True when the Staenderat publishes a spreadsheet for this session's era."""
+    return bool(session.get("start")) and session["start"] >= SR_SHEETS_FROM
 
 
 # --- divisions ---------------------------------------------------------------------
@@ -1098,7 +1109,7 @@ def session_counts(conn, today, sessions, sr_found, nr_gaps):
         done = None
         ended = s["end"] and (datetime.date.fromisoformat(today) -
                               datetime.date.fromisoformat(s["end"])).days > SESSION_GRACE_DAYS
-        sr_needed = bool(sr_spellings(s["name"]))
+        sr_needed = bool(sr_spellings(s["name"])) and sr_sheet_expected(s)
         if ended and s["id"] not in nr_gaps and (sr_found.get(s["id"]) or not sr_needed):
             done = today
         conn.execute("UPDATE ch_sessions SET nr_votes=?, sr_votes=?, "
@@ -1126,7 +1137,9 @@ def pull_divisions(conn, client, tax, today, sessions, log=print, budget=None):
         if g:
             nr_gap_ids.add(s["id"])
         sr_note = "no Staenderat sitting"
-        if sr_spellings(s["name"]):
+        if sr_spellings(s["name"]) and not sr_sheet_expected(s):
+            sr_note = "no Staenderat sheet before spring 2022"
+        elif sr_spellings(s["name"]):
             n_sr, g, found = pull_sr_session(conn, client, tax, s, today, cache, log=log)
             sr_new += n_sr
             gaps += g

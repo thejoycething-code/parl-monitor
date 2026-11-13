@@ -389,6 +389,23 @@ class RunTests(unittest.TestCase):
         self.assertTrue(any("2026Herbst" in u for u in self.client.calls))
 
 
+class EarlySessionTests(unittest.TestCase):
+    def test_no_sheet_is_asked_before_spring_2022_and_the_session_completes(self):
+        conn = store()
+        early = [{"id": 5111, "name": "Herbstsession 2021", "start": "2021-09-13",
+                  "end": "2021-10-01", "type": 2, "period": 51}]
+        conn.execute("INSERT INTO ch_sessions (session_id, name, start_date, end_date) "
+                     "VALUES (5111, 'Herbstsession 2021', '2021-09-13', '2021-10-01')")
+        client = FakeClient(json_routes={"Vote?": {"d": [nr_vote(30001, 20253944)]}})
+        _nr, _sr, gaps, _cache, found, nr_gaps = chr_.pull_divisions(
+            conn, client, TAX, "2026-11-13", early, log=lambda *a: None)
+        self.assertEqual(gaps, 0)
+        self.assertFalse(any("Abstimmungen_SR" in u for u in client.calls))
+        chr_.session_counts(conn, "2026-11-13", early, found, nr_gaps)
+        self.assertEqual(conn.execute("SELECT complete_at FROM ch_sessions "
+                                      "WHERE session_id=5111").fetchone()[0], "2026-11-13")
+
+
 class BatchTests(unittest.TestCase):
     def test_older_businesses_are_read_forty_to_a_request(self):
         conn = store()
