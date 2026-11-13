@@ -139,6 +139,23 @@ class OldNswFormatTests(unittest.TestCase):
         self.assertEqual(resolve("name:Mr Andrew Fraser"), "9")
         self.assertEqual(resolve("118"), "118")
 
+    def test_the_archived_2015_and_2010_days_give_their_divisions(self):
+        # Sitting days from the Mini's 13 November 2026 archive (the first pass
+        # stored no division from either).
+        def fixture(name):
+            with open(os.path.join(ROOT, "tests", "fixtures", "au_states", name)) as f:
+                return au_states.parse_nsw_toc(f.read())
+        for name, want in (("nsw_toc_la_2015-11-19.xml", [(46, 36), (37, 45)]),
+                           ("nsw_toc_la_2010-11-30.xml", [(48, 40), (40, 48), (38, 30)])):
+            toc = fixture(name)
+            divs = [d for t in toc["topics"] for d in t["divisions"]]
+            self.assertEqual([(d["ayes"], d["noes"]) for d in divs], want, name)
+            for d in divs:
+                self.assertEqual(len(d["votes"]), d["ayes"] + d["noes"], name)
+        ethics = [t for t in fixture("nsw_toc_la_2010-11-30.xml")["topics"] if t["divisions"]][-1]
+        self.assertEqual(ethics["heading"], "Education Amendment (Ethics) Bill 2010")
+        self.assertEqual(ethics["divisions"][0]["stage"], "Agreement in Principle")
+
 
 def _members_conn(rows):
     import sqlite3
