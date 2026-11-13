@@ -6,7 +6,9 @@
 #
 # The weekly (jobs/co-weekly.sh) only classifies the week's new issues. This
 # job reads the Senate actas found (each a 15 to 130 MB download at about
-# 250 KB/s from redjurista.com, 100 to 500 s) and, while the backlog lasts,
+# 250 KB/s from redjurista.com, 100 to 500 s), the Cámara actas' vote
+# registers by OCR (tools/co_camara_ocr.py; Tesseract with spa, about a
+# second a picture) and, while the backlog lasts,
 # classifies the issues from September 2024 on (about 5,000, about 15 a
 # minute). Measured backlog: about six hours of classifying and some hours
 # of downloads, so a few nights. It resumes where it stopped (the co_gacetas

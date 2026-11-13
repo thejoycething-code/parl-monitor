@@ -559,9 +559,37 @@ def _gap(conn, today, detail):
                  (today, FEED, detail))
 
 
-def read_and_store(conn, client, year, number, today, log=print):
+def read_and_store(conn, client, year, number, today, log=print, kind="senado_acta"):
+    if kind == "camara_acta":
+        return read_camara(conn, client, year, number, today, log=log)
     text, size = read_issue(client, year, number)
     return store_text(conn, text, year, number, today, size=size, log=log)
+
+
+def read_camara(conn, client, year, number, today, log=print, image_text=None):
+    """A Cámara acta: its register pictures through Tesseract
+    (tools/co_camara_ocr.py). The OCR text is archived beside the issue's
+    other raw text; the registers are kept in co_registers and settled
+    after the run's reads (settle_all)."""
+    from tools import co_camara_ocr as cam
+    url = url_for(year, number)
+    slug = "gc-{0}-{1:04d}".format(year, number)
+    raw = client.get_bytes(url, FEED, slug, archive=False, timeout=600)
+    if len(raw) > MAX_PDF:
+        raise ValueError("issue {0} is {1} bytes, over the cap".format(slug, len(raw)))
+    texts, capped = cam.ocr_issue(raw, image_text=image_text, log=log)
+    client.archive(json.dumps(texts, ensure_ascii=False).encode("utf-8"), FEED, slug + "-ocr")
+    registers = cam.parse_registers(texts)
+    key = gaceta_key(year, number)
+    cam.save_registers(conn, key, registers, today)
+    note = "image cap of {0} reached: later registers not read".format(cam.MAX_IMAGES) if capped else None
+    ledger(conn, year, number, "camara_acta", today, size=len(raw), divisions=len(registers),
+           note=note, read_at=today)
+    if note:
+        _gap(conn, today, "gaceta {0}: {1}".format(key, note))
+    log("co-gaceta: {0} Cámara acta: {1} image(s) read by OCR, {2} vote register(s)".format(
+        key, len(texts), len(registers)))
+    return 0, 1 if capped else 0
 
 
 def store_text(conn, text, year, number, today, size=None, log=print):
@@ -662,19 +690,28 @@ def recheck_holes(conn, client, today, budget, log=print, read=True):
     return found
 
 
-def owed(conn):
+def owed(conn, camara=False):
+    """(year, number, kind) of the issues still to read: Senate actas, and
+    Cámara actas when Tesseract is here to read their registers."""
+    kinds = "('senado_acta', 'camara_acta')" if camara else "('senado_acta')"
     return [tuple(r) for r in conn.execute(
-        "SELECT year, number FROM co_gacetas WHERE kind='senado_acta' AND read_at IS NULL "
-        "ORDER BY year, number")]
+        "SELECT year, number, kind FROM co_gacetas WHERE kind IN {0} AND read_at IS NULL "
+        "ORDER BY year, number".format(kinds))]
 
 
-def read_owed(conn, client, today, budget, log=print):
+def ocr_ready():
+    from src import ocr
+    return ocr.available("spa")
+
+
+def read_owed(conn, client, today, budget, log=print, camara=None):
     gaps = 0
-    for year, number in owed(conn):
+    camara = ocr_ready() if camara is None else camara
+    for year, number, kind in owed(conn, camara=camara):
         if budget.exhausted():
             break
         try:
-            gaps += read_and_store(conn, client, year, number, today, log=log)[1]
+            gaps += read_and_store(conn, client, year, number, today, log=log, kind=kind)[1]
         except (FetchError, ValueError) as exc:
             _gap(conn, today, "gaceta {0}: {1}".format(gaceta_key(year, number), exc)[:300])
             gaps += 1
@@ -682,7 +719,7 @@ def read_owed(conn, client, today, budget, log=print):
     return gaps
 
 
-def run(conn, client, today, budget, log=print, reread=False, years=None, read=True):
+def run(conn, client, today, budget, log=print, reread=False, years=None, read=True, camara=None):
     """One pull: issues classified but not read, then each year's new numbers
     (`years` limits the scan, for a scratch test). read=False classifies
     only: a Senate acta is a 15 to 130 MB download at about 250 KB/s (100 to
@@ -692,9 +729,12 @@ def run(conn, client, today, budget, log=print, reread=False, years=None, read=T
     if reread:
         conn.execute("UPDATE co_gacetas SET read_at=NULL WHERE kind='senado_acta'")
     if read:
-        gaps += read_owed(conn, client, today, budget, log=log)
+        camara = ocr_ready() if camara is None else camara
+        if not camara:
+            log("  [skip] Cámara actas: OCR not available here (tesseract with spa); they stay owed")
+        gaps += read_owed(conn, client, today, budget, log=log, camara=camara)
     if recheck_holes(conn, client, today, budget, log=log) and read:
-        gaps += read_owed(conn, client, today, budget, log=log)   # a late Senate acta
+        gaps += read_owed(conn, client, today, budget, log=log, camara=camara)   # a late acta
     this_year = int(today[:4])
     for year in years or range(FIRST_YEAR, this_year + 1):
         if budget.exhausted():
@@ -709,23 +749,73 @@ def run(conn, client, today, budget, log=print, reread=False, years=None, read=T
     if budget.exhausted():
         log("co-gaceta:" + budget.disclose(
             "issues classified in all", conn.execute("SELECT COUNT(*) FROM co_gacetas").fetchone()[0]))
+    # The Cámara registers kept so far, settled against today's roster (no
+    # network): new ones, and old ones the roster can now place.
+    from tools import co_camara_ocr
+    co_camara_ocr.settle_all(conn, today, log=log)
+    _ledger_camara(conn)
+    conn.commit()
     return gaps
+
+
+def _ledger_camara(conn):
+    conn.execute("UPDATE co_gacetas SET stored=(SELECT COUNT(*) FROM co_registers r WHERE "
+                 "r.gaceta_key=co_gacetas.gaceta_key AND r.status='stored') WHERE kind='camara_acta' "
+                 "AND read_at IS NOT NULL")
 
 
 def summary(conn, log=print):
     rows = dict(conn.execute("SELECT kind, COUNT(*) FROM co_gacetas GROUP BY kind").fetchall())
-    latest = conn.execute("SELECT MAX(date) FROM co_divisions WHERE source LIKE 'gaceta/%'").fetchone()[0]
-    n = conn.execute("SELECT COUNT(*) FROM co_divisions WHERE source LIKE 'gaceta/%'").fetchone()[0]
+    latest = conn.execute("SELECT MAX(date) FROM co_divisions WHERE source LIKE 'gaceta/%' "
+                          "AND chamber='senado'").fetchone()[0]
+    n = conn.execute("SELECT COUNT(*) FROM co_divisions WHERE source LIKE 'gaceta/%' "
+                     "AND chamber='senado'").fetchone()[0]
     log("co-gaceta store: {0} issue(s) classified ({1} Senate actas, {2} Cámara actas, "
         "{3} other, {4} missing); {5} Senate division(s) from the Gaceta, latest sitting {6}".format(
             sum(rows.values()), rows.get("senado_acta", 0), rows.get("camara_acta", 0),
             rows.get("other", 0), rows.get("missing", 0), n, latest))
+    reg = dict(conn.execute("SELECT status, COUNT(*) FROM co_registers GROUP BY status").fetchall())
+    if reg:
+        log("co-gaceta store: Cámara registers read by OCR: {0} stored, {1} not settled, "
+            "{2} before the cut-off".format(reg.get("stored", 0), reg.get("gap", 0) + reg.get("unsettled", 0),
+                                            reg.get("covered", 0)))
 
 
 def make_client(raw_dir=None):
     client = guard(HttpClient(raw_dir=raw_dir or os.path.join(ROOT, "data", "raw")), FEED)
     client.set_host_throttle(HOST, 1.0)
     return client
+
+
+def _camara_file(conn, raw, year, number, today, dry_run, save_ocr=None):
+    """--file on a Cámara acta: OCR its registers and settle them against
+    the store's roster (--db; a scratch copy for a test)."""
+    from tools import co_camara_ocr as cam
+    if raw[:1] in (b"[", b"{"):                     # a saved reading: no Tesseract
+        texts, capped = [tuple(t[:1] + t[-1:]) for t in json.loads(raw.decode("utf-8"))], False
+    else:
+        texts, capped = cam.ocr_issue(raw)
+        if save_ocr:
+            with open(save_ocr, "w", encoding="utf-8") as fh:
+                json.dump(texts, fh, ensure_ascii=False)
+    registers = cam.parse_registers(texts)
+    cam.save_registers(conn, gaceta_key(year, number), registers, today)
+    known = cam.all_registers(conn)
+    ros = cam.roster(conn, known)
+    print("  {0} image(s) read, {1} register(s){2}; roster {3} names ({4} newly learned, not yet in co_members)".format(
+        len(texts), len(registers), " (image cap hit)" if capped else "", len(ros.keys), len(ros.learned)))
+    for reg in known:
+        if not reg["gaceta_key"] == gaceta_key(year, number):
+            continue
+        votes, why = cam.settle(reg, ros)
+        print("  {0} {1} {2}: {3}".format(reg["register_key"], reg["date"], (reg["question"] or "")[:60],
+                                          "{0} votes{1}".format(len(votes), " *" if why else "")
+                                          if votes else "not stored: " + (why or "")))
+    if not dry_run:
+        cam.settle_all(conn, today)
+        _ledger_camara(conn)
+        conn.commit()
+    return 0
 
 
 def main():
@@ -749,10 +839,19 @@ def main():
     conn = db.init_db(db.connect(":memory:" if args.dry_run else args.db))
     if args.file:
         raw = open(args.file, "rb").read()
-        text = raw.decode("utf-8") if args.file.endswith(".txt") else all_text(raw)
+        if args.file.endswith(".json"):
+            text = ""
+        else:
+            text = raw.decode("utf-8") if args.file.endswith(".txt") else all_text(raw)
         hit = re.search(r"gc_(\d+)_(\d{4})", os.path.basename(args.file))
         number, year = (int(hit.group(1)), int(hit.group(2))) if hit else (0, 0)
-        print("page 1 is:", classify(text.split("=== page 2 ===")[0]))
+        kind = classify(text.split("=== page 2 ===")[0])
+        if args.file.endswith(".json"):            # an OCR reading saved by a --file run
+            return _camara_file(conn, raw, year, number, today, args.dry_run)
+        print("page 1 is:", kind)
+        if kind == "camara_acta" and not args.file.endswith(".txt"):
+            return _camara_file(conn, raw, year, number, today, args.dry_run,
+                                save_ocr=re.sub(r"\.pdf$", "", args.file) + ".ocr.json")
         divisions, notes = divisions_of(text, year, number)
         for d in divisions:
             print("  {0} acta {1}{5}: {2} yes / {3} no: {4}".format(
@@ -766,7 +865,8 @@ def main():
             conn.commit()
         return 0
     client = make_client(args.raw_dir)
-    snapshot = ("SELECT COUNT(*), COUNT(read_at), SUM(kind != 'missing') FROM co_gacetas")
+    snapshot = ("SELECT COUNT(*), COUNT(read_at), SUM(kind != 'missing'), "
+                "(SELECT COUNT(*) FROM co_registers WHERE status='stored') FROM co_gacetas")
     before = conn.execute(snapshot).fetchone()
     gaps = run(conn, client, today, drain.Budget(args.budget_seconds), reread=args.reread,
                years=[args.year] if args.year else None, read=not args.no_read)

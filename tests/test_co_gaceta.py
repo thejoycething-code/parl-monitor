@@ -264,7 +264,7 @@ class ScanTests(unittest.TestCase):
         self.addCleanup(g.START.pop, 2026)
         g.run(conn, client, TODAY, drain.Budget(60), log=lambda *_: None, years=[2026], read=False)
         self.assertNotIn((1, "whole"), client.sent)
-        self.assertEqual(g.owed(conn), [(2026, 1)])
+        self.assertEqual(g.owed(conn), [(2026, 1, "senado_acta")])
         g.run(conn, client, TODAY, drain.Budget(60), log=lambda *_: None, years=[2026])
         self.assertEqual(g.owed(conn), [])
         self.assertEqual(client.sent.count((1, "whole")), 1)
@@ -303,7 +303,7 @@ class ScanTests(unittest.TestCase):
         self.addCleanup(g.START.pop, 2026)
         g.scan_year(conn, Flaky({(2026, 1): b"%PDF-acta"}), 2026, TODAY, drain.Budget(60), False,
                     log=lambda *_: None)
-        self.assertEqual(g.owed(conn), [(2026, 1)])
+        self.assertEqual(g.owed(conn), [(2026, 1, "senado_acta")])
         g.run(conn, FakeClient({(2026, 1): b"%PDF-acta"}), TODAY, drain.Budget(60), log=lambda *_: None)
         self.assertEqual(g.owed(conn), [])
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM co_divisions").fetchone()[0], 1)
