@@ -38,6 +38,14 @@ class BytesClient(FakeClient):
         return url.encode()
 
 
+class PdfClient(FakeClient):
+    """The SIL's document host: every document a PDF (do.fetch checks)."""
+
+    def get_bytes(self, url, feed, slug, timeout=None, **kw):
+        self.asked.append(url)
+        return b"%PDF-1.6 " + url.encode()
+
+
 class PeruAgenda(unittest.TestCase):
     def test_diputados_items_with_their_bills(self):
         items = pe.parse_agenda(text("pe-pleno-diputados-2026-10-22.txt.gz"))
@@ -133,7 +141,7 @@ class DominicanAgenda(unittest.TestCase):
         self.assertTrue(items[0]["section"].startswith("9.3 Iniciativas para única o primera"))
 
     def test_fetch_reads_the_orders_in_the_window(self):
-        client = BytesClient({"robots.txt": ROBOTS, "sesion/ordenes": js("do-ordenes.json.gz")})
+        client = PdfClient({"robots.txt": ROBOTS, "sesion/ordenes": js("do-ordenes.json.gz")})
         saved = do.pdf_text
         do.pdf_text = lambda raw: text("do-orden-265520.txt.gz")
         try:
@@ -151,7 +159,7 @@ class DominicanAgenda(unittest.TestCase):
         # 25 October 2026 (Chris, 'fix the 13 readers that stored nothing'):
         # on the Sunday of the DO weekly sesion/ordenes answered total 0;
         # the 21 October order (document 265520) was filed with its sitting.
-        client = BytesClient({"robots.txt": ROBOTS,
+        client = PdfClient({"robots.txt": ROBOTS,
                               "sesion/ordenes": {"page": 1, "pageSize": 6, "total": 0, "results": []},
                               "sesion/sesiones": js("do-sesiones.json.gz"),
                               "sesion/documentos?page=1&id=134549": js("do-documentos-134549.json.gz"),
@@ -178,12 +186,26 @@ class DominicanAgenda(unittest.TestCase):
                                                            "descripcion": "Debates de la sesión"}]}))
 
     def test_no_sitting_in_the_window_stores_nothing_and_is_no_gap(self):
-        client = BytesClient({"robots.txt": ROBOTS,
+        client = PdfClient({"robots.txt": ROBOTS,
                               "sesion/ordenes": {"results": []},
                               "sesion/sesiones": js("do-sesiones.json.gz")})
         got = do.fetch(client, "2026-12-20", 56, log=lambda *a: None)
         self.assertEqual((got.points, got.gaps), ([], []))
         self.assertFalse([u for u in client.asked if "documentos" in u])
+
+
+    def test_a_reply_that_is_not_a_pdf_is_skipped_not_a_failure(self):
+        # 13 November 2026: a listed order answered "Este ..." (a text notice)
+        # and pypdf's error stopped the whole step.
+        client = BytesClient({"robots.txt": ROBOTS, "sesion/ordenes": js("do-ordenes.json.gz")})
+        got = do.fetch(client, "2026-10-21", 63, log=lambda *a: None)
+        self.assertEqual((got.points, got.gaps), ([], []))
+
+    def test_a_broken_pdf_is_a_gap_not_a_crash(self):
+        client = PdfClient({"robots.txt": ROBOTS, "sesion/ordenes": js("do-ordenes.json.gz")})
+        got = do.fetch(client, "2026-10-21", 63, log=lambda *a: None)
+        self.assertEqual(got.points, [])
+        self.assertTrue(got.gaps)
 
 
 class ChileAgenda(unittest.TestCase):
