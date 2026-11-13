@@ -301,6 +301,17 @@ class JobTests(unittest.TestCase):
         self.assertEqual(int(p["EnvironmentVariables"]["JOB_TIMEOUT"]), 5400)
 
 
+    def test_the_nightly_backfill_gives_canadas_spare_time_to_the_other_editions(self):
+        # 13 November 2026: the twenty editions' stance pass had 9,393 items at 100 a
+        # week; the nightly job reads them after Canada's, before the sheets and publish.
+        text = open(os.path.join(ROOT, "jobs", "ca-stance-backfill.sh"), encoding="utf-8").read()
+        sp = text.index("tools/session_judge.sh tools/stance_pass.py")
+        self.assertLess(text.index("tools/session_judge.sh tools/ca_stance.py"), sp)
+        self.assertLess(sp, text.rindex("python3 tools/ca_5ca.py --all"))
+        self.assertIn('STANCE_SB:-1', text)
+        self.assertIn("tools/mini_yield.py", text)
+        self.assertIn("total queueable", text)
+
     def test_sunday_job_runs_the_stance_pass_on_the_whylines_budget(self):
         text = open(os.path.join(ROOT, "jobs", "editions-session-judge.sh"), encoding="utf-8").read()
         self.assertIn("tools/ca_stance.py", text)
