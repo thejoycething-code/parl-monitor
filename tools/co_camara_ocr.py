@@ -40,17 +40,18 @@ the next-best candidate clearly.
 from __future__ import annotations
 
 import difflib
+from collections import Counter
 import json
 import re
 import unicodedata
 
 LEARN_MIN = 3            # registers a printed name must appear in, identically, to be learned
-MATCH_MIN = 0.86         # difflib ratio a row's name needs against a roster name
+MATCH_MIN = 0.90         # difflib ratio a row's name needs against a roster name
 MATCH_MARGIN = 0.05      # ... and its lead over the next-best roster name
 SAME_PERSON = 0.93       # a learned name this close to a stored member is that member ("Jhon"/"John")
 OUTNUMBER = 3            # a learned name this close to one printed 3x as often is a misreading of it
-PCT_EXACT = 0.006        # a restored total must give the printed percentage to the hundredth
-PCT_LOOSE = 0.6          # a read total agrees with its percentage within this many points
+PCT_EXACT = 0.006        # points: a restored count must give its printed percentage to the hundredth
+PCT_LOOSE = 0.6          # points: a read count agrees with its percentage within this many
 
 READER = "gaceta-ocr"
 
@@ -64,7 +65,8 @@ _START = re.compile(r"Inicio\s+de\s+la\s+votaci[oó0]n\s*[:;.]?\s*(\d{1,2})/(\d{
 _MANUAL = re.compile(r"TEMA\s+A\s+VOTAR", re.I)
 _RESULTS = re.compile(r"Resultados\s+de\s+[lt]a\s+votaci", re.I)
 # "No 65 74,31%", "si . 109 100%", "Si 2 25,29%"
-_TOTAL = re.compile(r"^\W*(S[iíI1l]|N[oO0])\b\W*(\d{1,3})\s+(\d{1,3}(?:[.,]\d{1,2})?)\s*%", re.I)
+# "No 65 74,31%", "si . 109 100%", and as the OCR breaks the side: "CN . 99 100%".
+_TOTAL = re.compile(r"^\W*(\S{1,3}?)\W*(\d{1,3})\s+(\d{1,3}(?:[.,]\d{1,2})?)\s*%\W*$", re.I)
 _YES = re.compile(r"^[sS5$][iíÍIl1sS]{0,2}[.,:;]?$")
 _NO = re.compile(r"^[NnHhRrPpVv][oOóÓ0a][sS]?[.,:;]?$")
 _WORD = re.compile(r"[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+")
@@ -86,11 +88,16 @@ def vote_of(cell):
 
 
 def _total(line):
+    """(side, count, percent): side 'yes', 'no', or '?' when the OCR broke it."""
     hit = _TOTAL.match(line.strip())
     if not hit:
         return None
-    side = "yes" if hit.group(1)[0] in "sS" else "no"
-    return side, int(hit.group(2)), float(hit.group(3).replace(",", "."))
+    word = hit.group(1).lower()
+    side = "yes" if re.match(r"^[s5$][iíl1]?$", word) else "no" if re.match(r"^[n][o0]?$", word) else "?"
+    pct = float(hit.group(3).replace(",", "."))
+    if pct > 100:
+        return None
+    return side, int(hit.group(2)), pct
 
 
 def parse_row(line):
@@ -123,31 +130,84 @@ def parse_row(line):
     return " ".join(words), cell
 
 
+# Attendance rows carry the moment each member registered: "1. ABASOLO
+# GOMEZ ALEJANDRA GABRIELA 2026-09-23 10:29:48". The attendance report
+# ("Reporte de la sesión", "Presentes", "Ausentes") reads almost perfectly
+# (unshaded, measured on Gaceta 1712), so it is the roster's best source.
+_STAMP = re.compile(r"\b20\d\d\s*[-/.]\s*\d\d\s*[-/.]\s*\d\d\b")
+_ATTENDANCE = re.compile(r"Registro\s+de\s+asistencia|Reporte\s+de\s+la\s+sesi|Total\s+congresistas", re.I)
+# The footer the board prints under each picture of a register:
+# "[734be843-bbad-4b24-b79b-54595d39fbe8]". It ends that picture.
+_FOOTER = re.compile(r"^\W*[0-9a-z]{6,8}-[0-9a-z]{3,4}-[0-9a-z]{3,4}-", re.I)
+# A hand-kept sheet's heading as the OCR breaks it ("REGISTROMANYAL") and
+# its column heading ("[PJ APELLIDOSYNOMBRES | st | NO |").
+_MANUAL_HEAD = re.compile(r"REGISTRO\s*MAN|APELLIDOS\s*Y?\s*NOMBRES", re.I)
+
+
+def lead_number(line):
+    """The row number when the OCR kept it whole ('19,' -> 19), else None."""
+    hit = re.match(r"^\s*(\d{1,3})\s*[.,:;]?\s+\D", line)
+    return int(hit.group(1)) if hit else None
+
+
+def _new(out, page, question, kind):
+    reg = {"question": question, "date": None, "time": None, "totals": {}, "rows": [],
+           "numbers": [], "pages": [page]}
+    if kind == "manual":
+        reg["manual"] = True
+    elif kind == "attendance":
+        reg["attendance"] = True
+    out.append(reg)
+    return reg
+
+
 def parse_registers(texts):
-    """[register] from the OCR texts of an issue's images, in page order. A
-    register runs from its 'Nombre de la votación' line until the next one;
-    rows above the first header (a register continued from a page we did
-    not read) are dropped."""
-    out, cur, in_name = [], None, False
+    """[register] from the OCR texts of an issue's pictures, in page order.
+
+    A register runs from its 'Nombre de la votación' line over the pictures
+    that follow, until another heading. What breaks a register off: a hand-
+    kept sheet (its heading, or its bracketed table rows), an attendance
+    report (rows stamped with a date and time) and a picture of something
+    else entirely (a letter: a picture with no row in it, after the
+    register's footer). Rows above the first heading are dropped. Attendance
+    reports are returned too (attendance=True): they are never votes, but
+    the roster learns from them."""
+    out, cur, in_name, closed = [], None, False, False
     for page, text in texts:
+        rows_here = 0
         for raw in (text or "").splitlines():
             line = raw.strip()
             if not line:
                 continue
             head = _HEADER.search(line)
             if head:
-                cur = {"question": head.group(1).strip(), "date": None, "time": None,
-                       "totals": {}, "rows": [], "pages": [page]}
-                out.append(cur)
-                in_name = True
+                cur = _new(out, page, head.group(1).strip(), "vote")
+                in_name, closed = True, False
                 continue
-            if _MANUAL.search(line):
-                cur = {"question": line, "date": None, "time": None, "manual": True,
-                       "totals": {}, "rows": [], "pages": [page]}
-                out.append(cur)
-                in_name = False
+            # (Bracketed rows are no sign of a hand-kept sheet: a shaded row of
+            # the register can open with "[" too, "[E OSORIO AGUIAR CARLOS
+            # EDWARD". A sheet whose heading the OCR loses leaks its rows into
+            # the register above, whose count then fails: never stored.)
+            if _MANUAL.search(line) or _MANUAL_HEAD.search(line):
+                if not (cur and cur.get("manual")):
+                    cur = _new(out, page, line, "manual")
+                    in_name, closed = False, False
+                if _MANUAL.search(line) and cur["question"] != line and not cur["rows"]:
+                    cur["question"] = line
+                continue
+            if _ATTENDANCE.search(line) or (_STAMP.search(line) and parse_row(_STAMP.split(line)[0] + " x")):
+                if not (cur and cur.get("attendance")):
+                    cur = _new(out, page, line if _ATTENDANCE.search(line) else "attendance", "attendance")
+                    in_name, closed = False, False
+                if _STAMP.search(line):
+                    row = parse_row(_STAMP.split(line)[0])
+                    if row:
+                        cur["rows"].append([row[0], None])
                 continue
             if cur is None:
+                continue
+            if _FOOTER.match(line):
+                closed = True              # the picture ends; the next one may go on
                 continue
             start = _START.search(line)
             if start:
@@ -168,51 +228,104 @@ def parse_registers(texts):
                 side, n, pct = tot
                 cur["totals"].setdefault(side, [n, pct])
                 continue
+            if cur.get("attendance"):
+                continue
             row = parse_row(line)
             if row:
                 cur["rows"].append(list(row))
+                rows_here += 1
+                num = lead_number(line)
+                if num is not None:
+                    cur["numbers"].append(num)
                 if page not in cur["pages"]:
                     cur["pages"].append(page)
+        if closed and rows_here == 0 and cur is not None and not cur.get("manual"):
+            cur = None                     # a picture of something else after the register's end
     return out
 
 
 # --- totals ---------------------------------------------------------------
 
+def last_number(reg):
+    """The register's last row number, when the OCR kept enough of them: the
+    largest number read that is no more than the rows read plus two (a
+    garbled lead reads as 280 or 540) and has a run of its predecessors."""
+    nums = set(reg.get("numbers") or [])
+    cap = len(reg.get("rows") or []) + 2
+    good = [n for n in nums if n <= cap and sum(1 for k in range(n - 5, n) if k in nums) >= 3]
+    return max(good) if good else None
+
+
 def totals(reg):
-    """(yes, no, restored) from the printed totals, or None when they cannot
-    be trusted. A side not printed is 0 (the register prints only the sides
-    that got votes: 'si 109 100%')."""
-    t = reg.get("totals") or {}
+    """(yes, no, how) from the printed totals, or None when they cannot be
+    trusted. A side not printed is 0 (the register prints only the sides that
+    got votes: 'si 109 100%'). `how` says what was restored, if anything:
+
+      'read'      both counts as printed, at least one agreeing with its percentage;
+      'restored'  a count the OCR broke ("Si 2 25,29%" beside "No 65"), from the
+                  other count: the result must give its own printed percentage to
+                  the hundredth;
+      'percent'   only one side read: the total is the one whole number that
+                  gives that side's printed percentage to the hundredth;
+      'numbered'  only one side read and its percentage too rough for that: the
+                  total is the register's last row number, which must agree
+                  with the percentage within PCT_LOOSE;
+      'unanimous' 100% printed with the side unreadable ("CN . 99 100%"):
+                  the side every readable vote cell shows, when most are readable.
+    The rows' own tally must still equal the result (settle)."""
+    t = dict(reg.get("totals") or {})
+    if "?" in t and t["?"][1] == 100.0 and not ({"yes", "no"} & set(t)):
+        cells = [vote_of(c) for _, c in reg.get("rows") or []]
+        read = [c for c in cells if c]
+        if read and len(read) >= 0.6 * len(cells) and len(set(read)) == 1:
+            t[read[0]] = t["?"]
+            how = "unanimous"
+        else:
+            return None
+    else:
+        how = None
+    t.pop("?", None)
     if not t:
         return None
-    y, py = t.get("yes", [0, 0.0])
-    n, pn = t.get("no", [0, 0.0])
+    sides = {k: v for k, v in t.items() if k in ("yes", "no")}
+    if len(sides) == 1:
+        side, (n, p) = next(iter(sides.items()))
+        other = "no" if side == "yes" else "yes"
+        if p == 100.0:
+            total = n
+            how = how or "read"
+        elif p <= 0 or n == 0:
+            return None
+        else:
+            exact = [T for T in range(max(n, int(n * 100 / p) - 2), int(n * 100 / p) + 3)
+                     if abs(100.0 * n / T - p) <= PCT_EXACT]
+            last = last_number(reg)
+            if len(exact) == 1:
+                total, how = exact[0], "percent"
+            elif last and last > n and abs(100.0 * n / last - p) <= PCT_LOOSE:
+                total, how = last, "numbered"
+            else:
+                return None
+        counts = {side: n, other: total - n}
+        return counts["yes"], counts["no"], how
+    (y, py), (n, pn) = sides["yes"], sides["no"]
     if y + n == 0:
         return None
-
-    def fits(a, b, pa, pb, tol):
-        total = a + b
-        return abs(100.0 * a / total - pa) <= tol and abs(100.0 * b / total - pb) <= tol
-
-    # Read as printed when either side's count gives its own percentage (the
-    # OCR breaks percentages more often than counts: "81,10%" for 81,40%);
-    # the rows' tally must then agree with the counts as well (settle).
     total = y + n
     if any(abs(100.0 * c / total - p) <= PCT_LOOSE for c, p in ((y, py), (n, pn)) if c):
-        return y, n, False
+        return y, n, "read"
     options = set()
-    if "yes" in t and "no" in t:
-        if pn > 0:                     # the Sí count broke: from the No count and both percentages
-            y2 = round(n * py / pn)
-            if y2 + n and fits(y2, n, py, pn, PCT_EXACT * 100):
-                options.add((y2, n))
-        if py > 0:
-            n2 = round(y * pn / py)
-            if y + n2 and fits(y, n2, py, pn, PCT_EXACT * 100):
-                options.add((y, n2))
+    if pn > 0:                         # the Sí count broke: from the No count and both percentages
+        y2 = round(n * py / pn)
+        if y2 + n and abs(100.0 * y2 / (y2 + n) - py) <= PCT_EXACT:
+            options.add((y2, n))
+    if py > 0:
+        n2 = round(y * pn / py)
+        if y + n2 and abs(100.0 * n2 / (y + n2) - pn) <= PCT_EXACT:
+            options.add((y, n2))
     if len(options) == 1:
         y2, n2 = options.pop()
-        return y2, n2, True
+        return y2, n2, "restored"
     return None
 
 
@@ -228,6 +341,7 @@ class Roster:
         self.names = {}
         self.learned = set()
         self._cache = {}
+        self._tight, self._counts = _KeyIndex(), _KeyIndex(Counter)
         for key, name in members:
             f = fold(name)
             if f:
@@ -237,7 +351,13 @@ class Roster:
                          key=lambda x: (-x[0], x[1]))
         stored = set(self.keys)
         for count, f, name in learned:
-            if f in self.keys:
+            if f in self.keys or not looks_like_a_name(f):
+                continue
+            longer = [g for g in self.keys if g.startswith(f + " ") or f.startswith(g + " ")]
+            if len(longer) == 1:                    # the same member, a given name more or less:
+                self.keys[f] = self.keys[longer[0]]     # the printed form becomes an alias
+                continue
+            if longer:
                 continue
             g, r, _ = self._best(f)
             if g and g in stored and r >= SAME_PERSON:
@@ -250,24 +370,25 @@ class Roster:
             self.learned.add(key)
 
     def _best(self, f):
-        """(best roster fold, its ratio, the runner-up's ratio). Ratios under
-        FLOOR are not worked out (difflib's quick bounds first): no decision
-        turns on them, and a run settles thousands of rows."""
+        """(best roster fold, its score, the runner-up's score); see score()."""
         floor = MATCH_MIN - MATCH_MARGIN - 0.01
+        have = Counter(f.replace(" ", ""))
         scored = []
         for g in self.keys:
-            best = 0.0
-            for a in ((f, f[:len(g)]) if len(f) > len(g) + 2 else (f,)):   # trailing junk after the name
-                sm = difflib.SequenceMatcher(None, a, g, autojunk=False)
-                if sm.real_quick_ratio() >= floor and sm.quick_ratio() >= floor:
-                    best = max(best, sm.ratio())
-            if best >= floor:
-                scored.append((best, g))
+            gt = self._tight[g]
+            common = sum((have & self._counts[g]).values())
+            if 2.0 * common / (len(gt) + common) < floor:      # the most score() could give
+                continue
+            r = score(f, gt)
+            if r >= floor:
+                scored.append((r, g))
         scored.sort(reverse=True)
         if not scored:
             return None, 0.0, 0.0
-        second = scored[1][0] if len(scored) > 1 else 0.0
-        return scored[0][1], scored[0][0], second
+        # The runner-up is the best spelling of ANOTHER member (a member can
+        # have two spellings, "mosquera torres james" for "... hermenegildo").
+        others = [r for r, g in scored if self.keys[g] != self.keys[scored[0][1]]]
+        return scored[0][1], scored[0][0], (others[0] if others else 0.0)
 
     def resolve(self, printed):
         f = fold(printed)
@@ -279,6 +400,66 @@ class Roster:
             g, r, second = self._best(f)
             self._cache[f] = self.keys[g] if g and r >= MATCH_MIN and r - second >= MATCH_MARGIN else None
         return self._cache[f]
+
+
+# Words of the pages around the registers that a learned "name" must not hold
+# ("PLENARIA ORDEN DEL DIA PROYECTOS" was read off a heading three times).
+NOT_NAMES = {"plenaria", "orden", "dia", "proyecto", "proyectos", "sesion", "votacion", "camara",
+             "representantes", "representante", "congreso", "republica", "colombia", "secretaria",
+             "general", "registro", "asistencia", "presentes", "ausentes", "total", "congresistas",
+             "apellidos", "nombres", "ley", "acto", "legislativo", "informe", "ponencia", "articulado",
+             "impedimento", "impedimentos", "proposicion", "proposiciones", "tema", "votar", "manual",
+             "excusa", "resolucion", "bogota", "pagina", "gaceta", "reporte", "fecha", "hora"}
+
+
+def looks_like_a_name(f):
+    words = f.split()
+    return (2 <= len(words) <= 7 and not (set(words) & NOT_NAMES)
+            and all(len(w) >= 2 or w == "d" for w in words))
+
+
+class _KeyIndex(dict):
+    """fold -> its spaceless form (or letter counts), made on first use."""
+
+    def __init__(self, kind=str):
+        super().__init__()
+        self.kind = kind
+
+    def __missing__(self, g):
+        tight = g.replace(" ", "")
+        self[g] = tight if self.kind is str else Counter(tight)
+        return self[g]
+
+
+def score(printed, name):
+    """How well a printed row spells a roster name (both folded; the name
+    without spaces): difflib's ratio over the stretch of the row that lines
+    up with the name, so a garbled row number or junk read off the shading
+    ("ya e cavendano fino cristian danilo ooo sn") costs nothing, while every
+    letter of the name the row lacks or gets wrong does, and words the OCR
+    ran together ("aguirrejuvinag ingrid") cost nothing either. The stretch
+    must start at a word break of the row (within a letter) and end at one: a short
+    name never scores well inside a longer one ("gonzalez hernando" in
+    "gonzalez hernandez jose"); then the whole row is compared."""
+    tight = printed.replace(" ", "")
+    breaks = {0, len(tight)}
+    pos = 0
+    for word in printed.split():
+        breaks.update((pos, pos + len(word)))
+        pos += len(word)
+    sm = difflib.SequenceMatcher(None, tight, name, autojunk=False)
+    blocks = [b for b in sm.get_matching_blocks() if b.size]
+    if not blocks:
+        return 0.0
+    first = blocks[0].a - blocks[0].b              # where the name would start in the row
+    last = blocks[-1].a + blocks[-1].size + (len(name) - blocks[-1].b - blocks[-1].size)
+    starts = any(abs(first - b) <= 1 for b in breaks)            # a letter glued on in front
+    ends = last in breaks or last >= len(tight)                    # or the row's last letter lost
+    if not (starts and ends):                      # whole against whole, lengths must agree
+        return sm.ratio() - 0.05 * abs(len(tight) - len(name))
+    matched = sum(b.size for b in blocks)
+    span = blocks[-1].a + blocks[-1].size - blocks[0].a
+    return 2.0 * matched / (len(name) + span)
 
 
 def printed_counts(registers):
@@ -301,8 +482,19 @@ PARTIAL_NOTE = ("* one member's vote unknown, the printed names trusted: the reg
                 "OCR) gives {0} name(s) under totals of {1} Sí, {2} No")
 
 
+MAX_STRAY = 3            # lines that look like rows but name nobody, beside a full tally
+
+
 def settle(reg, roster):
-    """(votes {member key: 'yes'/'no'}, tally_note) or (None, reason)."""
+    """(votes {member key: 'yes'/'no'}, tally_note) or (None, reason).
+
+    A row whose name is read but whose vote cell is not is settled by the
+    totals only when they leave no choice: when every remaining vote is on
+    one side (98 Sí and 2 No printed, 96 Sí and 2 No read, two names left:
+    both Sí). reg['deduced'] counts them."""
+    reg["deduced"] = 0
+    if reg.get("attendance"):
+        return None, "attendance report (not a vote)"
     if reg.get("manual"):
         return None, "hand-kept sheet (marks in columns the OCR does not keep)"
     if not reg.get("date"):
@@ -312,25 +504,43 @@ def settle(reg, roster):
         return None, "totals unreadable: {0}".format(json.dumps(reg.get("totals")))
     yes_t, no_t, _ = tot
     unanimous = "yes" if no_t == 0 else ("no" if yes_t == 0 else None)
-    votes, unread, twice = {}, 0, 0
+    votes, pending, stray, twice = {}, [], 0, 0
     for name, cell in reg["rows"]:
         key = roster.resolve(name)
-        side = unanimous or vote_of(cell)
-        if key is None or side is None:
-            unread += 1
+        if key is None:
+            stray += 1
             continue
-        if key in votes:
+        if key in votes or key in pending:
             twice += 1
             continue
-        votes[key] = side
-    yes = sum(1 for s in votes.values() if s == "yes")
-    no = len(votes) - yes
-    short = (yes_t + no_t) - (yes + no)
-    detail = "rows {0} read {1}+{2} unread {3} twice {4}, totals {5}+{6}".format(
-        len(reg["rows"]), yes, no, unread, twice, yes_t, no_t)
-    if twice or yes > yes_t or no > no_t or short > 1 or unread > 1:
+        side = unanimous or vote_of(cell)
+        if side is None:
+            pending.append(key)
+        else:
+            votes[key] = side
+
+    def counts():
+        y = sum(1 for v in votes.values() if v == "yes")
+        return y, len(votes) - y
+
+    yes, no = counts()
+    detail = "rows {0} read {1}+{2} cell unread {3} name unread {4} twice {5}, totals {6}+{7}".format(
+        len(reg["rows"]), yes, no, len(pending), stray, twice, yes_t, no_t)
+    if twice or yes > yes_t or no > no_t or stray > MAX_STRAY:
         return None, detail
-    if short == 0:                       # an unread line beside a full tally is not a row
+    if pending:
+        if no_t - no == 0 and yes_t - yes >= len(pending):
+            side = "yes"
+        elif yes_t - yes == 0 and no_t - no >= len(pending):
+            side = "no"
+        else:
+            return None, detail
+        for key in pending:
+            votes[key] = side
+        reg["deduced"] = len(pending)
+        yes, no = counts()
+    short = (yes_t + no_t) - (yes + no)
+    if short == 0:
         return votes, None
     if short == 1:
         return votes, PARTIAL_NOTE.format(len(votes), yes_t, no_t)
@@ -453,14 +663,20 @@ def settle_all(conn, today, log=print):
                          ("the Senate file era; the Cámara published no names then either", reg["register_key"]))
             continue
         votes, why = settle(reg, ros)
+        if reg.get("attendance"):
+            conn.execute("UPDATE co_registers SET status='attendance', note=NULL WHERE register_key=?",
+                         (reg["register_key"],))
+            continue
         if votes is None:
             conn.execute("UPDATE co_registers SET status='gap', note=? WHERE register_key=?",
                          (why, reg["register_key"]))
             still += 1
             continue
         dkey = store_register(conn, reg, votes, why, ros, today)
+        info = "; ".join(x for x in (why, "{0} vote cell(s) unreadable, settled by the totals".format(
+            reg["deduced"]) if reg.get("deduced") else None) if x) or None
         conn.execute("UPDATE co_registers SET status='stored', note=?, division_key=? "
-                     "WHERE register_key=?", (why, dkey, reg["register_key"]))
+                     "WHERE register_key=?", (info, dkey, reg["register_key"]))
         stored += 1
     if stored or still:
         log("co-gaceta: Cámara registers: {0} stored now, {1} not settled (counts or names "
@@ -485,6 +701,10 @@ def issue_images(raw):
             imgs = [(img.name, img.data) for img in page.images]
         except Exception:                                # noqa: BLE001 - no Pillow, or a bad stream
             imgs = ocr._raw_images(page)
+        # pypdf lists a page's pictures by name as text (Im0, Im1, Im13, Im2);
+        # the page draws them Im0, Im1, Im2, Im13 (measured on Gaceta 1712).
+        imgs = sorted(imgs, key=lambda item: [int(x) if x.isdigit() else x
+                                              for x in re.split(r"(\d+)", str(item[0]))])
         for name, data in imgs:
             if len(data) >= MIN_IMAGE_BYTES:
                 yield n, name, data

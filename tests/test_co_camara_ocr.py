@@ -9,6 +9,7 @@ representatives of the 2026 attendance file).
 """
 
 import glob
+import json
 import os
 import sys
 import unittest
@@ -116,10 +117,10 @@ class ParseTests(unittest.TestCase):
         regs = cam.parse_registers(ocr_texts("0464"))
         # "Si 2 25,29%" beside "No 65 74,31%": the Sí count is restored from the No count
         # and both percentages (22 of 87 is 25.29%).
-        self.assertEqual(cam.totals(regs[0]), (22, 65, True))
+        self.assertEqual(cam.totals(regs[0]), (22, 65, "restored"))
         # "No 70 81,10%" / "Si 16 13,60%": the counts are taken; the rows must agree with them.
-        self.assertEqual(cam.totals(regs[1]), (16, 70, False))
-        self.assertEqual(cam.totals(regs[3]), (79, 0, False))
+        self.assertEqual(cam.totals(regs[1]), (16, 70, "read"))
+        self.assertEqual(cam.totals(regs[3]), (79, 0, "read"))
         self.assertIsNone(cam.totals({"totals": {}}))
         self.assertIsNone(cam.totals({"totals": {"yes": [5, 80.0], "no": [9, 3.0]}}))
 
@@ -284,6 +285,115 @@ class ReadingTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def issue_readings(number):
+    path = os.path.join(FIX, "ocr-issues", "gc_{0}_2026.ocr.json".format(number))
+    with open(path, encoding="utf-8") as fh:
+        return [tuple(t) for t in json.load(fh)]
+
+
+ISSUES = ("0309", "0362", "0366", "0406", "0464", "0470", "0481", "0599", "0608", "0738",
+          "0764", "0793", "0794", "1712")
+
+
+class FourteenActasTests(unittest.TestCase):
+    """The best-of-three readings of every picture in 14 Cámara actas (Nov 2025
+    to Sep 2026), made on the Mini on 13 November 2026 (ocr-issues/)."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.regs = []
+        for number in ISSUES:
+            for reg in cam.parse_registers(issue_readings(number)):
+                reg["issue"] = number
+                cls.regs.append(reg)
+        cls.roster = cam.Roster(roster_members(), cam.printed_counts(
+            r for r in cls.regs if not r.get("manual")))
+
+    def find(self, issue, start):
+        return [r for r in self.regs if r["issue"] == issue and (r["question"] or "").startswith(start)]
+
+    def test_what_settles(self):
+        votes = [r for r in self.regs if not r.get("manual") and not r.get("attendance")]
+        stored = [r for r in votes if cam.settle(r, self.roster)[0]]
+        self.assertEqual(len(votes), 62)          # electronic registers (some with no totals or date read)
+        self.assertEqual(len(stored), 15)
+
+    def test_a_hand_kept_sheet_whose_heading_the_ocr_broke_does_not_leak(self):
+        # Gaceta 738: "REGISTROMANYAL" under the 87-0 title-and-question vote.
+        reg = self.find("0738", "PAL.213/25 MESADA CATORCE DOCENTES - TÍTULO")[0]
+        self.assertLessEqual(len(reg["rows"]), 87)
+        self.assertTrue(any(r.get("manual") and "REGISTROMANYAL" in r["question"] for r in self.regs))
+
+    def test_attendance_reports_are_kept_apart(self):
+        att = [r for r in self.regs if r.get("attendance") and r["issue"] == "1712"]
+        names = [n for r in att for n, _ in r["rows"]]
+        self.assertIn("ABASOLO GOMEZ ALEJANDRA GABRIELA", names)
+        self.assertGreater(len(names), 150)
+
+    def test_hand_check_1712_vehicle_tax(self):
+        # PL.348/24, 23 September 2026: 98 Sí, 2 No. Checked by eye against the
+        # register: the two No votes are Perdomo Juragaro and Salamanca Torres; two
+        # Sí cells the OCR could not read ("st", "El") are Sí by the totals.
+        reg = self.find("1712", "PL.348/24")[0]
+        votes, note = cam.settle(reg, self.roster)
+        self.assertIsNone(note)
+        self.assertEqual(len(votes), 100)
+        self.assertEqual(sorted(k for k, v in votes.items() if v == "no"),
+                         ["camara/perdomo juragaro nixon", "camara/salamanca torres jaime raul"])
+        self.assertEqual(reg["deduced"], 2)
+
+    def test_hand_check_0793_order_of_the_day(self):
+        # 26 March 2026, 40 Sí 50 No: 89 names read, one member unknown (asterisk).
+        reg = self.find("0793", "PROPOSICI")[0]
+        votes, note = cam.settle(reg, self.roster)
+        self.assertTrue(note.startswith("*"))
+        self.assertEqual(sum(1 for v in votes.values() if v == "no"), 50)
+        self.assertEqual(votes["camara/villamizar meneses oscar leonardo"], "yes")   # read "Sf"
+
+    def test_learned_names(self):
+        self.assertNotIn("camara/plenaria orden del dia proyectos", self.roster.learned)
+        self.assertIn("camara/zabarain d arce armando antonio", self.roster.learned)
+        # printed short of the stored name: an alias of the stored member, not a new one
+        self.assertEqual(self.roster.resolve("MOSQUERA TORRES JAMES"),
+                         "camara/mosquera torres james hermenegildo")
+
+
+class MoreTotalsTests(unittest.TestCase):
+    def test_one_side_and_its_percentage(self):
+        # "No 65 77,38%" alone: 84 in all is the only total giving 77.38%.
+        self.assertEqual(cam.totals({"totals": {"no": [65, 77.38]}, "rows": []}), (19, 65, "percent"))
+
+    def test_side_unreadable_at_100_percent(self):
+        rows = [["A B C D", "Si"]] * 8 + [["A B C D", None]] * 2
+        self.assertEqual(cam.totals({"totals": {"?": [10, 100.0]}, "rows": rows}), (10, 0, "unanimous"))
+        rows[0] = ["A B C D", "No"]
+        self.assertIsNone(cam.totals({"totals": {"?": [10, 100.0]}, "rows": rows}))
+
+    def test_scores(self):
+        self.assertEqual(cam.score("ya cavendano fino cristian danilo ooo sn", "avendanofinocristiandanilo"), 1.0)
+        self.assertGreater(cam.score("aguirrejuvinag ingrid johana", "aguirrejuvinaoingridjohana"), 0.95)
+        self.assertLess(cam.score("gonzalez hernandez jose", "gonzalezhernando"), cam.MATCH_MIN)
+        self.assertLess(cam.score("lozada vargas juan carlos", "vargassolerjuancarlos"), cam.MATCH_MIN)
+
+
+class DeductionTests(unittest.TestCase):
+    def roster(self):
+        return cam.Roster(roster_members(), {})
+
+    def test_unread_cells_settled_when_the_totals_leave_no_choice(self):
+        rows = [(NAMES[0], "No"), (NAMES[1], "Si"), (NAMES[2], "e]"), (NAMES[3], "Si"), (NAMES[4], "a")]
+        reg = cam.parse_registers([(5, clean_register(rows, 4, 1))])[0]
+        votes, note = cam.settle(reg, self.roster())
+        self.assertIsNone(note)
+        self.assertEqual(votes["camara/cuello baute alfredo ape"], "yes")
+        self.assertEqual(reg["deduced"], 2)
+
+    def test_not_when_both_sides_are_open(self):
+        rows = [(NAMES[0], "No"), (NAMES[1], "Si"), (NAMES[2], "e]"), (NAMES[3], "a")]
+        reg = cam.parse_registers([(5, clean_register(rows, 2, 2))])[0]
+        self.assertIsNone(cam.settle(reg, self.roster())[0])
 
 
 class GacetaHookTests(unittest.TestCase):

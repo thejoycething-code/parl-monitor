@@ -799,11 +799,40 @@ printed three times as often. A row is matched by spelling similarity and
 must beat the next candidate clearly. A learned member gets a key of its own
 (`co_members.source = 'gaceta-ocr'`).
 
-**Measured on three issues (fixtures, 13 November 2026).** Gacetas 366, 464
-and 738 of 2026 hold 8 registers: 3 hand-kept, 1 with no totals read, 4
-electronic. With the names learned, only the unanimous title-and-question
-vote of 18 March 2026 (79 Sí) reads whole; the others lose 3 to 11 rows
-(unreadable vote cells, rows the OCR drops on shaded sheets) and are kept
-as gaps. Expect a minority of registers to be stored, with unanimous
-votes stored far more often than split ones.
+**Assembly.** A register runs over several pictures (two columns, often
+continued on the next page). It is cut off by the next heading, a hand-kept
+sheet's heading (also as the OCR breaks it, "REGISTROMANYAL"), an attendance
+report (rows stamped with a time), or, after its footer
+("[734be843-...]"), a picture with no rows. pypdf lists a page's pictures by
+name as text (Im13 before Im2); they are read in drawing order.
 
+**Totals.** Read as printed when a count agrees with its percentage; a count
+the OCR broke is restored from the other count only when the result gives
+its printed percentage to the hundredth; with one side read, the total is
+the one whole number that gives that percentage to the hundredth, or the
+register's last row number when it agrees within 0.6 points; a 100% line
+with its side unreadable takes the side every readable vote cell shows.
+
+**Vote cells the OCR loses** (the shaded rows) are settled only when the
+totals leave no choice: 98 Sí and 2 No printed, 96 Sí and 2 No read, two
+names left, so both Sí. Otherwise the register is not stored.
+
+**Who is who.** The attendance report printed in every acta ("Reporte de
+la sesión ... Presentes ... Ausentes", rows stamped with the time) reads
+almost perfectly and is the main source of the 2022-2026 names; register
+rows count too. A name is matched on the stretch of the row that lines up
+with it (junk off the shading and a garbled row number cost nothing), which
+must start and end at a word break, and it must beat the next member by
+0.05. A printed name that is a stored name with a given name more or less
+("MOSQUERA TORRES JAMES") is that member. Known limit: a member printed
+differently in the 2026 attendance file and in the registers ("RODRIGUEZ
+BELTRAN CANCHIMBO EDISON" / "RODRIGUEZ CANCHIMBO EDINSON") gets two keys.
+
+**Measured on 14 actas (13 November 2026, Gacetas 309 to 1712 of 2026,
+readings in `tests/fixtures/co/gaceta/ocr-issues/`).** 62 electronic
+registers: **15 stored** (3 unanimous, 12 split; 7 with an asterisk; 22 vote
+cells settled by the totals). Of the rest, 22 lack a total or a date the
+OCR could read, and 25 lose too many vote cells on shaded rows (both
+sides open) or too many rows. Hand-checked: Gaceta 1712, PL.348/24 (98-2),
+both No votes; Gaceta 793, the order of the day of 26 March 2026 (40-50).
+Also 75 hand-kept sheets, never stored. About 2.5 minutes of OCR an acta.
