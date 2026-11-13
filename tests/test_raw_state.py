@@ -244,31 +244,43 @@ class PullDiskTests(unittest.TestCase):
             {"2026-10-05": None, "member-photos": None})
         self.assertEqual(sorted(downloaded), ["2026-10-05", "member-photos"])
 
-    def test_a_mismatched_tar_is_removed_too(self):
-        import datetime
-        side = {"2026-10-24": None}
+    def test_a_mismatched_folder_is_a_gap_and_the_rest_is_pulled(self):
+        # 8 November 2026: member-photos' asset and sidecar disagreed and the
+        # Germany weekly stopped at its first step. The bad folder's tar is
+        # removed, the folder is neither unpacked nor held, the others are
+        # pulled, and the pull succeeds with a [gap] line.
         raw = tempfile.mkdtemp()
         src = _folder({"a.json.gz": b"a"})
         tar = os.path.join(tempfile.mkdtemp(), "x.tar")
         rs.make_tar(src, tar)
-        seen = []
+        good = rs.tar_digest([tar])
+        seen, held, lines = {}, [], []
         saved = {k: getattr(rs, k) for k in ("RAW", "load_sidecar", "install_merge_driver",
-                                             "_hold", "have_gh", "download_asset", "PARTIAL")}
+                                             "_hold", "have_gh", "download_asset", "PARTIAL",
+                                             "INDEX")}
         try:
             rs.RAW = raw
             rs.PARTIAL = os.path.join(tempfile.mkdtemp(), ".raw-partial.json")
             rs.INDEX = os.path.join(tempfile.mkdtemp(), ".raw-index.json")
-            rs.load_sidecar = lambda *a, **k: {"folders": {"2026-10-24": {"sha256": "0" * 64}}}
+            rs.load_sidecar = lambda *a, **k: {"folders": {
+                "2026-10-24": {"sha256": good}, "member-photos": {"sha256": "0" * 64}}}
             rs.install_merge_driver = lambda: None
-            rs._hold = lambda *a, **k: None
+            rs._hold = lambda folder, digest: held.append(folder)
             rs.have_gh = lambda: True
-            rs.download_asset = lambda folder, dest: seen.append(dest) or shutil.copy(tar, dest) or True
-            rc = rs.pull(log=lambda *a: None)
+            rs.download_asset = (lambda folder, dest:
+                                 seen.setdefault(folder, dest) and shutil.copy(tar, dest) or True)
+            rc = rs.pull(log=lines.append)
         finally:
             for k, v in saved.items():
                 setattr(rs, k, v)
-        self.assertEqual(rc, 1)
-        self.assertFalse(os.path.exists(seen[0]))
+        self.assertEqual(rc, 0)
+        self.assertFalse(os.path.exists(seen["member-photos"]))
+        self.assertFalse(os.path.exists(os.path.join(raw, "member-photos")))
+        self.assertEqual(held, ["2026-10-24"])
+        self.assertTrue(os.path.exists(os.path.join(raw, "2026-10-24", "a.json.gz")))
+        self.assertTrue(any("[gap]" in l and "SHA MISMATCH on member-photos" in l
+                            for l in lines), lines)
+        self.assertTrue(any("1 folder(s) not pulled" in l for l in lines), lines)
 
     def test_recent_folders_keeps_today_the_days_before_and_a_clock_ahead(self):
         import datetime
@@ -748,13 +760,17 @@ class PartsTests(RawReleaseFixture):
         self.assertEqual(rs.folder_digest(folder)[0], digest)
 
     def test_a_missing_later_part_is_refused_not_half_pulled(self):
+        # Refused as a [gap] (13 November 2026): the folder is not half
+        # pulled, and the job behind the pull still runs.
         self.assertEqual(rs.push(log=lambda *a: None), 0)
         del self.store[rs.asset_name("2026-11-10", 2)]
         shutil.rmtree(self.raw)
         os.makedirs(self.raw)
         self.held.clear()
-        self.assertEqual(rs.pull(log=lambda *a: None), 1)
+        lines = []
+        self.assertEqual(rs.pull(log=lines.append), 0)
         self.assertFalse(os.path.exists(os.path.join(self.raw, "2026-11-10")))
+        self.assertTrue(any("[gap]" in l and "part 2" in l for l in lines), lines)
 
     def test_a_smaller_republish_drops_the_parts_it_no_longer_needs(self):
         self.assertEqual(rs.push(log=lambda *a: None), 0)
