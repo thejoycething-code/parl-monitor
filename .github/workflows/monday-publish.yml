@@ -156,7 +156,7 @@ jobs:
           if [ -z "$VERCEL_TOKEN" ]; then
             echo "VERCEL_TOKEN secret not set - partner site deploy skipped (deploy in-session instead)"
           else
-            npx --yes vercel@latest deploy partner_site --prod --yes --archive=tgz --token "$VERCEL_TOKEN"
+            npx --yes vercel@65.8.0 deploy partner_site --prod --yes --archive=tgz --token "$VERCEL_TOKEN"
           fi
       - name: Judge evaluation
         # The eval loop was in NO workflow until 2026-09-25: the sample was

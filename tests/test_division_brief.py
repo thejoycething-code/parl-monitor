@@ -228,7 +228,7 @@ class DeployTrackerTests(unittest.TestCase):
         gate = "python3 -m pytest -q -n auto -p no:cacheprovider"   # in parallel since 20 October 2026
         # The build is make_country_votes.py since the MP tracker went (23 October 2026: Chris, "Remove the partner vote trackers").
         self.assertLess(src.index("make_country_votes.py"), src.index(gate))
-        self.assertLess(src.index(gate), src.index("vercel@latest deploy"))
+        self.assertLess(src.index(gate), src.index("deploy partner_site --prod"))
         # The runner has neither by default: the workflow installs both.
         self.assertIn("pytest-xdist==", self._src())
 

@@ -393,7 +393,7 @@ class WrapSite(unittest.TestCase):
         # workflow alike (22 October 2026).
         with open(os.path.join(ROOT, "jobs", "deploy-tracker.sh"), encoding="utf-8") as handle:
             wf = handle.read()
-        self.assertLess(wf.index("tools/wrap_site.py partner_site"), wf.index("vercel@latest deploy partner_site"))
+        self.assertLess(wf.index("tools/wrap_site.py partner_site"), wf.index("deploy partner_site --prod"))
         with open(os.path.join(ROOT, "run_monday.py"), encoding="utf-8") as handle:
             run = handle.read()
         self.assertLess(run.index("make_5ca_tracker.py"), run.index('"wrap_site.py"'))
