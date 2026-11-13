@@ -1,19 +1,8 @@
 {
- "fetched_on": "2026-11-12",
+ "fetched_on": "2026-11-13",
  "reply": {
   "resultcount": 5,
   "results": [
-   {
-    "columns": {
-     "appno": "43901/22",
-     "conclusion": null,
-     "docname": "CASE OF H\u00c1TT\u00c9R T\u00c1RSAS\u00c1G AND AMNESTY INTERNATIONAL MAGYARORSZ\u00c1G v. HUNGARY",
-     "doctype": "Chamber Judgment",
-     "itemid": "001-253222",
-     "kpdate": "2026-11-03",
-     "respondent": "Hungary"
-    }
-   },
    {
     "columns": {
      "appno": "-",
@@ -23,6 +12,17 @@
      "itemid": "003-8680204-12381813",
      "kpdate": "2026-11-03",
      "respondent": null
+    }
+   },
+   {
+    "columns": {
+     "appno": "43901/22",
+     "conclusion": null,
+     "docname": "CASE OF H\u00c1TT\u00c9R T\u00c1RSAS\u00c1G AND AMNESTY INTERNATIONAL MAGYARORSZ\u00c1G v. HUNGARY",
+     "doctype": "Chamber Judgment",
+     "itemid": "001-253222",
+     "kpdate": "2026-11-03",
+     "respondent": "Hungary"
     }
    },
    {
@@ -61,6 +61,6 @@
   ],
   "via": "rss"
  },
- "start": "2026-08-14",
+ "start": "2026-08-15",
  "term": "gender reassignment"
 }
