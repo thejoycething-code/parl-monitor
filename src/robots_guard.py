@@ -19,7 +19,10 @@ run, with the provinces' reader and rules (src/prov_fetch.Context):
     October 2026): 45 s per attempt, timeouts and dropped connections
     retried (3 attempts), a 5xx retried once, at most 150 s per host and
     never past a budget passed in, and a copy read in the last 24 hours
-    (data/robots-cache/) stands in for an unreachable host;
+    (data/robots-cache/) stands in for an unreachable host. A host whose
+    robots.txt has been unreachable for 30 days or more is read as
+    unavailable, no rules (RFC 9309 2.3.1.4; 13 November 2026, Chris: the
+    first failing day is kept in data/robots-unreachable.json);
   * a Crawl-delay larger than the client's throttle raises THAT host's
     interval (HttpClient.set_host_throttle never lowers one already set, so a
     collector's own per-host delay stands).

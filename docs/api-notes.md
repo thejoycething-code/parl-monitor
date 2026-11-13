@@ -1755,6 +1755,29 @@ the newest archived day's reads when the list cannot be read at all
 (`--from-raw <day dir>` does it by hand), so uk_sis keeps the instruments as
 of that day instead of nothing.
 
+## Panama: segLegis robots.txt still 500; Legispan has no bills (13 November 2026)
+
+Probed from a GitHub runner (probe-hosts.yml on branch claude/project-thread-7ekb4m):
+
+- `sistemas.asamblea.gob.pa/robots.txt` still answers HTTP 500, as since 12
+  October 2026; two emails to the Asamblea (12 and 27 October) have had no
+  reply. On 9 October the file had no rules (404 or the app shell). From 13
+  November the robots guard reads a robots.txt unreachable for 30 days as
+  unavailable, no rules (RFC 9309 2.3.1.4), so segLegis is read again.
+- Legispan (`legispan.asamblea.gob.pa/api`, answers GitHub's runners and the
+  Mini) has three sections only: norms (laws), gazettes and actas. Its
+  endpoint map (`/record`, `/commission`, `/type-commission`, `/type-norm`,
+  `/norm-status`, `/gazette`, ...) has no bill or anteproyecto list. The
+  record search takes `type=PLENARY` (7,141 actas) or `type=COMMISSION`
+  (6,307; newest 21 October 2026); any other type answers an empty list.
+  Committee actas carry the committees' counts ("Con 7 votos a favor, 0 en
+  contra, 0 abstenciones"), now read by tools/pa_tallies.py.
+- `www.asamblea.gob.pa` fails TLS verification from GitHub's runners (an
+  incomplete certificate chain); the Mini reads it.
+- The open-data portal's CKAN API (`www.datosabiertos.gob.pa/api/`) is
+  disallowed by its robots.txt; its "Anteproyectos y Proyectos de Ley" set
+  stops in March 2025 anyway.
+
 ## The Belgian Chamber's plenary record: three layouts the readers missed (13 November 2026)
 
 Measured on the archived records of the 52nd to 56th legislatures (950 files

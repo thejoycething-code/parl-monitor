@@ -14,7 +14,11 @@ lists the feeds whose robots.txt, read live from the laptop on 12 October
   the provinces' rules (`src/prov_fetch.Context`): Robots and star_rules must
   both allow the URL; a 4xx robots.txt means no rules (a 429: back off,
   Disallow: / for the run, since 22 October 2026); a 5xx or no answer at all
-  means Disallow: / for the whole host (RFC 9309 2.3.1); a Crawl-delay larger
+  means Disallow: / for the whole host (RFC 9309 2.3.1) until it has been
+  unreachable for 30 days, after which it reads as unavailable, no rules (RFC
+  9309 2.3.1.4; 13 November 2026, Chris; the first failing day per host is in
+  `data/robots-unreachable.json`, committed with data/, and a good read
+  removes the host); a Crawl-delay larger
   than the client's throttle raises that host's interval and never lowers one.
   The read itself is patient and bounded: see "Patient robots.txt reads" below.
 - A URL under one of `robots_guard.DOCUMENTED_APIS` (a URL prefix: host and
@@ -57,7 +61,7 @@ Will go dark (robots.txt refuses or does not answer):
 
 | Collector | Host | What stops | Live answer |
 |---|---|---|---|
-| tools/pa_rollcalls.py | sistemas.asamblea.gob.pa | segLegis: every bill, its stage history and text (deputies and the orden del dia on www.asamblea.gob.pa still read) | robots.txt answers HTTP 500, twice: read as Disallow: / |
+| tools/pa_rollcalls.py | sistemas.asamblea.gob.pa | segLegis: every bill, its stage history and text (deputies and the orden del dia on www.asamblea.gob.pa still read) | robots.txt answers HTTP 500, twice: read as Disallow: /. Still 500 on 13 November 2026 (GitHub runner), so from that day the 30-day rule (RFC 9309 2.3.1.4) reads it as no rules and segLegis is read again. Legispan has no bill list (norms, gazettes and actas only), so there was no other source for the bills |
 | tools/mx_rollcalls.py | sitl.diputados.gob.mx | SITL roll calls by group and member positions | robots.txt (and the site) timed out, three tries. The job runs on GitHub Actions (mx-weekly.yml), not the laptop: if it times out there too, the feed stops |
 | tools/mx_rollcalls.py | gaceta.diputados.gob.mx | the Gaceta's iniciativas and votaciones indexes | as above |
 | tools/ar_rollcalls.py | votaciones.hcdn.gob.ar | nothing new: already unreachable and not collected (docs/argentina-scope.md); the weekly knock now asks robots.txt first and logs the refusal | TLS handshake timed out |
