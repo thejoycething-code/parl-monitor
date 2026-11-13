@@ -106,6 +106,32 @@ from src import courts as _courts  # noqa: E402
 SCHEMA = SCHEMA + _courts.schema("co")
 
 
+# The Gaceta del Congreso ledger (13 November 2026, tools/co_gaceta.py): one
+# row per issue number asked for, so a run never classifies an issue twice.
+# The Senate's open-data roll calls end on 25 September 2024; since then the
+# only per-member record is the plenary acta printed in the Gaceta, read from
+# redjurista.com's keyless copy of every issue (the Imprenta's own index
+# answers nobody). `kind` says what page 1 is: 'senado_acta' (a Senate
+# plenary acta: read for its "Votación nominal" lists), 'camara_acta' (a
+# Cámara plenary acta: the register is a scanned picture, kept for an OCR
+# pass), 'other', or 'missing' (404 below a number that exists).
+SCHEMA = SCHEMA + (
+    """CREATE TABLE IF NOT EXISTS co_gacetas (
+        gaceta_key   TEXT PRIMARY KEY,    -- '2026/0769'
+        year         INTEGER NOT NULL,
+        number       INTEGER NOT NULL,
+        kind         TEXT NOT NULL,       -- senado_acta / camara_acta / other / missing
+        actas        TEXT,                -- JSON: [[acta number, sitting date], ...]
+        size         INTEGER,             -- bytes, when known
+        divisions    INTEGER,             -- named votes read (senado_acta)
+        stored       INTEGER,             -- of which stored (after 2024-09-25, counts agree)
+        note         TEXT,                -- why a listing was not stored
+        checked_at   TEXT,
+        read_at      TEXT                 -- when the whole issue was read; NULL = owed
+    )""",
+)
+
+
 # Added 21 October 2026 (branch ar-co-votes): the Senate file's questions
 # name a bill by number only ("Proyecto de Ley número 152 de 2016 Senado"),
 # and co_bills holds the live legislaturas only, so no 2017-2024 division
@@ -120,6 +146,11 @@ ADDED_COLUMNS = (
     ("co_divisions", "own_areas", "TEXT"),      # JSON: the taxonomy on the bill's words
     ("co_divisions", "matched_terms", "TEXT"),  # JSON
     ("co_divisions", "tier", "INTEGER"),
+    # 13 November 2026 (tools/co_gaceta.py): the one-member-unknown rule of
+    # src/prov_store.py (Chris, 12 November 2026). A Gaceta list one name
+    # short of the Secretaría's total is stored with the names printed and a
+    # note starting '*'; every other division leaves it NULL.
+    ("co_divisions", "tally_note", "TEXT"),
 )
 
 

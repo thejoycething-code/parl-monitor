@@ -1,0 +1,613 @@
+#!/usr/bin/env python3
+"""Colombia's Senate roll calls since September 2024, from the plenary actas
+printed in the Gaceta del Congreso (13 November 2026).
+
+    python3 tools/co_gaceta.py                          # the weekly step: new issues
+    python3 tools/co_gaceta.py --budget-seconds 14400   # the backfill (jobs/co-gaceta-backfill.sh)
+    python3 tools/co_gaceta.py --file gc_0769_2026.pdf --dry-run   # parse one local PDF
+    python3 tools/co_gaceta.py --reread                 # read every Senate acta again
+
+WHY. The Senate's open-data roll calls (datos.gov.co ucmr-52df, read by
+tools/co_rollcalls.py) stop on 25 September 2024, and no other open source
+names how each member voted (docs/colombia-scope.md, "Votes: the gap",
+re-checked 13 November 2026: Congreso Visible has chamber totals only, the
+Senate's and Cámara's open-data pages carry no votes, the datos.gov.co
+catalogue has nothing newer). The plenary acta, printed in the Gaceta del
+Congreso months later, is the official record of every recorded vote.
+
+WHAT THE ACTAS HOLD (measured on Gacetas 366, 464, 738, 769 and 815 of 2026):
+  * SENATE plenary actas print each nominal vote as TEXT: "Votación nominal
+    a la proposición ... Proyecto de Ley número 128 de 2023 Senado ...",
+    "Honorables Senadores", "Por el Sí", one senator per line, surname first
+    ("Agudelo García Ana Paola", the same form as ucmr-52df, so members
+    match), then "Por el No" and its names. The Secretaría's totals ("Por el
+    Sí: 70 / TOTAL: 70 Votos") come just before the list. Read here.
+  * CÁMARA plenary actas print the electronic register as a scanned 1-bit
+    picture; the text layer has only the hand votes and the totals. Those
+    issues are listed in co_gacetas (kind 'camara_acta') for an OCR pass,
+    not read here.
+
+THE SOURCE. www.redjurista.com keeps a keyless copy of every issue at
+/Compilaciones2018/gacetasCongreso/<year>/gc_<NNNN>_<year>.pdf (robots.txt
+allows it; current to the day before). The Imprenta Nacional's own index
+(svrpubindc.imprenta.gov.co) timed out from the Mini's line on 13 November
+2026. There is no index of what an issue holds, so each new number is asked
+for once: the first 256 KB and the last 512 KB (two Range requests) are
+enough for pypdf to read page 1, which says whether the issue is a plenary
+acta, whatever the file's size (0.3 to 130 MB). Only Senate actas are then
+fetched whole. A year runs to about 2,300 to 2,400 issues; a week adds about
+50. Missing numbers answer a clean 404.
+
+THE LAG. Actas appear 3 to 13 months after the sitting (the Senate's sitting
+of 3 June 2025 was printed on 22 June 2026). This fills the record; it is not
+an alert.
+
+TRUST. A list is stored only when the names under "Por el Sí" and "Por el No"
+add up to the totals the Secretaría read out, or fall exactly one name short
+(the one-member-unknown rule, Chris 12 November 2026: stored with a
+`tally_note` starting '*'); otherwise the vote is a [gap] line and the
+issue's `note`. Sittings on or before 25 September 2024 are
+skipped: ucmr-52df already holds them, keyed differently.
+
+Writes co_divisions / co_votes / co_members (source 'gaceta/<year>/<NNNN>')
+and co_gacetas, plus the shared gaps table. ONE WRITER AT A TIME on the store.
+Exit 3 when it stored what it could and recorded gaps (jobs/co-weekly.sh).
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime
+import io
+import json
+import os
+import re
+import sys
+import time
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+from src import co_store, db, drain  # noqa: E402
+from src.http import FetchError, HttpClient  # noqa: E402
+from src.robots_guard import guard  # noqa: E402
+
+FEED = "co-gaceta"
+HOST = "www.redjurista.com"
+URL = "https://www.redjurista.com/Compilaciones2018/gacetasCongreso/{year}/gc_{number:04d}_{year}.pdf"
+HEAD_BYTES = 256 * 1024
+TAIL_BYTES = 512 * 1024
+MAX_PDF = 220 * 1024 * 1024      # the largest seen was 130 MB (Gaceta 815 of 2026)
+# Where the scan starts. ucmr-52df ends with the sitting of 25 September
+# 2024, and an acta is never printed before its sitting, so 2024's issues
+# from about September on (2024 ran to 2,269) and every later year in full.
+START = {2024: 1500}
+FIRST_YEAR = 2024
+COVERED_UNTIL = "2024-09-25"     # ucmr-52df's last sitting: older votes are skipped
+MISS_RUN = 25                    # consecutive 404s that mean "the year ends here (for now)"
+BUDGET_S = 600
+GAPS_EXIT = 3
+
+MONTHS = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio": 6,
+          "julio": 7, "agosto": 8, "septiembre": 9, "setiembre": 9, "octubre": 10,
+          "noviembre": 11, "diciembre": 12}
+
+
+def url_for(year, number):
+    return URL.format(year=year, number=number)
+
+
+def gaceta_key(year, number):
+    return "{0}/{1:04d}".format(year, number)
+
+
+def _compact(text):
+    """Upper case, no accents, no whitespace: the Senate's masthead is
+    letter-spaced ('S E N A D O D E L A R E P Ú B L I C A')."""
+    return re.sub(r"\s+", "", co_store_deaccent(text or "")).upper()
+
+
+def co_store_deaccent(text):
+    import unicodedata
+    norm = unicodedata.normalize("NFKD", text)
+    return "".join(ch for ch in norm if not unicodedata.combining(ch))
+
+
+# --- what an issue is, from page 1 -------------------------------------------
+
+def classify(page1):
+    """'senado_acta', 'camara_acta' or 'other', from page 1's text. An acta
+    issue's masthead names the chamber and its contents name the acta:
+    Senate 'ACTAS DE PLENARIA' ... 'Acta número 74 de la sesión plenaria',
+    Cámara 'Acta de Plenaria número 297'. Committee actas ('Acta número 23
+    de 2025 Comisión Quinta') and joint sittings are 'other'."""
+    flat = _compact(page1)
+    head = flat[:1500]
+    senate = "SENADODELAREPUBLICA" in head
+    camara = "CAMARADEREPRESENTANTES" in head
+    if senate and ("ACTASDEPLENARIA" in flat or "ACTADEPLENARIA" in flat) \
+            and re.search(r"ACTANUMERO\d+DELASESION(?:ORDINARIA|EXTRAORDINARIA)?(?:PRESENCIAL|MIXTA|VIRTUAL|NOPRESENCIAL)?PLENARIA|ACTANUMERO\d+DELASESIONPLENARIA|ACTANUMERO\d+DELASESION(?:ORDINARIA|EXTRAORDINARIA)", flat):
+        return "senado_acta"
+    if camara and re.search(r"ACTADEPLENARIA(?:NUMERO|N[O°º])\d+", flat):
+        return "camara_acta"
+    return "other"
+
+
+_ACTA = re.compile(
+    r"Acta\s+(?:de\s+Plenaria\s+)?n[uú]mero\s+(\d+)\s+de\s+la\s+sesi[oó]n\b(.{0,160}?)"
+    r"d[ií]a\s+(?:(?:lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo)\s*,?\s*)?"
+    r"(\d{1,2})\s+de\s+([a-zA-Z]+)\s+(?:de|del)\s+(\d{4})", re.I | re.S)
+
+
+def actas_in(text):
+    """[(offset, acta number, ISO sitting date)] of every acta heading in the
+    text, contents lines included (a vote takes the nearest heading above)."""
+    out = []
+    for m in _ACTA.finditer(text or ""):
+        month = MONTHS.get(co_store_deaccent(m.group(4)).lower())
+        if not month:
+            continue
+        try:
+            date = datetime.date(int(m.group(5)), month, int(m.group(3))).isoformat()
+        except ValueError:
+            continue
+        out.append((m.start(), int(m.group(1)), date))
+    return out
+
+
+# --- the votes ----------------------------------------------------------------
+
+# Running heads and page furniture between the names of one list.
+_FURNITURE = re.compile(
+    r"^(?:P[aá]gina\s+\d+.*|.*G\s?ACETA\s+DEL\s+CONGRESO\s+\d+.*|\d{1,4}|=== page \d+ ===|"
+    r"(?:Lunes|Martes|Mi[eé]rcoles|Jueves|Viernes|S[aá]bado|Domingo),\s+\d{1,2}\s+de\s+\w+\s+de\s+\d{4}.*)$",
+    re.I)
+_PARTICLES = {"de", "del", "la", "las", "los", "y", "e", "san", "da", "van", "von", "di", "el"}
+_HEADING = re.compile(r"Votaci[oó]n\s+nominal\s+(?:a|al|a\s+la|a\s+los|a\s+las|de|del|de\s+la|sobre)\b", re.I)
+_SIDE = re.compile(r"^Por\s+el\s+(S[ií]|No)\s*:?\s*$", re.I)
+_TOTAL = re.compile(r"Por\s+el\s+(S[ií]|No)\s*:\s*0*(\d+)", re.I)
+
+
+def is_name(line):
+    """'Agudelo García Ana Paola', 'Ávila Martínez Ariel Fernando',
+    "D'Luyz Conde Carlos Julio": two to eight words, capitalised (particles
+    aside), letters only. Sentences, totals and headings are not names."""
+    line = line.strip().rstrip(".")
+    if not line or len(line) > 70 or re.search(r"[0-9:;,()¿?¡!\"“”]", line):
+        return False
+    words = line.split()
+    if not 2 <= len(words) <= 8:
+        return False
+    for w in words:
+        if w.lower() in _PARTICLES:
+            continue
+        if not re.match(r"^[A-ZÁÉÍÓÚÑÜ][A-Za-zÁÉÍÓÚÑÜáéíóúñü'’\-\.]*$", w):
+            return False
+    return not re.match(r"^(Por|Honorables?|Senadores?|Votaci|Total|La|El|Los|Las|Con)\b", line)
+
+
+def _clean_lines(block):
+    # pypdf splits a word before an accented last letter now and then
+    # ('Peralta Epiey ú Martha Isabel'): put it back.
+    return [re.sub(r"(\w) ([áéíóúñ])(?=\s|$)", r"\1\2", re.sub(r"\s+", " ", ln.strip()))
+            for ln in block.splitlines()
+            if ln.strip() and not _FURNITURE.match(ln.strip())]
+
+
+def _join_split_words(text):
+    # pypdf splits a kerned capital from its word now and then: 'V otos'.
+    return re.sub(r"\bV otos\b", "Votos", text)
+
+
+def votes_in(text):
+    """Every nominal vote list in an acta's text: [{question, offset, yes:
+    [names], no: [names], said_yes, said_no}]. said_* are the totals the
+    Secretaría read out just before the list (None when not found)."""
+    text = _join_split_words(text or "")
+    heads = list(_HEADING.finditer(text))
+    out = []
+    for i, m in enumerate(heads):
+        end = heads[i + 1].start() if i + 1 < len(heads) else len(text)
+        body = text[m.start():end]
+        hon = re.search(r"^\s*Honorables\s+Senador(?:es|as)\s*$", body, re.I | re.M)
+        if not hon:
+            continue
+        question = re.sub(r"\s+", " ", body[:hon.start()]).strip()
+        lines = _clean_lines(body[hon.end():])
+        yes, no, side = [], [], None
+        for ln in lines:
+            hit = _SIDE.match(ln)
+            if hit:
+                side = "yes" if hit.group(1).lower().startswith("s") else "no"
+                continue
+            if side is None:
+                continue
+            if is_name(ln):
+                (yes if side == "yes" else no).append(re.sub(r"\s+", " ", ln.rstrip(".")))
+                continue
+            break                              # the list has ended
+        said = {}
+        before = text[max(0, m.start() - 1500):m.start()]
+        for side_word, n in _TOTAL.findall(before):
+            said["yes" if side_word.lower().startswith("s") else "no"] = int(n)
+        prev = out[-1] if out else None
+        # The acta prints each side of a vote as a block of its own under the
+        # same heading ("Votación Nominal a los Impedimentos ..." / Por el Sí /
+        # names, then the heading again / Por el No / names): one vote.
+        if prev and _same(prev["question"], question) and not (
+                (yes and prev["yes"]) or (no and prev["no"])):
+            prev["yes"] += yes
+            prev["no"] += no
+            continue
+        out.append({"question": question, "offset": m.start(), "yes": yes, "no": no,
+                    "said_yes": said.get("yes"), "said_no": said.get("no")})
+    return out
+
+
+def _same(a, b):
+    def norm(q):
+        return re.sub(r"[^a-z0-9]", "", co_store_deaccent(q).lower())
+    return norm(a) == norm(b)
+
+
+def tally(v):
+    """'ok', 'partial' or None. 'ok': the names add up to what the
+    Secretaría read out (a side with no total read must print no names: an
+    unopposed vote prints no 'Por el No'). 'partial': exactly one name short
+    on one side, nobody on both sides, nobody twice: trusted under the
+    one-member-unknown rule (src/prov_store.py, Chris 12 November 2026),
+    marked with an asterisk. Gaceta 769 of 2026 prints 82 names under a total
+    of 83 for the omission vote on Acto Legislativo 27 of 2025."""
+    if not (v["yes"] or v["no"]):
+        return None
+    names = v["yes"] + v["no"]
+    if len(set(names)) != len(names):
+        return None
+    short = 0
+    for side in ("yes", "no"):
+        said = v["said_" + side]
+        if said is None:
+            if v[side]:
+                return None
+            continue
+        if said == len(v[side]):
+            continue
+        if said == len(v[side]) + 1:
+            short += 1
+            continue
+        return None
+    return "ok" if short == 0 else ("partial" if short == 1 else None)
+
+
+def agrees(v):
+    return tally(v) == "ok"
+
+
+PARTIAL_NOTE = ("* one member's vote unknown, the printed names trusted: the Gaceta prints "
+                "{0} name(s) under the Secretaría's totals of {1} Sí, {2} No")
+
+
+def divisions_of(text, year, number):
+    """(divisions to store, notes) from one Senate acta issue's text. A
+    division takes its sitting date from the nearest acta heading above it."""
+    from tools.co_rollcalls import division_key, name_key, question_bill, question_keys
+    heads = actas_in(text)
+    out, notes = [], []
+    for v in votes_in(text):
+        above = [h for h in heads if h[0] < v["offset"]]
+        if not above:
+            notes.append("vote with no acta heading above it: " + v["question"][:60])
+            continue
+        _, acta, date = above[-1]
+        if date <= COVERED_UNTIL:
+            continue
+        verdict = tally(v)
+        if verdict is None:
+            notes.append("acta {0} ({1}): names {2}/{3} against totals {4}/{5}: {6}".format(
+                acta, date, len(v["yes"]), len(v["no"]), v["said_yes"], v["said_no"],
+                v["question"][:60]))
+            continue
+        question = re.sub(r"^Votaci[oó]n\s+nominal\s+", "", v["question"], flags=re.I)
+        question = question[:1].upper() + question[1:]
+        key = division_key("senado", date, question)
+        senado, camara = question_keys(question)
+        bill = question_bill(question)
+        other = camara if camara and camara != bill else None
+        positions = {}
+        names = {}
+        for side in ("yes", "no"):
+            for name in v[side]:
+                mk = name_key("senado", name)
+                positions[mk] = side
+                names[mk] = name
+        out.append({"division_key": key, "date": date, "acta": acta, "question": question,
+                    "bill_key": bill, "other_key": other, "votes": positions, "names": names,
+                    "source": "gaceta/{0}/{1:04d}".format(year, number),
+                    "tally_note": PARTIAL_NOTE.format(
+                        len(positions), v["said_yes"] or 0, v["said_no"] or 0)
+                    if verdict == "partial" else None})
+    return out, notes
+
+
+# --- storing ------------------------------------------------------------------
+
+def store_divisions(conn, divisions, today):
+    from tools.co_rollcalls import _bill_areas
+    for d in divisions:
+        for mk, name in d["names"].items():
+            conn.execute("INSERT INTO co_members (member_key, chamber, name, source, first_seen, "
+                         "last_seen) VALUES (?,?,?,?,?,?) ON CONFLICT(member_key) DO UPDATE SET "
+                         "last_seen=excluded.last_seen",
+                         (mk, "senado", name, d["source"], today, today))
+        yes = sum(1 for p in d["votes"].values() if p == "yes")
+        no = sum(1 for p in d["votes"].values() if p == "no")
+        conn.execute(
+            "INSERT INTO co_divisions (division_key, chamber, date, question, bill_key, other_key, "
+            "yes, no, source, areas, tally_note, first_seen, last_seen) "
+            "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?) "
+            "ON CONFLICT(division_key) DO UPDATE SET yes=excluded.yes, no=excluded.no, "
+            "bill_key=excluded.bill_key, other_key=excluded.other_key, source=excluded.source, "
+            "tally_note=excluded.tally_note, last_seen=excluded.last_seen",
+            (d["division_key"], "senado", d["date"], d["question"], d["bill_key"], d["other_key"],
+             yes, no, d["source"], co_store.dumps(_bill_areas(conn, d["bill_key"])),
+             d.get("tally_note"), today, today))
+        conn.executemany(
+            "INSERT INTO co_votes (division_key, member_key, position) VALUES (?,?,?) "
+            "ON CONFLICT(division_key, member_key) DO UPDATE SET position=excluded.position",
+            [(d["division_key"], m, p) for m, p in d["votes"].items()])
+
+
+def ledger(conn, year, number, kind, today, **cols):
+    row = {"gaceta_key": gaceta_key(year, number), "year": year, "number": number,
+           "kind": kind, "checked_at": today}
+    row.update(cols)
+    names = list(row)
+    conn.execute(
+        "INSERT INTO co_gacetas ({0}) VALUES ({1}) ON CONFLICT(gaceta_key) DO UPDATE SET {2}".format(
+            ", ".join(names), ", ".join("?" * len(names)),
+            ", ".join("{0}=excluded.{0}".format(n) for n in names if n != "gaceta_key")),
+        [row[n] for n in names])
+
+
+# --- fetching -----------------------------------------------------------------
+
+def _status(exc):
+    cause = getattr(exc, "cause", None)
+    code = getattr(cause, "code", None)
+    if isinstance(code, int):
+        return code
+    hit = re.search(r"HTTP(?: Error)? (\d{3})\b", str(cause or exc))
+    return int(hit.group(1)) if hit else None
+
+
+def pdf_pages(raw):
+    import pypdf
+    reader = pypdf.PdfReader(io.BytesIO(raw), strict=False)
+    return reader
+
+
+def page1_text(head, tail):
+    """Page 1 from the first and last bytes of a PDF (see the module head).
+    The tail is laid at the end of the head; pypdf finds the xref by
+    scanning when the offsets do not fit."""
+    raw = head if tail is None or tail == head else head + b"\n" + tail
+    try:
+        return pdf_pages(raw).pages[0].extract_text() or ""
+    except Exception:                                    # noqa: BLE001 - any parser failure
+        return ""
+
+
+def all_text(raw):
+    reader = pdf_pages(raw)
+    parts = []
+    for i, page in enumerate(reader.pages, 1):
+        try:
+            parts.append("=== page {0} ===\n{1}".format(i, page.extract_text() or ""))
+        except Exception as exc:                         # noqa: BLE001
+            parts.append("=== page {0} ===\n[unreadable: {1}]".format(i, exc))
+    return "\n".join(parts)
+
+
+def peek(client, year, number):
+    """(kind, page-1 text) or (None, '') when the number does not exist."""
+    url = url_for(year, number)
+    slug = "gc-{0}-{1:04d}".format(year, number)
+    try:
+        head = client.get_bytes(url, FEED, slug + "-head", first_bytes=HEAD_BYTES, archive=False)
+    except FetchError as exc:
+        if _status(exc) == 404:
+            return None, ""
+        raise
+    if not head.startswith(b"%PDF"):
+        return "other", ""
+    tail = None
+    if len(head) >= HEAD_BYTES:                          # a short reply was the whole file
+        tail = client.get_bytes(url, FEED, slug + "-tail", last_bytes=TAIL_BYTES, archive=False)
+    text = page1_text(head, tail)
+    return classify(text), text
+
+
+def read_issue(client, year, number):
+    """The whole issue's text, archived (the extracted text, not the PDF:
+    the URL is the provenance, and a Senate acta runs to 15-130 MB)."""
+    url = url_for(year, number)
+    slug = "gc-{0}-{1:04d}".format(year, number)
+    raw = client.get_bytes(url, FEED, slug, archive=False, timeout=600)
+    if len(raw) > MAX_PDF:
+        raise ValueError("issue {0} is {1} bytes, over the cap".format(slug, len(raw)))
+    text = all_text(raw)
+    client.archive(text.encode("utf-8"), FEED, slug + "-text")
+    return text, len(raw)
+
+
+# --- the run ------------------------------------------------------------------
+
+def _gap(conn, today, detail):
+    conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)",
+                 (today, FEED, detail))
+
+
+def read_and_store(conn, client, year, number, today, log=print):
+    text, size = read_issue(client, year, number)
+    return store_text(conn, text, year, number, today, size=size, log=log)
+
+
+def store_text(conn, text, year, number, today, size=None, log=print):
+    divisions, notes = divisions_of(text, year, number)
+    store_divisions(conn, divisions, today)
+    total = len(votes_in(text))
+    ledger(conn, year, number, "senado_acta", today, size=size,
+           actas=json.dumps([[a, d] for _, a, d in actas_in(text)][:20]),
+           divisions=total, stored=len(divisions), note="; ".join(notes)[:2000] or None,
+           read_at=today)
+    for n in notes:
+        _gap(conn, today, "gaceta {0}: {1}".format(gaceta_key(year, number), n)[:300])
+        log("  [gap] gaceta {0}: {1}".format(gaceta_key(year, number), n[:100]))
+    log("co-gaceta: {0} Senate acta: {1} nominal vote(s), {2} stored".format(
+        gaceta_key(year, number), total, len(divisions)))
+    return len(divisions), len(notes)
+
+
+def next_number(conn, year):
+    row = conn.execute("SELECT MAX(number) FROM co_gacetas WHERE year=? AND kind!='missing'",
+                       (year,)).fetchone()
+    start = START.get(year, 1)
+    return max(start, (row[0] or 0) + 1)
+
+
+def scan_year(conn, client, year, today, budget, closed, log=print):
+    """Ask for each number after the highest known one until MISS_RUN 404s
+    in a row. 404s below a later hit are holes ('missing'); the trailing ones
+    are not recorded, so next week asks again (the year may not be over)."""
+    number = next_number(conn, year)
+    misses = []
+    found = stored = gaps = 0
+    while len(misses) < MISS_RUN and not budget.exhausted():
+        kind, _ = peek(client, year, number)
+        if kind is None:
+            misses.append(number)
+        else:
+            for m in misses:
+                ledger(conn, year, m, "missing", today)
+            misses = []
+            found += 1
+            if kind == "senado_acta":
+                try:
+                    s, g = read_and_store(conn, client, year, number, today, log=log)
+                    stored += s
+                    gaps += g
+                except (FetchError, ValueError) as exc:
+                    # Classified, not read: read_at stays NULL and the next run reads it.
+                    ledger(conn, year, number, kind, today, note=str(exc)[:300])
+                    _gap(conn, today, "gaceta {0}: {1}".format(gaceta_key(year, number), exc)[:300])
+                    log("  [gap] gaceta {0}: {1}".format(gaceta_key(year, number), str(exc)[:100]))
+                    gaps += 1
+            else:
+                ledger(conn, year, number, kind, today)
+            conn.commit()
+        number += 1
+    if closed and len(misses) >= MISS_RUN:
+        for m in misses:
+            ledger(conn, year, m, "missing", today)
+        conn.commit()
+    return found, stored, gaps
+
+
+def owed(conn):
+    return [tuple(r) for r in conn.execute(
+        "SELECT year, number FROM co_gacetas WHERE kind='senado_acta' AND read_at IS NULL "
+        "ORDER BY year, number")]
+
+
+def run(conn, client, today, budget, log=print, reread=False, years=None):
+    """One pull: issues classified but not read, then each year's new numbers
+    (`years` limits the scan, for a scratch test)."""
+    gaps = 0
+    if reread:
+        conn.execute("UPDATE co_gacetas SET read_at=NULL WHERE kind='senado_acta'")
+    for year, number in owed(conn):
+        if budget.exhausted():
+            break
+        try:
+            gaps += read_and_store(conn, client, year, number, today, log=log)[1]
+        except (FetchError, ValueError) as exc:
+            _gap(conn, today, "gaceta {0}: {1}".format(gaceta_key(year, number), exc)[:300])
+            gaps += 1
+        conn.commit()
+    this_year = int(today[:4])
+    for year in years or range(FIRST_YEAR, this_year + 1):
+        if budget.exhausted():
+            break
+        # A past year is closed once its issues are all up (redjurista had
+        # 2025's last issue up by 30 December): trailing 404s are recorded.
+        closed = today >= "{0}-03-01".format(year + 1)
+        found, stored, g = scan_year(conn, client, year, today, budget, closed, log=log)
+        gaps += g
+        if found:
+            log("co-gaceta: {0}: {1} new issue(s), {2} vote(s) stored".format(year, found, stored))
+    if budget.exhausted():
+        log("co-gaceta:" + budget.disclose(
+            "issues classified in all", conn.execute("SELECT COUNT(*) FROM co_gacetas").fetchone()[0]))
+    return gaps
+
+
+def summary(conn, log=print):
+    rows = dict(conn.execute("SELECT kind, COUNT(*) FROM co_gacetas GROUP BY kind").fetchall())
+    latest = conn.execute("SELECT MAX(date) FROM co_divisions WHERE source LIKE 'gaceta/%'").fetchone()[0]
+    n = conn.execute("SELECT COUNT(*) FROM co_divisions WHERE source LIKE 'gaceta/%'").fetchone()[0]
+    log("co-gaceta store: {0} issue(s) classified ({1} Senate actas, {2} Cámara actas, "
+        "{3} other, {4} missing); {5} Senate division(s) from the Gaceta, latest sitting {6}".format(
+            sum(rows.values()), rows.get("senado_acta", 0), rows.get("camara_acta", 0),
+            rows.get("other", 0), rows.get("missing", 0), n, latest))
+
+
+def make_client(raw_dir=None):
+    client = guard(HttpClient(raw_dir=raw_dir or os.path.join(ROOT, "data", "raw")), FEED)
+    client.set_host_throttle(HOST, 1.0)
+    return client
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
+    ap.add_argument("--raw-dir", default=None)
+    ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
+    ap.add_argument("--reread", action="store_true", help="read every Senate acta again")
+    ap.add_argument("--file", help="parse one local PDF (or its .txt extract); with --dry-run stores nothing")
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--year", type=int, help="scan this year only (a scratch test)")
+    ap.add_argument("--start", type=int, help="with --year: the first number to ask for")
+    args = ap.parse_args()
+    if args.start and args.year:
+        START[args.year] = args.start
+    today = datetime.date.today().isoformat()
+    conn = db.init_db(db.connect(":memory:" if args.dry_run else args.db))
+    if args.file:
+        raw = open(args.file, "rb").read()
+        text = raw.decode("utf-8") if args.file.endswith(".txt") else all_text(raw)
+        hit = re.search(r"gc_(\d+)_(\d{4})", os.path.basename(args.file))
+        number, year = (int(hit.group(1)), int(hit.group(2))) if hit else (0, 0)
+        print("page 1 is:", classify(text.split("=== page 2 ===")[0]))
+        divisions, notes = divisions_of(text, year, number)
+        for d in divisions:
+            print("  {0} acta {1}{5}: {2} yes / {3} no: {4}".format(
+                d["date"], d["acta"], sum(1 for p in d["votes"].values() if p == "yes"),
+                sum(1 for p in d["votes"].values() if p == "no"), d["question"][:80],
+                " *" if d["tally_note"] else ""))
+        for n in notes:
+            print("  [note]", n)
+        if not args.dry_run:
+            store_text(conn, text, year, number, today)
+            conn.commit()
+        return 0
+    client = make_client(args.raw_dir)
+    gaps = run(conn, client, today, drain.Budget(args.budget_seconds), reread=args.reread,
+               years=[args.year] if args.year else None)
+    conn.commit()
+    summary(conn)
+    conn.close()
+    return GAPS_EXIT if gaps else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

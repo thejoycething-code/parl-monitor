@@ -2735,6 +2735,7 @@ TABLES = (
     "co_divisions",
     "co_votes",
     "co_rulings",
+    "co_gacetas",
     # Bolivia's Asamblea Legislativa Plurinacional (tools/bo_rollcalls.py),
     # created by src/bo_store.ensure_schema -- declared from day one.
     "bo_members",
