@@ -731,6 +731,28 @@ one-member-unknown rule, `tally_note` starting `*`: Gaceta 769 prints 82
 names under a total of 83). Anything else is a [gap] line. Sittings on or
 before 25 September 2024 are skipped (the open data holds them).
 
-**Running.** The weekly takes five minutes for the week's new issues
-(`jobs/co-weekly.sh`); the backlog from September 2024 (about 5,000 issues,
-four hours) is `jobs/co-gaceta-backfill.sh`, by hand on the Mini.
+**Running.** Measured on the Mini: classifying an issue takes 2.5 to 3.5 s
+(about 15 a minute); a Senate acta downloads at about 250 KB/s (25 MB in 100
+s, 98 MB in about 400 s). So the weekly (`jobs/co-weekly.sh`) only
+classifies the week's new issues (five minutes), and
+`jobs/co-gaceta-backfill.sh` runs nightly at 20:45 on the Mini (plist in
+`ops/launchd/`, to install by hand): it reads the owed Senate actas and,
+while it lasts, works through the backlog from September 2024 (about 5,000
+issues: some six hours of classifying plus the downloads, so a few nights),
+three hours a night. A night with nothing to do publishes nothing.
+
+**Measured on five actas (13 November 2026, Gacetas 769, 776, 778, 782,
+815 of 2026):** 22 nominal votes; 21 stored (3 under the asterisk rule: one
+name short, or one senator printed twice on a side), 1 refused (a senator
+printed on both sides). Two layout quirks handled: totals printed with or
+without a colon ("Por el Sí 28" in Acta 55), and "Honorables Senadores"
+repeated before the No list.
+
+**Names.** Senators are matched to the keys already stored: the office
+words the open-data file put in two keys ("2do Vicepresidente ...") are
+ignored, and a printed name matches a stored one when both surnames are
+within one letter and the first given names agree, provided exactly one
+stored senator fits. Measured on four actas: 89 of 109 printed names matched
+exactly; 14 of the other 20 were spelling variants of a stored senator.
+Senators seated after September 2024 (Muñoz Lopera, Andrade Serrano, Bitar
+Castilla, Ortega Narváez, ...) get keys of their own.
