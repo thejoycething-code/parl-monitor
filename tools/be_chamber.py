@@ -51,6 +51,7 @@ questions are in this record, as the agenda items above.
 
 from __future__ import annotations
 
+import gzip
 import html as htmlmod
 import os
 import re
@@ -127,14 +128,49 @@ def parse_record(raw):
     return date, speeches
 
 
+def record_cache():
+    """Where the Mini keeps a copy of the published sitting records
+    (~/runner/cache/be-criv, or $BE_CRIV_CACHE); None elsewhere."""
+    path = os.environ.get("BE_CRIV_CACHE")
+    if path:
+        return path
+    runner = os.path.join(os.path.expanduser("~"), "runner")
+    return os.path.join(runner, "cache", "be-criv") if os.path.isdir(runner) else None
+
+
+def archived_records(run, leg):
+    """{sitting: path} of an earlier legislature's records already archived
+    by be_rollcalls (the same pages), here or in the record cache, which is
+    filled from the published raw archive first. 13 November 2026: the
+    Chamber's firewall refused us after a day of reading, and every sitting
+    of the 52nd to 55th was already archived, so their speeches need no
+    request at all."""
+    roots = [getattr(run.client, "raw_dir", None) or os.path.join(ROOT, "data", "raw")]
+    cache = record_cache()
+    if cache:
+        os.makedirs(cache, exist_ok=True)
+        try:
+            be.fetch_published_records(cache, log=lambda *_: None)
+        except Exception as exc:                 # the release unreachable: read what is here
+            run.log("  [CRIV] published records not copied: {0}".format(str(exc)[:100]))
+        roots.append(cache)
+    return be.archived_sittings(roots, leg)
+
+
 def speeches(run):
     leg = leg_of(run)
-    try:
-        listed = be.parse_sitting_list(be.decode(run.client.get_bytes(
-            be.cri_list(leg), FEED, "cri-list" if leg == LEG else "cri-list-{0}".format(leg))), leg)
-    except FetchError as exc:
-        run.gap("plenary listing unreadable: {0}".format(str(exc)[:100]))
-        return
+    archived = archived_records(run, leg) if leg != LEG else {}
+    if archived:
+        listed = sorted(archived)
+        run.log("  [CRIV] legislature {0}: {1} archived record(s), read without a request".format(
+            leg, len(listed)))
+    else:
+        try:
+            listed = be.parse_sitting_list(be.decode(run.client.get_bytes(
+                be.cri_list(leg), FEED, "cri-list" if leg == LEG else "cri-list-{0}".format(leg))), leg)
+        except FetchError as exc:
+            run.gap("plenary listing unreadable: {0}".format(str(exc)[:100]))
+            return
     cap = MAX_SITTINGS if leg == LEG else MAX_SITTINGS_TERM
     until = getattr(run, "until", None)
     if len(listed) > cap and leg != LEG:
@@ -154,12 +190,16 @@ def speeches(run):
         if run.out_of_time("sittings", run.docs):
             return
         url = be.CRIV.format(leg, number)
-        try:
-            raw = run.client.get_bytes(url, FEED, "cri-{0}".format(number) if leg == LEG
-                                       else "cri-{0}-{1}".format(leg, number))
-        except FetchError as exc:
-            run.gap("sitting {0} unreadable: {1}".format(doc_id, str(exc)[:100]))
-            continue
+        if number in archived:
+            with gzip.open(archived[number]) as fh:
+                raw = fh.read()
+        else:
+            try:
+                raw = run.client.get_bytes(url, FEED, "cri-{0}".format(number) if leg == LEG
+                                           else "cri-{0}-{1}".format(leg, number))
+            except FetchError as exc:
+                run.gap("sitting {0} unreadable: {1}".format(doc_id, str(exc)[:100]))
+                continue
         date, items = parse_record(raw)
         if not date:
             # "Site under maintenance!" answers 200 (measured 10 October 2026, sittings

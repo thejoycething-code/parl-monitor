@@ -1848,3 +1848,7 @@ Read live from the MacBook Air through `src/http.py` on 13 November 2026 (sittin
 - The Office exempted the Mac Mini's new address (31.51.160.193) from the CAPTCHA on 2 November. Since the 4 November weekly every W-API service answers **HTTP 401 with an empty body** to our access code (checked again from the Mini on 13 November: one `kepviselok.cgi` call, the code set and well formed). The cause is the Office's to name (code revoked, or still tied to the old address 31.51.160.254); asked on 13 November.
 - The rest of www.parlament.hu answers the Mini without a CAPTCHA (13 November): robots.txt is `User-Agent: *` / `Disallow:`, and the papers' PDFs (`/irom43/...`) download. The old per-member vote pages (`/internet/cplsql/ogy_szav.szav_lap_egy`, `ogy_szav.szav_lap`) answer 404. `/web/guest/szavazasok` is a shell filled by script from a JSON service under `/felicitas/api/` (not yet asked).
 - The breaker: three W-API 401s closed the whole host on 11 November, so the amendment PDFs were skipped too. `src/http.BREAKER_SCOPES` now gives `/cgi-bin/web-api-pub/` a breaker of its own.
+- Earlier legislatures' speeches no longer ask the Chamber at all: every
+  sitting record of the 52nd to 55th is already in the raw archive (read by
+  be_rollcalls in October), so tools/be_chamber.py reads them from data/raw
+  or from ~/runner/cache/be-criv, filled once from the published archive.

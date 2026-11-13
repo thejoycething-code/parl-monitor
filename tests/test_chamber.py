@@ -18,6 +18,7 @@ import sqlite3
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -465,6 +466,34 @@ class BelgiumTests(unittest.TestCase):
         run.read = lambda *a: None
         be_chamber.questions(run)
         self.assertEqual(asked, [True, False, True, False])
+
+    def test_an_earlier_legislatures_archived_records_are_read_without_a_request(self):
+        import be_chamber
+        raw = ("<html><body><p>Séance plénière du Jeudi 21 mars 2024</p><h2>02 Euthanasie</h2>"
+               "<p class=NormalNL><span class=oraspr>02.01</span><span class=oraspr> Els Van Hoof"
+               " </span>(cd&amp;v): Over euthanasie bij minderjarigen.</p></body></html>").encode("cp1252")
+
+        class Client:
+            def __init__(self, raw_dir):
+                self.raw_dir = raw_dir
+
+            def get_bytes(self, *a, **k):
+                raise AssertionError("no request may be made")
+
+        with tempfile.TemporaryDirectory() as raw_dir, mock.patch.dict(
+                os.environ, {"BE_CRIV_CACHE": ""}), mock.patch.object(
+                be_chamber, "record_cache", lambda: None):
+            os.makedirs(os.path.join(raw_dir, "2026-10-23"))
+            with gzip.open(os.path.join(raw_dir, "2026-10-23",
+                                        "be-rollcalls_criv-55-295.json.gz"), "wb") as fh:
+                fh.write(raw)
+            conn = store()
+            run = cs.Run("be", conn, Client(raw_dir), "2026-11-13", "2019-06-20",
+                         drain.Budget(600), cs.load_taxonomies("be"), log=lambda *_: None)
+            run.term, run.until = "55", "2024-06-09"
+            be_chamber.speeches(run)
+        self.assertEqual(run.gaps, 0)
+        self.assertEqual(cs.read_state(conn, "be", "55/295")[0], "2024-03-21")
 
     def test_a_maintenance_page_is_not_a_record(self):
         import be_chamber
