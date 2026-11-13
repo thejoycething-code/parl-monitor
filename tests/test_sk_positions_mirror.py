@@ -239,9 +239,72 @@ class RouteTests(unittest.TestCase):
         self.assertIn('python3 tools/sk_positions_mirror.py --budget-seconds "$BUDGET"', job)
         self.assertLess(job.index("sk_positions_mirror.py"), job.index("db_state.py --push"))
 
-    def test_the_weekly_does_not_read_the_mirror(self):
+    def test_the_weekly_reads_the_mirror_only_if_licensed(self):
         with open(os.path.join(ROOT, "jobs", "sk-weekly.sh"), encoding="utf-8") as fh:
-            self.assertNotIn("sk_positions_mirror", fh.read())
+            job = fh.read()
+        calls = [l for l in job.splitlines() if "tools/sk_positions_mirror.py" in l
+                 and not l.lstrip().startswith("#")]
+        self.assertEqual(len(calls), 1)
+        self.assertIn("--if-licensed", calls[0])
+        self.assertLess(job.index("tools/sk_positions_mirror.py --if"),
+                        job.rindex("python3 tools/db_state.py --push"))
+
+    def test_the_licence_route_is_a_documented_api(self):
+        self.assertTrue(rg.is_documented_api(mirror.LICENCE_API))
+
+
+class LicensedClient(MirrorClient):
+    """The mirror with a licence answer: an SPDX id, None for GitHub's 404,
+    or "fail" for a timeout."""
+
+    def __init__(self, spdx, **kw):
+        super().__init__(**kw)
+        self.spdx = spdx
+
+    def get_json(self, url, feed, slug, archive=True):
+        if url == mirror.LICENCE_API:
+            self.asked.append(url)
+            if self.spdx is None:
+                raise FetchError(url, feed, slug, 1, HTTP404("HTTP Error 404: Not Found"))
+            if self.spdx == "fail":
+                raise FetchError(url, feed, slug, 4, "timed out")
+            return {"license": {"spdx_id": self.spdx}}
+        return super().get_json(url, feed, slug, archive)
+
+
+class LicenceWatchTests(unittest.TestCase):
+
+    def _gaps(self, conn):
+        return [r[0] for r in conn.execute(
+            "SELECT detail FROM gaps WHERE feed=?", (mirror.FEED,))]
+
+    def test_no_licence_reads_nothing_but_the_licence(self):
+        for spdx in (None, "fail", "cc-by-sa-4.0", "NOASSERTION"):
+            conn = store()
+            client = LicensedClient(spdx)
+            got = mirror.run(conn, client, base.TODAY, log=quiet, if_licensed=True)
+            self.assertEqual(got[0], 0, spdx)
+            self.assertEqual(client.asked, [mirror.LICENCE_API], spdx)
+            self.assertEqual(conn.execute("SELECT COUNT(*) FROM sk_votes").fetchone()[0], 0)
+            gaps = self._gaps(conn)
+            self.assertEqual(len(gaps), 1, spdx)
+            self.assertIn("not read from the mirror", gaps[0])
+            self.assertIn(mirror.LICENCE_ASKED, gaps[0])
+
+    def test_an_open_licence_fills_as_the_backfill_does(self):
+        conn = store()
+        client = LicensedClient("CC-BY-4.0")
+        stored, _, _ = mirror.run(conn, client, base.TODAY, log=quiet, if_licensed=True)
+        self.assertEqual(stored, 2)
+        self.assertEqual(client.asked[:2], [mirror.LICENCE_API, mirror.BRANCH_API])
+        self.assertFalse(any("not read from the mirror" in g for g in self._gaps(conn)))
+
+    def test_without_the_flag_the_licence_is_not_asked(self):
+        conn = store()
+        client = LicensedClient(None)
+        stored, _, _ = mirror.run(conn, client, base.TODAY, log=quiet)
+        self.assertEqual(stored, 2)
+        self.assertNotIn(mirror.LICENCE_API, client.asked)
 
 
 if __name__ == "__main__":
