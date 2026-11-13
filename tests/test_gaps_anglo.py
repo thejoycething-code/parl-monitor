@@ -126,6 +126,17 @@ class HouseLiveTests(unittest.TestCase):
         self.assertEqual(sorted(i["source"] for i in items), ["notice paper", "program"])
         self.assertTrue(any("HouseLive Daily Program 2026-10-27" in g for g in gaps))
 
+    def test_the_notice_paper_is_read_before_the_daily_program_is_up(self):
+        # The Friday weekly never sees the next sitting's Daily Program
+        # (13 November 2026 audit: au_house_business had never held a row).
+        pages = {au_agenda.CALENDAR: next_page("", CAL),
+                 au_agenda.DAILY_PROGRAM.format("2026-10-26"): "<p>This page could not be found.</p>",
+                 au_agenda.NOTICE_PAPER.format("2026-10-26"): next_page(NP)}
+        days, items, nxt, read, gaps = au_agenda.fetch(FakeClient(pages), "2026-10-23", log=lambda *a: None)
+        self.assertEqual(read, 0)
+        self.assertEqual([i["source"] for i in items], ["notice paper"])
+        self.assertFalse(any("Notice Paper" in g for g in gaps))
+
     def test_the_agenda_maps_the_houses_business_and_calendar(self):
         aus = _load("au_schedule")
         from src import db

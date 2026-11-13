@@ -680,11 +680,13 @@ def pull_nsw(conn, client, today, tax, budget, years=None):
     todo = sorted([d for d in days if (d[0], d[1]) not in done], reverse=True)
     read = touched = ndiv = ours = 0
     for date, chamber, toc_id, _pdf, _draft in todo:
+        conn.commit()   # never hold the write lock across a request (the history backfill)
         if budget.exhausted():
             print(budget.disclose("NSW sitting day(s)", read))
             _gap(conn, today, "NSW Hansard: time budget reached with {0} House sitting day(s) "
                               "unread (read next run)".format(len(todo) - read))
             gaps += 1
+            conn.commit()
             break
         try:
             text = client.get_text(NSW_TOC.format(id=toc_id), FEED, "nsw-toc-" + toc_id)
