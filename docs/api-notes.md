@@ -1816,3 +1816,14 @@ from the published raw archive):
 ## Argentina: the Boletín Oficial refuses the Mini, answers GitHub (13 November 2026)
 
 `www.boletinoficial.gob.ar` timed out at robots.txt from the Mac Mini on every Argentina weekly from 24 October 2026 (`<urlopen error timed out>`). A GitHub runner read robots.txt (200, 103 bytes) and `/seccion/primera` (200, 151 KB) on 13 November. `www.saij.gob.ar` answered the runner too, although it timed out once from the Mini on 31 October. datos.hcdn.gob.ar answered the Mini's one request a run on 29 and 31 October and refused it on 17 October and 7 November. The Argentina weekly now asks GitHub for a half (docs/argentina-scope.md, "Bills stale, Boletín blocked, two speeches").
+
+## Italy: how the Camera's Allegato A prints amendments (13 November 2026)
+
+Read live from the MacBook Air through `src/http.py` on 13 November 2026 (sittings 371, 499, 503, 527, 625, 634 and 668 of the 19th legislature), for the 69 Camera votes the amendment-text reader could not link.
+
+* **No ids on some pages.** Sitting 527's Allegato A has no `eme.*` id at all. Its amendments sit in each article's `PROPOSTE EMENDATIVE` section (`<p id="ac.1451-A.eme_art_3" class="tipologia">`), text first, then the number in bold (`<strong>3.201. (da votare ai sensi dell'articolo 86, comma 4-bis, del Regolamento)</strong>`), then the outcome (`<p class="right">(Approvato)</p>`). Sitting 634 has id'd amendments for some acts and id-less sections for A.C. 2429.
+* **Bold numbers carry markup and stars.** `<strong>13-<em>bis</em>.01.</strong>`, `<strong>*3.2.</strong>` and `<strong>**17.06.</strong>` (the stars mark identical amendments).
+* **Added and replacement articles print a centred heading inside the amendment** (`<p class="center">Art. 13-<em>bis</em>.1.</p>`), the same markup as the bill's own article headings (`ART. 4.`) that separate amendments. Only a centred paragraph after the amendment's bold number ends it.
+* **Vote titles misprint amendment numbers.** "EM 1.100" (sitting 625) and "EM 5.100" (668) are the committee's 1.1000 and 5.1000, the only ones printed: the title drops a trailing zero.
+* **The act a vote is recorded under can be another act of the sitting.** Sitting 625's "EM 2.1" to "EM 2.5" and "ART AGG 2.01" sit under A.C. 2067 and are printed under A.C. 2304. The same happens in sitting 499 (A.C. 1049 votes, printed under 1298), 371 (107 under 976) and 634 (2592 under 2429). The reader takes the number under another act only when exactly one act on the vote's own page has it.
+* **Added-article titles drop the leading zero.** "Articolo aggiuntivo 13-bis.1 SIMIANI" (sitting 503) is the printed 13-bis.01, the one Simiani signs. The reader tries the zero only for a title that names an added article.

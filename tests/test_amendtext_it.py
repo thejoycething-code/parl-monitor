@@ -38,6 +38,12 @@ commitments sat past the old 3,000-character purpose clip:
   camera-vs19_414_032  resolution 6-00159 (sitting 414): "suicidio" (area 2,
                        tier 1) only in its premises (prison suicides) -> review
                        only
+
+GAPS CLOSED ON 13 NOVEMBER 2026: sittings 499, 503, 527, 625 and 668,
+captured live that day and trimmed to the amendments the tests read: an
+Allegato A with no eme.* ids (527), a title that drops a trailing zero
+("EM 1.100" for 1.1000), an amendment printed under the other act of the
+sitting (625), and added articles read whole (499, 503).
 """
 
 import os
@@ -323,6 +329,83 @@ class OperativePartTests(unittest.TestCase):
         }
         for title, want in cases.items():
             self.assertEqual(it.vote_part(title), want, title)
+
+    def fetch_title(self, key, title, context_act=None):
+        row = {"key": key, "date": "", "title": title, "areas": "[]", "context_act": context_act}
+        return self.reader.fetch(row, self.reader.refs(row))
+
+    def test_amendments_printed_without_an_id(self):
+        """Sitting 527 prints no eme.* id: the art. 86 c.4-bis amendments are cut
+        at their bold numbers in their article's PROPOSTE EMENDATIVE section."""
+        for key, title, ident, words in (
+                ("camera-vs19_527_009", "Emendamento 3.201 da votare ai sensi dell'articolo 86, comma 4-bis, "
+                 "del Regolamento - Votazione Emendamento 3.201 DDL n. 1451", "eme 3.201 ac 1451",
+                 "Sopprimere il comma 2."),
+                ("camera-vs19_527_008", "Emendamento 3.200 da votare ai sensi dell'articolo 86, comma 4-bis, "
+                 "del Regolamento - Votazione Emendamento 3.200 DDL n. 1451", "eme 3.200 ac 1451",
+                 "Sostituire il comma 1 con il seguente:"),
+                ("camera-vs19_527_025", "Emendamento 4.201, da votare ai sensi dell'articolo 86, comma 4-bis, "
+                 "del Regolamento - Votazione Emendamento 4.201 DDL n. 1502", "eme 4.201 ac 1502",
+                 "Sopprimere il comma 4.")):
+            lk = self.fetch_title(key, title)
+            self.assertEqual(lk.status, "ok", key)
+            self.assertEqual(lk.texts[0]["label"], ident)
+            self.assertTrue(lk.texts[0]["text"].startswith(words), lk.texts[0]["text"][:80])
+            self.assertNotIn("Approvato", lk.texts[0]["text"])
+        page = self.client.get_bytes(it.ALLEGATO.format(leg=19, sed=527)).decode()
+        self.assertNotIn("Agli oneri", it.parse_allegato(page)["eme 3.201 ac 1451"])   # 3.200's text stays 3.200's
+
+    def test_title_drops_a_trailing_zero(self):
+        for key, title, act, printed in (("camera-vs19_625_003", "EM 1.100 - Votazione", "2713", "1.1000"),
+                                         ("camera-vs19_668_091", "EM 5.100 - Votazione", "2669", "5.1000")):
+            lk = self.fetch_title(key, title, act)
+            self.assertEqual(lk.status, "ok", key)
+            self.assertIn("(printed as {0}: the vote's title drops its last zero)".format(printed), lk.texts[0]["label"])
+            self.assertIn("eme {0} ac {1}".format(printed, act), lk.refs)
+
+    def test_amendment_printed_under_the_other_act(self):
+        """Sitting 625: EM 2.1 to 2.5 and ART AGG 2.01 are recorded under A.C.
+        2067 and printed under A.C. 2304, the only act on the page with them."""
+        for key, title in (("camera-vs19_625_016", "EM 2.1 - Votazione"),
+                           ("camera-vs19_625_022", "ART AGG 2.01 - Votazione")):
+            lk = self.fetch_title(key, title, "2067")
+            self.assertEqual(lk.status, "ok", key)
+            self.assertIn("(printed under A.C. 2304)", lk.texts[0]["label"])
+        # 1.1 is printed under two other acts (2713 and 2304): never guessed
+        lk = self.fetch_title("camera-vs19_625_099", "EM 1.1 - Votazione", "2067")
+        self.assertEqual(lk.status, "unreadable")
+        self.assertIn("eme 1.1 ac 2067 not printed", lk.gap)
+        # never another sitting's page, nor another act when the exact one is there
+        self.assertIsNone(it.near_miss("eme 2.1 ac 2304", {"eme 2.1 ac 2304": "x", "eme 2.1 ac 2067": "y"}))
+
+    def test_added_article_title_drops_the_leading_zero(self):
+        lk = self.fetch_title("camera-vs19_503_110", "Articolo aggiuntivo 13-bis.1 SIMIANI MARCO (PD-IDP) - "
+                                                     "Votazione Emendamento 13-bis.1 DDL n. 2482")
+        self.assertEqual(lk.status, "ok")
+        self.assertIn("(printed as 13-bis.01: the added article's title drops its leading zero)", lk.texts[0]["label"])
+        self.assertIn("Simiani", lk.texts[0]["text"])
+        # an ordinary amendment's number is never read as an added article's
+        self.assertIsNone(it.near_miss("eme 13-bis.1 ac 2482", {"eme 13-bis.01 ac 2482": "x"}))
+        self.assertEqual(it.near_miss("eme 13-bis.1 ac 2482", {"eme 13-bis.01 ac 2482": "x"}, added=True)[0],
+                         "eme 13-bis.01 ac 2482")
+
+    def test_added_article_is_read_whole(self):
+        """An added article is printed under a centred heading of its own inside
+        the amendment; its text runs to the bold number, not to the heading."""
+        lk = self.fetch_title("camera-vs19_503_110", "Articolo aggiuntivo 13-bis.01 SIMIANI MARCO (PD-IDP) - "
+                                                     "Votazione Emendamento 13-bis.01 DDL n. 2482")
+        self.assertEqual(lk.status, "ok")
+        text = lk.texts[0]["text"]
+        self.assertIn("Art. 13-bis.1.", text)
+        self.assertIn("rischio bradisismico", text)
+        self.assertIn("13-bis.01. Simiani", text)
+        page = self.client.get_bytes(it.ALLEGATO.format(leg=19, sed=499)).decode()
+        body = it.parse_allegato(page)["eme 17.09 ac 2126"]            # "**17.06." ... "**17.09.": identicals
+        self.assertIn("Art. 17-bis.", body)
+        self.assertIn("**17.09. Faraone", body)
+        page = self.client.get_bytes(it.ALLEGATO.format(leg=19, sed=503)).decode()
+        body = it.parse_allegato(page)["eme 3.2 ac 2482"]              # the next article's heading stays out
+        self.assertTrue(body.rstrip().endswith("*3.3. Simiani, Curti."), body[-80:])
 
     def test_false_friends(self):
         self.assertNotIn("cittadinanza", it.mask("favorire il pieno sviluppo della persona, la cittadinanza, "
