@@ -53,14 +53,18 @@ RUBRICS = ("Matters of Privilege and Recognition of Guests", "Statements by Memb
            "Point of Order", "Ministerial Statements")
 _RUBRIC = {r.casefold(): r for r in RUBRICS}
 _NAME = r"[A-Z][A-Za-z'’\-]+"
-_LABEL = re.compile(r"^((?:Hon\.\s+)?[A-Z]\.\s*" + _NAME + r"(?:\s+" + _NAME + r")?|(?:Deputy\s+)?Speaker|"
+# "Hon. R. Lantz:" / "C. Simpson:" (2024 on); "Mr. Gallant:", "Ms. Altass:",
+# "Premier King:" (2022).
+_LABEL = re.compile(r"^((?:Hon\.\s+)?[A-Z]\.\s*" + _NAME + r"(?:\s+" + _NAME + r")?|"
+                    r"(?:Mr|Ms|Mrs|Miss|Dr)\.\s+" + _NAME + r"|Premier\s+" + _NAME + r"|(?:Deputy\s+)?Speaker|"
                     r"(?:Deputy\s+)?Chair|Clerk|An\s+Hon\.\s+Member|Some\s+Hon\.\s+Members)\s*:\s*(.*)$")
 _CHAIR = re.compile(r"^(?:(?:Deputy\s+)?Speaker|(?:Deputy\s+)?Chair|Clerk|An\s+Hon|Some\s+Hon)", re.I)
 _FURNITURE = re.compile(r"^(?:=====PAGE|HANSARD\s+PEI\s+LEGISLATIVE\s+ASSEMBLY.*|Question\s+Period\s+"
                         r"Preliminary\s+Proceedings.*|\d{1,4})\s*$")
 _PROC = re.compile(r"^\[.*\]$")
-_START = re.compile(r"^\[The\s+Legislature\s+met\b|^\[\d{1,2}:\d{2}\s*[ap]\.m\.\]$")
-_END = re.compile(r"^\[The\s+Legislature\s+adjourned\b")
+# "[The Legislature met at 1:04 p.m.]"; 2022: "The Legislature sat at 1:00 p.m."
+_START = re.compile(r"^\[?The\s+Legislature\s+(?:met|sat)\b|^\[\d{1,2}:\d{2}\s*[ap]\.m\.\]$")
+_END = re.compile(r"^\[?The\s+Legislature\s+adjourned\b")
 
 
 def toc_subjects(text):
@@ -196,8 +200,9 @@ def read_day(ctx, day):
         if got is None:
             return None, ["the sitting's Hansard PDF was not fetched"]
         text, cover, leg, sess = got
-        base.store_cover(ctx, cover, leg, current=False)
-        ctx.conn.commit()
+        if cover["members"]:
+            base.store_cover(ctx, cover, leg, current=False)
+            ctx.conn.commit()
     day["legislature"], day["session"] = leg, sess
     turns = parse_day(text)
     if not turns:
@@ -225,6 +230,14 @@ class _Initialled:
                     if pn.fold(sur or "") == surname and pn.fold(given or "")[:1] == m.group(1).lower()}
             if len(hits) == 1:
                 return next(iter(hits)), "initial and surname"
+            if len(hits) > 1:
+                return None, "ambiguous: {0}".format(", ".join(sorted(hits)))
+        m = re.match(r"^(?:(?:Mr|Ms|Mrs|Miss|Dr)\.|Premier)\s+(.+)$", (raw or "").strip())
+        if m:
+            surname = pn.fold(m.group(1))
+            hits = {k for k, _given, sur in self.people if pn.fold(sur or "") == surname}
+            if len(hits) == 1:
+                return next(iter(hits)), "title and surname"
             if len(hits) > 1:
                 return None, "ambiguous: {0}".format(", ".join(sorted(hits)))
         return self.inner.resolve(raw, date, legislature)

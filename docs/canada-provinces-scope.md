@@ -661,6 +661,8 @@ Chris (13 November): "Yes build a PEI reader." The pages that list documents on 
 - **The Order Paper** (`/sites/test.assembly.pe.ca/files/<Weekday>-Order-Paper.pdf`, one per sitting weekday, overwritten): every bill before the House, its number, promoter and stage. Read each week, so bills and their stages stay current.
 - **The Question Period transcript** (`files/OQP Transcripts/QP-<D Month YYYY>.pdf`), published the same day: the first part of a sitting. Asked for by date, Tuesday to Friday; a 404 is a day the House did not sit. Speeches only; a day read from it is read again from the Hansard once that day is listed (`src/ingest/prov_pe_hansard.py`).
 
+**Older layouts** (2022 and 2024 Hansards, before the 67th General Assembly's second session): the cover spells the General Assembly in words ("Sixty-sixth"), there is no members table (the day is read against the members stored for its General Assembly, so a name not stored stays unknown and the division untrusted), and 2022 labels speakers "Mr. Gallant:" / "Premier King:". The 66th General Assembly's members are not in the store, so the 2022 days read as gaps until a roster for it is found.
+
 **Counts.** PEI prints no division totals. The count stored is the length of the Clerk's YEAS and NAYS lists, noted "PEI prints no totals: the count is the Clerk's roll call", so a division is trusted when every name on the lists resolves to one member of that day's cover.
 
 **What is still missing:** the divisions of days not in the index. The fix is the Clerk: a list of the Hansard and Journal links (or the objectIds) since 2010, or an allowlist for our User-Agent.
