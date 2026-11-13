@@ -3550,7 +3550,7 @@
       "sha256": "59d87e796eb1507c4d38cf720474a540c02e868a5776a3357fcf5731efb78b24"
     },
     "2026-11-13": {
-      "bytes": 113579024,
+      "bytes": 119992477,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -3609,6 +3609,7 @@
         "prov-pe",
         "pt-govdocs",
         "pt-rollcalls",
+        "sk-positions-mirror",
         "sk-rollcalls",
         "uncal",
         "us-courts",
@@ -3624,11 +3625,11 @@
         "us-states",
         "whatson"
       ],
-      "files": 2618,
-      "parts": 3,
+      "files": 2639,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-11-13T15:17:27Z",
-      "sha256": "702cb6a83b651a5a0d67801d725540a415da00dfde983fff026d8695ba8f226d"
+      "published_utc": "2026-11-13T15:53:59Z",
+      "sha256": "97faf34675552c22a132872ed185da71521299ce36fd4108d64dce1ee3b5ecfd"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
