@@ -3643,15 +3643,17 @@
       "sha256": "31dd2ce3bc4e08a79daf0e5298cd1eee221dd40e1d5b04d251ad9e95b6ceb82c"
     },
     "2026-11-14": {
-      "bytes": 789667,
+      "bytes": 819572,
       "feeds": [
         "co-gaceta",
-        "co-rollcalls"
+        "co-rollcalls",
+        "do-rollcalls"
       ],
-      "files": 3,
+      "files": 53,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-14T00:01:41Z",
-      "sha256": "9b047df83e43ee9f357ccc40438687a7dcc17de4bf86a128e033d0063aca9f00"
+      "published_utc": "2026-11-14T00:05:06Z",
+      "sha256": "986bfdec42ef185c239e6e4636c2be11d3d712fcd770d7f3edf76e6e2a965781"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
