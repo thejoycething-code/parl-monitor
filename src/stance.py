@@ -1013,8 +1013,10 @@ def champion_cap(column, items, kinds=OWN_ACT_KINDS, min_acts=CHAMPION_MIN_ACTS,
         return column, None
     acts = 0
     for s in items or ():
-        if isinstance(s, dict):
-            value, kind = s.get("value", s.get("stance")), s.get("kind")
+        if hasattr(s, "keys"):          # a dict or a sqlite3.Row
+            keys = s.keys()
+            value = s["value"] if "value" in keys else s["stance"] if "stance" in keys else None
+            kind = s["kind"] if "kind" in keys else None
         else:
             value, kind = s[0], (s[3] if len(s) > 3 else "vote")
         if kind in kinds and (value or 0) > 0:
@@ -1022,6 +1024,36 @@ def champion_cap(column, items, kinds=OWN_ACT_KINDS, min_acts=CHAMPION_MIN_ACTS,
     if acts >= min_acts or office:
         return column, None
     return "+", champion_note(acts, min_acts)
+
+
+# LEADING OPPONENTS (Chris, 14 November 2026: "Add leading opponent tags
+# without changing columns but most will score -- and be leading committees
+# and speaking against us"). The mirror of a champion: a member at - or --
+# with at least CHAMPION_MIN_ACTS acts of their own against us (or office in
+# an APPG campaigning against us) gets a LEADING OPPONENT note at the head of
+# Comments. The column never changes.
+def opponent_tag(column, items, kinds=OWN_ACT_KINDS, min_acts=CHAMPION_MIN_ACTS, office=False):
+    """The LEADING OPPONENT note, or None. `items` as champion_cap's."""
+    if column not in ("-", "--") or not CHAMPIONS_ON:
+        return None
+    acts = 0
+    for s in items or ():
+        if hasattr(s, "keys"):          # a dict or a sqlite3.Row
+            keys = s.keys()
+            value = s["value"] if "value" in keys else s["stance"] if "stance" in keys else None
+            kind = s["kind"] if "kind" in keys else None
+        else:
+            value, kind = s[0], (s[3] if len(s) > 3 else "vote")
+        if kind in kinds and (value or 0) < 0:
+            acts += 1
+    if acts < min_acts and not office:
+        return None
+    what = []
+    if acts:
+        what.append("{0} of their own speeches, questions or motions against us".format(acts))
+    if office:
+        what.append("office in an APPG campaigning against us")
+    return "LEADING OPPONENT: " + "; ".join(what)
 
 
 WAVER_MAJORITY = 5000
@@ -1191,6 +1223,12 @@ def suggest_rows(conn, area, full_roster=False, overrides_cfg=None,
                 best = floor[2]
             stance = floor[0]
             cap_notes = [floor[1]] if floor[1] else []
+        if champions is not None:
+            opp = opponent_tag(stance_to_column(stance), evs, CHAMPION_ACT_KINDS,
+                               int(champions.get("min_acts", CHAMPION_MIN_ACTS)),
+                               (area, -1) in (offices.get(mid) or ()))
+            if opp:
+                cap_notes = [opp] + cap_notes
         signs = {(1 if (r["stance"] or 0) > 0 else -1)
                  for r in evs if (r["stance"] or 0) != 0}
         conflict = len(signs) > 1

@@ -198,6 +198,7 @@ def placements(conn, divisions, automatic=(), reads=None):
         # ++ is a champion (Chris, 14 November 2026; stance.champion_cap):
         # three speech readings of their own with us, besides the votes.
         col, champ = stance.champion_cap(col, (reads or {}).get(pid) or [])
+        champ = champ or stance.opponent_tag(col, (reads or {}).get(pid) or [])
         if champ:
             notes.insert(0, champ)
         if col == "++":

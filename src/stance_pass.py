@@ -565,6 +565,9 @@ def _champion(row, scored, read):
     if note:
         row["column"] = column
         row["comments"].insert(0, note)
+    opp = stance.opponent_tag(row["column"], list(scored) + list(read))
+    if opp:
+        row["comments"].insert(0, opp)
     return row
 
 

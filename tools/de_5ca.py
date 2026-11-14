@@ -452,6 +452,8 @@ def build_rows(sitting, ev, today):
         # member's own speeches and questions count.
         col, champ = stance.champion_cap(col, [e for e in items if not e["earlier"]],
                                          kinds=("speech", "question"))
+        champ = champ or stance.opponent_tag(col, [e for e in items if not e["earlier"]],
+                                             kinds=("speech", "question"))
         if champ:
             note = champ + (" | " + note if note else "")
         party = (r["party"] or "").replace("\xad", "")

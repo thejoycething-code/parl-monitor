@@ -258,6 +258,7 @@ def build_rows(conn, area, entries, motion_entries=None, automatic=None):
         comments = list(reversed(sorted(rec["lines"])))
         # ++ is a champion (Chris, 14 November 2026; stance.champion_cap).
         column, champ = stance.champion_cap(column, rec["scored"])
+        champ = champ or stance.opponent_tag(column, rec["scored"])
         # Conflict is information, not anomaly (Christopher, 2026-08-21):
         # whipped members WILL show mixed records, and a CHOSEN act (tabling
         # or signing a motion) against the voting record is the persuadable

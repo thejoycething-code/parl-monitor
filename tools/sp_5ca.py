@@ -242,6 +242,7 @@ def build_rows(conn, area, entries, motion_entries=None, automatic=None):
         comments = list(reversed(sorted(rec["lines"])))
         # ++ is a champion (Chris, 14 November 2026; stance.champion_cap).
         column, champ = stance.champion_cap(column, rec["scored"])
+        champ = champ or stance.opponent_tag(column, rec["scored"])
         # A conflict is information, not an anomaly: members under a whip
         # WILL show mixed records, and the interesting split is a CHOSEN act
         # (proposing or signing a motion, nobody makes you) against the

@@ -935,3 +935,49 @@ class CountryChampionTests(unittest.TestCase):
         out = sp._champion(row, [(2, "2026-01-01", "v", "vote")], [])
         self.assertEqual(out["column"], "+")
         self.assertTrue(out["comments"][0].startswith("NOT A CHAMPION"))
+
+
+class OpponentTagTests(unittest.TestCase):
+    """Chris, 14 November 2026: leading opponent tags, columns unchanged."""
+
+    def setUp(self):
+        self._was = stance.CHAMPIONS_ON
+        stance.CHAMPIONS_ON = True
+
+    def tearDown(self):
+        stance.CHAMPIONS_ON = self._was
+
+    def test_three_acts_against_tag_a_minus(self):
+        items = [(-2, "d", "v", "vote")] + [(-1, "d", "s", "speech")] * 3
+        note = stance.opponent_tag("--", items)
+        self.assertTrue(note.startswith("LEADING OPPONENT: 3 of their own"))
+        self.assertIsNotNone(stance.opponent_tag("-", items))
+
+    def test_votes_only_or_plus_columns_untagged(self):
+        self.assertIsNone(stance.opponent_tag("--", [(-2, "d", "v", "vote")] * 5))
+        self.assertIsNone(stance.opponent_tag("+", [(-1, "d", "s", "speech")] * 5))
+
+    def test_office_tags(self):
+        self.assertIn("APPG", stance.opponent_tag("--", [], office=True))
+
+    def test_country_rows_get_the_tag_and_keep_the_column(self):
+        from src import stance_pass as sp
+        row = {"column": "--", "comments": []}
+        out = sp._champion(row, [(-2, "d", "v", "vote")], [(-1, "d", "s", "speech")] * 3)
+        self.assertEqual(out["column"], "--")
+        self.assertTrue(out["comments"][0].startswith("LEADING OPPONENT"))
+
+
+class RowItemTests(unittest.TestCase):
+    def test_sqlite_rows_are_read_by_name(self):
+        import sqlite3
+        conn = sqlite3.connect(":memory:")
+        conn.row_factory = sqlite3.Row
+        rows = conn.execute("SELECT 9 AS member_id, -1 AS stance, 'debate' AS kind "
+                            "UNION ALL SELECT 9, -2, 'pq' UNION ALL SELECT 9, -1, 'edm'").fetchall()
+        was = stance.CHAMPIONS_ON
+        stance.CHAMPIONS_ON = True
+        try:
+            self.assertIsNotNone(stance.opponent_tag("--", rows, stance.CHAMPION_ACT_KINDS))
+        finally:
+            stance.CHAMPIONS_ON = was

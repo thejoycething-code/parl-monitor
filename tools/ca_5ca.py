@@ -513,6 +513,7 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
         capped = False
         # ++ is a champion (Chris, 14 November 2026; stance.champion_cap).
         column, champ = stance.champion_cap(column, list(r["scored"]) + list(r["read"]))
+        champ = champ or stance.opponent_tag(column, list(r["scored"]) + list(r["read"]))
         if champ:
             comments.insert(0, champ)
         if column == "++" and latest is not None:
