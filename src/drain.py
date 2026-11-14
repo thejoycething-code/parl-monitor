@@ -45,6 +45,23 @@ class Budget:
 # waiting job. It touches MINI_YIELD_FLAG so mini_run knows it yielded.
 YIELD_CHECK_S = 30.0
 _yield = {"at": None, "who": None}
+# AT LEAST TEN MINUTES OF WORK FIRST (14 November 2026). Brazil's backfill
+# (history-backfill br:votes br:speeches) was queued at 17:49 on 13 November;
+# each time it took the lock a Saturday weekly was already waiting, so it
+# yielded at its first budget check, before one Câmara position or one speech
+# was read, and after eight re-queues it gave up with nothing done. A
+# backfill now yields only after MINI_YIELD_AFTER seconds (default 600) of
+# its own process: a scheduled job waits at most that long, well inside
+# mini_run's two-hour wait, and every turn of the chain moves forward.
+YIELD_AFTER_S = 600.0
+_STARTED = time.monotonic()
+
+
+def _yield_after():
+    try:
+        return float(os.environ.get("MINI_YIELD_AFTER", YIELD_AFTER_S))
+    except ValueError:
+        return YIELD_AFTER_S
 
 
 def waiting_job(queue=None):
@@ -76,12 +93,15 @@ def waiting_job(queue=None):
 
 
 def yield_now(clock=time.monotonic):
-    """True once a non-backfill job waits for the lock (checked every 30 s)."""
+    """True once a non-backfill job waits for the lock (checked every 30 s),
+    never in the first MINI_YIELD_AFTER seconds of the process."""
     if not os.environ.get("MINI_YIELD_QUEUE"):
         return False
     if _yield["who"]:
         return True
     now = clock()
+    if now - _STARTED < _yield_after():
+        return False
     if _yield["at"] is not None and now - _yield["at"] < YIELD_CHECK_S:
         return False
     _yield["at"] = now
