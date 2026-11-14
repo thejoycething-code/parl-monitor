@@ -29,7 +29,10 @@ def commit_block():
         src = h.read()
     start = src.index('STAGE="commit state"')
     end = src.index("# 4b. Now the job's own failure")
-    return src[start:end]
+    # The nanosecond time check the block uses (defined earlier in mini_run).
+    f = src.index("newer_than() {")
+    helper = src[f:src.index("\n}\n", f) + 3]
+    return helper + src[start:end]
 
 
 def git(cwd, *args):

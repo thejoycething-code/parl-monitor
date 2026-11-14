@@ -67,7 +67,13 @@ class SnapshotTests(unittest.TestCase):
 
     def test_a_changed_unpublished_store_is_not_snapshotted(self):
         self.published()
-        self.write(os.path.join(self.writers, "data", "parl-monitor.db"), "half-written")
+        db = os.path.join(self.writers, "data", "parl-monitor.db")
+        self.write(db, "half-written")
+        # Within the same second as the pull's record (macOS's bash 3.2
+        # compares -nt to the whole second; 14 November 2026).
+        t = 1794700000 * 10 ** 9
+        os.utime(os.path.join(self.writers, "data", ".store-pulled"), ns=(t + 10 ** 8, t + 10 ** 8))
+        os.utime(db, ns=(t + 5 * 10 ** 8, t + 5 * 10 ** 8))
         self.sh(self.writers, "snapshot_store")
         self.assertFalse(os.path.exists(self.snap("parl-monitor.db")))
 
