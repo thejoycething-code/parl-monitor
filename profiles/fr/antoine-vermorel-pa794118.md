@@ -18,19 +18,19 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LR (first 12 July 2022, last 28 May 2024); DR (first 22 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (68)
+## Votes on our ground (71)
 
-Recorded positions (68): “contre” 46, “pour” 21, “abstention” 1.
-By area (every vote): assisted dying: “contre” 8, “pour” 7; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 26, “pour” 7; religious freedom: “contre” 9, “pour” 1; marriage and family: “pour” 5, “contre” 3, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 67 vote(s): with their party's majority 64, against it 3.
+Recorded positions (71): “contre” 47, “pour” 23, “abstention” 1.
+By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “contre” 8, “pour” 8; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 26, “pour” 7; religious freedom: “contre” 9, “pour” 1; marriage and family: “pour” 5, “contre” 3, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 69 vote(s): with their party's majority 66, against it 3.
 With us or against us, on the 27 recorded vote(s) with a verdict: with us 18, against us 9 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,13 +58,15 @@ The latest 20:
 | 26 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 79 de Mme Belluco de rétablissement de l'article 4 (supprimé) de la proposition de loi visant à protéger les mineurs des ri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5186) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 64 de M. Gustave après l'article 3 bis de la proposition de loi visant à protéger les mineurs des risques auxquels les expo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5185) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-48 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 3 Dec 2024 | [Réformer le versement aux services de l’aide sociale à l’enfance des allocations familiales afférentes aux enfants placés](https://www.assemblee-nationale.fr/dyn/17/dossiers/reforme_versement_allocations_familiales_enfants_places) | DLR5L17N51008 | first author (initiator of the dossier) | marriage and family |
+| 17 Jan 2023 | [Rendre obligatoire, pour toute personne condamnée pour des faits de pédopornographie, de pédophilie ou toute autre infraction de nature sex…](https://www.assemblee-nationale.fr/dyn/16/dossiers/rendre_obligatoire_personne_condamnee_pedoporno) | DLR5L16N46927 | first author (initiator of the dossier) | prostitution and trafficking |
+| 15 Dec 2022 | [Réformer le versement aux services de l’aide sociale à l’enfance des allocations familiales afférentes aux enfants placés](https://www.assemblee-nationale.fr/dyn/16/dossiers/reformer_versement_aidesociale_aah_enfantsplaces) | DLR5L16N46854 | first author (initiator of the dossier) | marriage and family |
 
 ## Committees and groups (9)
 
@@ -93,7 +95,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 67 of 134 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 67 of 135 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 2 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Commission des affaires économiques**: attended 4 of 9 sitting(s) (5 excused or with a reason given), 2025-01-21 to 2025-11-26.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 9 sitting(s), 2025-03-26 to 2026-07-02.

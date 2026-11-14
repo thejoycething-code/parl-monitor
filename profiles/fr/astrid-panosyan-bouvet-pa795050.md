@@ -17,18 +17,18 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 8 October 2024, last 21 July 2026).
+- Recorded at votes in the store: RE (first 11 July 2022, last 7 June 2024); EPR (first 8 October 2024, last 21 July 2026).
 
-## Votes on our ground (308)
+## Votes on our ground (408)
 
-Recorded positions (308): “pour” 228, “contre” 59, “abstention” 21.
-By area (every vote): assisted dying: “pour” 222, “contre” 51, “abstention” 21; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 7, “pour” 5; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 287 vote(s): with their party's majority 46, against it 241.
+Recorded positions (408): “pour” 261, “contre” 121, “abstention” 26.
+By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “pour” 252, “contre” 111, “abstention” 26; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 7, “pour” 5; marriage and family: “pour” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 381 vote(s): with their party's majority 116, against it 265.
 With us or against us, on the 266 recorded vote(s) with a verdict: with us 257, against us 9 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 27 Jun 2026 | pour | EPR (at the vote) | [l'amendement n° 1585 de M. Potier à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7798) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 1585 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | abstention | EPR (at the vote) | [l'amendement n° 2 de M. Simion à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7797) · **watched** | assisted dying, tier 1 |
 
-288 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+388 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

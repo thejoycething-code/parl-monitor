@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EPR (1
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 48 of 99 sitting(s) (1 excused or with a reason given), 2025-11-13 to 2026-11-04.
+- **Commission des affaires sociales**: attended 48 of 100 sitting(s) (1 excused or with a reason given), 2025-11-13 to 2026-11-10.
 - **Commission des affaires économiques**: attended 5 of 13 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-04-15.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 5 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-21.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 3 sitting(s), 2024-10-08 to 2024-10-15.

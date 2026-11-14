@@ -22,13 +22,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 12 November 2025); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RE (first 11 July 2022, last 30 May 2024); EPR (first 9 October 2024, last 12 November 2025); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (283)
+## Votes on our ground (297)
 
-Recorded positions (283): “contre” 226, “pour” 54, “nonVotant” 2, “abstention” 1.
-By area (every vote): abortion: “nonVotant” 1; assisted dying: “contre” 223, “pour” 48, “abstention” 1; free speech and civil liberties: “contre” 4, “pour” 2; marriage and family: “pour” 1; surrogacy and embryology: “pour” 3, “nonVotant” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 280 vote(s): with their party's majority 273, against it 7.
+Recorded positions (297): “contre” 232, “pour” 62, “nonVotant” 2, “abstention” 1.
+By area (every vote): abortion: “pour” 2, “nonVotant” 1; assisted dying: “contre” 226, “pour” 50, “abstention” 1; sex-based rights: “contre” 3, “pour” 3; free speech and civil liberties: “contre” 4, “pour” 2; marriage and family: “pour” 2; surrogacy and embryology: “pour” 3, “nonVotant” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 294 vote(s): with their party's majority 287, against it 7.
 With us or against us, on the 193 recorded vote(s) with a verdict: with us 18, against us 175 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 24 May 2025 | contre | EPR (at the vote) | [l'amendement n° 2408 de M. Bernhardt à l'article 17 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2090) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, free speech and civil liberties, tier 1 |
 | 24 May 2025 | contre | EPR (at the vote) | [l'amendement n° 1955 de Mme Pollet à l'article 17 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2089) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-263 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+277 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

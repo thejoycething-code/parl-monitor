@@ -19,19 +19,19 @@ Group spells, as the source dates them: UMP (26 June 2012 to 1 June 2015); Les R
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: UMP (first 9 April 2013, last 17 March 2015); LES-REP (first 15 July 2015, last 26 January 2016); LR (first 4 July 2017, last 15 February 2022); LR (first 11 July 2022, last 7 June 2024); DR (first 22 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (116)
+## Votes on our ground (230)
 
-Recorded positions (116): “contre” 61, “pour” 49, “abstention” 6.
-By area (every vote): abortion: “pour” 1; assisted dying: “pour” 35, “contre” 19, “abstention” 6; sex-based rights: “pour” 2; free speech and civil liberties: “contre” 30, “pour” 8; religious freedom: “contre” 12, “pour” 1; prostitution and trafficking: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 110 vote(s): with their party's majority 109, against it 1.
+Recorded positions (230): “pour” 118, “contre” 102, “abstention” 10.
+By area (every vote): abortion: “pour” 5; assisted dying: “pour” 87, “contre” 58, “abstention” 9; conversion practices: “pour” 3; sex-based rights: “pour” 3; parental rights and education: “pour” 3; free speech and civil liberties: “contre” 30, “pour” 10, “abstention” 1; religious freedom: “contre” 13, “pour” 1; surrogacy and embryology: “pour” 4, “contre” 1; prostitution and trafficking: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 220 vote(s): with their party's majority 215, against it 5.
 With us or against us, on the 57 recorded vote(s) with a verdict: with us 45, against us 12 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,14 +59,18 @@ The latest 20:
 | 23 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 379 de Mme Gruet et l'amendement identique suivant à l'article 2 de la proposition de loi relative au droit à l'aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7470) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 379 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | DR (at the vote) | [l'amendement n° 677 de Mme Battistel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7469) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-96 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+210 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (2)
+## Bills and items on our ground they authored or introduced (6)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 13 Feb 2025 | [Interdire les réductions de peine dans les cas de condamnations pour violences conjugales](https://www.assemblee-nationale.fr/dyn/17/dossiers/interdire_reductions_peine_condamnations_violences_conjugales) | DLR5L17N51500 | first author (initiator of the dossier) | sex-based rights |
 | 15 Oct 2024 | [Faciliter l’accession au logement social pour les personnes en cours de divorce](https://www.assemblee-nationale.fr/dyn/17/dossiers/faciliter_accession_logement_social_personnes_en_cours_divorce) | DLR5L17N50602 | first author (initiator of the dossier) | marriage and family |
+| 21 Mar 2023 | [Faciliter l’accession au logement social pour les personnes en cours de divorce](https://www.assemblee-nationale.fr/dyn/16/dossiers/faciliter_accession_logement_social) | DLR5L16N47345 | first author (initiator of the dossier) | marriage and family |
+| 1 Dec 2020 | [Renforcer la lutte contre la pédocriminalité](https://www.assemblee-nationale.fr/dyn/15/dossiers/lutte_pedocriminalite) | DLR5L15N41008 | first author (initiator of the dossier) | prostitution and trafficking |
+| 17 Dec 2019 | [Lutte contre l'exploitation sexuelle des enfants à l'étranger](https://www.assemblee-nationale.fr/dyn/15/dossiers/lutte_exploitation_sexuelle_enfants) | DLR5L15N38381 | first author (initiator of the dossier) | prostitution and trafficking |
+| 27 Mar 2019 | [Inscription au fichier des auteurs d'infractions sexuelles pour consultation d'images pédopornographiques](https://www.assemblee-nationale.fr/dyn/15/dossiers/inscription_fichier_auteurs_infractions_sexuelles_pedopornographie) | DLR5L15N37343 | first author (initiator of the dossier) | prostitution and trafficking |
 
 ## Committees and groups (27)
 
@@ -106,7 +110,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 99 of 210 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 100 of 212 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 15 of 64 sitting(s) (1 excused or with a reason given), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 2 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 1 of 46 sitting(s), 2026-03-10 to 2026-07-08.

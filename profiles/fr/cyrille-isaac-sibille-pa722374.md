@@ -18,19 +18,19 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2024, last 4 November 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 29 July 2020); DEM (first 6 October 2020, last 24 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 9 October 2024, last 12 November 2026).
 
-## Votes on our ground (332)
+## Votes on our ground (481)
 
-Recorded positions (332): “contre” 159, “pour” 158, “abstention” 15.
-By area (every vote): abortion: “contre” 1; assisted dying: “pour” 146, “contre” 139, “abstention” 10; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 13, “pour” 6; religious freedom: “abstention” 5, “contre” 5; surrogacy and embryology: “pour” 4, “contre” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 299 vote(s): with their party's majority 213, against it 86.
+Recorded positions (481): “contre” 254, “pour” 202, “abstention” 25.
+By area (every vote): abortion: “contre” 4, “abstention” 3; assisted dying: “contre” 209, “pour” 161, “abstention” 13; conversion practices: “pour” 1; sex-based rights: “pour” 2; free speech and civil liberties: “contre” 14, “pour” 8; religious freedom: “pour” 21, “contre” 10, “abstention” 5; surrogacy and embryology: “contre” 17, “pour” 8, “abstention” 4; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 436 vote(s): with their party's majority 338, against it 98.
 With us or against us, on the 238 recorded vote(s) with a verdict: with us 134, against us 104 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 25 Feb 2026 | pour | DEM (at the vote) | [l'amendement n° 1 du Gouvernement et l'amendement identique suivant à l'article 4 de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5721) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | DEM (at the vote) | [l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5720) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 3 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-312 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+461 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (10)
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 101 of 221 sitting(s), 2024-07-20 to 2026-11-04.
+- **Commission des affaires sociales**: attended 101 of 222 sitting(s), 2024-07-20 to 2026-11-10.
 - **PO847238**: attended 14 of 33 sitting(s) (1 excused or with a reason given), 2024-10-09 to 2026-07-08.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 3 of 29 sitting(s) (1 excused or with a reason given), 2025-03-05 to 2025-07-02.
 - **Commission des affaires économiques**: attended 2 of 7 sitting(s), 2026-04-08 to 2026-04-29.

@@ -16,13 +16,13 @@ Group spells, as the source dates them: NI (20 July 2026 to 20 July 2026); EPR (
 
 ## 5CA placement
 
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 21 July 2026, last 4 November 2026).
+- Recorded at votes in the store: EPR (first 21 July 2026, last 9 November 2026).
 
 ## Votes on our ground (3)
 
@@ -47,7 +47,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 8 of 16 sitting(s), 2026-09-23 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 8 of 17 sitting(s), 2026-09-23 to 2026-11-10.
 - **Commission des affaires sociales**: attended 2 of 4 sitting(s), 2026-07-21 to 2026-10-19.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

@@ -17,18 +17,18 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR -
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: GDR-NUPES (first 11 July 2022, last 3 June 2024); SOC (first 8 October 2024, last 29 October 2026).
 
-## Votes on our ground (10)
+## Votes on our ground (12)
 
-Recorded positions (10): “contre” 4, “pour” 4, “abstention” 2.
-By area (every vote): assisted dying: “pour” 3, “contre” 2, “abstention” 1; free speech and civil liberties: “abstention” 1, “contre” 1; prostitution and trafficking: “contre” 1; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
+Recorded positions (12): “pour” 6, “contre” 4, “abstention” 2.
+By area (every vote): abortion: “pour” 1; assisted dying: “pour” 4, “contre” 2, “abstention” 1; free speech and civil liberties: “abstention” 1, “contre” 1; prostitution and trafficking: “contre” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 2, against us 3 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -45,10 +45,12 @@ Every vote:
 | 27 May 2025 | pour | SOC (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 6 May 2025 | contre | SOC (at the vote) | [l'amendement n° 22 de M. Jacobelli à l'article unique de la proposition de résolution européenne appelant à la libération immédiate et inco…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1563) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 24 Mar 2025 | contre | SOC (at the vote) | [l'amendement n° 163 de M. Gouffier Valente après l'article 13 de la proposition de loi visant à sortir la France du piège du narcotrafic (p…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1156) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 29 May 2024 | pour | GDR-NUPES (at the vote) | [l'amendement n° 1806 de Mme Leboucher et l'amendement identique suivant à l'article premier du projet de loi relatif à l'accompagnement des…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3972) | assisted dying, tier 2 |
+| 30 Jan 2024 | pour | GDR-NUPES (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 
 ## Committees and groups (6)
 
-- **Committees:** Commission des affaires économiques (Membre, since 7 November 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 13 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
 - **Cross-party groups:** Gestion des déchets, économie circulaire et économie verte (Membre, since 19 December 2024); Gestion des déchets, économie circulaire et économie verte (Vice-Président, since 19 February 2025); Simplification administrative (Membre, since 19 December 2024).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
@@ -78,7 +80,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires sociales**: attended 1 of 22 sitting(s) (3 excused or with a reason given), 2025-12-09 to 2026-10-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 10 sitting(s), 2024-11-04 to 2026-07-22.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 8 sitting(s) (4 excused or with a reason given), 2025-11-19 to 2026-07-08.
-- **Commission des affaires économiques**: attended 2 of 6 sitting(s), 2024-12-04 to 2026-10-28.
+- **Commission des affaires économiques**: attended 4 of 8 sitting(s), 2024-12-04 to 2026-11-10.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 2 sitting(s) (2 excused or with a reason given), 2025-06-18 to 2025-06-18.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 2 sitting(s) (1 excused or with a reason given), 2025-04-02 to 2026-06-10.
 

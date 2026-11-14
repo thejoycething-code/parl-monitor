@@ -19,19 +19,19 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
-- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; thin (only 1 evidence item on record)).
+- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: SOC (first 11 July 2022, last 13 March 2024); SOC-A (first 20 October 2023, last 7 June 2024); SOC (first 8 October 2024, last 4 November 2026).
 
-## Votes on our ground (199)
+## Votes on our ground (225)
 
-Recorded positions (199): “contre” 129, “pour” 66, “abstention” 4.
-By area (every vote): abortion: “contre” 1; assisted dying: “contre” 124, “pour” 40, “abstention” 3; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “abstention” 1; religious freedom: “contre” 1; marriage and family: “pour” 25, “contre” 1; prostitution and trafficking: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 195 vote(s): with their party's majority 194, against it 1.
+Recorded positions (225): “contre” 144, “pour” 77, “abstention” 4.
+By area (every vote): abortion: “pour” 5, “contre” 4; assisted dying: “contre” 136, “pour” 44, “abstention” 3; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “abstention” 1, “pour” 1; religious freedom: “contre” 1; marriage and family: “pour” 26, “contre” 1; prostitution and trafficking: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 220 vote(s): with their party's majority 219, against it 1.
 With us or against us, on the 157 recorded vote(s) with a verdict: with us 14, against us 143 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 27 Jun 2026 | pour | SOC (at the vote) | [l'amendement n° 4 de M. Simion et l'amendement identique suivant de rétablissement de l'article 17 (supprimé) de la proposition de loi rela…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7805) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt amendment 4 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 1111 de M. Bernhardt de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7804) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-179 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+205 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 138 of 210 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 138 of 212 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 3 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 10 of 44 sitting(s), 2024-10-02 to 2026-10-27.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 9 of 20 sitting(s), 2026-09-07 to 2026-10-01.

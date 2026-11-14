@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 5 June 2024); RN (first 9 October 2024, last 12 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
-## Votes on our ground (319)
+## Votes on our ground (396)
 
-Recorded positions (319): “pour” 213, “contre” 96, “abstention” 10.
-By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 206, “contre” 49, “abstention” 8; sex-based rights: “abstention” 2; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 309 vote(s): with their party's majority 308, against it 1.
+Recorded positions (396): “pour” 262, “contre” 115, “abstention” 19.
+By area (every vote): abortion: “pour” 5, “contre” 2, “abstention” 1; assisted dying: “pour” 245, “contre” 67, “abstention” 16; sex-based rights: “pour” 6, “abstention” 2; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 377 vote(s): with their party's majority 376, against it 1.
 With us or against us, on the 224 recorded vote(s) with a verdict: with us 214, against us 10 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 1129 de Mme Pollet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7541) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1129 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 1294 de Mme Loir à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7540) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1294 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-299 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+376 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission de la défense nationale et des forces armées**: attended 87 of 156 sitting(s) (14 excused or with a reason given), 2024-07-20 to 2026-05-13.
-- **Commission des affaires économiques**: attended 28 of 71 sitting(s) (10 excused or with a reason given), 2024-10-23 to 2026-11-04.
+- **Commission des affaires économiques**: attended 28 of 73 sitting(s) (10 excused or with a reason given), 2024-10-23 to 2026-11-10.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 21 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Délégation aux outre-mer**: attended 2 of 23 sitting(s) (16 excused or with a reason given), 2024-10-02 to 2026-10-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 3 sitting(s), 2024-10-22 to 2024-11-05.

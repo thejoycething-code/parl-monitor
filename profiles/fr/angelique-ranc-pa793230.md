@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 4 November 2026).
 
-## Votes on our ground (545)
+## Votes on our ground (583)
 
-Recorded positions (545): “pour” 420, “contre” 102, “abstention” 23.
-By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “pour” 403, “contre” 67, “abstention” 22; sex-based rights: “abstention” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 2, “pour” 2; marriage and family: “contre” 32, “pour” 9; surrogacy and embryology: “pour” 3; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 522 vote(s): with their party's majority 519, against it 3.
+Recorded positions (583): “pour” 439, “contre” 115, “abstention” 29.
+By area (every vote): abortion: “pour” 4, “contre” 3, “abstention” 2; assisted dying: “pour” 414, “contre” 77, “abstention” 26; sex-based rights: “pour” 6, “abstention” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 2, “pour” 2; marriage and family: “contre” 33, “pour” 9; surrogacy and embryology: “pour” 3; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 554 vote(s): with their party's majority 545, against it 9.
 With us or against us, on the 410 recorded vote(s) with a verdict: with us 400, against us 10 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 334 de M. Renault à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7710) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 334 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 453 (rect.) de Mme Gruet à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7709) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 453 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-525 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+563 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (22)
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 88 of 231 sitting(s) (16 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires sociales**: attended 88 of 232 sitting(s) (16 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Délégation aux droits des enfants**: attended 6 of 38 sitting(s), 2024-10-02 to 2026-11-04.
 - **Commission des affaires économiques**: attended 0 of 1 sitting(s), 2025-05-16 to 2025-05-16.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 1 sitting(s), 2026-02-11 to 2026-02-11.

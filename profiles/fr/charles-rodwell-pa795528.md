@@ -18,18 +18,18 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RE (first 11 July 2022, last 6 June 2024); EPR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (218)
+## Votes on our ground (236)
 
-Recorded positions (218): “contre” 131, “pour” 78, “abstention” 9.
-By area (every vote): abortion: “contre” 1; assisted dying: “pour” 69, “contre” 63, “abstention” 8; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 29, “pour” 6, “abstention” 1; religious freedom: “contre” 15, “pour” 1; marriage and family: “contre” 21, “pour” 1; surrogacy and embryology: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 209 vote(s): with their party's majority 136, against it 73.
+Recorded positions (236): “contre” 134, “pour” 91, “abstention” 11.
+By area (every vote): abortion: “abstention” 1, “contre” 1, “pour” 1; assisted dying: “pour” 80, “contre” 66, “abstention” 9; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 29, “pour” 7, “abstention” 1; religious freedom: “contre” 15, “pour” 1; marriage and family: “contre” 21, “pour” 1; surrogacy and embryology: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 225 vote(s): with their party's majority 140, against it 85.
 With us or against us, on the 100 recorded vote(s) with a verdict: with us 84, against us 16 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 1 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 117 de M. Tesson à l'article 4 de la proposition de loi visant à protéger les enfants et à lutter contre les violences en m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7216) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 1 Jun 2026 | pour | EPR (at the vote) | [l'amendement n° 184 du Gouvernement à l'article 3 de la proposition de loi visant à protéger les enfants et à lutter contre les violences e…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7215) · bill's areas · their vote meant: to adopt amendment 184 to the text “Protéger les enfants et lutter contre les violences en milieu scolaire” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 
-198 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+216 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 94 of 309 sitting(s) (27 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 94 of 311 sitting(s) (27 excused or with a reason given), 2024-07-20 to 2026-11-12.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 56 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 1 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 3 of 20 sitting(s), 2025-07-02 to 2025-12-10.

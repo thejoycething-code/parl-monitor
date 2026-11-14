@@ -35,13 +35,13 @@ Freedom
 
 What: La nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assemblée nationale. Where it stands: Réunion de commission (last recorded event: 2026-10-28). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 58 with us, 87 against, 429 undecided or with no record (Assemblée nationale). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 58 with us, 88 against, 428 undecided or with no record (Assemblée nationale). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: La nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans (DLR5L17N55124)
 - Who: [CAMPAIGNER: who brought it]; Assemblée nationale
 - Stage: Réunion de commission (2026-10-28)
 - Next date: none published
-- 5CA summary: 58 with us, 87 against, 429 undecided or with no record (Assemblée nationale).
+- 5CA summary: 58 with us, 88 against, 428 undecided or with no record (Assemblée nationale).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 574; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 58 with us, 87 against, 429 undecided or with no record (Assemblée nationale).
+1. **Vote arithmetic:** 58 with us, 88 against, 428 undecided or with no record (Assemblée nationale).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Assemblée nationale): ++ x0  + x58  0 x429  - x87  -- x0. Targets (Y): 574. The sheet is beside this file: fr-la-necessite-pour-l-union-europeenne-de-se-doter-dlr5l17n55124-5ca.csv.
+Five Column Analysis (Assemblée nationale): ++ x0  + x58  0 x428  - x88  -- x0. Targets (Y): 574. The sheet is beside this file: fr-la-necessite-pour-l-union-europeenne-de-se-doter-dlr5l17n55124-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -178,3 +178,4 @@ Changelog:
 - 2026-10-21 tools/country_briefs.py drafted every cell
 - 2026-10-24 tools/country_briefs.py refreshed by the builder
 - 2026-10-30 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

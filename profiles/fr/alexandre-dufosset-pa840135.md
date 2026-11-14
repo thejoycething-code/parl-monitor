@@ -86,11 +86,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 74 of 179 sitting(s) (3 excused or with a reason given), 2025-10-02 to 2026-11-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 74 of 181 sitting(s) (3 excused or with a reason given), 2025-10-02 to 2026-11-12.
 - **Commission de la défense nationale et des forces armées**: attended 55 of 90 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2025-09-30.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 5 of 33 sitting(s) (4 excused or with a reason given), 2025-01-14 to 2025-06-10.
 - **Délégation aux outre-mer**: attended 2 of 23 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-29.
-- **Comité d'évaluation et de contrôle des politiques publiques**: attended 2 of 17 sitting(s) (1 excused or with a reason given), 2024-10-03 to 2026-10-13.
+- **Comité d'évaluation et de contrôle des politiques publiques**: attended 2 of 18 sitting(s) (2 excused or with a reason given), 2024-10-03 to 2026-11-10.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 1 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires sociales**: attended 3 of 3 sitting(s), 2024-10-21 to 2025-12-10.
 - **Commission des affaires étrangères**: attended 3 of 3 sitting(s), 2024-11-13 to 2026-04-14.

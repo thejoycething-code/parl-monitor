@@ -18,19 +18,19 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 27 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 4 June 2024); ECOS (first 8 October 2024, last 27 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (265)
+## Votes on our ground (278)
 
-Recorded positions (265): “contre” 140, “pour” 124, “abstention” 1.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 132, “pour” 67, “abstention” 1; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 24, “contre” 5; religious freedom: “pour” 14, “contre” 2; marriage and family: “pour” 15; surrogacy and embryology: “pour” 1; prostitution and trafficking: “contre” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 262 vote(s): with their party's majority 259, against it 3.
+Recorded positions (278): “contre” 144, “pour” 133, “abstention” 1.
+By area (every vote): abortion: “pour” 5, “contre” 3; assisted dying: “contre” 133, “pour” 69, “abstention” 1; sex-based rights: “pour” 4; free speech and civil liberties: “pour” 24, “contre” 5; religious freedom: “pour” 14, “contre” 2; marriage and family: “pour” 15; surrogacy and embryology: “pour” 1; prostitution and trafficking: “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 275 vote(s): with their party's majority 272, against it 3.
 With us or against us, on the 149 recorded vote(s) with a verdict: with us 24, against us 125 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,11 +58,11 @@ The latest 20:
 | 24 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 1330 de Mme Colin-Oesterlé à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5698) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 560 de Mme Mansouri et l'amendement identique suivant à l'article 17 (examen prioritaire) de la proposition de loi relative…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5697) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-245 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+258 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (9)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 21 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Comité d'évaluation et de contrôle des politiques publiques (Secrétaire, since 3 October 2024).
+- **Committees:** **Commission des affaires sociales (Membre, since 11 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Comité d'évaluation et de contrôle des politiques publiques (Secrétaire, since 3 October 2024).
 - **Cross-party groups:** Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 19 February 2025); Forêt et filière bois (Membre, since 28 January 2025); Forêt et filière bois (Président, since 28 January 2025); Impact des changements climatiques (Membre, since 19 February 2025).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Conseil d'administration de l'agence nationale de santé publique (Membre titulaire, since 6 November 2024).
 
@@ -89,14 +89,14 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires sociales**: attended 127 of 215 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 1 of 33 sitting(s), 2026-01-06 to 2026-06-02.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 1 of 29 sitting(s), 2025-03-05 to 2025-07-02.
-- **Comité d'évaluation et de contrôle des politiques publiques**: attended 4 of 17 sitting(s), 2024-10-03 to 2026-10-13.
+- **Comité d'évaluation et de contrôle des politiques publiques**: attended 4 of 18 sitting(s), 2024-10-03 to 2026-11-10.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 8 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires culturelles et de l'éducation**: attended 7 of 8 sitting(s), 2024-10-23 to 2026-10-14.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 7 sitting(s), 2024-10-29 to 2026-10-20.
 - **Commission des affaires économiques**: attended 1 of 5 sitting(s), 2025-12-17 to 2026-01-14.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 4 sitting(s), 2025-02-12 to 2026-02-25.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 3 sitting(s), 2025-06-30 to 2026-02-04.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 2 sitting(s), 2025-02-05 to 2025-02-05.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 3 sitting(s), 2025-02-05 to 2026-11-10.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi sur la profession d'infirmier**: attended 1 of 1 sitting(s), 2025-06-03 to 2025-06-03.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

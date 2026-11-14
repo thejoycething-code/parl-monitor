@@ -18,18 +18,18 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 22 October 2024, last 14 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SRC (first 26 February 2013, last 6 April 2013); LAREM (first 4 July 2017, last 14 January 2022); RE (first 11 July 2022, last 7 June 2024); NI (first 22 October 2024, last 14 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (437)
+## Votes on our ground (570)
 
-Recorded positions (437): “contre” 375, “pour” 60, “abstention” 2.
-By area (every vote): assisted dying: “contre” 375, “pour” 59, “abstention” 2; free speech and civil liberties: “contre” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 136 vote(s): with their party's majority 131, against it 5.
+Recorded positions (570): “contre” 458, “pour” 110, “abstention” 2.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 452, “pour” 80, “abstention” 2; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “pour” 20, “contre” 6; surrogacy and embryology: “pour” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 268 vote(s): with their party's majority 255, against it 13.
 With us or against us, on the 401 recorded vote(s) with a verdict: with us 39, against us 362 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 24 Jun 2026 | contre | NI (at the vote) | [l'amendement n° 41 de M. Hetzel et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7559) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | NI (at the vote) | [l'amendement n° 40 de M. Hetzel à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7558) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-417 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+550 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (16)
 

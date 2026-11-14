@@ -21,13 +21,13 @@ Group spells, as the source dates them: LaREM (6 October 2021 to 21 June 2022); 
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 14 October 2024, last 10 July 2025); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 7 October 2021, last 10 February 2022); RE (first 11 July 2022, last 4 June 2024); EPR (first 14 October 2024, last 10 July 2025); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (47)
+## Votes on our ground (55)
 
-Recorded positions (47): “contre” 43, “pour” 4.
-By area (every vote): assisted dying: “contre” 43, “pour” 2; sex-based rights: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 47 vote(s): with their party's majority 47, against it 0.
+Recorded positions (55): “contre” 45, “pour” 10.
+By area (every vote): abortion: “pour” 5, “contre” 1; assisted dying: “contre” 44, “pour” 2; sex-based rights: “pour” 2; marriage and family: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 55 vote(s): with their party's majority 55, against it 0.
 With us or against us, on the 45 recorded vote(s) with a verdict: with us 8, against us 37 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 19 May 2025 | contre | EPR (at the vote) | [l'amendement n° 24 de M. Hetzel et les amendements identiques suivants à l'article 4 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1846) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 May 2025 | contre | EPR (at the vote) | [l'amendement n° 1938 de Mme Pollet à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1845) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

@@ -18,18 +18,18 @@ Group spells, as the source dates them: LR (16 July 2018 to 21 June 2022); NI (2
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LR (first 17 July 2018, last 22 February 2022); LR (first 12 July 2022, last 5 June 2024); DR (first 8 October 2024, last 10 November 2026).
 
-## Votes on our ground (127)
+## Votes on our ground (164)
 
-Recorded positions (127): “pour” 91, “contre” 35, “abstention” 1.
-By area (every vote): assisted dying: “pour” 88, “contre” 20, “abstention” 1; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “contre” 13, “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 126 vote(s): with their party's majority 125, against it 1.
+Recorded positions (164): “pour” 106, “contre” 51, “abstention” 7.
+By area (every vote): abortion: “pour” 2, “abstention” 1; assisted dying: “pour” 90, “contre” 20, “abstention” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 5, “abstention” 2, “pour” 2; religious freedom: “contre” 14, “pour” 5, “abstention” 1; surrogacy and embryology: “contre” 12, “pour” 6, “abstention” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 154 vote(s): with their party's majority 153, against it 1.
 With us or against us, on the 106 recorded vote(s) with a verdict: with us 103, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,14 @@ The latest 20:
 | 27 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 1376 de M. de Lépinau à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on:…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7778) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1376 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 1562 de M. Potier à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7773) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1562 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-107 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+144 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 5 Dec 2023 | [Rendre obligatoire la saisine du procureur en cas de mariage avec un ressortissant étranger en situation irrégulière](https://www.assemblee-nationale.fr/dyn/16/dossiers/saisine_procureur_mariage_ressortissant_etranger_situation_irreguliere) | DLR5L16N49030 | first author (initiator of the dossier) | marriage and family |
+| 20 Jul 2023 | [Suspendre les allocations familiales et prestations sociales aux parents des enfants délinquants](https://www.assemblee-nationale.fr/dyn/16/dossiers/alloc_suspension) | DLR5L16N48424 | first author (initiator of the dossier) | marriage and family |
 
 ## Committees and groups (9)
 

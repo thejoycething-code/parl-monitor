@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (1 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 12 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (43)
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 44 of 206 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 46 of 208 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission des affaires sociales**: attended 3 of 9 sitting(s), 2025-10-15 to 2025-10-31.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 3 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires européennes**: attended 1 of 2 sitting(s), 2025-07-02 to 2025-07-09.

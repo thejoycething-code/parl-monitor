@@ -26,13 +26,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 9 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
-## Votes on our ground (505)
+## Votes on our ground (560)
 
-Recorded positions (505): “pour” 367, “contre” 124, “abstention” 14.
-By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 345, “contre” 86, “abstention” 11; free speech and civil liberties: “contre” 18, “pour” 18, “abstention” 2; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 5, “pour” 1; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 491 vote(s): with their party's majority 486, against it 5.
+Recorded positions (560): “pour” 406, “contre” 138, “abstention” 16.
+By area (every vote): abortion: “pour” 5, “contre” 4; assisted dying: “pour” 374, “contre” 96, “abstention” 13; sex-based rights: “pour” 6; free speech and civil liberties: “contre” 18, “pour” 18, “abstention” 2; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 6, “pour” 1; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 544 vote(s): with their party's majority 538, against it 6.
 With us or against us, on the 383 recorded vote(s) with a verdict: with us 356, against us 27 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 185 de M. Le Fur et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7538) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 185 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 752 de Mme Blin à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7537) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 752 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-485 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+540 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (20)
 
@@ -92,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 89 of 200 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 90 of 202 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 2 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 2 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission des affaires sociales**: attended 2 of 7 sitting(s), 2025-02-19 to 2026-09-30.

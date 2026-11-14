@@ -19,7 +19,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -27,13 +27,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 22 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 12 July 2022, last 4 June 2024); EPR (first 22 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (796)
+## Votes on our ground (903)
 
-Recorded positions (796): “pour” 527, “contre” 243, “abstention” 26.
-By area (every vote): abortion: “contre” 3; assisted dying: “pour” 513, “contre” 169, “abstention” 25; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 33, “pour” 7, “abstention” 1; religious freedom: “contre” 11; marriage and family: “contre” 27, “pour” 2; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 2; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 767 vote(s): with their party's majority 255, against it 512.
+Recorded positions (903): “pour” 574, “contre” 292, “abstention” 37.
+By area (every vote): abortion: “contre” 5, “pour” 4; assisted dying: “pour” 522, “contre” 179, “abstention” 26; sex-based rights: “pour” 5, “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 33, “pour” 9, “abstention” 1; religious freedom: “contre” 18, “pour” 11; marriage and family: “contre” 27, “pour” 3; surrogacy and embryology: “contre” 30, “pour” 17, “abstention” 10; prostitution and trafficking: “pour” 2; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 862 vote(s): with their party's majority 324, against it 538.
 With us or against us, on the 603 recorded vote(s) with a verdict: with us 519, against us 84 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,7 @@ The latest 20:
 | 26 Jun 2026 | contre | EPR (at the vote) | [l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7716) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | EPR (at the vote) | [l'amendement n° 651 de Mme de Maistre à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7715) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 651 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-776 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+883 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (25)
 
@@ -85,18 +85,18 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 84 of 172 sitting(s) (76 excused or with a reason given), 2024-07-20 to 2026-11-04.
-- **Commission des affaires européennes**: attended 31 of 65 sitting(s) (21 excused or with a reason given), 2024-10-02 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 84 of 173 sitting(s) (77 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires européennes**: attended 31 of 66 sitting(s) (22 excused or with a reason given), 2024-10-02 to 2026-11-10.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 2 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 5 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission de la défense nationale et des forces armées**: attended 7 of 7 sitting(s), 2024-11-13 to 2026-09-30.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 4 sitting(s), 2025-02-12 to 2026-09-16.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 3 sitting(s), 2025-05-05 to 2026-11-04.
 - **Groupe d'études à vocation internationale sur la Biélorussie**: attended 0 of 3 sitting(s), 2025-02-11 to 2025-06-03.
+- **Comité d'évaluation et de contrôle des politiques publiques**: attended 2 of 2 sitting(s), 2026-10-13 to 2026-11-10.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2025-02-18 to 2026-09-30.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 2 sitting(s), 2025-11-19 to 2025-11-26.
 - **Délégation aux outre-mer**: attended 0 of 2 sitting(s), 2026-10-01 to 2026-10-29.
-- **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 1 sitting(s), 2026-10-13 to 2026-10-13.
 - 2 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NF
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-27; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (4)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 22 October 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 11 November 2026).
 - **Cross-party groups:** Autisme (Membre, since 17 February 2025); Autisme (Vice-Président, since 18 February 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -88,8 +88,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires culturelles et de l'éducation**: attended 42 of 201 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission des affaires économiques**: attended 1 of 4 sitting(s), 2025-03-12 to 2025-06-25.
 - **Commission des affaires étrangères**: attended 0 of 4 sitting(s), 2024-12-04 to 2026-06-10.
+- **Commission des affaires sociales**: attended 0 of 3 sitting(s) (1 excused or with a reason given), 2026-10-07 to 2026-11-10.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 2 sitting(s), 2026-10-21 to 2026-10-21.
-- **Commission des affaires sociales**: attended 0 of 2 sitting(s) (1 excused or with a reason given), 2026-10-07 to 2026-10-07.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2024-10-30 to 2025-10-08.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 2 sitting(s), 2026-02-04 to 2026-05-27.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 1 of 1 sitting(s), 2025-06-10 to 2025-06-10.

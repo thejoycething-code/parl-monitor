@@ -19,19 +19,19 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LC (2
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 26 October 2024, last 4 November 2026).
+- Recorded at votes in the store: UDI (first 9 October 2012, last 8 November 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 7 December 2017, last 9 October 2018); LT (first 23 October 2018, last 23 July 2020); NI (first 22 September 2020, last 22 September 2020); DEM (first 6 October 2020, last 15 December 2020); UDI\_I (first 29 January 2021, last 20 January 2022); HOR (first 11 July 2022, last 19 December 2023); LIOT (first 30 January 2024, last 5 June 2024); LIOT (first 26 October 2024, last 4 November 2026).
 
-## Votes on our ground (123)
+## Votes on our ground (158)
 
-Recorded positions (123): “contre” 82, “pour” 38, “abstention” 3.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 82, “pour” 34, “abstention” 2; free speech and civil liberties: “pour” 1; religious freedom: “pour” 1; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 87 vote(s): with their party's majority 80, against it 7.
+Recorded positions (158): “contre” 89, “pour” 62, “abstention” 7.
+By area (every vote): abortion: “pour” 6, “contre” 2, “abstention” 1; assisted dying: “contre” 84, “pour” 34, “abstention” 2; conversion practices: “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 5, “contre” 1; religious freedom: “pour” 3, “abstention” 1; surrogacy and embryology: “pour” 11, “abstention” 3, “contre” 2; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 106 vote(s): with their party's majority 97, against it 9.
 With us or against us, on the 100 recorded vote(s) with a verdict: with us 16, against us 84 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,13 @@ The latest 20:
 | 18 Feb 2026 | pour | LIOT (at the vote) | [l'amendement n° 7 de Mme Dombre Coste et les amendements identiques suivants à l'article 19 de la proposition de loi visant à garantir l'ég…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5506) · **watched** · their vote meant: to adopt amendment 7 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 18 Feb 2026 | abstention | LIOT (at the vote) | [l'amendement n° 143 de M. Monnet et l'amendement identique suivant de rétablissement de l'article 14 bis (supprimé) de la proposition de lo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5498) · **watched** | assisted dying, tier 2 |
 
-103 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+138 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 7 May 2024 | [Renforcer les mesures destinées à protéger les victimes de violences conjugales prononcées dans le cadre de l’ordonnance de protection](https://www.assemblee-nationale.fr/dyn/16/dossiers/proteger_victimes_violences_conjugales_ordonnance_protection) | DLR5L16N49937 | first author (initiator of the dossier) | sex-based rights |
 
 ## Committees and groups (5)
 

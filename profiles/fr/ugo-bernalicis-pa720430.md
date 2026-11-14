@@ -18,20 +18,20 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: FI (first 4 July 2017, last 23 February 2022); LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (141)
+## Votes on our ground (181)
 
-Recorded positions (141): “contre” 86, “pour” 54, “abstention” 1.
-By area (every vote): assisted dying: “contre” 78, “pour” 29, “abstention” 1; sex-based rights: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “pour” 15, “contre” 2; marriage and family: “pour” 7, “contre” 3; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 140 vote(s): with their party's majority 140, against it 0.
+Recorded positions (181): “contre” 103, “pour” 75, “abstention” 3.
+By area (every vote): abortion: “pour” 6, “contre” 1; assisted dying: “contre” 85, “pour” 34, “abstention” 1; sex-based rights: “pour” 5, “contre” 2; parental rights and education: “abstention” 1, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 2; religious freedom: “pour” 17, “contre” 9, “abstention” 1; marriage and family: “pour” 7, “contre” 3; surrogacy and embryology: “pour” 2; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 173 vote(s): with their party's majority 173, against it 0.
 With us or against us, on the 97 recorded vote(s) with a verdict: with us 13, against us 84 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,11 +59,11 @@ The latest 20:
 | 24 Feb 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1008 de Mme Vidal à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxièm…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5699) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1330 de Mme Colin-Oesterlé à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5698) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-121 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+161 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (12)
+## Committees and groups (13)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 30 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Comité d'évaluation et de contrôle des politiques publiques (Vice-Président, since 3 October 2024); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 30 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Comité d'évaluation et de contrôle des politiques publiques (Vice-Président, since 3 October 2024); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (Membre titulaire, since 13 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** Filière brassicole (Membre, since 14 January 2025); Filière brassicole (Vice-Président, since 18 February 2025); Jeu vidéo (Membre, since 14 January 2025); Jeu vidéo (Vice-Président, since 12 February 2025); Prisons et conditions carcérales (Membre, since 14 January 2025); Prisons et conditions carcérales (Vice-Président, since 11 February 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
@@ -81,9 +81,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 91 of 177 sitting(s) (3 excused or with a reason given), 2024-09-04 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 92 of 179 sitting(s) (3 excused or with a reason given), 2024-09-04 to 2026-11-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 23 sitting(s), 2025-04-08 to 2026-10-14.
-- **Comité d'évaluation et de contrôle des politiques publiques**: attended 4 of 17 sitting(s), 2024-10-03 to 2026-10-13.
+- **Comité d'évaluation et de contrôle des politiques publiques**: attended 4 of 18 sitting(s), 2024-10-03 to 2026-11-10.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 0 of 10 sitting(s), 2025-03-11 to 2025-04-08.
 - **Commission des affaires sociales**: attended 3 of 9 sitting(s), 2024-10-16 to 2026-07-15.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 7 sitting(s), 2026-01-21 to 2026-10-28.

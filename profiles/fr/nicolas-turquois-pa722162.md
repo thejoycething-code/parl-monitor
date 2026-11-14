@@ -18,19 +18,19 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 15 October 2024, last 4 November 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 16 September 2020); DEM (first 28 September 2020, last 9 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 15 October 2024, last 4 November 2026).
 
-## Votes on our ground (559)
+## Votes on our ground (699)
 
-Recorded positions (559): “contre” 483, “pour” 75, “abstention” 1.
-By area (every vote): assisted dying: “contre” 467, “pour” 74, “abstention” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 5; marriage and family: “contre” 9; surrogacy and embryology: “contre” 1; organ donation: “contre” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 548 vote(s): with their party's majority 535, against it 13.
+Recorded positions (699): “contre” 567, “pour” 130, “abstention” 2.
+By area (every vote): abortion: “contre” 3, “pour” 3; assisted dying: “contre” 521, “pour” 85, “abstention” 1; sex-based rights: “pour” 1; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “pour” 21, “contre” 12; marriage and family: “contre” 9, “pour” 1; surrogacy and embryology: “contre” 21, “pour” 16, “abstention” 1; organ donation: “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 684 vote(s): with their party's majority 668, against it 16.
 With us or against us, on the 481 recorded vote(s) with a verdict: with us 60, against us 421 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 27 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 1277 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7803) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | DEM (at the vote) | [l'article 16 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7802) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 16 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-539 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+679 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 
@@ -98,7 +98,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 161 of 226 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-03.
+- **Commission des affaires sociales**: attended 162 of 227 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission des affaires économiques**: attended 12 of 16 sitting(s), 2024-10-15 to 2026-11-04.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 7 sitting(s), 2025-02-05 to 2026-05-19.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 3 sitting(s), 2025-02-19 to 2026-11-04.

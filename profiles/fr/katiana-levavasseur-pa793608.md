@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 15 October 2024, last 4 November 2026).
+- Recorded at votes in the store: RN (first 12 July 2022, last 7 June 2024); RN (first 15 October 2024, last 4 November 2026).
 
-## Votes on our ground (465)
+## Votes on our ground (508)
 
-Recorded positions (465): “pour” 360, “contre” 86, “abstention” 19.
-By area (every vote): abortion: “abstention” 1, “contre” 1, “pour” 1; assisted dying: “pour” 353, “contre” 82, “abstention” 17; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 4, “contre” 3; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 446 vote(s): with their party's majority 443, against it 3.
+Recorded positions (508): “pour” 386, “contre” 100, “abstention” 22.
+By area (every vote): abortion: “pour” 6, “contre” 2, “abstention” 1; assisted dying: “pour” 368, “contre” 94, “abstention” 20; sex-based rights: “pour” 5; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 5, “contre” 3; marriage and family: “contre” 1; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 486 vote(s): with their party's majority 481, against it 5.
 With us or against us, on the 361 recorded vote(s) with a verdict: with us 350, against us 11 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 355 de Mme Corneloup à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7563) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 355 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 754 de Mme Blin à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7562) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 754 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-445 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+488 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 24 of 104 sitting(s) (1 excused or with a reason given), 2025-10-02 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 25 of 106 sitting(s) (1 excused or with a reason given), 2025-10-02 to 2026-11-10.
 - **Commission des affaires sociales**: attended 23 of 93 sitting(s), 2024-07-20 to 2025-09-30.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 0 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 8 of 27 sitting(s), 2024-10-31 to 2025-04-01.

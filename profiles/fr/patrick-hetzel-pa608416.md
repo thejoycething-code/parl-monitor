@@ -18,18 +18,18 @@ Group spells, as the source dates them: UMP (26 June 2012 to 27 November 2012); 
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: UMP (first 9 April 2013, last 19 February 2015); LES-REP (first 15 July 2015, last 6 April 2016); LR (first 4 July 2017, last 24 February 2022); LR (first 12 July 2022, last 7 June 2024); DR (first 8 October 2024, last 12 November 2026).
 
-## Votes on our ground (1099)
+## Votes on our ground (1389)
 
-Recorded positions (1099): “pour” 832, “contre” 223, “abstention” 44.
-By area (every vote): assisted dying: “pour” 826, “contre” 208, “abstention” 44; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 4, “contre” 1; religious freedom: “contre” 14, “pour” 2; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1021 vote(s): with their party's majority 1016, against it 5.
+Recorded positions (1389): “pour” 955, “contre” 375, “abstention” 59.
+By area (every vote): abortion: “contre” 13, “pour” 7, “abstention” 1; assisted dying: “pour” 888, “contre” 261, “abstention” 48; sex-based rights: “pour” 3; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 6, “contre” 2; religious freedom: “contre” 31, “pour” 15, “abstention” 7; marriage and family: “contre” 2; surrogacy and embryology: “contre” 66, “pour” 36, “abstention” 2; prostitution and trafficking: “abstention” 1, “pour” 1; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1295 vote(s): with their party's majority 1285, against it 10.
 With us or against us, on the 893 recorded vote(s) with a verdict: with us 872, against us 21 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,35 +57,48 @@ The latest 20:
 | 27 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 1277 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7803) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1277 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | DR (at the vote) | [l'article 16 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7802) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-1079 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1369 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (17)
+## Bills and items on our ground they authored or introduced (7)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 5 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi portant reconnaissance par la Nation et réparation des préjudices subis par les personnes condamnées pour homosexualité entre 1942 et 1982 (Membre titulaire, since 14 January 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 7 Dec 2023 | [Rendre effectifs les soins palliatifs sur tout le territoire national](https://www.assemblee-nationale.fr/dyn/16/dossiers/soins_palliatifs_effectifs) | DLR5L16N48777 | first author (initiator of the dossier) | assisted dying |
+| 20 Jun 2023 | [Rendre effectifs les soins palliatifs sur tout le territoire avant toute modification de la loi du 2 février 2016 créant de nouveaux droits…](https://www.assemblee-nationale.fr/dyn/16/dossiers/effectifs_soins_palliatifs) | DLR5L16N48239 | first author (initiator of the dossier) | assisted dying |
+| 22 Feb 2022 | [Rendre juridiquement efficace la prohibition de la gestation pour autrui](https://www.assemblee-nationale.fr/dyn/15/dossiers/prohibition_gpa) | DLR5L15N45051 | first author (initiator of the dossier) | surrogacy and embryology |
+| 19 Jul 2018 | [Justice : politique nationale de protection des mineurs contre la pornographie](https://www.assemblee-nationale.fr/dyn/15/dossiers/politique_protection_mineurs_pornographie) | DLR5L15N36805 | first author (initiator of the dossier) | parental rights and education, free speech and civil liberties |
+| 27 Sep 2017 | [Permission aux accompagnants des élèves en situation de handicap de suivre leurs élèves dans des établissements hors contrat](https://www.assemblee-nationale.fr/dyn/15/dossiers/accompagnants_eleves_handicap_etablissements_hors_contrat) | DLR5L15N35920 | first author (initiator of the dossier) | parental rights and education |
+| 12 Apr 2017 | [Permettre à des accompagnants des élèves en situation de handicap de suivre des élèves en situation de handicap dans des établissements hor…](https://www.assemblee-nationale.fr/dyn/14/dossiers/accompagnants_eleves_en_situation_handicap_etablissements_hors_contrat) | DLR5L14N35723 | first author (initiator of the dossier) | parental rights and education |
+| 25 Feb 2014 | [Protection des héritiers des personnes malades en fin de vie](https://www.assemblee-nationale.fr/dyn/14/dossiers/protection_heritiers_malades_fin_vie) | DLR5L14N32821 | first author (initiator of the dossier) | assisted dying |
+
+## Committees and groups (18)
+
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 5 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi portant reconnaissance par la Nation et réparation des préjudices subis par les personnes condamnées pour homosexualité entre 1942 et 1982 (Membre titulaire, since 14 January 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (Membre titulaire, since 13 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 5 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Enseignement privé (Membre, since 5 February 2025)** (on our ground: the study group on independent schools); **Enseignement privé (Vice-Président, since 4 March 2025)** (on our ground: the study group on independent schools); Antisémitisme (Membre, since 5 February 2025); Antisémitisme (Vice-Président, since 11 February 2025); Attractivité économique et export (Membre, since 5 February 2025); Autisme (Membre, since 5 February 2025); Chasse et pêche (Membre, since 30 June 2025); Commerce, artisanat et métiers d'art (Membre, since 5 February 2025); Filière brassicole (Membre, since 5 February 2025); Filière brassicole (Vice-Président, since 18 February 2025); Handicap et inclusion (Membre, since 5 February 2025); Maladie de Lyme (Membre, since 5 February 2025); Ruralité (Membre, since 5 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (8)
+## Declared interests (9)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 | Activité professionnelle (cinq dernières années) | Ministère de l'enseignement supérieur et de la recherche | Ministre | rémunéré | 2024-09 to 2024-12 |
 | Activité professionnelle (cinq dernières années) | Université Panthéon-Assas Paris 2 | Professeur des Universités | rémunéré | 2020-01 to 2024-08 |
-| Fonction bénévole | Force Républicaine (parti politique) | Secrétaire général |  |  |
+| Fonction bénévole | Association de financement à l'élection présidentielle Bruno Retailleau 2027 (AFEP BR 2027) | Président |  |  |
+| Fonction bénévole | Avec RETAILLEAU (Ex Force Républicaine) (Parti politique) | Secrétaire général |  |  |
 | Mandat électif | Député |  | rémunéré | 2022-06 to 2024-08 |
 | Mandat électif | Ministre de l'Enseignement Supérieur et de la Recherche |  | rémunéré | 2024-09 to 2024-12 |
 | Participation à un organe dirigeant | SCI | Gérant | non rémunéré | 2024-07 to now |
 | Participation à un organe dirigeant | Société Alternative Patrimoine | Membre du conseil de surveillance | non rémunéré | 2020-01 to 2024-09 |
 | Participation financière | SCI | 6 % du capital |  |  |
 
-From the declaration lodged with the HATVP on 4 February 2025; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/hetzel-patrick).
+From the declaration lodged with the HATVP on 26 July 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/hetzel-patrick).
 
 The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 67 of 152 sitting(s) (1 excused or with a reason given), 2024-09-04 to 2026-11-03.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 67 of 154 sitting(s) (1 excused or with a reason given), 2024-09-04 to 2026-11-10.
 - **Commission des affaires sociales**: attended 45 of 54 sitting(s), 2025-02-19 to 2026-06-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 3 sitting(s), 2024-07-20 to 2025-05-28.

@@ -24,13 +24,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 24 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 7 June 2024); RN (first 24 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
-## Votes on our ground (222)
+## Votes on our ground (317)
 
-Recorded positions (222): “pour” 162, “contre” 48, “abstention” 12.
-By area (every vote): abortion: “abstention” 1, “contre” 1; assisted dying: “pour” 157, “contre” 47, “abstention” 10; sex-based rights: “abstention” 1; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 2; prostitution and trafficking: “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 210 vote(s): with their party's majority 210, against it 0.
+Recorded positions (317): “pour” 215, “contre” 82, “abstention” 20.
+By area (every vote): abortion: “abstention” 2, “contre” 2; assisted dying: “pour” 210, “contre” 79, “abstention” 17; sex-based rights: “abstention” 1; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 2; marriage and family: “contre” 1; prostitution and trafficking: “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 297 vote(s): with their party's majority 296, against it 1.
 With us or against us, on the 138 recorded vote(s) with a verdict: with us 137, against us 1 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 456 de Mme Gruet à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7718) · **watched** · their vote meant: to adopt amendment 456 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 10 de M. Bazin et les amendements identiques suivants de suppression de l'article 7 de la proposition de loi relative au dr…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7717) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 10 (to delete the provision) to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-202 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+297 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (31)
 
@@ -86,9 +86,9 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 15 of 128 sitting(s) (51 excused or with a reason given), 2024-07-20 to 2025-09-30.
-- **Commission des affaires européennes**: attended 8 of 75 sitting(s) (8 excused or with a reason given), 2024-10-02 to 2026-11-04.
+- **Commission des affaires européennes**: attended 9 of 76 sitting(s) (8 excused or with a reason given), 2024-10-02 to 2026-11-10.
+- **Commission des affaires étrangères**: attended 10 of 46 sitting(s) (17 excused or with a reason given), 2026-04-08 to 2026-11-10.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 0 of 45 sitting(s), 2026-02-11 to 2026-07-01.
-- **Commission des affaires étrangères**: attended 9 of 45 sitting(s) (17 excused or with a reason given), 2026-04-08 to 2026-11-04.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 12 of 37 sitting(s) (4 excused or with a reason given), 2025-10-02 to 2026-04-07.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 5 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 1 of 10 sitting(s) (1 excused or with a reason given), 2026-06-23 to 2026-07-15.

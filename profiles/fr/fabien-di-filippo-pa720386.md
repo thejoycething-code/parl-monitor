@@ -22,13 +22,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 15 October 2024, last 14 April 2026).
+- Recorded at votes in the store: LR (first 4 July 2017, last 23 February 2022); LR (first 12 July 2022, last 6 June 2024); DR (first 15 October 2024, last 14 April 2026).
 
-## Votes on our ground (107)
+## Votes on our ground (202)
 
-Recorded positions (107): “pour” 58, “contre” 37, “abstention” 12.
-By area (every vote): assisted dying: “pour” 55, “contre” 24, “abstention” 12; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 12, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 94 vote(s): with their party's majority 92, against it 2.
+Recorded positions (202): “pour” 103, “contre” 82, “abstention” 17.
+By area (every vote): abortion: “contre” 13, “pour” 6, “abstention” 2; assisted dying: “pour” 75, “contre” 36, “abstention” 12; sex-based rights: “pour” 3; parental rights and education: “pour” 3; free speech and civil liberties: “pour” 3, “contre” 2, “abstention” 1; religious freedom: “contre” 17, “pour” 7, “abstention” 2; surrogacy and embryology: “contre” 14, “pour” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 184 vote(s): with their party's majority 180, against it 4.
 With us or against us, on the 50 recorded vote(s) with a verdict: with us 48, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,15 +56,18 @@ The latest 20:
 | 18 Feb 2026 | pour | DR (at the vote) | [l'article 16 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5501) · **watched** · their vote meant: to adopt article 16 of DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 18 Feb 2026 | pour | DR (at the vote) | [l'article 15 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5500) · **watched** · their vote meant: to adopt article 15 of DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 
-87 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+182 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (6)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 29 Jan 2025 | [Suspendre les allocations familiales aux parents de mineurs criminels ou délinquants](https://www.assemblee-nationale.fr/dyn/17/dossiers/suspendre_allocations_familiales_parents_mineurs_delinquants) | DLR5L17N51028 | first author (initiator of the dossier) | marriage and family |
 | 7 Nov 2024 | [Transposer dans le droit français la criminalisation de la gestation pour autrui votée le 23 avril 2024 par le Parlement européen dans le c…](https://www.assemblee-nationale.fr/dyn/17/dossiers/crime_gpa_ppr) | DLR5L17N50847 | first author (initiator of the dossier) | surrogacy and embryology, prostitution and trafficking |
 | 15 Oct 2024 | [Versement des allocations familiales et de l’allocation de rentrée scolaire au service d'aide sociale à l'enfance pour les enfants placés p…](https://www.assemblee-nationale.fr/dyn/17/dossiers/allocations_familiales_rentree_scolaire_service_aide_sociale_enfance) | DLR5L17N50678 | first author (initiator of the dossier) | marriage and family |
+| 10 May 2024 | [Transposer dans le droit français la criminalisation de la gestation pour autrui votée par le Parlement européen dans le cadre de la révisi…](https://www.assemblee-nationale.fr/dyn/16/dossiers/transposer_criminalisation_gpa_directive_europeenne) | DLR5L16N49945 | first author (initiator of the dossier) | surrogacy and embryology, prostitution and trafficking |
+| 2 May 2024 | [visant à renforcer les mesures de soutien aux familles et à encourager la natalité](https://www.assemblee-nationale.fr/dyn/16/dossiers/familles_natalite) | DLR5L16N49897 | first author (initiator of the dossier) | marriage and family |
+| 21 Nov 2023 | [Etendre la qualification d'homicide aux violences ou négligences ayant causé le décès in utero d'un fœtus viable](https://www.assemblee-nationale.fr/dyn/16/dossiers/homicide_deces_foetus_viable) | DLR5L16N48964 | first author (initiator of the dossier) | abortion |
 
 ## Attendance
 

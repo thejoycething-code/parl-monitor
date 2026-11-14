@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 7 June 2024); RN (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
-## Votes on our ground (1137)
+## Votes on our ground (1268)
 
-Recorded positions (1137): “pour” 868, “contre” 232, “abstention” 37.
-By area (every vote): abortion: “contre” 1; assisted dying: “pour” 834, “contre” 176, “abstention” 35; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 17, “pour” 17, “abstention” 2; religious freedom: “contre” 2, “pour” 1; marriage and family: “contre” 36, “pour” 10; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 4; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1100 vote(s): with their party's majority 1100, against it 0.
+Recorded positions (1268): “pour” 942, “contre” 278, “abstention” 48.
+By area (every vote): abortion: “contre” 4, “pour” 2; assisted dying: “pour” 898, “contre” 218, “abstention” 45; sex-based rights: “pour” 5; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 20, “contre” 17, “abstention” 3; religious freedom: “contre” 2, “pour” 1; marriage and family: “contre” 37, “pour” 10; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 4; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1220 vote(s): with their party's majority 1218, against it 2.
 With us or against us, on the 879 recorded vote(s) with a verdict: with us 852, against us 27 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 27 Jun 2026 | contre | RN (at the vote) | [l'amendement n° 4 de M. Simion et l'amendement identique suivant de rétablissement de l'article 17 (supprimé) de la proposition de loi rela…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7805) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 1111 de M. Bernhardt de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7804) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1111 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-1117 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1248 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (15)
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 167 of 238 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires sociales**: attended 167 of 239 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **PO847238**: attended 2 of 33 sitting(s), 2024-10-09 to 2026-07-08.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 7 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.

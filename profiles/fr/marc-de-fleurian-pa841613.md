@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (536)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (10)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 7 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** Commission des affaires étrangères (Membre, since 10 November 2026).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 20 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 24 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); Antisémitisme (Membre, since 7 May 2025); Chasse et pêche (Membre, since 20 January 2025); Condition et bien-être des animaux (Membre, since 3 July 2025); Littoral (Membre, since 20 January 2025); Littoral (Vice-Président, since 5 March 2025); Ruralité (Membre, since 20 January 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
@@ -84,10 +84,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 56 of 174 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 56 of 175 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 49 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 16 sitting(s), 2024-10-18 to 2025-01-16.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 10 of 10 sitting(s), 2025-02-12 to 2025-10-22.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 11 of 11 sitting(s), 2025-02-12 to 2026-11-09.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Délégation aux outre-mer**: attended 1 of 1 sitting(s), 2024-10-02 to 2024-10-02.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 1 sitting(s), 2025-03-18 to 2025-03-18.

@@ -19,19 +19,19 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 15 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DEM (first 11 July 2022, last 6 June 2024); DEM (first 15 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (334)
+## Votes on our ground (379)
 
-Recorded positions (334): “contre” 231, “pour” 94, “abstention” 9.
-By area (every vote): abortion: “contre” 2; assisted dying: “contre” 202, “pour” 83, “abstention” 7; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 27, “pour” 8, “abstention” 2; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 321 vote(s): with their party's majority 307, against it 14.
+Recorded positions (379): “contre” 267, “pour” 102, “abstention” 10.
+By area (every vote): abortion: “pour” 4, “contre” 3; assisted dying: “contre” 237, “pour” 87, “abstention” 8; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 27, “pour” 8, “abstention” 2; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 364 vote(s): with their party's majority 349, against it 15.
 With us or against us, on the 242 recorded vote(s) with a verdict: with us 46, against us 196 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,17 +59,18 @@ The latest 20:
 | 24 Feb 2026 | contre | DEM (at the vote) | [l'amendement n° 273 de M. Bazin au titre de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5718) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | DEM (at the vote) | [l'article 19 bis de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5717) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 19 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-314 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+359 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 29 Oct 2024 | [Instaurer une cérémonie de la laïcité dans les établissements scolaires](https://www.assemblee-nationale.fr/dyn/17/dossiers/ceremonie_laicite_etablissements_scolaires) | DLR5L17N50760 | first author (initiator of the dossier) | religious freedom |
+| 11 Apr 2024 | [Instaurer une cérémonie républicaine pour la laïcité dans les écoles, collèges et lycées](https://www.assemblee-nationale.fr/dyn/16/dossiers/ceremonie_laicite_ecole_colleges_lycees) | DLR5L16N49781 | first author (initiator of the dossier) | religious freedom |
 
 ## Committees and groups (15)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 2 May 2026); Commission des affaires culturelles et de l'éducation (Vice-président, since 1 October 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 11 November 2026); Commission des affaires culturelles et de l'éducation (Vice-président, since 11 November 2026).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 30 June 2026)** (on our ground: a study group on Christians in the East or the Holy See); Chasse et pêche (Membre, since 7 February 2025); Chasse et pêche (Secrétaire, since 3 March 2025); Économie, sécurité et souveraineté numériques (Membre, since 18 February 2025); Économie, sécurité et souveraineté numériques (Secrétaire, since 18 February 2025); Ruralité (Membre, since 14 January 2025); Ruralité (Vice-Président, since 26 March 2025); Vigne, vin et œnologie (Membre, since 14 January 2025).
 - **Delegations:** **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Membre, since 20 September 2024)** (on our ground: the women's rights delegation).
 - **Other bodies:** Comité de massif du Massif central (Membre titulaire, since 6 November 2024); Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Haut conseil de l'évaluation de la recherche et de l'enseignement supérieur (Membre titulaire, since 2 October 2024).

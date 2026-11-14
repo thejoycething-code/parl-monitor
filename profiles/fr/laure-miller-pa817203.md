@@ -17,21 +17,21 @@ Group spells, as the source dates them: RE (30 January 2023 to 9 June 2024); NI 
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RE (first 31 January 2023, last 6 June 2024); EPR (first 9 October 2024, last 10 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (136)
+## Votes on our ground (152)
 
-Recorded positions (136): “contre” 89, “pour” 32, “abstention” 15.
-By area (every vote): abortion: “pour” 3; assisted dying: “contre” 49, “pour” 18, “abstention” 14; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 32, “pour” 6, “abstention” 1; religious freedom: “contre” 6; surrogacy and embryology: “pour” 2, “contre” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 120 vote(s): with their party's majority 106, against it 14.
+Recorded positions (152): “contre” 102, “pour” 35, “abstention” 15.
+By area (every vote): abortion: “pour” 4; assisted dying: “contre” 62, “pour” 18, “abstention” 14; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 32, “pour” 7, “abstention” 1; religious freedom: “contre” 6; marriage and family: “pour” 1; surrogacy and embryology: “pour” 2, “contre” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 136 vote(s): with their party's majority 122, against it 14.
 With us or against us, on the 54 recorded vote(s) with a verdict: with us 21, against us 33 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 24 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 2019 de M. Bentz à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5690) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 558 de Mme Mansouri et l'amendement identique suivant à l'article 17 (examen prioritaire) de la proposition de loi relative…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5689) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-116 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+132 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 
@@ -70,7 +70,7 @@ The latest 20:
 
 ## Committees and groups (17)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 26 June 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 2 July 2026)** (on our ground: a special committee on sexual violence or child protection); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 11 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 2 July 2026)** (on our ground: a special committee on sexual violence or child protection); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024).
 - **Cross-party groups:** Antisémitisme (Membre, since 7 January 2025); Handicap et inclusion (Membre, since 10 March 2025); Longévité et adaptation de la société au vieillissement (Membre, since 7 January 2025); Réseaux sociaux (Membre, since 7 January 2025); Santé mentale (Membre, since 7 January 2025); Vigne, vin et œnologie (Membre, since 7 January 2025).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 27 September 2024)** (on our ground: the children's rights delegation).
 - **Inquiries:** Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Membre, since 25 July 2026).
@@ -109,14 +109,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 96 of 172 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 96 of 173 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-09.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 3 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 5 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Délégation aux droits des enfants**: attended 10 of 38 sitting(s) (10 excused or with a reason given), 2024-10-02 to 2026-11-04.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 31 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 25 of 27 sitting(s) (2 excused or with a reason given), 2024-10-31 to 2025-04-01.
-- **Comité d'évaluation et de contrôle des politiques publiques**: attended 2 of 17 sitting(s) (3 excused or with a reason given), 2024-10-03 to 2026-10-13.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 14 sitting(s), 2026-09-22 to 2026-11-03.
+- **Comité d'évaluation et de contrôle des politiques publiques**: attended 2 of 18 sitting(s) (3 excused or with a reason given), 2024-10-03 to 2026-11-10.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 16 sitting(s), 2026-09-22 to 2026-11-10.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 3 of 8 sitting(s), 2026-09-21 to 2026-09-23.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 3 of 7 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des affaires sociales**: attended 5 of 6 sitting(s), 2024-10-09 to 2025-03-12.

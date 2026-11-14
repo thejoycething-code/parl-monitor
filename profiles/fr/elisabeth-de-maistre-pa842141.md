@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (10 February 2025 to 10 February 2025
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 12 February 2025, last 4 November 2026).
+- Recorded at votes in the store: DR (first 12 February 2025, last 10 November 2026).
 
 ## Votes on our ground (586)
 
@@ -62,18 +62,19 @@ The latest 20:
 
 ## Committees and groups (5)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 1 October 2025)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 14 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 12 March 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Chrétiens d'Orient (Secrétaire, since 12 March 2025)** (on our ground: a study group on Christians in the East or the Holy See); Polices municipales (Membre, since 14 May 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 49 of 107 sitting(s), 2025-10-02 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 49 of 108 sitting(s), 2025-10-02 to 2026-11-09.
 - **Commission des affaires étrangères**: attended 24 of 52 sitting(s), 2025-02-12 to 2025-09-30.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 10 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 3 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2025-04-30 to 2025-04-30.
+- **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2026-11-10 to 2026-11-10.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à garantir le droit de visite des parlementaires et des bâtonniers dans les lieux de privation de liberté**: attended 1 of 1 sitting(s), 2026-04-14 to 2026-04-14.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer la sécurité, la rétention administrative et la prévention des risques d'attentat**: attended 1 of 1 sitting(s), 2026-06-04 to 2026-06-04.
 

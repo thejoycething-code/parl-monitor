@@ -18,19 +18,19 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 9 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LR (first 4 July 2017, last 22 February 2022); LR (first 12 July 2022, last 5 June 2024); DR (first 9 October 2024, last 4 November 2026).
 
-## Votes on our ground (108)
+## Votes on our ground (155)
 
-Recorded positions (108): “pour” 71, “contre” 35, “abstention” 2.
-By area (every vote): assisted dying: “pour” 66, “contre” 19, “abstention” 2; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “contre” 15, “pour” 2; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 106 vote(s): with their party's majority 105, against it 1.
+Recorded positions (155): “pour” 99, “contre” 49, “abstention” 7.
+By area (every vote): abortion: “contre” 4, “pour” 3, “abstention” 1; assisted dying: “pour” 71, “contre” 22, “abstention” 4; conversion practices: “pour” 1; sex-based rights: “pour” 3; parental rights and education: “pour” 4; free speech and civil liberties: “pour” 5, “contre” 3, “abstention” 1; religious freedom: “contre” 16, “pour” 6, “abstention” 1; surrogacy and embryology: “pour” 6, “contre” 4; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 148 vote(s): with their party's majority 147, against it 1.
 With us or against us, on the 77 recorded vote(s) with a verdict: with us 74, against us 3 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 24 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 1129 de Mme Pollet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7541) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1129 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 1294 de Mme Loir à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7540) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1294 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-88 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+135 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (20)
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 72 of 174 sitting(s) (14 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 72 of 175 sitting(s) (14 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 12 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 12 of 32 sitting(s) (5 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 15 of 15 sitting(s), 2024-09-18 to 2026-10-14.

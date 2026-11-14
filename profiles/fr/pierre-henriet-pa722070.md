@@ -23,13 +23,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 23 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 12 July 2022, last 13 February 2024); HOR (first 6 March 2024, last 6 June 2024); HOR (first 23 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (237)
+## Votes on our ground (263)
 
-Recorded positions (237): “contre” 195, “pour” 39, “abstention” 3.
-By area (every vote): abortion: “contre” 1; assisted dying: “contre” 189, “pour” 37, “abstention” 1; free speech and civil liberties: “contre” 3; marriage and family: “abstention” 2, “contre” 2, “pour” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 168 vote(s): with their party's majority 156, against it 12.
+Recorded positions (263): “contre” 204, “pour” 55, “abstention” 4.
+By area (every vote): abortion: “contre” 2, “pour” 2, “abstention” 1; assisted dying: “contre” 192, “pour” 42, “abstention” 1; sex-based rights: “pour” 1; parental rights and education: “pour” 2; free speech and civil liberties: “contre” 4, “pour” 2; religious freedom: “contre” 2, “pour” 2; marriage and family: “abstention” 2, “contre” 2, “pour” 1; surrogacy and embryology: “contre” 2, “pour” 2; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 192 vote(s): with their party's majority 179, against it 13.
 With us or against us, on the 214 recorded vote(s) with a verdict: with us 23, against us 191 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 27 Jun 2026 | pour | HOR (at the vote) | [l'article 16 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7802) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 16 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | HOR (at the vote) | [l'article 14 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7796) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to adopt article 14 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-217 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+243 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (10)
 
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 96 of 317 sitting(s) (109 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 96 of 319 sitting(s) (111 excused or with a reason given), 2024-07-20 to 2026-11-12.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 2 of 47 sitting(s) (1 excused or with a reason given), 2026-01-22 to 2026-06-09.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 30 of 36 sitting(s) (4 excused or with a reason given), 2024-10-03 to 2026-10-22.
 - **Commission des affaires culturelles et de l'éducation**: attended 7 of 20 sitting(s) (2 excused or with a reason given), 2024-10-23 to 2026-04-08.

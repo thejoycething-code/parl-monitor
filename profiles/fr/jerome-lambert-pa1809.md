@@ -1,0 +1,61 @@
+# Jérôme Lambert
+
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `PA1809`
+
+## Length of service
+
+- **Last period ended:** 21 June 2022
+- **Periods:** at least from 19 June 2002 to 21 June 2022 (Assemblée nationale; legislature 12, 13, 14, 15)
+- **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: SOC (25 June 2002 to 19 June 2007); NI (20 June 2007 to 26 June 2007); S.R.C. (27 June 2007 to 19 June 2012); SRC (26 June 2012 to 19 March 2014); RRDP (20 March 2014 to 20 June 2017); NI (21 June 2017 to 26 June 2017); NG (27 June 2017 to 11 September 2018); SOC (12 September 2018 to 21 June 2022).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: SRC (first 7 December 2012, last 22 January 2014); RRDP (first 8 July 2014, last 21 June 2016); NG (first 4 July 2017, last 31 July 2018); SOC (first 18 September 2018, last 20 January 2022).
+
+## Votes on our ground (21)
+
+Recorded positions (21): “abstention” 13, “pour” 6, “contre” 2.
+By area (every vote): abortion: “pour” 2; assisted dying: “abstention” 1; sex-based rights: “pour” 4; free speech and civil liberties: “abstention” 2; religious freedom: “abstention” 1; marriage and family: “abstention” 9; surrogacy and embryology: “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 5, against it 2.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 29 Jun 2021 | contre | SOC (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · **against their party's majority** (derived from the roll call) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 16 Feb 2021 | abstention | SOC (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
+| 8 Oct 2020 | pour | SOC (at the vote) | [l'article 2 de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).; on: Renforcement du droit à l'avorteme…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2950) · their vote meant: to adopt article 2 of the text “l'article 2 de la proposition de loi visant à renforcer le droit à l'avortement (première…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 8 Oct 2020 | pour | SOC (at the vote) | [l'article 1er ter de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).; on: Renforcement du droit à l'av…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2949) · their vote meant: to adopt article 1er of the text “l'article 1er ter de la proposition de loi visant à renforcer le droit à l'avortement…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 13 May 2020 | abstention | SOC (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) | free speech and civil liberties, tier 1 |
+| 11 Dec 2019 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (texte de la commission mixte paritaire).; on:…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2348) · bill's areas | sex-based rights |
+| 11 Dec 2019 | pour | SOC (at the vote) | [l'amendement n° 1 de M. Pradié à l'article 2 quinquies de la proposition de loi visant à agir contre les violences au sein de la famille (t…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2347) · bill's areas | sex-based rights |
+| 15 Oct 2019 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
+| 15 Oct 2019 | contre | SOC (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · **against their party's majority** (derived from the roll call) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 10 Oct 2019 | pour | SOC (at the vote) | [l'article 2 de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2140) · bill's areas | sex-based rights |
+| 9 Jul 2019 | abstention | SOC (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
+| 17 Mar 2015 | abstention | RRDP (at the vote) | [l'ensemble de la proposition de loi créant de nouveaux droits en faveur des malades et des personnes en fin de vie (première lecture).; on:…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1070) | assisted dying, tier 2 |
+| 7 Feb 2013 | abstention | SRC (at the vote) | [l'amendement n° 5253 rect. du rapporteur à l'article 4 du projet de loi portant ouverture du mariage aux couples de personnes de même sexe.](https://www.assemblee-nationale.fr/dyn/14/scrutins/234) | marriage and family, tier 2 |
+| 7 Feb 2013 | abstention | SRC (at the vote) | [l'amendement n° 2263 de M. Poisson et les amendements identiques à l'article 4 du projet de loi portant ouverture du mariage aux couples de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/233) | marriage and family, tier 2 |
+| 7 Feb 2013 | abstention | SRC (at the vote) | [l'amendement n° 1935 de M. Le Fur et les amendements identiques à l'article 4 du projet de loi portant ouverture du mariage aux couples de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/232) | marriage and family, tier 2 |
+| 7 Feb 2013 | abstention | SRC (at the vote) | [l'amendement n° 2260 de M. Poisson et les amendements identiques à l'article 4 du projet de loi portant ouverture du mariage aux couples de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/229) | marriage and family, tier 2 |
+| 6 Feb 2013 | abstention | SRC (at the vote) | [l'amendement n° 1858 de M. Poisson et les amendements identiques à l'article 4 du projet de loi portant ouverture du mariage aux couples de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/198) | marriage and family, tier 2 |
+| 5 Feb 2013 | abstention | SRC (at the vote) | [l'amendement n° 1797 de M. Le Fur et les amendements identiques à l'article 4 du projet de loi portant ouverture du mariage aux couples de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/181) | marriage and family, tier 2 |
+| 5 Feb 2013 | abstention | SRC (at the vote) | [l'amendement n° 1795 de M. Le Fur et les amendements identiques à l'article 4 du projet de loi portant ouverture du mariage aux couples de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/180) | marriage and family, tier 2 |
+| 5 Feb 2013 | abstention | SRC (at the vote) | [l'amendement n° 1790 de M. Le Fur et les amendements identiques à l'article 4 du projet de loi portant ouverture du mariage aux couples de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/179) | marriage and family, tier 2 |
+
+1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

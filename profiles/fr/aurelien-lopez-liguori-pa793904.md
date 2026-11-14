@@ -23,13 +23,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 15 April 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 4 June 2024); RN (first 9 October 2024, last 15 April 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
-## Votes on our ground (474)
+## Votes on our ground (504)
 
-Recorded positions (474): “pour” 320, “contre” 126, “abstention” 28.
-By area (every vote): abortion: “abstention” 1, “contre” 1; assisted dying: “pour” 313, “contre” 81, “abstention” 25; sex-based rights: “abstention” 2; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 2; religious freedom: “contre” 11, “pour” 2; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 446 vote(s): with their party's majority 446, against it 0.
+Recorded positions (504): “pour” 341, “contre” 129, “abstention” 34.
+By area (every vote): abortion: “abstention” 6, “contre” 1, “pour” 1; assisted dying: “pour” 326, “contre” 83, “abstention” 26; sex-based rights: “pour” 5, “abstention” 2; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 4; religious freedom: “contre” 11, “pour” 2; marriage and family: “contre” 34, “pour” 3; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 470 vote(s): with their party's majority 470, against it 0.
 With us or against us, on the 290 recorded vote(s) with a verdict: with us 284, against us 6 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 22 Jan 2026 | contre | RN (at the vote) | [l'amendement n° 10 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères mus…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5102) | religious freedom, tier 2 |
 | 22 Jan 2026 | contre | RN (at the vote) | [l'amendement n° 9 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5101) | religious freedom, tier 2 |
 
-454 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+484 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

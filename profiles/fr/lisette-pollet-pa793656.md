@@ -24,13 +24,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 16 April 2026).
+- Recorded at votes in the store: RN (first 12 July 2022, last 7 June 2024); RN (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 16 April 2026).
 
-## Votes on our ground (1086)
+## Votes on our ground (1208)
 
-Recorded positions (1086): “pour” 823, “contre” 226, “abstention” 37.
-By area (every vote): abortion: “abstention” 1, “contre” 1; assisted dying: “pour” 799, “contre” 170, “abstention” 31; sex-based rights: “abstention” 2; parental rights and education: “pour” 2, “abstention” 1; free speech and civil liberties: “contre” 21, “pour” 17, “abstention” 2; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1049 vote(s): with their party's majority 1047, against it 2.
+Recorded positions (1208): “pour” 887, “contre” 274, “abstention” 47.
+By area (every vote): abortion: “contre” 4, “abstention” 1, “pour” 1; assisted dying: “pour” 856, “contre” 214, “abstention” 41; sex-based rights: “pour” 6, “abstention” 2; parental rights and education: “pour” 2, “abstention” 1; free speech and civil liberties: “contre” 21, “pour” 17, “abstention” 2; marriage and family: “contre” 34, “pour” 3; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1161 vote(s): with their party's majority 1156, against it 5.
 With us or against us, on the 850 recorded vote(s) with a verdict: with us 824, against us 26 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 27 Jun 2026 | contre | RN (at the vote) | [l'amendement n° 5 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir (n…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7806) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | RN (at the vote) | [l'amendement n° 4 de M. Simion et l'amendement identique suivant de rétablissement de l'article 17 (supprimé) de la proposition de loi rela…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7805) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-1066 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1188 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (15)
 
@@ -85,13 +85,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 61 of 106 sitting(s) (1 excused or with a reason given), 2025-06-16 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 62 of 108 sitting(s) (1 excused or with a reason given), 2025-06-16 to 2026-11-10.
 - **Commission des affaires culturelles et de l'éducation**: attended 41 of 73 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2025-09-24.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 5 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 7 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 10 of 44 sitting(s), 2025-07-09 to 2025-12-10.
 - **Commission des affaires sociales**: attended 30 of 34 sitting(s), 2024-10-23 to 2026-06-08.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 15 sitting(s), 2026-07-21 to 2026-11-03.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 17 sitting(s), 2026-07-21 to 2026-11-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 9 sitting(s), 2024-10-18 to 2025-02-20.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-03-12 to 2025-03-12.

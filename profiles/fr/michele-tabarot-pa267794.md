@@ -23,16 +23,16 @@ Group spells, as the source dates them: UMP (25 June 2002 to 19 June 2007); NI (
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: UMP (first 1 February 2013, last 25 February 2014); LES-REP (first 26 January 2016, last 5 April 2016); LR (first 4 July 2017, last 23 February 2022); LR (first 12 July 2022, last 7 June 2024); DR (first 22 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (20)
+## Votes on our ground (40)
 
-Recorded positions (20): “contre” 17, “pour” 3.
-By area (every vote): assisted dying: “contre” 4, “pour” 2; religious freedom: “contre” 13, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 20 vote(s): with their party's majority 20, against it 0.
+Recorded positions (40): “contre” 29, “pour” 10, “abstention” 1.
+By area (every vote): abortion: “contre” 1; assisted dying: “pour” 6, “contre” 4; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 14, “pour” 2; marriage and family: “abstention” 1; surrogacy and embryology: “contre” 9.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 39 vote(s): with their party's majority 39, against it 0.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -57,6 +57,8 @@ Every vote:
 | 27 May 2025 | contre | DR (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 May 2025 | pour | DR (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 
+20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
 ## Committees and groups (18)
 
 - **Committees:** Commission des affaires étrangères (Membre, since 11 October 2024); Commission des affaires européennes (Membre, since 3 July 2026).
@@ -80,8 +82,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 13 of 183 sitting(s) (166 excused or with a reason given), 2024-07-20 to 2026-11-04.
-- **Commission des affaires européennes**: attended 1 of 71 sitting(s), 2024-10-30 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 13 of 184 sitting(s) (167 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires européennes**: attended 1 of 72 sitting(s), 2024-10-30 to 2026-11-10.
 - **Délégation aux outre-mer**: attended 1 of 23 sitting(s), 2024-10-02 to 2026-10-29.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.

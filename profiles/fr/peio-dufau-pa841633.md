@@ -96,7 +96,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 87 of 136 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 87 of 137 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Délégation aux outre-mer**: attended 6 of 23 sitting(s), 2024-10-02 to 2026-10-29.
 - **Commission des affaires économiques**: attended 11 of 20 sitting(s), 2025-02-13 to 2026-11-03.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 16 of 18 sitting(s), 2024-10-16 to 2026-10-09.

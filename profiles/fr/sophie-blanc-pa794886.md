@@ -23,13 +23,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 15 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 5 June 2024); RN (first 15 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
-## Votes on our ground (250)
+## Votes on our ground (274)
 
-Recorded positions (250): “pour” 180, “contre” 64, “abstention” 6.
-By area (every vote): abortion: “abstention” 1; assisted dying: “pour” 171, “contre” 30, “abstention” 3; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 2; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 4; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 244 vote(s): with their party's majority 243, against it 1.
+Recorded positions (274): “pour” 199, “contre” 68, “abstention” 7.
+By area (every vote): abortion: “abstention” 1, “pour” 1; assisted dying: “pour” 186, “contre” 33, “abstention” 3; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 5, “abstention” 1; marriage and family: “contre” 34, “pour” 3; prostitution and trafficking: “pour” 4; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 267 vote(s): with their party's majority 265, against it 2.
 With us or against us, on the 199 recorded vote(s) with a verdict: with us 195, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 156 de Mme Hamelet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7549) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 156 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 751 de Mme Blin et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7548) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 751 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-230 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+254 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (19)
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 88 of 203 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 88 of 205 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 8 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 7 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des affaires étrangères**: attended 0 of 3 sitting(s), 2025-07-08 to 2025-07-09.

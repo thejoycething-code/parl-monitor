@@ -25,13 +25,13 @@ Group spells, as the source dates them: SOC (3 August 2020 to 21 June 2022); NI 
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 3 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 15 September 2020, last 26 January 2022); SOC (first 19 July 2022, last 13 March 2024); SOC-A (first 20 October 2023, last 3 June 2024); SOC (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (522)
+## Votes on our ground (569)
 
-Recorded positions (522): “contre” 406, “pour” 106, “abstention” 10.
-By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “contre” 403, “pour” 89, “abstention” 9; parental rights and education: “contre” 1; free speech and civil liberties: “abstention” 1, “pour” 1; religious freedom: “pour” 6, “contre” 1; surrogacy and embryology: “pour” 4; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “contre” 2, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 509 vote(s): with their party's majority 504, against it 5.
+Recorded positions (569): “contre” 423, “pour” 134, “abstention” 12.
+By area (every vote): abortion: “pour” 7, “contre” 3, “abstention” 1; assisted dying: “contre” 416, “pour” 104, “abstention” 9; parental rights and education: “contre” 1; free speech and civil liberties: “abstention” 1, “pour” 1; religious freedom: “pour” 7, “contre” 3, “abstention” 1; marriage and family: “pour” 1; surrogacy and embryology: “pour” 10; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “contre” 2, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 554 vote(s): with their party's majority 549, against it 5.
 With us or against us, on the 447 recorded vote(s) with a verdict: with us 33, against us 414 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 10 de M. Bazin et les amendements identiques suivants de suppression de l'article 7 de la proposition de loi relative au dr…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7717) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | SOC (at the vote) | [l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7716) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 6 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-502 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+549 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (13)
 
@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 98 of 133 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-11-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 98 of 134 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 16 of 44 sitting(s), 2025-07-09 to 2025-12-10.
 - **Commission des affaires sociales**: attended 23 of 28 sitting(s), 2024-10-24 to 2026-06-10.
 - **Commission des affaires économiques**: attended 15 of 22 sitting(s), 2024-09-24 to 2026-06-03.

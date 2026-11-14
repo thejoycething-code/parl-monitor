@@ -19,18 +19,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 28 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 26 January 2022); RE (first 12 July 2022, last 28 May 2024); EPR (first 28 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (21)
+## Votes on our ground (46)
 
-Recorded positions (21): “contre” 13, “pour” 7, “abstention” 1.
-By area (every vote): abortion: “contre” 1; assisted dying: “contre” 10, “pour” 5, “abstention” 1; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 1; surrogacy and embryology: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 20 vote(s): with their party's majority 20, against it 0.
+Recorded positions (46): “contre” 25, “pour” 20, “abstention” 1.
+By area (every vote): abortion: “contre” 2, “pour” 1; assisted dying: “contre” 11, “pour” 5, “abstention” 1; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 4; religious freedom: “contre” 2, “pour” 2; surrogacy and embryology: “contre” 9, “pour” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 45 vote(s): with their party's majority 44, against it 1.
 With us or against us, on the 17 recorded vote(s) with a verdict: with us 3, against us 14 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 19 May 2025 | contre | EPR (at the vote) | [l'amendement n° 1606 de M. Bazin et les amendements identiques suivants à l'article 4 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1830) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 28 Jan 2025 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à renforcer la lutte contre les violences sexuelles et sexistes (première lecture).; on: Renforc…](https://www.assemblee-nationale.fr/dyn/17/scrutins/657) · bill's areas | sex-based rights |
 
-1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+26 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (13)
 

@@ -22,13 +22,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 15 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RN (first 12 July 2022, last 6 June 2024); RN (first 15 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (264)
+## Votes on our ground (316)
 
-Recorded positions (264): “pour” 165, “contre” 82, “abstention” 17.
-By area (every vote): assisted dying: “pour” 159, “contre” 34, “abstention” 15; sex-based rights: “abstention” 2, “contre” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “contre” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 247 vote(s): with their party's majority 247, against it 0.
+Recorded positions (316): “pour” 192, “contre” 100, “abstention” 24.
+By area (every vote): abortion: “abstention” 3, “pour” 3, “contre” 1; assisted dying: “pour” 178, “contre” 50, “abstention” 19; sex-based rights: “pour” 5, “abstention” 2, “contre” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 34, “pour” 3; prostitution and trafficking: “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 292 vote(s): with their party's majority 292, against it 0.
 With us or against us, on the 148 recorded vote(s) with a verdict: with us 146, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,11 +56,11 @@ The latest 20:
 | 24 Feb 2026 | pour | RN (at the vote) | [le sous-amendement n° 2187 de M. Bentz à l'amendement n° 261 de M. Valletoux à l'article 17 (examen prioritaire) de la proposition de loi r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5703) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 2187 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | RN (at the vote) | [le sous-amendement n° 2163 de M. Bazin et les sous-amendements identiques suivants à l'amendement n° 261 de M. Valletoux à l'article 17 (ex…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5702) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 2163 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-244 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+296 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (10)
+## Committees and groups (11)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 20 July 2024)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 20 July 2024)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (Membre titulaire, since 13 November 2026).
 - **Cross-party groups:** Condition et bien-être des animaux (Membre, since 1 February 2025); Déserts médicaux et accès aux soins (Membre, since 13 January 2025); Polices municipales (Membre, since 13 January 2025); Ruralité (Membre, since 13 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 13 January 2025); Sécurité privée (Membre, since 13 January 2025); Sécurité routière (Membre, since 13 January 2025).
 - **Delegations:** Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024).
 - **Other bodies:** Mission d'information sur l’évaluation de la mise en œuvre de la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic (Membre, since 8 January 2026).
@@ -81,7 +81,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 99 of 205 sitting(s) (18 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 100 of 207 sitting(s) (18 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 1 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 9 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 4 of 49 sitting(s), 2024-10-22 to 2025-04-02.

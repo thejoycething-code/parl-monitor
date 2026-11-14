@@ -16,7 +16,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); GDR (1
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -81,7 +81,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 26 of 288 sitting(s) (248 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 26 of 290 sitting(s) (250 excused or with a reason given), 2024-07-20 to 2026-11-12.
 - **Délégation aux outre-mer**: attended 7 of 23 sitting(s), 2024-10-02 to 2026-10-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 9 of 11 sitting(s), 2024-10-30 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 3 sitting(s) (3 excused or with a reason given), 2025-05-14 to 2025-05-28.

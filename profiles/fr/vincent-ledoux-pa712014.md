@@ -19,18 +19,18 @@ Group spells, as the source dates them: Les Républicains (21 March 2016 to 20 J
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 6 February 2025, last 4 November 2026).
+- Recorded at votes in the store: LES-REP (first 5 April 2016, last 5 April 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 7 December 2017, last 4 June 2019); UDI-I (first 12 June 2019, last 24 September 2019); UDI-A-I (first 8 October 2019, last 26 May 2020); AGIR-E (first 27 May 2020, last 23 February 2022); NI (first 23 July 2022, last 23 July 2022); RE (first 26 July 2022, last 5 June 2024); EPR (first 6 February 2025, last 12 November 2026).
 
-## Votes on our ground (53)
+## Votes on our ground (96)
 
-Recorded positions (53): “pour” 27, “contre” 26.
-By area (every vote): abortion: “contre” 1; assisted dying: “contre” 23, “pour” 20; free speech and civil liberties: “pour” 3, “contre” 2; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 52 vote(s): with their party's majority 50, against it 2.
+Recorded positions (96): “pour” 55, “contre” 41.
+By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 24, “pour” 22; sex-based rights: “pour” 4, “contre” 3; free speech and civil liberties: “pour” 6, “contre” 4; religious freedom: “pour” 14, “contre” 7; marriage and family: “pour” 1; surrogacy and embryology: “pour” 5, “contre” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 89 vote(s): with their party's majority 86, against it 3.
 With us or against us, on the 14 recorded vote(s) with a verdict: with us 6, against us 8 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,14 @@ The latest 20:
 | 16 May 2025 | pour | EPR (at the vote) | [l'article 16 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lecture).](https://www.assemblee-nationale.fr/dyn/17/scrutins/1766) | assisted dying, tier 2 |
 | 16 May 2025 | pour | EPR (at the vote) | [l'amendement n° 197 de M. Hetzel à l'article 16 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lect…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1765) | assisted dying, tier 2 |
 
-33 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+76 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 9 Feb 2021 | [Instituer une journée nationale de la laïcité](https://www.assemblee-nationale.fr/dyn/15/dossiers/instituer_journee_nationale_laicite_) | DLR5L15N41632 | first author (initiator of the dossier) | religious freedom |
+| 17 Nov 2020 | [Instituer une journée nationale de la laïcité pour tous le 9 décembre](https://www.assemblee-nationale.fr/dyn/15/dossiers/journee_nationale_laicite_9_decembre) | DLR5L15N40907 | first author (initiator of the dossier) | religious freedom |
 
 ## Committees and groups (6)
 
@@ -71,7 +78,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 58 of 141 sitting(s) (1 excused or with a reason given), 2025-01-29 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 58 of 142 sitting(s) (1 excused or with a reason given), 2025-01-29 to 2026-11-10.
 - **Commission des affaires sociales**: attended 8 of 9 sitting(s), 2025-04-09 to 2025-04-11.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 3 sitting(s), 2025-02-19 to 2025-02-19.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.

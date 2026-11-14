@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (606)
+## Votes on our ground (625)
 
-Recorded positions (606): “pour” 475, “contre” 103, “abstention” 28.
-By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 467, “contre” 98, “abstention” 25; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 2, “pour” 1; marriage and family: “contre” 1; surrogacy and embryology: “pour” 3, “abstention” 1; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 578 vote(s): with their party's majority 571, against it 7.
+Recorded positions (625): “pour” 485, “contre” 109, “abstention” 31.
+By area (every vote): abortion: “abstention” 1, “contre” 1, “pour” 1; assisted dying: “pour” 477, “contre” 103, “abstention” 27; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 2, “pour” 1; marriage and family: “contre” 2; surrogacy and embryology: “pour” 3, “abstention” 1; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 594 vote(s): with their party's majority 586, against it 8.
 With us or against us, on the 462 recorded vote(s) with a verdict: with us 444, against us 18 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 24 de M. Frappé et les amendements identiques suivants à l'article 6 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7693) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 24 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 916 de M. Juvin à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7692) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 916 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-586 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+605 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 
@@ -81,7 +81,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 14 of 213 sitting(s) (188 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 14 of 215 sitting(s) (190 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 0 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

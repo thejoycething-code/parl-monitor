@@ -17,21 +17,21 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 14 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 12 July 2022, last 7 June 2024); EPR (first 14 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (582)
+## Votes on our ground (730)
 
-Recorded positions (582): “contre” 500, “pour” 79, “abstention” 3.
-By area (every vote): abortion: “pour” 2; assisted dying: “contre” 469, “pour” 66, “abstention” 3; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 22, “pour” 5; marriage and family: “contre” 9, “pour” 3; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 577 vote(s): with their party's majority 572, against it 5.
+Recorded positions (730): “contre” 567, “pour” 157, “abstention” 6.
+By area (every vote): abortion: “pour” 6, “contre” 4; assisted dying: “contre” 516, “pour” 87, “abstention” 4; conversion practices: “pour” 2; sex-based rights: “pour” 5, “contre” 3; free speech and civil liberties: “contre” 22, “pour” 6, “abstention” 1; religious freedom: “pour” 44, “contre” 14; marriage and family: “contre” 9, “pour” 4; surrogacy and embryology: “pour” 2, “abstention” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 721 vote(s): with their party's majority 700, against it 21.
 With us or against us, on the 484 recorded vote(s) with a verdict: with us 41, against us 443 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1585 de M. Potier à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7798) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 2 de M. Simion à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7797) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-562 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+710 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (16)
 

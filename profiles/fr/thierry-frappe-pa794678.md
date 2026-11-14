@@ -24,13 +24,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 7 June 2024); RN (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
-## Votes on our ground (807)
+## Votes on our ground (940)
 
-Recorded positions (807): “pour” 657, “contre” 127, “abstention” 23.
-By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 652, “contre” 124, “abstention” 22; free speech and civil liberties: “pour” 1; marriage and family: “contre” 1; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 784 vote(s): with their party's majority 781, against it 3.
+Recorded positions (940): “pour” 732, “contre” 175, “abstention” 33.
+By area (every vote): abortion: “pour” 4, “contre” 3, “abstention” 1; assisted dying: “pour” 718, “contre” 169, “abstention” 31; sex-based rights: “pour” 5; free speech and civil liberties: “pour” 2; marriage and family: “contre” 2; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 907 vote(s): with their party's majority 903, against it 4.
 With us or against us, on the 675 recorded vote(s) with a verdict: with us 657, against us 18 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 27 Jun 2026 | contre | RN (at the vote) | [l'amendement n° 2 de M. Simion à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7797) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | RN (at the vote) | [l'article 14 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7796) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to adopt article 14 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-787 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+920 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 155 of 238 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires sociales**: attended 155 of 239 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 4 of 52 sitting(s) (2 excused or with a reason given), 2025-06-24 to 2026-02-11.
 - **PO847238**: attended 13 of 32 sitting(s) (2 excused or with a reason given), 2024-12-11 to 2026-07-08.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 7 of 29 sitting(s), 2025-03-05 to 2025-07-02.

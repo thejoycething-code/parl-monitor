@@ -23,13 +23,13 @@ Group spells, as the source dates them: NI (1 February 2020 to 28 June 2022); RN
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: NI (first 17 February 2020, last 10 February 2022); RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (90)
+## Votes on our ground (211)
 
-Recorded positions (90): “contre” 45, “pour” 44, “abstention” 1.
-By area (every vote): abortion: “contre” 1; assisted dying: “pour” 40, “contre” 11, “abstention” 1; free speech and civil liberties: “pour” 1; marriage and family: “contre” 33, “pour” 2; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 89 vote(s): with their party's majority 89, against it 0.
+Recorded positions (211): “pour” 113, “contre” 83, “abstention” 15.
+By area (every vote): abortion: “contre” 14, “pour” 7, “abstention” 1; assisted dying: “pour” 58, “contre” 21, “abstention” 2; sex-based rights: “pour” 5; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “pour” 34, “abstention” 12, “contre” 6; marriage and family: “contre” 34, “pour” 2; surrogacy and embryology: “contre” 7, “pour” 4; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 160 vote(s): with their party's majority 153, against it 7.
 With us or against us, on the 49 recorded vote(s) with a verdict: with us 48, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 22 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 18 de M. Bentz et les amendements identiques suivants de suppression de l'article 2 de la proposition de loi relative au dr…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7438) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 18 (to delete the provision) to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Jun 2026 | contre | RN (at the vote) | [l'article premier de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7437) · **watched** · **with us** (confirmed reading) · their vote meant: rejected the first article of the assisted dying bill at new reading (read by the free session judge) | assisted dying, tier 1 |
 
-70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+191 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (14)
 
@@ -84,8 +84,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires économiques**: attended 66 of 209 sitting(s) (29 excused or with a reason given), 2024-07-20 to 2026-04-07.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 2 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission des affaires sociales**: attended 0 of 20 sitting(s) (3 excused or with a reason given), 2026-05-12 to 2026-06-17.
+- **Commission des affaires étrangères**: attended 1 of 13 sitting(s) (5 excused or with a reason given), 2025-02-18 to 2026-11-10.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 12 sitting(s) (5 excused or with a reason given), 2025-02-18 to 2026-10-07.
-- **Commission des affaires étrangères**: attended 1 of 12 sitting(s) (5 excused or with a reason given), 2025-02-18 to 2026-11-04.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 0 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 3 sitting(s), 2026-04-10 to 2026-04-15.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à relancer les investissements dans le secteur de l’hydroélectricité pour contribuer à la transition énergétique**: attended 0 of 1 sitting(s), 2026-06-02 to 2026-06-02.

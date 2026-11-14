@@ -19,19 +19,19 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RE (first 11 July 2022, last 5 June 2024); EPR (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (208)
+## Votes on our ground (220)
 
-Recorded positions (208): “contre” 161, “pour” 46, “abstention” 1.
-By area (every vote): abortion: “contre” 1; assisted dying: “contre” 125, “pour” 35, “abstention” 1; free speech and civil liberties: “contre” 25, “pour” 6; marriage and family: “contre” 9, “pour” 1; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 206 vote(s): with their party's majority 198, against it 8.
+Recorded positions (220): “contre” 166, “pour” 53, “abstention” 1.
+By area (every vote): abortion: “contre” 3, “pour” 1; assisted dying: “contre” 125, “pour” 37, “abstention” 1; sex-based rights: “contre” 3, “pour” 3; free speech and civil liberties: “contre” 25, “pour” 7; marriage and family: “contre” 9, “pour” 1; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 218 vote(s): with their party's majority 210, against it 8.
 With us or against us, on the 113 recorded vote(s) with a verdict: with us 17, against us 96 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 25 Feb 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 
-188 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+200 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (14)
 
@@ -117,13 +117,13 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 13 more in the register.
 
-From the declaration lodged with the HATVP on 9 March 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/klinkert-brigitte-13215).
+From the declaration lodged with the HATVP on 24 July 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/klinkert-brigitte-13215).
 
 The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 63 of 180 sitting(s) (114 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 63 of 181 sitting(s) (115 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 3 sitting(s), 2026-01-28 to 2026-03-30.
 - **Commission des affaires européennes**: attended 2 of 2 sitting(s), 2026-01-28 to 2026-02-18.

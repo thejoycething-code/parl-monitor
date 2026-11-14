@@ -16,7 +16,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 9 October 2024, last 22 May 2026).
+- Recorded at votes in the store: HOR (first 12 July 2022, last 28 May 2024); HOR (first 9 October 2024, last 22 May 2026).
 
-## Votes on our ground (90)
+## Votes on our ground (96)
 
-Recorded positions (90): “contre” 72, “pour” 17, “abstention” 1.
-By area (every vote): abortion: “pour” 3, “abstention” 1, “contre” 1; assisted dying: “pour” 7, “contre” 4; free speech and civil liberties: “contre” 29, “pour” 5; marriage and family: “contre” 37, “pour” 1; surrogacy and embryology: “contre” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 88 vote(s): with their party's majority 84, against it 4.
+Recorded positions (96): “contre” 74, “pour” 21, “abstention” 1.
+By area (every vote): abortion: “pour” 5, “abstention” 1, “contre” 1; assisted dying: “pour” 7, “contre” 4; free speech and civil liberties: “contre” 31, “pour” 7; marriage and family: “contre” 37, “pour” 1; surrogacy and embryology: “contre” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 94 vote(s): with their party's majority 90, against it 4.
 With us or against us, on the 28 recorded vote(s) with a verdict: with us 12, against us 16 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 26 Jan 2026 | contre | HOR (at the vote) | [l'amendement n° 74 de M. Iordanoff après l'article premier de la proposition de loi visant à protéger les mineurs des risques auxquels les…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5172) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | HOR (at the vote) | [l'amendement n° 68 de M. Gustave après l'article premier de la proposition de loi visant à protéger les mineurs des risques auxquels les ex…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5171) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+76 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

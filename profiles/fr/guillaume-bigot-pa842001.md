@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (97)
 
@@ -94,8 +94,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 86 of 183 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-10-28.
-- **Commission des affaires européennes**: attended 23 of 76 sitting(s), 2024-10-16 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 86 of 184 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires européennes**: attended 23 of 77 sitting(s), 2024-10-16 to 2026-11-10.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 1 of 44 sitting(s), 2024-10-02 to 2026-10-27.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 4 sitting(s), 2025-11-07 to 2026-09-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 3 sitting(s), 2026-11-04 to 2026-11-04.

@@ -18,18 +18,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 15 October 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 12 July 2022, last 7 June 2024); EPR (first 9 October 2024, last 15 October 2026).
 
-## Votes on our ground (103)
+## Votes on our ground (177)
 
-Recorded positions (103): “contre” 77, “pour” 26.
-By area (every vote): assisted dying: “contre” 70, “pour” 23; free speech and civil liberties: “contre” 7, “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 103 vote(s): with their party's majority 101, against it 2.
+Recorded positions (177): “contre” 111, “pour” 66.
+By area (every vote): abortion: “pour” 13, “contre” 8; assisted dying: “contre” 85, “pour” 29; sex-based rights: “contre” 3, “pour” 2; free speech and civil liberties: “contre” 7, “pour” 5; religious freedom: “pour” 11, “contre” 4; marriage and family: “pour” 1; surrogacy and embryology: “pour” 5, “contre” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 177 vote(s): with their party's majority 169, against it 8.
 With us or against us, on the 85 recorded vote(s) with a verdict: with us 9, against us 76 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,13 @@ The latest 20:
 | 24 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 185 de M. Le Fur et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7538) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 752 de Mme Blin à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7537) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-83 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+157 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 29 Sep 2020 | [Conditions d’accès à l'IVG](https://www.assemblee-nationale.fr/dyn/15/dossiers/conditions_dacces_alivg) | DLR5L15N40559 | first author (initiator of the dossier) | abortion |
 
 ## Committees and groups (28)
 

@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (21 April 2026 to 21 April 2026); DR 
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
@@ -68,7 +68,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 35 of 65 sitting(s) (7 excused or with a reason given), 2026-04-28 to 2026-11-04.
+- **Commission des affaires économiques**: attended 35 of 67 sitting(s) (7 excused or with a reason given), 2026-04-28 to 2026-11-10.
 - **Commission des affaires européennes**: attended 2 of 2 sitting(s), 2026-10-07 to 2026-11-04.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 2 sitting(s), 2026-06-16 to 2026-07-07.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-06-02 to 2026-06-02.

@@ -18,18 +18,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 9 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LR (first 4 July 2017, last 9 February 2022); LR (first 11 July 2022, last 7 June 2024); DR (first 9 October 2024, last 4 November 2026).
 
-## Votes on our ground (238)
+## Votes on our ground (334)
 
-Recorded positions (238): “contre” 179, “pour” 55, “abstention” 4.
-By area (every vote): assisted dying: “contre” 163, “pour” 50, “abstention” 4; free speech and civil liberties: “contre” 4, “pour” 3; religious freedom: “contre” 12, “pour” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 230 vote(s): with their party's majority 72, against it 158.
+Recorded positions (334): “contre” 230, “pour” 93, “abstention” 11.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 211, “pour” 74, “abstention” 8; conversion practices: “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 5, “pour” 5; religious freedom: “contre” 14, “pour” 4, “abstention” 2; surrogacy and embryology: “pour” 6, “abstention” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 319 vote(s): with their party's majority 106, against it 213.
 With us or against us, on the 183 recorded vote(s) with a verdict: with us 25, against us 158 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,11 +57,17 @@ The latest 20:
 | 25 Feb 2026 | pour | DR (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 25 Feb 2026 | pour | DR (at the vote) | [l'article 9 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5727) · **watched** · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: to adopt article 9 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-218 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+314 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 25 Apr 2023 | [L’autorité parentale dans le cadre d'une ordonnance de protection](https://www.assemblee-nationale.fr/dyn/16/dossiers/ordonnance_protection) | DLR5L16N47577 | first author (initiator of the dossier) | parental rights and education |
 
 ## Committees and groups (2)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 9 June 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 11 November 2026).
 - **Other bodies:** Mission d'information sur le maillage scolaire à l'épreuve du défi démographique (Membre, since 26 May 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

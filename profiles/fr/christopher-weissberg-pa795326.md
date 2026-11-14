@@ -18,19 +18,19 @@ Group spells, as the source dates them: RE (5 August 2022 to 9 June 2024); NI (1
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 13 November 2025, last 4 November 2026).
+- Recorded at votes in the store: RE (first 3 October 2022, last 7 June 2024); EPR (first 13 November 2025, last 4 November 2026).
 
-## Votes on our ground (152)
+## Votes on our ground (167)
 
-Recorded positions (152): “contre” 124, “pour” 27, “abstention” 1.
-By area (every vote): abortion: “contre” 1; assisted dying: “contre” 93, “pour” 16, “abstention” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 29, “pour” 8; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 151 vote(s): with their party's majority 149, against it 2.
+Recorded positions (167): “contre” 133, “pour” 33, “abstention” 1.
+By area (every vote): abortion: “contre” 3, “pour” 2; assisted dying: “contre” 97, “pour” 17, “abstention” 1; sex-based rights: “contre” 3, “pour” 2; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 29, “pour” 8; marriage and family: “pour” 1; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 166 vote(s): with their party's majority 163, against it 3.
 With us or against us, on the 120 recorded vote(s) with a verdict: with us 14, against us 106 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 24 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 146 de M. Fayssat à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7565) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 725 de Mme Colin-Oesterlé et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’ai…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7564) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-132 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+147 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 12 of 78 sitting(s) (66 excused or with a reason given), 2025-11-19 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 12 of 79 sitting(s) (67 excused or with a reason given), 2025-11-19 to 2026-11-10.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 20 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 1 of 5 sitting(s), 2025-12-18 to 2026-04-27.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 2 sitting(s), 2026-06-17 to 2026-06-17.

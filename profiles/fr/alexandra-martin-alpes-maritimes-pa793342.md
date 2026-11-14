@@ -21,13 +21,13 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 28 October 2024, last 13 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LR (first 12 July 2022, last 28 May 2024); DR (first 28 October 2024, last 13 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (58)
+## Votes on our ground (59)
 
-Recorded positions (58): “contre” 34, “pour” 20, “abstention” 4.
-By area (every vote): assisted dying: “contre” 18, “pour” 14, “abstention” 3; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “abstention” 1, “pour” 1; religious freedom: “contre” 14, “pour” 2; prostitution and trafficking: “pour” 2, “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 54 vote(s): with their party's majority 36, against it 18.
+Recorded positions (59): “contre” 34, “pour” 21, “abstention” 4.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 18, “pour” 14, “abstention” 3; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “abstention” 1, “pour” 1; religious freedom: “contre” 14, “pour” 2; prostitution and trafficking: “pour” 2, “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 55 vote(s): with their party's majority 37, against it 18.
 With us or against us, on the 33 recorded vote(s) with a verdict: with us 15, against us 18 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,15 +55,16 @@ The latest 20:
 | 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 9 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5101) | religious freedom, tier 2 |
 | 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 8 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5100) | religious freedom, tier 2 |
 
-38 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 26 May 2026 | [Lutter contre la pédocriminalité en ligne et les violences sexuelles sur mineurs](https://www.assemblee-nationale.fr/dyn/17/dossiers/lutter_contre_pedocriminalite_ligne_violences_sexuelles_mineurs_17e) | DLR5L17N54364 | first author (initiator of the dossier) | prostitution and trafficking |
 | 11 Mar 2025 | [Renforcer la protection des mineurs en ligne et la lutte contre la pédocriminalité](https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_lutte_pedocriminalite_17) | DLR5L17N51658 | first author (initiator of the dossier) | prostitution and trafficking |
 | 18 Feb 2025 | [Ne pas autoriser le mariage d'un étranger soumis à l'obligation de quitter le territoire français](https://www.assemblee-nationale.fr/dyn/17/dossiers/pas_autoriser_mariage_etranger_soumis_OQTF) | DLR5L17N51543 | first author (initiator of the dossier) | marriage and family |
+| 12 Sep 2023 | [Ne pas autoriser le mariage d’un étranger soumis à l’obligation de quitter le territoire français](https://www.assemblee-nationale.fr/dyn/16/dossiers/interdire_mariage_oqtf) | DLR5L16N48540 | first author (initiator of the dossier) | marriage and family |
 
 ## Committees and groups (14)
 

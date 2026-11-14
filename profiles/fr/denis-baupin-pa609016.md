@@ -1,0 +1,44 @@
+# Denis Baupin
+
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `PA609016`
+
+## Length of service
+
+- **Last period ended:** 20 June 2017
+- **Periods:** 20 June 2012 to 20 June 2017 (Assemblée nationale; legislature 14)
+- **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: Écolo (26 June 2012 to 10 May 2016); NI (11 May 2016 to 20 June 2017).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: ECOLO (first 25 October 2012, last 17 March 2016).
+
+## Votes on our ground (6)
+
+Recorded positions (6): “nonVotant” 5, “abstention” 1.
+By area (every vote): assisted dying: “abstention” 1; surrogacy and embryology: “nonVotant” 5.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 17 Mar 2015 | abstention | ECOLO (at the vote) | [l'ensemble de la proposition de loi créant de nouveaux droits en faveur des malades et des personnes en fin de vie (première lecture).; on:…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1070) | assisted dying, tier 2 |
+| 11 Jul 2013 | nonVotant | ECOLO (at the vote) | [l'amendement n° 283 de M. Breton à l'article unique de la proposition de loi tendant à modifier la loi n° 2011-814 du 7 juillet 2011 relati…](https://www.assemblee-nationale.fr/dyn/14/scrutins/567) | surrogacy and embryology, tier 1 |
+| 11 Jul 2013 | nonVotant | ECOLO (at the vote) | [l'amendement n° 288 de M. Breton à l'article unique de la proposition de loi tendant à modifier la loi n° 2011-814 du 7 juillet 2011 relati…](https://www.assemblee-nationale.fr/dyn/14/scrutins/566) | surrogacy and embryology, tier 1 |
+| 11 Jul 2013 | nonVotant | ECOLO (at the vote) | [l'amendement n° 44 de M. Le Fur et les amendements identiques à l'article unique de la proposition de loi tendant à modifier la loi n° 2011…](https://www.assemblee-nationale.fr/dyn/14/scrutins/565) | surrogacy and embryology, tier 1 |
+| 11 Jul 2013 | nonVotant | ECOLO (at the vote) | [l'amendement n° 54 de M. Gosselin et les amendements identiques à l'article unique de la proposition de loi tendant à modifier la loi n° 20…](https://www.assemblee-nationale.fr/dyn/14/scrutins/564) | surrogacy and embryology, tier 1 |
+| 11 Jul 2013 | nonVotant | ECOLO (at the vote) | [le sous amendement n° 306 de M. Le Fur à l'amendement n° 282 de M. Fromantin à l'article unique de la proposition de loi tendant à modifier…](https://www.assemblee-nationale.fr/dyn/14/scrutins/563) | surrogacy and embryology, tier 1 |
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

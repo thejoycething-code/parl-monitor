@@ -17,21 +17,21 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 12 November 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 4 June 2019); LT (first 12 June 2019, last 31 July 2020); DEM (first 5 October 2020, last 23 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 12 November 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (60)
+## Votes on our ground (190)
 
-Recorded positions (60): “contre” 29, “pour” 24, “abstention” 7.
-By area (every vote): abortion: “contre” 3, “pour” 3; assisted dying: “contre” 9, “abstention” 6, “pour” 6; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 15, “pour” 7, “abstention” 1; religious freedom: “pour” 1; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 53 vote(s): with their party's majority 50, against it 3.
+Recorded positions (190): “contre” 120, “pour” 55, “abstention” 15.
+By area (every vote): abortion: “contre” 7, “pour” 7; assisted dying: “contre” 80, “pour” 20, “abstention” 12; sex-based rights: “pour” 3, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 16, “pour” 9, “abstention” 1; religious freedom: “pour” 10, “contre” 6; surrogacy and embryology: “contre” 10, “pour” 4, “abstention” 2; prostitution and trafficking: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 169 vote(s): with their party's majority 157, against it 12.
 With us or against us, on the 17 recorded vote(s) with a verdict: with us 8, against us 9 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 26 Jan 2026 | contre | DEM (at the vote) | [l'amendement n° 83 de Mme Belluco après l'article 7 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5191) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | DEM (at the vote) | [l'amendement n° 101 de M. Delaporte à l'article 6 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5190) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+170 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (15)
 
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 23 of 131 sitting(s) (38 excused or with a reason given), 2024-07-20 to 2026-11-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 23 of 132 sitting(s) (39 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 10 of 44 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-10-27.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 3 of 20 sitting(s) (2 excused or with a reason given), 2025-07-02 to 2025-12-10.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 12 of 20 sitting(s), 2026-09-07 to 2026-10-01.

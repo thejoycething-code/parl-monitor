@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 12 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (785)
 
@@ -73,7 +73,7 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (7)
+## Declared interests (6)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -82,16 +82,15 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Activité professionnelle (cinq dernières années) | Cheyenne Caron | actrice | non rémunéré | 2023-07 to 2024-09 |
 | Activité professionnelle (cinq dernières années) | RECONQUETE! | Chargée de la coordination déplacements orateurs | rémunéré | 2022-02 to 2022-04 |
 | Activité professionnelle (cinq dernières années) | RECONQUETE! | Prestation conseil organisation formation | rémunéré | 2023-10 to 2023-11 |
-| Fonction bénévole | INSTITUT ILIADE | Association pour la promotion et la transmission du patrimoine européen auprès des nouvelles générations. Chargée de l'organisation des sessions de formation. |  |  |
 | Participation financière | SCI | 3 % du capital |  |  |
 
-From the declaration lodged with the HATVP on 31 March 2025; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/sicard-anne-27447).
+From the declaration lodged with the HATVP on 29 July 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/sicard-anne-27447).
 
 The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 96 of 213 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 97 of 215 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 36 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 5 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 7 of 14 sitting(s), 2025-12-09 to 2026-02-11.

@@ -19,18 +19,18 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 7 June 2024); LFI-NFP (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (490)
+## Votes on our ground (517)
 
-Recorded positions (490): “contre” 325, “pour” 154, “abstention” 11.
-By area (every vote): abortion: “pour” 2; assisted dying: “contre” 308, “pour” 80, “abstention” 8; free speech and civil liberties: “pour” 21, “contre” 12, “abstention” 3; religious freedom: “pour” 14, “contre” 2; marriage and family: “pour” 34, “contre” 3; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 479 vote(s): with their party's majority 479, against it 0.
+Recorded positions (517): “contre” 336, “pour” 168, “abstention” 13.
+By area (every vote): abortion: “pour” 7, “contre” 3; assisted dying: “contre” 316, “pour” 88, “abstention” 10; free speech and civil liberties: “pour” 21, “contre” 12, “abstention” 3; religious freedom: “pour” 14, “contre” 2; marriage and family: “pour” 35, “contre” 3; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 503 vote(s): with their party's majority 503, against it 0.
 With us or against us, on the 361 recorded vote(s) with a verdict: with us 19, against us 342 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,11 +58,11 @@ The latest 20:
 | 27 Jun 2026 | pour | LFI-NFP (at the vote) | [l'article 16 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7802) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 16 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 789 de Mme Blin et l'amendement identique suivant de suppression de l'article 16 de la proposition de loi relative au droit…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7801) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-470 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+497 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 5 February 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 11 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 11 July 2025)** (on our ground: a study group on Christians in the East or the Holy See); Économie, sécurité et souveraineté numériques (Membre, since 30 January 2025).
 - **Delegations:** Délégation française à l'Assemblée parlementaire de l'OTAN (Membre titulaire, since 15 October 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Conseil consultatif des Terres australes et antarctiques françaises (Membre suppléant, since 6 November 2024).
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 37 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 15 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 3 of 23 sitting(s), 2025-04-08 to 2026-10-14.
-- **Commission des affaires culturelles et de l'éducation**: attended 12 of 15 sitting(s), 2024-12-18 to 2026-02-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 13 of 17 sitting(s), 2024-12-18 to 2026-11-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 7 sitting(s), 2024-10-31 to 2026-10-22.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 5 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires économiques**: attended 5 of 5 sitting(s), 2024-11-12 to 2025-09-24.

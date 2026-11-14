@@ -22,13 +22,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 22 October 2024, last 21 October 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 18 June 2020); DEM (first 5 October 2020, last 3 February 2022); DEM (first 18 July 2022, last 17 May 2024); DEM (first 22 October 2024, last 12 November 2026).
 
-## Votes on our ground (23)
+## Votes on our ground (30)
 
-Recorded positions (23): “contre” 14, “pour” 9.
-By area (every vote): assisted dying: “contre” 14, “pour” 9.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 23 vote(s): with their party's majority 23, against it 0.
+Recorded positions (30): “pour” 16, “contre” 14.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 14, “pour” 9; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “pour” 2; surrogacy and embryology: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 30 vote(s): with their party's majority 29, against it 1.
 With us or against us, on the 19 recorded vote(s) with a verdict: with us 4, against us 15 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 12 May 2025 | contre | DEM (at the vote) | [l'amendement n° 162 de Mme Lebon à l'article premier de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1618) | assisted dying, tier 2 |
 | 12 May 2025 | pour | DEM (at the vote) | [l'amendement n° 606 de Mme Firmin le Bodo à l'article premier de la proposition de loi relative à l'accompagnement et aux soins palliatifs…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1617) | assisted dying, tier 2 |
 
-3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 48 of 251 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-11-03.
+- **Commission des affaires économiques**: attended 49 of 253 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission des affaires sociales**: attended 1 of 6 sitting(s), 2026-04-08 to 2026-11-04.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 4 sitting(s), 2025-07-09 to 2025-10-22.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 3 of 4 sitting(s), 2024-12-11 to 2026-09-23.

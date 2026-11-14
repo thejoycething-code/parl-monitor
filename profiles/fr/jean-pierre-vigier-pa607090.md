@@ -18,18 +18,18 @@ Group spells, as the source dates them: UMP (26 June 2012 to 27 November 2012); 
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 15 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: UMP (first 23 January 2013, last 25 February 2014); LES-REP (first 15 July 2015, last 5 April 2016); LR (first 4 July 2017, last 8 February 2022); LR (first 11 July 2022, last 4 June 2024); DR (first 15 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (94)
+## Votes on our ground (127)
 
-Recorded positions (94): “pour” 61, “contre” 31, “abstention” 2.
-By area (every vote): abortion: “abstention” 1; assisted dying: “pour” 57, “contre” 11, “abstention” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 2, “pour” 2; marriage and family: “contre” 17, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 77 vote(s): with their party's majority 76, against it 1.
+Recorded positions (127): “pour” 78, “contre” 43, “abstention” 6.
+By area (every vote): abortion: “pour” 3, “abstention” 2, “contre” 1; assisted dying: “pour” 58, “contre” 11, “abstention” 1; conversion practices: “pour” 1; sex-based rights: “pour” 3; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “pour” 7, “contre” 6, “abstention” 2; marriage and family: “contre” 17, “pour” 1; surrogacy and embryology: “contre” 6, “pour” 2; prostitution and trafficking: “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 106 vote(s): with their party's majority 105, against it 1.
 With us or against us, on the 68 recorded vote(s) with a verdict: with us 66, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 5 Dec 2025 | abstention | DR (at the vote) | [l'amendement n° 525 de Mme Erodi à l'article 17 et annexe (précédemment réservé) du projet de loi de financement de la sécurité sociale pou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/4576) · bill's areas | abortion, tier 1 |
 | 26 Jun 2025 | pour | DR (at the vote) | [l'article 1er A de la proposition de loi visant à renforcer les prérogatives des officiers de l'état-civil et du ministère public pour lutt…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2742) | marriage and family, tier 2 |
 
-74 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+107 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (10)
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 99 of 213 sitting(s), 2024-07-20 to 2026-11-04.
+- **Commission des affaires économiques**: attended 99 of 215 sitting(s), 2024-07-20 to 2026-11-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 24 of 76 sitting(s) (2 excused or with a reason given), 2024-10-30 to 2026-10-01.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 14 of 17 sitting(s), 2024-10-09 to 2026-09-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 2 sitting(s), 2026-01-08 to 2026-01-08.

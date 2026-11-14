@@ -18,13 +18,13 @@ Group spells, as the source dates them: NI (22 October 2024 to 22 October 2024);
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2024, last 4 November 2026).
+- Recorded at votes in the store: DR (first 22 October 2024, last 9 November 2026).
 
 ## Votes on our ground (143)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (13)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 7 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 10 November 2026).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 11 March 2025)** (on our ground: a study group on Christians in the East or the Holy See); Condition et bien-être des animaux (Membre, since 15 January 2025); Déserts médicaux et accès aux soins (Membre, since 15 January 2025); Enjeux frontaliers et transfrontaliers (Membre, since 15 January 2025); Maladie de Lyme (Membre, since 18 February 2025); Maladie de Lyme (Secrétaire, since 4 March 2025); Montagne (Membre, since 10 December 2025); Ruralité (Membre, since 15 January 2025); Santé mentale (Membre, since 15 January 2025); Santé mentale (Secrétaire, since 18 February 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
@@ -89,11 +89,11 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires culturelles et de l'éducation**: attended 68 of 150 sitting(s) (3 excused or with a reason given), 2024-10-29 to 2026-05-13.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 27 of 39 sitting(s) (2 excused or with a reason given), 2025-01-15 to 2026-11-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 27 of 40 sitting(s) (2 excused or with a reason given), 2025-01-15 to 2026-11-10.
 - **Commission des affaires économiques**: attended 22 of 30 sitting(s), 2024-11-20 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 6 of 6 sitting(s), 2025-02-12 to 2026-11-09.
 - **Commission des affaires sociales**: attended 5 of 5 sitting(s), 2025-03-25 to 2025-11-26.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 5 sitting(s), 2025-02-05 to 2026-05-20.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 5 sitting(s), 2025-02-12 to 2026-06-09.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 1 of 4 sitting(s), 2025-03-26 to 2025-04-08.
 - **Commission des affaires étrangères**: attended 3 of 3 sitting(s), 2026-01-14 to 2026-01-14.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-06-24 to 2026-06-24.

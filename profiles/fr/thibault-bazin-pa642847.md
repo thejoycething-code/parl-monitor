@@ -19,19 +19,19 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 9 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 7 June 2024); DR (first 9 October 2024, last 4 November 2026).
 
-## Votes on our ground (958)
+## Votes on our ground (1238)
 
-Recorded positions (958): “pour” 712, “contre” 185, “abstention” 61.
-By area (every vote): abortion: “contre” 2; assisted dying: “pour” 708, “contre” 167, “abstention” 60; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 2, “pour” 2; religious freedom: “contre” 14, “pour” 2; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 878 vote(s): with their party's majority 874, against it 4.
+Recorded positions (1238): “pour” 830, “contre” 328, “abstention” 80.
+By area (every vote): abortion: “contre” 10, “pour” 4, “abstention” 2; assisted dying: “pour” 772, “contre” 215, “abstention” 67; sex-based rights: “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 5, “contre” 4, “abstention” 2; religious freedom: “contre” 32, “pour” 8, “abstention” 4; marriage and family: “contre” 1; surrogacy and embryology: “contre” 66, “pour” 38, “abstention” 5; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1137 vote(s): with their party's majority 1131, against it 6.
 With us or against us, on the 749 recorded vote(s) with a verdict: with us 731, against us 18 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,15 +59,20 @@ The latest 20:
 | 27 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 1111 de M. Bernhardt de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7804) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1111 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 1277 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7803) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1277 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-938 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1218 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (8)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 1 Apr 2025 | [Faire du développement des soins palliatifs une priorité de la Nation et en garantir l’accès pour tous sur l’ensemble du territoire français](https://www.assemblee-nationale.fr/dyn/17/dossiers/developpement_soins_palliatifs_acces_territoire_francais_17e) | DLR5L17N51844 | first author (initiator of the dossier) | assisted dying |
 | 18 Mar 2025 | [Étendre le versement de l’allocation de rentrée scolaire aux familles ayant à charge un enfant en situation de handicap qui reçoit une inst…](https://www.assemblee-nationale.fr/dyn/17/dossiers/etendre_versement-allocation_rentree_scolaire_familles_ayant_charge_enfant_situation_handicap_recoit_instruction_famille_17e) | DLR5L17N51710 | first author (initiator of the dossier) | parental rights and education |
 | 12 Dec 2024 | [Mesures d’urgence réformant la politique familiale afin de mieux soutenir les familles qui travaillent et les familles nombreuses](https://www.assemblee-nationale.fr/dyn/17/dossiers/mesures_urgence_politique_familiale) | DLR5L17N50913 | first author (initiator of the dossier) | marriage and family |
+| 17 Oct 2023 | [Mesures d’urgence pour rétablir une politique familiale ambitieuse](https://www.assemblee-nationale.fr/dyn/16/dossiers/politique_familiale_ambitieuse2) | DLR5L16N48754 | first author (initiator of the dossier) | marriage and family |
+| 20 Jul 2023 | [Loi de programmation pour le développement des soins palliatifs et portant diverses mesures visant à en garantir l’accès pour tous sur l’en…](https://www.assemblee-nationale.fr/dyn/16/dossiers/programmation_soins_palliatifs) | DLR5L16N48403 | first author (initiator of the dossier) | assisted dying |
+| 4 Aug 2022 | [Réformer le congé parental](https://www.assemblee-nationale.fr/dyn/16/dossiers/reformer_conge_parental) | DLR5L16N46061 | first author (initiator of the dossier) | marriage and family |
+| 7 Jul 2022 | [Proscrire le recours à la gestation pour autrui](https://www.assemblee-nationale.fr/dyn/16/dossiers/proscrire_recours_gpa) | DLR5L16N45941 | first author (initiator of the dossier) | surrogacy and embryology |
+| 18 May 2021 | [Réformer le congé parental](https://www.assemblee-nationale.fr/dyn/15/dossiers/reforme_conge_parental) | DLR5L15N42376 | first author (initiator of the dossier) | marriage and family |
 
 ## Committees and groups (33)
 
@@ -113,7 +118,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 205 of 238 sitting(s) (27 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires sociales**: attended 205 of 239 sitting(s) (28 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 2 of 52 sitting(s) (33 excused or with a reason given), 2025-06-24 to 2026-02-11.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 10 of 33 sitting(s) (16 excused or with a reason given), 2026-01-06 to 2026-06-02.
 - **PO847238**: attended 16 of 30 sitting(s) (2 excused or with a reason given), 2025-03-05 to 2026-07-08.

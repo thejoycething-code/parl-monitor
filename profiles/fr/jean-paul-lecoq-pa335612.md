@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); GDR (
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; thin (only 1 evidence item on record)).
+- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; thin (only 1 evidence item on record)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
@@ -26,13 +26,13 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); GDR (
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: GDR (first 4 July 2017, last 23 February 2022); GDR-NUPES (first 11 July 2022, last 4 June 2024); GDR (first 8 October 2024, last 12 November 2026).
 
-## Votes on our ground (165)
+## Votes on our ground (214)
 
-Recorded positions (165): “contre” 81, “pour” 81, “abstention” 3.
-By area (every vote): abortion: “pour” 2; assisted dying: “contre” 74, “pour” 31; free speech and civil liberties: “pour” 12, “abstention” 3, “contre” 2; marriage and family: “pour” 31, “contre” 4; surrogacy and embryology: “pour” 4; prostitution and trafficking: “contre” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 112 vote(s): with their party's majority 110, against it 2.
+Recorded positions (214): “pour” 108, “contre” 98, “abstention” 8.
+By area (every vote): abortion: “pour” 5, “contre” 3; assisted dying: “contre” 76, “pour” 33; conversion practices: “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 13, “abstention” 4, “contre” 2; religious freedom: “pour” 14, “contre” 12, “abstention” 3; marriage and family: “pour” 33, “contre” 4; surrogacy and embryology: “pour” 7, “abstention” 1; prostitution and trafficking: “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 146 vote(s): with their party's majority 144, against it 2.
 With us or against us, on the 86 recorded vote(s) with a verdict: with us 13, against us 73 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 26 Jan 2026 | pour | GDR (at the vote) | [l'amendement n° 64 de M. Gustave après l'article 3 bis de la proposition de loi visant à protéger les mineurs des risques auxquels les expo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5185) · **watched** · their vote meant: to adopt amendment 64 to DLR5L17N53187 (the under-15 social media rule and age checks) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | pour | GDR (at the vote) | [l'amendement n° 66 de M. Gustave après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5184) · **watched** · their vote meant: to adopt amendment 66 to DLR5L17N53187 (the under-15 social media rule and age checks) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-145 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+194 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (20)
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 134 of 184 sitting(s) (26 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 134 of 185 sitting(s) (27 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 23 of 33 sitting(s) (3 excused or with a reason given), 2025-01-14 to 2025-06-10.
 - **Commission de la défense nationale et des forces armées**: attended 4 of 4 sitting(s), 2024-11-13 to 2026-09-30.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 4 sitting(s), 2026-05-20 to 2026-05-20.

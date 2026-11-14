@@ -16,15 +16,15 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LIOT (
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 22 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LIOT (first 22 October 2024, last 12 November 2026).
 
 ## Votes on our ground (156)
 
@@ -83,8 +83,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 120 of 183 sitting(s) (41 excused or with a reason given), 2024-07-20 to 2026-11-04.
-- **Commission des affaires européennes**: attended 50 of 77 sitting(s) (17 excused or with a reason given), 2024-10-02 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 121 of 184 sitting(s) (41 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires européennes**: attended 51 of 78 sitting(s) (17 excused or with a reason given), 2024-10-02 to 2026-11-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 4 of 23 sitting(s) (4 excused or with a reason given), 2025-04-08 to 2026-10-14.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 2 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission de la défense nationale et des forces armées**: attended 7 of 7 sitting(s), 2024-11-13 to 2026-09-30.

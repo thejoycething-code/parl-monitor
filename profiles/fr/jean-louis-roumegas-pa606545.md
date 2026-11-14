@@ -18,17 +18,17 @@ Group spells, as the source dates them: Écolo (26 June 2012 to 19 May 2016); NI
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: ECOLO (first 26 February 2013, last 24 November 2015); NI (first 18 October 2016, last 22 November 2016); ECOS (first 8 October 2024, last 4 November 2026).
 
-## Votes on our ground (15)
+## Votes on our ground (16)
 
-Recorded positions (15): “pour” 12, “contre” 3.
-By area (every vote): abortion: “pour” 1; assisted dying: “pour” 4; sex-based rights: “pour” 2; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “pour” 4, “contre” 1.
+Recorded positions (16): “pour” 12, “contre” 3, “abstention” 1.
+By area (every vote): abortion: “pour” 1; assisted dying: “pour” 4, “abstention” 1; sex-based rights: “pour” 2; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “pour” 4, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 15 vote(s): with their party's majority 15, against it 0.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 1, against us 5 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -51,6 +51,7 @@ Every vote:
 | 6 May 2025 | contre | ECOS (at the vote) | [l'amendement n° 16 de M. Bouyx à l'article unique de la proposition de résolution européenne appelant à la libération immédiate et incondit…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1556) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 28 Jan 2025 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi visant à renforcer la lutte contre les violences sexuelles et sexistes (première lecture).; on: Renforc…](https://www.assemblee-nationale.fr/dyn/17/scrutins/657) · bill's areas | sex-based rights |
 | 28 Jan 2025 | pour | ECOS (at the vote) | [l'amendement n° 12 de Mme Capdevielle après l'article 4 de la proposition de loi visant à renforcer la lutte contre les violences sexuelles…](https://www.assemblee-nationale.fr/dyn/17/scrutins/656) · bill's areas | sex-based rights |
+| 17 Mar 2015 | abstention | ECOLO (at the vote) | [l'ensemble de la proposition de loi créant de nouveaux droits en faveur des malades et des personnes en fin de vie (première lecture).; on:…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1070) | assisted dying, tier 2 |
 
 ## Committees and groups (10)
 
@@ -75,7 +76,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 122 of 184 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 123 of 185 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission de la défense nationale et des forces armées**: attended 3 of 4 sitting(s), 2024-11-13 to 2026-09-30.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-02-18 to 2025-02-18.

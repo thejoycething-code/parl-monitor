@@ -17,24 +17,24 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
-- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; consistent (2 items)).
+- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; consistent (2 items)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 6 June 2024); LFI-NFP (first 8 October 2024, last 10 November 2026).
 
-## Votes on our ground (800)
+## Votes on our ground (829)
 
-Recorded positions (800): “contre” 549, “pour” 232, “abstention” 19.
-By area (every vote): abortion: “pour” 6; assisted dying: “contre” 529, “pour” 149, “abstention” 16; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 23, “contre” 16, “abstention” 2; religious freedom: “pour” 15, “contre” 1; marriage and family: “pour” 33, “contre” 1; surrogacy and embryology: “pour” 2; prostitution and trafficking: “pour” 2, “abstention” 1, “contre” 1; organ donation: “contre” 2, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 781 vote(s): with their party's majority 776, against it 5.
+Recorded positions (829): “contre” 567, “pour” 243, “abstention” 19.
+By area (every vote): abortion: “pour” 11, “contre” 3; assisted dying: “contre” 544, “pour” 155, “abstention” 16; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 23, “contre” 16, “abstention” 2; religious freedom: “pour” 15, “contre” 1; marriage and family: “pour” 33, “contre” 1; surrogacy and embryology: “pour” 2; prostitution and trafficking: “pour” 2, “abstention” 1, “contre” 1; organ donation: “contre” 2, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 810 vote(s): with their party's majority 805, against it 5.
 With us or against us, on the 608 recorded vote(s) with a verdict: with us 39, against us 569 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,7 +62,13 @@ The latest 20:
 | 27 Jun 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 1362 de M. Clouet de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7808) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt amendment 1362 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | abstention | LFI-NFP (at the vote) | [l'amendement n° 687 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7807) · **watched** | assisted dying, tier 1 |
 
-780 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+809 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 14 Feb 2024 | [Mentionner le viol dans la directive européenne relative à la lutte contre la violence à l’égard des femmes et la violence domestique](https://www.assemblee-nationale.fr/dyn/16/dossiers/viol_directive_eu) | DLR5L16N49445 | first author (initiator of the dossier) | sex-based rights |
 
 ## Committees and groups (12)
 
@@ -83,18 +89,18 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Participation à un organe dirigeant | La France Insoumise | Membre de la coordination des espaces | non rémunéré | 2019-07 to now |
 | Participation à un organe dirigeant | Parti de Gauche | Membre du Secrétariat Executif National | non rémunéré | 2019-01 to 2021-01 |
 
-From the declaration lodged with the HATVP on 2 September 2024; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/legrain-sarah-24203).
+From the declaration lodged with the HATVP on 10 March 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/legrain-sarah-24203).
 
 The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 61 of 178 sitting(s) (54 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 62 of 180 sitting(s) (54 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 6 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 21 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 16 of 44 sitting(s), 2024-10-02 to 2026-10-27.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 17 of 20 sitting(s), 2026-09-07 to 2026-10-01.
-- **Commission des affaires sociales**: attended 7 of 9 sitting(s), 2025-01-29 to 2026-11-04.
+- **Commission des affaires sociales**: attended 8 of 10 sitting(s), 2025-01-29 to 2026-11-10.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 9 sitting(s), 2024-10-02 to 2025-07-01.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 0 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 6 sitting(s), 2024-10-29 to 2026-10-21.

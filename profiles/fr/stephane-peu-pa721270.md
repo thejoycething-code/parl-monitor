@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); GDR (
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; thin (only 1 evidence item on record)).
+- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; thin (only 1 evidence item on record)).
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
@@ -26,13 +26,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); GDR (
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: GDR (first 4 July 2017, last 23 February 2022); GDR-NUPES (first 19 July 2022, last 4 June 2024); GDR (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (126)
+## Votes on our ground (213)
 
-Recorded positions (126): “pour” 73, “contre” 41, “abstention” 12.
-By area (every vote): assisted dying: “pour” 52, “contre” 36, “abstention” 11; free speech and civil liberties: “pour” 2, “abstention” 1; religious freedom: “pour” 12, “contre” 2; marriage and family: “pour” 7, “contre” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 66 vote(s): with their party's majority 56, against it 10.
+Recorded positions (213): “pour” 117, “contre” 73, “abstention” 23.
+By area (every vote): abortion: “pour” 3; assisted dying: “pour” 58, “contre” 37, “abstention” 12; sex-based rights: “pour” 11, “contre” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 8, “contre” 5, “abstention” 2; religious freedom: “pour” 26, “contre” 20, “abstention” 9; marriage and family: “pour” 8, “contre” 3; surrogacy and embryology: “contre” 2, “pour” 2; organ donation: “contre” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 104 vote(s): with their party's majority 93, against it 11.
 With us or against us, on the 81 recorded vote(s) with a verdict: with us 63, against us 18 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 24 Feb 2026 | pour | GDR (at the vote) | [l'amendement n° 261 de M. Valletoux à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5704) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 261 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | GDR (at the vote) | [le sous-amendement n° 2187 de M. Bentz à l'amendement n° 261 de M. Valletoux à l'article 17 (examen prioritaire) de la proposition de loi r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5703) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-106 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+193 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (9)
 
@@ -87,9 +87,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 50 of 268 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires économiques**: attended 51 of 270 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Délégation aux outre-mer**: attended 3 of 23 sitting(s), 2024-10-02 to 2026-10-29.
-- **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 17 sitting(s) (2 excused or with a reason given), 2024-10-03 to 2026-10-13.
+- **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 18 sitting(s) (2 excused or with a reason given), 2024-10-03 to 2026-11-10.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 11 sitting(s), 2024-10-02 to 2026-07-08.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 7 sitting(s), 2024-10-09 to 2026-06-03.
 - **Commission des affaires sociales**: attended 1 of 3 sitting(s), 2024-10-30 to 2025-06-04.

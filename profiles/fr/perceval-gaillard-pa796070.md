@@ -19,19 +19,19 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 12 November 2026).
 
-## Votes on our ground (557)
+## Votes on our ground (564)
 
-Recorded positions (557): “contre” 393, “pour” 151, “abstention” 13.
-By area (every vote): abortion: “pour” 2; assisted dying: “contre” 379, “pour” 121, “abstention” 9; parental rights and education: “pour” 2; free speech and civil liberties: “pour” 25, “contre” 14, “abstention” 3; surrogacy and embryology: “pour” 1; prostitution and trafficking: “abstention” 1, “contre” 1, “pour” 1; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 544 vote(s): with their party's majority 542, against it 2.
+Recorded positions (564): “contre” 396, “pour” 155, “abstention” 13.
+By area (every vote): abortion: “pour” 6, “contre” 3; assisted dying: “contre” 379, “pour” 121, “abstention” 9; parental rights and education: “pour” 2; free speech and civil liberties: “pour” 25, “contre” 14, “abstention” 3; surrogacy and embryology: “pour” 1; prostitution and trafficking: “abstention” 1, “contre” 1, “pour” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 551 vote(s): with their party's majority 549, against it 2.
 With us or against us, on the 405 recorded vote(s) with a verdict: with us 27, against us 378 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,11 +59,11 @@ The latest 20:
 | 25 Feb 2026 | pour | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | abstention | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** | assisted dying, tier 2 |
 
-537 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+544 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (22)
 
-- **Committees:** Commission des affaires économiques (Membre, since 7 November 2026).
+- **Committees:** Commission des affaires étrangères (Membre, since 10 November 2026).
 - **Cross-party groups:** Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 31 January 2025); Eau et biodiversité (Membre, since 31 January 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 31 January 2025); Enjeux frontaliers et transfrontaliers (Membre, since 31 January 2025); Filière brassicole (Membre, since 31 January 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 31 January 2025); Handicap et inclusion (Membre, since 31 January 2025); Illettrisme et illectronisme (Membre, since 31 January 2025); Impact des changements climatiques (Membre, since 31 January 2025); Industries de défense (Membre, since 31 January 2025); Insertion professionnelle des jeunes (Membre, since 31 January 2025); Littoral (Membre, since 31 January 2025); Montagne (Membre, since 31 January 2025); Ruralité (Membre, since 31 January 2025); Santé mentale (Membre, since 31 January 2025); Tourisme et patrimoine (Membre, since 31 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 31 January 2025); Vigne, vin et œnologie (Membre, since 31 January 2025); Villes et banlieues (Membre, since 31 January 2025).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 
@@ -84,10 +84,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 5 of 168 sitting(s) (157 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 5 of 169 sitting(s) (158 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 1 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Délégation aux outre-mer**: attended 4 of 23 sitting(s), 2024-10-02 to 2026-10-29.
-- **Commission des affaires économiques**: attended 3 of 6 sitting(s) (3 excused or with a reason given), 2025-11-05 to 2025-12-03.
+- **Commission des affaires économiques**: attended 4 of 7 sitting(s) (3 excused or with a reason given), 2025-11-05 to 2026-11-09.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 3 sitting(s) (3 excused or with a reason given), 2024-10-09 to 2026-05-27.
 - **Commission des affaires sociales**: attended 2 of 3 sitting(s), 2026-01-20 to 2026-06-04.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 2 sitting(s), 2024-10-30 to 2026-05-20.

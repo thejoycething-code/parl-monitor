@@ -19,18 +19,18 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 29 May 2024); ECOS (first 8 October 2024, last 12 November 2026).
 
-## Votes on our ground (237)
+## Votes on our ground (245)
 
-Recorded positions (237): “contre” 183, “pour” 54.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 183, “pour” 50; free speech and civil liberties: “pour” 1; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 237 vote(s): with their party's majority 235, against it 2.
+Recorded positions (245): “contre” 186, “pour” 59.
+By area (every vote): abortion: “pour” 6, “contre” 3; assisted dying: “contre” 183, “pour” 50; free speech and civil liberties: “pour” 1; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 245 vote(s): with their party's majority 243, against it 2.
 With us or against us, on the 218 recorded vote(s) with a verdict: with us 7, against us 211 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 24 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 38 de M. Hetzel et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7513) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 34 de M. Hetzel et les amendements identiques de suppression de l’article 4 de la proposition de loi relative au droit à l’…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7512) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-217 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+225 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 63 of 132 sitting(s), 2024-07-20 to 2026-10-28.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 63 of 133 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission des affaires économiques**: attended 4 of 9 sitting(s), 2024-10-09 to 2026-11-03.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 9 sitting(s), 2024-10-30 to 2026-10-08.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 3 sitting(s), 2026-10-21 to 2026-10-21.

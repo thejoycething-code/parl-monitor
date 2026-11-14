@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 147 of 218 sitting(s), 2024-07-20 to 2026-11-04.
+- **Commission des affaires sociales**: attended 148 of 219 sitting(s), 2024-07-20 to 2026-11-10.
 - **Délégation aux droits des enfants**: attended 14 of 37 sitting(s), 2024-10-15 to 2026-11-04.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 4 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des affaires économiques**: attended 2 of 6 sitting(s), 2024-11-20 to 2025-12-03.

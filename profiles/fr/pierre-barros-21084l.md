@@ -9,7 +9,7 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (fr-amo30, 17 October 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
+- Not in the service source read (fr-amo30, 14 November 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -22,7 +22,7 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Party history
 
-- Recorded at votes in the store: CRCE-K (first 10 October 2023, last 5 November 2026).
+- Recorded at votes in the store: CRCE-K (first 10 October 2023, last 13 November 2026).
 
 ## Votes on our ground (73)
 

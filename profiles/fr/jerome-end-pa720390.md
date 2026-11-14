@@ -41,7 +41,7 @@ Every vote:
 
 ## Committees and groups (1)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 17 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 14 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -49,7 +49,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 - **Commission des affaires sociales**: attended 36 of 55 sitting(s), 2026-04-28 to 2026-11-04.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 5 of 8 sitting(s), 2026-06-23 to 2026-07-02.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 3 sitting(s), 2026-06-23 to 2026-07-07.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 4 sitting(s), 2026-06-23 to 2026-11-10.
 - **Commission des affaires économiques**: attended 1 of 2 sitting(s), 2026-09-22 to 2026-09-22.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-10-07 to 2026-10-07.
 

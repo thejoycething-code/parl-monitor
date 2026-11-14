@@ -19,18 +19,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 5 June 2024); EPR (first 9 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (85)
+## Votes on our ground (153)
 
-Recorded positions (85): “contre” 67, “pour” 17, “abstention” 1.
-By area (every vote): abortion: “contre” 1; assisted dying: “pour” 8, “contre” 5; free speech and civil liberties: “contre” 31, “pour” 7; marriage and family: “contre” 30, “pour” 2, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 84 vote(s): with their party's majority 84, against it 0.
+Recorded positions (153): “contre” 83, “pour” 69, “abstention” 1.
+By area (every vote): abortion: “pour” 10, “contre” 6; assisted dying: “pour” 9, “contre” 6; conversion practices: “pour” 3; sex-based rights: “pour” 2; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 31, “pour” 9; religious freedom: “pour” 21, “contre” 8; marriage and family: “contre” 30, “pour” 6, “abstention” 1; surrogacy and embryology: “pour” 2, “contre” 1; organ donation: “pour” 6, “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 152 vote(s): with their party's majority 151, against it 1.
 With us or against us, on the 26 recorded vote(s) with a verdict: with us 5, against us 21 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 64 de M. Gustave après l'article 3 bis de la proposition de loi visant à protéger les mineurs des risques auxquels les expo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5185) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 66 de M. Gustave après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5184) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-65 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+133 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 
@@ -81,7 +81,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 86 of 186 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 86 of 188 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 0 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission des affaires économiques**: attended 2 of 7 sitting(s), 2025-03-25 to 2026-02-11.
 - **Commission des affaires sociales**: attended 1 of 4 sitting(s), 2026-01-14 to 2026-02-18.

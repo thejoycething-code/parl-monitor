@@ -19,19 +19,19 @@ Group spells, as the source dates them: S.R.C. (27 June 2007 to 19 June 2012); S
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: SRC (first 3 July 2012, last 19 July 2012); NG (first 4 July 2017, last 31 July 2018); SOC (first 12 September 2018, last 23 February 2022); SOC (first 12 July 2022, last 12 March 2024); SOC-A (first 20 October 2023, last 5 June 2024); SOC (first 8 October 2024, last 10 November 2026).
 
-## Votes on our ground (480)
+## Votes on our ground (504)
 
-Recorded positions (480): “contre” 369, “pour” 92, “abstention” 19.
-By area (every vote): abortion: “pour” 2; assisted dying: “contre” 358, “pour” 66, “abstention” 14; free speech and civil liberties: “pour” 13, “contre” 9, “abstention” 4; religious freedom: “pour” 9, “contre” 2, “abstention” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 461 vote(s): with their party's majority 455, against it 6.
+Recorded positions (504): “contre” 374, “pour” 106, “abstention” 24.
+By area (every vote): abortion: “pour” 7, “contre” 2; assisted dying: “contre” 360, “pour” 69, “abstention” 14; conversion practices: “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 14, “contre” 9, “abstention” 5; religious freedom: “pour” 10, “abstention” 5, “contre” 2; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 480 vote(s): with their party's majority 474, against it 6.
 With us or against us, on the 396 recorded vote(s) with a verdict: with us 33, against us 363 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,11 +59,11 @@ The latest 20:
 | 27 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 934 de M. Juvin à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7768) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 1475 de M. Odoul à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7767) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-460 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+484 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 7 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 10 November 2026).
 - **Cross-party groups:** Attractivité économique et export (Membre, since 8 January 2025); Déserts médicaux et accès aux soins (Co-Président, since 28 January 2025); Déserts médicaux et accès aux soins (Membre, since 14 January 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 17 February 2025); Ruralité (Membre, since 8 January 2025).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -90,6 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires sociales**: attended 16 of 26 sitting(s) (1 excused or with a reason given), 2024-09-25 to 2026-09-30.
 - **Commission des affaires étrangères**: attended 6 of 9 sitting(s), 2024-10-30 to 2025-05-28.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 3 sitting(s), 2024-10-23 to 2025-10-22.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 1 sitting(s), 2026-11-09 to 2026-11-09.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2025-12-03 to 2025-12-03.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: SOC (first 11 July 2022, last 14 March 2024); SOC-A (first 14 December 2022, last 6 June 2024); SOC (first 8 October 2024, last 4 November 2026).
 
-## Votes on our ground (1017)
+## Votes on our ground (1113)
 
-Recorded positions (1017): “contre” 818, “pour” 188, “abstention” 11.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 814, “pour” 176, “abstention” 7; parental rights and education: “contre” 1; free speech and civil liberties: “abstention” 3, “pour” 3, “contre” 1; religious freedom: “pour” 8, “contre” 3, “abstention” 1; prostitution and trafficking: “contre” 1; organ donation: “contre” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1004 vote(s): with their party's majority 999, against it 5.
+Recorded positions (1113): “contre” 867, “pour” 235, “abstention” 11.
+By area (every vote): abortion: “pour” 3; assisted dying: “contre” 863, “pour” 220, “abstention” 7; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 4, “abstention” 3, “contre” 1; religious freedom: “pour” 8, “contre” 3, “abstention” 1; prostitution and trafficking: “contre” 1; organ donation: “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1098 vote(s): with their party's majority 1093, against it 5.
 With us or against us, on the 883 recorded vote(s) with a verdict: with us 53, against us 830 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 27 Jun 2026 | pour | SOC (at the vote) | [l'article 16 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7802) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 16 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 789 de Mme Blin et l'amendement identique suivant de suppression de l'article 16 de la proposition de loi relative au droit…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7801) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-997 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1093 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 
@@ -99,7 +99,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 53 of 100 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 53 of 101 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission des affaires sociales**: attended 29 of 50 sitting(s) (1 excused or with a reason given), 2025-03-18 to 2026-10-14.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 31 of 32 sitting(s) (1 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 11 of 28 sitting(s) (1 excused or with a reason given), 2025-03-12 to 2026-01-08.

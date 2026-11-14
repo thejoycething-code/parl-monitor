@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -86,8 +86,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 97 of 137 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-11-03.
-- **Comité d'évaluation et de contrôle des politiques publiques**: attended 2 of 17 sitting(s) (2 excused or with a reason given), 2024-10-03 to 2026-10-13.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 97 of 138 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Comité d'évaluation et de contrôle des politiques publiques**: attended 2 of 18 sitting(s) (2 excused or with a reason given), 2024-10-03 to 2026-11-10.
 - **Commission des affaires économiques**: attended 4 of 7 sitting(s), 2025-05-13 to 2025-11-18.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-06-24 to 2026-06-24.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 1 sitting(s), 2026-07-01 to 2026-07-01.

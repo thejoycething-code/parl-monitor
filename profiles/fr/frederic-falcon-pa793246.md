@@ -23,13 +23,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 14 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 14 October 2024, last 12 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
-## Votes on our ground (134)
+## Votes on our ground (145)
 
-Recorded positions (134): “contre” 59, “pour” 55, “abstention” 20.
-By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 48, “abstention” 18, “contre” 12; sex-based rights: “abstention” 2, “contre” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 12, “pour” 2; marriage and family: “contre” 33, “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 114 vote(s): with their party's majority 114, against it 0.
+Recorded positions (145): “pour” 62, “contre” 61, “abstention” 22.
+By area (every vote): abortion: “pour” 5, “contre” 2, “abstention” 1; assisted dying: “pour” 48, “abstention” 19, “contre” 12; sex-based rights: “pour” 3, “abstention” 2, “contre” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 12, “pour” 2; marriage and family: “contre” 34, “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 123 vote(s): with their party's majority 121, against it 2.
 With us or against us, on the 55 recorded vote(s) with a verdict: with us 50, against us 5 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 24 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 1008 de Mme Vidal à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxièm…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5699) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1008 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 1330 de Mme Colin-Oesterlé à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5698) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1330 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-114 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+125 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (13)
 
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 118 of 284 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires économiques**: attended 119 of 286 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 7 sitting(s), 2024-11-04 to 2026-11-04.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2025-06-04 to 2025-06-04.

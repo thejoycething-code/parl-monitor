@@ -17,22 +17,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 15 October 2024, last 4 November 2026).
+- Recorded at votes in the store: HOR (first 12 July 2022, last 1 February 2024); HOR (first 15 October 2024, last 12 November 2026).
 
-## Votes on our ground (1005)
+## Votes on our ground (1017)
 
-Recorded positions (1005): “contre” 833, “pour” 156, “abstention” 16.
-By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 805, “pour” 145, “abstention” 16; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “contre” 14, “pour” 1; marriage and family: “contre” 9, “pour” 1; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “pour” 2; organ donation: “contre” 2, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 797 vote(s): with their party's majority 735, against it 62.
+Recorded positions (1017): “contre” 838, “pour” 163, “abstention” 16.
+By area (every vote): abortion: “pour” 7, “contre” 5; assisted dying: “contre” 805, “pour” 145, “abstention” 16; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 4, “pour” 3; religious freedom: “contre” 14, “pour” 1; marriage and family: “contre” 9, “pour” 1; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “pour” 2; organ donation: “contre” 2, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 809 vote(s): with their party's majority 747, against it 62.
 With us or against us, on the 827 recorded vote(s) with a verdict: with us 118, against us 709 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 27 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 4 de M. Simion et l'amendement identique suivant de rétablissement de l'article 17 (supprimé) de la proposition de loi rela…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7805) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 1111 de M. Bernhardt de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7804) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-985 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+997 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (16)
 
@@ -99,7 +99,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 200 of 234 sitting(s) (17 excused or with a reason given), 2024-10-02 to 2026-11-04.
+- **Commission des affaires sociales**: attended 201 of 235 sitting(s) (17 excused or with a reason given), 2024-10-02 to 2026-11-10.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 9 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission des affaires européennes**: attended 1 of 6 sitting(s), 2025-03-18 to 2025-04-02.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 5 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2025-09-24.

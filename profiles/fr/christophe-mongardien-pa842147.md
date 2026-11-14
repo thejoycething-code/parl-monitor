@@ -17,15 +17,15 @@ Group spells, as the source dates them: NI (22 October 2024 to 22 October 2024);
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 22 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 22 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (409)
 
@@ -92,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 92 of 124 sitting(s) (1 excused or with a reason given), 2024-10-22 to 2026-11-04.
+- **Commission des affaires sociales**: attended 93 of 125 sitting(s) (1 excused or with a reason given), 2024-10-22 to 2026-11-10.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 26 of 38 sitting(s) (3 excused or with a reason given), 2026-02-25 to 2026-06-17.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 6 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 8 of 8 sitting(s), 2026-01-08 to 2026-10-09.

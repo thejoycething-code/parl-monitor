@@ -18,18 +18,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 28 May 2024); EPR (first 8 October 2024, last 4 November 2026).
 
-## Votes on our ground (239)
+## Votes on our ground (259)
 
-Recorded positions (239): “contre” 206, “pour” 33.
-By area (every vote): assisted dying: “contre” 179, “pour” 26; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 25, “pour” 6; surrogacy and embryology: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 239 vote(s): with their party's majority 236, against it 3.
+Recorded positions (259): “contre” 210, “pour” 49.
+By area (every vote): abortion: “pour” 3; assisted dying: “contre” 179, “pour” 26; sex-based rights: “pour” 3; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 25, “pour” 8; religious freedom: “pour” 4, “contre” 2; marriage and family: “pour” 2; surrogacy and embryology: “contre” 3, “pour” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 259 vote(s): with their party's majority 256, against it 3.
 With us or against us, on the 206 recorded vote(s) with a verdict: with us 35, against us 171 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1277 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7803) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | EPR (at the vote) | [l'article 16 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7802) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 16 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-219 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+239 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 76 of 120 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 76 of 121 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 5 of 17 sitting(s) (2 excused or with a reason given), 2025-11-13 to 2026-10-22.
 - **Commission des affaires économiques**: attended 5 of 9 sitting(s), 2025-03-25 to 2025-06-04.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 3 of 9 sitting(s), 2025-07-15 to 2026-10-14.

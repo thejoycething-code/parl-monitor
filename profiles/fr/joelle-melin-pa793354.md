@@ -22,13 +22,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 15 October 2024, last 4 November 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 4 June 2024); RN (first 15 October 2024, last 12 November 2026).
 
-## Votes on our ground (238)
+## Votes on our ground (252)
 
-Recorded positions (238): “pour” 185, “contre” 37, “abstention” 16.
-By area (every vote): abortion: “contre” 1; assisted dying: “pour” 183, “contre” 34, “abstention” 15; parental rights and education: “pour” 1; religious freedom: “contre” 2, “pour” 1; surrogacy and embryology: “abstention” 1; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 221 vote(s): with their party's majority 219, against it 2.
+Recorded positions (252): “pour” 192, “contre” 39, “abstention” 21.
+By area (every vote): abortion: “abstention” 2, “contre” 2; assisted dying: “pour” 190, “contre” 34, “abstention” 18; parental rights and education: “pour” 1; religious freedom: “contre” 2, “pour” 1; marriage and family: “contre” 1; surrogacy and embryology: “abstention” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 230 vote(s): with their party's majority 227, against it 3.
 With us or against us, on the 170 recorded vote(s) with a verdict: with us 168, against us 2 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,13 @@ The latest 20:
 | 23 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 153 de Mme Hamelet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7476) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 153 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 1125 de Mme Pollet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7475) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1125 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-218 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+232 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 11 Apr 2024 | [Protéger les mineurs contre certaines pratiques médicales et chirurgicales en matière de « transition de genre »](https://www.assemblee-nationale.fr/dyn/16/dossiers/proteger_mineurs_transition_genre) | DLR5L16N49777 | first author (initiator of the dossier) | gender medicine and children |
 
 ## Committees and groups (14)
 
@@ -67,25 +73,26 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (4)
+## Declared interests (5)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 | Activité professionnelle (cinq dernières années) | en nom propre | médecin expert judiciaire | non rémunéré | 2019-01 to 2019-12 |
-| Mandat électif | conseillère municipale d'Aubagne |  | non rémunéré | 2019-01 to 2024-07 |
+| Mandat électif | Conseillère métropolitaine AIX- MARSEILLE |  | non rémunéré | 2026-03 to now |
+| Mandat électif | conseillère municipale d'Aubagne |  | non rémunéré | 2020-01 to 2024-07 |
 | Mandat électif | Députée |  | rémunéré | 2022-07 to 2022-12 |
 | Participation à un organe dirigeant | SCI | Gérante | non rémunéré | 2019-01 to 2022-04 |
 
-From the declaration lodged with the HATVP on 31 March 2025; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/melin-joelle).
+From the declaration lodged with the HATVP on 23 July 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/melin-joelle).
 
 The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 116 of 229 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires sociales**: attended 116 of 230 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 32 of 33 sitting(s), 2026-01-06 to 2026-06-02.
 - **PO847238**: attended 9 of 33 sitting(s) (1 excused or with a reason given), 2024-10-09 to 2026-07-08.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 15 sitting(s), 2026-07-21 to 2026-11-03.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 17 sitting(s), 2026-07-21 to 2026-11-10.
 - **Commission des affaires économiques**: attended 0 of 3 sitting(s) (3 excused or with a reason given), 2025-04-29 to 2025-04-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-05-14 to 2025-05-14.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-09-22 to 2026-09-22.

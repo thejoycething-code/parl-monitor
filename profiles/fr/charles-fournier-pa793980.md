@@ -24,13 +24,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 4 June 2024); ECOS (first 8 October 2024, last 10 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (217)
+## Votes on our ground (229)
 
-Recorded positions (217): “contre” 157, “pour” 60.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 152, “pour” 44; free speech and civil liberties: “pour” 1; religious freedom: “pour” 4, “contre” 1; marriage and family: “pour” 7, “contre” 4; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 213 vote(s): with their party's majority 209, against it 4.
+Recorded positions (229): “contre” 162, “pour” 66, “abstention” 1.
+By area (every vote): abortion: “pour” 3; assisted dying: “contre” 157, “pour” 46, “abstention” 1; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 1; religious freedom: “pour” 4, “contre” 1; marriage and family: “pour” 8, “contre” 4; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 224 vote(s): with their party's majority 220, against it 4.
 With us or against us, on the 188 recorded vote(s) with a verdict: with us 8, against us 180 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,11 +58,11 @@ The latest 20:
 | 27 Jun 2026 | pour | ECOS (at the vote) | [l'amendement n° 4 de M. Simion et l'amendement identique suivant de rétablissement de l'article 17 (supprimé) de la proposition de loi rela…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7805) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt amendment 4 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 1111 de M. Bernhardt de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7804) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-197 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+209 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (21)
+## Committees and groups (22)
 
-- **Committees:** Commission des affaires étrangères (Membre, since 7 November 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 11 November 2026); Commission des affaires économiques (Secrétaire, since 11 November 2026).
 - **Cross-party groups:** Condition et bien-être des animaux (Membre, since 29 January 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 29 January 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Secrétaire, since 18 February 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Co-Président, since 28 January 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 28 January 2025); Gens du voyage (Membre, since 29 January 2025); Gestion des déchets, économie circulaire et économie verte (Membre, since 29 January 2025); Gestion des déchets, économie circulaire et économie verte (Vice-Président, since 19 February 2025); Groupe d'études à vocation internationale France-Syrie (Membre, since 29 January 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Membre, since 29 January 2025); Handicap et inclusion (Membre, since 29 January 2025); Prisons et conditions carcérales (Membre, since 11 February 2025); Prisons et conditions carcérales (Vice-Président, since 11 February 2025); Vie associative, éducation populaire et bénévolat (Membre, since 29 January 2025); Vie associative, éducation populaire et bénévolat (Vice-Président, since 13 February 2025); Villes et banlieues (Membre, since 29 January 2025).
 - **Delegations:** Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024); Groupe français de l'Union interparlementaire (U.I.P.) (Secrétaire, since 15 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).

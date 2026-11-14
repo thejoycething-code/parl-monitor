@@ -86,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 35 of 79 sitting(s) (1 excused or with a reason given), 2025-10-15 to 2026-11-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 35 of 80 sitting(s) (1 excused or with a reason given), 2025-10-15 to 2026-11-10.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

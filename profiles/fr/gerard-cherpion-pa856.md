@@ -1,0 +1,57 @@
+# Gérard Cherpion
+
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `PA856`
+
+## Length of service
+
+- **Last period ended:** 21 June 2022
+- **Periods:** at least from 19 June 2002 to 21 June 2022 (Assemblée nationale; legislature 12, 13, 14, 15)
+- **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: UMP (25 June 2002 to 19 June 2007); NI (20 June 2007 to 26 June 2007); UMP (27 June 2007 to 19 June 2012); UMP (26 June 2012 to 1 June 2015); Les Républicains (2 June 2015 to 20 June 2017); NI (21 June 2017 to 26 June 2017); LR (27 June 2017 to 21 June 2022).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: UMP (first 5 April 2013, last 13 February 2015); LES-REP (first 7 July 2015, last 5 April 2016); LR (first 4 July 2017, last 15 February 2022).
+
+## Votes on our ground (18)
+
+Recorded positions (18): “pour” 9, “contre” 8, “abstention” 1.
+By area (every vote): sex-based rights: “pour” 2; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 2, “pour” 2; religious freedom: “contre” 1; surrogacy and embryology: “contre” 5, “pour” 4, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 17 vote(s): with their party's majority 17, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 29 Jun 2021 | contre | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 9 Jun 2021 | contre | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3808) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 9 Jun 2021 | pour | LR (at the vote) | [l'amendement n° 1 de Mme Fiat à l'article 7 ter du projet de loi relatif à la bioéthique (seconde délibération) (nouvelle lecture).; on: Bi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3807) · their vote meant: to adopt amendment 1 to the text “l'amendement n° 1 de Mme Fiat à l'article 7 ter du projet de loi relatif à la bioéthique…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 9 Jun 2021 | contre | LR (at the vote) | [l'amendement n° 602 de M. Lachaud et les amendements identiques suivants à l'article 20 du projet de loi relatif à la bioéthique (nouvelle…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3806) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 8 Jun 2021 | contre | LR (at the vote) | [l'article premier du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3800) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 16 Feb 2021 | contre | LR (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
+| 13 May 2020 | contre | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 29 Jan 2020 | pour | LR (at the vote) | [l'amendement n° 207 de Mme Boyer après l'article 11 de la proposition de loi visant à protéger les victimes de violences conjugales (premiè…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2426) | sex-based rights, tier 2 |
+| 28 Jan 2020 | pour | LR (at the vote) | [la proposition de résolution relative à la prise en compte des droits de l'enfant dans les travaux de l'Assemblée nationale (art. 34-1 de l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2422) | parental rights and education, tier 2 |
+| 15 Oct 2019 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
+| 15 Oct 2019 | contre | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 9 Oct 2019 | pour | LR (at the vote) | [l'amendement de suppression n° 1 du Gouvernement à l'article 4 bis du projet de loi relatif à la bioéthique (seconde délibération) (premièr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2139) · their vote meant: to adopt amendment 1 (to delete the provision) to the text “l'amendement de suppression n° 1 du Gouvernement à l'article 4 bis du projet de loi…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 9 Oct 2019 | pour | LR (at the vote) | [l'article 29 A du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2138) · their vote meant: to adopt article 29 of the text “l'article 29 A du projet de loi relatif à la bioéthique (première lecture).” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 9 Oct 2019 | pour | LR (at the vote) | [l'amendement n° 1355 de M. Philippe Vigier à l'article 29 A du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2137) · their vote meant: to adopt amendment 1355 to the text “l'amendement n° 1355 de M. Philippe Vigier à l'article 29 A du projet de loi relatif à la…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 24 Sep 2019 | abstention | LR (at the vote) | [la motion de rejet préalable, déposée par Mme Emmanuelle Ménard, du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthiq…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2080) | surrogacy and embryology, tier 1 |
+| 9 Jul 2019 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
+| 3 Jul 2019 | pour | LR (at the vote) | [l'amendement n° 131 (rect.) de M. Le Fur à l'article premier de la proposition de loi visant à lutter contre la haine sur internet (premièr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2026) · bill's areas | free speech and civil liberties |
+| 3 Jul 2019 | contre | LR (at the vote) | [la motion de renvoi en commission, déposée par M. Jean-Luc Mélenchon, de la proposition de loi visant à lutter contre la haine sur internet…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2025) · bill's areas | free speech and civil liberties |
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

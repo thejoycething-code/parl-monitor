@@ -17,20 +17,20 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 14 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: HOR (first 11 July 2022, last 28 May 2024); HOR (first 14 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (118)
+## Votes on our ground (122)
 
-Recorded positions (118): “contre” 68, “pour” 40, “abstention” 10.
-By area (every vote): abortion: “pour” 3; assisted dying: “contre” 33, “pour” 32, “abstention” 10; free speech and civil liberties: “pour” 4, “contre” 2; marriage and family: “contre” 32, “pour” 1; surrogacy and embryology: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 107 vote(s): with their party's majority 100, against it 7.
+Recorded positions (122): “contre” 70, “pour” 42, “abstention” 10.
+By area (every vote): abortion: “pour” 4; assisted dying: “contre” 33, “pour” 32, “abstention” 10; free speech and civil liberties: “pour” 5, “contre” 4; marriage and family: “contre” 32, “pour” 1; surrogacy and embryology: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 111 vote(s): with their party's majority 104, against it 7.
 With us or against us, on the 60 recorded vote(s) with a verdict: with us 23, against us 37 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 24 Feb 2026 | contre | HOR (at the vote) | [l'amendement n° 394 de Mme Gruet et les amendements identiques suivants à l'article 18 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5713) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | HOR (at the vote) | [l'amendement n° 220 de Mme Dogor-Such et les amendements identiques suivants à l'article 18 de la proposition de loi relative au droit à l'…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5712) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-98 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+102 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (15)
 

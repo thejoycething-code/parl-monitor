@@ -23,13 +23,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (138)
+## Votes on our ground (164)
 
-Recorded positions (138): “contre” 115, “pour” 22, “abstention” 1.
-By area (every vote): assisted dying: “contre” 111, “pour” 18, “abstention” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 3; surrogacy and embryology: “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 137 vote(s): with their party's majority 137, against it 0.
+Recorded positions (164): “contre” 126, “pour” 35, “abstention” 3.
+By area (every vote): abortion: “pour” 4, “contre” 3; assisted dying: “contre” 119, “pour” 26, “abstention” 3; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 3; marriage and family: “pour” 1; surrogacy and embryology: “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 161 vote(s): with their party's majority 161, against it 0.
 With us or against us, on the 123 recorded vote(s) with a verdict: with us 5, against us 118 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 23 May 2025 | pour | LFI-NFP (at the vote) | [l'article 10 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2043) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 10 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 May 2025 | contre | LFI-NFP (at the vote) | [l'amendement n° 2214 de M. Verny à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2042) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-118 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+144 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -88,8 +88,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 43 of 173 sitting(s) (73 excused or with a reason given), 2024-07-20 to 2026-11-04.
-- **Commission des affaires européennes**: attended 14 of 67 sitting(s) (8 excused or with a reason given), 2024-10-02 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 43 of 174 sitting(s) (74 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires européennes**: attended 14 of 68 sitting(s) (8 excused or with a reason given), 2024-10-02 to 2026-11-10.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 2 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires économiques**: attended 0 of 5 sitting(s), 2025-01-27 to 2025-01-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 3 sitting(s), 2025-03-12 to 2025-04-02.

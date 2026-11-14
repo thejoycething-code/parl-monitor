@@ -35,13 +35,13 @@ Freedom
 
 What: proposition de résolution en application de l'article 34-1 de la Constitution, visant à lutter contre la banalisation des discours de haine dans le débat public. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assemblée nationale. Where it stands: en cours de discussion (last recorded event: 2026-11-02). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 122 with us, 385 against, 67 undecided or with no record (Assemblée nationale). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 141 with us, 311 against, 122 undecided or with no record (Assemblée nationale). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: proposition de résolution en application de l'article 34-1 de la Constitution, visant à lutter contre la banalisation des discours de haine dans le débat public (SEN-ppr26-137)
 - Who: [CAMPAIGNER: who brought it]; Assemblée nationale
 - Stage: en cours de discussion (2026-11-02)
 - Next date: none published
-- 5CA summary: 122 with us, 385 against, 67 undecided or with no record (Assemblée nationale).
+- 5CA summary: 141 with us, 311 against, 122 undecided or with no record (Assemblée nationale).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Assemblée nationale (députés).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 166; allies (++): 86; firm opponents (--): 322, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 422; allies (++): 0; firm opponents (--): 152, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 166; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 122 with us, 385 against, 67 undecided or with no record (Assemblée nationale).
+1. **Vote arithmetic:** 141 with us, 311 against, 122 undecided or with no record (Assemblée nationale).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Assemblée nationale): ++ x86  + x36  0 x67  - x63  -- x322. Targets (Y): 166. The sheet is beside this file: fr-proposition-de-resolution-en-application-de-l-ar-sen-ppr26-137-5ca.csv.
+Five Column Analysis (Assemblée nationale): ++ x0  + x141  0 x122  - x159  -- x152. Targets (Y): 422. The sheet is beside this file: fr-proposition-de-resolution-en-application-de-l-ar-sen-ppr26-137-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -176,3 +176,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-11-07 tools/country_briefs.py drafted every cell
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

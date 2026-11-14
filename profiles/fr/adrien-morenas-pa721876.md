@@ -1,0 +1,58 @@
+# Adrien Morenas
+
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `PA721876`
+
+## Length of service
+
+- **Last period ended:** 21 June 2022
+- **Periods:** 6 April 2021 to 21 June 2022 (Assemblée nationale; legislature 15); 22 July 2017 to 3 August 2020 (Assemblée nationale; legislature 15)
+- **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: NI (22 July 2017 to 24 July 2017); LaREM (25 July 2017 to 3 August 2020); LaREM (7 April 2021 to 21 June 2022).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: LAREM (first 25 July 2017, last 23 February 2022).
+
+## Votes on our ground (19)
+
+Recorded positions (19): “pour” 12, “contre” 6, “abstention” 1.
+By area (every vote): abortion: “pour” 3, “contre” 1; conversion practices: “pour” 3; sex-based rights: “pour” 2; free speech and civil liberties: “contre” 2, “pour” 2; religious freedom: “contre” 2, “abstention” 1; surrogacy and embryology: “pour” 2, “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 18 vote(s): with their party's majority 18, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 23 Feb 2022 | contre | LAREM (at the vote) | [la motion de rejet préalable, déposée par Mme Emmanuelle Ménard, de la proposition de loi visant à renforcer le droit à l'avortement (lectu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4413) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 25 Jan 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi interdisant les pratiques visant à modifier l'orientation sexuelle ou l'identité de genre d'une personn…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4346) | conversion practices, tier 2 |
+| 30 Nov 2021 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture).; on: Renforcement du droit à l'avortement](https://www.assemblee-nationale.fr/dyn/15/scrutins/4204) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (deuxième…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 30 Nov 2021 | pour | LAREM (at the vote) | [l'article 1er bis de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture).; on: Renforcement du droit à l'av…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4201) · their vote meant: to adopt article 1er of the text “l'article 1er bis de la proposition de loi visant à renforcer le droit à l'avortement…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 30 Nov 2021 | pour | LAREM (at the vote) | [l'amendement n° 438 de Mme Battistel à l'article 1er bis de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4200) · their vote meant: to adopt amendment 438 to the text “l'amendement n° 438 de Mme Battistel à l'article 1er bis de la proposition de loi visant…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 5 Oct 2021 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi interdisant les pratiques visant à modifier l'orientation sexuelle ou l'identité de genre d'une personn…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3979) | conversion practices, tier 2 |
+| 5 Oct 2021 | pour | LAREM (at the vote) | [l'article premier de la proposition de loi interdisant les pratiques visant à modifier l'orientation sexuelle ou l'identité de genre d'une…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3978) | conversion practices, tier 2 |
+| 30 Jun 2021 | abstention | LAREM (at the vote) | [l'amendement de suppression n° 100 de M. Descoeur et les amendements identiques suivants à l'article 21 du projet de loi confortant le resp…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3865) · bill's areas | religious freedom |
+| 30 Jun 2021 | contre | LAREM (at the vote) | [l'amendement n° 275 de Mme Genevard et les amendements identiques suivants à l'article 15 bis du projet de loi confortant le respect des pr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3864) · bill's areas | religious freedom |
+| 30 Jun 2021 | contre | LAREM (at the vote) | [l'amendement n° 411 de Mme Genevard et les amendements identiques suivants à l'article 8 du projet de loi confortant le respect des princip…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3863) · bill's areas | religious freedom |
+| 29 Jun 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: to pass the text “l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 13 May 2020 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur…” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 21 Jan 2020 | contre | LAREM (at the vote) | [l'amendement n° 38 de M. Le Fur à l'article premier de la proposition de loi visant à lutter contre les contenus haineux sur internet (nouv…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2421) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 11 Dec 2019 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (texte de la commission mixte paritaire).; on:…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2348) · bill's areas | sex-based rights |
+| 11 Dec 2019 | pour | LAREM (at the vote) | [l'amendement n° 1 de M. Pradié à l'article 2 quinquies de la proposition de loi visant à agir contre les violences au sein de la famille (t…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2347) · bill's areas | sex-based rights |
+| 2 Oct 2019 | pour | LAREM (at the vote) | [l'article 3 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2108) · their vote meant: to adopt article 3 of the text “l'article 3 du projet de loi relatif à la bioéthique (première lecture).” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 24 Sep 2019 | contre | LAREM (at the vote) | [la motion de rejet préalable, déposée par Mme Emmanuelle Ménard, du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthiq…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2080) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 9 Jul 2019 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
+| 3 Jul 2019 | contre | LAREM (at the vote) | [la motion de renvoi en commission, déposée par M. Jean-Luc Mélenchon, de la proposition de loi visant à lutter contre la haine sur internet…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2025) · bill's areas | free speech and civil liberties |
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

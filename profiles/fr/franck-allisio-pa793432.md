@@ -22,13 +22,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 22 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 12 July 2022, last 5 June 2024); RN (first 22 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
-## Votes on our ground (25)
+## Votes on our ground (34)
 
-Recorded positions (25): “pour” 20, “contre” 4, “abstention” 1.
-By area (every vote): assisted dying: “pour” 20, “contre” 4, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 24 vote(s): with their party's majority 23, against it 1.
+Recorded positions (34): “pour” 23, “contre” 6, “abstention” 5.
+By area (every vote): abortion: “abstention” 4, “contre” 1, “pour” 1; assisted dying: “pour” 21, “contre” 4, “abstention” 1; free speech and civil liberties: “pour” 1; marriage and family: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 29 vote(s): with their party's majority 28, against it 1.
 With us or against us, on the 24 recorded vote(s) with a verdict: with us 23, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 19 May 2025 | pour | RN (at the vote) | [l'amendement n° 30 de M. Hetzel et l'amendement identique suivant à l'article 4 de la proposition de loi relative au droit à l'aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1866) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 30 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 May 2025 | contre | RN (at the vote) | [l'amendement n° 685 de Mme Blin et l'amendement identique suivant à l'article 4 de la proposition de loi relative au droit à l'aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1865) · **watched** · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (16)
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 52 of 220 sitting(s), 2024-07-20 to 2026-05-06.
-- **Commission des affaires étrangères**: attended 6 of 36 sitting(s), 2025-01-15 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 6 of 37 sitting(s), 2025-01-15 to 2026-11-10.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 7 sitting(s), 2025-03-11 to 2025-07-02.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission des affaires sociales**: attended 0 of 2 sitting(s), 2024-10-21 to 2024-10-21.

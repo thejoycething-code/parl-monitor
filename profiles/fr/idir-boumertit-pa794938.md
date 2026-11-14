@@ -17,20 +17,20 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 4 June 2024); LFI-NFP (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (172)
+## Votes on our ground (179)
 
-Recorded positions (172): “contre” 111, “pour” 42, “abstention” 19.
-By area (every vote): assisted dying: “contre” 102, “pour” 28, “abstention” 18; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 5, “pour” 4; marriage and family: “pour” 5, “contre” 3, “abstention” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 153 vote(s): with their party's majority 147, against it 6.
+Recorded positions (179): “contre” 113, “pour” 47, “abstention” 19.
+By area (every vote): abortion: “pour” 4, “contre” 1; assisted dying: “contre” 103, “pour” 28, “abstention” 18; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 5, “pour” 4; marriage and family: “pour” 6, “contre” 3, “abstention” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 160 vote(s): with their party's majority 154, against it 6.
 With us or against us, on the 82 recorded vote(s) with a verdict: with us 15, against us 67 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 5 Jun 2025 | pour | LFI-NFP (at the vote) | [l'amendement n° 36 de Mme Missoffe à l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2267) | marriage and family, tier 2 |
 | 5 Jun 2025 | pour | LFI-NFP (at the vote) | [l'article premier de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lectur…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2266) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 
-152 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+159 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -68,33 +68,31 @@ The latest 20:
 
 ## Committees and groups (8)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 30 October 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 11 November 2026).
 - **Cross-party groups:** **Racisme et discriminations raciales ou religieuses (Membre, since 19 December 2024)** (on our ground: the study group on racial and religious discrimination); Amiante (Membre, since 15 July 2025); Insertion professionnelle des jeunes (Membre, since 11 February 2025); Logement et écoconstruction (Membre, since 11 February 2025); Vie associative, éducation populaire et bénévolat (Membre, since 19 December 2024); Villes et banlieues (Membre, since 19 December 2024).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (15)
+## Declared interests (13)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
-| Activité professionnelle (cinq dernières années) | Mission locale de Lyon | Conseiller emploi formation | rémunéré | 2019-01 to 2022-08 |
-| Activité professionnelle (cinq dernières années) | Taekwondo St Fons Métropole | Educateur sportif | rémunéré | 2019-01 to 2022-06 |
-| Mandat électif | Conseiller municipal de Vénissieux |  | non rémunéré | 2022-07 to 2024-06 |
-| Mandat électif | Député |  | rémunéré | 2022-07 to 2024-06 |
-| Participation à un organe dirigeant | Bioforce | Membre de conseil d'administration | non rémunéré | 2019-08 to 2022-12 |
+| Activité professionnelle (cinq dernières années) | Mission locale de Lyon | Conseiller emploi formation | rémunéré | 2021-01 to 2022-08 |
+| Activité professionnelle (cinq dernières années) | Taekwondo St Fons Métropole | Educateur sportif | rémunéré | 2021-01 to 2022-06 |
+| Mandat électif | Conseiller municipal de Vénissieux |  | non rémunéré | 2022-07 to 2026-03 |
+| Mandat électif | Député |  | rémunéré | 2024-07 to now |
+| Mandat électif | Mairie de Vénissieux |  | non rémunéré | 2026-04 to now |
+| Participation à un organe dirigeant | Bioforce | Membre de conseil d'administration | non rémunéré | 2021-08 to 2022-12 |
 | Participation à un organe dirigeant | Cheurfa Toudja | Président | non rémunéré | 2021-01 to 2022-07 |
-| Participation à un organe dirigeant | Collège Alain | Membre du conseil d'administration | non rémunéré | 2020-07 to 2022-12 |
-| Participation à un organe dirigeant | Collège Elsa Triolet | Membre du conseil d'administration | non rémunéré | 2020-07 to 2022-12 |
-| Participation à un organe dirigeant | Collège Jules Michelet | Membre du conseil d'aministration | non rémunéré | 2020-07 to 2022-12 |
-| Participation à un organe dirigeant | Collège Paul Eluard | Membre du conseil d'administration | non rémunéré | 2019-08 to 2022-12 |
-| Participation à un organe dirigeant | Délégué au sein de la Mission Locale d accueil d orientation et d insertion sociale et professionnelle des jeunes de Vénissieux | Membre de conseil d'adminstration | non rémunéré | 2019-08 to 2020-06 |
-| Participation à un organe dirigeant | Fédération française de taekwondo | Membre du comité directeur | non rémunéré | 2019-08 to 2022-07 |
-| Participation à un organe dirigeant | Ligue régionale aura de taekwondo | Membre du comité directeur | non rémunéré | 2019-08 to 2022-07 |
-| Participation à un organe dirigeant | Lycée professionnel Hélène-Boucher | Membre du conseil d'administration | non rémunéré | 2019-08 to 2020-06 |
-| Participation à un organe dirigeant | MMIE | Membre du conseil d'administration | non rémunéré | 2019-08 to 2020-06 |
+| Participation à un organe dirigeant | Collège Alain | Membre du conseil d'administration | non rémunéré | 2021-07 to 2022-12 |
+| Participation à un organe dirigeant | Collège Elsa Triolet | Membre du conseil d'administration | non rémunéré | 2021-07 to 2022-12 |
+| Participation à un organe dirigeant | Collège Jules Michelet | Membre du conseil d'aministration | non rémunéré | 2021-07 to 2022-12 |
+| Participation à un organe dirigeant | Collège Paul Eluard | Membre du conseil d'administration | non rémunéré | 2021-08 to 2022-12 |
+| Participation à un organe dirigeant | Fédération française de taekwondo | Membre du comité directeur | non rémunéré | 2021-08 to 2022-07 |
+| Participation à un organe dirigeant | Ligue régionale aura de taekwondo | Membre du comité directeur | non rémunéré | 2021-08 to 2022-07 |
 
-From the declaration lodged with the HATVP on 26 April 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/boumertit-idir-24344).
+From the declaration lodged with the HATVP on 9 September 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/boumertit-idir-24344).
 
 The register's own words; nothing here is a judgement of the interest.
 
@@ -102,8 +100,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission des affaires culturelles et de l'éducation**: attended 76 of 203 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission des affaires sociales**: attended 3 of 6 sitting(s), 2025-01-14 to 2025-01-29.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 3 of 4 sitting(s), 2026-05-06 to 2026-11-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 3 sitting(s), 2024-10-29 to 2024-11-06.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 3 of 3 sitting(s), 2026-05-06 to 2026-05-20.
 - **Commission des affaires économiques**: attended 0 of 2 sitting(s), 2026-05-27 to 2026-05-27.
 - **Commission des affaires étrangères**: attended 1 of 2 sitting(s), 2026-10-21 to 2026-11-04.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 1 sitting(s), 2026-06-16 to 2026-06-16.

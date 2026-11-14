@@ -17,22 +17,22 @@ Group spells, as the source dates them: RE (23 July 2022 to 9 June 2024); NI (8 
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 14 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: NI (first 23 July 2022, last 23 July 2022); RE (first 25 July 2022, last 5 June 2024); EPR (first 14 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (97)
+## Votes on our ground (120)
 
-Recorded positions (97): “contre” 73, “pour” 23, “abstention” 1.
-By area (every vote): abortion: “pour” 3; assisted dying: “pour” 5, “abstention” 1, “contre” 1; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 35, “pour” 8; religious freedom: “contre” 15, “pour” 1; marriage and family: “contre” 20; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 96 vote(s): with their party's majority 96, against it 0.
+Recorded positions (120): “contre” 89, “pour” 30, “abstention” 1.
+By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 12, “pour” 6, “abstention” 1; sex-based rights: “pour” 5, “contre” 4; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 35, “pour” 9; religious freedom: “contre” 15, “pour” 1; marriage and family: “contre” 20; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 119 vote(s): with their party's majority 119, against it 0.
 With us or against us, on the 25 recorded vote(s) with a verdict: with us 6, against us 19 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 93 de Mme Belluco après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5182) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 98 de Mme Belluco après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5181) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+100 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (13)
 
@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 79 of 167 sitting(s) (70 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 79 of 169 sitting(s) (72 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 6 of 63 sitting(s), 2025-11-25 to 2026-04-27.
 - **Commission des affaires étrangères**: attended 6 of 21 sitting(s) (14 excused or with a reason given), 2024-11-20 to 2026-01-14.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 12 of 19 sitting(s) (6 excused or with a reason given), 2026-09-16 to 2026-10-01.

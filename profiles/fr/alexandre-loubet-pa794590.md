@@ -23,13 +23,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 9 October 2024, last 12 November 2026).
 
-## Votes on our ground (61)
+## Votes on our ground (75)
 
-Recorded positions (61): “contre” 46, “pour” 13, “abstention” 2.
-By area (every vote): abortion: “contre” 1; assisted dying: “pour” 8, “contre” 6, “abstention” 1; religious freedom: “contre” 5, “pour” 1; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “contre” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 59 vote(s): with their party's majority 59, against it 0.
+Recorded positions (75): “contre” 48, “pour” 24, “abstention” 3.
+By area (every vote): abortion: “pour” 4, “contre” 2, “abstention” 1; assisted dying: “pour” 8, “contre” 6, “abstention” 1; sex-based rights: “pour” 6; free speech and civil liberties: “pour” 1; religious freedom: “contre” 5, “pour” 1; marriage and family: “contre” 34, “pour” 3; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 72 vote(s): with their party's majority 72, against it 0.
 With us or against us, on the 14 recorded vote(s) with a verdict: with us 14, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 22 Jan 2026 | contre | RN (at the vote) | [l'amendement n° 2 de M. Le Gall et l'amendement identique suivant à l'article unique de la proposition de résolution européenne visant à in…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5091) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 22 Jan 2026 | contre | RN (at the vote) | [l'amendement n° 1 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5090) | religious freedom, tier 2 |
 
-41 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+55 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (14)
 
@@ -95,7 +95,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 86 of 277 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires économiques**: attended 88 of 279 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 54 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission des affaires européennes**: attended 5 of 25 sitting(s), 2024-10-02 to 2025-04-08.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 1 of 11 sitting(s), 2024-11-07 to 2025-04-08.

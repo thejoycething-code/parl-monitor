@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2024, last 4 November 2026).
+- Recorded at votes in the store: DEM (first 11 July 2022, last 6 June 2024); DEM (first 9 October 2024, last 10 November 2026).
 
-## Votes on our ground (141)
+## Votes on our ground (154)
 
-Recorded positions (141): “pour” 67, “contre” 66, “abstention” 8.
-By area (every vote): abortion: “pour” 3, “contre” 1; assisted dying: “pour” 52, “contre” 22, “abstention” 7; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 30, “pour” 10, “abstention” 1; religious freedom: “contre” 13; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 132 vote(s): with their party's majority 79, against it 53.
+Recorded positions (154): “pour” 74, “contre” 70, “abstention” 10.
+By area (every vote): abortion: “pour” 6, “contre” 4, “abstention” 1; assisted dying: “pour” 55, “contre” 23, “abstention” 8; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 30, “pour” 11, “abstention” 1; religious freedom: “contre” 13; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 143 vote(s): with their party's majority 87, against it 56.
 With us or against us, on the 83 recorded vote(s) with a verdict: with us 59, against us 24 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 24 Feb 2026 | pour | DEM (at the vote) | [l'amendement n° 393 de Mme Gruet et les amendements identiques suivants à l'article 17 (examen prioritaire) de la proposition de loi relati…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5701) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 393 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | DEM (at the vote) | [l'amendement n° 1587 de Mme Besse à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxièm…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5700) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 1587 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-121 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+134 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (12)
 
@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 81 of 268 sitting(s), 2024-07-20 to 2026-11-04.
+- **Commission des affaires économiques**: attended 81 of 270 sitting(s), 2024-07-20 to 2026-11-10.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 4 of 11 sitting(s), 2025-02-11 to 2026-05-13.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2025-05-14 to 2026-01-07.
 - **Commission des affaires sociales**: attended 0 of 1 sitting(s), 2026-05-06 to 2026-05-06.

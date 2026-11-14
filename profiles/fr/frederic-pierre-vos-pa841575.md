@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (4)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 7 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse (Membre titulaire, since 19 June 2025).
+- **Committees:** Commission des affaires économiques (Membre, since 10 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse (Membre titulaire, since 19 June 2025).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 20 September 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 50 of 165 sitting(s) (4 excused or with a reason given), 2024-10-23 to 2026-11-04.
+- **Commission des affaires économiques**: attended 50 of 166 sitting(s) (4 excused or with a reason given), 2024-10-23 to 2026-11-10.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 30 of 54 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2025-09-24.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 0 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 2 of 32 sitting(s) (2 excused or with a reason given), 2024-10-03 to 2026-10-13.

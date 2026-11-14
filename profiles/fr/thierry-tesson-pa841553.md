@@ -82,12 +82,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission de la défense nationale et des forces armées**: attended 66 of 124 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-04-01.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 23 of 56 sitting(s), 2025-03-05 to 2025-07-10.
+- **Commission des affaires culturelles et de l'éducation**: attended 32 of 55 sitting(s), 2025-10-15 to 2026-11-10.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 1 of 54 sitting(s), 2025-06-18 to 2025-11-27.
-- **Commission des affaires culturelles et de l'éducation**: attended 31 of 53 sitting(s), 2025-10-15 to 2026-11-04.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 6 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 1 of 43 sitting(s), 2025-03-20 to 2025-07-09.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 1 of 41 sitting(s), 2026-06-17 to 2026-10-14.
-- **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 17 sitting(s), 2024-10-03 to 2026-10-13.
+- **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 18 sitting(s), 2024-10-03 to 2026-11-10.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 6 of 14 sitting(s), 2026-06-09 to 2026-11-04.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 9 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s), 2024-11-05 to 2024-11-19.

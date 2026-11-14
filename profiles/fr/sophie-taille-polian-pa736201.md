@@ -21,13 +21,13 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 7 June 2024); ECOS (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (226)
+## Votes on our ground (267)
 
-Recorded positions (226): “contre” 148, “pour” 73, “abstention” 5.
-By area (every vote): assisted dying: “contre” 141, “pour” 48, “abstention” 3; free speech and civil liberties: “pour” 4, “contre” 3; religious freedom: “abstention” 1, “contre” 1; marriage and family: “pour” 20, “contre” 3, “abstention” 1; prostitution and trafficking: “contre” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 221 vote(s): with their party's majority 220, against it 1.
+Recorded positions (267): “contre” 172, “pour” 89, “abstention” 6.
+By area (every vote): abortion: “pour” 4, “contre” 3; assisted dying: “contre” 162, “pour” 59, “abstention” 4; free speech and civil liberties: “pour” 4, “contre” 3; religious freedom: “abstention” 1, “contre” 1; marriage and family: “pour” 21, “contre” 3, “abstention” 1; prostitution and trafficking: “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 257 vote(s): with their party's majority 254, against it 3.
 With us or against us, on the 178 recorded vote(s) with a verdict: with us 12, against us 166 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 24 Feb 2026 | contre | ECOS (at the vote) | [le sous-amendement n° 2187 de M. Bentz à l'amendement n° 261 de M. Valletoux à l'article 17 (examen prioritaire) de la proposition de loi r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5703) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | ECOS (at the vote) | [le sous-amendement n° 2163 de M. Bazin et les sous-amendements identiques suivants à l'amendement n° 261 de M. Valletoux à l'article 17 (ex…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5702) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-206 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+247 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -86,9 +86,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 81 of 194 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 82 of 196 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires européennes**: attended 10 of 64 sitting(s), 2024-10-02 to 2026-11-10.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 33 of 64 sitting(s), 2025-11-12 to 2026-04-27.
-- **Commission des affaires européennes**: attended 10 of 63 sitting(s), 2024-10-02 to 2026-11-04.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 7 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Commission des affaires sociales**: attended 21 of 31 sitting(s), 2024-11-06 to 2026-10-27.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 15 of 18 sitting(s), 2024-10-17 to 2026-10-29.

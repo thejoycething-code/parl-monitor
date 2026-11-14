@@ -17,20 +17,20 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR -
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: GDR-NUPES (first 19 July 2022, last 3 June 2024); GDR (first 8 October 2024, last 12 November 2026).
 
-## Votes on our ground (25)
+## Votes on our ground (29)
 
-Recorded positions (25): “contre” 13, “pour” 10, “abstention” 2.
-By area (every vote): assisted dying: “contre” 12, “pour” 4, “abstention” 2; free speech and civil liberties: “pour” 1; marriage and family: “pour” 4, “contre” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 18 vote(s): with their party's majority 17, against it 1.
+Recorded positions (29): “contre” 14, “pour” 13, “abstention” 2.
+By area (every vote): abortion: “pour” 3, “contre” 1; assisted dying: “contre” 12, “pour” 4, “abstention” 2; free speech and civil liberties: “pour” 1; marriage and family: “pour” 4, “contre” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 22 vote(s): with their party's majority 21, against it 1.
 With us or against us, on the 18 recorded vote(s) with a verdict: with us 5, against us 13 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 26 Jun 2025 | pour | GDR (at the vote) | [l'amendement de suppression n° 1 de M. Christophle et les amendements identiques suivants à l'article 1er A de la proposition de loi visant…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2709) | marriage and family, tier 2 |
 | 5 Jun 2025 | pour | GDR (at the vote) | [l'ensemble de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2272) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 
-5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+9 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 
@@ -86,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 26 of 132 sitting(s) (97 excused or with a reason given), 2024-07-20 to 2026-11-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 26 of 133 sitting(s) (98 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Délégation aux outre-mer**: attended 1 of 23 sitting(s), 2024-10-02 to 2026-10-29.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 7 sitting(s), 2025-02-05 to 2026-07-02.
 - **PO853879**: attended 1 of 5 sitting(s), 2024-12-17 to 2025-06-24.

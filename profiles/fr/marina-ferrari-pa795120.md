@@ -16,19 +16,19 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 8 October 2024, last 12 November 2025).
+- Recorded at votes in the store: DEM (first 11 July 2022, last 7 February 2024); DEM (first 8 October 2024, last 12 November 2025).
 
-## Votes on our ground (123)
+## Votes on our ground (132)
 
-Recorded positions (123): “contre” 91, “pour” 28, “abstention” 2, “nonVotant” 2.
-By area (every vote): abortion: “nonVotant” 1; assisted dying: “contre” 53, “pour” 25, “abstention” 2; free speech and civil liberties: “contre” 1, “pour” 1; marriage and family: “contre” 37, “pour” 2; surrogacy and embryology: “nonVotant” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 117 vote(s): with their party's majority 110, against it 7.
+Recorded positions (132): “contre” 94, “pour” 34, “abstention” 2, “nonVotant” 2.
+By area (every vote): abortion: “pour” 4, “contre” 3, “nonVotant” 1; assisted dying: “contre” 53, “pour” 26, “abstention” 2; free speech and civil liberties: “pour” 2, “contre” 1; marriage and family: “contre” 37, “pour” 2; surrogacy and embryology: “nonVotant” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 126 vote(s): with their party's majority 119, against it 7.
 With us or against us, on the 59 recorded vote(s) with a verdict: with us 17, against us 42 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 26 Jun 2025 | contre | DEM (at the vote) | [l'amendement n° 17 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renforcer les prérogatives des officiers de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2728) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | DEM (at the vote) | [le sous-amendement n° 185 de M. Taché à l'amendement n° 17 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renf…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2727) | marriage and family, tier 2 |
 
-103 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+112 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

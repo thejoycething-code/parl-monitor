@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NF
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 30 October 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 11 November 2026).
 - **Cross-party groups:** **Enseignement privé (Membre, since 20 February 2025)** (on our ground: the study group on independent schools); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 20 February 2025); Insertion professionnelle des jeunes (Membre, since 20 February 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 20 February 2025).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 20 September 2024)** (on our ground: the children's rights delegation).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).

@@ -17,9 +17,9 @@ Group spells, as the source dates them: Dem (10 November 2022 to 9 June 2024); N
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -27,13 +27,13 @@ Group spells, as the source dates them: Dem (10 November 2022 to 9 June 2024); N
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 22 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DEM (first 14 November 2022, last 7 June 2024); DEM (first 22 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (639)
+## Votes on our ground (755)
 
-Recorded positions (639): “contre” 538, “pour” 90, “abstention” 11.
-By area (every vote): abortion: “contre” 3, “pour” 3; assisted dying: “contre” 462, “pour” 74, “abstention” 9; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 17, “pour” 6, “abstention” 1; religious freedom: “contre” 16, “pour” 1; marriage and family: “contre” 38, “pour” 2; surrogacy and embryology: “abstention” 1, “contre” 1; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 621 vote(s): with their party's majority 607, against it 14.
+Recorded positions (755): “contre” 626, “pour” 116, “abstention” 13.
+By area (every vote): abortion: “pour” 7, “contre” 6; assisted dying: “contre” 545, “pour” 92, “abstention” 11; sex-based rights: “contre” 3, “pour” 3; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 17, “pour” 8, “abstention” 1; religious freedom: “contre” 16, “pour” 1; marriage and family: “contre” 38, “pour” 3; surrogacy and embryology: “abstention” 1, “contre” 1; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 732 vote(s): with their party's majority 713, against it 19.
 With us or against us, on the 472 recorded vote(s) with a verdict: with us 60, against us 412 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,7 @@ The latest 20:
 | 26 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 1216 de Mme Joncour et l'amendement identique suivant à l'article 6 de la proposition de loi relative au droit à l'aide à m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7666) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | abstention | DEM (at the vote) | [l'amendement n° 59 de M. Hetzel à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7665) · **watched** | assisted dying, tier 1 |
 
-619 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+735 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -92,14 +92,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 88 of 129 sitting(s) (1 excused or with a reason given), 2024-12-10 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 89 of 131 sitting(s) (1 excused or with a reason given), 2024-12-10 to 2026-11-10.
 - **Commission des affaires sociales**: attended 43 of 54 sitting(s), 2025-02-05 to 2026-02-05.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 34 of 52 sitting(s) (2 excused or with a reason given), 2025-06-24 to 2026-02-11.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 1 of 33 sitting(s), 2026-01-06 to 2026-06-02.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 11 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Commission des affaires étrangères**: attended 14 of 21 sitting(s), 2024-10-23 to 2025-01-22.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 10 of 20 sitting(s), 2026-09-07 to 2026-10-01.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 4 of 15 sitting(s), 2026-07-21 to 2026-11-03.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 4 of 17 sitting(s), 2026-07-21 to 2026-11-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 5 sitting(s), 2025-04-02 to 2026-10-28.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 4 of 5 sitting(s) (1 excused or with a reason given), 2026-01-21 to 2026-03-26.
 - **Commission de la défense nationale et des forces armées**: attended 4 of 4 sitting(s), 2024-11-13 to 2026-04-21.

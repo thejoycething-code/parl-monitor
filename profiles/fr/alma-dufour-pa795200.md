@@ -19,19 +19,19 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 4 June 2024); LFI-NFP (first 8 October 2024, last 4 November 2026).
 
-## Votes on our ground (182)
+## Votes on our ground (205)
 
-Recorded positions (182): “contre” 128, “pour” 52, “abstention” 2.
-By area (every vote): abortion: “pour” 2; assisted dying: “contre” 124, “pour” 40, “abstention” 2; sex-based rights: “contre” 2; free speech and civil liberties: “contre” 1; religious freedom: “pour” 10, “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 180 vote(s): with their party's majority 180, against it 0.
+Recorded positions (205): “contre” 140, “pour” 63, “abstention” 2.
+By area (every vote): abortion: “pour” 7, “contre” 2; assisted dying: “contre” 134, “pour” 40, “abstention” 2; sex-based rights: “pour” 6, “contre” 2; free speech and civil liberties: “contre” 1; religious freedom: “pour” 10, “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 203 vote(s): with their party's majority 203, against it 0.
 With us or against us, on the 152 recorded vote(s) with a verdict: with us 18, against us 134 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 22 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 384 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7453) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 383 de Mme Gruet et l'amendement identique suivant à l'article 2 de la proposition de loi relative au droit à l'aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7452) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-162 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+185 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 

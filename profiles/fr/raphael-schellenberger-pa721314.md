@@ -22,16 +22,16 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 22 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LR (first 4 July 2017, last 8 February 2022); LR (first 11 July 2022, last 5 June 2024); NI (first 22 October 2024, last 10 November 2026).
 
-## Votes on our ground (13)
+## Votes on our ground (48)
 
-Recorded positions (13): “contre” 6, “pour” 5, “abstention” 2.
-By area (every vote): assisted dying: “contre” 6, “pour” 5, “abstention” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 8, against it 3.
+Recorded positions (48): “pour” 23, “contre” 18, “abstention” 7.
+By area (every vote): abortion: “contre” 3, “pour” 3, “abstention” 1; assisted dying: “contre” 6, “pour” 5, “abstention” 2; sex-based rights: “pour” 4; parental rights and education: “pour” 3, “abstention” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “pour” 4, “abstention” 2, “contre” 1; marriage and family: “abstention” 1; surrogacy and embryology: “contre” 7, “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 39 vote(s): with their party's majority 35, against it 4.
 With us or against us, on the 11 recorded vote(s) with a verdict: with us 9, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -48,6 +48,15 @@ Every vote:
 | 21 May 2025 | pour | NI (at the vote) | [l'amendement n° 1404 de M. Frappé à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1915) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 1404 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 21 May 2025 | pour | NI (at the vote) | [l'amendement n° 1189 de M. Bentz et l'amendement identique suivant à l'article 5 de la proposition de loi relative au droit à l'aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1914) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 1189 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 21 May 2025 | pour | NI (at the vote) | [l'amendement n° 1942 de Mme Pollet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1913) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 1942 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 30 Jan 2024 | pour | LR (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 24 Jan 2024 | contre | LR (at the vote) | [l'amendement de suppression n° 1 de M. Breton et les amendements identiques suivants à l'article unique du projet de loi constitutionnelle…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3248) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 24 Nov 2022 | pour | LR (at the vote) | [l'amendement n° 231 de rédaction globale de M. Balanant et l'amendement identique suivant à l'article unique de la proposition de loi const…](https://www.assemblee-nationale.fr/dyn/16/scrutins/628) · **against their party's majority** (derived from the roll call) · their vote meant: to adopt amendment 231 to the text “l'amendement n° 231 de rédaction globale de M. Balanant et l'amendement identique suivant…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 24 Nov 2022 | abstention | LR (at the vote) | [le sous-amendement n° 588 de Mme Battistel à l'amendement n° 231 de rédaction globale de M. Balanant et à l'amendement identique suivant à…](https://www.assemblee-nationale.fr/dyn/16/scrutins/627) | abortion, tier 1 |
+| 26 Jan 2022 | abstention | LR (at the vote) | [l'ensemble de la proposition de loi pour garantir l'égalité et la liberté dans l'attribution et le choix du nom (première lecture).; on: Ga…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4351) · bill's areas | marriage and family |
+| 18 Jan 2022 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à encourager l'usage du contrôle parental sur certains équipements et services vendus en France…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4328) | parental rights and education, tier 2 |
+| 18 Jan 2022 | pour | LR (at the vote) | [l'amendement n° 10 (rect.) de Mme Ressiguier à l'article 3 de la proposition de loi visant à encourager l'usage du contrôle parental sur ce…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4327) | parental rights and education, tier 2 |
+
+28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (21)
 
@@ -93,7 +102,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 47 of 143 sitting(s) (51 excused or with a reason given), 2024-07-20 to 2026-11-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 47 of 144 sitting(s) (51 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 3 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.

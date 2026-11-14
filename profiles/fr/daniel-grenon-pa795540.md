@@ -22,13 +22,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 15 October 2024, last 4 November 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); NI (first 15 October 2024, last 4 November 2026).
 
-## Votes on our ground (88)
+## Votes on our ground (113)
 
-Recorded positions (88): “pour” 54, “contre” 30, “abstention” 4.
-By area (every vote): assisted dying: “pour” 54, “contre” 30, “abstention” 3; free speech and civil liberties: “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 55 vote(s): with their party's majority 40, against it 15.
+Recorded positions (113): “pour” 70, “contre” 36, “abstention” 7.
+By area (every vote): abortion: “abstention” 1; assisted dying: “pour” 64, “contre” 35, “abstention” 5; sex-based rights: “pour” 6; free speech and civil liberties: “abstention” 1; marriage and family: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 77 vote(s): with their party's majority 62, against it 15.
 With us or against us, on the 55 recorded vote(s) with a verdict: with us 43, against us 12 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 18 Feb 2026 | contre | NI (at the vote) | [l'article premier de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5513) · **watched** · **with us** (confirmed reading) · their vote meant: rejected the first article of the assisted dying bill at second reading (read by the free session judge) | assisted dying, tier 1 |
 | 18 Feb 2026 | pour | NI (at the vote) | [l'amendement n° 511 de Mme Mansouri à l'article premier de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; o…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5512) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 511 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-68 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+93 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 

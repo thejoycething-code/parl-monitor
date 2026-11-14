@@ -1,0 +1,49 @@
+# Franck Marlin
+
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `PA2086`
+
+## Length of service
+
+- **Last period ended:** 4 August 2020
+- **Periods:** at least from 19 June 2002 to 4 August 2020 (Assemblée nationale; legislature 12, 13, 14, 15)
+- **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: UMP (25 June 2002 to 19 June 2007); NI (20 June 2007 to 26 June 2007); UMP (27 June 2007 to 19 June 2012); UMP (26 June 2012 to 1 June 2015); Les Républicains (2 June 2015 to 20 June 2017); NI (21 June 2017 to 26 June 2017); LR (27 June 2017 to 4 August 2020).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: UMP (first 9 April 2013, last 9 April 2013); LES-REP (first 26 January 2016, last 11 October 2016); LR (first 4 July 2017, last 15 July 2020).
+
+## Votes on our ground (4)
+
+Recorded positions (4): “contre” 2, “pour” 2.
+By area (every vote): sex-based rights: “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; surrogacy and embryology: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 13 May 2020 | contre | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 15 Oct 2019 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
+| 15 Oct 2019 | contre | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 9 Jul 2019 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 5 Dec 2018 | [Suppression des allocations familiales à toute personne ayant la garde de mineurs délinquants](https://www.assemblee-nationale.fr/dyn/15/dossiers/suppression_allocations_familiales_parents_mineurs_delinquants) | DLR5L15N37040 | first author (initiator of the dossier) | marriage and family |
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

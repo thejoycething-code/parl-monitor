@@ -26,13 +26,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 14 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 16 April 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 5 June 2024); RN (first 14 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 16 April 2026).
 
-## Votes on our ground (387)
+## Votes on our ground (417)
 
-Recorded positions (387): “pour” 286, “contre” 90, “abstention” 11.
-By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 280, “contre” 52, “abstention” 10; sex-based rights: “contre” 1; free speech and civil liberties: “contre” 2, “abstention” 1, “pour” 1; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 20; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 376 vote(s): with their party's majority 374, against it 2.
+Recorded positions (417): “pour” 311, “contre” 94, “abstention” 12.
+By area (every vote): abortion: “pour” 4, “contre” 2, “abstention” 1; assisted dying: “pour” 295, “contre” 54, “abstention” 10; sex-based rights: “pour” 6, “contre” 1; free speech and civil liberties: “contre” 2, “pour” 2, “abstention” 1; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 21; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 405 vote(s): with their party's majority 403, against it 2.
 With us or against us, on the 314 recorded vote(s) with a verdict: with us 296, against us 18 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 43 de M. Hetzel à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7561) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 43 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 42 de M. Hetzel et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7560) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 42 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-367 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+397 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (12)
 
@@ -89,10 +89,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 156 of 326 sitting(s), 2024-07-20 to 2026-11-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 156 of 328 sitting(s), 2024-07-20 to 2026-11-12.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 12 of 32 sitting(s), 2025-03-25 to 2025-09-04.
-- **Comité d'évaluation et de contrôle des politiques publiques**: attended 5 of 17 sitting(s), 2024-10-03 to 2026-10-13.
-- **Commission des affaires européennes**: attended 4 of 8 sitting(s), 2026-02-18 to 2026-11-04.
+- **Comité d'évaluation et de contrôle des politiques publiques**: attended 5 of 18 sitting(s), 2024-10-03 to 2026-11-10.
+- **Commission des affaires européennes**: attended 4 of 9 sitting(s), 2026-02-18 to 2026-11-10.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 4 of 4 sitting(s), 2026-03-31 to 2026-04-01.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-10-08 to 2025-10-08.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-04-08 to 2026-04-08.

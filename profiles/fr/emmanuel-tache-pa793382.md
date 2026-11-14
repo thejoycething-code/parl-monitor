@@ -24,13 +24,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 15 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RN (first 11 July 2022, last 4 June 2024); RN (first 15 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (263)
+## Votes on our ground (289)
 
-Recorded positions (263): “pour” 202, “contre” 53, “abstention” 8.
-By area (every vote): assisted dying: “pour” 194, “contre” 20, “abstention” 7; free speech and civil liberties: “pour” 3, “abstention” 1; marriage and family: “contre” 33, “pour” 2; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 255 vote(s): with their party's majority 255, against it 0.
+Recorded positions (289): “pour” 222, “contre” 56, “abstention” 11.
+By area (every vote): abortion: “pour” 3, “abstention” 2, “contre” 1; assisted dying: “pour” 205, “contre” 21, “abstention” 8; sex-based rights: “pour” 6; free speech and civil liberties: “pour” 3, “abstention” 1; marriage and family: “contre” 34, “pour” 2; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 278 vote(s): with their party's majority 278, against it 0.
 With us or against us, on the 206 recorded vote(s) with a verdict: with us 204, against us 2 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 27 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 1197 (rect.) de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; o…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7771) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1197 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 935 de M. Juvin à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7770) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 935 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-243 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+269 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (9)
 

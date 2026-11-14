@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 12 July 2022, last 6 June 2024); RN (first 9 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
-## Votes on our ground (299)
+## Votes on our ground (329)
 
-Recorded positions (299): “pour” 175, “contre” 95, “abstention” 29.
-By area (every vote): abortion: “abstention” 1, “contre” 1; assisted dying: “pour” 160, “contre” 44, “abstention” 26; sex-based rights: “abstention” 1; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 4, “contre” 3; religious freedom: “contre” 12, “pour” 2; marriage and family: “contre” 35, “pour” 6; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 270 vote(s): with their party's majority 265, against it 5.
+Recorded positions (329): “pour” 193, “contre” 103, “abstention” 33.
+By area (every vote): abortion: “abstention” 3, “contre” 3, “pour” 2; assisted dying: “pour” 170, “contre” 49, “abstention” 28; sex-based rights: “pour” 6, “abstention” 1; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 4, “contre” 3; religious freedom: “contre” 12, “pour” 2; marriage and family: “contre” 36, “pour” 6; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 296 vote(s): with their party's majority 287, against it 9.
 With us or against us, on the 147 recorded vote(s) with a verdict: with us 135, against us 12 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 27 Jun 2026 | contre | RN (at the vote) | [l'article 16 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7802) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 789 de Mme Blin et l'amendement identique suivant de suppression de l'article 16 de la proposition de loi relative au droit…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7801) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 789 (to delete the provision) to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-279 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+309 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 62 of 100 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-05-13.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 39 of 80 sitting(s) (7 excused or with a reason given), 2025-10-02 to 2026-11-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 39 of 81 sitting(s) (7 excused or with a reason given), 2025-10-02 to 2026-11-10.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 40 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Délégation aux droits des enfants**: attended 20 of 38 sitting(s), 2024-10-02 to 2026-11-04.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 18 of 27 sitting(s), 2024-10-31 to 2025-04-01.

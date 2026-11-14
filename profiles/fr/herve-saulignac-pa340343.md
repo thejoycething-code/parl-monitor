@@ -18,18 +18,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); NG (2
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 27 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: NG (first 4 July 2017, last 31 July 2018); SOC (first 18 September 2018, last 8 February 2022); SOC (first 12 July 2022, last 12 March 2024); SOC-A (first 20 October 2023, last 4 June 2024); SOC (first 8 October 2024, last 27 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (240)
+## Votes on our ground (353)
 
-Recorded positions (240): “contre” 195, “pour” 41, “abstention” 4.
-By area (every vote): assisted dying: “contre” 192, “pour” 35, “abstention” 4; sex-based rights: “pour” 2; free speech and civil liberties: “contre” 2, “pour” 2; religious freedom: “contre” 1, “pour” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 236 vote(s): with their party's majority 232, against it 4.
+Recorded positions (353): “contre” 226, “pour” 114, “abstention” 13.
+By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “contre” 200, “pour” 40, “abstention” 4; conversion practices: “pour” 1; sex-based rights: “pour” 7; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 5, “abstention” 3, “pour” 2; religious freedom: “pour” 12, “abstention” 5, “contre” 5; marriage and family: “pour” 1; surrogacy and embryology: “pour” 48, “contre” 15, “abstention” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 308 vote(s): with their party's majority 302, against it 6.
 With us or against us, on the 220 recorded vote(s) with a verdict: with us 11, against us 209 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 27 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 1203 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7779) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 1376 de M. de Lépinau à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on:…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7778) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-220 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+333 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -65,9 +65,9 @@ The latest 20:
 |---|---|---|---|---|
 | 16 Sep 2025 | [Supprimer le délai de carence applicable aux arrêts maladie consécutifs à une interruption volontaire de grossesse](https://www.assemblee-nationale.fr/dyn/17/dossiers/supprimer_delai_carence_ivg_17e) | DLR5L17N52772 | first author (initiator of the dossier) | abortion |
 
-## Committees and groups (11)
+## Committees and groups (12)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 21 May 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi portant reconnaissance par la Nation et réparation des préjudices subis par les personnes condamnées pour homosexualité entre 1942 et 1982 (Membre titulaire, since 14 January 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi portant reconnaissance par la Nation et réparation des préjudices subis par les personnes condamnées pour homosexualité entre 1942 et 1982 (Rapporteur, since 15 January 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Vice-Président, since 8 April 2025).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 21 May 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi portant reconnaissance par la Nation et réparation des préjudices subis par les personnes condamnées pour homosexualité entre 1942 et 1982 (Membre titulaire, since 14 January 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi portant reconnaissance par la Nation et réparation des préjudices subis par les personnes condamnées pour homosexualité entre 1942 et 1982 (Rapporteur, since 15 January 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (Membre suppléant, since 13 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Vice-Président, since 8 April 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Mission d'information sur l’évaluation de la mise en œuvre de la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic (Membre, since 8 January 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 112 of 193 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 113 of 195 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 15 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 4 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 7 of 10 sitting(s), 2026-06-23 to 2026-07-15.

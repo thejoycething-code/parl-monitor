@@ -52,7 +52,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 33 of 59 sitting(s), 2026-04-07 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 33 of 61 sitting(s), 2026-04-07 to 2026-11-10.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 14 sitting(s), 2026-06-09 to 2026-11-04.
 - **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2026-10-06 to 2026-10-06.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-10-23 to 2026-10-23.

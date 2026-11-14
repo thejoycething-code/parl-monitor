@@ -18,19 +18,19 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: HOR (first 11 July 2022, last 7 June 2024); HOR (first 9 October 2024, last 10 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (379)
+## Votes on our ground (484)
 
-Recorded positions (379): “contre” 233, “pour” 141, “abstention” 5.
-By area (every vote): abortion: “abstention” 1, “contre” 1; assisted dying: “contre” 216, “pour” 138, “abstention” 4; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “contre” 13; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 358 vote(s): with their party's majority 330, against it 28.
+Recorded positions (484): “contre” 314, “pour” 165, “abstention” 5.
+By area (every vote): abortion: “pour” 5, “contre” 2, “abstention” 1; assisted dying: “contre” 294, “pour” 155, “abstention” 4; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 4, “pour” 3; religious freedom: “contre” 13; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 451 vote(s): with their party's majority 423, against it 28.
 With us or against us, on the 232 recorded vote(s) with a verdict: with us 92, against us 140 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 24 Jun 2026 | pour | HOR (at the vote) | [l'amendement n° 407 de Mme Gruet et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7533) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 407 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | HOR (at the vote) | [l'amendement n° 402 de Mme Gruet et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7524) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 402 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-359 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+464 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 
@@ -103,7 +103,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 154 of 228 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires sociales**: attended 155 of 229 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 1 of 44 sitting(s), 2025-07-09 to 2025-12-10.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 4 of 41 sitting(s) (10 excused or with a reason given), 2026-06-17 to 2026-10-14.
 - **PO847238**: attended 2 of 33 sitting(s) (1 excused or with a reason given), 2024-10-09 to 2026-07-08.

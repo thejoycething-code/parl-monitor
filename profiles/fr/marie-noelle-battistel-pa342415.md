@@ -17,21 +17,21 @@ Group spells, as the source dates them: NI (7 June 2010 to 14 June 2010); S.R.C.
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: SRC (first 20 May 2014, last 16 February 2016); NG (first 4 July 2017, last 31 July 2018); SOC (first 14 September 2018, last 23 February 2022); SOC (first 11 July 2022, last 13 March 2024); SOC-A (first 24 October 2023, last 7 June 2024); SOC (first 8 October 2024, last 4 November 2026).
 
-## Votes on our ground (739)
+## Votes on our ground (958)
 
-Recorded positions (739): “contre” 606, “pour” 129, “abstention” 4.
-By area (every vote): abortion: “pour” 5; assisted dying: “contre” 605, “pour” 119, “abstention” 4; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 2; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “contre” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 734 vote(s): with their party's majority 727, against it 7.
+Recorded positions (958): “contre” 698, “pour” 249, “abstention” 11.
+By area (every vote): abortion: “pour” 24, “contre” 7, “abstention” 1; assisted dying: “contre” 665, “pour” 179, “abstention” 5; sex-based rights: “pour” 2; parental rights and education: “abstention” 1, “pour” 1; free speech and civil liberties: “pour” 2, “abstention” 1; religious freedom: “abstention” 2, “contre” 2, “pour” 2; marriage and family: “pour” 1; surrogacy and embryology: “pour” 37, “contre” 23, “abstention” 1; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 913 vote(s): with their party's majority 906, against it 7.
 With us or against us, on the 668 recorded vote(s) with a verdict: with us 24, against us 644 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,11 +59,11 @@ The latest 20:
 | 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 922 de M. Juvin à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7719) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 456 de Mme Gruet à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7718) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-719 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+938 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (17)
+## Committees and groups (18)
 
-- **Committees:** Commission des affaires étrangères (Membre, since 7 November 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 13 November 2026); Commission des affaires économiques (Vice-président, since 13 November 2026).
 - **Cross-party groups:** Déserts médicaux et accès aux soins (Membre, since 30 January 2025); Eau et biodiversité (Membre, since 30 January 2025); Élevage et pastoralisme (Membre, since 19 December 2024); Énergies durables et hydrogène (Membre, since 19 December 2024); Groupe d'études à vocation internationale Taïwan (Membre, since 28 January 2025); Groupe d'études à vocation internationale Taïwan (Président, since 30 January 2025); Montagne (Co-Président, since 28 January 2025); Montagne (Membre, since 19 December 2024); Ouïghours (Membre, since 19 December 2024); Ouïghours (Secrétaire, since 12 March 2025); Ruralité (Membre, since 19 December 2024); Tourisme et patrimoine (Membre, since 30 January 2025).
 - **Delegations:** **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Membre, since 20 September 2024)** (on our ground: the women's rights delegation); Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024); Groupe français de l'Union interparlementaire (U.I.P.) (Vice-Président, since 15 October 2024).
 - **Other bodies:** Conseil national de la montagne (Membre titulaire, since 24 September 2024).
@@ -93,9 +93,9 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 8 of 9 sitting(s), 2024-10-30 to 2026-10-21.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 5 of 7 sitting(s), 2024-10-09 to 2026-05-06.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 1 of 4 sitting(s), 2025-02-18 to 2026-11-10.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 3 sitting(s), 2025-03-19 to 2026-09-23.
 - **Commission des affaires européennes**: attended 2 of 3 sitting(s), 2025-04-09 to 2025-04-30.
-- **Commission des affaires étrangères**: attended 1 of 3 sitting(s), 2025-02-18 to 2025-02-19.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2025-02-18 to 2025-02-18.
 - 7 more body(ies) in the store.
 

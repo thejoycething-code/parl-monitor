@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
@@ -26,13 +26,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 6 June 2024); ECOS (first 8 October 2024, last 9 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (520)
+## Votes on our ground (576)
 
-Recorded positions (520): “contre” 323, “pour” 177, “abstention” 20.
-By area (every vote): abortion: “pour” 5; assisted dying: “contre” 305, “pour” 100, “abstention” 17; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 30, “contre” 9, “abstention” 3; religious freedom: “pour” 11, “contre” 2; marriage and family: “pour” 23, “contre” 6; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 494 vote(s): with their party's majority 492, against it 2.
+Recorded positions (576): “contre” 353, “pour” 198, “abstention” 25.
+By area (every vote): abortion: “pour” 10, “contre” 3; assisted dying: “contre” 332, “pour” 114, “abstention” 22; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 31, “contre” 9, “abstention” 3; religious freedom: “pour” 11, “contre” 2; marriage and family: “pour” 24, “contre” 6; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 542 vote(s): with their party's majority 539, against it 3.
 With us or against us, on the 335 recorded vote(s) with a verdict: with us 29, against us 306 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 24 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 652 de M. Monnet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7552) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 1157 de M. Lenoir à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7551) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-500 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+556 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (19)
 
@@ -89,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 115 of 189 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 116 of 191 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 4 of 44 sitting(s), 2024-10-02 to 2026-10-27.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 12 of 12 sitting(s), 2024-10-18 to 2026-10-26.
 - **Commission des affaires sociales**: attended 7 of 9 sitting(s), 2025-02-19 to 2026-10-14.

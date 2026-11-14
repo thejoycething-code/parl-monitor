@@ -18,18 +18,18 @@ Group spells, as the source dates them: UMP (5 July 2004 to 19 June 2007); NI (2
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: UMP (first 9 April 2013, last 17 March 2015); LES-REP (first 15 July 2015, last 5 April 2016); DR (first 22 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (25)
+## Votes on our ground (26)
 
-Recorded positions (25): “contre” 18, “pour” 7.
-By area (every vote): assisted dying: “contre” 4, “pour” 4; free speech and civil liberties: “pour” 1; religious freedom: “contre” 14, “pour” 2.
+Recorded positions (26): “contre” 18, “pour” 7, “abstention” 1.
+By area (every vote): assisted dying: “contre” 4, “pour” 4, “abstention” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 14, “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 25 vote(s): with their party's majority 25, against it 0.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 8, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -58,7 +58,7 @@ The latest 20:
 | 22 Jan 2026 | pour | DR (at the vote) | [l'amendement n° 12 de M. Guibert à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères mus…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5095) | religious freedom, tier 2 |
 | 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 3 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5094) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 
-5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 

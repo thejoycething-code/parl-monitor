@@ -19,20 +19,20 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 7 June 2024); ECOS (first 8 October 2024, last 12 November 2026).
 
-## Votes on our ground (820)
+## Votes on our ground (912)
 
-Recorded positions (820): “contre” 621, “pour” 193, “abstention” 6.
-By area (every vote): abortion: “pour” 3; assisted dying: “contre” 613, “pour” 176, “abstention” 5; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 2; religious freedom: “pour” 8, “contre” 2; marriage and family: “pour” 5, “contre” 3; prostitution and trafficking: “contre” 2, “abstention” 1, “pour” 1; organ donation: “contre” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 775 vote(s): with their party's majority 768, against it 7.
+Recorded positions (912): “contre” 670, “pour” 236, “abstention” 6.
+By area (every vote): abortion: “pour” 7, “contre” 2; assisted dying: “contre” 660, “pour” 215, “abstention” 5; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 2; religious freedom: “pour” 8, “contre” 2; marriage and family: “pour” 5, “contre” 3; prostitution and trafficking: “contre” 2, “abstention” 1, “pour” 1; organ donation: “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 863 vote(s): with their party's majority 851, against it 12.
 With us or against us, on the 670 recorded vote(s) with a verdict: with us 32, against us 638 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 27 Jun 2026 | pour | ECOS (at the vote) | [l'amendement n° 1111 de M. Bernhardt de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7804) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 1111 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 1277 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7803) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-800 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+892 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (10)
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 46 of 134 sitting(s), 2024-07-20 to 2026-10-23.
-- **Commission des affaires sociales**: attended 77 of 131 sitting(s), 2025-04-09 to 2026-11-04.
+- **Commission des affaires sociales**: attended 78 of 132 sitting(s), 2025-04-09 to 2026-11-10.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 8 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission des affaires économiques**: attended 9 of 18 sitting(s), 2024-10-22 to 2026-11-04.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 9 sitting(s), 2024-10-29 to 2026-05-13.

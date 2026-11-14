@@ -23,13 +23,13 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); UMP (
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 15 October 2024, last 4 November 2026).
+- Recorded at votes in the store: UMP (first 9 October 2012, last 24 June 2014); LES-REP (first 16 December 2015, last 11 October 2016); LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 30 May 2024); DR (first 15 October 2024, last 9 November 2026).
 
-## Votes on our ground (366)
+## Votes on our ground (443)
 
-Recorded positions (366): “pour” 236, “contre” 93, “abstention” 37.
-By area (every vote): assisted dying: “pour” 233, “contre” 93, “abstention” 37; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 2; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 328 vote(s): with their party's majority 325, against it 3.
+Recorded positions (443): “pour” 275, “contre” 127, “abstention” 41.
+By area (every vote): abortion: “contre” 10, “pour” 2, “abstention” 1; assisted dying: “pour” 248, “contre” 99, “abstention” 37; sex-based rights: “pour” 2; parental rights and education: “pour” 4, “abstention” 1, “contre” 1; free speech and civil liberties: “pour” 6, “contre” 1; religious freedom: “pour” 3, “contre” 2; marriage and family: “abstention” 2, “contre” 1; surrogacy and embryology: “contre” 14, “pour” 9, “abstention” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 400 vote(s): with their party's majority 395, against it 5.
 With us or against us, on the 226 recorded vote(s) with a verdict: with us 225, against us 1 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,11 +57,20 @@ The latest 20:
 | 23 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 320 de Mme Corneloup à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7478) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 320 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | DR (at the vote) | [l'amendement n° 1281 de Mme Battistel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7477) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-346 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (28)
+## Bills and items on our ground they authored or introduced (4)
 
-- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); Commission du développement durable et de l'aménagement du territoire (Membre, since 7 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 11 Feb 2015 | [Reconnaissance des soins palliatifs comme grande cause nationale 2016](https://www.assemblee-nationale.fr/dyn/14/dossiers/soins_palliatifs_cause_nationale_2016) | DLR5L14N33743 | first author (initiator of the dossier) | assisted dying |
+| 10 Oct 2013 | [Limiter l'accès à la procréation médicalement assistée aux seuls couples hétérosexuels confrontés à une infertilité médicale](https://www.assemblee-nationale.fr/dyn/14/dossiers/acces_PMA_couples_heterosexuels_infertiles) | DLR5L14N31453 | first author (initiator of the dossier) | surrogacy and embryology |
+| 10 Oct 2013 | [Objection de conscience pour les officiers de l'état civil opposés à la célébration d'un mariage entre personnes de même sexe](https://www.assemblee-nationale.fr/dyn/14/dossiers/objection_conscience_OEC_mariage_meme_sexe) | DLR5L14N31177 | first author (initiator of the dossier) | abortion, marriage and family |
+| 10 Oct 2013 | [Interdire la gestation pour autrui](https://www.assemblee-nationale.fr/dyn/14/dossiers/interdire_gestation_autrui) | DLR5L14N31172 | first author (initiator of the dossier) | surrogacy and embryology |
+
+## Committees and groups (29)
+
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 10 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Vice-président, since 10 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 5 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 5 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Secrétaire, since 18 March 2025)** (on our ground: a study group on Christians in the East or the Holy See); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 5 February 2025); Chasse et pêche (Membre, since 5 February 2025); Commerce, artisanat et métiers d'art (Membre, since 3 March 2025); Commerce, artisanat et métiers d'art (Vice-Président, since 5 March 2025); Économie, sécurité et souveraineté numériques (Membre, since 5 February 2025); Économie, sécurité et souveraineté numériques (Vice-Président, since 18 February 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 11 February 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Membre, since 30 January 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Président, since 30 January 2025); Îles anglo-normandes (Co-Président, since 28 January 2025); Îles anglo-normandes (Membre, since 28 January 2025); Prisons et conditions carcérales (Membre, since 5 February 2025).
 - **Delegations:** Délégation aux outre-mer (Membre, since 20 September 2024); Délégation aux outre-mer (Secrétaire, since 2 October 2024); Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024); Groupe français de l'Union interparlementaire (U.I.P.) (Vice-Président, since 15 October 2024).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Mission d'information sur l’évaluation de la mise en œuvre de la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic (Membre, since 8 January 2026); Mission d'information sur la situation de la Nouvelle Calédonie (Co-rapporteur, since 16 December 2024); Mission d'information sur la situation de la Nouvelle Calédonie (Membre, since 16 December 2024); Mission d'information sur la stratégie de développement économique des outre-mer (Co-rapporteur, since 2 April 2026); Mission d'information sur la stratégie de développement économique des outre-mer (Membre, since 2 April 2026).
@@ -100,7 +109,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 99 of 197 sitting(s) (13 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 99 of 198 sitting(s) (14 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 0 of 55 sitting(s) (33 excused or with a reason given), 2026-01-27 to 2026-07-01.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 1 of 54 sitting(s) (17 excused or with a reason given), 2025-06-18 to 2025-11-27.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 1 of 47 sitting(s) (5 excused or with a reason given), 2026-02-18 to 2026-07-08.

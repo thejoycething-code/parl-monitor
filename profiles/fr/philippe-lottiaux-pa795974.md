@@ -24,13 +24,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 12 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
-## Votes on our ground (380)
+## Votes on our ground (415)
 
-Recorded positions (380): “pour” 239, “contre” 108, “abstention” 33.
-By area (every vote): abortion: “abstention” 1, “contre” 1; assisted dying: “pour” 230, “contre” 60, “abstention” 32; sex-based rights: “contre” 1; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 2; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 32, “pour” 3; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 347 vote(s): with their party's majority 335, against it 12.
+Recorded positions (415): “pour” 259, “contre” 116, “abstention” 40.
+By area (every vote): abortion: “abstention” 4, “contre” 2, “pour” 2; assisted dying: “pour” 239, “contre” 66, “abstention” 35; sex-based rights: “pour” 6, “contre” 1; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 5, “abstention” 1; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 375 vote(s): with their party's majority 359, against it 16.
 With us or against us, on the 246 recorded vote(s) with a verdict: with us 229, against us 17 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 26 Jun 2026 | contre | RN (at the vote) | [l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7716) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 651 de Mme de Maistre à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7715) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 651 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-360 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+395 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 158 of 326 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 158 of 328 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-11-12.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 0 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 4 of 32 sitting(s) (1 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission des affaires culturelles et de l'éducation**: attended 3 of 3 sitting(s), 2024-10-22 to 2025-10-08.

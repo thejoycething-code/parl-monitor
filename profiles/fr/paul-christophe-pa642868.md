@@ -23,13 +23,13 @@ Group spells, as the source dates them: LC (27 June 2017 to 28 November 2017); U
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 8 October 2024, last 26 February 2026).
+- Recorded at votes in the store: LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 7 December 2017, last 28 May 2019); UDI-I (first 12 June 2019, last 24 September 2019); UDI-A-I (first 8 October 2019, last 26 May 2020); AGIR-E (first 27 May 2020, last 22 February 2022); HOR (first 11 July 2022, last 6 June 2024); HOR (first 8 October 2024, last 26 February 2026).
 
-## Votes on our ground (81)
+## Votes on our ground (135)
 
-Recorded positions (81): “contre” 61, “pour” 17, “abstention” 3.
-By area (every vote): abortion: “contre” 1; assisted dying: “contre” 42, “pour” 13, “abstention” 3; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 3; marriage and family: “contre” 14, “pour” 2; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 77 vote(s): with their party's majority 76, against it 1.
+Recorded positions (135): “contre” 88, “pour” 41, “abstention” 6.
+By area (every vote): abortion: “contre” 4, “pour” 3; assisted dying: “contre” 54, “pour” 18, “abstention” 3; conversion practices: “pour” 1; sex-based rights: “pour” 5, “contre” 4; parental rights and education: “pour” 2; free speech and civil liberties: “contre” 5, “pour” 5; religious freedom: “pour” 3; marriage and family: “contre” 14, “pour” 2; surrogacy and embryology: “contre” 7, “abstention” 3; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 125 vote(s): with their party's majority 122, against it 3.
 With us or against us, on the 53 recorded vote(s) with a verdict: with us 14, against us 39 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 26 Jun 2025 | contre | HOR (at the vote) | [le sous-amendement n° 208 de M. Taché à l'amendement n° 29 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renf…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2739) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | HOR (at the vote) | [le sous-amendement n° 209 de M. Piquemal à l'amendement n° 29 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2738) | marriage and family, tier 2 |
 
-61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+115 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (22 August 2017 to 28 June 2022); RN 
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: NI (first 25 September 2017, last 23 February 2022); RN (first 11 July 2022, last 7 June 2024); RN (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (663)
+## Votes on our ground (817)
 
-Recorded positions (663): “pour” 487, “contre” 156, “abstention” 20.
-By area (every vote): abortion: “abstention” 1; assisted dying: “pour” 460, “contre” 96, “abstention” 17; sex-based rights: “abstention” 1, “pour” 1; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 18, “contre” 14, “abstention” 1; religious freedom: “contre” 15, “pour” 2; marriage and family: “contre” 31, “pour” 3; prostitution and trafficking: “pour” 3; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 643 vote(s): with their party's majority 641, against it 2.
+Recorded positions (817): “pour” 570, “contre” 213, “abstention” 34.
+By area (every vote): abortion: “contre” 7, “pour” 4, “abstention” 2; assisted dying: “pour” 517, “contre” 127, “abstention” 25; conversion practices: “abstention” 2; sex-based rights: “pour” 3, “abstention” 1; parental rights and education: “pour” 2, “abstention” 1; free speech and civil liberties: “pour” 20, “contre” 16, “abstention” 1; religious freedom: “contre” 17, “pour” 8, “abstention” 1; marriage and family: “contre” 32, “pour” 3; surrogacy and embryology: “contre” 14, “pour” 10, “abstention” 2; prostitution and trafficking: “pour” 3; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 781 vote(s): with their party's majority 769, against it 12.
 With us or against us, on the 511 recorded vote(s) with a verdict: with us 492, against us 19 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,18 +59,25 @@ The latest 20:
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 754 de Mme Blin à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7562) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 754 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 43 de M. Hetzel à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7561) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 43 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-643 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+797 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (2)
+## Bills and items on our ground they authored or introduced (9)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 17 Sep 2024 | [Faciliter le retrait de contenus en ligne à caractère pédopornographique](https://www.assemblee-nationale.fr/dyn/17/dossiers/faciliter_retrait_contenus_pedopornographiques2) | DLR5L17N50437 | first author (initiator of the dossier) | prostitution and trafficking |
 | 17 Sep 2024 | [Rétablir le droit à l’instruction en famille](https://www.assemblee-nationale.fr/dyn/17/dossiers/retablir_instruction_famille) | DLR5L17N50371 | first author (initiator of the dossier) | parental rights and education |
+| 19 Mar 2024 | [Faciliter le retrait de contenus en ligne à caractère pédopornographique](https://www.assemblee-nationale.fr/dyn/16/dossiers/faciliter_retrait_contenus_pedopornographiques) | DLR5L16N49634 | first author (initiator of the dossier) | prostitution and trafficking |
+| 20 Sep 2022 | [Rétablir le droit à l’instruction en famille](https://www.assemblee-nationale.fr/dyn/16/dossiers/droit_instruction_famille) | DLR5L16N46248 | first author (initiator of the dossier) | parental rights and education |
+| 15 Jan 2021 | [Moratoire sur la modification législative de l’instruction en famille](https://www.assemblee-nationale.fr/dyn/15/dossiers/moratoire_instruction_en_famille) | DLR5L15N41365 | first author (initiator of the dossier) | parental rights and education |
+| 14 Oct 2020 | [Interdiction des IVG au titre d’une détresse psychosociale](https://www.assemblee-nationale.fr/dyn/15/dossiers/interdiction_des_ivg_au_titre_dune_detresse_psychosociale) | DLR5L15N40637 | first author (initiator of the dossier) | abortion |
+| 11 Sep 2019 | [Interdiction des techniques d'autoconservation des ovocytes](https://www.assemblee-nationale.fr/dyn/15/dossiers/interdiction_autoconservation_ovocytes) | DLR5L15N37716 | first author (initiator of the dossier) | surrogacy and embryology |
+| 11 Jan 2019 | [Questions sociales et santé : interdiction de l’insémination post-mortem et du transfert d’embryons conçus avant le décès](https://www.assemblee-nationale.fr/dyn/15/dossiers/moratoire_insemination_post-mortem) | DLR5L15N37134 | first author (initiator of the dossier) | surrogacy and embryology |
+| 17 Jan 2018 | [Proscription de la gestation pour autrui du territoire français](https://www.assemblee-nationale.fr/dyn/15/dossiers/proscription_gpa_france) | DLR5L15N36282 | first author (initiator of the dossier) | surrogacy and embryology |
 
-## Committees and groups (26)
+## Committees and groups (27)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 6 May 2025)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Vice-président, since 1 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 5 September 2026)** (on our ground: a special committee on sexual violence or child protection).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 6 May 2025)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Vice-président, since 1 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 5 September 2026)** (on our ground: a special committee on sexual violence or child protection); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (Membre suppléant, since 13 November 2026).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 8 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 23 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); Aéronautique et espace (Membre, since 8 January 2025); Cancer (Membre, since 8 January 2025); Chasse et pêche (Membre, since 8 January 2025); Cheval (Membre, since 8 January 2025); Cheval (Vice-Président, since 12 February 2025); Cinéma et production audiovisuelle (Membre, since 11 February 2025); Déserts médicaux et accès aux soins (Membre, since 8 January 2025); Eau et biodiversité (Membre, since 11 February 2025); Filière brassicole (Membre, since 8 January 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 8 January 2025); Groupe d'études à vocation internationale France-Syrie (Membre, since 23 January 2025); Industries du luxe (Membre, since 8 January 2025); Langues et cultures régionales (Membre, since 8 January 2025); Polices municipales (Membre, since 8 January 2025); Ruralité (Membre, since 8 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 8 January 2025); Vigne, vin et œnologie (Membre, since 8 January 2025); Vigne, vin et œnologie (Vice-Président, since 19 February 2025).
 - **Delegations:** **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Membre, since 20 September 2024)** (on our ground: the women's rights delegation).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
@@ -92,7 +99,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 123 of 202 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 124 of 204 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 4 of 44 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-27.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 10 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission des affaires sociales**: attended 4 of 10 sitting(s), 2025-04-01 to 2025-04-11.

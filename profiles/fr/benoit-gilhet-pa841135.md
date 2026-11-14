@@ -21,7 +21,7 @@ Group spells, as the source dates them: RN (8 October 2026 to now).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 8 October 2026, last 4 November 2026).
+- Recorded at votes in the store: RN (first 8 October 2026, last 9 November 2026).
 
 ## Votes on our ground (1)
 

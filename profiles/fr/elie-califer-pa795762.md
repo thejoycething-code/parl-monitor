@@ -19,20 +19,20 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 11 July 2022, last 13 March 2024); SOC-A (first 20 October 2023, last 5 June 2024); SOC (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (151)
+## Votes on our ground (154)
 
-Recorded positions (151): “pour” 95, “contre” 45, “abstention” 11.
-By area (every vote): abortion: “pour” 1; assisted dying: “pour” 53, “contre” 38, “abstention” 11; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 2, “pour” 1; marriage and family: “pour” 37, “contre” 5; prostitution and trafficking: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 140 vote(s): with their party's majority 123, against it 17.
+Recorded positions (154): “pour” 98, “contre” 45, “abstention” 11.
+By area (every vote): abortion: “pour” 3; assisted dying: “pour” 54, “contre” 38, “abstention” 11; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 2, “pour” 1; marriage and family: “pour” 37, “contre” 5; prostitution and trafficking: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 143 vote(s): with their party's majority 125, against it 18.
 With us or against us, on the 42 recorded vote(s) with a verdict: with us 24, against us 18 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 18 Feb 2026 | contre | SOC (at the vote) | [l'amendement n° 64 de Mme Dogor-Such à l'article 18 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et a…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5504) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 18 Feb 2026 | pour | SOC (at the vote) | [l'amendement n° 78 de Mme Erodi à l'article 18 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux so…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5503) · **watched** · their vote meant: to adopt amendment 78 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 
-131 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+134 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (12)
 
@@ -89,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 86 of 185 sitting(s) (96 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires sociales**: attended 87 of 186 sitting(s) (96 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 11 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 1 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 6 of 41 sitting(s), 2026-06-17 to 2026-10-14.

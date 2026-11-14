@@ -18,19 +18,19 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LIOT 
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 22 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LIOT (first 11 July 2022, last 6 June 2024); LIOT (first 22 October 2024, last 4 November 2026).
 
-## Votes on our ground (419)
+## Votes on our ground (448)
 
-Recorded positions (419): “contre” 359, “pour” 52, “abstention” 8.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 357, “pour” 45, “abstention” 5; free speech and civil liberties: “contre” 1, “pour” 1; marriage and family: “pour” 5, “abstention” 2, “contre” 2; surrogacy and embryology: “abstention” 1; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 115 vote(s): with their party's majority 113, against it 2.
+Recorded positions (448): “contre” 368, “pour” 70, “abstention” 10.
+By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “contre” 364, “pour” 52, “abstention” 6; sex-based rights: “pour” 6; free speech and civil liberties: “pour” 4, “abstention” 1, “contre” 1; marriage and family: “pour” 5, “abstention” 2, “contre” 2; surrogacy and embryology: “abstention” 1; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 135 vote(s): with their party's majority 133, against it 2.
 With us or against us, on the 384 recorded vote(s) with a verdict: with us 30, against us 354 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 27 Jun 2026 | contre | LIOT (at the vote) | [l'amendement n° 1277 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7803) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | LIOT (at the vote) | [l'article 16 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7802) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 16 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-399 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+428 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (10)
 
@@ -81,7 +81,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 37 of 138 sitting(s) (85 excused or with a reason given), 2024-07-20 to 2026-11-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 37 of 139 sitting(s) (86 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Délégation aux outre-mer**: attended 9 of 23 sitting(s) (3 excused or with a reason given), 2024-10-02 to 2026-10-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 7 sitting(s), 2025-06-18 to 2026-05-20.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 0 of 7 sitting(s) (7 excused or with a reason given), 2024-11-05 to 2024-11-19.

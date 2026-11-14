@@ -18,19 +18,19 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 6 June 2024); LFI-NFP (first 8 October 2024, last 10 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (399)
+## Votes on our ground (431)
 
-Recorded positions (399): “contre” 270, “pour” 120, “abstention” 9.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 264, “pour” 78, “abstention” 9; sex-based rights: “contre” 1; free speech and civil liberties: “contre” 3, “pour” 3; religious freedom: “pour” 15, “contre” 2; marriage and family: “pour” 21, “contre” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 390 vote(s): with their party's majority 386, against it 4.
+Recorded positions (431): “contre” 282, “pour” 139, “abstention” 10.
+By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 274, “pour” 86, “abstention” 10; sex-based rights: “pour” 6, “contre” 1; free speech and civil liberties: “pour” 4, “contre” 3; religious freedom: “pour” 15, “contre” 2; marriage and family: “pour” 21, “contre” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 421 vote(s): with their party's majority 417, against it 4.
 With us or against us, on the 284 recorded vote(s) with a verdict: with us 25, against us 259 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 18 Feb 2026 | pour | LFI-NFP (at the vote) | [l'article 19 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5507) · **watched** · their vote meant: to adopt article 19 of DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 18 Feb 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 7 de Mme Dombre Coste et les amendements identiques suivants à l'article 19 de la proposition de loi visant à garantir l'ég…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5506) · **watched** · their vote meant: to adopt amendment 7 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-379 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+411 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (20)
 
@@ -97,7 +97,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 108 of 264 sitting(s) (35 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires économiques**: attended 108 of 266 sitting(s) (35 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 4 of 32 sitting(s) (1 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 7 of 29 sitting(s) (3 excused or with a reason given), 2025-03-05 to 2025-07-02.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 8 of 14 sitting(s), 2026-06-09 to 2026-11-04.

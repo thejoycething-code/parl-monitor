@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 3 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 12 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (108)
 
@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (4)
 
-- **Committees:** Commission des affaires étrangères (Membre, since 7 November 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 10 November 2026).
 - **Cross-party groups:** Déserts médicaux et accès aux soins (Membre, since 30 January 2025); Énergies durables et hydrogène (Membre, since 30 January 2025).
 - **Delegations:** Office parlementaire d'évaluation des choix scientifiques et technologiques (Membre, since 20 September 2024).
 
@@ -117,7 +117,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 92 of 288 sitting(s), 2024-07-20 to 2026-11-04.
+- **Commission des affaires économiques**: attended 92 of 289 sitting(s), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 0 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 7 of 36 sitting(s), 2024-10-03 to 2026-10-22.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 2 of 2 sitting(s), 2025-03-12 to 2025-03-12.

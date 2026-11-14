@@ -18,16 +18,16 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
-- gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; neutral (spoke, no stance)).
-- marriage and family (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; neutral (spoke, no stance)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; neutral (spoke, no stance)).
+- marriage and family (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; neutral (spoke, no stance)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 14 November 2025, last 4 November 2026).
+- Recorded at votes in the store: EPR (first 14 November 2025, last 12 November 2026).
 
 ## Votes on our ground (64)
 
@@ -71,9 +71,49 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (31)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Activité de consultant | Com'As | CONSEIL | rémunéré | 2020-01 to 2020-09 |
+| Activité de consultant | Com'As | Conseil | rémunéré | 2021-01 to 2021-12 |
+| Activité de consultant | Com'As | conseil | rémunéré | 2024-01 to 2024-09 |
+| Activité professionnelle (cinq dernières années) | GPM | Responsable communication | rémunéré | 2024-01 to 2024-12 |
+| Activité professionnelle (cinq dernières années) | GPM | Responsable Communication | rémunéré | 2023-09 to 2023-12 |
+| Activité professionnelle (cinq dernières années) | GPM | Directrice adjointe de la communication | rémunéré | 2025-01 to 2025-11 |
+| Fonction bénévole | Territoire Solidaire d'Avenir | Presidente - Actions de soutien aux auxiliaires de vie |  |  |
+| Mandat électif | Conseillere de Paris |  | rémunéré | 2020-07 to 2020-12 |
+| Mandat électif | Conseillère municipale |  | non rémunéré | 2020-07 to now |
+| Participation à un organe dirigeant | AFD | Membre du CA | non rémunéré | 2026-01 to now |
+| Participation à un organe dirigeant | com'As | societe de conseil en communciation | rémunéré | 2020-09 to now |
+| Participation à un organe dirigeant | Conseil Parisein de la prévention et de la sécurité | membre du CA | non rémunéré | 2023-07 to now |
+| Participation à un organe dirigeant | FemmesAvec | Vice Presidente | non rémunéré | 2023-01 to now |
+| Participation à un organe dirigeant | HCFRN | HAUT COMITÉ FRANCAIS DE RESILIENCE | non rémunéré | 2023-06 to 2024-06 |
+| Participation à un organe dirigeant | Regie de l'ecole des ingenieurs de la ville de Paris | membre du CA | non rémunéré | 2020-10 to 2026-03 |
+| Participation à un organe dirigeant | Sem PariSeine | membre du CA | rémunéré | 2020-07 to 2026-03 |
+| Participation à un organe dirigeant | Ville de Paris - Commision superieure de la chaleur urbaine | membre du CA | non rémunéré | 2020-11 to now |
+| Participation financière | air france klm | 1 part(s) |  |  |
+| Participation financière | air liquide | 19 part(s) |  |  |
+| Participation financière | air liquide prime | 172 part(s) |  |  |
+| Participation financière | AIRBUS 15 | 15 part(s) |  |  |
+| Participation financière | CANAL + | 10 part(s) |  |  |
+| Participation financière | COM'AS | 100 % du capital |  |  |
+| Participation financière | Crédit mutuel | 4552 part(s) |  |  |
+| Participation financière | HAVAS | 1 part(s) |  |  |
+| Participation financière | LOUIS hACHETTE | 10 part(s) |  |  |
+| Participation financière | SAFRAN | 66 part(s) |  |  |
+| Participation financière | SCI BELU | 35 % du capital |  |  |
+| Participation financière | TOTAL ENERGIE | 55 part(s) |  |  |
+| Participation financière | UNIVERSAL MUSIC | 10 part(s) |  |  |
+| Participation financière | VIVENDI SE | 10 part(s) |  |  |
+
+From the declaration lodged with the HATVP on 9 July 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/ibled-catherine-29925).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 34 of 88 sitting(s), 2025-11-19 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 35 of 90 sitting(s), 2025-11-19 to 2026-11-10.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 20 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 19 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 2 of 14 sitting(s), 2026-06-09 to 2026-11-04.

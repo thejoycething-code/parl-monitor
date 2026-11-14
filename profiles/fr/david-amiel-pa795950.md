@@ -21,16 +21,16 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 14 October 2024, last 12 November 2025).
+- Recorded at votes in the store: RE (first 12 July 2022, last 6 June 2024); EPR (first 14 October 2024, last 12 November 2025).
 
-## Votes on our ground (15)
+## Votes on our ground (36)
 
-Recorded positions (15): “pour” 8, “contre” 4, “nonVotant” 2, “abstention” 1.
-By area (every vote): abortion: “nonVotant” 1; assisted dying: “pour” 5, “contre” 2, “abstention” 1; marriage and family: “contre” 2; surrogacy and embryology: “pour” 3, “nonVotant” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 9, against it 3.
+Recorded positions (36): “contre” 18, “pour” 15, “nonVotant” 2, “abstention” 1.
+By area (every vote): abortion: “contre” 3, “pour” 2, “nonVotant” 1; assisted dying: “contre” 10, “pour” 8, “abstention” 1; sex-based rights: “contre” 3, “pour” 2; marriage and family: “contre” 2; surrogacy and embryology: “pour” 3, “nonVotant” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 33 vote(s): with their party's majority 28, against it 5.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -49,6 +49,13 @@ Every vote:
 | 5 May 2025 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les personnes engagées dans un projet parental des discriminations au travail (premiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1553) | surrogacy and embryology, tier 2 |
 | 5 May 2025 | pour | EPR (at the vote) | [l'article 2 de la proposition de loi visant à protéger les personnes engagées dans un projet parental des discriminations au travail (premi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1552) | surrogacy and embryology, tier 2 |
 | 5 May 2025 | pour | EPR (at the vote) | [l'article premier de la proposition de loi visant à protéger les personnes engagées dans un projet parental des discriminations au travail…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1551) | surrogacy and embryology, tier 2 |
+| 6 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 2206 de M. Delautrette et les amendements identiques suivants à l'article 6 du projet de loi relatif à l'accompagnement des…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4080) | assisted dying, tier 2 |
+| 6 Jun 2024 | pour | RE (at the vote) | [l'amendement n° 555 de Mme Petex et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des malad…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4062) · **against their party's majority** (derived from the roll call) | assisted dying, tier 2 |
+| 5 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 3336 de M. de Lépinau à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première l…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4060) | assisted dying, tier 2 |
+| 5 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 419 de Mme Rilhac et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des mala…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4056) | assisted dying, tier 2 |
+| 5 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 2131 de Mme Rousseau à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4055) | assisted dying, tier 2 |
+
+16 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

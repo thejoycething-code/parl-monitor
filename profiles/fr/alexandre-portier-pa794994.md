@@ -18,18 +18,18 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LR (first 11 July 2022, last 4 June 2024); DR (first 8 October 2024, last 4 November 2026).
 
-## Votes on our ground (142)
+## Votes on our ground (162)
 
-Recorded positions (142): “pour” 72, “contre” 63, “abstention” 7.
-By area (every vote): assisted dying: “pour” 63, “contre” 23, “abstention” 6; sex-based rights: “pour” 1; parental rights and education: “abstention” 1, “pour” 1; free speech and civil liberties: “contre” 36, “pour” 6; religious freedom: “contre” 4, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 134 vote(s): with their party's majority 132, against it 2.
+Recorded positions (162): “pour” 89, “contre” 66, “abstention” 7.
+By area (every vote): abortion: “pour” 1; assisted dying: “pour” 79, “contre” 26, “abstention” 6; sex-based rights: “pour” 1; parental rights and education: “abstention” 1, “pour” 1; free speech and civil liberties: “contre” 36, “pour” 6; religious freedom: “contre” 4, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 154 vote(s): with their party's majority 152, against it 2.
 With us or against us, on the 72 recorded vote(s) with a verdict: with us 60, against us 12 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 26 Jan 2026 | pour | DR (at the vote) | [l'amendement n° 115 de M. Portier après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5180) · **watched** · their vote meant: to adopt amendment 115 to DLR5L17N53187 (the under-15 social media rule and age checks) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 94 de Mme Belluco après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5179) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-122 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+142 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (10)
 
@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 130 of 196 sitting(s), 2024-07-20 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 131 of 198 sitting(s), 2024-07-20 to 2026-11-10.
 - **Commission des affaires sociales**: attended 9 of 9 sitting(s), 2025-04-09 to 2025-11-26.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2026-04-28 to 2026-11-04.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-09-30 to 2026-09-30.

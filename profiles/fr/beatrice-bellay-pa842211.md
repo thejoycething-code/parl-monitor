@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (20)
 
-- **Committees:** Commission des affaires économiques (Membre, since 7 November 2026).
+- **Committees:** **Commission des affaires sociales (Membre, since 10 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** **Racisme et discriminations raciales ou religieuses (Membre, since 4 November 2025)** (on our ground: the study group on racial and religious discrimination); Attractivité économique et export (Membre, since 4 November 2025); Eau et biodiversité (Membre, since 4 November 2025); Grande distribution et grande consommation (Membre, since 4 November 2025); Impact des changements climatiques (Membre, since 4 November 2025); Industries du luxe (Membre, since 4 November 2025); Langues et cultures régionales (Membre, since 4 November 2025).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024); Délégation aux outre-mer (Secrétaire, since 2 October 2024).
 - **Other bodies:** Comité national de l'initiative française pour les récifs coralliens (Membre titulaire, since 6 November 2024); Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Mission d'information sur la situation de l'audiovisuel dans les outre-mer (Co-rapporteur, since 2 April 2026); Mission d'information sur la situation de l'audiovisuel dans les outre-mer (Membre, since 2 April 2026); Mission d'information sur la stratégie de développement économique des outre-mer (Co-rapporteur, since 2 April 2026); Mission d'information sur la stratégie de développement économique des outre-mer (Membre, since 2 April 2026); Mission flash sur l’impact des taxes et redevances qui s’appliquent au transport aérien desservant les outre-mer (Co-rapporteur, since 12 February 2026); Mission flash sur l’impact des taxes et redevances qui s’appliquent au transport aérien desservant les outre-mer (Membre, since 12 February 2026).
@@ -81,12 +81,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 54 of 177 sitting(s) (119 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires sociales**: attended 55 of 178 sitting(s) (119 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 0 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Délégation aux outre-mer**: attended 15 of 23 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-29.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 9 of 13 sitting(s), 2024-11-04 to 2026-10-26.
+- **Commission des affaires économiques**: attended 6 of 11 sitting(s) (3 excused or with a reason given), 2024-11-19 to 2026-11-09.
 - **Commission des affaires étrangères**: attended 2 of 11 sitting(s) (5 excused or with a reason given), 2025-12-17 to 2026-03-25.
-- **Commission des affaires économiques**: attended 5 of 10 sitting(s) (3 excused or with a reason given), 2024-11-19 to 2026-02-18.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 9 sitting(s) (1 excused or with a reason given), 2024-09-25 to 2026-10-21.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 8 sitting(s) (8 excused or with a reason given), 2026-04-01 to 2026-04-13.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s) (5 excused or with a reason given), 2024-11-05 to 2024-11-19.

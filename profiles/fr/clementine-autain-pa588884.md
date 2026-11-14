@@ -17,22 +17,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; consistent (2 items)).
+- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; consistent (2 items)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
-- sex-based rights (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; thin (only 1 evidence item on record)).
+- sex-based rights (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: FI (first 4 July 2017, last 23 February 2022); LFI-NUPES (first 11 July 2022, last 3 June 2024); ECOS (first 8 October 2024, last 12 November 2026).
 
-## Votes on our ground (46)
+## Votes on our ground (81)
 
-Recorded positions (46): “pour” 25, “contre” 21.
-By area (every vote): abortion: “pour” 2; assisted dying: “contre” 18, “pour” 6; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; marriage and family: “pour” 13; surrogacy and embryology: “pour” 1; prostitution and trafficking: “contre” 2, “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 46 vote(s): with their party's majority 45, against it 1.
+Recorded positions (81): “pour” 49, “contre” 31, “abstention” 1.
+By area (every vote): abortion: “pour” 20, “contre” 6; assisted dying: “contre” 19, “pour” 7; sex-based rights: “abstention” 1, “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 3, “pour” 1; religious freedom: “contre” 1; marriage and family: “pour” 13; surrogacy and embryology: “pour” 5; prostitution and trafficking: “contre” 2, “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 73 vote(s): with their party's majority 72, against it 1.
 With us or against us, on the 27 recorded vote(s) with a verdict: with us 4, against us 23 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 26 Jun 2025 | pour | ECOS (at the vote) | [le sous-amendement n° 180 de M. Piquemal à l'amendement n° 57 de M. Taché à l'article 1er A de la proposition de loi visant à renforcer les…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2717) | marriage and family, tier 2 |
 | 26 Jun 2025 | pour | ECOS (at the vote) | [le sous-amendement n° 172 de M. Piquemal à l'amendement n° 57 de M. Taché à l'article 1er A de la proposition de loi visant à renforcer les…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2716) | marriage and family, tier 2 |
 
-26 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 
@@ -81,7 +81,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 60 of 170 sitting(s) (20 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 60 of 171 sitting(s) (20 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 18 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 8 sitting(s), 2025-02-12 to 2026-03-26.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s), 2024-11-05 to 2024-11-19.

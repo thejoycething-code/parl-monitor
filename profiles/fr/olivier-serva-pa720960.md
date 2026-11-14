@@ -18,22 +18,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 16 January 2022); LIOT (first 20 July 2022, last 28 May 2024); LIOT (first 8 October 2024, last 4 November 2026).
 
-## Votes on our ground (10)
+## Votes on our ground (60)
 
-Recorded positions (10): “contre” 4, “pour” 4, “abstention” 2.
-By area (every vote): assisted dying: “contre” 4, “abstention” 2, “pour” 2; free speech and civil liberties: “pour” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 5, against it 3.
+Recorded positions (60): “contre” 37, “pour” 20, “abstention” 3.
+By area (every vote): abortion: “pour” 2; assisted dying: “contre” 4, “abstention” 2, “pour” 2; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “contre” 3, “pour” 3, “abstention” 1; surrogacy and embryology: “contre” 30, “pour” 9; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 57 vote(s): with their party's majority 53, against it 4.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -47,6 +47,18 @@ Every vote:
 | 15 May 2025 | pour | LIOT (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la pédocriminalité (première lecture).; on: Lutter contre la pédocriminalité](https://www.assemblee-nationale.fr/dyn/17/scrutins/1725) · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: voted to pass, as a whole and at first reading, the bill to combat the sexual abuse of children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 13 May 2025 | contre | LIOT (at the vote) | [l'amendement n° 422 de M. Frappé à l'article premier de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1626) | assisted dying, tier 2 |
 | 13 May 2025 | abstention | LIOT (at the vote) | [l'amendement n° 135 de M. Hetzel et l'amendement identique suivant à l'article premier de la proposition de loi relative à l'accompagnement…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1625) | assisted dying, tier 2 |
+| 30 Jan 2024 | pour | LIOT (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 24 Nov 2022 | pour | LIOT (at the vote) | [l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de g…](https://www.assemblee-nationale.fr/dyn/16/scrutins/629) · their vote meant: to pass the text “Protéger et garantir le droit fondamental à l’interruption volontaire de grossesse et à…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 29 Jun 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: to pass the text “l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 16 Feb 2021 | abstention | LAREM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
+| 11 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 1024 de M. Ravier à l'article 21 du projet de loi confortant le respect des principes de la République (première lecture).;…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3397) · bill's areas | religious freedom |
+| 5 Feb 2021 | pour | LAREM (at the vote) | [l'article 7 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3367) · bill's areas | religious freedom |
+| 5 Feb 2021 | pour | LAREM (at the vote) | [l'article 6 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3366) · bill's areas | religious freedom |
+| 5 Feb 2021 | pour | LAREM (at the vote) | [l'article 6 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3365) · bill's areas | religious freedom |
+| 5 Feb 2021 | contre | LAREM (at the vote) | [l'amendement de suppression n° 380 de M. Breton et les amendements identiques suivants à l'article 6 du projet de loi confortant le respect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3364) · bill's areas | religious freedom |
+| 1 Feb 2021 | contre | LAREM (at the vote) | [la motion de rejet préalable, déposée par M. Jean-Luc Mélenchon, du projet de loi confortant le respect des principes de la République (pre…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3344) · bill's areas | religious freedom |
+
+40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 
@@ -81,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 8 of 133 sitting(s) (114 excused or with a reason given), 2024-07-20 to 2026-11-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 8 of 134 sitting(s) (115 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Délégation aux droits des enfants**: attended 2 of 38 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-11-04.
 - **Délégation aux outre-mer**: attended 6 of 23 sitting(s), 2024-10-02 to 2026-10-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 7 sitting(s), 2025-02-19 to 2026-05-20.

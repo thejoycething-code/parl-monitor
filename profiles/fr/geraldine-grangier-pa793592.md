@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 12 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
-## Votes on our ground (196)
+## Votes on our ground (228)
 
-Recorded positions (196): “pour” 140, “contre” 52, “abstention” 4.
-By area (every vote): abortion: “pour” 1; assisted dying: “pour” 132, “contre” 39, “abstention” 4; free speech and civil liberties: “pour” 3; religious freedom: “contre” 12, “pour” 2; marriage and family: “contre” 1; prostitution and trafficking: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 192 vote(s): with their party's majority 192, against it 0.
+Recorded positions (228): “pour” 159, “contre” 62, “abstention” 7.
+By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “pour” 143, “contre” 46, “abstention” 7; sex-based rights: “pour” 6; free speech and civil liberties: “pour” 3; religious freedom: “contre” 12, “pour” 2; marriage and family: “contre” 2; prostitution and trafficking: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 221 vote(s): with their party's majority 220, against it 1.
 With us or against us, on the 146 recorded vote(s) with a verdict: with us 139, against us 7 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 23 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 26 de M. Hetzel et l'amendement identique suivant à l'article 2 de la proposition de loi relative au droit à l'aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7463) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 26 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 1031 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7462) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1031 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-176 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+208 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 124 of 289 sitting(s), 2024-07-20 to 2026-11-04.
+- **Commission des affaires économiques**: attended 125 of 291 sitting(s), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 8 of 27 sitting(s) (1 excused or with a reason given), 2024-10-31 to 2025-04-01.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 6 of 20 sitting(s), 2025-07-02 to 2025-12-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.

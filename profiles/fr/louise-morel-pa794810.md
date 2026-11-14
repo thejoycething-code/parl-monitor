@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2024, last 3 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DEM (first 11 July 2022, last 6 June 2024); DEM (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (416)
+## Votes on our ground (451)
 
-Recorded positions (416): “contre” 290, “pour” 99, “abstention” 27.
-By area (every vote): abortion: “contre” 1; assisted dying: “contre” 227, “pour” 86, “abstention” 23; free speech and civil liberties: “contre” 26, “pour” 7, “abstention” 4; religious freedom: “contre” 16, “pour” 1; marriage and family: “contre” 20, “pour” 2; prostitution and trafficking: “pour” 2; organ donation: “contre” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 383 vote(s): with their party's majority 320, against it 63.
+Recorded positions (451): “contre” 294, “pour” 115, “abstention” 42.
+By area (every vote): abortion: “pour” 5, “contre” 3; assisted dying: “contre” 229, “pour” 96, “abstention” 38; free speech and civil liberties: “contre” 26, “pour” 8, “abstention” 4; religious freedom: “contre” 16, “pour” 1; marriage and family: “contre” 20, “pour” 2; prostitution and trafficking: “pour” 2; organ donation: “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 403 vote(s): with their party's majority 333, against it 70.
 With us or against us, on the 301 recorded vote(s) with a verdict: with us 105, against us 196 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 26 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 23 de M. Frappé et les amendements identiques suivants à l'article 6 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7688) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 60 de M. Hetzel à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7687) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-396 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+431 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (9)
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 96 of 261 sitting(s) (13 excused or with a reason given), 2024-07-20 to 2026-11-03.
+- **Commission des affaires économiques**: attended 96 of 263 sitting(s) (13 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 9 of 15 sitting(s), 2025-02-05 to 2026-10-21.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 7 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires étrangères**: attended 4 of 5 sitting(s), 2025-03-04 to 2026-05-06.

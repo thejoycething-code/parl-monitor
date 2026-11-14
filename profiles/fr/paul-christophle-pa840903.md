@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (14)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 5 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 14 November 2026).
 - **Cross-party groups:** **Racisme et discriminations raciales ou religieuses (Membre, since 20 December 2024)** (on our ground: the study group on racial and religious discrimination); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 20 December 2024); Déserts médicaux et accès aux soins (Membre, since 20 December 2024); Polices municipales (Membre, since 20 December 2024); Polices municipales (Vice-Président, since 25 February 2025); Prisons et conditions carcérales (Membre, since 20 December 2024); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 20 December 2024); Sécurité privée (Membre, since 20 December 2024); Vigne, vin et œnologie (Membre, since 20 December 2024); Villes et banlieues (Membre, since 20 December 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 85 of 181 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-03.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 86 of 183 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 2 of 55 sitting(s) (2 excused or with a reason given), 2026-01-27 to 2026-07-01.
 - **Commission des affaires sociales**: attended 0 of 6 sitting(s), 2026-02-11 to 2026-02-25.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 5 sitting(s), 2025-03-26 to 2026-01-30.

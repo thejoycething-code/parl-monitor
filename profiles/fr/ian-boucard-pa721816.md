@@ -18,18 +18,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LR (first 4 July 2017, last 24 February 2022); LR (first 21 July 2022, last 31 May 2024); DR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (35)
+## Votes on our ground (82)
 
-Recorded positions (35): “pour” 17, “contre” 14, “abstention” 4.
-By area (every vote): assisted dying: “pour” 15, “abstention” 4, “contre” 2; free speech and civil liberties: “pour” 1; religious freedom: “contre” 12, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 31 vote(s): with their party's majority 22, against it 9.
+Recorded positions (82): “pour” 38, “contre” 30, “abstention” 14.
+By area (every vote): abortion: “pour” 5, “contre” 4, “abstention” 1; assisted dying: “pour” 18, “abstention” 4, “contre” 2; sex-based rights: “pour” 3, “abstention” 1; free speech and civil liberties: “pour” 4, “contre” 2; religious freedom: “contre” 14, “pour” 3, “abstention” 1; marriage and family: “pour” 1; surrogacy and embryology: “contre” 8, “abstention” 7, “pour” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 65 vote(s): with their party's majority 53, against it 12.
 With us or against us, on the 18 recorded vote(s) with a verdict: with us 9, against us 9 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,11 +57,17 @@ The latest 20:
 | 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 7 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5104) | religious freedom, tier 2 |
 | 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 11 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères mus…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5103) | religious freedom, tier 2 |
 
-15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+62 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 11 Sep 2019 | [Mariage des époux dans une commune du département où les époux ou parents ont un lien durable](https://www.assemblee-nationale.fr/dyn/15/dossiers/mariage_commune_lie_durable_epoux) | DLR5L15N37703 | first author (initiator of the dossier) | marriage and family |
 
 ## Committees and groups (15)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 7 November 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 14 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
 - **Cross-party groups:** Condition et bien-être des animaux (Membre, since 16 January 2025); Enjeux frontaliers et transfrontaliers (Membre, since 10 January 2026); Grande distribution et grande consommation (Membre, since 16 January 2025); Logement et écoconstruction (Membre, since 16 January 2025); Maladie de Lyme (Membre, since 14 February 2025); Polices municipales (Membre, since 10 January 2026); Sécurité privée (Membre, since 14 February 2025); Simplification administrative (Membre, since 10 January 2026); Villes et banlieues (Membre, since 16 January 2025); Villes et banlieues (Vice-Président, since 11 March 2025).
 - **Delegations:** Délégation française à l'Assemblée parlementaire du Conseil de l'Europe (Membre suppléant, since 15 October 2024).
 - **Inquiries:** Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Membre, since 20 July 2026); Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Président, since 21 July 2026).
@@ -97,15 +103,15 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 48 of 185 sitting(s) (52 excused or with a reason given), 2024-07-20 to 2026-11-04.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 15 of 15 sitting(s), 2026-07-21 to 2026-11-03.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 17 of 17 sitting(s), 2026-07-21 to 2026-11-10.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 11 of 11 sitting(s), 2024-11-07 to 2025-04-08.
-- **Commission des affaires sociales**: attended 0 of 6 sitting(s), 2026-04-28 to 2026-09-23.
+- **Commission des affaires sociales**: attended 0 of 7 sitting(s), 2026-04-28 to 2026-11-10.
 - **Commission des affaires étrangères**: attended 1 of 6 sitting(s), 2024-10-09 to 2026-07-15.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 4 sitting(s), 2025-01-22 to 2026-05-06.
 - **Commission des affaires économiques**: attended 2 of 3 sitting(s), 2026-09-21 to 2026-09-22.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 3 sitting(s), 2024-10-02 to 2026-11-09.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 3 sitting(s), 2025-02-05 to 2025-05-21.
 - **Commission des affaires européennes**: attended 2 of 2 sitting(s), 2026-06-03 to 2026-07-01.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2024-10-02 to 2024-10-31.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative au renforcement de la sûreté dans les transports**: attended 1 of 1 sitting(s), 2025-03-06 to 2025-03-06.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à réformer le mode d'élection des membres du conseil de Paris et des conseils municipaux de Lyon et Marseille**: attended 1 of 1 sitting(s), 2025-06-24 to 2025-06-24.
 - 4 more body(ies) in the store.

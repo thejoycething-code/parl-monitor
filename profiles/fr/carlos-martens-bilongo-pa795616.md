@@ -18,18 +18,18 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 6 June 2024); LFI-NFP (first 8 October 2024, last 12 November 2026).
 
-## Votes on our ground (66)
+## Votes on our ground (88)
 
-Recorded positions (66): “contre” 52, “pour” 13, “abstention” 1.
-By area (every vote): assisted dying: “contre” 51, “pour” 12, “abstention” 1; free speech and civil liberties: “contre” 1; marriage and family: “pour” 1; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 65 vote(s): with their party's majority 65, against it 0.
+Recorded positions (88): “contre” 58, “pour” 26, “abstention” 4.
+By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 55, “pour” 15, “abstention” 4; sex-based rights: “pour” 5; free speech and civil liberties: “contre” 1; marriage and family: “pour” 1; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 84 vote(s): with their party's majority 84, against it 0.
 With us or against us, on the 60 recorded vote(s) with a verdict: with us 4, against us 56 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 27 May 2025 | pour | LFI-NFP (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 May 2025 | pour | LFI-NFP (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 
-46 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+68 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 
@@ -91,8 +91,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 125 of 294 sitting(s) (4 excused or with a reason given), 2024-10-16 to 2026-11-04.
-- **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 17 sitting(s), 2024-10-03 to 2026-10-13.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 126 of 296 sitting(s) (4 excused or with a reason given), 2024-10-16 to 2026-11-12.
+- **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 18 sitting(s), 2024-10-03 to 2026-11-10.
 - **Commission des affaires étrangères**: attended 4 of 12 sitting(s), 2024-07-20 to 2026-05-27.
 - **Commission des affaires culturelles et de l'éducation**: attended 6 of 8 sitting(s), 2024-10-09 to 2026-06-10.
 - **Commission des affaires économiques**: attended 1 of 4 sitting(s), 2026-04-08 to 2026-10-28.

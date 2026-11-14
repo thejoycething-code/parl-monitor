@@ -78,7 +78,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 129 of 195 sitting(s), 2024-07-20 to 2026-11-04.
+- **Commission des affaires sociales**: attended 129 of 196 sitting(s), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 8 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Commission des affaires économiques**: attended 17 of 29 sitting(s) (2 excused or with a reason given), 2025-05-28 to 2025-09-24.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 10 sitting(s) (1 excused or with a reason given), 2026-02-03 to 2026-02-12.

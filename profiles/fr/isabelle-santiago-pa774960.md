@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (28 September 2020 to 28 September 20
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (28 September 2020 to 28 September 20
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: SOC (first 30 September 2020, last 15 February 2022); SOC (first 12 July 2022, last 12 March 2024); SOC-A (first 30 October 2023, last 5 June 2024); SOC (first 8 October 2024, last 29 October 2026).
 
-## Votes on our ground (585)
+## Votes on our ground (610)
 
-Recorded positions (585): “contre” 453, “pour” 127, “abstention” 5.
-By area (every vote): abortion: “pour” 4; assisted dying: “contre” 450, “pour” 91, “abstention” 4; sex-based rights: “pour” 3; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 2, “abstention” 1, “pour” 1; marriage and family: “pour” 23, “contre” 1; prostitution and trafficking: “pour” 3; organ donation: “contre” 2, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 579 vote(s): with their party's majority 566, against it 13.
+Recorded positions (610): “contre” 457, “pour” 146, “abstention” 7.
+By area (every vote): abortion: “pour” 9, “contre” 1; assisted dying: “contre” 451, “pour” 92, “abstention” 4; conversion practices: “pour” 2; sex-based rights: “pour” 3; parental rights and education: “pour” 3, “contre” 1; free speech and civil liberties: “contre” 2, “abstention” 1, “pour” 1; religious freedom: “pour” 3, “abstention” 2, “contre” 2; marriage and family: “pour” 24, “contre” 1; surrogacy and embryology: “pour” 5; prostitution and trafficking: “pour” 3; organ donation: “contre” 2, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 600 vote(s): with their party's majority 587, against it 13.
 With us or against us, on the 478 recorded vote(s) with a verdict: with us 24, against us 454 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,13 +59,14 @@ The latest 20:
 | 27 Jun 2026 | pour | SOC (at the vote) | [l'amendement n° 5 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir (n…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7806) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt amendment 5 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | SOC (at the vote) | [l'amendement n° 4 de M. Simion et l'amendement identique suivant de rétablissement de l'article 17 (supprimé) de la proposition de loi rela…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7805) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt amendment 4 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-565 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+590 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 10 Jun 2025 | [Réformer le congé parental](https://www.assemblee-nationale.fr/dyn/17/dossiers/_reformer_conge_parental_17e) | DLR5L17N52292 | first author (initiator of the dossier) | marriage and family |
+| 4 Aug 2022 | [Création de délégations parlementaires aux droits de l'enfant](https://www.assemblee-nationale.fr/dyn/16/dossiers/creation_delegations_parlementaires_droits_enfants) | DLR5L16N46054 | first author (initiator of the dossier) | parental rights and education |
 
 ## Committees and groups (30)
 

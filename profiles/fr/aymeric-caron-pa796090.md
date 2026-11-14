@@ -18,19 +18,19 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (216)
+## Votes on our ground (223)
 
-Recorded positions (216): “contre” 170, “pour” 45, “abstention” 1.
-By area (every vote): assisted dying: “contre” 166, “pour” 43, “abstention” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 3; surrogacy and embryology: “pour” 1; prostitution and trafficking: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 215 vote(s): with their party's majority 215, against it 0.
+Recorded positions (223): “contre” 170, “pour” 52, “abstention” 1.
+By area (every vote): abortion: “pour” 4; assisted dying: “contre” 166, “pour” 43, “abstention” 1; sex-based rights: “pour” 3; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 3; surrogacy and embryology: “pour” 1; prostitution and trafficking: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 222 vote(s): with their party's majority 222, against it 0.
 With us or against us, on the 192 recorded vote(s) with a verdict: with us 11, against us 181 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 24 May 2025 | contre | LFI-NFP (at the vote) | [l'amendement n° 109 de M. Di Filippo et les amendements identiques suivants à l'article 17 de la proposition de loi relative au droit à l'a…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2096) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 May 2025 | contre | LFI-NFP (at the vote) | [l'amendement n° 240 de Mme Lorho à l'article 17 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2095) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-196 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+203 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -68,7 +68,7 @@ The latest 20:
 
 ## Committees and groups (1)
 
-- **Committees:** Commission des affaires économiques (Membre, since 7 November 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 10 November 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -95,13 +95,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 51 of 210 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 52 of 212 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 2 of 19 sitting(s), 2025-07-02 to 2025-12-10.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 5 of 14 sitting(s), 2025-11-12 to 2025-12-18.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 1 of 8 sitting(s), 2026-06-23 to 2026-07-02.
+- **Commission des affaires économiques**: attended 1 of 2 sitting(s), 2026-06-02 to 2026-11-09.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 1 sitting(s) (1 excused or with a reason given), 2024-11-27 to 2024-11-27.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-05-06 to 2026-05-06.
-- **Commission des affaires économiques**: attended 0 of 1 sitting(s), 2026-06-02 to 2026-06-02.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

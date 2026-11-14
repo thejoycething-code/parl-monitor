@@ -22,13 +22,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 14 October 2024, last 12 November 2025); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: HOR (first 11 July 2022, last 30 May 2024); HOR (first 14 October 2024, last 12 November 2025); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (26)
+## Votes on our ground (40)
 
-Recorded positions (26): “contre” 15, “pour” 9, “nonVotant” 2.
-By area (every vote): abortion: “nonVotant” 1; assisted dying: “contre” 9, “pour” 8; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 1; marriage and family: “contre” 4; surrogacy and embryology: “nonVotant” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 24 vote(s): with their party's majority 20, against it 4.
+Recorded positions (40): “contre” 23, “pour” 15, “nonVotant” 2.
+By area (every vote): abortion: “pour” 2, “contre” 1, “nonVotant” 1; assisted dying: “contre” 14, “pour” 11; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 1; marriage and family: “contre” 4; surrogacy and embryology: “nonVotant” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 38 vote(s): with their party's majority 34, against it 4.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 10, against us 3 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 13 May 2025 | contre | HOR (at the vote) | [l'amendement n° 245 de M. Sitzenstuhl à l'article 4 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1635) | assisted dying, tier 2 |
 | 13 May 2025 | contre | HOR (at the vote) | [l'amendement n° 393 de M. Bentz à l'article 4 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lectur…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1634) | assisted dying, tier 2 |
 
-6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

@@ -1,0 +1,61 @@
+# Régis Juanico
+
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `PA332614`
+
+## Length of service
+
+- **Last period ended:** 21 June 2022
+- **Periods:** 20 June 2007 to 21 June 2022 (Assemblée nationale; legislature 13, 14, 15)
+- **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); S.R.C. (27 June 2007 to 19 June 2012); SRC (26 June 2012 to 24 May 2016); SER (25 May 2016 to 20 June 2017); NI (21 June 2017 to 26 June 2017); NG (27 June 2017 to 11 September 2018); SOC (12 September 2018 to 21 June 2022).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: SRC (first 9 October 2012, last 11 December 2015); NG (first 4 July 2017, last 31 July 2018); SOC (first 14 September 2018, last 24 February 2022).
+
+## Votes on our ground (33)
+
+Recorded positions (33): “pour” 16, “contre” 11, “abstention” 6.
+By area (every vote): abortion: “pour” 3, “abstention” 1, “contre” 1; assisted dying: “abstention” 1, “contre” 1, “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 2; religious freedom: “contre” 8, “pour” 8, “abstention” 2; surrogacy and embryology: “pour” 3, “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 25 vote(s): with their party's majority 25, against it 0.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 29 Jun 2021 | abstention | SOC (at the vote) | [l'amendement n° 408 de Mme Genevard et les amendements identiques suivants à l'article 2 quater du projet de loi confortant le respect des…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3861) · bill's areas | religious freedom |
+| 29 Jun 2021 | abstention | SOC (at the vote) | [l'amendement n° 224 de Mme Lorho et les amendements identiques suivants à l'article 2 quater du projet de loi confortant le respect des pri…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3860) · bill's areas | religious freedom |
+| 29 Jun 2021 | contre | SOC (at the vote) | [l'amendement n° 407 de M. Ciotti et les amendements identiques suivants à l'article 2 ter du projet de loi confortant le respect des princi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3859) · bill's areas | religious freedom |
+| 29 Jun 2021 | contre | SOC (at the vote) | [l'amendement n° 572 de M. Ravier à l'article 2 ter du projet de loi confortant le respect des principes de la République (nouvelle lecture)…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3858) · bill's areas | religious freedom |
+| 29 Jun 2021 | contre | SOC (at the vote) | [l'amendement n° 266 de Mme Genevard et les amendements identiques suivants à l'article 1er bis AB du projet de loi confortant le respect de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3857) · bill's areas | religious freedom |
+| 29 Jun 2021 | contre | SOC (at the vote) | [l'amendement n° 265 de Mme Genevard et les amendements identiques suivants à l'article 1er bis AA du projet de loi confortant le respect de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3856) · bill's areas | religious freedom |
+| 29 Jun 2021 | pour | SOC (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: to pass the text “l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 8 Apr 2021 | pour | SOC (at the vote) | [l'amendement n° 2929 de M. Chiche à l'article premier de la proposition de loi donnant le droit à une fin de vie libre et choisie (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3571) | assisted dying, tier 2 |
+| 8 Apr 2021 | contre | SOC (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) | assisted dying, tier 2 |
+| 16 Feb 2021 | contre | SOC (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
+| 8 Feb 2021 | pour | SOC (at the vote) | [l'article 12 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3372) · bill's areas | religious freedom |
+| 8 Feb 2021 | pour | SOC (at the vote) | [l'article 11 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3371) · bill's areas | religious freedom |
+| 8 Feb 2021 | pour | SOC (at the vote) | [l'article 10 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3370) · bill's areas | religious freedom |
+| 5 Feb 2021 | pour | SOC (at the vote) | [l'amendement de suppression n° 380 de M. Breton et les amendements identiques suivants à l'article 6 du projet de loi confortant le respect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3364) · bill's areas | religious freedom |
+| 4 Feb 2021 | pour | SOC (at the vote) | [l'article 4 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3361) · bill's areas | religious freedom |
+| 4 Feb 2021 | contre | SOC (at the vote) | [l'amendement n° 1781 de M. Lagarde à l'article 4 du projet de loi confortant le respect des principes de la République (première lecture).;…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3360) · bill's areas | religious freedom |
+| 4 Feb 2021 | pour | SOC (at the vote) | [l'article premier ter du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3357) · bill's areas | religious freedom |
+| 4 Feb 2021 | pour | SOC (at the vote) | [l'article premier bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3356) · bill's areas | religious freedom |
+| 3 Feb 2021 | contre | SOC (at the vote) | [l'amendement n° 20 de Mme Genevard après l'article premier du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3352) · bill's areas | religious freedom |
+| 3 Feb 2021 | contre | SOC (at the vote) | [l'amendement n° 1613 de M. Ciotti après l'article premier du projet de loi confortant le respect des principes de la République (première l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3351) · bill's areas | religious freedom |
+
+13 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

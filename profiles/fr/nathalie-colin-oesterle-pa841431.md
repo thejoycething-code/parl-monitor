@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); HOR (1
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
@@ -83,8 +83,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 137 of 238 sitting(s), 2024-07-20 to 2026-11-04.
-- **Commission des affaires européennes**: attended 11 of 77 sitting(s) (7 excused or with a reason given), 2024-10-02 to 2026-11-04.
+- **Commission des affaires sociales**: attended 137 of 239 sitting(s), 2024-07-20 to 2026-11-10.
+- **Commission des affaires européennes**: attended 11 of 78 sitting(s) (7 excused or with a reason given), 2024-10-02 to 2026-11-10.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 3 of 49 sitting(s) (1 excused or with a reason given), 2024-10-22 to 2025-04-02.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 7 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Délégation aux droits des enfants**: attended 11 of 37 sitting(s) (8 excused or with a reason given), 2024-10-15 to 2026-11-04.

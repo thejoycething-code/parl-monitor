@@ -60,14 +60,24 @@ The latest 20:
 
 ## Committees and groups (9)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 7 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 5 September 2026)** (on our ground: a special committee on sexual violence or child protection).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 10 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 5 September 2026)** (on our ground: a special committee on sexual violence or child protection).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 20 May 2026)** (on our ground: a study group on Christians in the East or the Holy See); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 11 June 2026)** (on our ground: a study group on Christians in the East or the Holy See); Commerce, artisanat et métiers d'art (Membre, since 20 May 2026); Impact des changements climatiques (Membre, since 20 May 2026); Littoral (Membre, since 20 May 2026); Tourisme et patrimoine (Membre, since 20 May 2026); Vigne, vin et œnologie (Membre, since 20 May 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Mandat électif | conseillé municipale |  | non rémunéré | 2026-03 to now |
+
+From the declaration lodged with the HATVP on 20 August 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/chaumeil-bernard-30434).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 19 of 54 sitting(s), 2026-04-27 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 19 of 55 sitting(s), 2026-04-27 to 2026-11-10.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 7 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2026-06-03 to 2026-10-13.
 - **Commission des affaires étrangères**: attended 0 of 2 sitting(s), 2026-06-10 to 2026-06-10.

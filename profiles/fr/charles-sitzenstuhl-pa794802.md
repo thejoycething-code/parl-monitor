@@ -17,9 +17,9 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -27,13 +27,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 4 November 2026).
+- Recorded at votes in the store: RE (first 11 July 2022, last 7 June 2024); EPR (first 9 October 2024, last 12 November 2026).
 
-## Votes on our ground (890)
+## Votes on our ground (918)
 
-Recorded positions (890): “contre” 474, “pour” 407, “abstention” 9.
-By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “pour” 390, “contre” 383, “abstention” 9; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 30, “pour” 8; religious freedom: “contre” 14; marriage and family: “contre” 43, “pour” 1; surrogacy and embryology: “contre” 1; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 879 vote(s): with their party's majority 469, against it 410.
+Recorded positions (918): “contre” 489, “pour” 416, “abstention” 13.
+By area (every vote): abortion: “contre” 5, “pour” 5; assisted dying: “pour” 394, “contre” 393, “abstention” 13; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 32, “pour” 10; religious freedom: “contre” 14; marriage and family: “contre” 43, “pour” 2; surrogacy and embryology: “contre” 1; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 903 vote(s): with their party's majority 489, against it 414.
 With us or against us, on the 661 recorded vote(s) with a verdict: with us 440, against us 221 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,7 @@ The latest 20:
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'article 12 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7788) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1145 de Mme Pollet à l'article 12 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7787) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-870 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+898 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 
@@ -110,8 +110,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 138 of 304 sitting(s) (136 excused or with a reason given), 2024-07-20 to 2026-11-04.
-- **Commission des affaires européennes**: attended 23 of 72 sitting(s) (41 excused or with a reason given), 2024-10-02 to 2026-11-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 138 of 306 sitting(s) (137 excused or with a reason given), 2024-07-20 to 2026-11-12.
+- **Commission des affaires européennes**: attended 23 of 73 sitting(s) (42 excused or with a reason given), 2024-10-02 to 2026-11-10.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 6 sitting(s), 2025-05-21 to 2026-05-20.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 6 sitting(s), 2026-02-25 to 2026-04-10.
 - **Commission des affaires étrangères**: attended 1 of 4 sitting(s) (3 excused or with a reason given), 2025-02-12 to 2026-04-14.

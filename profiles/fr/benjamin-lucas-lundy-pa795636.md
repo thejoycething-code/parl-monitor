@@ -18,17 +18,18 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), last week; neutral (spoke, no stance)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 2 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 3 June 2024); ECOS (first 8 October 2024, last 4 November 2026).
 
-## Votes on our ground (113)
+## Votes on our ground (121)
 
-Recorded positions (113): “contre” 84, “pour” 28, “abstention” 1.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 83, “pour” 22; free speech and civil liberties: “abstention” 1; religious freedom: “pour” 2, “contre” 1; marriage and family: “pour” 3; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 109 vote(s): with their party's majority 109, against it 0.
+Recorded positions (121): “contre” 86, “pour” 34, “abstention” 1.
+By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 83, “pour” 23; free speech and civil liberties: “abstention” 1; religious freedom: “pour” 2, “contre” 1; marriage and family: “pour” 4; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 117 vote(s): with their party's majority 117, against it 0.
 With us or against us, on the 98 recorded vote(s) with a verdict: with us 3, against us 95 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +57,7 @@ The latest 20:
 | 26 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 434 de Mme Gruet à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7652) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 435 de Mme Gruet à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7651) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-93 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+101 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (27)
 
@@ -89,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 0 of 46 sitting(s), 2026-01-22 to 2026-05-21.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 43 of 43 sitting(s), 2025-03-20 to 2025-07-09.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 17 of 33 sitting(s), 2024-10-29 to 2026-10-08.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 12 of 20 sitting(s), 2026-04-15 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 13 of 22 sitting(s), 2026-04-15 to 2026-11-10.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 5 sitting(s), 2024-11-27 to 2025-03-26.
 - **Commission des affaires économiques**: attended 3 of 3 sitting(s), 2025-02-04 to 2026-11-03.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.

@@ -22,13 +22,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 31 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LR (first 4 July 2017, last 22 February 2022); LR (first 12 July 2022, last 6 June 2024); NI (first 31 October 2024, last 4 November 2026).
 
-## Votes on our ground (38)
+## Votes on our ground (90)
 
-Recorded positions (38): “abstention” 17, “contre” 11, “pour” 10.
-By area (every vote): assisted dying: “abstention” 17, “contre” 11, “pour” 10.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 15 vote(s): with their party's majority 12, against it 3.
+Recorded positions (90): “pour” 34, “abstention” 30, “contre” 26.
+By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “abstention” 24, “contre” 22, “pour” 18; conversion practices: “pour” 1; sex-based rights: “pour” 9, “abstention” 1; parental rights and education: “pour” 1; free speech and civil liberties: “abstention” 1, “contre” 1; religious freedom: “abstention” 2, “pour” 2, “contre” 1; surrogacy and embryology: “abstention” 2, “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 51 vote(s): with their party's majority 40, against it 11.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 5, against us 5 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,13 @@ The latest 20:
 | 21 May 2025 | abstention | NI (at the vote) | [l'amendement n° 1803 de Mme Colin-Oesterlé et l'amendement identique suivant à l'article 5 de la proposition de loi relative au droit à l'a…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1924) · **watched** | assisted dying, tier 1 |
 | 21 May 2025 | abstention | NI (at the vote) | [l'amendement n° 2007 de M. Trébuchet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1922) · **watched** | assisted dying, tier 1 |
 
-18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 14 Oct 2020 | [Violences au sein de la famille](https://www.assemblee-nationale.fr/dyn/15/dossiers/Violences_faites_aux_femmes) | DLR5L15N37702 | first author (initiator of the dossier) | sex-based rights |
 
 ## Committees and groups (7)
 

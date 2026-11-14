@@ -17,12 +17,12 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 28 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 12 November 2026).
 
 ## Votes on our ground (225)
 
@@ -66,7 +66,7 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (20)
+## Declared interests (21)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -74,30 +74,31 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Activité professionnelle (cinq dernières années) | Humanitalents | Consultante RH | rémunéré | 2021-11 to 2022-12 |
 | Activité professionnelle (cinq dernières années) | Ministère de l'Intérieur - DGEF | Chargée de prévention santé et sécurité | rémunéré | 2019-10 to 2019-11 |
 | Activité professionnelle (cinq dernières années) | Solidarités International | Chargée de recrutement et suivi des expatriés | rémunéré | 2019-12 to 2021-02 |
-| Fonction bénévole | ADSF | Psychologue et participation aux maraudes. |  |  |
 | Fonction bénévole | France terre d'asile | Interprète et traductrice franco-portugais pour des demandeurs d'asile en centre de rétention administrative |  |  |
-| Mandat électif | Conseillère de Paris |  | rémunéré | 2024-08 to now |
+| Mandat électif | Conseillère de Paris |  | rémunéré | 2024-08 to 2026-03 |
 | Mandat électif | Conseillère déléguée à la petite enfance de Paris |  | rémunéré | 2020-07 to 2024-08 |
-| Mandat électif | Porte Parole du PS |  | non rémunéré | 2021-11 to now |
 | Mandat électif | Secrétaire de section Parti Socialiste 6ème |  | non rémunéré | 2018-06 to now |
-| Participation à un organe dirigeant | Association LA PLACE | Membre du CA | non rémunéré | 2020-07 to now |
+| Participation à un organe dirigeant | Association de soutien au théâtre privé | Membre du CA | non rémunéré | 2026-07 to now |
 | Participation à un organe dirigeant | Caisse des écoles du 6è | Membre du conseil de gestion | non rémunéré | 2020-07 to now |
 | Participation à un organe dirigeant | Collège public Montaigne | Membre du CA | non rémunéré | 2020-07 to now |
 | Participation à un organe dirigeant | Collège Public Prévert | Membre du CA | non rémunéré | 2020-07 to now |
+| Participation à un organe dirigeant | Commission de désignation des jurés d'assise | Membre du CA | non rémunéré | 2026-07 to now |
+| Participation à un organe dirigeant | Commission des titres de séjour | Membre du CA | non rémunéré | 2026-07 to now |
 | Participation à un organe dirigeant | Ecole Alsacienne | Membre du CA | non rémunéré | 2020-07 to now |
-| Participation à un organe dirigeant | MPAA | Membre du CA | non rémunéré | 2020-07 to now |
+| Participation à un organe dirigeant | La Chaine parlementaire | Membre du CA | non rémunéré | 2026-06 to now |
+| Participation à un organe dirigeant | La Place | Membre du CA | non rémunéré | 2020-07 to 2026-03 |
+| Participation à un organe dirigeant | MPAA | Membre du CA | non rémunéré | 2020-07 to 2026-03 |
 | Participation à un organe dirigeant | Office de Tourisme Paris Je t'aime | Trésorière | non rémunéré | 2020-07 to now |
-| Participation à un organe dirigeant | Théâtre de la Ville | Membre du CA | non rémunéré | 2020-07 to now |
-| Participation à un organe dirigeant | UFR de Médecine de Paris | Membre du Conseil plénier | non rémunéré | 2020-07 to now |
+| Participation à un organe dirigeant | Université Panthéon Assas | Membre du CA | non rémunéré | 2026-07 to now |
 | Participation financière | Santa Maria (Brésil) | 10 % du capital |  |  |
 
-From the declaration lodged with the HATVP on 17 September 2024; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/hervieu-celine-21742).
+From the declaration lodged with the HATVP on 20 July 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/hervieu-celine-21742).
 
 The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 85 of 186 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 86 of 188 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 1 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Délégation aux droits des enfants**: attended 6 of 38 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-11-04.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 1 of 17 sitting(s), 2025-10-07 to 2025-12-02.

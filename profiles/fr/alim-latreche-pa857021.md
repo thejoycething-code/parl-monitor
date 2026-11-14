@@ -17,13 +17,13 @@ Group spells, as the source dates them: NI (27 March 2026 to 27 March 2026); EPR
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 31 March 2026, last 2 November 2026).
+- Recorded at votes in the store: EPR (first 31 March 2026, last 9 November 2026).
 
 ## Votes on our ground (105)
 
@@ -65,9 +65,23 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (5)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Activité professionnelle (cinq dernières années) | Schneider Electric | Cadre / Ingé - Responsable projet | rémunéré | 2020-01 to 2026-03 |
+| Participation à un organe dirigeant | Club d'Escrime Grenoble Parmentier | Président | non rémunéré | 2020-01 to 2026-03 |
+| Participation à un organe dirigeant | Fondation Santé des Etudiants de France | Membre du conseil d'administration | non rémunéré | 2024-10 to now |
+| Participation financière | CAISSE D'EPARGNE | 795 part(s) |  |  |
+| Participation financière | SCI | 16 % du capital |  |  |
+
+From the declaration lodged with the HATVP on 25 July 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/latreche-alim-30276).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Commission des affaires sociales**: attended 35 of 64 sitting(s), 2026-04-01 to 2026-11-04.
+- **Commission des affaires sociales**: attended 36 of 65 sitting(s), 2026-04-01 to 2026-11-10.
 - **Commission des affaires économiques**: attended 0 of 2 sitting(s), 2026-04-15 to 2026-04-15.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-05-20 to 2026-05-20.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-10-21 to 2026-10-21.

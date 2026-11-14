@@ -17,13 +17,13 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EPR (1
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (483)
 
@@ -59,9 +59,9 @@ The latest 20:
 
 463 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (11)
+## Committees and groups (12)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 11 June 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Président, since 1 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 11 June 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Président, since 1 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (Membre titulaire, since 13 November 2026).
 - **Cross-party groups:** Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 16 January 2025); Filière brassicole (Membre, since 28 April 2025); Îles anglo-normandes (Membre, since 16 January 2025); Industries de défense (Membre, since 17 January 2025); Simplification administrative (Membre, since 16 January 2025).
 - **Delegations:** Délégation parlementaire au renseignement (Membre de droit (Président de la commission des lois), since 21 July 2026); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 13 February 2025).
 - **Other bodies:** Mission d'information sur l’évaluation de la mise en œuvre de la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic (Membre, since 17 December 2025); Mission d'information sur l’évaluation de la mise en œuvre de la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic (Rapporteur, since 17 December 2025).
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 146 of 175 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 148 of 177 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 3 of 55 sitting(s) (1 excused or with a reason given), 2026-01-27 to 2026-07-01.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 10 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Commission des affaires sociales**: attended 4 of 10 sitting(s) (1 excused or with a reason given), 2025-04-11 to 2026-04-29.

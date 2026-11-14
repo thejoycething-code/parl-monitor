@@ -1,0 +1,63 @@
+# Nicolas Dupont-Aignan
+
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `PA1206`
+
+## Length of service
+
+- **Last period ended:** 9 June 2024
+- **Periods:** at least from 19 June 2002 to 9 June 2024 (Assemblée nationale; legislature 12, 13, 14, 15, 16)
+- **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: NI (9 February 2007 to 19 June 2012); NI (26 June 2012 to 9 June 2024).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: NI (first 20 November 2012, last 8 November 2016); NI (first 4 July 2017, last 23 February 2022); NI (first 11 July 2022, last 3 June 2024).
+
+## Votes on our ground (16)
+
+Recorded positions (16): “contre” 9, “pour” 4, “abstention” 3.
+By area (every vote): abortion: “contre” 4, “pour” 2, “abstention” 1; sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 1, “contre” 1; religious freedom: “contre” 2, “pour” 1; marriage and family: “abstention” 1; surrogacy and embryology: “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 11, against it 1.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 30 Jan 2024 | abstention | NI (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) | abortion, tier 1 |
+| 23 Feb 2022 | contre | NI (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture définitive).; on: Renforcement du droit à l'avortem…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4414) · **against their party's majority** (derived from the roll call) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 23 Jul 2021 | contre | NI (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (lecture définitive).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3945) · bill's areas | religious freedom |
+| 23 Jul 2021 | pour | NI (at the vote) | [la motion de rejet préalable, déposée par M. Jean-Luc Mélenchon, du projet de loi confortant le respect des principes de la République (lec…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3944) · bill's areas | religious freedom |
+| 29 Jun 2021 | contre | NI (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 16 Feb 2021 | contre | NI (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
+| 8 Oct 2020 | contre | NI (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).; on: Renforcement du droit à l'avortement](https://www.assemblee-nationale.fr/dyn/15/scrutins/2952) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 8 Oct 2020 | pour | NI (at the vote) | [l'amendement n° 98 de Mme Firmin Le Bodo après l'article 2 bis de la proposition de loi visant à renforcer le droit à l'avortement (premièr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2951) · their vote meant: to adopt amendment 98 to the text “l'amendement n° 98 de Mme Firmin Le Bodo après l'article 2 bis de la proposition de loi…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 8 Oct 2020 | contre | NI (at the vote) | [l'article 2 de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).; on: Renforcement du droit à l'avorteme…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2950) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 8 Oct 2020 | contre | NI (at the vote) | [l'article 1er de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).; on: Renforcement du droit à l'avorte…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2948) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 8 Oct 2020 | pour | NI (at the vote) | [l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à l'article 1er de la proposition de loi visant à ren…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2947) · their vote meant: to adopt amendment 1 (to delete the provision) to the text “l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 13 May 2020 | contre | NI (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 15 Oct 2019 | pour | NI (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
+| 15 Oct 2019 | contre | NI (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 9 Jul 2019 | abstention | NI (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
+| 5 Feb 2013 | abstention | NI (at the vote) | [l'amendement n° 1795 de M. Le Fur et les amendements identiques à l'article 4 du projet de loi portant ouverture du mariage aux couples de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/180) | marriage and family, tier 2 |
+
+## Bills and items on our ground they authored or introduced (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 17 Nov 2020 | [Permettre à tout employeur d’interdire à ses salariés de porter des signes religieux ostentatoires et de se livrer à des prières ou autres…](https://www.assemblee-nationale.fr/dyn/15/dossiers/interdire_signes_ostentatoires_prieres) | DLR5L15N40926 | first author (initiator of the dossier) | religious freedom |
+| 10 Apr 2019 | [Mention obligatoire "viande issue d'abattage rituel"](https://www.assemblee-nationale.fr/dyn/15/dossiers/etiquetage_viande_abattage_rituel) | DLR5L15N37378 | first author (initiator of the dossier) | religious freedom |
+| 4 Jan 2016 | [Financement des mosquées en France](https://www.assemblee-nationale.fr/dyn/14/dossiers/financement_mosquees) | DLR5L14N34591 | first author (initiator of the dossier) | religious freedom |
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

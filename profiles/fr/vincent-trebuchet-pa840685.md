@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 17 of 129 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 17 of 131 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-12.
 - **Commission des affaires étrangères**: attended 37 of 121 sitting(s) (5 excused or with a reason given), 2024-10-30 to 2026-05-20.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 1 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission des affaires économiques**: attended 0 of 9 sitting(s), 2026-10-13 to 2026-10-21.

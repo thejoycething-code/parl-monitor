@@ -19,18 +19,18 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 3 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 12 July 2022, last 12 March 2024); SOC-A (first 14 December 2022, last 3 June 2024); SOC (first 8 October 2024, last 3 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (139)
+## Votes on our ground (156)
 
-Recorded positions (139): “contre” 98, “pour” 40, “abstention” 1.
-By area (every vote): abortion: “pour” 2; assisted dying: “contre” 94, “pour” 13; free speech and civil liberties: “pour” 2; religious freedom: “pour” 9, “contre” 3, “abstention” 1; marriage and family: “pour” 14, “contre” 1; organ donation: “contre” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 138 vote(s): with their party's majority 134, against it 4.
+Recorded positions (156): “contre” 102, “pour” 53, “abstention” 1.
+By area (every vote): abortion: “pour” 6, “contre” 1; assisted dying: “contre” 97, “pour” 22; free speech and civil liberties: “pour” 2; religious freedom: “pour” 9, “contre” 3, “abstention” 1; marriage and family: “pour” 14, “contre” 1; organ donation: “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 154 vote(s): with their party's majority 150, against it 4.
 With us or against us, on the 106 recorded vote(s) with a verdict: with us 5, against us 101 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 582 de M. Hetzel à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7667) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 1216 de Mme Joncour et l'amendement identique suivant à l'article 6 de la proposition de loi relative au droit à l'aide à m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7666) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-119 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+136 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (12)
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 120 of 275 sitting(s) (23 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires économiques**: attended 122 of 277 sitting(s) (23 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 0 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 0 of 41 sitting(s), 2026-06-17 to 2026-10-14.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 1 of 35 sitting(s) (1 excused or with a reason given), 2024-10-17 to 2026-10-22.

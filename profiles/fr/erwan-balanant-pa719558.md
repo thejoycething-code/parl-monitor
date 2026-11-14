@@ -18,19 +18,19 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2024, last 4 November 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 21 September 2020); DEM (first 1 October 2020, last 24 February 2022); DEM (first 11 July 2022, last 5 June 2024); DEM (first 9 October 2024, last 12 November 2026).
 
-## Votes on our ground (107)
+## Votes on our ground (176)
 
-Recorded positions (107): “contre” 79, “pour” 24, “abstention” 4.
-By area (every vote): assisted dying: “contre” 49, “pour” 15; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 23, “pour” 5, “abstention” 3; marriage and family: “contre” 6, “abstention” 1; prostitution and trafficking: “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 99 vote(s): with their party's majority 97, against it 2.
+Recorded positions (176): “contre” 107, “pour” 64, “abstention” 5.
+By area (every vote): abortion: “pour” 11, “contre” 4; assisted dying: “contre” 51, “pour” 16; conversion practices: “pour” 3; sex-based rights: “pour” 7, “contre” 5; parental rights and education: “pour” 3, “contre” 1; free speech and civil liberties: “contre” 31, “pour” 11, “abstention” 4; religious freedom: “pour” 7, “contre” 5; marriage and family: “contre” 6, “abstention” 1, “pour” 1; surrogacy and embryology: “contre” 4, “pour” 2; prostitution and trafficking: “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 164 vote(s): with their party's majority 158, against it 6.
 With us or against us, on the 74 recorded vote(s) with a verdict: with us 13, against us 61 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 23 Feb 2026 | contre | DEM (at the vote) | [l'amendement n° 710 de M. Trébuchet et les amendements identiques suivants à l'article 14 de la proposition de loi relative au droit à l'ai…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5670) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Feb 2026 | contre | DEM (at the vote) | [l'amendement n° 1371 de Mme Tabarot et l'amendement identique suivant à l'article 14 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5668) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-87 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+156 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (16)
 
@@ -81,7 +81,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 101 of 202 sitting(s), 2024-07-20 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 102 of 204 sitting(s), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 32 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 48 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 0 of 43 sitting(s), 2024-12-19 to 2025-05-28.

@@ -17,21 +17,21 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); S.R.C
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: SRC (first 9 February 2016, last 9 February 2016); NG (first 4 July 2017, last 31 July 2018); SOC (first 26 September 2018, last 23 February 2022); SOC (first 11 July 2022, last 12 March 2024); SOC-A (first 24 October 2023, last 5 June 2024); SOC (first 8 October 2024, last 4 November 2026).
 
-## Votes on our ground (402)
+## Votes on our ground (439)
 
-Recorded positions (402): “contre” 288, “pour” 98, “abstention” 16.
-By area (every vote): abortion: “pour” 3; assisted dying: “contre” 272, “pour” 44, “abstention” 9; sex-based rights: “pour” 2; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “pour” 15, “contre” 13, “abstention” 7; marriage and family: “pour” 32, “contre” 1; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 386 vote(s): with their party's majority 380, against it 6.
+Recorded positions (439): “contre” 297, “pour” 119, “abstention” 23.
+By area (every vote): abortion: “pour” 6, “abstention” 1; assisted dying: “contre” 279, “pour” 51, “abstention” 9; sex-based rights: “abstention” 3, “pour” 3; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “pour” 15, “contre” 13, “abstention” 9; religious freedom: “pour” 3, “contre” 2, “abstention” 1; marriage and family: “pour” 34, “contre” 1; surrogacy and embryology: “pour” 5; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 414 vote(s): with their party's majority 408, against it 6.
 With us or against us, on the 304 recorded vote(s) with a verdict: with us 19, against us 285 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 24 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 43 de M. Hetzel à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7561) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 42 de M. Hetzel et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7560) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-382 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+419 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 
@@ -70,7 +70,7 @@ The latest 20:
 
 ## Committees and groups (47)
 
-- **Committees:** Commission des affaires étrangères (Membre, since 5 November 2026); Commission des affaires européennes (Membre, since 18 June 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi portant reconnaissance par la Nation et réparation des préjudices subis par les personnes condamnées pour homosexualité entre 1942 et 1982 (Membre suppléant, since 14 January 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** Commission des affaires étrangères (Membre, since 13 November 2026); Commission des affaires européennes (Membre, since 18 June 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi portant reconnaissance par la Nation et réparation des préjudices subis par les personnes condamnées pour homosexualité entre 1942 et 1982 (Membre suppléant, since 14 January 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** Aéronautique et espace (Membre, since 23 December 2024); Aéronautique et espace (Secrétaire, since 11 February 2025); Amiante (Membre, since 7 July 2025); Cheval (Membre, since 23 December 2024); Cheval (Vice-Président, since 12 February 2025); Cinéma et production audiovisuelle (Membre, since 23 December 2024); Cinéma et production audiovisuelle (Secrétaire, since 10 February 2025); Commerce, artisanat et métiers d'art (Membre, since 23 December 2024); Commerce, artisanat et métiers d'art (Vice-Président, since 5 March 2025); Déserts médicaux et accès aux soins (Membre, since 23 December 2024); Déserts médicaux et accès aux soins (Secrétaire, since 10 June 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 23 December 2024); Économie, sécurité et souveraineté numériques (Membre, since 23 December 2024); Francophonie (Membre, since 23 December 2024); Gestion des déchets, économie circulaire et économie verte (Membre, since 10 February 2025); Groupe d'études à vocation internationale sur la Biélorussie (Membre, since 29 January 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Membre, since 29 January 2025); Handicap et inclusion (Membre, since 23 December 2024); Handicap et inclusion (Secrétaire, since 5 March 2025); Illettrisme et illectronisme (Membre, since 23 December 2024); Illettrisme et illectronisme (Secrétaire, since 19 February 2025); Industries de défense (Membre, since 23 December 2024); Industries de défense (Vice-Président, since 11 February 2025); Industries du luxe (Membre, since 23 December 2024); Industries du luxe (Vice-Président, since 4 March 2025); Longévité et adaptation de la société au vieillissement (Membre, since 23 December 2024); Longévité et adaptation de la société au vieillissement (Vice-Président, since 18 February 2025); Polices municipales (Membre, since 23 December 2024); Réseaux sociaux (Membre, since 23 December 2024); Réseaux sociaux (Secrétaire, since 25 March 2025); Ruralité (Membre, since 23 December 2024); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 23 December 2024); Sapeurs-pompiers, sécurité civile et gestion des crises (Vice-Président, since 4 March 2025); Simplification administrative (Membre, since 23 December 2024); Simplification administrative (Vice-Président, since 20 February 2025); Spectacle vivant (Membre, since 23 December 2024); Tourisme et patrimoine (Membre, since 23 December 2024); Vie associative, éducation populaire et bénévolat (Membre, since 23 December 2024); Villes et banlieues (Membre, since 23 December 2024).
 - **Delegations:** Délégation française à l'Assemblée parlementaire du Conseil de l'Europe (Membre titulaire, since 15 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 7 November 2024).
 - **Other bodies:** Comité de suivi de l'Agence française de l'adoption (Membre titulaire, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
@@ -97,15 +97,15 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 68 of 161 sitting(s) (34 excused or with a reason given), 2024-07-20 to 2026-11-04.
-- **Commission des affaires européennes**: attended 36 of 73 sitting(s) (16 excused or with a reason given), 2024-10-02 to 2026-11-04.
+- **Commission des affaires européennes**: attended 36 of 74 sitting(s) (16 excused or with a reason given), 2024-10-02 to 2026-11-10.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 8 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s) (8 excused or with a reason given), 2025-04-08 to 2026-10-14.
 - **Commission des affaires sociales**: attended 4 of 12 sitting(s) (4 excused or with a reason given), 2025-04-02 to 2026-05-20.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 3 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires culturelles et de l'éducation**: attended 4 of 10 sitting(s) (4 excused or with a reason given), 2024-11-20 to 2026-06-29.
 - **Commission des affaires étrangères**: attended 7 of 9 sitting(s), 2025-06-03 to 2026-10-28.
+- **Commission des affaires économiques**: attended 3 of 5 sitting(s), 2025-03-12 to 2026-11-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 5 sitting(s) (1 excused or with a reason given), 2024-11-06 to 2026-10-29.
-- **Commission des affaires économiques**: attended 2 of 4 sitting(s), 2025-03-12 to 2026-10-07.
 - **Groupe d'études à vocation internationale sur la Biélorussie**: attended 0 of 3 sitting(s), 2025-02-11 to 2025-06-03.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 2 sitting(s) (1 excused or with a reason given), 2025-11-26 to 2025-12-02.
 - 2 more body(ies) in the store.

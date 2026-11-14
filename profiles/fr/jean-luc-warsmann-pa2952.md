@@ -18,18 +18,18 @@ Group spells, as the source dates them: UMP (26 June 2012 to 1 June 2015); Les R
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 12 November 2024, last 29 October 2026).
+- Recorded at votes in the store: UMP (first 9 April 2013, last 5 May 2015); LES-REP (first 26 January 2016, last 5 April 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 7 December 2017, last 4 June 2019); UDI-I (first 12 June 2019, last 24 September 2019); UDI-A-I (first 8 October 2019, last 26 May 2020); UDI\_I (first 27 May 2020, last 4 January 2022); LIOT (first 25 July 2022, last 28 May 2024); LIOT (first 12 November 2024, last 29 October 2026).
 
-## Votes on our ground (9)
+## Votes on our ground (16)
 
-Recorded positions (9): “contre” 4, “pour” 3, “abstention” 2.
-By area (every vote): abortion: “abstention” 1; assisted dying: “contre” 4, “pour” 2; free speech and civil liberties: “pour” 1; surrogacy and embryology: “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 3, against it 4.
+Recorded positions (16): “pour” 8, “abstention” 4, “contre” 4.
+By area (every vote): abortion: “abstention” 1, “pour” 1; assisted dying: “contre” 4, “pour” 2; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 3; religious freedom: “pour” 1; surrogacy and embryology: “abstention” 2; prostitution and trafficking: “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 8, against it 4.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -45,10 +45,17 @@ Every vote:
 | 9 Nov 2025 | abstention | LIOT (at the vote) | [l'amendement n° 1676 de Mme Amiot après l'article 20 du projet de loi de financement de la sécurité sociale pour 2026 (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/3623) · bill's areas | surrogacy and embryology, tier 1 |
 | 27 May 2025 | contre | LIOT (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 May 2025 | pour | LIOT (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
+| 30 Jan 2024 | pour | LIOT (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 16 Feb 2021 | pour | UDI\_I (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
+| 13 May 2020 | pour | UDI-A-I (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur…” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 15 Oct 2019 | pour | UDI-A-I (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
+| 15 Oct 2019 | abstention | UDI-A-I (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) | surrogacy and embryology, tier 1 |
+| 9 Jul 2019 | pour | UDI-I (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
+| 4 Dec 2013 | abstention | UMP (at the vote) | [l'ensemble de la proposition de loi renforçant la lutte contre le système prostitutionnel (première lecture).](https://www.assemblee-nationale.fr/dyn/14/scrutins/738) | prostitution and trafficking, tier 1 |
 
-## Committees and groups (19)
+## Committees and groups (20)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 29 May 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 29 May 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (Membre titulaire, since 13 November 2026).
 - **Cross-party groups:** Alzheimer et maladies neurodégénératives (Membre, since 22 January 2025); Attractivité économique et export (Membre, since 22 January 2025); Attractivité économique et export (Vice-Président, since 26 March 2025); Autisme (Membre, since 22 January 2025); Cancer (Membre, since 22 January 2025); Chasse et pêche (Membre, since 22 January 2025); Enjeux frontaliers et transfrontaliers (Membre, since 22 January 2025); Forêt et filière bois (Membre, since 22 January 2025); Handicap et inclusion (Membre, since 22 January 2025); Handicap et inclusion (Vice-Président, since 5 March 2025); Logement et écoconstruction (Membre, since 22 January 2025); Logement et écoconstruction (Vice-Président, since 4 March 2025); Simplification administrative (Membre, since 22 January 2025); Simplification administrative (Vice-Président, since 20 February 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil d'administration de l'Agence nationale de la cohésion des territoires (Membre titulaire, since 6 November 2024).
 
@@ -103,7 +110,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 59 of 188 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 59 of 190 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 20 of 23 sitting(s), 2024-10-16 to 2026-10-28.
 - **Commission des affaires économiques**: attended 17 of 17 sitting(s), 2024-09-18 to 2026-05-13.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 15 sitting(s), 2024-09-24 to 2026-07-01.

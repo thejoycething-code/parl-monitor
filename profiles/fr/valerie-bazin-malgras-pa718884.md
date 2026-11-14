@@ -20,13 +20,13 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 12 November 2024, last 21 July 2026).
+- Recorded at votes in the store: LR (first 4 July 2017, last 23 February 2022); LR (first 12 July 2022, last 5 June 2024); DR (first 12 November 2024, last 21 July 2026).
 
-## Votes on our ground (747)
+## Votes on our ground (776)
 
-Recorded positions (747): “pour” 566, “contre” 168, “abstention” 13.
-By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “pour” 554, “contre” 116, “abstention” 12; parental rights and education: “contre” 2; free speech and civil liberties: “contre” 34, “pour” 6; religious freedom: “contre” 15, “pour” 2; surrogacy and embryology: “abstention” 1; organ donation: “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 732 vote(s): with their party's majority 728, against it 4.
+Recorded positions (776): “pour” 578, “contre” 177, “abstention” 21.
+By area (every vote): abortion: “pour” 10, “contre” 4; assisted dying: “pour” 555, “contre” 117, “abstention” 15; sex-based rights: “pour” 1; parental rights and education: “contre” 2; free speech and civil liberties: “contre” 35, “pour” 6, “abstention” 1; religious freedom: “contre” 18, “pour” 4, “abstention” 2; surrogacy and embryology: “abstention” 3, “contre” 2, “pour” 1; organ donation: “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 753 vote(s): with their party's majority 739, against it 14.
 With us or against us, on the 663 recorded vote(s) with a verdict: with us 641, against us 22 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,13 @@ The latest 20:
 | 27 Jun 2026 | contre | DR (at the vote) | [l'article 16 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7802) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 789 de Mme Blin et l'amendement identique suivant de suppression de l'article 16 de la proposition de loi relative au droit…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7801) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 789 (to delete the provision) to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-727 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+756 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 29 Jun 2021 | [Permettre aux professionnels de santé en congé parental d'être appelés en renfort pour faire face à des situations exceptionnelles](https://www.assemblee-nationale.fr/dyn/15/dossiers/conge_parental_renfort) | DLR5L15N42676 | first author (initiator of the dossier) | marriage and family |
 
 ## Attendance
 

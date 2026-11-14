@@ -17,15 +17,15 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; thin (only 1 evidence item on record)).
+- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; thin (only 1 evidence item on record)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 15 October 2018); RE (first 4 March 2024, last 4 March 2024); EPR (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (188)
 
@@ -61,6 +61,12 @@ The latest 20:
 
 168 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 7 Jun 2024 | [Accompagnement des malades et fin de vie](https://www.assemblee-nationale.fr/dyn/16/dossiers/accompagnement_malades_fin_vie) | DLR5L16N49744 | first author (initiator of the dossier) | assisted dying |
+
 ## Committees and groups (2)
 
 - **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 21 October 2026).
@@ -89,7 +95,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 2 of 131 sitting(s) (122 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 2 of 133 sitting(s) (124 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission des affaires étrangères**: attended 0 of 43 sitting(s) (42 excused or with a reason given), 2025-01-29 to 2026-09-30.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 13 sitting(s) (7 excused or with a reason given), 2025-01-22 to 2025-06-11.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 6 sitting(s) (3 excused or with a reason given), 2025-04-07 to 2026-10-20.

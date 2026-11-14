@@ -26,13 +26,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (346)
+## Votes on our ground (385)
 
-Recorded positions (346): “pour” 231, “contre” 103, “abstention” 12.
-By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 213, “contre” 50, “abstention” 11; free speech and civil liberties: “contre” 3, “pour” 3; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 36, “pour” 10; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 334 vote(s): with their party's majority 334, against it 0.
+Recorded positions (385): “pour” 258, “contre” 111, “abstention” 16.
+By area (every vote): abortion: “pour” 4, “abstention” 2, “contre” 2; assisted dying: “pour” 236, “contre” 56, “abstention” 13; free speech and civil liberties: “pour” 4, “contre” 3; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 37, “pour” 10; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 369 vote(s): with their party's majority 369, against it 0.
 With us or against us, on the 232 recorded vote(s) with a verdict: with us 228, against us 4 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 42 de M. Hetzel et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7560) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 42 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 41 de M. Hetzel et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7559) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 41 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-326 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+365 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (13)
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 139 of 238 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires sociales**: attended 139 of 239 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 2 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 5 of 44 sitting(s), 2025-07-09 to 2025-12-10.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 2 sitting(s), 2026-06-16 to 2026-07-07.

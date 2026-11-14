@@ -68,7 +68,7 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (7)
+## Declared interests (16)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -77,17 +77,26 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Fonction bénévole | Parti Socialiste | Militant |  |  |
 | Mandat électif | Conseille Municipal de Strasbourg |  | non rémunéré | 2026-03 to now |
 | Mandat électif | Conseiller de l'eurométropole de Strasbourg |  | non rémunéré | 2026-03 to now |
+| Participation à un organe dirigeant | Association de la route de la bière d'Alsace | Membre | non rémunéré | 2026-04 to now |
+| Participation à un organe dirigeant | Club des villes cyclables | Membre | non rémunéré | 2026-05 to now |
+| Participation à un organe dirigeant | Commission départementale d'aménagement commercial | Membre | non rémunéré | 2026-05 to now |
 | Participation à un organe dirigeant | Fédération du Bas-Rhin du Parti Socialiste | Premier Secrétaire Fédéral | non rémunéré | 2021-09 to now |
+| Participation à un organe dirigeant | France urbaine (association) | Membre | non rémunéré | 2026-04 to now |
+| Participation à un organe dirigeant | GART | Membre | non rémunéré | 2026-05 to now |
+| Participation à un organe dirigeant | GIP Maison Sport Santé (MSS) | Membre | non rémunéré | 2026-04 to now |
+| Participation à un organe dirigeant | Hôpitaux universitaires de Strasbourg conseil de surveillance | Membre | non rémunéré | 2026-05 to now |
+| Participation à un organe dirigeant | Pôle métropolitain d'Alsace | Membre | non rémunéré | 2026-05 to now |
 | Participation à un organe dirigeant | SCI | Gérant Bénévol | non rémunéré | 2022-01 to now |
+| Participation à un organe dirigeant | Syndicat intercommunal de l'Opéra du Rhin | Membre | non rémunéré | 2026-04 to now |
 
-From the declaration lodged with the HATVP on 8 April 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/sother-thierry-27455).
+From the declaration lodged with the HATVP on 13 July 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/sother-thierry-27455).
 
 The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
 - **Commission de la défense nationale et des forces armées**: attended 67 of 173 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-10-28.
-- **Commission des affaires européennes**: attended 24 of 68 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-11-04.
+- **Commission des affaires européennes**: attended 24 of 69 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-11-10.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 0 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 20 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Commission des affaires culturelles et de l'éducation**: attended 10 of 10 sitting(s), 2024-10-29 to 2026-04-28.

@@ -21,13 +21,13 @@ Group spells, as the source dates them: UMP (26 June 2012 to 27 November 2012); 
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2024, last 14 April 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: UMP (first 9 April 2013, last 5 May 2015); LES-REP (first 15 July 2015, last 8 June 2016); LR (first 4 July 2017, last 23 February 2022); LR (first 11 July 2022, last 28 May 2024); DR (first 22 October 2024, last 14 April 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (22)
+## Votes on our ground (58)
 
-Recorded positions (22): “contre” 15, “pour” 6, “abstention” 1.
-By area (every vote): assisted dying: “pour” 5, “contre” 3, “abstention” 1; religious freedom: “contre” 12, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 21 vote(s): with their party's majority 21, against it 0.
+Recorded positions (58): “contre” 28, “pour” 24, “abstention” 6.
+By area (every vote): abortion: “pour” 5, “contre” 3, “abstention” 2; assisted dying: “pour” 6, “contre” 3, “abstention” 1; conversion practices: “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 2, “pour” 2; religious freedom: “contre” 13, “abstention” 2, “pour” 1; surrogacy and embryology: “pour” 8, “contre” 7, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 52 vote(s): with their party's majority 50, against it 2.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,13 @@ The latest 20:
 | 22 Jan 2026 | pour | DR (at the vote) | [l'amendement n° 12 de M. Guibert à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères mus…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5095) | religious freedom, tier 2 |
 | 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 3 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5094) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 
-2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+38 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 3 Apr 2018 | [Rédaction des directives anticipées dans le dossier médical partagé](https://www.assemblee-nationale.fr/dyn/15/dossiers/directives_anticipees_dossier_medical_partage) | DLR5L15N36535 | first author (initiator of the dossier) | assisted dying |
 
 ## Attendance
 

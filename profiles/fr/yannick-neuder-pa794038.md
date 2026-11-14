@@ -18,18 +18,18 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 15 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LR (first 12 July 2022, last 6 June 2024); DR (first 15 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (42)
+## Votes on our ground (83)
 
-Recorded positions (42): “contre” 22, “pour” 16, “abstention” 4.
-By area (every vote): assisted dying: “pour” 14, “contre” 10, “abstention” 4; free speech and civil liberties: “pour” 1; religious freedom: “contre” 12, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 37 vote(s): with their party's majority 36, against it 1.
+Recorded positions (83): “pour” 43, “contre” 27, “abstention” 13.
+By area (every vote): abortion: “pour” 4, “contre” 2; assisted dying: “pour” 33, “abstention” 13, “contre” 13; sex-based rights: “pour” 4; free speech and civil liberties: “pour” 1; religious freedom: “contre” 12, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 68 vote(s): with their party's majority 64, against it 4.
 With us or against us, on the 22 recorded vote(s) with a verdict: with us 18, against us 4 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,17 +57,18 @@ The latest 20:
 | 17 Feb 2026 | pour | DR (at the vote) | [l'article 8 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5475) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to adopt article 8 of DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 17 Feb 2026 | abstention | DR (at the vote) | [l'amendement n° 92 de M. Clouet à l'article 8 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5474) · **watched** | assisted dying, tier 2 |
 
-22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+63 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 10 Nov 2026 | [Protéger les professionnels de santé et les scientifiques des procédures abusives et lutter contre la désinformation en santé](https://www.assemblee-nationale.fr/dyn/17/dossiers/proteger_professionnels_sante_lutte_desinformation_17e) | DLR5L17N55238 | first author (initiator of the dossier) | free speech and civil liberties |
 | 17 Sep 2024 | [Généraliser l’identification et l’intégration des revenus perçus illégalement dans le calcul des allocations familiales](https://www.assemblee-nationale.fr/dyn/17/dossiers/identifcation_revenus_illegaux_caf) | DLR5L17N50357 | first author (initiator of the dossier) | marriage and family |
 
 ## Committees and groups (3)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 17 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 14 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Other bodies:** Mission d'information sur l'exposition des jeunes aux boissons énergisantes et aux boissons alcoolisées prêtes à boire (Membre, since 25 February 2026); Mission d'information sur l'exposition des jeunes aux boissons énergisantes et aux boissons alcoolisées prêtes à boire (Rapporteur, since 25 February 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

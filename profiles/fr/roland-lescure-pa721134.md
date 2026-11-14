@@ -21,13 +21,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 12 November 2025); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 9 February 2022); RE (first 4 March 2024, last 4 March 2024); EPR (first 9 October 2024, last 12 November 2025); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (107)
+## Votes on our ground (154)
 
-Recorded positions (107): “nonVotant” 83, “contre” 18, “pour” 6.
-By area (every vote): abortion: “nonVotant” 1; assisted dying: “nonVotant” 44, “contre” 17, “pour” 6; free speech and civil liberties: “contre” 1, “nonVotant” 1; marriage and family: “nonVotant” 36; surrogacy and embryology: “nonVotant” 1; prostitution and trafficking: “nonVotant” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 24 vote(s): with their party's majority 24, against it 0.
+Recorded positions (154): “nonVotant” 83, “contre” 46, “pour” 24, “abstention” 1.
+By area (every vote): abortion: “pour” 3, “contre” 2, “nonVotant” 1; assisted dying: “nonVotant” 44, “contre” 18, “pour” 7; free speech and civil liberties: “pour” 2, “contre” 1, “nonVotant” 1; religious freedom: “contre” 9, “pour” 8; marriage and family: “nonVotant” 36; surrogacy and embryology: “contre” 16, “pour” 4, “abstention” 1, “nonVotant” 1; prostitution and trafficking: “nonVotant” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 70 vote(s): with their party's majority 69, against it 1.
 With us or against us, on the 16 recorded vote(s) with a verdict: with us 3, against us 13 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 26 Jun 2025 | nonVotant | EPR (at the vote) | [l'amendement n° 17 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renforcer les prérogatives des officiers de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2728) | marriage and family, tier 2 |
 | 26 Jun 2025 | nonVotant | EPR (at the vote) | [le sous-amendement n° 185 de M. Taché à l'amendement n° 17 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renf…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2727) | marriage and family, tier 2 |
 
-87 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+134 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

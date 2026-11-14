@@ -17,22 +17,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RE (first 11 July 2022, last 5 June 2024); EPR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (184)
+## Votes on our ground (198)
 
-Recorded positions (184): “contre” 149, “pour” 31, “abstention” 4.
-By area (every vote): abortion: “pour” 2; assisted dying: “contre” 80, “pour” 17, “abstention” 4; free speech and civil liberties: “contre” 30, “pour” 7; religious freedom: “contre” 10, “pour” 1; marriage and family: “contre” 30, “pour” 2; prostitution and trafficking: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 179 vote(s): with their party's majority 173, against it 6.
+Recorded positions (198): “contre” 155, “pour” 39, “abstention” 4.
+By area (every vote): abortion: “pour” 4, “contre” 1; assisted dying: “contre” 82, “pour” 19, “abstention” 4; sex-based rights: “contre” 3, “pour” 3; free speech and civil liberties: “contre” 30, “pour” 7; religious freedom: “contre” 10, “pour” 1; marriage and family: “contre” 30, “pour” 3; prostitution and trafficking: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 193 vote(s): with their party's majority 187, against it 6.
 With us or against us, on the 93 recorded vote(s) with a verdict: with us 16, against us 77 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 18 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 63 de Mme Dogor-Such et l'amendement identique suivant à l'article 14 de la proposition de loi visant à garantir l'égal acc…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5496) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 18 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 122 de Mme Mansouri à l'article 14 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5495) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-164 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+178 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 
@@ -93,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 52 of 159 sitting(s), 2024-10-18 to 2026-11-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 52 of 161 sitting(s), 2024-10-18 to 2026-11-12.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 30 of 58 sitting(s), 2024-07-20 to 2025-10-15.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 0 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 15 of 20 sitting(s), 2025-02-19 to 2026-07-16.

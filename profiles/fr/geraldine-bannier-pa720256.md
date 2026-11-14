@@ -17,20 +17,20 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 23 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 23 September 2020); DEM (first 29 September 2020, last 23 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 23 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (218)
+## Votes on our ground (387)
 
-Recorded positions (218): “contre” 171, “pour” 45, “abstention” 2.
-By area (every vote): abortion: “pour” 3, “contre” 1; assisted dying: “contre” 164, “pour” 38, “abstention” 2; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 4, “pour” 3; surrogacy and embryology: “contre” 1; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 202 vote(s): with their party's majority 200, against it 2.
+Recorded positions (387): “contre” 260, “pour” 122, “abstention” 5.
+By area (every vote): abortion: “pour” 8, “abstention” 2, “contre” 2; assisted dying: “contre” 194, “pour” 41, “abstention” 2; sex-based rights: “pour” 5, “contre” 4; parental rights and education: “pour” 4, “contre” 1; free speech and civil liberties: “contre” 12, “pour” 10, “abstention” 1; religious freedom: “pour” 40, “contre” 20; marriage and family: “contre” 1; surrogacy and embryology: “contre” 26, “pour” 14; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 362 vote(s): with their party's majority 354, against it 8.
 With us or against us, on the 184 recorded vote(s) with a verdict: with us 32, against us 152 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,13 +58,14 @@ The latest 20:
 | 23 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 1281 de Mme Battistel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7477) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 153 de Mme Hamelet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7476) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-198 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+367 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 21 Jan 2025 | [Garantir l’accès aux origines pour les enfants nés de procréation médicalement assistée](https://www.assemblee-nationale.fr/dyn/17/dossiers/garantir_acces_origine_enfants_nes_PMA_17e) | DLR5L17N51331 | first author (initiator of the dossier) | surrogacy and embryology |
+| 13 Feb 2024 | [Permettre à toutes les personnes nées d'un don de gamètes d'accéder à des informations sur leurs origines](https://www.assemblee-nationale.fr/dyn/16/dossiers/acceder_dossier_origines) | DLR5L16N49416 | first author (initiator of the dossier) | surrogacy and embryology |
 
 ## Committees and groups (12)
 
@@ -75,22 +76,23 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (4)
+## Declared interests (5)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 | Fonction bénévole | Conseil Indépendant pour la Filière des Courses Hippiques | Vice-présidente |  |  |
+| Fonction bénévole | Poésie en Liberté | Membre du comité d'honneur |  |  |
 | Mandat électif | Conseillère municipale de Courbeveille |  | non rémunéré | 2017-09 to 2024-07 |
 | Mandat électif | Déléguée communautaire (Pays de Craon) |  | non rémunéré | 2020-06 to now |
 | Mandat électif | Députée |  | rémunéré | 2022-06 to now |
 
-From the declaration lodged with the HATVP on 9 September 2024; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/bannier-geraldine).
+From the declaration lodged with the HATVP on 24 July 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/bannier-geraldine).
 
 The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 117 of 206 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 117 of 208 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 9 of 29 sitting(s), 2025-03-05 to 2025-07-02.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 5 of 14 sitting(s), 2026-06-09 to 2026-11-04.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 8 sitting(s), 2024-10-29 to 2025-10-21.

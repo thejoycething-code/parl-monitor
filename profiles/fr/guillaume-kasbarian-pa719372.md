@@ -19,18 +19,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 1 February 2024); EPR (first 8 October 2024, last 4 November 2026).
 
-## Votes on our ground (125)
+## Votes on our ground (200)
 
-Recorded positions (125): “contre” 99, “pour” 26.
-By area (every vote): assisted dying: “contre” 52, “pour” 17; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 31, “pour” 5; marriage and family: “contre” 15, “pour” 1; prostitution and trafficking: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 125 vote(s): with their party's majority 124, against it 1.
+Recorded positions (200): “contre” 139, “pour” 60, “abstention” 1.
+By area (every vote): abortion: “pour” 6; assisted dying: “contre” 53, “pour” 18; conversion practices: “pour” 1; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 38, “pour” 12; religious freedom: “pour” 8, “contre” 3; marriage and family: “contre” 15, “pour” 2; surrogacy and embryology: “contre” 29, “pour” 9, “abstention” 1; prostitution and trafficking: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 198 vote(s): with their party's majority 195, against it 3.
 With us or against us, on the 78 recorded vote(s) with a verdict: with us 9, against us 69 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 488 de Mme Gruet à l'article 12 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7782) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | EPR (at the vote) | [l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7780) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 10 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-105 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+180 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (16)
 
@@ -103,7 +103,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 42 of 92 sitting(s) (6 excused or with a reason given), 2025-02-19 to 2026-11-02.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 42 of 94 sitting(s) (6 excused or with a reason given), 2025-02-19 to 2026-11-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 52 of 76 sitting(s), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 3 of 45 sitting(s), 2025-11-12 to 2026-02-25.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 2 of 43 sitting(s), 2025-03-20 to 2025-07-09.

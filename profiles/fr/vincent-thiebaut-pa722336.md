@@ -18,18 +18,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); HOR (first 12 July 2022, last 5 June 2024); HOR (first 9 October 2024, last 10 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (71)
+## Votes on our ground (168)
 
-Recorded positions (71): “contre” 45, “pour” 23, “abstention” 3.
-By area (every vote): abortion: “contre” 1; assisted dying: “contre” 42, “pour” 20, “abstention” 3; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 1; surrogacy and embryology: “contre” 1; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 68 vote(s): with their party's majority 64, against it 4.
+Recorded positions (168): “contre” 99, “pour” 60, “abstention” 9.
+By area (every vote): abortion: “pour” 7, “contre” 3, “abstention” 1; assisted dying: “contre” 46, “pour” 22, “abstention” 4; conversion practices: “pour” 2; sex-based rights: “pour” 3, “contre” 1; free speech and civil liberties: “contre” 5, “pour” 5; religious freedom: “contre” 10, “pour” 7; surrogacy and embryology: “contre” 34, “pour” 14, “abstention” 4; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 159 vote(s): with their party's majority 155, against it 4.
 With us or against us, on the 59 recorded vote(s) with a verdict: with us 15, against us 44 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 25 Feb 2026 | contre | HOR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | HOR (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 
-51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+148 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (23)
 
@@ -92,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 98 of 135 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 98 of 136 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 3 of 56 sitting(s) (4 excused or with a reason given), 2025-03-05 to 2025-07-10.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 10 of 47 sitting(s) (2 excused or with a reason given), 2026-02-18 to 2026-07-08.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 15 of 23 sitting(s) (1 excused or with a reason given), 2025-04-08 to 2026-10-14.

@@ -24,13 +24,13 @@ Group spells, as the source dates them: LFI - NUPES (30 January 2023 to 9 June 2
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 6 February 2023, last 7 June 2024); LFI-NFP (first 8 October 2024, last 10 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (1086)
+## Votes on our ground (1206)
 
-Recorded positions (1086): “contre” 822, “pour” 238, “abstention” 26.
-By area (every vote): assisted dying: “contre” 810, “pour” 198, “abstention” 22; sex-based rights: “contre” 2, “pour” 1; free speech and civil liberties: “pour” 20, “contre” 9, “abstention” 3; religious freedom: “pour” 15, “contre” 2; surrogacy and embryology: “pour” 3; prostitution and trafficking: “abstention” 1, “pour” 1; organ donation: “contre” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1059 vote(s): with their party's majority 1051, against it 8.
+Recorded positions (1206): “contre” 894, “pour” 281, “abstention” 31.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 882, “pour” 240, “abstention” 27; sex-based rights: “contre” 2, “pour” 1; free speech and civil liberties: “pour” 20, “contre” 9, “abstention” 3; religious freedom: “pour” 15, “contre” 2; surrogacy and embryology: “pour” 3; prostitution and trafficking: “abstention” 1, “pour” 1; organ donation: “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1170 vote(s): with their party's majority 1158, against it 12.
 With us or against us, on the 855 recorded vote(s) with a verdict: with us 43, against us 812 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,11 +58,11 @@ The latest 20:
 | 27 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 488 de Mme Gruet à l'article 12 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7782) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 483 de Mme Gruet et l'amendement identique suivant à l'article 11 de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7781) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-1066 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1186 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 
-- **Committees:** Commission des affaires économiques (Membre, since 18 June 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** Commission des affaires économiques (Membre, since 11 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** Eau et biodiversité (Membre, since 19 December 2024); Économie, sécurité et souveraineté numériques (Membre, since 19 December 2024); Gestion des déchets, économie circulaire et économie verte (Membre, since 4 November 2025).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil d'orientation pour la prévention des risques naturels majeurs (Membre titulaire, since 6 November 2024).
 
@@ -83,12 +83,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 112 of 269 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires économiques**: attended 112 of 270 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-09.
 - **Commission des affaires sociales**: attended 32 of 33 sitting(s), 2025-03-25 to 2026-06-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 5 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 0 of 10 sitting(s), 2025-03-11 to 2025-04-08.
+- **Commission des affaires culturelles et de l'éducation**: attended 5 of 6 sitting(s), 2025-03-19 to 2026-11-10.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 3 of 5 sitting(s), 2025-02-11 to 2026-06-17.
-- **Commission des affaires culturelles et de l'éducation**: attended 4 of 4 sitting(s), 2025-03-19 to 2026-10-14.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 4 sitting(s), 2024-10-02 to 2025-06-18.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2026-10-26 to 2026-11-04.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2025-02-18 to 2025-02-18.

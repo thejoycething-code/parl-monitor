@@ -18,18 +18,18 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 15 October 2024, last 4 November 2026).
+- Recorded at votes in the store: HOR (first 11 July 2022, last 30 May 2024); HOR (first 15 October 2024, last 10 November 2026).
 
-## Votes on our ground (152)
+## Votes on our ground (183)
 
-Recorded positions (152): “contre” 93, “pour” 55, “abstention” 4.
-By area (every vote): assisted dying: “contre” 68, “pour” 45, “abstention” 2; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 24, “pour” 4, “abstention” 2; religious freedom: “contre” 1; marriage and family: “pour” 1; surrogacy and embryology: “pour” 3; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 138 vote(s): with their party's majority 117, against it 21.
+Recorded positions (183): “contre” 112, “pour” 67, “abstention” 4.
+By area (every vote): abortion: “pour” 5, “contre” 3; assisted dying: “contre” 82, “pour” 50, “abstention” 2; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 26, “pour” 6, “abstention” 2; religious freedom: “contre” 1; marriage and family: “pour” 1; surrogacy and embryology: “pour” 3; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 169 vote(s): with their party's majority 148, against it 21.
 With us or against us, on the 87 recorded vote(s) with a verdict: with us 40, against us 47 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 24 Jun 2026 | pour | HOR (at the vote) | [l'amendement n° 888 de M. Juvin à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7554) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 888 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 411 de Mme Gruet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7553) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-132 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+163 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (17)
 
@@ -95,7 +95,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 95 of 143 sitting(s) (18 excused or with a reason given), 2024-07-20 to 2026-11-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 95 of 144 sitting(s) (18 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 0 of 44 sitting(s) (16 excused or with a reason given), 2025-07-09 to 2025-12-10.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 16 of 44 sitting(s) (5 excused or with a reason given), 2024-10-02 to 2026-10-27.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 1 of 43 sitting(s) (4 excused or with a reason given), 2025-03-20 to 2025-07-09.

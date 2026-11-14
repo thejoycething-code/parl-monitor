@@ -26,13 +26,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 15 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 15 October 2024, last 12 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
-## Votes on our ground (114)
+## Votes on our ground (124)
 
-Recorded positions (114): “pour” 55, “contre” 38, “abstention” 21.
-By area (every vote): abortion: “abstention” 1; assisted dying: “pour” 44, “contre” 21, “abstention” 20; parental rights and education: “abstention” 1; religious freedom: “contre” 15, “pour” 2; marriage and family: “pour” 7, “contre” 2; prostitution and trafficking: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 93 vote(s): with their party's majority 75, against it 18.
+Recorded positions (124): “pour” 59, “contre” 42, “abstention” 23.
+By area (every vote): abortion: “abstention” 3, “pour” 3, “contre” 2; assisted dying: “pour” 45, “contre” 22, “abstention” 20; parental rights and education: “abstention” 1; religious freedom: “contre” 15, “pour” 2; marriage and family: “pour” 7, “contre” 3; prostitution and trafficking: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 101 vote(s): with their party's majority 82, against it 19.
 With us or against us, on the 63 recorded vote(s) with a verdict: with us 44, against us 19 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,13 @@ The latest 20:
 | 20 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 1209 de M. Juvin à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5620) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1209 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 20 Feb 2026 | contre | RN (at the vote) | [l'amendement n° 1160 de Mme Erodi à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5619) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-94 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+104 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 29 Nov 2022 | [Créer un congé de naissance à répartir entre les parents pour une durée totale de douze mois après la naissance de l’enfant ou des enfants](https://www.assemblee-nationale.fr/dyn/16/dossiers/creer_conge_naissance_duree_totale_naissance) | DLR5L16N46754 | first author (initiator of the dossier) | marriage and family |
 
 ## Committees and groups (13)
 
@@ -89,9 +95,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 68 of 215 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 68 of 217 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-11-12.
 - **Commission de la défense nationale et des forces armées**: attended 21 of 75 sitting(s) (14 excused or with a reason given), 2025-10-02 to 2026-06-10.
-- **Commission des affaires européennes**: attended 13 of 74 sitting(s) (4 excused or with a reason given), 2024-10-16 to 2026-11-04.
+- **Commission des affaires européennes**: attended 13 of 75 sitting(s) (4 excused or with a reason given), 2024-10-16 to 2026-11-10.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 2 of 47 sitting(s) (9 excused or with a reason given), 2026-02-18 to 2026-07-08.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 9 of 36 sitting(s) (6 excused or with a reason given), 2024-10-03 to 2026-10-22.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 5 of 23 sitting(s), 2025-04-08 to 2026-10-14.

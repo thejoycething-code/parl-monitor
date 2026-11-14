@@ -9,13 +9,13 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (fr-amo30, 17 October 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
+- Not in the service source read (fr-amo30, 14 November 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
 
 ## 5CA placement
 
 - abortion (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-20; weak (automatic verdict, not signed off)).
 - assisted dying (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - gender medicine and children (Sénat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Sénat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Sénat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
@@ -23,7 +23,7 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Party history
 
-- Recorded at votes in the store: UCI (first 10 October 2023, last 5 November 2026).
+- Recorded at votes in the store: UCI (first 10 October 2023, last 13 November 2026).
 
 ## Votes on our ground (73)
 
@@ -63,43 +63,43 @@ The latest 20:
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
-| Mandat électif | Conseiller municipal Meudon |  | non rémunéré | 2018-10 to 2023-12 |
-| Mandat électif | Membre du conseil de Grand Paris Seine Ouest |  | non rémunéré | 2018-01 to 2023-12 |
+| Mandat électif | Conseiller municipal Meudon |  | non rémunéré | 2018-10 to now |
+| Mandat électif | Membre du conseil de Grand Paris Seine Ouest |  | non rémunéré | 2018-01 to now |
 | Mandat électif | Métropole du Grand Paris conseiller métropolitain |  | rémunéré | 2018-01 to 2020-07 |
-| Mandat électif | Sénateur |  | rémunéré | 2018-09 to 2023-12 |
-| Participation à un organe dirigeant | Association de gestion du groupe UDI-UC du Sénat | Président | non rémunéré | 2018-10 to 2023-12 |
-| Participation à un organe dirigeant | Association des présidents de groupe au Sénat | Vice-président | non rémunéré | 2018-01 to 2023-12 |
+| Mandat électif | Sénateur |  | rémunéré | 2018-09 to 2026-03 |
+| Participation à un organe dirigeant | Association de gestion du groupe UDI-UC du Sénat | Président | non rémunéré | 2018-10 to now |
+| Participation à un organe dirigeant | Association des présidents de groupe au Sénat | Vice-président | non rémunéré | 2018-01 to now |
 | Participation à un organe dirigeant | Association Union des démocrates des radicaux et des libéraux | trésorier | non rémunéré | 2018-01 to 2021-05 |
-| Participation à un organe dirigeant | CEA Commission Locale d'information | membre du collège élus de la CLI-FAR | non rémunéré | 2021-12 to 2023-12 |
+| Participation à un organe dirigeant | CEA Commission Locale d'information | membre du collège élus de la CLI-FAR | non rémunéré | 2023-10 to now |
 | Participation à un organe dirigeant | Comité stratégique du conseil de surveillance de la Société du Grand Paris | Membre | non rémunéré | 2024-02 to now |
 | Participation à un organe dirigeant | Commission départementale statuant sur les catégories de rubriques éligibles pour la répartition des crédits de la dotation d'équipement des territoires ruraux du 92 | membre | non rémunéré | 2018-12 to now |
 | Participation à un organe dirigeant | Fédération nationale des EPL | Vice-Président | non rémunéré | 2018-01 to 2023-12 |
-| Participation à un organe dirigeant | Fédération nationale des OPH | membre du conseil fédéral | non rémunéré | 2018-01 to 2023-12 |
+| Participation à un organe dirigeant | Fédération nationale des OPH | membre du conseil fédéral | non rémunéré | 2018-01 to now |
 | Participation à un organe dirigeant | Fédération régionale d'Ile-de-France des EPL | Président | non rémunéré | 2020-10 to 2023-12 |
 | Participation à un organe dirigeant | Fédération régionale des EPL d'Île de France | Président d'honneur | non rémunéré | 2024-02 to now |
-| Participation à un organe dirigeant | Fédération UDI des Hauts-de-Seine | Président | non rémunéré | 2018-06 to 2023-12 |
+| Participation à un organe dirigeant | Fédération UDI des Hauts-de-Seine | Président | non rémunéré | 2018-06 to now |
 | Participation à un organe dirigeant | Force Européenne Démocrate | Président | non rémunéré | 2015-06 to 2020-11 |
 | Participation à un organe dirigeant | Forum Métropolitain du Grand Paris | membre du conseil | non rémunéré | 2018-01 to 2021-11 |
-| Participation à un organe dirigeant | Groupe parlementaire Union Centriste Union centriste | Président | non rémunéré | 2018-01 to 2023-12 |
-| Participation à un organe dirigeant | Observatoire régional du foncier en Ile-de-France | Membre du Conseil d'administration | non rémunéré | 2021-12 to 2023-12 |
-| Participation à un organe dirigeant | OPH Seine Ouest Habitat | Membre du CA | non rémunéré | 2018-01 to 2022-11 |
-| Participation à un organe dirigeant | SA HLM Pierres et Lumières | représentant titulaire de GPSO | non rémunéré | 2020-09 to 2021-05 |
-| Participation à un organe dirigeant | SAC Horizon Habitat | Administrateur | non rémunéré | 2021-01 to 2023-12 |
+| Participation à un organe dirigeant | Groupe parlementaire Union Centriste Union centriste | Président | non rémunéré | 2018-01 to now |
+| Participation à un organe dirigeant | Observatoire régional du foncier en Ile-de-France | Membre du Conseil d'administration | non rémunéré | 2021-12 to now |
+| Participation à un organe dirigeant | OPH Seine Ouest Habitat | Membre du CA | non rémunéré | 2018-01 to now |
+| Participation à un organe dirigeant | SA HLM Pierres et Lumières | représentant titulaire de GPSO | non rémunéré | 2020-09 to 2026-03 |
+| Participation à un organe dirigeant | SAC Horizon Habitat | Administrateur | non rémunéré | 2021-01 to now |
 | Participation à un organe dirigeant | SCI | Gérant | non rémunéré | 2018-05 to 2023-12 |
 | Participation à un organe dirigeant | SCI | Associé fondateur | non rémunéré | 2018-03 to 2021-03 |
-| Participation à un organe dirigeant | SEDIF | Membre du bureau | non rémunéré | 2020-09 to 2023-12 |
-| Participation à un organe dirigeant | Seine Ouest Entreprise et Emploi | Président | non rémunéré | 2018-01 to 2023-12 |
+| Participation à un organe dirigeant | SEDIF | Membre du bureau | non rémunéré | 2020-09 to now |
+| Participation à un organe dirigeant | Seine Ouest Entreprise et Emploi | Président | non rémunéré | 2018-01 to now |
 | Participation à un organe dirigeant | SEMADS | Vice-président | non rémunéré | 2014-03 to 2020-11 |
 | Participation à un organe dirigeant | SEMADS | administrateur | non rémunéré | 2018-10 to 2020-11 |
 | Participation à un organe dirigeant | SOHP | Vice Président du conseil de surveillance | non rémunéré | 2020-11 to 2020-12 |
-| Participation à un organe dirigeant | SOHP | Membre du Conseil de surveillance | non rémunéré | 2021-04 to 2023-12 |
-| Participation à un organe dirigeant | SYCTOM | Membre du bureau | non rémunéré | 2019-01 to 2023-12 |
+| Participation à un organe dirigeant | SOHP | Membre du Conseil de surveillance | non rémunéré | 2021-04 to now |
+| Participation à un organe dirigeant | SYCTOM | Membre du bureau | non rémunéré | 2019-01 to now |
 | Participation à un organe dirigeant | UDI | secrétaire général adjoint | non rémunéré | 2018-05 to 2022-12 |
 | Participation à un organe dirigeant | UDI | Président délégué | non rémunéré | 2022-06 to 2022-12 |
-| Participation à un organe dirigeant | UDI | Président | non rémunéré | 2022-12 to 2023-12 |
+| Participation à un organe dirigeant | UDI | Président | non rémunéré | 2022-12 to now |
 | Participation financière | SCI | 100 % du capital |  |  |
 
-From the declaration lodged with the HATVP on 21 April 2025; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/marseille-herve).
+From the declaration lodged with the HATVP on 24 June 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/marseille-herve).
 
 The register's own words; nothing here is a judgement of the interest.
 

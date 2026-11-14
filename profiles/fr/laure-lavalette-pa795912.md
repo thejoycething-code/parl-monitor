@@ -23,13 +23,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 22 October 2024, last 4 November 2026).
+- Recorded at votes in the store: RN (first 12 July 2022, last 7 June 2024); RN (first 22 October 2024, last 4 November 2026).
 
-## Votes on our ground (80)
+## Votes on our ground (154)
 
-Recorded positions (80): “contre” 37, “pour” 37, “abstention” 6.
-By area (every vote): assisted dying: “pour” 33, “abstention” 4, “contre” 4; sex-based rights: “abstention” 1; free speech and civil liberties: “abstention” 1; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 74 vote(s): with their party's majority 74, against it 0.
+Recorded positions (154): “pour” 81, “contre” 63, “abstention” 10.
+By area (every vote): abortion: “contre” 3, “pour” 1; assisted dying: “pour” 70, “contre” 26, “abstention” 8; sex-based rights: “pour” 6, “abstention” 1; free speech and civil liberties: “abstention” 1; marriage and family: “contre” 34, “pour” 3; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 144 vote(s): with their party's majority 142, against it 2.
 With us or against us, on the 34 recorded vote(s) with a verdict: with us 33, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 26 Jun 2025 | contre | RN (at the vote) | [le sous-amendement n° 198 de M. Taché à l'amendement n° 27 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renf…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2735) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | RN (at the vote) | [le sous-amendement n° 187 de M. Taché à l'amendement n° 27 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renf…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2734) | marriage and family, tier 2 |
 
-60 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+134 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 

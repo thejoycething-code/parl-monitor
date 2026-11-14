@@ -18,18 +18,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 15 September 2020); MODEM (first 16 September 2020, last 22 September 2020); DEM (first 29 September 2020, last 23 February 2022); DEM (first 12 July 2022, last 29 May 2024); DEM (first 9 October 2024, last 4 November 2026).
 
-## Votes on our ground (277)
+## Votes on our ground (329)
 
-Recorded positions (277): “contre” 174, “pour” 54, “nonVotant” 46, “abstention” 3.
-By area (every vote): assisted dying: “contre” 165, “pour” 47, “nonVotant” 46, “abstention” 3; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “contre” 9, “pour” 1; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 227 vote(s): with their party's majority 220, against it 7.
+Recorded positions (329): “contre” 189, “pour” 87, “nonVotant” 46, “abstention” 7.
+By area (every vote): abortion: “pour” 5, “contre” 3, “abstention” 2; assisted dying: “contre” 166, “pour” 51, “nonVotant” 46, “abstention” 3; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 6, “contre” 3, “abstention” 1; religious freedom: “pour” 14, “contre” 11, “abstention” 1; surrogacy and embryology: “contre” 6, “pour” 6; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 275 vote(s): with their party's majority 265, against it 10.
 With us or against us, on the 179 recorded vote(s) with a verdict: with us 40, against us 139 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 24 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 397 de Mme Gruet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7515) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 178 de M. Le Fur et les amendements identiques suivants à l'article 2 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7464) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-257 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+309 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (20)
 
@@ -99,7 +99,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission de la défense nationale et des forces armées**: attended 70 of 176 sitting(s) (51 excused or with a reason given), 2024-09-18 to 2026-10-28.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 0 of 55 sitting(s), 2026-01-27 to 2026-07-01.
-- **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 17 sitting(s), 2024-10-03 to 2026-10-13.
+- **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 18 sitting(s), 2024-10-03 to 2026-11-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 9 of 10 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2025-10-22.
 - **Commission des affaires culturelles et de l'éducation**: attended 3 of 4 sitting(s), 2026-02-11 to 2026-03-25.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 3 sitting(s), 2025-03-05 to 2026-07-08.

@@ -19,18 +19,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 12 July 2022, last 28 May 2024); EPR (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (451)
+## Votes on our ground (513)
 
-Recorded positions (451): “contre” 411, “pour” 39, “abstention” 1.
-By area (every vote): abortion: “contre” 1; assisted dying: “contre” 381, “pour” 31, “abstention” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 30, “pour” 7; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 450 vote(s): with their party's majority 449, against it 1.
+Recorded positions (513): “contre” 434, “pour” 74, “abstention” 5.
+By area (every vote): abortion: “contre” 3, “pour” 3; assisted dying: “contre” 382, “pour” 32, “abstention” 1; conversion practices: “pour” 3; sex-based rights: “contre” 5, “pour” 3; free speech and civil liberties: “contre” 31, “pour” 10; religious freedom: “pour” 17, “contre” 5; marriage and family: “pour” 1; surrogacy and embryology: “contre” 9, “pour” 5, “abstention” 4; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 508 vote(s): with their party's majority 507, against it 1.
 With us or against us, on the 400 recorded vote(s) with a verdict: with us 27, against us 373 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 26 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 921 de M. Juvin à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7713) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 709 de Mme Colin-Oesterlé et l'amendement identique suivant à l'article 6 de la proposition de loi relative au droit à l'ai…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7712) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-431 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+493 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 
@@ -78,8 +78,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 84 of 184 sitting(s) (23 excused or with a reason given), 2024-07-20 to 2026-11-04.
-- **Commission des affaires européennes**: attended 61 of 77 sitting(s) (12 excused or with a reason given), 2024-10-02 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 85 of 185 sitting(s) (23 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires européennes**: attended 62 of 78 sitting(s) (12 excused or with a reason given), 2024-10-02 to 2026-11-10.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 2 sitting(s), 2025-03-25 to 2025-06-18.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 1 sitting(s), 2025-07-08 to 2025-07-08.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-10-07 to 2026-10-07.

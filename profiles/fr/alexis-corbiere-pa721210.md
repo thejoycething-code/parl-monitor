@@ -19,20 +19,20 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: FI (first 4 July 2017, last 4 February 2022); LFI-NUPES (first 11 July 2022, last 6 June 2024); ECOS (first 8 October 2024, last 4 November 2026).
 
-## Votes on our ground (111)
+## Votes on our ground (210)
 
-Recorded positions (111): “pour” 64, “contre” 47.
-By area (every vote): abortion: “pour” 2; assisted dying: “contre” 44, “pour” 21; free speech and civil liberties: “pour” 1; marriage and family: “pour” 38, “contre” 2; prostitution and trafficking: “pour” 2, “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 111 vote(s): with their party's majority 111, against it 0.
+Recorded positions (210): “pour” 101, “contre” 97, “abstention” 12.
+By area (every vote): abortion: “pour” 8, “contre” 2; assisted dying: “contre” 51, “pour” 24; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 6, “pour” 3; religious freedom: “contre” 28, “pour” 19, “abstention” 10; marriage and family: “pour” 39, “contre” 2; surrogacy and embryology: “pour” 5, “abstention” 2, “contre” 2; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “contre” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 170 vote(s): with their party's majority 170, against it 0.
 With us or against us, on the 66 recorded vote(s) with a verdict: with us 6, against us 60 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 9 Nov 2025 | pour | ECOS (at the vote) | [l'amendement n° 1624 de M. Pilato après l'article 26 du projet de loi de financement de la sécurité sociale pour 2026 (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/3656) · bill's areas · their vote meant: to adopt amendment 1624 to the text “Projet de loi de financement de la sécurité sociale pour 2026” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 26 Jun 2025 | contre | ECOS (at the vote) | [l'article 1er A de la proposition de loi visant à renforcer les prérogatives des officiers de l'état-civil et du ministère public pour lutt…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2742) | marriage and family, tier 2 |
 
-91 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+190 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 95 of 205 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 96 of 207 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 9 of 15 sitting(s), 2024-10-18 to 2026-10-20.
 - **Commission des affaires sociales**: attended 6 of 9 sitting(s), 2024-11-20 to 2025-12-10.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s), 2024-11-05 to 2024-11-19.

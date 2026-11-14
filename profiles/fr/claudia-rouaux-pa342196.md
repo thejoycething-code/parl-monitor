@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (12 February 2020 to 19 February 2020
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: SOC (first 3 March 2020, last 23 February 2022); SOC (first 11 July 2022, last 14 March 2024); SOC-A (first 20 October 2023, last 4 June 2024); SOC (first 8 October 2024, last 4 November 2026).
 
-## Votes on our ground (826)
+## Votes on our ground (879)
 
-Recorded positions (826): “contre” 653, “pour” 167, “abstention” 6.
-By area (every vote): abortion: “pour” 2; assisted dying: “contre” 649, “pour” 158, “abstention” 6; sex-based rights: “pour” 2; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 4, “pour” 2; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “contre” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 819 vote(s): with their party's majority 815, against it 4.
+Recorded positions (879): “contre” 681, “pour” 189, “abstention” 9.
+By area (every vote): abortion: “pour” 8, “contre” 3; assisted dying: “contre” 666, “pour” 172, “abstention” 7; sex-based rights: “pour” 2; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 4, “pour” 2, “abstention” 1; religious freedom: “contre” 2, “abstention” 1; surrogacy and embryology: “pour” 2; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “contre” 8.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 862 vote(s): with their party's majority 858, against it 4.
 With us or against us, on the 713 recorded vote(s) with a verdict: with us 43, against us 670 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 27 Jun 2026 | pour | SOC (at the vote) | [l'amendement n° 5 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir (n…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7806) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt amendment 5 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | SOC (at the vote) | [l'amendement n° 4 de M. Simion et l'amendement identique suivant de rétablissement de l'article 17 (supprimé) de la proposition de loi rela…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7805) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt amendment 4 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-806 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+859 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 69 of 201 sitting(s) (62 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 69 of 203 sitting(s) (64 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 10 sitting(s), 2024-11-06 to 2026-10-12.
 - **Commission des affaires économiques**: attended 3 of 8 sitting(s), 2025-03-05 to 2025-04-03.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.

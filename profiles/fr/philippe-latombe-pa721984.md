@@ -17,20 +17,20 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 15 October 2024, last 4 November 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 2 July 2020); DEM (first 5 October 2020, last 23 February 2022); DEM (first 11 July 2022, last 5 June 2024); DEM (first 15 October 2024, last 10 November 2026).
 
-## Votes on our ground (26)
+## Votes on our ground (60)
 
-Recorded positions (26): “pour” 15, “contre” 10, “abstention” 1.
-By area (every vote): abortion: “pour” 3; assisted dying: “pour” 10, “contre” 6; sex-based rights: “contre” 1; free speech and civil liberties: “contre” 3, “pour” 2, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 25 vote(s): with their party's majority 18, against it 7.
+Recorded positions (60): “pour” 29, “contre” 22, “abstention” 9.
+By area (every vote): abortion: “pour” 6; assisted dying: “pour” 11, “contre” 7, “abstention” 2; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 7, “pour” 6, “abstention” 5; religious freedom: “contre” 6, “pour” 3, “abstention” 2; surrogacy and embryology: “pour” 2, “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 50 vote(s): with their party's majority 38, against it 12.
 With us or against us, on the 24 recorded vote(s) with a verdict: with us 6, against us 18 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 26 Jan 2026 | contre | DEM (at the vote) | [le sous-amendement n° 126 de M. Gustave à l'amendement n° 46 du Gouvernement à l'article premier de la proposition de loi visant à protéger…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5158) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | DEM (at the vote) | [l'amendement n° 7 de M. Saint-Martin à l'article premier de la proposition de loi visant à protéger les mineurs des risques auxquels les ex…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5157) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (12)
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 72 of 174 sitting(s) (16 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 72 of 176 sitting(s) (16 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 36 of 47 sitting(s) (11 excused or with a reason given), 2026-02-18 to 2026-07-08.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 0 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 1 of 33 sitting(s), 2025-01-14 to 2025-06-10.

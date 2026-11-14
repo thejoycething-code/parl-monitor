@@ -23,7 +23,7 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 2 November 2026).
+- Recorded at votes in the store: SRC (first 18 July 2013, last 9 February 2016); SOC (first 8 October 2024, last 2 November 2026).
 
 ## Votes on our ground (180)
 

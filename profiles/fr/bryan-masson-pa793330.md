@@ -22,13 +22,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 22 October 2024, last 25 February 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 22 October 2024, last 25 February 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (52)
+## Votes on our ground (61)
 
-Recorded positions (52): “contre” 19, “pour” 18, “abstention” 15.
-By area (every vote): assisted dying: “contre” 15, “abstention” 14, “pour” 13; sex-based rights: “abstention” 1; marriage and family: “pour” 5, “contre” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 37 vote(s): with their party's majority 23, against it 14.
+Recorded positions (61): “pour” 23, “contre” 21, “abstention” 17.
+By area (every vote): abortion: “pour” 3, “abstention” 1, “contre” 1; assisted dying: “abstention” 15, “contre” 15, “pour” 15; sex-based rights: “abstention” 1; marriage and family: “contre” 5, “pour” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 44 vote(s): with their party's majority 30, against it 14.
 With us or against us, on the 28 recorded vote(s) with a verdict: with us 12, against us 16 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,13 @@ The latest 20:
 | 21 May 2025 | contre | RN (at the vote) | [l'amendement n° 1547 de M. Verny à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1933) · **watched** · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 21 May 2025 | abstention | RN (at the vote) | [l'amendement n° 2119 de Mme Leboucher à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1927) · **watched** | assisted dying, tier 1 |
 
-32 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+41 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 12 Oct 2023 | [Proposition de loi visant à supprimer ou à suspendre les allocations familiales pour les parents d’enfants criminels ou délinquants](https://www.assemblee-nationale.fr/dyn/16/dossiers/supprimeroususpendreallocationsfamilialesenfantscriminelsoudelinquants) | DLR5L16N48484 | first author (initiator of the dossier) | marriage and family |
 
 ## Attendance
 

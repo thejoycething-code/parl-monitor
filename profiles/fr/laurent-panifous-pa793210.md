@@ -22,13 +22,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 15 September 2022); 
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 8 October 2024, last 12 November 2025); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: NI (first 18 July 2022, last 4 August 2022); LIOT (first 4 October 2022, last 6 June 2024); LIOT (first 8 October 2024, last 12 November 2025); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (331)
+## Votes on our ground (404)
 
-Recorded positions (331): “contre” 259, “pour” 60, “abstention” 10, “nonVotant” 2.
-By area (every vote): abortion: “nonVotant” 1; assisted dying: “contre” 259, “pour” 55, “abstention” 4; sex-based rights: “pour” 1; marriage and family: “abstention” 6, “pour” 3; surrogacy and embryology: “nonVotant” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 111 vote(s): with their party's majority 104, against it 7.
+Recorded positions (404): “contre” 310, “pour” 80, “abstention” 12, “nonVotant” 2.
+By area (every vote): abortion: “pour” 4, “contre” 2, “nonVotant” 1; assisted dying: “contre” 308, “pour” 71, “abstention” 6; sex-based rights: “pour” 1; marriage and family: “abstention” 6, “pour” 3; surrogacy and embryology: “nonVotant” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 147 vote(s): with their party's majority 139, against it 8.
 With us or against us, on the 236 recorded vote(s) with a verdict: with us 31, against us 205 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 24 May 2025 | pour | LIOT (at the vote) | [l'article 17 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2098) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 17 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 May 2025 | contre | LIOT (at the vote) | [l'amendement n° 2361 de M. Odoul à l'article 17 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2097) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-311 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+384 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

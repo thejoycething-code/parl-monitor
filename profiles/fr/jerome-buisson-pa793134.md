@@ -24,13 +24,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 15 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 15 October 2024, last 10 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (259)
+## Votes on our ground (268)
 
-Recorded positions (259): “pour” 187, “contre” 65, “abstention” 7.
-By area (every vote): abortion: “contre” 1; assisted dying: “pour” 179, “contre” 28, “abstention” 5; sex-based rights: “abstention” 1; free speech and civil liberties: “contre” 3, “pour” 3; marriage and family: “contre” 33, “pour” 2; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 252 vote(s): with their party's majority 251, against it 1.
+Recorded positions (268): “pour” 191, “contre” 69, “abstention” 8.
+By area (every vote): abortion: “pour” 4, “contre” 3; assisted dying: “pour” 179, “contre” 29, “abstention” 6; sex-based rights: “abstention” 1; free speech and civil liberties: “contre” 3, “pour” 3; marriage and family: “contre” 34, “pour” 2; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 260 vote(s): with their party's majority 258, against it 2.
 With us or against us, on the 186 recorded vote(s) with a verdict: with us 180, against us 6 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,13 @@ The latest 20:
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 754 de Mme Blin à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7562) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 754 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 43 de M. Hetzel à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7561) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 43 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-239 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+248 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 31 Jan 2023 | [Préciser l’application du principe de laïcité dans les établissements scolaires publics des premier et second degrés](https://www.assemblee-nationale.fr/dyn/16/dossiers/principe_laicite_ecoles) | DLR5L16N47065 | first author (initiator of the dossier) | religious freedom |
 
 ## Committees and groups (14)
 
@@ -88,7 +94,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 115 of 179 sitting(s), 2024-07-20 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 115 of 180 sitting(s), 2024-07-20 to 2026-11-10.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 3 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 3 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 11 of 20 sitting(s), 2025-07-02 to 2025-12-10.

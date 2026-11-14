@@ -18,7 +18,7 @@ Group spells, as the source dates them: GDR (26 June 2012 to 20 June 2017); NI (
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -26,13 +26,13 @@ Group spells, as the source dates them: GDR (26 June 2012 to 20 June 2017); NI (
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: GDR (first 3 July 2012, last 8 November 2016); GDR-NUPES (first 12 July 2022, last 4 June 2024); GDR (first 8 October 2024, last 12 November 2026).
 
-## Votes on our ground (348)
+## Votes on our ground (358)
 
-Recorded positions (348): “contre” 260, “pour” 82, “abstention” 6.
-By area (every vote): assisted dying: “contre” 252, “pour” 61, “abstention” 6; free speech and civil liberties: “contre” 2, “pour” 2; religious freedom: “pour” 12, “contre” 2; marriage and family: “pour” 6, “contre” 4; prostitution and trafficking: “contre” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 180 vote(s): with their party's majority 173, against it 7.
+Recorded positions (358): “contre” 265, “pour” 85, “abstention” 8.
+By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “contre” 256, “pour” 62, “abstention” 7; free speech and civil liberties: “contre” 2, “pour” 2; religious freedom: “pour” 12, “contre” 2; marriage and family: “pour” 7, “contre” 4; prostitution and trafficking: “abstention” 1, “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 187 vote(s): with their party's majority 180, against it 7.
 With us or against us, on the 275 recorded vote(s) with a verdict: with us 18, against us 257 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 24 Jun 2026 | contre | GDR (at the vote) | [l'amendement n° 185 de M. Le Fur et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7538) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | GDR (at the vote) | [l'amendement n° 752 de Mme Blin à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7537) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-328 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+338 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (10)
 
@@ -89,10 +89,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 114 of 304 sitting(s) (32 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 114 of 306 sitting(s) (32 excused or with a reason given), 2024-07-20 to 2026-11-12.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 5 of 31 sitting(s) (2 excused or with a reason given), 2024-11-06 to 2026-10-13.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 1 of 19 sitting(s), 2025-10-07 to 2025-12-10.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 15 sitting(s) (3 excused or with a reason given), 2026-07-21 to 2026-11-03.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 17 sitting(s) (3 excused or with a reason given), 2026-07-21 to 2026-11-10.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 8 sitting(s), 2025-02-05 to 2026-07-01.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 1 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires économiques**: attended 2 of 4 sitting(s), 2024-09-18 to 2024-10-09.

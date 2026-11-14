@@ -22,13 +22,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 9 October 2024, last 12 November 2025).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 8 February 2022); HOR (first 12 July 2022, last 28 May 2024); HOR (first 9 October 2024, last 12 November 2025).
 
-## Votes on our ground (48)
+## Votes on our ground (105)
 
-Recorded positions (48): “contre” 38, “pour” 5, “nonVotant” 4, “abstention” 1.
-By area (every vote): abortion: “nonVotant” 1; assisted dying: “contre” 3, “pour” 3, “abstention” 1; sex-based rights: “nonVotant” 2; free speech and civil liberties: “contre” 2; marriage and family: “contre” 33, “pour” 1; surrogacy and embryology: “nonVotant” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 43 vote(s): with their party's majority 42, against it 1.
+Recorded positions (105): “contre” 60, “pour” 34, “nonVotant” 6, “abstention” 5.
+By area (every vote): abortion: “nonVotant” 2, “pour” 1; assisted dying: “contre” 4, “pour” 4, “abstention” 1; sex-based rights: “contre” 4, “pour” 3, “nonVotant” 2; free speech and civil liberties: “contre” 8, “pour” 3; religious freedom: “pour” 7, “contre” 5; marriage and family: “contre” 33, “nonVotant” 1, “pour” 1; surrogacy and embryology: “pour” 14, “contre” 6, “abstention” 4, “nonVotant” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 93 vote(s): with their party's majority 85, against it 8.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 3, against us 4 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 26 Jun 2025 | contre | HOR (at the vote) | [le sous-amendement n° 184 de M. Taché à l'amendement n° 17 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renf…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2726) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | HOR (at the vote) | [le sous-amendement n° 183 de M. Piquemal à l'amendement n° 17 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2725) | marriage and family, tier 2 |
 
-28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+85 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

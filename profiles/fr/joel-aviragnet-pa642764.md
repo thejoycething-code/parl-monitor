@@ -24,13 +24,13 @@ Group spells, as the source dates them: SRC (4 July 2014 to 17 July 2015); NI (2
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: NG (first 4 July 2017, last 31 July 2018); SOC (first 26 September 2018, last 20 January 2022); SOC (first 18 July 2022, last 14 March 2024); SOC-A (first 25 October 2023, last 4 June 2024); SOC (first 8 October 2024, last 4 November 2026).
 
-## Votes on our ground (161)
+## Votes on our ground (194)
 
-Recorded positions (161): “contre” 124, “pour” 35, “abstention” 2.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 122, “pour” 32, “abstention” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 2, “abstention” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 158 vote(s): with their party's majority 153, against it 5.
+Recorded positions (194): “contre” 131, “pour” 58, “abstention” 5.
+By area (every vote): abortion: “pour” 3, “contre” 1; assisted dying: “contre” 124, “pour” 32, “abstention” 1; sex-based rights: “pour” 2; free speech and civil liberties: “abstention” 3, “contre” 2, “pour” 1; religious freedom: “abstention” 1; surrogacy and embryology: “pour” 20, “contre” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 181 vote(s): with their party's majority 176, against it 5.
 With us or against us, on the 143 recorded vote(s) with a verdict: with us 15, against us 128 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,11 +58,11 @@ The latest 20:
 | 24 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 411 de Mme Gruet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7553) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 652 de M. Monnet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7552) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-141 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+174 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 3 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 23 September 2026)** (on our ground: a special committee on sexual violence or child protection).
+- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 23 September 2026)** (on our ground: a special committee on sexual violence or child protection); Commission du développement durable et de l'aménagement du territoire (Membre, since 10 November 2026).
 - **Cross-party groups:** Déserts médicaux et accès aux soins (Membre, since 23 January 2025); Élevage et pastoralisme (Membre, since 23 January 2025); Ruralité (Membre, since 23 January 2025); Santé mentale (Membre, since 23 January 2025); Thermalisme (Membre, since 23 January 2025).
 - **Delegations:** Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 
@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires économiques**: attended 0 of 3 sitting(s), 2026-10-28 to 2026-10-28.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 2 of 3 sitting(s), 2026-09-23 to 2026-10-01.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 2 sitting(s), 2026-01-21 to 2026-01-21.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 1 sitting(s), 2025-03-19 to 2025-03-19.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 2 sitting(s), 2025-03-19 to 2026-11-10.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -18,19 +18,19 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
-- gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), last week; neutral (spoke, no stance)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LR (first 12 July 2022, last 7 June 2024); DR (first 22 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (846)
+## Votes on our ground (966)
 
-Recorded positions (846): “pour” 644, “contre” 160, “abstention” 42.
-By area (every vote): assisted dying: “pour” 640, “contre” 151, “abstention” 42; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 8, “pour” 1; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 801 vote(s): with their party's majority 789, against it 12.
+Recorded positions (966): “pour” 705, “contre” 209, “abstention” 52.
+By area (every vote): abortion: “pour” 1; assisted dying: “pour” 698, “contre” 200, “abstention” 52; sex-based rights: “pour” 1; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “contre” 8, “pour” 1; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 911 vote(s): with their party's majority 894, against it 17.
 With us or against us, on the 685 recorded vote(s) with a verdict: with us 666, against us 19 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,11 +58,11 @@ The latest 20:
 | 27 Jun 2026 | contre | DR (at the vote) | [l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7780) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | DR (at the vote) | [l'amendement n° 1203 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7779) · **watched** · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-826 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+946 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (28)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 8 July 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 14 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** Attractivité économique et export (Membre, since 17 January 2025); Déserts médicaux et accès aux soins (Membre, since 17 January 2025); Eau et biodiversité (Membre, since 17 January 2025); Économie, sécurité et souveraineté numériques (Membre, since 17 January 2025); Énergies durables et hydrogène (Membre, since 17 January 2025); Enjeux frontaliers et transfrontaliers (Membre, since 17 January 2025); Forêt et filière bois (Membre, since 17 January 2025); Forêt et filière bois (Vice-Président, since 18 February 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 17 January 2025); Gestion des déchets, économie circulaire et économie verte (Membre, since 17 January 2025); Gestion des déchets, économie circulaire et économie verte (Vice-Président, since 19 February 2025); Handicap et inclusion (Membre, since 17 January 2025); Impact des changements climatiques (Membre, since 17 January 2025); Insertion professionnelle des jeunes (Membre, since 17 January 2025); Logement et écoconstruction (Membre, since 17 January 2025); Longévité et adaptation de la société au vieillissement (Membre, since 17 January 2025); Longévité et adaptation de la société au vieillissement (Vice-Président, since 18 February 2025); Ruralité (Membre, since 17 January 2025); Santé mentale (Membre, since 17 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 17 January 2025); Simplification administrative (Membre, since 17 January 2025); Thermalisme (Membre, since 17 January 2025); Tourisme et patrimoine (Membre, since 17 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 17 January 2025); Vigne, vin et œnologie (Membre, since 17 January 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil d'orientation de l'Agence de la biomédecine (Membre titulaire, since 6 November 2024).
 
@@ -86,7 +86,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Participation financière | SCI | 50 % du capital |  |  |
 | Participation financière | SISA Authume Santé | 3 part(s) |  |  |
 
-From the declaration lodged with the HATVP on 20 December 2024; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/gruet-justine-24336).
+From the declaration lodged with the HATVP on 8 June 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/gruet-justine-24336).
 
 The register's own words; nothing here is a judgement of the interest.
 
@@ -97,7 +97,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 13 sitting(s), 2024-11-05 to 2026-10-14.
 - **Commission des affaires économiques**: attended 10 of 10 sitting(s), 2024-11-12 to 2026-11-03.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 8 of 8 sitting(s), 2024-10-29 to 2026-10-13.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 6 of 6 sitting(s), 2024-10-09 to 2026-04-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 6 of 7 sitting(s), 2024-10-09 to 2026-11-10.
 - **Commission des affaires étrangères**: attended 5 of 5 sitting(s), 2024-11-06 to 2026-01-27.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 2 sitting(s), 2026-01-21 to 2026-01-28.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-05-06 to 2026-05-06.

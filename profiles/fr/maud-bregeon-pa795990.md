@@ -16,22 +16,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 8 October 2024, last 12 November 2025).
+- Recorded at votes in the store: RE (first 11 July 2022, last 29 May 2024); EPR (first 8 October 2024, last 12 November 2025).
 
-## Votes on our ground (19)
+## Votes on our ground (24)
 
-Recorded positions (19): “contre” 11, “pour” 5, “nonVotant” 2, “abstention” 1.
-By area (every vote): abortion: “nonVotant” 1; assisted dying: “contre” 7, “pour” 2, “abstention” 1; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 3, “pour” 1; surrogacy and embryology: “nonVotant” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 16 vote(s): with their party's majority 15, against it 1.
+Recorded positions (24): “contre” 13, “pour” 8, “nonVotant” 2, “abstention” 1.
+By area (every vote): abortion: “pour” 2, “nonVotant” 1; assisted dying: “contre” 9, “pour” 2, “abstention” 1; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 3, “pour” 1; marriage and family: “pour” 1; surrogacy and embryology: “nonVotant” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 21 vote(s): with their party's majority 20, against it 1.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 4, against us 5 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -54,6 +54,9 @@ Every vote:
 | 28 Jan 2025 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à renforcer la lutte contre les violences sexuelles et sexistes (première lecture).; on: Renforc…](https://www.assemblee-nationale.fr/dyn/17/scrutins/657) · bill's areas | sex-based rights |
 | 28 Jan 2025 | contre | EPR (at the vote) | [l'amendement n° 12 de Mme Capdevielle après l'article 4 de la proposition de loi visant à renforcer la lutte contre les violences sexuelles…](https://www.assemblee-nationale.fr/dyn/17/scrutins/656) · bill's areas | sex-based rights |
 | 28 Jan 2025 | pour | EPR (at the vote) | [l'amendement n° 5 de Mme Sylvie Bonnet et les amendements identiques suivants de rétablissement de l'article premier (supprimé) de la propo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/655) · bill's areas | sex-based rights |
+| 29 May 2024 | contre | RE (at the vote) | [l'amendement n° 2079 de M. Guedj à l'article premier du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3973) | assisted dying, tier 2 |
+
+4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

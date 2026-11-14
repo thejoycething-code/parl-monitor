@@ -1,0 +1,67 @@
+# Jean-Christophe Lagarde
+
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `PA268019`
+
+## Length of service
+
+- **Last period ended:** 21 June 2022
+- **Periods:** at least from 19 June 2002 to 21 June 2022 (Assemblée nationale; legislature 12, 13, 14, 15)
+- **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: UDF (25 June 2002 to 19 June 2007); NI (20 June 2007 to 26 June 2007); NC (27 June 2007 to 19 June 2012); UDI (26 June 2012 to 20 June 2017); NI (21 June 2017 to 26 June 2017); LC (27 June 2017 to 28 November 2017); UDI-AGIR (29 November 2017 to 10 June 2019); UDI-I (11 June 2019 to 27 September 2019); UDI-AGIR (28 September 2019 to 25 May 2020); UDI-I (26 May 2020 to 21 June 2022).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: UDI (first 23 January 2013, last 8 November 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 7 December 2017, last 11 June 2019); UDI-I (first 12 June 2019, last 25 September 2019); UDI-A-I (first 8 October 2019, last 26 May 2020); UDI\_I (first 27 May 2020, last 3 February 2022).
+
+## Votes on our ground (37)
+
+Recorded positions (37): “pour” 25, “contre” 9, “abstention” 3.
+By area (every vote): abortion: “contre” 2, “pour” 2; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “pour” 19, “contre” 4, “abstention” 3; surrogacy and embryology: “contre” 3, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 26 vote(s): with their party's majority 25, against it 1.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 29 Jun 2021 | contre | UDI\_I (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 8 Jun 2021 | contre | UDI\_I (at the vote) | [l'article premier du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3800) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 16 Feb 2021 | pour | UDI\_I (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
+| 13 Feb 2021 | abstention | UDI\_I (at the vote) | [l'article 44 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3419) · bill's areas | religious freedom |
+| 12 Feb 2021 | pour | UDI\_I (at the vote) | [l'article 35 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3417) · bill's areas | religious freedom |
+| 12 Feb 2021 | pour | UDI\_I (at the vote) | [l'article 30 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3413) · bill's areas | religious freedom |
+| 12 Feb 2021 | pour | UDI\_I (at the vote) | [l'article 28 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3411) · bill's areas | religious freedom |
+| 12 Feb 2021 | pour | UDI\_I (at the vote) | [l'article 27 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3410) · bill's areas | religious freedom |
+| 12 Feb 2021 | pour | UDI\_I (at the vote) | [l'article 26 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3409) · bill's areas | religious freedom |
+| 12 Feb 2021 | pour | UDI\_I (at the vote) | [l'article 21 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3400) · bill's areas | religious freedom |
+| 12 Feb 2021 | contre | UDI\_I (at the vote) | [l'article 21 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3399) · bill's areas | religious freedom |
+| 11 Feb 2021 | pour | UDI\_I (at the vote) | [l'amendement de suppression n° 1 de M. Cordier et les amendements identiques suivants à l'article 21 du projet de loi confortant le respect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3395) · bill's areas | religious freedom |
+| 11 Feb 2021 | abstention | UDI\_I (at the vote) | [l'amendement n° 2504 de Mme Avia et l'amendement identique suivant après l'article 19 bis du projet de loi confortant le respect des princi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3391) · bill's areas | religious freedom |
+| 11 Feb 2021 | pour | UDI\_I (at the vote) | [l'amendement n° 1629 (rect.) de M. Ciotti à l'article 19 bis du projet de loi confortant le respect des principes de la République (premièr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3389) · bill's areas | religious freedom |
+| 10 Feb 2021 | pour | UDI\_I (at the vote) | [l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le respect des principes de la République (première lectur…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3388) · bill's areas | religious freedom |
+| 10 Feb 2021 | pour | UDI\_I (at the vote) | [l'article 19 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3387) · bill's areas | religious freedom |
+| 10 Feb 2021 | abstention | UDI\_I (at the vote) | [l'article 18 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3386) · bill's areas | religious freedom |
+| 10 Feb 2021 | pour | UDI\_I (at the vote) | [l'article 18 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3385) · bill's areas | religious freedom |
+| 4 Feb 2021 | pour | UDI\_I (at the vote) | [l'article 5 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3363) · bill's areas | religious freedom |
+| 4 Feb 2021 | pour | UDI\_I (at the vote) | [l'article 4 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3362) · bill's areas | religious freedom |
+
+17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 15 Oct 2012 | [Institution d'une "journée nationale de la laïcité"](https://www.assemblee-nationale.fr/dyn/14/dossiers/journee_laicite) | DLR5L14N29202 | first author (initiator of the dossier) | religious freedom |
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

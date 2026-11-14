@@ -9,13 +9,13 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (fr-amo30, 17 October 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
+- Not in the service source read (fr-amo30, 14 November 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
 
 ## 5CA placement
 
 - abortion (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-20; weak (automatic verdict, not signed off)).
 - assisted dying (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - gender medicine and children (Sénat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Sénat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Sénat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
@@ -23,7 +23,7 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Party history
 
-- Recorded at votes in the store: Les Républicains (first 10 October 2023, last 5 November 2026).
+- Recorded at votes in the store: Les Républicains (first 10 October 2023, last 13 November 2026).
 
 ## Votes on our ground (73)
 
@@ -59,7 +59,7 @@ The latest 20:
 
 53 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Declared interests (13)
+## Declared interests (14)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -74,10 +74,11 @@ The latest 20:
 | Participation à un organe dirigeant | Mieux Vivre à Nantes | Présidente | non rémunéré | 2021-09 to now |
 | Participation à un organe dirigeant | Pôle métropolitain Nantes Saint-Nazaire | Membre du Comité Syndical | non rémunéré | 2019-01 to now |
 | Participation à un organe dirigeant | SAMOA | Membre du CA | non rémunéré | 2019-01 to now |
+| Participation financière | Saint-Gobain | 200 part(s) |  |  |
 | Participation financière | Thalès | 214 part(s) |  |  |
 | Participation financière | Veolia Environnement | 1410 part(s) |  |  |
 
-From the declaration lodged with the HATVP on 14 December 2025; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/garnier-laurence).
+From the declaration lodged with the HATVP on 10 May 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/garnier-laurence).
 
 The register's own words; nothing here is a judgement of the interest.
 

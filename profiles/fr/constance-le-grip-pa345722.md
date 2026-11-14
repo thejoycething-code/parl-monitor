@@ -18,20 +18,20 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 15 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LR (first 4 July 2017, last 16 February 2022); RE (first 11 July 2022, last 7 June 2024); EPR (first 15 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (78)
+## Votes on our ground (179)
 
-Recorded positions (78): “contre” 56, “pour” 21, “abstention” 1.
-By area (every vote): abortion: “contre” 2, “abstention” 1; assisted dying: “pour” 7, “contre” 6; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 30, “pour” 8; religious freedom: “contre” 16, “pour” 1; marriage and family: “contre” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 77 vote(s): with their party's majority 67, against it 10.
+Recorded positions (179): “contre” 102, “pour” 68, “abstention” 9.
+By area (every vote): abortion: “contre” 7, “pour” 3, “abstention” 1; assisted dying: “contre” 21, “pour” 9; conversion practices: “pour” 1; sex-based rights: “pour” 11, “contre” 4, “abstention” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 31, “pour” 12, “abstention” 1; religious freedom: “contre” 22, “pour” 22, “abstention” 5; marriage and family: “contre” 1; surrogacy and embryology: “contre” 10, “pour” 8, “abstention” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 163 vote(s): with their party's majority 150, against it 13.
 With us or against us, on the 28 recorded vote(s) with a verdict: with us 15, against us 13 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 26 Jan 2026 | pour | EPR (at the vote) | [l'amendement n° 112 de Mme Genetet de suppression de l'article 4 bis de la proposition de loi visant à protéger les mineurs des risques aux…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5188) · **watched** · their vote meant: to adopt amendment 112 (to delete the provision) to DLR5L17N53187 (the under-15 social media rule and age checks) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 16 de M. Arenas de rétablissement de l'article 4 (supprimé) de la proposition de loi visant à protéger les mineurs des risq…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5187) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-58 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+159 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (3)
 
@@ -95,9 +95,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 87 of 123 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 87 of 124 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 50 of 109 sitting(s) (2 excused or with a reason given), 2024-07-29 to 2026-10-26.
-- **Commission des affaires européennes**: attended 55 of 73 sitting(s), 2024-10-02 to 2026-11-04.
+- **Commission des affaires européennes**: attended 55 of 74 sitting(s), 2024-10-02 to 2026-11-10.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 3 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 22 sitting(s) (1 excused or with a reason given), 2025-05-07 to 2026-10-14.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 14 of 20 sitting(s), 2025-07-02 to 2025-12-10.

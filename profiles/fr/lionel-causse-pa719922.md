@@ -18,18 +18,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 15 October 2024, last 27 October 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 12 July 2022, last 7 June 2024); EPR (first 15 October 2024, last 27 October 2026).
 
-## Votes on our ground (40)
+## Votes on our ground (135)
 
-Recorded positions (40): “contre” 25, “pour” 15.
-By area (every vote): assisted dying: “contre” 25, “pour” 14; free speech and civil liberties: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 40 vote(s): with their party's majority 38, against it 2.
+Recorded positions (135): “contre” 74, “pour” 60, “abstention” 1.
+By area (every vote): abortion: “contre” 6, “pour” 6, “abstention” 1; assisted dying: “contre” 33, “pour” 15; conversion practices: “pour” 1; sex-based rights: “pour” 3, “contre” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 4; religious freedom: “pour” 18, “contre” 9; marriage and family: “pour” 1; surrogacy and embryology: “contre” 25, “pour” 11.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 134 vote(s): with their party's majority 123, against it 11.
 With us or against us, on the 37 recorded vote(s) with a verdict: with us 6, against us 31 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 25 Feb 2026 | contre | EPR (at the vote) | [le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5719) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 66 de M. Di Filippo et les amendements identiques suivants à l'article 4 de la proposition de loi relative au droit à l'aid…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5557) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+115 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 58 of 142 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-11-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 58 of 143 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 2 sitting(s), 2024-09-25 to 2024-09-25.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2024-11-27 to 2025-05-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2025-10-20 to 2025-10-22.

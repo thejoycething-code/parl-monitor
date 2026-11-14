@@ -54,6 +54,12 @@ Every vote:
 | 24 Feb 2026 | contre | LIOT (at the vote) | [l'amendement n° 1587 de Mme Besse à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxièm…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5700) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | LIOT (at the vote) | [l'amendement n° 1008 de Mme Vidal à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxièm…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5699) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 28 Feb 2023 | [Proposition de loi créant une aide universelle d'urgence pour les victimes de violences conjugales](https://www.assemblee-nationale.fr/dyn/16/dossiers/DLR5L16N46270) | DLR5L16N46270 | first author (initiator of the dossier) | sex-based rights |
+
 ## Committees and groups (5)
 
 - **Committees:** Commission des affaires économiques (Membre, since 9 November 2025).
@@ -108,7 +114,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 48 of 140 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires économiques**: attended 48 of 142 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 5 sitting(s), 2024-10-02 to 2024-10-16.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-07-07 to 2026-07-07.
 

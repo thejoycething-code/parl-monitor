@@ -22,13 +22,13 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: SRC (first 16 July 2014, last 10 February 2016); SER (first 9 June 2016, last 9 June 2016); NG (first 4 July 2017, last 31 July 2018); SOC (first 14 September 2018, last 20 January 2022); SOC (first 19 July 2022, last 12 March 2024); SOC-A (first 20 October 2023, last 3 June 2024); SOC (first 8 October 2024, last 12 November 2026).
 
-## Votes on our ground (21)
+## Votes on our ground (47)
 
-Recorded positions (21): “pour” 16, “contre” 4, “abstention” 1.
-By area (every vote): abortion: “pour” 1; assisted dying: “pour” 6, “contre” 3; free speech and civil liberties: “abstention” 1; religious freedom: “contre” 1; marriage and family: “pour” 8; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 20 vote(s): with their party's majority 20, against it 0.
+Recorded positions (47): “pour” 31, “contre” 12, “abstention” 4.
+By area (every vote): abortion: “pour” 3, “contre” 1; assisted dying: “pour” 7, “contre” 4; sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 2, “pour” 1; religious freedom: “contre” 7, “pour” 3, “abstention” 2; marriage and family: “pour” 8; surrogacy and embryology: “pour” 7; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 41 vote(s): with their party's majority 41, against it 0.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 2, against us 7 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,11 +56,17 @@ The latest 20:
 | 26 Jun 2025 | pour | SOC (at the vote) | [l'amendement de suppression n° 1 de M. Christophle et les amendements identiques suivants à l'article 1er A de la proposition de loi visant…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2709) | marriage and family, tier 2 |
 | 27 May 2025 | pour | SOC (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 15 Feb 2017 | [Réforme du régime juridique de la filiation et, plus précisément, celui de la reconnaissance de paternité](https://www.assemblee-nationale.fr/dyn/14/dossiers/reforme_reconnaissance_paternite) | DLR5L14N35584 | first author (initiator of the dossier) | marriage and family |
 
 ## Committees and groups (7)
 
-- **Committees:** Commission des affaires économiques (Membre, since 7 November 2026).
+- **Committees:** Commission des affaires étrangères (Membre, since 10 November 2026).
 - **Cross-party groups:** Déserts médicaux et accès aux soins (Membre, since 7 January 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 30 January 2025); Impact des changements climatiques (Membre, since 7 January 2025); Ouïghours (Membre, since 7 January 2025); Ouïghours (Président, since 28 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 7 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -78,10 +84,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 65 of 179 sitting(s) (108 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 65 of 180 sitting(s) (109 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission de la défense nationale et des forces armées**: attended 3 of 8 sitting(s) (5 excused or with a reason given), 2024-11-13 to 2025-06-04.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
-- **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-10-27 to 2026-10-27.
+- **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2026-10-27 to 2026-11-09.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

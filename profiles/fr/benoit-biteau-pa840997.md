@@ -60,7 +60,7 @@ The latest 20:
 
 ## Committees and groups (15)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 7 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Commission des affaires européennes (Membre, since 2 July 2026); Commission des affaires européennes (Secrétaire, since 2 July 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 11 November 2026); Commission des affaires européennes (Membre, since 2 July 2026); Commission des affaires européennes (Secrétaire, since 2 July 2026).
 - **Cross-party groups:** Cancer (Membre, since 17 January 2025); Cancer (Vice-Président, since 20 February 2025); Cheval (Membre, since 20 January 2025); Cheval (Vice-Président, since 21 February 2025); Eau et biodiversité (Membre, since 17 January 2025); Eau et biodiversité (Vice-Président, since 24 March 2025); Littoral (Membre, since 17 January 2025); Littoral (Vice-Président, since 5 March 2025); Ruralité (Membre, since 20 January 2025).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); mission d’information sur l’avenir, la gestion et la gouvernance du foncier agricole (Membre, since 22 September 2026).
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires économiques**: attended 98 of 274 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-11-04.
-- **Commission des affaires européennes**: attended 15 of 66 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-11-04.
+- **Commission des affaires européennes**: attended 15 of 67 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-11-10.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 11 of 13 sitting(s), 2025-01-15 to 2026-11-03.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 9 sitting(s), 2024-10-28 to 2025-11-08.
 - **Commission des affaires sociales**: attended 2 of 2 sitting(s), 2025-12-03 to 2025-12-03.

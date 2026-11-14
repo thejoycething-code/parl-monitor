@@ -18,19 +18,19 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); UMP (
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 14 October 2024, last 4 November 2026).
+- Recorded at votes in the store: UMP (first 3 February 2013, last 29 January 2015); LES-REP (first 5 April 2016, last 5 April 2016); LR (first 4 July 2017, last 23 February 2022); LR (first 12 July 2022, last 7 June 2024); DR (first 14 October 2024, last 4 November 2026).
 
-## Votes on our ground (339)
+## Votes on our ground (524)
 
-Recorded positions (339): “pour” 170, “nonVotant” 81, “contre” 75, “abstention” 13.
-By area (every vote): assisted dying: “pour” 165, “nonVotant” 69, “contre” 59, “abstention” 13; sex-based rights: “nonVotant” 1; parental rights and education: “nonVotant” 1; free speech and civil liberties: “pour” 4, “contre” 1; religious freedom: “contre” 15, “pour” 1; marriage and family: “nonVotant” 10; prostitution and trafficking: “nonVotant” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 244 vote(s): with their party's majority 240, against it 4.
+Recorded positions (524): “pour” 231, “contre” 184, “nonVotant” 81, “abstention” 28.
+By area (every vote): abortion: “contre” 9, “pour” 4; assisted dying: “pour” 193, “contre” 81, “nonVotant” 69, “abstention” 18; conversion practices: “abstention” 2; sex-based rights: “nonVotant” 1, “pour” 1; parental rights and education: “nonVotant” 1, “pour” 1; free speech and civil liberties: “pour” 5, “contre” 3; religious freedom: “contre” 43, “pour” 10, “abstention” 6; marriage and family: “nonVotant” 10, “abstention” 1, “contre” 1; surrogacy and embryology: “contre” 47, “pour” 17, “abstention” 1; prostitution and trafficking: “nonVotant” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 412 vote(s): with their party's majority 398, against it 14.
 With us or against us, on the 200 recorded vote(s) with a verdict: with us 197, against us 3 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,15 +58,19 @@ The latest 20:
 | 27 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 1111 de M. Bernhardt de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7804) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1111 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 1277 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7803) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1277 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-319 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+504 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (7)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 3 Dec 2025 | [Lutter contre l’entrisme islamiste dans les communes](https://www.assemblee-nationale.fr/dyn/17/dossiers/lutter_contre_entrisme_islamiste_dans_communes) | DLR5L17N53296 | first author (initiator of the dossier) | religious freedom |
 | 3 Dec 2025 | [Lutter contre l’entrisme islamiste dans les communes](https://www.assemblee-nationale.fr/dyn/17/dossiers/lutter_entrisme_islamique_dans_communes) | DLR5L17N53293 | first author (initiator of the dossier) | religious freedom |
 | 3 Dec 2024 | [Rétablir le régime de déclaration de l’instruction en famille](https://www.assemblee-nationale.fr/dyn/17/dossiers/retablir_regime_declaration_instruction_famille) | DLR5L17N51005 | first author (initiator of the dossier) | parental rights and education |
+| 5 Apr 2024 | [Nouvelles règles appliquées à l’instruction en famille](https://www.assemblee-nationale.fr/dyn/16/dossiers/regles_instruction_famille) | DLR5L16N49733 | first author (initiator of the dossier) | parental rights and education |
+| 17 Oct 2023 | [Rétablir le régime de déclaration de l’instruction en famille](https://www.assemblee-nationale.fr/dyn/16/dossiers/instruction_famille) | DLR5L16N48745 | first author (initiator of the dossier) | parental rights and education |
+| 22 May 2018 | [Interdiction universelle de la gestation pour autrui (GPA)](https://www.assemblee-nationale.fr/dyn/15/dossiers/interdiction_universelle_gpa) | DLR5L15N36638 | first author (initiator of the dossier) | surrogacy and embryology |
+| 6 Dec 2017 | [Soins palliatifs, grande cause nationale 2018](https://www.assemblee-nationale.fr/dyn/15/dossiers/soins_palliatifs_grande_cause_nationale_2018) | DLR5L15N36191 | first author (initiator of the dossier) | assisted dying |
 
 ## Committees and groups (27)
 
@@ -96,7 +100,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 65 of 202 sitting(s) (134 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 66 of 204 sitting(s) (135 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 4 of 43 sitting(s) (16 excused or with a reason given), 2024-12-19 to 2025-05-28.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 16 of 17 sitting(s), 2025-10-15 to 2025-12-10.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 11 of 14 sitting(s), 2026-06-09 to 2026-11-04.

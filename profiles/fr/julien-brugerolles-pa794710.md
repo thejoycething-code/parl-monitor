@@ -17,14 +17,14 @@ Group spells, as the source dates them: GDR (1 April 2025 to now).
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 1 April 2025, last 4 November 2026).
+- Recorded at votes in the store: GDR (first 1 April 2025, last 12 November 2026).
 
 ## Votes on our ground (45)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (11)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 7 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** Commission des affaires économiques (Membre, since 10 November 2026).
 - **Cross-party groups:** Amiante (Membre, since 3 November 2025); Chasse et pêche (Membre, since 3 April 2025); Eau et biodiversité (Membre, since 3 April 2025); Élevage et pastoralisme (Membre, since 3 April 2025); Forêt et filière bois (Membre, since 3 April 2025); Impact des changements climatiques (Membre, since 3 April 2025); Maladie de Lyme (Membre, since 3 April 2025); Montagne (Membre, since 3 April 2025); Ruralité (Membre, since 3 April 2025).
 - **Other bodies:** mission d’information sur l’avenir, la gestion et la gouvernance du foncier agricole (Membre, since 22 September 2026).
 
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 105 of 193 sitting(s), 2025-04-01 to 2026-11-04.
+- **Commission des affaires économiques**: attended 105 of 194 sitting(s), 2025-04-01 to 2026-11-10.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 1 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 11 sitting(s), 2025-05-27 to 2026-11-04.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 5 sitting(s), 2026-02-24 to 2026-07-02.

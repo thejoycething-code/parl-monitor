@@ -18,19 +18,19 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 6 June 2024); ECOS (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (506)
+## Votes on our ground (578)
 
-Recorded positions (506): “contre” 398, “pour” 106, “abstention” 2.
-By area (every vote): assisted dying: “contre” 395, “pour” 63, “abstention” 2; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 1; marriage and family: “pour” 37, “contre” 3; surrogacy and embryology: “pour” 3; organ donation: “contre” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 502 vote(s): with their party's majority 502, against it 0.
+Recorded positions (578): “contre” 435, “pour” 140, “abstention” 3.
+By area (every vote): abortion: “pour” 4, “contre” 1; assisted dying: “contre” 431, “pour” 93, “abstention” 3; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 1; marriage and family: “pour” 37, “contre” 3; surrogacy and embryology: “pour” 3; organ donation: “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 571 vote(s): with their party's majority 570, against it 1.
 With us or against us, on the 443 recorded vote(s) with a verdict: with us 15, against us 428 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,11 +58,11 @@ The latest 20:
 | 24 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 409 de Mme Gruet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7550) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 156 de Mme Hamelet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7549) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-486 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+558 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 7 November 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 13 November 2026).
 - **Cross-party groups:** Énergies durables et hydrogène (Membre, since 22 January 2025); Impact des changements climatiques (Membre, since 19 January 2025); Logement et écoconstruction (Membre, since 22 January 2025); Santé mentale (Membre, since 19 January 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil national de la transition écologique (Membre titulaire, since 6 November 2024).
 
@@ -102,9 +102,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission des affaires économiques**: attended 50 of 231 sitting(s) (37 excused or with a reason given), 2024-07-20 to 2026-11-04.
 - **Commission des affaires sociales**: attended 11 of 14 sitting(s) (1 excused or with a reason given), 2025-04-09 to 2026-11-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 7 of 12 sitting(s) (1 excused or with a reason given), 2024-09-25 to 2026-11-10.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 11 sitting(s) (3 excused or with a reason given), 2025-02-19 to 2025-05-14.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 7 of 11 sitting(s) (1 excused or with a reason given), 2024-09-25 to 2026-06-03.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 3 sitting(s), 2024-10-30 to 2026-10-21.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 4 sitting(s), 2024-10-30 to 2026-11-12.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 2 sitting(s), 2026-05-06 to 2026-05-06.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2026-02-11 to 2026-02-11.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2025-11-26 to 2025-11-26.

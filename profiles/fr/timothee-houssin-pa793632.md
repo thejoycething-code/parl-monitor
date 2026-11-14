@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 12 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
-## Votes on our ground (295)
+## Votes on our ground (360)
 
-Recorded positions (295): “pour” 184, “contre” 92, “abstention” 19.
-By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 177, “contre” 56, “abstention” 19; free speech and civil liberties: “contre” 2, “pour” 1; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 275 vote(s): with their party's majority 272, against it 3.
+Recorded positions (360): “pour” 226, “contre” 105, “abstention” 29.
+By area (every vote): abortion: “abstention” 3, “pour” 3, “contre” 2; assisted dying: “pour” 211, “contre” 67, “abstention” 26; sex-based rights: “pour” 6; free speech and civil liberties: “contre” 2, “pour” 1; marriage and family: “contre” 34, “pour” 3; prostitution and trafficking: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 330 vote(s): with their party's majority 327, against it 3.
 With us or against us, on the 185 recorded vote(s) with a verdict: with us 175, against us 10 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 25 Feb 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | RN (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 
-275 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+340 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (10)
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 78 of 143 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-11-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 78 of 144 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **PO853879**: attended 1 of 5 sitting(s), 2024-12-17 to 2025-06-24.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 3 sitting(s), 2026-11-04 to 2026-11-04.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer la sécurité des professionnels de santé**: attended 1 of 1 sitting(s), 2025-05-20 to 2025-05-20.

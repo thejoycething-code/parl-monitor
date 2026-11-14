@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (363)
 
@@ -58,7 +58,7 @@ The latest 20:
 
 ## Committees and groups (11)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 22 October 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 11 November 2026).
 - **Cross-party groups:** Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 27 January 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Vice-Président, since 2 April 2025); Chasse et pêche (Membre, since 27 January 2025); Chasse et pêche (Vice-Président, since 3 March 2025); Forêt et filière bois (Membre, since 27 January 2025); Prisons et conditions carcérales (Membre, since 27 January 2025).
 - **Delegations:** Office parlementaire d'évaluation des choix scientifiques et technologiques (Membre, since 20 September 2024).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Haut comité pour la transparence et l'information sur la sécurité nucléaire (Membre titulaire, since 6 November 2024).

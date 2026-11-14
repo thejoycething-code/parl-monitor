@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
@@ -67,11 +67,30 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (10)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Activité professionnelle (cinq dernières années) | Aérodynamique Eiffel SARL | Gérant | rémunéré | 2020-01 to 2022-12 |
+| Mandat électif | adjoint au maire |  | rémunéré | 2020-01 to 2025-12 |
+| Mandat électif | conseiller communautaire délégué |  | rémunéré | 2020-06 to 2025-11 |
+| Participation à un organe dirigeant | SARL Aérodynamique Eiffel | Gérant bénévole | non rémunéré | 2020-01 to 2022-07 |
+| Participation à un organe dirigeant | SCI | co gérant | non rémunéré | 2020-01 to 2026-06 |
+| Participation à un organe dirigeant | SEDIF Syndicat des Eaux D'Ile de France | Administrateur | non rémunéré | 2020-05 to 2026-03 |
+| Participation à un organe dirigeant | SIARE : Syndicat Intercommunal d'Assainissement de la Région d'Enghien | Administrateur | non rémunéré | 2020-05 to 2026-03 |
+| Participation à un organe dirigeant | SICSEF Syndicat Intercommunal de Chauffage Sannois Ermont Franconville | 1er Vice Président | rémunéré | 2020-05 to 2023-12 |
+| Participation à un organe dirigeant | Syndicat EMERAUDE | Administrateur | non rémunéré | 2020-05 to 2026-03 |
+| Participation financière | SCI | 1 % du capital |  |  |
+
+From the declaration lodged with the HATVP on 22 July 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/blanchard-benoit-29920).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 48 of 66 sitting(s) (4 excused or with a reason given), 2025-11-19 to 2026-11-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 48 of 67 sitting(s) (4 excused or with a reason given), 2025-11-19 to 2026-11-10.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 3 of 33 sitting(s) (1 excused or with a reason given), 2026-01-06 to 2026-06-02.
-- **Commission des affaires économiques**: attended 4 of 5 sitting(s), 2026-05-04 to 2026-05-06.
+- **Commission des affaires économiques**: attended 5 of 6 sitting(s), 2026-05-04 to 2026-11-09.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-06-24 to 2026-06-24.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

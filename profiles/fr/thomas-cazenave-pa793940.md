@@ -16,18 +16,18 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 14 April 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RE (first 11 July 2022, last 20 July 2023); EPR (first 9 October 2024, last 14 April 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (67)
+## Votes on our ground (75)
 
-Recorded positions (67): “contre” 49, “pour” 16, “abstention” 2.
-By area (every vote): assisted dying: “contre” 47, “pour” 12, “abstention” 2; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 1; surrogacy and embryology: “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 65 vote(s): with their party's majority 64, against it 1.
+Recorded positions (75): “contre” 54, “pour” 19, “abstention” 2.
+By area (every vote): abortion: “contre” 2; assisted dying: “contre” 47, “pour” 12, “abstention” 2; sex-based rights: “contre” 4, “pour” 3; free speech and civil liberties: “contre” 1, “pour” 1; surrogacy and embryology: “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 73 vote(s): with their party's majority 72, against it 1.
 With us or against us, on the 36 recorded vote(s) with a verdict: with us 3, against us 33 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 17 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 51 de Mme Dogor-Such à l'article premier de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5437) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 17 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 38 de M. Trébuchet à l'article premier de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement e…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5436) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+55 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

@@ -23,13 +23,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026).
+- Recorded at votes in the store: RN (first 18 July 2022, last 3 June 2024); RN (first 9 October 2024, last 4 November 2026).
 
-## Votes on our ground (97)
+## Votes on our ground (109)
 
-Recorded positions (97): “pour” 61, “contre” 19, “abstention” 17.
-By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 60, “abstention” 17, “contre” 17; marriage and family: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 80 vote(s): with their party's majority 66, against it 14.
+Recorded positions (109): “pour” 69, “contre” 21, “abstention” 19.
+By area (every vote): abortion: “pour” 4, “abstention” 2, “contre” 2; assisted dying: “pour” 65, “abstention” 17, “contre” 17; marriage and family: “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 90 vote(s): with their party's majority 75, against it 15.
 With us or against us, on the 41 recorded vote(s) with a verdict: with us 25, against us 16 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 18 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 158 de Mme Leboucher à l'article 13 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et a…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5486) · **watched** · their vote meant: to adopt amendment 158 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 18 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 60 de Mme Dogor-Such à l'article 13 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et a…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5485) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 60 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+89 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires étrangères**: attended 49 of 136 sitting(s) (33 excused or with a reason given), 2024-07-20 to 2026-04-01.
-- **Commission des affaires économiques**: attended 24 of 82 sitting(s) (11 excused or with a reason given), 2025-05-21 to 2026-11-04.
+- **Commission des affaires économiques**: attended 24 of 84 sitting(s) (13 excused or with a reason given), 2025-05-21 to 2026-11-10.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 4 of 6 sitting(s) (2 excused or with a reason given), 2025-03-25 to 2026-05-06.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-12-09 to 2025-12-09.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi pour une montagne vivante et souveraine**: attended 1 of 1 sitting(s), 2026-07-16 to 2026-07-16.

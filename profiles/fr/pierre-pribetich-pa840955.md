@@ -26,7 +26,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 9 November 2026).
 
 ## Votes on our ground (577)
 
@@ -64,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** Commission des affaires économiques (Membre, since 7 November 2026); Commission des affaires européennes (Membre, since 1 October 2026).
+- **Committees:** Commission des affaires étrangères (Membre, since 10 November 2026); Commission des affaires européennes (Membre, since 1 October 2026).
 - **Cross-party groups:** Jeu vidéo (Membre, since 21 January 2025); Logement et écoconstruction (Membre, since 21 January 2025); Villes et banlieues (Membre, since 21 January 2025).
 - **Delegations:** Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
@@ -95,10 +95,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 147 of 183 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-11-04.
-- **Commission des affaires européennes**: attended 25 of 65 sitting(s), 2024-10-02 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 148 of 184 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires européennes**: attended 26 of 66 sitting(s), 2024-10-02 to 2026-11-10.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 5 of 56 sitting(s) (7 excused or with a reason given), 2025-03-05 to 2025-07-10.
-- **Commission des affaires économiques**: attended 7 of 7 sitting(s), 2025-02-18 to 2026-09-22.
+- **Commission des affaires économiques**: attended 8 of 8 sitting(s), 2025-02-18 to 2026-11-09.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 4 sitting(s), 2025-10-15 to 2025-11-07.
 - **Commission de la défense nationale et des forces armées**: attended 3 of 3 sitting(s), 2024-11-13 to 2026-09-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2026-04-07 to 2026-11-04.

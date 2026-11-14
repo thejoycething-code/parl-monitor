@@ -23,13 +23,13 @@ Group spells, as the source dates them: Les Républicains (21 March 2016 to 20 J
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 15 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LES-REP (first 30 June 2016, last 30 June 2016); LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 4 June 2024); DR (first 15 October 2024, last 4 November 2026).
 
-## Votes on our ground (71)
+## Votes on our ground (93)
 
-Recorded positions (71): “contre” 35, “pour” 31, “abstention” 5.
-By area (every vote): assisted dying: “pour” 25, “contre” 5, “abstention” 2; free speech and civil liberties: “contre” 21, “pour” 4, “abstention” 3; religious freedom: “contre” 9, “pour” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 66 vote(s): with their party's majority 66, against it 0.
+Recorded positions (93): “pour” 45, “contre” 38, “abstention” 10.
+By area (every vote): abortion: “abstention” 3, “pour” 2, “contre” 1; assisted dying: “pour” 25, “contre” 5, “abstention” 3; sex-based rights: “pour” 6; free speech and civil liberties: “contre” 22, “pour” 5, “abstention” 3; religious freedom: “contre” 9, “pour” 2; surrogacy and embryology: “pour” 4, “abstention” 1, “contre” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 83 vote(s): with their party's majority 79, against it 4.
 With us or against us, on the 34 recorded vote(s) with a verdict: with us 31, against us 3 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 24 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 352 de Mme Corneloup et les amendements identiques suivants à l’article 4 de la proposition de loi relative au droit à l’ai…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7529) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 352 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 836 de M. Trébuchet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7528) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 836 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+73 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (15)
 
@@ -94,8 +94,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 112 of 280 sitting(s) (17 excused or with a reason given), 2024-09-04 to 2026-11-04.
-- **Commission des affaires européennes**: attended 6 of 74 sitting(s), 2024-10-02 to 2026-11-04.
+- **Commission des affaires économiques**: attended 112 of 282 sitting(s) (17 excused or with a reason given), 2024-09-04 to 2026-11-10.
+- **Commission des affaires européennes**: attended 6 of 75 sitting(s), 2024-10-02 to 2026-11-10.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 1 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 5 of 20 sitting(s), 2026-09-07 to 2026-10-01.

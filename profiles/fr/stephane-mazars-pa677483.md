@@ -20,13 +20,13 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 14 April 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 6 June 2024); EPR (first 9 October 2024, last 14 April 2026).
 
-## Votes on our ground (274)
+## Votes on our ground (327)
 
-Recorded positions (274): “contre” 237, “pour” 36, “abstention” 1.
-By area (every vote): abortion: “contre” 1; assisted dying: “contre” 234, “pour” 36, “abstention” 1; free speech and civil liberties: “contre” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 272 vote(s): with their party's majority 269, against it 3.
+Recorded positions (327): “contre” 262, “pour” 63, “abstention” 2.
+By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “contre” 246, “pour” 40, “abstention” 2; sex-based rights: “pour” 5, “contre” 1; free speech and civil liberties: “contre” 7, “pour” 6; religious freedom: “contre” 6, “pour” 6; marriage and family: “pour” 1; surrogacy and embryology: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 324 vote(s): with their party's majority 319, against it 5.
 With us or against us, on the 238 recorded vote(s) with a verdict: with us 27, against us 211 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 24 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 558 de Mme Mansouri et l'amendement identique suivant à l'article 17 (examen prioritaire) de la proposition de loi relative…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5689) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 533 de Mme Mansouri à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5688) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-254 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+307 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

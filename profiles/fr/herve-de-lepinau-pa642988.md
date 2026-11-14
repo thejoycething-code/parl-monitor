@@ -23,13 +23,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 15 October 2024, last 4 November 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 15 October 2024, last 4 November 2026).
 
-## Votes on our ground (480)
+## Votes on our ground (539)
 
-Recorded positions (480): “pour” 361, “contre” 105, “abstention” 14.
-By area (every vote): abortion: “contre” 1; assisted dying: “pour” 351, “contre” 57, “abstention” 14; free speech and civil liberties: “pour” 4; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 34, “pour” 5; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 466 vote(s): with their party's majority 466, against it 0.
+Recorded positions (539): “pour” 392, “contre” 127, “abstention” 20.
+By area (every vote): abortion: “contre” 5, “pour” 1; assisted dying: “pour” 381, “contre” 74, “abstention” 19; free speech and civil liberties: “pour” 4, “abstention” 1; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 35, “pour” 5; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 519 vote(s): with their party's majority 516, against it 3.
 With us or against us, on the 370 recorded vote(s) with a verdict: with us 358, against us 12 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,13 @@ The latest 20:
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 40 de M. Hetzel à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7558) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 40 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 756 de Mme Blin et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7556) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt amendment 756 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-460 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+519 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 21 Dec 2023 | [Lutter contre le mariage de personnes étrangères en situation irrégulière](https://www.assemblee-nationale.fr/dyn/16/dossiers/lutter_mariage_personnes_irreguliers) | DLR5L16N49145 | first author (initiator of the dossier) | marriage and family |
 
 ## Committees and groups (16)
 
@@ -88,7 +94,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 109 of 280 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires économiques**: attended 109 of 282 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 0 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 2 of 47 sitting(s) (4 excused or with a reason given), 2026-01-22 to 2026-06-09.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s), 2025-04-08 to 2026-10-14.

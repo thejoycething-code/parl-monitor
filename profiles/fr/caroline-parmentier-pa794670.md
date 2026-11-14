@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 9 October 2024, last 12 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
-## Votes on our ground (176)
+## Votes on our ground (185)
 
-Recorded positions (176): “pour” 118, “contre” 47, “abstention” 11.
-By area (every vote): abortion: “contre” 1; assisted dying: “pour” 112, “contre” 34, “abstention” 10; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 3; religious freedom: “contre” 12, “pour” 1; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 165 vote(s): with their party's majority 162, against it 3.
+Recorded positions (185): “pour” 124, “contre” 49, “abstention” 12.
+By area (every vote): abortion: “abstention” 1, “contre” 1; assisted dying: “pour” 112, “contre” 35, “abstention” 10; sex-based rights: “pour” 6; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 3; religious freedom: “contre” 12, “pour” 1; marriage and family: “contre” 1; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 173 vote(s): with their party's majority 170, against it 3.
 With us or against us, on the 121 recorded vote(s) with a verdict: with us 117, against us 4 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,15 @@ The latest 20:
 | 27 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 1200 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7774) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1200 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 1562 de M. Potier à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7773) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1562 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-156 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 21 Mar 2023 | [Restaurer l’universalité des allocations familiales et les réserver aux familles françaises](https://www.assemblee-nationale.fr/dyn/16/dossiers/restaurerluniversalitedesallocationsfamiliales) | DLR5L16N47398 | first author (initiator of the dossier) | marriage and family |
+| 24 Nov 2022 | [La politique nationale de protection des mineurs contre la pornographie](https://www.assemblee-nationale.fr/dyn/16/dossiers/pol_nat_protection_mineurs_porno) | DLR5L16N46743 | first author (initiator of the dossier) | parental rights and education, free speech and civil liberties |
+| 8 Sep 2022 | [Faire de l’année 2024 une année dédiée à la relance de la natalité française](https://www.assemblee-nationale.fr/dyn/16/dossiers/annee_2024_annee_dediee_relance_natalite_francaise) | DLR5L16N46274 | first author (initiator of the dossier) | marriage and family |
 
 ## Committees and groups (9)
 
@@ -83,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 61 of 213 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 62 of 215 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 23 of 63 sitting(s), 2025-11-12 to 2026-04-08.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 0 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Délégation aux droits des enfants**: attended 13 of 38 sitting(s), 2024-10-02 to 2026-11-04.

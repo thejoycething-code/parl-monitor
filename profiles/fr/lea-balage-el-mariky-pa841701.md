@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (10)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 9 July 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 14 November 2026).
 - **Cross-party groups:** **Discriminations et LGBTQI-phobies (Membre, since 20 January 2025)** (on our ground: the study group on LGBTQI discrimination); **Racisme et discriminations raciales ou religieuses (Membre, since 5 February 2025)** (on our ground: the study group on racial and religious discrimination); Antisémitisme (Membre, since 20 January 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 20 January 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Vice-Président, since 18 February 2025); Groupe d’études à vocation internationale Corée du Nord (Membre, since 20 February 2025); Ouïghours (Membre, since 5 February 2025); Vie associative, éducation populaire et bénévolat (Membre, since 5 February 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 107 of 186 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 108 of 188 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 8 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 5 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 2 of 20 sitting(s) (1 excused or with a reason given), 2025-07-02 to 2025-12-10.

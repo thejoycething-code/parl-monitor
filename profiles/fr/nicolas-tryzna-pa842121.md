@@ -18,14 +18,14 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 13 November 2025, last 4 November 2026).
+- Recorded at votes in the store: DR (first 13 November 2025, last 12 November 2026).
 
 ## Votes on our ground (90)
 
@@ -63,14 +63,40 @@ The latest 20:
 
 ## Committees and groups (4)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 24 September 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 11 November 2026).
 - **Cross-party groups:** Commerce, artisanat et métiers d'art (Membre, since 19 November 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 19 November 2025); Villes et banlieues (Membre, since 19 November 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (17)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Participation à un organe dirigeant | **Commission de concertation de l enseignement privé instituée au siège de l academie** (on our ground: independent (private) schooling) | Membre | non rémunéré | 2021-07 to now |
+| Activité professionnelle (cinq dernières années) | Autoentrepreneur | Formateur | rémunéré | 2020-05 to now |
+| Mandat électif | Adjoint au Maire |  | rémunéré | 2020-06 to 2025-12 |
+| Mandat électif | Conseiller départemental du Val-de-Marne |  | rémunéré | 2017-05 to 2021-06 |
+| Mandat électif | Vice-président du Conseil départemental |  | rémunéré | 2021-07 to 2025-12 |
+| Participation à un organe dirigeant | Alliance européenne des villes et des régions pour l inclusion des Roms | Administrateur | non rémunéré | 2021-07 to now |
+| Participation à un organe dirigeant | Comité départemental de la formation professionnelle de la promotion sociale et de l emploi | Administrateur | non rémunéré | 2021-06 to now |
+| Participation à un organe dirigeant | Comité local pour le logement autonome des jeunes du Val de Bièvre | Administrateur | non rémunéré | 2021-07 to 2025-10 |
+| Participation à un organe dirigeant | Conseil départemental de l éducation nationale | Co-president | non rémunéré | 2021-07 to 2025-11 |
+| Participation à un organe dirigeant | Conseil inter-académique d Ile-de-France de l éducation nationale | Administrateur | non rémunéré | 2021-07 to now |
+| Participation à un organe dirigeant | Fédération départementale des maisons de la jeunesse et de la culture | Administrateur | non rémunéré | 2021-07 to now |
+| Participation à un organe dirigeant | GIP Cite des métiers du Val-de-Marne | Secrétaire général | non rémunéré | 2021-07 to 2026-05 |
+| Participation à un organe dirigeant | Observatoire de l égalité | Administrateur | non rémunéré | 2021-07 to now |
+| Participation à un organe dirigeant | Société d'économie mixte d'aménagement et de gestion du marché d'intérêt national de Rungis (SEMMARIS) | Administrateur | rémunéré | 2021-07 to now |
+| Participation à un organe dirigeant | Syndicat interdépartemental créé pour la gestion des terrains concédés par l ex-département de la Seine à la SOGARIS | Secrétaire général | non rémunéré | 2021-10 to 2026-05 |
+| Participation à un organe dirigeant | Syndicat mixte ouvert d études de la Cité de la Gastronomie Paris Rungis et de son quartier | Vice-président | non rémunéré | 2021-09 to now |
+| Participation à un organe dirigeant | Syndicat mixte ouvert d études de la Cité de la Gastronomie Paris Rungis et de son quartier | Administrateur | non rémunéré | 2026-05 to now |
+
+From the declaration lodged with the HATVP on 20 July 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/tryzna-nicolas).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 49 of 95 sitting(s) (23 excused or with a reason given), 2025-12-22 to 2026-11-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 50 of 97 sitting(s) (23 excused or with a reason given), 2025-12-22 to 2026-11-12.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 2 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 1 of 33 sitting(s), 2026-01-06 to 2026-06-02.
 - **Commission de la défense nationale et des forces armées**: attended 7 of 25 sitting(s) (10 excused or with a reason given), 2025-11-19 to 2026-04-09.
@@ -78,6 +104,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 - **Commission des affaires sociales**: attended 5 of 5 sitting(s), 2026-02-03 to 2026-10-15.
 - **Commission des affaires économiques**: attended 4 of 5 sitting(s), 2026-05-06 to 2026-09-22.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 4 sitting(s), 2026-01-28 to 2026-03-30.
+- **Commission des affaires culturelles et de l'éducation**: attended 1 of 2 sitting(s), 2026-11-10 to 2026-11-10.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

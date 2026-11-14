@@ -26,29 +26,42 @@
   "sha": "4146d73c89dc94f58d56ee13b12e683aa59e0f36c3cf36a3cf4ad305e4e8207b",
   "title": "Examen du texte"
  },
+ "fr-examen-du-texte-ruanr5l17s2027idc461514pt37961": {
+  "changelog": [
+   "2026-11-14 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "54c625f32603ad9cc45ac605afe852b2520d17b031b66b5a582becd363b6e301",
+  "generated": "2026-11-14",
+  "key": "RUANR5L17S2027IDC461514PT37961",
+  "ready": false,
+  "sha": "70b551173e94f891f692f4c8f6573d9582446e8ae78178c759e5c2be62a15d06",
+  "title": "Examen du texte"
+ },
  "fr-la-necessite-pour-l-union-europeenne-de-se-doter-dlr5l17n55124": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-10-30 tools/country_briefs.py refreshed by the builder"
+   "2026-10-30 tools/country_briefs.py refreshed by the builder",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "ae35752d5241f59a50c2619679865e4d697d13804c47df28a99afe095dbad44e",
+  "content": "53c352a8d106fd2abd3d47000b1ce3e83abd9eebf921082c5b5cf2f3da786223",
   "generated": "2026-10-21",
   "key": "DLR5L17N55124",
   "ready": false,
-  "sha": "f4cad41dbe2375bc32e95d8a98dbac36b4939ea1eddae27abad2bca6a96465a9",
+  "sha": "db69d0cd9d3a04d815b8c1091376c4467b54705086f9bbb083766c6d2abeb32a",
   "title": "La nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans"
  },
  "fr-necessite-pour-l-union-europeenne-de-se-doter-d-ruanr5l17s2027idc461513": {
   "changelog": [
-   "2026-11-07 tools/country_briefs.py drafted every cell"
+   "2026-11-07 tools/country_briefs.py drafted every cell",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "8cb4923d2b8d4586f005d77b5b35837c59409cf3f78301de5a8b76642c877dcb",
+  "content": "6f31b35670156dc008d1f230d15d759dd0f6cdcb96a675c7877e4fae9f40048c",
   "generated": "2026-11-07",
   "key": "RUANR5L17S2027IDC461513",
   "ready": false,
-  "sha": "94c2f1a203d31a31095aecb43b47a039470aaf84b0a86bf0d6d44a6364b09b34",
-  "title": "Nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans (n° 3355) : examen de la proposition de résolution européenne (Mme Constance Le Grip, rapporteure) ;"
+  "sha": "2b41aae463eb0d90d9ac2c2eb8ad3385a6e1e3b0fc8ba6cca6cec4e361935234",
+  "title": "nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans (n° 3355) : examen de la proposition de résolution européenne (Mme Constance Le Grip, rapporteure) ;"
  },
  "fr-nomination-de-rapporteur-ruanr5l17s2027idc461260pt37876": {
   "changelog": [
@@ -61,28 +74,41 @@
   "sha": "d2dff91df2049d1543ef8fc351ff1bf82d3c905412c356feef07dbb56ffac977",
   "title": "Nomination de rapporteur"
  },
+ "fr-nomination-de-rapporteurs-sur-ruanr5l17s2027idc461548": {
+  "changelog": [
+   "2026-11-14 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "df5f0a279042c2c9f6ca6e1482157f79494824e15d3c2f67518189265d357def",
+  "generated": "2026-11-14",
+  "key": "RUANR5L17S2027IDC461548",
+  "ready": false,
+  "sha": "446bef10892a0a1a033469689aec16ab9017beb1a78aad512a06dfd80c0dad97",
+  "title": "nomination de rapporteurs sur :"
+ },
  "fr-proposition-de-loi-visant-a-faciliter-l-acces-a-dlr5l17n55063": {
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell",
    "2026-10-19 tools/country_briefs.py refreshed by the builder",
-   "2026-10-24 tools/country_briefs.py refreshed by the builder"
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "2dc306a244a04580ad191decc938a69c1c45d1328191cd2a1e8748652195212d",
+  "content": "e91c0efb0d8ac8036f34a8d4948d7f98496e7ee6b2ed59b5b62953a434bc4cad",
   "generated": "2026-10-17",
   "key": "DLR5L17N55063",
   "ready": false,
-  "sha": "6a2631d0230784794c1d5dd5324e97f5de816f65e0baf521950b41eddd7be2bb",
+  "sha": "be3914023a009557ecff0a782278ba3746d429353af1d988db1a38cc2bf7d49d",
   "title": "Proposition de loi visant à faciliter l'accès à l'interruption volontaire de grossesse"
  },
  "fr-proposition-de-resolution-en-application-de-l-ar-sen-ppr26-137": {
   "changelog": [
-   "2026-11-07 tools/country_briefs.py drafted every cell"
+   "2026-11-07 tools/country_briefs.py drafted every cell",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "82db884d070394c580066a5c82f7361edac1b1f781a278ca9ba576c7052b4f88",
+  "content": "94736be4673f7faa7a1728b442c2f5800ed8f0e7784ac819aaef6d5eeec72135",
   "generated": "2026-11-07",
   "key": "SEN-ppr26-137",
   "ready": false,
-  "sha": "d369a04376c204e2686e434d5b39ca519e39bc763cfc73599ef1deb159b98e90",
+  "sha": "850ddee0ae70f342ab5f9b4aee343cb5b9d6bf595bd6d13cba644e77ec4195e3",
   "title": "proposition de résolution en application de l'article 34-1 de la Constitution, visant à lutter contre la banalisation des discours de haine dans le débat public"
  },
  "fr-proteger-les-mineurs-contre-les-dangers-des-rese-dlr5l17n54708": {
@@ -91,13 +117,14 @@
    "2026-10-17 tools/country_briefs.py refreshed by the builder",
    "2026-10-19 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "e1a051ae282c686fc8d097454eecf6b7927adf90a9a7f18520bda2a21c10454c",
+  "content": "b6b2e33be532d45ff79de7a9ac7f1b9aab9beac240646862c45bcb60bc1a496c",
   "generated": "2026-10-10",
   "key": "DLR5L17N54708",
   "ready": false,
-  "sha": "24410e27e349aed1f98e12fbbf7975f109d0ff7c15747264d8b9a3a1489cdc6f",
+  "sha": "d5c528d90a06f69372c773783c1d151eb6012a0d56975b0fab36319d9c167b10",
   "title": "Protéger les mineurs contre les dangers des réseaux sociaux"
  },
  "fr-rapport-d-information-depose-en-application-de-l-dlr5l17n55019": {
@@ -119,13 +146,14 @@
    "2026-10-10 tools/country_briefs.py drafted every cell",
    "2026-10-17 tools/country_briefs.py refreshed by the builder",
    "2026-10-19 tools/country_briefs.py refreshed by the builder",
-   "2026-10-24 tools/country_briefs.py refreshed by the builder"
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "89e94b4d466c5ceb90ddd602f639fb2d45bb648448b3f6347964f78b5764df5a",
+  "content": "258820bac1bb12c9ed9dd4aca704f2c4f296e9b8cbc826779eec423cfe4fc382",
   "generated": "2026-10-10",
   "key": "DLR5L17N54992",
   "ready": false,
-  "sha": "26a50d6389ffeb3cf51cf82519d7e80026f962b57a1d8d84892e5796b27f378c",
+  "sha": "a6627cd74f2179f43c25e517360a7f1f9a8f0bddafc2d25dc77b4f1090a41dee",
   "title": "Supprimer la clause de conscience spécifique en matière d’interruption volontaire de grossesse"
  }
 }

@@ -17,21 +17,21 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: FI (first 4 July 2017, last 25 January 2022); LFI-NUPES (first 11 July 2022, last 7 June 2024); LFI-NFP (first 8 October 2024, last 12 November 2026).
 
-## Votes on our ground (520)
+## Votes on our ground (601)
 
-Recorded positions (520): “contre” 430, “pour” 85, “abstention” 5.
-By area (every vote): abortion: “pour” 3; assisted dying: “contre” 424, “pour” 67, “abstention” 5; free speech and civil liberties: “contre” 5; religious freedom: “pour” 14, “contre” 2; organ donation: “contre” 2, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 515 vote(s): with their party's majority 514, against it 1.
+Recorded positions (601): “contre” 460, “pour” 134, “abstention” 7.
+By area (every vote): abortion: “pour” 11, “contre” 3; assisted dying: “contre” 435, “pour” 69, “abstention” 5; conversion practices: “pour” 3; sex-based rights: “pour” 1; parental rights and education: “abstention” 1, “pour” 1; free speech and civil liberties: “contre” 7, “pour” 1; religious freedom: “pour” 16, “contre” 4; marriage and family: “pour” 1; surrogacy and embryology: “pour” 30, “contre” 12, “abstention” 1; organ donation: “contre” 2, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 572 vote(s): with their party's majority 571, against it 1.
 With us or against us, on the 469 recorded vote(s) with a verdict: with us 15, against us 454 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,13 @@ The latest 20:
 | 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 171 de M. Valletoux et les amendements identiques suivants à l'article 6 de la proposition de loi relative au droit à l'aid…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7714) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 921 de M. Juvin à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7713) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-500 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+581 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 31 Jan 2024 | [Application du principe de laïcité](https://www.assemblee-nationale.fr/dyn/16/dossiers/application_principe_laicite) | DLR5L16N49028 | first author (initiator of the dossier) | religious freedom |
 
 ## Committees and groups (29)
 
@@ -85,11 +91,11 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission de la défense nationale et des forces armées**: attended 54 of 177 sitting(s) (55 excused or with a reason given), 2024-07-20 to 2026-10-28.
-- **Commission des affaires européennes**: attended 5 of 52 sitting(s), 2025-02-05 to 2026-11-04.
+- **Commission des affaires européennes**: attended 5 of 53 sitting(s), 2025-02-05 to 2026-11-10.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 1 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s) (1 excused or with a reason given), 2025-04-08 to 2026-10-14.
 - **Délégation aux outre-mer**: attended 6 of 23 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-29.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 14 of 16 sitting(s), 2024-10-30 to 2026-05-19.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 15 of 17 sitting(s), 2024-10-30 to 2026-11-09.
 - **Commission des affaires étrangères**: attended 3 of 5 sitting(s) (2 excused or with a reason given), 2025-03-04 to 2026-02-24.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 4 sitting(s), 2024-10-31 to 2025-11-18.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.

@@ -21,7 +21,7 @@ Group spells, as the source dates them: NI (10 April 2026 to 10 April 2026); SOC
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 13 April 2026, last 4 November 2026).
+- Recorded at votes in the store: SOC (first 13 April 2026, last 12 November 2026).
 
 ## Votes on our ground (196)
 
@@ -59,17 +59,58 @@ The latest 20:
 
 ## Committees and groups (3)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 4 November 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 14 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
 - **Cross-party groups:** **Discriminations et LGBTQI-phobies (Co-Président, since 27 May 2026)** (on our ground: the study group on LGBTQI discrimination); **Discriminations et LGBTQI-phobies (Membre, since 27 May 2026)** (on our ground: the study group on LGBTQI discrimination).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (31)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Activité professionnelle (cinq dernières années) | CNDP | Garante de la concertation | rémunéré | 2020-01 to 2026-03 |
+| Mandat électif | Maire adjointe |  | rémunéré | 2020-07 to 2026-03 |
+| Participation à un organe dirigeant | Debatlab, association | Regroupe les professionnels de la concertation et de la participation citoyenne | non rémunéré | 2020-01 to 2021-12 |
+| Participation financière | ACS ACTIVIDADES CONSTRUCCION | 57 part(s) |  |  |
+| Participation financière | AIR LIQUIDE PRIME DE FIDELITE | 41 part(s) |  |  |
+| Participation financière | ALLIANZ | 12 part(s) |  |  |
+| Participation financière | AM.EURO STOXX BANKS UCIT.ETF C | 33 part(s) |  |  |
+| Participation financière | ASM International | 8 part(s) |  |  |
+| Participation financière | ASML Holding | 12 part(s) |  |  |
+| Participation financière | BANCO SANTANDER | 652 part(s) |  |  |
+| Participation financière | CHRISTIAN DIOR | 5 part(s) |  |  |
+| Participation financière | CM-AM EURO STOXX 50 UCITS ETF (C) | 71 part(s) |  |  |
+| Participation financière | CREDIT AGRICOLE | 351 part(s) |  |  |
+| Participation financière | CRH | 42 part(s) |  |  |
+| Participation financière | EATON CORPORATION PLC | 19 part(s) |  |  |
+| Participation financière | ELIA GROUP | 35 part(s) |  |  |
+| Participation financière | ENEL | 623 part(s) |  |  |
+| Participation financière | HEIDELBERG MATERIALS | 18 part(s) |  |  |
+| Participation financière | HERMES INTERNATIONAL | 4 part(s) |  |  |
+| Participation financière | IBERDROLA | 243 part(s) |  |  |
+| Participation financière | INDRA SISTEMAS SA | 126 part(s) |  |  |
+| Participation financière | INFINEON TECHNOLOGIES | 75 part(s) |  |  |
+| Participation financière | INTESA SANPAOLO | 823 part(s) |  |  |
+| Participation financière | L'ORÉAL | 8 part(s) |  |  |
+| Participation financière | LVMH MOET HENNESSY VUITTON | 15 part(s) |  |  |
+| Participation financière | SAINT-GOBAIN | 58 part(s) |  |  |
+| Participation financière | SAP | 34 part(s) |  |  |
+| Participation financière | SCHNEIDER ELECTRIC | 32 part(s) |  |  |
+| Participation financière | SIEMENS | 29 part(s) |  |  |
+| Participation financière | SIEMENS ENERGY | 46 part(s) |  |  |
+| Participation financière | TOTALENERGIES SE | 130 part(s) |  |  |
+
+From the declaration lodged with the HATVP on 20 July 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/bregman-dorine-30322).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 26 of 45 sitting(s) (2 excused or with a reason given), 2026-04-13 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 27 of 46 sitting(s) (2 excused or with a reason given), 2026-04-13 to 2026-11-10.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 4 sitting(s), 2026-07-21 to 2026-11-03.
 - **Commission des affaires économiques**: attended 1 of 2 sitting(s), 2026-11-03 to 2026-11-03.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2026-05-19 to 2026-10-07.
+- **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2026-11-10 to 2026-11-10.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 1 of 1 sitting(s), 2026-04-27 to 2026-04-27.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 1 of 1 sitting(s), 2026-09-07 to 2026-09-07.

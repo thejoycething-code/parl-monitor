@@ -35,13 +35,13 @@ Life
 
 What: Supprimer la clause de conscience spécifique en matière d’interruption volontaire de grossesse. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assemblée nationale. Where it stands: Renvoi en commission au fond (last recorded event: 2026-10-06). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 49 with us, 199 against, 326 undecided or with no record (Assemblée nationale). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 45 with us, 202 against, 327 undecided or with no record (Assemblée nationale). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Supprimer la clause de conscience spécifique en matière d’interruption volontaire de grossesse (DLR5L17N54992)
 - Who: [CAMPAIGNER: who brought it]; Assemblée nationale
 - Stage: Renvoi en commission au fond (2026-10-06)
 - Next date: none published
-- 5CA summary: 49 with us, 199 against, 326 undecided or with no record (Assemblée nationale).
+- 5CA summary: 45 with us, 202 against, 327 undecided or with no record (Assemblée nationale).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Assemblée nationale (députés).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 489; allies (++): 4; firm opponents (--): 81, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 505; allies (++): 0; firm opponents (--): 69, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 489; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 49 with us, 199 against, 326 undecided or with no record (Assemblée nationale).
+1. **Vote arithmetic:** 45 with us, 202 against, 327 undecided or with no record (Assemblée nationale).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Assemblée nationale): ++ x4  + x45  0 x326  - x118  -- x81. Targets (Y): 489. The sheet is beside this file: fr-supprimer-la-clause-de-conscience-specifique-en-dlr5l17n54992-5ca.csv.
+Five Column Analysis (Assemblée nationale): ++ x0  + x45  0 x327  - x133  -- x69. Targets (Y): 505. The sheet is beside this file: fr-supprimer-la-clause-de-conscience-specifique-en-dlr5l17n54992-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -179,3 +179,4 @@ Changelog:
 - 2026-10-17 tools/country_briefs.py refreshed by the builder
 - 2026-10-19 tools/country_briefs.py refreshed by the builder
 - 2026-10-24 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

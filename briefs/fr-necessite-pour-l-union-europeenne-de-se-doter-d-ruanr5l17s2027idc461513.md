@@ -1,4 +1,4 @@
-# Campaigns Brief (DRAFT): Nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans (n° 3355) : examen de la proposition de résolution européenne (Mme Constance Le Grip, rapporteure) ;
+# Campaigns Brief (DRAFT): nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans (n° 3355) : examen de la proposition de résolution européenne (Mme Constance Le Grip, rapporteure) ;
 
 > **NOT READY: awaiting sign-off. No position of CitizenGO's on this bill is on file yet. Do not launch, target or recommend anything from this draft until they are confirmed.**
 
@@ -33,15 +33,15 @@ Political Impact: a named deciding body and a key date in the record.
 
 ### 🔒 Background / Context
 
-What: Nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans (n° 3355) : examen de la proposition de résolution européenne (Mme Constance Le Grip, rapporteure) ;. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assemblée nationale. Where it stands: Eventuel (last recorded event: 2026-11-18). What's next: on the agenda of the Assemblée nationale on 2026-11-18. Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans (n° 3355) : examen de la proposition de résolution européenne (Mme Constance Le Grip, rapporteure) ;. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assemblée nationale. Where it stands: Confirmé (last recorded event: 2026-11-18). What's next: on the agenda of the Assemblée nationale on 2026-11-18. Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 58 with us, 87 against, 429 undecided or with no record (Assemblée nationale). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 58 with us, 88 against, 428 undecided or with no record (Assemblée nationale). [CAMPAIGNER: the realistic routes to victory, in order]
 
-- What: Nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans (n° 3355) : examen de la proposition de résolution européenne (Mme Constance Le Grip, rapporteure) ; (RUANR5L17S2027IDC461513)
+- What: nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans (n° 3355) : examen de la proposition de résolution européenne (Mme Constance Le Grip, rapporteure) ; (RUANR5L17S2027IDC461513)
 - Who: [CAMPAIGNER: who brought it]; Assemblée nationale
-- Stage: Eventuel (2026-11-18)
+- Stage: Confirmé (2026-11-18)
 - Next date: 2026-11-18
-- 5CA summary: 58 with us, 87 against, 429 undecided or with no record (Assemblée nationale).
+- 5CA summary: 58 with us, 88 against, 428 undecided or with no record (Assemblée nationale).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -91,13 +91,13 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 574; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 58 with us, 87 against, 429 undecided or with no record (Assemblée nationale).
+1. **Vote arithmetic:** 58 with us, 88 against, 428 undecided or with no record (Assemblée nationale).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
 ### 🔒 What is happening that we are responding to?
 
-2026-11-18: Nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau de..., stage 'Eventuel'.
+2026-11-18: nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau de..., stage 'Confirmé'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -112,7 +112,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 574; al
 
 ### ✏️ Why is it urgent that we take action now?
 
-1. **Launch (Eventuel).** The Assemblée nationale takes it up in 7 days.
+1. **Launch (Confirmé).** The Assemblée nationale takes it up in 7 days.
 2. **Mid-campaign.** 3 days left before the Assemblée nationale decides.
 3. **Final week.** One week before the Assemblée nationale decides.
 4. **Final 48 hours.** Two days before the vote.
@@ -131,7 +131,7 @@ N/A: AA emails carry the generic monthly-donation footer only.
 
 ### 🔒 Which sources do you want to include? Please provide the titles plus URLs:
 
-- Nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans (n° 3355) : examen de... [Assemblée nationale]: https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461513
+- nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans (n° 3355) : examen de... [Assemblée nationale]: https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461513
 - [CAMPAIGNER: a news report, in the list's language]
 - [CAMPAIGNER: the study or report behind the strongest argument]
 
@@ -155,7 +155,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Assemblée nationale): ++ x0  + x58  0 x429  - x87  -- x0. Targets (Y): 574. The sheet is beside this file: fr-necessite-pour-l-union-europeenne-de-se-doter-d-ruanr5l17s2027idc461513-5ca.csv.
+Five Column Analysis (Assemblée nationale): ++ x0  + x58  0 x428  - x88  -- x0. Targets (Y): 574. The sheet is beside this file: fr-necessite-pour-l-union-europeenne-de-se-doter-d-ruanr5l17s2027idc461513-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -179,3 +179,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-11-07 tools/country_briefs.py drafted every cell
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

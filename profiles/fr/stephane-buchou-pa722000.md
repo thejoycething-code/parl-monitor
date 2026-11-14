@@ -18,18 +18,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 6 June 2024); EPR (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (303)
+## Votes on our ground (441)
 
-Recorded positions (303): “contre” 257, “pour” 44, “abstention” 2.
-By area (every vote): assisted dying: “contre” 200, “pour” 32, “abstention” 2; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 28, “pour” 7; marriage and family: “contre” 28, “pour” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 300 vote(s): with their party's majority 298, against it 2.
+Recorded positions (441): “contre” 346, “pour” 92, “abstention” 3.
+By area (every vote): abortion: “pour” 6, “contre” 2; assisted dying: “contre” 224, “pour” 34, “abstention” 2; conversion practices: “pour” 3; sex-based rights: “pour” 4, “contre” 2; parental rights and education: “pour” 2; free speech and civil liberties: “contre” 29, “pour” 9; religious freedom: “pour” 10, “contre” 3, “abstention” 1; marriage and family: “contre” 28, “pour” 2; surrogacy and embryology: “contre” 58, “pour” 21; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 436 vote(s): with their party's majority 433, against it 3.
 With us or against us, on the 230 recorded vote(s) with a verdict: with us 18, against us 212 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1111 de M. Bernhardt de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7804) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1277 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7803) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-283 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+421 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (14)
 
@@ -79,7 +79,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 133 of 267 sitting(s), 2024-07-20 to 2026-11-04.
+- **Commission des affaires économiques**: attended 133 of 269 sitting(s), 2024-07-20 to 2026-11-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 6 sitting(s), 2024-11-27 to 2026-11-04.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 2 sitting(s), 2025-05-21 to 2026-11-03.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 2 sitting(s), 2025-06-02 to 2025-07-09.

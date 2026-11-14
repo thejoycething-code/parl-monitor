@@ -18,18 +18,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 9 February 2022); RE (first 12 July 2022, last 29 May 2024); EPR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (217)
+## Votes on our ground (263)
 
-Recorded positions (217): “contre” 174, “pour” 43.
-By area (every vote): abortion: “contre” 1; assisted dying: “contre” 141, “pour” 37; free speech and civil liberties: “contre” 31, “pour” 6; surrogacy and embryology: “contre” 1; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 217 vote(s): with their party's majority 216, against it 1.
+Recorded positions (263): “contre” 195, “pour” 67, “abstention” 1.
+By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 152, “pour” 42; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 31, “pour” 8; religious freedom: “pour” 11, “contre” 8; surrogacy and embryology: “contre” 2, “pour” 2, “abstention” 1; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 262 vote(s): with their party's majority 259, against it 3.
 With us or against us, on the 138 recorded vote(s) with a verdict: with us 20, against us 118 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 24 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 185 de M. Le Fur et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7538) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 752 de Mme Blin à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7537) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-197 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+243 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (9)
 
@@ -89,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 86 of 136 sitting(s) (13 excused or with a reason given), 2024-09-24 to 2026-11-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 86 of 137 sitting(s) (13 excused or with a reason given), 2024-09-24 to 2026-11-10.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 37 of 41 sitting(s) (4 excused or with a reason given), 2026-06-17 to 2026-10-14.
 - **Commission des affaires économiques**: attended 9 of 13 sitting(s), 2024-10-15 to 2026-04-15.
 - **Commission de la défense nationale et des forces armées**: attended 3 of 5 sitting(s), 2024-07-20 to 2026-06-24.

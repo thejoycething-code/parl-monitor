@@ -18,18 +18,18 @@ Group spells, as the source dates them: NC (7 July 2008 to 19 June 2012); UDI (2
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: UDI (first 19 February 2013, last 8 November 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 29 November 2017, last 28 May 2019); UDI-I (first 12 June 2019, last 24 September 2019); UDI-A-I (first 2 October 2019, last 26 May 2020); UDI\_I (first 27 May 2020, last 23 February 2022); HOR (first 11 July 2022, last 3 June 2024); HOR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (215)
+## Votes on our ground (295)
 
-Recorded positions (215): “pour” 98, “contre” 83, “abstention” 34.
-By area (every vote): abortion: “abstention” 1; assisted dying: “pour” 93, “contre” 56, “abstention” 29; free speech and civil liberties: “contre” 26, “pour” 5, “abstention” 3; marriage and family: “contre” 1; prostitution and trafficking: “abstention” 1; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 169 vote(s): with their party's majority 124, against it 45.
+Recorded positions (295): “pour” 142, “contre” 112, “abstention” 41.
+By area (every vote): abortion: “contre” 7, “pour” 3, “abstention” 2; assisted dying: “pour” 102, “contre” 58, “abstention” 31; conversion practices: “pour” 2; sex-based rights: “pour” 7, “contre” 3; parental rights and education: “pour” 6; free speech and civil liberties: “contre” 26, “pour” 11, “abstention” 3; religious freedom: “pour” 8, “abstention” 2; marriage and family: “contre” 1; surrogacy and embryology: “contre” 17, “pour” 3, “abstention” 1; prostitution and trafficking: “abstention” 2; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 233 vote(s): with their party's majority 179, against it 54.
 With us or against us, on the 138 recorded vote(s) with a verdict: with us 111, against us 27 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 24 Jun 2026 | pour | HOR (at the vote) | [l'amendement n° 37 de M. Hetzel et les amendements identiques suivants à l’article 4 de la proposition de loi relative au droit à l’aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7539) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 37 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | HOR (at the vote) | [l'amendement n° 185 de M. Le Fur et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7538) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 185 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-195 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+275 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 
@@ -95,7 +95,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 130 of 286 sitting(s), 2024-07-20 to 2026-11-04.
+- **Commission des affaires économiques**: attended 130 of 288 sitting(s), 2024-07-20 to 2026-11-10.
 - **Commission des affaires étrangères**: attended 0 of 2 sitting(s), 2025-04-30 to 2025-04-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-01-22 to 2025-01-22.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-10-07 to 2026-10-07.

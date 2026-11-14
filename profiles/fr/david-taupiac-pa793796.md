@@ -18,19 +18,19 @@ Group spells, as the source dates them: NI (22 June 2022 to 15 September 2022); 
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 8 October 2024, last 8 October 2024); LIOT (first 22 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: NI (first 18 July 2022, last 4 August 2022); LIOT (first 3 October 2022, last 6 June 2024); NI (first 8 October 2024, last 8 October 2024); LIOT (first 22 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (33)
+## Votes on our ground (56)
 
-Recorded positions (33): “contre” 19, “pour” 14.
-By area (every vote): abortion: “contre” 1; assisted dying: “contre” 17, “pour” 7; sex-based rights: “pour” 2; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 2; prostitution and trafficking: “pour” 3, “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 31 vote(s): with their party's majority 30, against it 1.
+Recorded positions (56): “contre” 34, “pour” 19, “abstention” 3.
+By area (every vote): abortion: “pour” 4, “contre” 3; assisted dying: “contre” 30, “pour” 8, “abstention” 3; sex-based rights: “pour” 2; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 2; prostitution and trafficking: “pour” 3, “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 51 vote(s): with their party's majority 50, against it 1.
 With us or against us, on the 28 recorded vote(s) with a verdict: with us 5, against us 23 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 23 Feb 2026 | contre | LIOT (at the vote) | [l'amendement n° 707 de M. Trébuchet et les amendements identiques suivants à l'article 14 de la proposition de loi relative au droit à l'ai…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5663) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Feb 2026 | pour | LIOT (at the vote) | [l'article 13 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5662) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 13 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-13 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (28)
 
@@ -121,7 +121,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 94 of 172 sitting(s) (13 excused or with a reason given), 2024-10-22 to 2026-11-04.
+- **Commission des affaires économiques**: attended 94 of 174 sitting(s) (15 excused or with a reason given), 2024-10-22 to 2026-11-10.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 37 of 60 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2025-10-27.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 4 of 41 sitting(s) (4 excused or with a reason given), 2026-06-17 to 2026-10-14.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 17 of 20 sitting(s) (3 excused or with a reason given), 2026-09-07 to 2026-10-01.

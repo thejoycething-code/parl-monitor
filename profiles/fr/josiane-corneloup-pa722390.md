@@ -18,19 +18,19 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LR (first 4 July 2017, last 23 February 2022); LR (first 11 July 2022, last 7 June 2024); DR (first 22 October 2024, last 4 November 2026).
 
-## Votes on our ground (378)
+## Votes on our ground (517)
 
-Recorded positions (378): “pour” 266, “contre” 93, “abstention” 19.
-By area (every vote): abortion: “contre” 1; assisted dying: “pour” 262, “contre” 76, “abstention” 18; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “contre” 14, “pour” 2; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 1; organ donation: “abstention” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 358 vote(s): with their party's majority 349, against it 9.
+Recorded positions (517): “pour” 332, “contre” 159, “abstention” 26.
+By area (every vote): abortion: “contre” 9, “pour” 3; assisted dying: “pour” 314, “contre” 115, “abstention” 23; sex-based rights: “pour” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 4, “pour” 2; religious freedom: “contre” 15, “pour” 3, “abstention” 1; surrogacy and embryology: “contre” 16, “pour” 6, “abstention” 2; prostitution and trafficking: “pour” 1; organ donation: “abstention” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 490 vote(s): with their party's majority 477, against it 13.
 With us or against us, on the 271 recorded vote(s) with a verdict: with us 261, against us 10 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,15 +58,18 @@ The latest 20:
 | 27 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 948 de M. Juvin à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7799) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 948 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 1585 de M. Potier à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7798) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1585 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-358 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+497 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (6)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 23 Dec 2025 | [Rétablir un régime déclaratif pour l’instruction en famille](https://www.assemblee-nationale.fr/dyn/17/dossiers/_retablir_regime_declaratif_pour_instruction_en_famille_17e) | DLR5L17N53390 | first author (initiator of the dossier) | parental rights and education |
 | 15 Oct 2024 | [Favoriser la reprise de la natalité afin de conforter notre système de solidarité](https://www.assemblee-nationale.fr/dyn/17/dossiers/favoriser_reprise_natalite) | DLR5L17N50711 | first author (initiator of the dossier) | marriage and family |
 | 15 Oct 2024 | [Rétablir l’universalité des allocations familiales](https://www.assemblee-nationale.fr/dyn/17/dossiers/_retablir_universalite_allocations_familiales) | DLR5L17N50669 | first author (initiator of the dossier) | marriage and family |
+| 5 Mar 2024 | [Rétablir l'universalité des allocations familiales](https://www.assemblee-nationale.fr/dyn/16/dossiers/retablir_universalite_allocations_familiales) | DLR5L16N49530 | first author (initiator of the dossier) | marriage and family |
+| 23 Feb 2021 | [Favoriser la reprise de la natalité](https://www.assemblee-nationale.fr/dyn/15/dossiers/reprise_natalite) | DLR5L15N41757 | first author (initiator of the dossier) | marriage and family |
+| 4 Feb 2020 | [Non-remboursement du suivi en cas de tourisme de transplantation](https://www.assemblee-nationale.fr/dyn/15/dossiers/non-remboursement_tourisme_transplantation) | DLR5L15N38612 | first author (initiator of the dossier) | organ donation |
 
 ## Committees and groups (22)
 
@@ -105,7 +108,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 146 of 231 sitting(s), 2024-07-20 to 2026-11-04.
+- **Commission des affaires sociales**: attended 146 of 232 sitting(s), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 2 of 43 sitting(s), 2025-09-03 to 2025-12-10.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 7 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 5 of 29 sitting(s), 2025-03-05 to 2025-07-02.

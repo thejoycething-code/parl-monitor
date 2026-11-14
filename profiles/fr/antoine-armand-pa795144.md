@@ -22,13 +22,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 8 October 2024, last 14 April 2026).
+- Recorded at votes in the store: RE (first 11 July 2022, last 4 June 2024); EPR (first 8 October 2024, last 14 April 2026).
 
-## Votes on our ground (30)
+## Votes on our ground (35)
 
-Recorded positions (30): “contre” 23, “pour” 6, “abstention” 1.
-By area (every vote): abortion: “contre” 1; assisted dying: “contre” 7, “pour” 4, “abstention” 1; free speech and civil liberties: “contre” 7, “pour” 2; marriage and family: “contre” 8.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 29 vote(s): with their party's majority 29, against it 0.
+Recorded positions (35): “contre” 27, “pour” 7, “abstention” 1.
+By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “contre” 11, “pour” 4, “abstention” 1; free speech and civil liberties: “contre” 7, “pour” 2; marriage and family: “contre” 8.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 34 vote(s): with their party's majority 34, against it 0.
 With us or against us, on the 16 recorded vote(s) with a verdict: with us 4, against us 12 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 26 Jun 2025 | contre | EPR (at the vote) | [le sous-amendement n° 196 de M. Piquemal à l'amendement n° 27 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2731) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | EPR (at the vote) | [le sous-amendement n° 195 de M. Piquemal à l'amendement n° 27 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2730) | marriage and family, tier 2 |
 
-10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

@@ -18,19 +18,19 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 15 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LR (first 4 July 2017, last 9 February 2022); LR (first 18 July 2022, last 4 June 2024); DR (first 15 October 2024, last 4 November 2026).
 
-## Votes on our ground (53)
+## Votes on our ground (95)
 
-Recorded positions (53): “contre” 26, “pour” 26, “abstention” 1.
-By area (every vote): assisted dying: “pour” 23, “contre” 6; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 1; religious freedom: “contre” 16, “pour” 1; prostitution and trafficking: “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 52 vote(s): with their party's majority 51, against it 1.
+Recorded positions (95): “pour” 58, “contre” 33, “abstention” 4.
+By area (every vote): abortion: “pour” 1; assisted dying: “pour” 24, “contre” 6; sex-based rights: “pour” 6, “contre” 1; parental rights and education: “pour” 4; free speech and civil liberties: “contre” 4, “pour” 2; religious freedom: “contre” 18, “pour” 18, “abstention” 2; surrogacy and embryology: “contre” 4, “pour” 3, “abstention” 1; prostitution and trafficking: “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 91 vote(s): with their party's majority 89, against it 2.
 With us or against us, on the 31 recorded vote(s) with a verdict: with us 28, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,13 +58,14 @@ The latest 20:
 | 24 Feb 2026 | pour | DR (at the vote) | [l'amendement n° 78 de M. Di Filippo et les amendements identiques suivants à l'article 17 (examen prioritaire) de la proposition de loi rel…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5695) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 78 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | DR (at the vote) | [l'amendement n° 254 de M. Hetzel à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5694) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 254 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-33 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+75 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 22 Jan 2026 | [Inscrire la mouvance des frères musulmans sur la liste européenne des organisations terroristes](https://www.assemblee-nationale.fr/dyn/17/dossiers/inscrire_mouvance_freres_musulmans_listes_terroristes) | DLR5L17N52132 | first author (initiator of the dossier) | religious freedom |
+| 24 Sep 2020 | [Elargir le principe de laïcité imposé aux députés en hémicycle à toutes les personnes participant aux travaux publics de nos institutions c…](https://www.assemblee-nationale.fr/dyn/15/dossiers/Elargir_principe_laicite) | DLR5L15N40570 | first author (initiator of the dossier) | religious freedom |
 
 ## Committees and groups (18)
 
@@ -95,7 +96,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 93 of 191 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 93 of 193 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission des affaires étrangères**: attended 5 of 6 sitting(s), 2024-10-09 to 2026-01-22.
 - **Commission des affaires européennes**: attended 1 of 2 sitting(s), 2025-12-17 to 2026-01-07.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 2 sitting(s) (1 excused or with a reason given), 2026-06-02 to 2026-06-03.

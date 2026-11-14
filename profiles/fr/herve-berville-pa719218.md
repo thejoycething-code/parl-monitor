@@ -16,20 +16,20 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 21 July 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 3 February 2022); RE (first 4 March 2024, last 4 March 2024); EPR (first 9 October 2024, last 21 July 2026).
 
-## Votes on our ground (23)
+## Votes on our ground (55)
 
-Recorded positions (23): “contre” 14, “pour” 6, “abstention” 3.
-By area (every vote): assisted dying: “abstention” 3, “contre” 1, “pour” 1; free speech and civil liberties: “contre” 4, “pour” 2; religious freedom: “contre” 2; marriage and family: “contre” 7; surrogacy and embryology: “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 20 vote(s): with their party's majority 20, against it 0.
+Recorded positions (55): “contre” 31, “pour” 21, “abstention” 3.
+By area (every vote): abortion: “contre” 1; assisted dying: “abstention” 3, “pour” 2, “contre” 1; sex-based rights: “contre” 2, “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 5, “contre” 4; religious freedom: “contre” 8, “pour” 6; marriage and family: “contre” 7; surrogacy and embryology: “contre” 8, “pour” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 52 vote(s): with their party's majority 49, against it 3.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 2, against us 5 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 6 May 2025 | contre | EPR (at the vote) | [l'amendement n° 22 de M. Jacobelli à l'article unique de la proposition de résolution européenne appelant à la libération immédiate et inco…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1563) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 6 May 2025 | pour | EPR (at the vote) | [l'amendement n° 16 de M. Bouyx à l'article unique de la proposition de résolution européenne appelant à la libération immédiate et incondit…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1556) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 16 to the text “l'amendement n° 16 de M. Bouyx à l'article unique de la proposition de résolution…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

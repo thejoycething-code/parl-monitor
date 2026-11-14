@@ -24,13 +24,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 5 June 2024); RN (first 9 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
-## Votes on our ground (774)
+## Votes on our ground (829)
 
-Recorded positions (774): “pour” 610, “contre” 146, “abstention” 18.
-By area (every vote): abortion: “contre” 1; assisted dying: “pour” 600, “contre” 100, “abstention” 17; free speech and civil liberties: “pour” 1; religious freedom: “contre” 12, “pour” 2; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 4; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 756 vote(s): with their party's majority 753, against it 3.
+Recorded positions (829): “pour” 648, “contre” 158, “abstention” 23.
+By area (every vote): abortion: “contre” 4, “pour” 2, “abstention” 1; assisted dying: “pour” 630, “contre” 108, “abstention” 21; sex-based rights: “pour” 6; free speech and civil liberties: “pour” 1; religious freedom: “contre” 12, “pour” 2; marriage and family: “contre” 34, “pour” 3; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 4; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 806 vote(s): with their party's majority 801, against it 5.
 With us or against us, on the 615 recorded vote(s) with a verdict: with us 605, against us 10 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 27 Jun 2026 | contre | RN (at the vote) | [l'amendement n° 687 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7807) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | RN (at the vote) | [l'amendement n° 5 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir (n…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7806) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-754 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+809 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (12)
 

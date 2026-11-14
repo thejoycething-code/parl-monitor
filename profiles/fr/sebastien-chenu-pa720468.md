@@ -24,13 +24,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 15 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: NI (first 4 July 2017, last 25 January 2022); RN (first 11 July 2022, last 7 June 2024); RN (first 15 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (127)
+## Votes on our ground (201)
 
-Recorded positions (127): “pour” 43, “nonVotant” 37, “contre” 24, “abstention” 23.
-By area (every vote): abortion: “contre” 1; assisted dying: “pour” 38, “abstention” 23, “contre” 23, “nonVotant” 19; free speech and civil liberties: “pour” 2, “nonVotant” 1; religious freedom: “nonVotant” 17; marriage and family: “pour” 2; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 67 vote(s): with their party's majority 46, against it 21.
+Recorded positions (201): “pour” 67, “nonVotant” 63, “contre” 38, “abstention” 33.
+By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “nonVotant” 45, “pour” 44, “abstention” 27, “contre” 27; conversion practices: “pour” 3; sex-based rights: “pour” 7; free speech and civil liberties: “pour” 3, “contre” 2, “nonVotant” 1; religious freedom: “nonVotant” 17, “abstention” 5, “contre” 3, “pour” 3; marriage and family: “pour” 2, “contre” 1; surrogacy and embryology: “contre” 3, “abstention” 1, “pour” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 97 vote(s): with their party's majority 73, against it 24.
 With us or against us, on the 56 recorded vote(s) with a verdict: with us 33, against us 23 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,15 @@ The latest 20:
 | 25 Feb 2026 | pour | RN (at the vote) | [l'article 6 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5725) · **watched** · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: to adopt article 6 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 4 de M. Valletoux à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5724) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 4 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-107 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+181 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 10 May 2023 | [Instaurer un inventaire national du patrimoine religieux et mettre en place un plan stratégique de préservation et de protection du patrimo…](https://www.assemblee-nationale.fr/dyn/16/dossiers/inventaire_patrimoine_religieux) | DLR5L16N47717 | first author (initiator of the dossier) | religious freedom |
+| 22 Feb 2022 | [Interdire l’expérimentation animale et créant une objection de conscience](https://www.assemblee-nationale.fr/dyn/15/dossiers/interdire_experimentation_animale) | DLR5L15N45108 | first author (initiator of the dossier) | abortion |
+| 25 Jan 2022 | [Lutter contre les débordements lors des rassemblements et cortèges de mariage](https://www.assemblee-nationale.fr/dyn/15/dossiers/lutter_debordements_rassemblements) | DLR5L15N44846 | first author (initiator of the dossier) | marriage and family |
 
 ## Committees and groups (13)
 
@@ -84,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 59 of 185 sitting(s) (83 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 59 of 186 sitting(s) (84 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 5 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 1 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.

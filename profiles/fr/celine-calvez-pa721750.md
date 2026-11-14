@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 7 June 2024); EPR (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (420)
+## Votes on our ground (582)
 
-Recorded positions (420): “contre” 359, “pour” 59, “abstention” 2.
-By area (every vote): abortion: “contre” 2; assisted dying: “contre” 337, “pour” 51, “abstention” 2; sex-based rights: “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 9, “pour” 3; religious freedom: “contre” 8; marriage and family: “contre” 1; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 418 vote(s): with their party's majority 414, against it 4.
+Recorded positions (582): “contre” 450, “pour” 127, “abstention” 5.
+By area (every vote): abortion: “pour” 11, “contre” 7; assisted dying: “contre” 360, “pour” 57, “abstention” 2; conversion practices: “pour” 2; sex-based rights: “contre” 3, “pour” 2; parental rights and education: “pour” 6, “contre” 1; free speech and civil liberties: “contre” 15, “pour” 8; religious freedom: “contre” 30, “pour” 24; marriage and family: “contre” 1, “pour” 1; surrogacy and embryology: “contre” 32, “pour” 13, “abstention” 3; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 577 vote(s): with their party's majority 570, against it 7.
 With us or against us, on the 341 recorded vote(s) with a verdict: with us 34, against us 307 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 934 de M. Juvin à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7768) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1475 de M. Odoul à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7767) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-400 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+562 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (13)
 
@@ -82,10 +82,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 137 of 212 sitting(s) (34 excused or with a reason given), 2024-07-20 to 2026-11-04.
-- **Commission des affaires européennes**: attended 32 of 68 sitting(s), 2024-10-02 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 138 of 214 sitting(s) (34 excused or with a reason given), 2024-07-20 to 2026-11-10.
+- **Commission des affaires européennes**: attended 32 of 69 sitting(s), 2024-10-02 to 2026-11-10.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 53 of 64 sitting(s), 2025-11-12 to 2026-04-27.
-- **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 17 sitting(s), 2024-10-03 to 2026-10-13.
+- **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 18 sitting(s), 2024-10-03 to 2026-11-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 13 sitting(s), 2024-10-16 to 2026-11-04.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 5 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires sociales**: attended 5 of 6 sitting(s), 2025-05-02 to 2026-06-09.

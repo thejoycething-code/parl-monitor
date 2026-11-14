@@ -17,9 +17,9 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -27,13 +27,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 7 June 2024); LFI-NFP (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (824)
+## Votes on our ground (921)
 
-Recorded positions (824): “contre” 603, “pour” 211, “abstention” 10.
-By area (every vote): abortion: “pour” 4; assisted dying: “contre” 585, “pour” 155, “abstention” 9; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 23, “contre” 11; religious freedom: “pour” 15, “contre” 2; marriage and family: “pour” 7, “contre” 3, “abstention” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 814 vote(s): with their party's majority 813, against it 1.
+Recorded positions (921): “contre” 650, “pour” 257, “abstention” 14.
+By area (every vote): abortion: “pour” 8, “contre” 3; assisted dying: “contre” 629, “pour” 193, “abstention” 13; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 27, “contre” 11; religious freedom: “pour” 15, “contre” 2; marriage and family: “pour” 7, “contre” 3, “abstention” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 905 vote(s): with their party's majority 902, against it 3.
 With us or against us, on the 671 recorded vote(s) with a verdict: with us 38, against us 633 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,11 +61,11 @@ The latest 20:
 | 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 207 de M. Hetzel et l'amendement identique suivant à l'article 6 de la proposition de loi relative au droit à l'aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7677) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 202 de Mme Roullaud à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7676) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-804 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+901 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 7 November 2026).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 11 November 2026).
 - **Cross-party groups:** Groupe d'études à vocation internationale France-Syrie (Membre, since 24 February 2025); Kurdes (Membre, since 15 January 2025).
 - **Delegations:** Délégation française à l'Assemblée parlementaire du Conseil de l'Europe (Membre titulaire, since 15 October 2024).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Mission d'information sur l'ouverture de la voie du Nord et les enjeux de défense (Co-rapporteur, since 8 April 2026); Mission d'information sur l'ouverture de la voie du Nord et les enjeux de défense (Membre, since 8 April 2026).
@@ -87,12 +87,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission de la défense nationale et des forces armées**: attended 44 of 153 sitting(s) (37 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 15 of 56 sitting(s), 2025-03-05 to 2025-07-10.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 13 of 20 sitting(s), 2024-10-18 to 2026-10-21.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 14 of 21 sitting(s), 2024-10-18 to 2026-11-09.
 - **Commission des affaires sociales**: attended 16 of 18 sitting(s), 2025-02-12 to 2026-10-19.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 10 sitting(s), 2024-11-20 to 2026-03-30.
 - **Commission des affaires étrangères**: attended 4 of 6 sitting(s), 2024-10-09 to 2026-05-27.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 5 of 6 sitting(s), 2024-10-23 to 2026-10-13.
-- **Commission des affaires économiques**: attended 2 of 3 sitting(s), 2025-11-19 to 2026-02-04.
+- **Commission des affaires économiques**: attended 3 of 4 sitting(s), 2025-11-19 to 2026-11-10.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 1 of 1 sitting(s), 2025-05-28 to 2025-05-28.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-03-05 to 2025-03-05.

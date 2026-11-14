@@ -1,0 +1,68 @@
+# Damien Abad
+
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `PA605036`
+
+## Length of service
+
+- **Last period ended:** 9 June 2024
+- **Periods:** 22 June 2022 to 9 June 2024 (Assemblée nationale; legislature 16); 20 June 2012 to 20 June 2022 (Assemblée nationale; legislature 14, 15)
+- **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: UMP (26 June 2012 to 1 June 2015); Les Républicains (2 June 2015 to 20 June 2017); NI (21 June 2017 to 26 June 2017); LR (27 June 2017 to 23 May 2022); NI (24 May 2022 to 20 June 2022); NI (22 June 2022 to 28 June 2022); RE (29 June 2022 to 9 June 2024).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: UMP (first 9 October 2012, last 23 July 2014); LES-REP (first 16 October 2015, last 5 April 2016); LR (first 4 July 2017, last 9 February 2022); RE (first 25 July 2022, last 28 May 2024).
+
+## Votes on our ground (25)
+
+Recorded positions (25): “pour” 14, “abstention” 9, “contre” 2.
+By area (every vote): abortion: “pour” 1; sex-based rights: “pour” 6, “abstention” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “abstention” 2, “pour” 2, “contre” 1; marriage and family: “abstention” 2; surrogacy and embryology: “pour” 4, “abstention” 3; prostitution and trafficking: “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 16 vote(s): with their party's majority 16, against it 0.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 30 Jan 2024 | pour | RE (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 29 Jun 2021 | pour | LR (at the vote) | [l'amendement n° 265 de Mme Genevard et les amendements identiques suivants à l'article 1er bis AA du projet de loi confortant le respect de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3856) · bill's areas | religious freedom |
+| 29 Jun 2021 | abstention | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) | surrogacy and embryology, tier 1 |
+| 16 Feb 2021 | contre | LR (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
+| 10 Feb 2021 | abstention | LR (at the vote) | [l'article 17 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3383) · bill's areas | religious freedom |
+| 10 Feb 2021 | abstention | LR (at the vote) | [l'amendement n° 1261 de Mme Goulet à l'article 17 du projet de loi confortant le respect des principes de la République (première lecture).…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3382) · bill's areas | religious freedom |
+| 8 Feb 2021 | pour | LR (at the vote) | [l'article 12 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3372) · bill's areas | religious freedom |
+| 13 May 2020 | contre | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 29 Jan 2020 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les victimes de violences conjugales (première lecture).; on: Protection des victimes…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2427) | sex-based rights, tier 2 |
+| 11 Dec 2019 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (texte de la commission mixte paritaire).; on:…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2348) · bill's areas | sex-based rights |
+| 11 Dec 2019 | pour | LR (at the vote) | [l'amendement n° 1 de M. Pradié à l'article 2 quinquies de la proposition de loi visant à agir contre les violences au sein de la famille (t…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2347) · bill's areas | sex-based rights |
+| 15 Oct 2019 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
+| 15 Oct 2019 | abstention | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) | surrogacy and embryology, tier 1 |
+| 10 Oct 2019 | abstention | LR (at the vote) | [l'amendement n° 27 de M. Ruffin après l'article 11 de la proposition de loi visant à agir contre les violences au sein de la famille (premi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2143) · bill's areas | sex-based rights |
+| 10 Oct 2019 | pour | LR (at the vote) | [l'amendement n° 144 de Mme Tamarelle-Verhaeghe après l'article 10 de la proposition de loi visant à agir contre les violences au sein de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2142) · bill's areas | sex-based rights |
+| 10 Oct 2019 | pour | LR (at the vote) | [l'amendement n° 124 (rect.) de Mme Valérie Boyer après l'article 10 de la proposition de loi visant à agir contre les violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2141) · bill's areas | sex-based rights |
+| 9 Oct 2019 | pour | LR (at the vote) | [l'amendement de suppression n° 1 du Gouvernement à l'article 4 bis du projet de loi relatif à la bioéthique (seconde délibération) (premièr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2139) · their vote meant: to adopt amendment 1 (to delete the provision) to the text “l'amendement de suppression n° 1 du Gouvernement à l'article 4 bis du projet de loi…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 9 Oct 2019 | pour | LR (at the vote) | [l'article 29 A du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2138) · their vote meant: to adopt article 29 of the text “l'article 29 A du projet de loi relatif à la bioéthique (première lecture).” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 9 Oct 2019 | pour | LR (at the vote) | [l'amendement n° 1355 de M. Philippe Vigier à l'article 29 A du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2137) · their vote meant: to adopt amendment 1355 to the text “l'amendement n° 1355 de M. Philippe Vigier à l'article 29 A du projet de loi relatif à la…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 27 Sep 2019 | abstention | LR (at the vote) | [l'article premier du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2098) | surrogacy and embryology, tier 1 |
+
+5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 17 Nov 2020 | [Lutter contre l’islamisme radical](https://www.assemblee-nationale.fr/dyn/15/dossiers/lutter_contre_lislamisme_radical1) | DLR5L15N40900 | first author (initiator of the dossier) | religious freedom |
+| 3 Nov 2020 | [Lutte contre l’islamisme radical](https://www.assemblee-nationale.fr/dyn/15/dossiers/lutte_contre_lislamisme_radical) | DLR5L15N40844 | first author (initiator of the dossier) | religious freedom |
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

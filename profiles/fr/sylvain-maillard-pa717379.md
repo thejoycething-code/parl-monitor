@@ -17,21 +17,21 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 6 June 2024); EPR (first 9 October 2024, last 9 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (107)
+## Votes on our ground (190)
 
-Recorded positions (107): “contre” 88, “pour” 15, “abstention” 4.
-By area (every vote): assisted dying: “contre” 36, “pour” 7, “abstention” 3; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 4, “pour” 2; religious freedom: “contre” 6, “pour” 1; marriage and family: “contre” 40, “pour” 2, “abstention” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 103 vote(s): with their party's majority 102, against it 1.
+Recorded positions (190): “contre” 135, “pour” 51, “abstention” 4.
+By area (every vote): abortion: “pour” 5, “contre” 4; assisted dying: “contre” 59, “pour” 8, “abstention” 3; sex-based rights: “pour” 4, “contre” 3; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 9, “contre” 7; religious freedom: “pour” 13, “contre” 12; marriage and family: “contre” 40, “pour” 4, “abstention” 1; surrogacy and embryology: “contre” 9, “pour” 7; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 186 vote(s): with their party's majority 182, against it 4.
 With us or against us, on the 47 recorded vote(s) with a verdict: with us 8, against us 39 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,11 +59,11 @@ The latest 20:
 | 24 Jun 2026 | contre | EPR (at the vote) | [l’amendement n° 395 de Mme Gruet à l’article 3 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7497) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | EPR (at the vote) | [l’amendement n° 1247 de M. Valentin à l’article 3 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7496) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-87 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+170 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 
-- **Committees:** Commission des affaires économiques (Membre, since 7 November 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 14 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 27 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 27 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); Aéronautique et espace (Membre, since 27 January 2025); Antisémitisme (Membre, since 27 January 2025); Industries de défense (Membre, since 27 January 2025); Industries du luxe (Membre, since 27 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -72,26 +72,26 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
-| Activité professionnelle (cinq dernières années) | Alantys Technology SAS | Président directeur général | rémunéré | 2019-01 to 2019-10 |
-| Activité professionnelle (cinq dernières années) | PALAPATINE SAS | Président directeur général | rémunéré | 2019-01 to 2024-12 |
-| Fonction bénévole | ATELIER LIBRE ET RESPONSABLE Think Tank - Parti politique | Président |  |  |
-| Fonction bénévole | Renaissance Paris | Président. La présente association constitue une Assemblée départementale conformément aux statuts du Parti Renaissance. |  |  |
-| Mandat électif | Député |  | rémunéré | 2022-06 to 2024-12 |
-| Participation à un organe dirigeant | ALANTYS Technology SAS | Directeur général | rémunéré | 2018-01 to 2024-12 |
-| Participation à un organe dirigeant | Atelier Libre et Responsable | Président | non rémunéré | 2020-03 to 2024-05 |
-| Participation à un organe dirigeant | Château de Montal SARL | Co-gérant | non rémunéré | 2021-09 to 2024-12 |
-| Participation à un organe dirigeant | CORUSCANT SAS | Président | non rémunéré | 2019-10 to 2024-12 |
-| Participation à un organe dirigeant | PALPATINE SAS | Président | rémunéré | 2019-10 to 2024-12 |
-| Participation à un organe dirigeant | PLAN DE LA TOUR | Président | non rémunéré | 2021-04 to 2024-12 |
-| Participation à un organe dirigeant | SCI | Co-Gérant | non rémunéré | 2019-01 to 2024-12 |
+| Activité professionnelle (cinq dernières années) | PALAPATINE SAS | Président directeur général | rémunéré | 2020-01 to 2026-12 |
+| Fonction bénévole | Association Atelier Libre et responsable | Président, Association d'échanges politiques. |  |  |
+| Mandat électif | Conseiller de Paris |  | rémunéré | 2026-03 to now |
+| Mandat électif | Conseiller Métropolitain |  | non rémunéré | 2026-03 to now |
+| Mandat électif | Député |  | rémunéré | 2022-06 to now |
+| Participation à un organe dirigeant | Atelier Libre et Responsable | Président | non rémunéré | 2020-03 to 2025-05 |
+| Participation à un organe dirigeant | Château de Montal SARL | Co-gérant | non rémunéré | 2021-09 to 2026-12 |
+| Participation à un organe dirigeant | CORUSCANT SAS | Président | non rémunéré | 2019-10 to 2026-12 |
+| Participation à un organe dirigeant | PALPATINE SAS | Président | rémunéré | 2019-10 to 2026-12 |
+| Participation à un organe dirigeant | PLAN DE LA TOUR | Président | non rémunéré | 2021-04 to 2026-12 |
+| Participation à un organe dirigeant | SCI | Co-Gérant | non rémunéré | 2019-01 to 2026-12 |
 | Participation financière | Château de Montal SARL | 63 % du capital |  |  |
 | Participation financière | CORUSCANT SAS | 40 % du capital |  |  |
+| Participation financière | ECOLE INTEGRALE PREPA | 14 % du capital |  |  |
+| Participation financière | KOMEET Vendredi Work for Good | 100 part(s) |  |  |
 | Participation financière | PALPATINE SAS | 27 % du capital |  |  |
-| Participation financière | Plan de la tour SAS | 100 % du capital |  |  |
+| Participation financière | Plan de la Tour SAS | 100 % du capital |  |  |
 | Participation financière | SCI | 50 % du capital |  |  |
-| Participation financière | Work for good Vendredi | 100 part(s) |  |  |
 
-From the declaration lodged with the HATVP on 3 February 2025; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/maillard-sylvain).
+From the declaration lodged with the HATVP on 17 August 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/maillard-sylvain).
 
 The register's own words; nothing here is a judgement of the interest.
 
@@ -108,6 +108,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 2 of 2 sitting(s), 2026-04-08 to 2026-04-08.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2025-05-14 to 2026-05-26.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 1 of 1 sitting(s), 2025-10-15 to 2025-10-15.
+- **Commission des affaires économiques**: attended 0 of 1 sitting(s), 2026-11-09 to 2026-11-09.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

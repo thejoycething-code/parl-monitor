@@ -18,18 +18,18 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 28 October 2024, last 4 June 2025); HOR (first 17 June 2025, last 4 November 2026).
+- Recorded at votes in the store: RE (first 11 July 2022, last 28 May 2024); EPR (first 28 October 2024, last 4 June 2025); HOR (first 17 June 2025, last 9 November 2026).
 
-## Votes on our ground (193)
+## Votes on our ground (199)
 
-Recorded positions (193): “contre” 100, “abstention” 63, “pour” 30.
-By area (every vote): assisted dying: “contre” 97, “abstention” 63, “pour” 21; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 129 vote(s): with their party's majority 126, against it 3.
+Recorded positions (199): “contre” 105, “abstention” 63, “pour” 31.
+By area (every vote): assisted dying: “contre” 102, “abstention” 63, “pour” 21; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 2, “contre” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 135 vote(s): with their party's majority 132, against it 3.
 With us or against us, on the 87 recorded vote(s) with a verdict: with us 12, against us 75 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 24 Feb 2026 | abstention | HOR (at the vote) | [l'amendement n° 273 de M. Bazin au titre de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5718) · **watched** | assisted dying, tier 1 |
 | 24 Feb 2026 | abstention | HOR (at the vote) | [l'article 19 bis de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5717) · **watched** | assisted dying, tier 1 |
 
-173 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+179 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (20)
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 74 of 190 sitting(s), 2024-07-20 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 74 of 192 sitting(s), 2024-07-20 to 2026-11-10.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 5 of 55 sitting(s) (1 excused or with a reason given), 2026-01-27 to 2026-07-01.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 6 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Délégation aux droits des enfants**: attended 7 of 37 sitting(s) (4 excused or with a reason given), 2024-10-15 to 2026-11-04.

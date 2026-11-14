@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
@@ -26,13 +26,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RE (first 11 July 2022, last 7 June 2024); EPR (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (780)
+## Votes on our ground (881)
 
-Recorded positions (780): “contre” 647, “pour” 130, “abstention” 3.
-By area (every vote): abortion: “pour” 3, “contre” 1; assisted dying: “contre” 596, “pour” 112, “abstention” 3; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 32, “pour” 6; religious freedom: “contre” 15, “pour” 1; surrogacy and embryology: “pour” 3, “contre” 2; prostitution and trafficking: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 774 vote(s): with their party's majority 760, against it 14.
+Recorded positions (881): “contre” 717, “pour” 161, “abstention” 3.
+By area (every vote): abortion: “pour” 8, “contre” 4; assisted dying: “contre” 661, “pour” 134, “abstention” 3; sex-based rights: “pour” 3, “contre” 1; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 34, “pour” 8; religious freedom: “contre” 15, “pour” 1; marriage and family: “pour” 1; surrogacy and embryology: “pour” 3, “contre” 2; prostitution and trafficking: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 874 vote(s): with their party's majority 848, against it 26.
 With us or against us, on the 592 recorded vote(s) with a verdict: with us 51, against us 541 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,11 +60,11 @@ The latest 20:
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 468 de Mme Gruet à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7754) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 68 de M. Hetzel à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7753) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-760 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+861 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 11 June 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 11 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
 - **Cross-party groups:** Groupe d'études à vocation internationale sur les Iles du Pacifique (Membre, since 27 January 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Secrétaire, since 4 March 2025); Ruralité (Membre, since 8 January 2025).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 20 September 2024).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
@@ -92,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires culturelles et de l'éducation**: attended 71 of 164 sitting(s) (29 excused or with a reason given), 2024-07-20 to 2026-06-23.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 42 of 60 sitting(s) (1 excused or with a reason given), 2025-03-03 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 43 of 61 sitting(s) (1 excused or with a reason given), 2025-03-03 to 2026-11-09.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 7 of 32 sitting(s) (4 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission des affaires sociales**: attended 4 of 5 sitting(s), 2024-10-09 to 2026-04-15.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 5 sitting(s), 2025-03-26 to 2025-11-09.

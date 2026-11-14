@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 16 April 2026).
+- Recorded at votes in the store: RN (first 9 October 2024, last 9 November 2026); PO0 (first 7 April 2025, last 16 April 2026).
 
 ## Votes on our ground (290)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 7 November 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 10 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 21 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); Antisémitisme (Membre, since 21 January 2025); Attractivité économique et export (Membre, since 21 January 2025); Polices municipales (Membre, since 21 January 2025); Prisons et conditions carcérales (Membre, since 21 January 2025).
 - **Other bodies:** Mission d'information sur l’évaluation de la mise en œuvre de la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic (Membre, since 8 January 2026).
 
@@ -83,9 +83,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 91 of 199 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 91 of 200 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 2 sitting(s), 2025-02-19 to 2025-02-19.
 - **Commission des affaires étrangères**: attended 0 of 2 sitting(s), 2024-12-04 to 2024-12-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 1 sitting(s), 2026-11-09 to 2026-11-09.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer la sécurité, la rétention administrative et la prévention des risques d'attentat**: attended 0 of 1 sitting(s), 2026-06-04 to 2026-06-04.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

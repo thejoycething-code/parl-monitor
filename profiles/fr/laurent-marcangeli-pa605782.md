@@ -18,18 +18,18 @@ Group spells, as the source dates them: UMP (26 June 2012 to 1 June 2015); Les R
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 14 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: UMP (first 9 April 2013, last 10 March 2015); LES-REP (first 26 January 2016, last 5 April 2016); HOR (first 11 July 2022, last 30 May 2024); HOR (first 14 October 2024, last 10 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (39)
+## Votes on our ground (51)
 
-Recorded positions (39): “contre” 31, “pour” 8.
-By area (every vote): assisted dying: “contre” 4, “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 26, “pour” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 38 vote(s): with their party's majority 38, against it 0.
+Recorded positions (51): “contre” 35, “pour” 15, “abstention” 1.
+By area (every vote): abortion: “pour” 4, “contre” 2; assisted dying: “contre” 4, “pour” 2; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 28, “pour” 8; prostitution and trafficking: “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 49 vote(s): with their party's majority 49, against it 0.
 With us or against us, on the 17 recorded vote(s) with a verdict: with us 6, against us 11 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,13 @@ The latest 20:
 | 26 Jan 2026 | contre | HOR (at the vote) | [l'amendement n° 93 de Mme Belluco après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5182) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | HOR (at the vote) | [l'amendement n° 98 de Mme Belluco après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5181) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-19 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+31 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 7 Jul 2023 | [Instaurer une majorité numérique et à lutter contre la haine en ligne](https://www.assemblee-nationale.fr/dyn/16/dossiers/majorite_haine_ligne) | DLR5L16N47035 | first author (initiator of the dossier) | free speech and civil liberties |
 
 ## Committees and groups (1)
 

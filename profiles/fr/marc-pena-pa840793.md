@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (2)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 7 November 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 10 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
 - **Other bodies:** Conseil d'administration du Centre national des oeuvres universitaires et scolaires (Membre titulaire, since 6 November 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 60 of 162 sitting(s), 2024-07-20 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 60 of 163 sitting(s), 2024-07-20 to 2026-11-10.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 9 sitting(s), 2025-05-27 to 2025-12-17.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 7 sitting(s), 2024-10-30 to 2026-10-29.
 - **Commission des affaires sociales**: attended 0 of 5 sitting(s), 2025-02-19 to 2025-03-12.

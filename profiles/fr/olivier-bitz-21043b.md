@@ -9,13 +9,13 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (fr-amo30, 17 October 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
+- Not in the service source read (fr-amo30, 14 November 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
 
 ## 5CA placement
 
 - abortion (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-20; weak (automatic verdict, not signed off)).
 - assisted dying (Sénat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - gender medicine and children (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Sénat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Sénat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
@@ -23,7 +23,7 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Party history
 
-- Recorded at votes in the store: RDPI (first 10 October 2023, last 5 June 2024); UCI (first 10 October 2024, last 5 November 2026).
+- Recorded at votes in the store: RDPI (first 10 October 2023, last 5 June 2024); UCI (first 10 October 2024, last 13 November 2026).
 
 ## Votes on our ground (73)
 
@@ -59,16 +59,17 @@ The latest 20:
 
 53 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Declared interests (4)
+## Declared interests (5)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 | Activité professionnelle (cinq dernières années) | Ministere de l'Intérieur | Haut Fonctionnaire | rémunéré | 2018-10 to 2023-10 |
+| Mandat électif | conseiller municipal de Réveillon |  | non rémunéré | 2026-03 to now |
 | Participation à un organe dirigeant | Association Les Amis de la Gendarmerie | Président Honoraire | non rémunéré | 2025-01 to now |
 | Participation à un organe dirigeant | Association les Amis de la Gendarmie | Président du Comité de Mortagne-au-Perche | non rémunéré | 2022-06 to 2025-01 |
 | Participation à un organe dirigeant | Association les Amis du Perche | administrateur du CA | non rémunéré | 2023-04 to now |
 
-From the declaration lodged with the HATVP on 17 April 2025; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/bitz-olivier).
+From the declaration lodged with the HATVP on 1 April 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/bitz-olivier).
 
 The register's own words; nothing here is a judgement of the interest.
 

@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 13 November 2025, last 4 November 2026).
+- Recorded at votes in the store: DR (first 13 November 2025, last 10 November 2026).
 
 ## Votes on our ground (364)
 
@@ -68,9 +68,60 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (50)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Participation à un organe dirigeant | **OGEC Collège Saint Gilbert** (on our ground: a Catholic school's governing body (OGEC)) | Membre du Conseil d'Administration | non rémunéré | 2021-07 to now |
+| Participation à un organe dirigeant | **OGEC école des oiseaux** (on our ground: a Catholic school's governing body (OGEC)) | Membre du Conseil d'Administration | non rémunéré | 2021-01 to 2025-12 |
+| Activité professionnelle (cinq dernières années) | Alstom SA | Responsable achats projet puis reponsable achat offre | rémunéré | 2021-01 to 2025-12 |
+| Mandat électif | Commission Nationale d'Aménagement Commercial |  | rémunéré | 2021-01 to 2024-12 |
+| Mandat électif | Conseiller Communautaire à la CUCM |  | non rémunéré | 2021-01 to 2025-12 |
+| Mandat électif | Conseiller Départemental de Saône et Loire |  | rémunéré | 2021-01 to now |
+| Mandat électif | Député |  | rémunéré | 2025-11 to now |
+| Mandat électif | Maire Adjoint de Montceau-les-Mines (71) |  | rémunéré | 2021-01 to 2025-12 |
+| Participation à un organe dirigeant | ADIL | Membre du Conseil d'Administration | non rémunéré | 2021-07 to now |
+| Participation à un organe dirigeant | Agence d'Urbanisme Sud Bourgogne | Secretaire | non rémunéré | 2021-01 to 2025-07 |
+| Participation à un organe dirigeant | Alstom transport SA | Membre du Conseil d'Administration | non rémunéré | 2021-07 to now |
+| Participation à un organe dirigeant | APEL école des oiseaux | Membre du Conseil d'Administration | non rémunéré | 2021-09 to 2024-06 |
+| Participation à un organe dirigeant | Association Arc en Ciel | Vice-Président puis simple membre du CA | non rémunéré | 2021-01 to 2025-10 |
+| Participation à un organe dirigeant | Association Historique CLunisoise d'Arts et Métiers | Secrétaire Adjoint | non rémunéré | 2021-01 to now |
+| Participation à un organe dirigeant | Association Nationale de Prévention en Alcoologie et Addictologie (ANPAA 71) | Membre du Conseil d'Administration | non rémunéré | 2021-01 to 2021-07 |
+| Participation à un organe dirigeant | Association pour Adultes et Jeunes Handicapés (APAJH) | Membre du Conseil d'Administration | non rémunéré | 2021-01 to 2021-06 |
+| Participation à un organe dirigeant | CH Jean Bouveri | Membre du Conseil de surveillance | non rémunéré | 2021-01 to now |
+| Participation à un organe dirigeant | Collège Public "Hubert Reeves" d'Epinac | Membre suppléant du Conseil d'Administration | non rémunéré | 2021-01 to 2021-07 |
+| Participation à un organe dirigeant | Collège Public "Jean Moulin" de Montceau les Mines | Membre du Conseil d'Administration | non rémunéré | 2021-01 to now |
+| Participation à un organe dirigeant | Collège Public "Saint Exupery" de Montceau les Mines | Membre du Conseil d'Administration | non rémunéré | 2021-01 to now |
+| Participation à un organe dirigeant | Conseil en Architecture Urbanisme et Environnement de Saône et Loire | Trésorier | non rémunéré | 2021-01 to 2025-12 |
+| Participation à un organe dirigeant | CRSA BFC | Membre suppléant | non rémunéré | 2021-07 to now |
+| Participation à un organe dirigeant | Demeures Access | Membre du CA | non rémunéré | 2021-10 to now |
+| Participation à un organe dirigeant | EHPAD annexé à l'Hôpital Jean Bouveri de Montceau les Mines | Membre du Conseil de Surveillance | non rémunéré | 2021-01 to 2025-05 |
+| Participation à un organe dirigeant | EHPAD départemental du Creusot | Administrateur | non rémunéré | 2021-01 to now |
+| Participation à un organe dirigeant | EPSMS Le Vernoy | Membre du Conseil d'Administration | non rémunéré | 2021-01 to 2025-07 |
+| Participation à un organe dirigeant | FHF BFC | Membre suppléant du Conseil d'Administration | non rémunéré | 2021-01 to now |
+| Participation à un organe dirigeant | Football Club Montceau Bourgogne | Membre du Comité Directeur | non rémunéré | 2021-01 to now |
+| Participation à un organe dirigeant | Foyer de l'enfance de Mâcon | Membre du Conseil d'Administration | non rémunéré | 2021-01 to 2021-07 |
+| Participation à un organe dirigeant | Habitat 71 | Vice-Président | non rémunéré | 2021-04 to now |
+| Participation à un organe dirigeant | Institut Universitaire de Technologie (IUT) du Creusot | Membre du Conseil d'Administration | non rémunéré | 2021-01 to now |
+| Participation à un organe dirigeant | MDPH | Membre du Comité exécutif | non rémunéré | 2021-01 to 2021-07 |
+| Participation à un organe dirigeant | Office du Tourisme CUCM | Membre suppéant du Comité Directeur | non rémunéré | 2021-01 to 2025-12 |
+| Participation à un organe dirigeant | OPAC Saöne et Loire | Membre du CA | non rémunéré | 2021-09 to now |
+| Participation à un organe dirigeant | Régie des quartiers du bassin minier | Membre du Conseil d'Administration | non rémunéré | 2021-01 to now |
+| Participation à un organe dirigeant | SCI | Gérant | non rémunéré | 2020-04 to now |
+| Participation à un organe dirigeant | SEM pour la Cooperation Industrielle en Bourgogne | Membre du Conseil d'Administration | non rémunéré | 2021-01 to 2025-12 |
+| Participation à un organe dirigeant | SEM Val de Bourgogne | Membre du Conseil d'Administration | non rémunéré | 2021-07 to now |
+| Participation à un organe dirigeant | SEML Montceau les Mines | Administrateur | non rémunéré | 2024-06 to 2025-12 |
+| Participation à un organe dirigeant | Services Départemental d'Incendie et de Secours de Saône et Loire | Membre suppéant du Conseil d'Admnistration | non rémunéré | 2021-01 to now |
+
+10 more in the register.
+
+From the declaration lodged with the HATVP on 20 August 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/duparay-lionel-3420).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 53 of 93 sitting(s) (2 excused or with a reason given), 2025-11-19 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 54 of 95 sitting(s) (2 excused or with a reason given), 2025-11-19 to 2026-11-10.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 5 of 10 sitting(s) (2 excused or with a reason given), 2026-04-02 to 2026-10-22.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 7 sitting(s), 2026-01-08 to 2026-01-10.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 6 sitting(s), 2026-04-08 to 2026-04-22.

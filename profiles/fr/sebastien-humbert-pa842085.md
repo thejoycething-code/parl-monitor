@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 115 of 143 sitting(s), 2024-07-20 to 2026-11-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 115 of 144 sitting(s), 2024-07-20 to 2026-11-10.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-06-04 to 2025-06-04.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

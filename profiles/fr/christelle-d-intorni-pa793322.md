@@ -24,13 +24,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 
 ## Party history
 
-- Recorded at votes in the store: UDR (first 22 October 2024, last 9 July 2025); UDR (first 8 September 2025, last 4 November 2026).
+- Recorded at votes in the store: LR (first 12 July 2022, last 28 May 2024); UDR (first 22 October 2024, last 9 July 2025); UDR (first 8 September 2025, last 4 November 2026).
 
-## Votes on our ground (269)
+## Votes on our ground (273)
 
-Recorded positions (269): “pour” 186, “contre” 76, “abstention” 7.
-By area (every vote): assisted dying: “pour” 166, “contre” 29, “abstention” 4; sex-based rights: “abstention” 1; free speech and civil liberties: “contre” 14, “pour” 14, “abstention” 2; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 261 vote(s): with their party's majority 260, against it 1.
+Recorded positions (273): “pour” 188, “contre” 78, “abstention” 7.
+By area (every vote): abortion: “contre” 1; assisted dying: “pour” 168, “contre” 30, “abstention” 4; sex-based rights: “abstention” 1; free speech and civil liberties: “contre” 14, “pour” 14, “abstention” 2; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 265 vote(s): with their party's majority 263, against it 2.
 With us or against us, on the 182 recorded vote(s) with a verdict: with us 176, against us 6 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,13 +58,14 @@ The latest 20:
 | 24 Jun 2026 | pour | UDR (at the vote) | [l'amendement n° 355 de Mme Corneloup à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7563) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 355 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | UDR (at the vote) | [l'amendement n° 754 de Mme Blin à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7562) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 754 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-249 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+253 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 13 May 2025 | [Relancer la natalité](https://www.assemblee-nationale.fr/dyn/17/dossiers/relancer_natalite_2_17e) | DLR5L17N52074 | first author (initiator of the dossier) | marriage and family |
+| 4 Jul 2023 | [Relancer la natalité](https://www.assemblee-nationale.fr/dyn/16/dossiers/realncer_natalite) | DLR5L16N48259 | first author (initiator of the dossier) | marriage and family |
 
 ## Committees and groups (13)
 
@@ -117,7 +118,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 42 of 185 sitting(s) (89 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 42 of 186 sitting(s) (90 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 0 of 41 sitting(s) (1 excused or with a reason given), 2026-06-17 to 2026-10-14.
 - **Délégation aux droits des enfants**: attended 0 of 38 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-11-04.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 3 of 32 sitting(s) (3 excused or with a reason given), 2025-03-25 to 2025-09-04.

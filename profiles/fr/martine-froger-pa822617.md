@@ -23,13 +23,13 @@ Group spells, as the source dates them: NI (3 April 2023 to 8 May 2023); LIOT (9
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 8 October 2024, last 8 September 2025); PO0 (first 2 December 2024, last 2 December 2024); SOC (first 23 October 2025, last 29 October 2026).
+- Recorded at votes in the store: NI (first 11 April 2023, last 4 May 2023); LIOT (first 10 May 2023, last 29 May 2024); LIOT (first 8 October 2024, last 8 September 2025); PO0 (first 2 December 2024, last 2 December 2024); SOC (first 23 October 2025, last 29 October 2026).
 
-## Votes on our ground (242)
+## Votes on our ground (249)
 
-Recorded positions (242): “contre” 206, “pour” 25, “abstention” 11.
-By area (every vote): abortion: “pour” 2; assisted dying: “contre” 206, “pour” 18, “abstention” 9; sex-based rights: “pour” 2, “abstention” 1; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 2; organ donation: “contre” 2, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 218 vote(s): with their party's majority 215, against it 3.
+Recorded positions (249): “contre” 211, “pour” 27, “abstention” 11.
+By area (every vote): abortion: “pour” 3; assisted dying: “contre” 211, “pour” 19, “abstention” 9; sex-based rights: “pour” 2, “abstention” 1; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 2; organ donation: “contre” 2, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 219 vote(s): with their party's majority 216, against it 3.
 With us or against us, on the 217 recorded vote(s) with a verdict: with us 7, against us 210 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,11 +57,11 @@ The latest 20:
 | 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 1172 de M. Bentz à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7631) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 193 de M. Le Fur et l'amendement identique suivant à l'article 5 de la proposition de loi relative au droit à l'aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7630) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-222 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+229 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 21 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 13 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** Élevage et pastoralisme (Co-Président, since 28 January 2025); Élevage et pastoralisme (Membre, since 28 January 2025).
 - **Delegations:** **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Membre, since 20 September 2024)** (on our ground: the women's rights delegation).
 - **Inquiries:** Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Membre, since 20 July 2026); Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Secrétaire, since 21 July 2026).
@@ -92,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 5 of 44 sitting(s), 2024-10-02 to 2026-10-27.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 0 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 0 of 43 sitting(s) (1 excused or with a reason given), 2025-03-20 to 2025-07-09.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 15 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-11-03.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 17 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-11-10.
 - **Commission des affaires culturelles et de l'éducation**: attended 3 of 11 sitting(s), 2025-05-06 to 2025-11-26.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 8 sitting(s), 2024-12-03 to 2026-10-20.
 - **Commission des affaires économiques**: attended 0 of 5 sitting(s), 2025-04-09 to 2025-04-09.

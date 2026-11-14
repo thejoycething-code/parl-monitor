@@ -17,21 +17,21 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; thin (only 1 evidence item on record)).
+- abortion (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; thin (only 1 evidence item on record)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
-- sex-based rights (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; neutral (spoke, no stance)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: FI (first 4 July 2017, last 23 February 2022); LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 12 November 2026).
 
-## Votes on our ground (167)
+## Votes on our ground (241)
 
-Recorded positions (167): “contre” 126, “pour” 39, “abstention” 2.
-By area (every vote): abortion: “pour” 2; assisted dying: “contre” 122, “pour” 36, “abstention” 2; sex-based rights: “contre” 2, “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 1; religious freedom: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 165 vote(s): with their party's majority 165, against it 0.
+Recorded positions (241): “contre” 148, “pour” 89, “abstention” 4.
+By area (every vote): abortion: “pour” 9, “contre” 2; assisted dying: “contre” 128, “pour” 38, “abstention” 2; conversion practices: “pour” 2; sex-based rights: “contre” 2, “pour” 2; parental rights and education: “pour” 2; free speech and civil liberties: “contre” 5, “pour” 4; religious freedom: “contre” 2; surrogacy and embryology: “pour” 33, “contre” 9, “abstention” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 214 vote(s): with their party's majority 214, against it 0.
 With us or against us, on the 149 recorded vote(s) with a verdict: with us 5, against us 144 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,13 +59,15 @@ The latest 20:
 | 24 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1249 de Mme Gruet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7574) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 39 de M. Hetzel et les amendements identiques suivants à l’article 4 de la proposition de loi relative au droit à l’aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7573) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-147 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+221 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 3 Dec 2024 | [Faciliter la reconnaissance du genre à l’état civil](https://www.assemblee-nationale.fr/dyn/17/dossiers/faciliter_reconnaissance_genre_etat_civil) | DLR5L17N51004 | first author (initiator of the dossier) | sex-based rights, **watched** |
+| 12 Dec 2019 | [Création d’une commission d’enquête sur les féminicides](https://www.assemblee-nationale.fr/dyn/15/dossiers/feminicides) | DLR5L15N38377 | first author (initiator of the dossier) | sex-based rights |
+| 21 Nov 2018 | [Assistance médicale à la procréation, un droit universel](https://www.assemblee-nationale.fr/dyn/15/dossiers/assistance_medicale_procreation_droit_universel) | DLR5L15N37012 | first author (initiator of the dossier) | surrogacy and embryology |
 
 ## Committees and groups (6)
 
@@ -86,8 +88,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 84 of 186 sitting(s) (3 excused or with a reason given), 2024-09-04 to 2026-11-03.
-- **Commission des affaires européennes**: attended 19 of 74 sitting(s), 2024-10-02 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 84 of 188 sitting(s) (3 excused or with a reason given), 2024-09-04 to 2026-11-10.
+- **Commission des affaires européennes**: attended 19 of 75 sitting(s), 2024-10-02 to 2026-11-10.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 2 of 19 sitting(s), 2025-07-02 to 2025-12-10.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 5 of 18 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission des affaires sociales**: attended 2 of 5 sitting(s), 2026-10-01 to 2026-11-04.

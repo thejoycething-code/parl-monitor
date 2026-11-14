@@ -80,7 +80,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 76 of 180 sitting(s), 2025-09-30 to 2026-11-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 76 of 182 sitting(s), 2025-09-30 to 2026-11-12.
 - **Commission des affaires économiques**: attended 67 of 138 sitting(s), 2024-07-20 to 2026-04-08.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 7 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-10-08 to 2025-10-08.

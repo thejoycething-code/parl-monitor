@@ -19,19 +19,19 @@ Group spells, as the source dates them: S.R.C. (27 June 2007 to 16 June 2012); S
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SRC (first 3 July 2012, last 10 February 2016); SER (first 21 June 2016, last 22 June 2016); NG (first 4 July 2017, last 22 April 2018); NI (first 15 May 2018, last 23 February 2022); EDS (first 26 May 2020, last 15 October 2020); ECOLO (first 21 July 2022, last 30 May 2024); ECOS (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (28)
+## Votes on our ground (51)
 
-Recorded positions (28): “pour” 20, “contre” 7, “abstention” 1.
-By area (every vote): abortion: “pour” 2; assisted dying: “pour” 10, “contre” 4, “abstention” 1; free speech and civil liberties: “pour” 1; marriage and family: “pour” 6, “contre” 3; surrogacy and embryology: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 27 vote(s): with their party's majority 27, against it 0.
+Recorded positions (51): “pour” 37, “contre” 11, “abstention” 3.
+By area (every vote): abortion: “pour” 15, “contre” 3; assisted dying: “pour” 11, “contre” 4, “abstention” 1; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 1; religious freedom: “abstention” 1, “contre” 1; marriage and family: “pour” 6, “contre” 3; surrogacy and embryology: “pour” 3, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 47 vote(s): with their party's majority 45, against it 2.
 With us or against us, on the 18 recorded vote(s) with a verdict: with us 4, against us 14 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 5 Jun 2025 | pour | ECOS (at the vote) | [l'amendement n° 27 de M. Boyard à l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales dès…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2268) | marriage and family, tier 2 |
 | 5 Jun 2025 | pour | ECOS (at the vote) | [l'amendement n° 36 de Mme Missoffe à l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2267) | marriage and family, tier 2 |
 
-8 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+31 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 
@@ -75,7 +75,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Mandat électif | Députée |  | rémunéré | 2022-06 to 2024-06 |
 | Participation à un organe dirigeant | Génération Ecologie | Coordinatrice nationale | non rémunéré | 2019-06 to 2024-10 |
 
-From the declaration lodged with the HATVP on 17 September 2025; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/batho-delphine).
+From the declaration lodged with the HATVP on 3 May 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/batho-delphine).
 
 The register's own words; nothing here is a judgement of the interest.
 

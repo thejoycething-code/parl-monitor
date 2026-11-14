@@ -18,20 +18,20 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 22 September 2020); DEM (first 29 September 2020, last 24 February 2022); DEM (first 11 July 2022, last 6 June 2024); DEM (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (353)
+## Votes on our ground (465)
 
-Recorded positions (353): “pour” 172, “contre” 150, “abstention” 31.
-By area (every vote): abortion: “abstention” 1, “contre” 1; assisted dying: “pour” 157, “contre” 129, “abstention” 29; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “abstention” 1, “contre” 1, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 3; religious freedom: “contre” 15, “pour” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 4, “contre” 1; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 315 vote(s): with their party's majority 183, against it 132.
+Recorded positions (465): “pour” 230, “contre” 182, “abstention” 53.
+By area (every vote): abortion: “pour” 5, “contre” 3, “abstention” 2; assisted dying: “pour” 169, “contre” 147, “abstention” 38; sex-based rights: “pour” 10, “contre” 4, “abstention” 3; parental rights and education: “pour” 7, “abstention” 1, “contre” 1; free speech and civil liberties: “pour” 6, “contre” 3; religious freedom: “contre” 21, “pour” 16, “abstention” 3; marriage and family: “pour” 2; surrogacy and embryology: “pour” 10, “abstention” 6, “contre” 3; prostitution and trafficking: “pour” 4, “contre” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 403 vote(s): with their party's majority 259, against it 144.
 With us or against us, on the 266 recorded vote(s) with a verdict: with us 170, against us 96 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,14 @@ The latest 20:
 | 26 Jun 2026 | pour | DEM (at the vote) | [l'amendement n° 456 de Mme Gruet à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7718) · **watched** · **against their party's majority** (derived from the roll call) · their vote meant: to adopt amendment 456 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | DEM (at the vote) | [l'amendement n° 10 de M. Bazin et les amendements identiques suivants de suppression de l'article 7 de la proposition de loi relative au dr…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7717) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 10 (to delete the provision) to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-333 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+445 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 10 Jul 2019 | [Interdiction des violences éducatives ordinaires](https://www.assemblee-nationale.fr/dyn/15/dossiers/violences_educatives_ordinaires_interdiction) | DLR5L15N36918 | first author (initiator of the dossier) | parental rights and education |
+| 11 Oct 2018 | [Education : interdiction des violences éducatives ordinaires](https://www.assemblee-nationale.fr/dyn/15/dossiers/interdiction_violences_educatives_ordinaires) | DLR5L15N36442 | first author (initiator of the dossier) | parental rights and education |
 
 ## Committees and groups (22)
 
@@ -85,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 105 of 177 sitting(s) (13 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 106 of 178 sitting(s) (13 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 0 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 45 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Délégation aux outre-mer**: attended 7 of 23 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-29.

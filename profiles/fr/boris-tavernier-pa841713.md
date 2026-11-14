@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (9)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 7 November 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 10 November 2026).
 - **Cross-party groups:** Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 10 February 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 10 February 2025); Vie associative, éducation populaire et bénévolat (Membre, since 10 February 2025); Villes et banlieues (Membre, since 10 February 2025); Villes et banlieues (Vice-Président, since 11 March 2025).
 - **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 26 May 2026); Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Vice-Président, since 17 June 2026).
 - **Other bodies:** Conseil national des politiques de lutte contre la pauvreté et l'exclusion sociale (Membre titulaire, since 6 November 2024).
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 106 of 252 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires économiques**: attended 106 of 253 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 3 of 41 sitting(s), 2026-06-17 to 2026-10-14.
 - **Commission des affaires sociales**: attended 9 of 11 sitting(s), 2025-05-07 to 2026-10-07.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 9 of 10 sitting(s), 2024-11-04 to 2026-11-04.

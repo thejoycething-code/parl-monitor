@@ -20,13 +20,13 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 14 October 2024, last 21 July 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 14 October 2024, last 21 July 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (437)
+## Votes on our ground (505)
 
-Recorded positions (437): “pour” 316, “contre” 113, “abstention” 8.
-By area (every vote): assisted dying: “pour” 306, “contre” 75, “abstention” 8; sex-based rights: “contre” 1; free speech and civil liberties: “pour” 2, “contre” 1; marriage and family: “contre” 35, “pour” 8; prostitution and trafficking: “contre” 1; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 429 vote(s): with their party's majority 429, against it 0.
+Recorded positions (505): “pour” 361, “contre” 131, “abstention” 13.
+By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 343, “contre” 91, “abstention” 13; sex-based rights: “pour” 6, “contre” 1; free speech and civil liberties: “pour” 3, “contre” 1; marriage and family: “contre” 36, “pour” 8; prostitution and trafficking: “contre” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 492 vote(s): with their party's majority 491, against it 1.
 With us or against us, on the 322 recorded vote(s) with a verdict: with us 313, against us 9 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 38 de M. Hetzel et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7513) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 38 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 34 de M. Hetzel et les amendements identiques de suppression de l’article 4 de la proposition de loi relative au droit à l’…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7512) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 34 (to delete the provision) to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-417 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+485 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

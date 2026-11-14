@@ -23,13 +23,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026).
+- Recorded at votes in the store: NI (first 4 July 2017, last 25 January 2022); RN (first 12 July 2022, last 4 June 2024); RN (first 9 October 2024, last 12 November 2026).
 
-## Votes on our ground (161)
+## Votes on our ground (189)
 
-Recorded positions (161): “pour” 97, “contre” 55, “abstention” 9.
-By area (every vote): assisted dying: “pour” 92, “contre” 22, “abstention” 7; sex-based rights: “abstention” 2; free speech and civil liberties: “pour” 3; marriage and family: “contre” 33, “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 152 vote(s): with their party's majority 152, against it 0.
+Recorded positions (189): “pour” 113, “contre” 64, “abstention” 12.
+By area (every vote): abortion: “pour” 5, “contre” 3; assisted dying: “pour” 94, “contre” 24, “abstention” 7; conversion practices: “pour” 1; sex-based rights: “abstention” 2, “pour” 1; free speech and civil liberties: “pour” 6, “contre” 2; religious freedom: “pour” 4, “abstention” 2, “contre” 1; marriage and family: “contre” 34, “pour” 3; surrogacy and embryology: “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 174 vote(s): with their party's majority 173, against it 1.
 With us or against us, on the 106 recorded vote(s) with a verdict: with us 105, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 26 Jun 2025 | contre | RN (at the vote) | [le sous-amendement n° 186 de M. Piquemal à l'amendement n° 27 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2733) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | RN (at the vote) | [le sous-amendement n° 197 de M. Piquemal à l'amendement n° 27 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2732) | marriage and family, tier 2 |
 
-141 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+169 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 74 of 209 sitting(s), 2024-07-20 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 75 of 211 sitting(s), 2024-07-20 to 2026-11-10.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 2 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 0 of 32 sitting(s) (1 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 7 sitting(s), 2025-02-19 to 2025-06-17.

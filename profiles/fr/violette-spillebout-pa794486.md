@@ -19,18 +19,18 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; neutral (spoke, no stance)).
+- prostitution and trafficking (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RE (first 11 July 2022, last 6 June 2024); EPR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (129)
+## Votes on our ground (145)
 
-Recorded positions (129): “contre” 104, “pour” 24, “abstention” 1.
-By area (every vote): assisted dying: “contre” 80, “pour” 11; sex-based rights: “pour” 1; parental rights and education: “abstention” 1, “pour” 1; free speech and civil liberties: “contre” 24, “pour” 7; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 128 vote(s): with their party's majority 124, against it 4.
+Recorded positions (145): “contre” 114, “pour” 30, “abstention” 1.
+By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “contre” 88, “pour” 13; sex-based rights: “pour” 1; parental rights and education: “abstention” 1, “pour” 1; free speech and civil liberties: “contre” 24, “pour” 7; marriage and family: “pour” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 144 vote(s): with their party's majority 140, against it 4.
 With us or against us, on the 91 recorded vote(s) with a verdict: with us 13, against us 78 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,14 +58,15 @@ The latest 20:
 | 24 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 411 de Mme Gruet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7553) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 652 de M. Monnet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7552) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-109 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+125 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (2)
+## Bills and items on our ground they authored or introduced (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 16 Sep 2025 | [Dispositif d’accompagnateur vigilant au bénéfice des victimes de violences conjugales](https://www.assemblee-nationale.fr/dyn/17/dossiers/dispositif_accompagnateur_vigilant_benefice_victimes_violences_conjugales_17e) | DLR5L17N52761 | first author (initiator of the dossier) | sex-based rights |
 | 3 Dec 2024 | [Étendre la qualification d’homicide aux violences ou négligences ayant causé le décès in utero d’un fœtus viable](https://www.assemblee-nationale.fr/dyn/17/dossiers/qualification_homicide_deces_foetus_viable) | DLR5L17N51016 | first author (initiator of the dossier) | abortion |
+| 19 Mar 2024 | [Dispositif d'accompagnateur vigilant au bénéfice des victimes de violences conjugales](https://www.assemblee-nationale.fr/dyn/16/dossiers/dispositif_accompagnateur_vigilant_victimes_violences_conjugales) | DLR5L16N49626 | first author (initiator of the dossier) | sex-based rights |
 
 ## Committees and groups (5)
 
@@ -100,7 +101,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires culturelles et de l'éducation**: attended 126 of 203 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 9 of 31 sitting(s) (1 excused or with a reason given), 2024-11-06 to 2026-10-13.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 9 of 20 sitting(s), 2026-09-07 to 2026-10-01.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 12 of 17 sitting(s), 2024-11-26 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 12 of 19 sitting(s), 2024-11-26 to 2026-11-10.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 7 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 8 of 8 sitting(s), 2026-03-24 to 2026-04-08.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 5 sitting(s), 2025-03-26 to 2025-11-07.

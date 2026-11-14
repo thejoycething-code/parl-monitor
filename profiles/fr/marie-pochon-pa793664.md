@@ -17,20 +17,20 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 30 May 2024); ECOS (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (66)
+## Votes on our ground (77)
 
-Recorded positions (66): “pour” 36, “contre” 19, “abstention” 11.
-By area (every vote): abortion: “pour” 2; assisted dying: “pour” 20, “contre” 17, “abstention” 11; free speech and civil liberties: “pour” 1; religious freedom: “pour” 12, “contre” 2; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 55 vote(s): with their party's majority 55, against it 0.
+Recorded positions (77): “pour” 44, “contre” 22, “abstention” 11.
+By area (every vote): abortion: “pour” 6, “contre” 3; assisted dying: “pour” 22, “contre” 17, “abstention” 11; free speech and civil liberties: “pour” 2; religious freedom: “pour” 12, “contre” 2; marriage and family: “pour” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 66 vote(s): with their party's majority 66, against it 0.
 With us or against us, on the 24 recorded vote(s) with a verdict: with us 8, against us 16 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,11 +58,11 @@ The latest 20:
 | 18 Feb 2026 | pour | ECOS (at the vote) | [l'article 19 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5507) · **watched** · their vote meant: to adopt article 19 of DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 18 Feb 2026 | pour | ECOS (at the vote) | [l'amendement n° 7 de Mme Dombre Coste et les amendements identiques suivants à l'article 19 de la proposition de loi visant à garantir l'ég…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5506) · **watched** · their vote meant: to adopt amendment 7 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-46 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (30)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 4 November 2026); Commission du développement durable et de l'aménagement du territoire (Secrétaire, since 4 November 2026).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 11 November 2026); Commission du développement durable et de l'aménagement du territoire (Secrétaire, since 11 November 2026).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 20 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 15 January 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 15 January 2025); Déserts médicaux et accès aux soins (Membre, since 15 January 2025); Déserts médicaux et accès aux soins (Vice-Président, since 10 June 2025); Eau et biodiversité (Membre, since 15 January 2025); Élevage et pastoralisme (Membre, since 15 January 2025); Élevage et pastoralisme (Vice-Président, since 4 March 2025); Forêt et filière bois (Membre, since 15 January 2025); Forêt et filière bois (Secrétaire, since 18 February 2025); Groupe d’études à vocation internationale Corée du Nord (Membre, since 20 February 2025); Groupe d'études à vocation internationale France-Syrie (Membre, since 5 February 2025); Groupe d'études à vocation internationale France-Syrie (Vice-Président, since 5 February 2025); Impact des changements climatiques (Membre, since 15 January 2025); Kurdes (Membre, since 15 January 2025); Kurdes (Secrétaire, since 5 March 2025); Langues et cultures régionales (Membre, since 15 January 2025); Langues et cultures régionales (Vice-Président, since 12 February 2025); Montagne (Membre, since 15 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 15 January 2025); Ruralité (Membre, since 15 January 2025); Ruralité (Vice-Président, since 26 March 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 15 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Secrétaire, since 4 March 2025); Vigne, vin et œnologie (Membre, since 15 January 2025).
 - **Other bodies:** Comité de pilotage de l'Observatoire de la formation des prix et des marges des produits alimentaires (Membre titulaire, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Commission supérieure du numérique et des postes (Membre titulaire, since 27 November 2024).
 
@@ -111,10 +111,10 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission du développement durable et de l'aménagement du territoire**: attended 77 of 128 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-10-28.
-- **Commission des affaires économiques**: attended 25 of 32 sitting(s) (1 excused or with a reason given), 2024-09-25 to 2026-11-03.
+- **Commission des affaires économiques**: attended 26 of 33 sitting(s) (1 excused or with a reason given), 2024-09-25 to 2026-11-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 10 of 12 sitting(s), 2024-10-28 to 2026-10-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 9 sitting(s), 2025-03-03 to 2026-07-08.
-- **Commission des affaires sociales**: attended 6 of 7 sitting(s), 2025-02-05 to 2025-12-03.
+- **Commission des affaires sociales**: attended 7 of 8 sitting(s), 2025-02-05 to 2026-11-10.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 5 sitting(s), 2026-04-01 to 2026-09-30.
 - **PO853879**: attended 1 of 5 sitting(s) (1 excused or with a reason given), 2024-12-17 to 2025-06-24.
 - **Commission des affaires européennes**: attended 4 of 4 sitting(s), 2025-04-30 to 2026-07-01.

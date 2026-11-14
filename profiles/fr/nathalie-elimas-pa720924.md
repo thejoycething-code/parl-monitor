@@ -1,0 +1,59 @@
+# Nathalie Elimas
+
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `PA720924`
+
+## Length of service
+
+- **Last period ended:** 21 June 2022
+- **Periods:** 6 April 2022 to 21 June 2022 (Assemblée nationale; legislature 15); 21 June 2017 to 26 August 2020 (Assemblée nationale; legislature 15)
+- **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM (27 June 2017 to 26 August 2020); NI (7 April 2022 to 12 April 2022); Dem (13 April 2022 to 21 June 2022).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 23 July 2020).
+
+## Votes on our ground (20)
+
+Recorded positions (20): “contre” 9, “pour” 9, “abstention” 2.
+By area (every vote): sex-based rights: “pour” 3; free speech and civil liberties: “pour” 3; surrogacy and embryology: “contre” 9, “pour” 3, “abstention” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 18 vote(s): with their party's majority 16, against it 2.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 13 May 2020 | pour | MODEM (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur…” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 11 Dec 2019 | pour | MODEM (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (texte de la commission mixte paritaire).; on:…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2348) · bill's areas | sex-based rights |
+| 11 Dec 2019 | pour | MODEM (at the vote) | [l'amendement n° 1 de M. Pradié à l'article 2 quinquies de la proposition de loi visant à agir contre les violences au sein de la famille (t…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2347) · bill's areas | sex-based rights |
+| 15 Oct 2019 | pour | MODEM (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
+| 15 Oct 2019 | abstention | MODEM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) | surrogacy and embryology, tier 1 |
+| 9 Oct 2019 | pour | MODEM (at the vote) | [l'amendement de suppression n° 1 du Gouvernement à l'article 4 bis du projet de loi relatif à la bioéthique (seconde délibération) (premièr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2139) · their vote meant: to adopt amendment 1 (to delete the provision) to the text “l'amendement de suppression n° 1 du Gouvernement à l'article 4 bis du projet de loi…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 7 Oct 2019 | contre | MODEM (at the vote) | [l'amendement n° 1812 de M. Saulignac après l'article 19 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2129) · **against their party's majority** (derived from the roll call) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 7 Oct 2019 | contre | MODEM (at the vote) | [l'amendement n° 781 de M. Berta et les amendements identiques suivants après l'article 19 du projet de loi relatif à la bioéthique (premièr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2128) · **against their party's majority** (derived from the roll call) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 4 Oct 2019 | pour | MODEM (at the vote) | [l'amendement n° 2332 de M. Chiche à l'article 14 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2121) · their vote meant: to adopt amendment 2332 to the text “l'amendement n° 2332 de M. Chiche à l'article 14 du projet de loi relatif à la bioéthique…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Oct 2019 | pour | MODEM (at the vote) | [l'article 3 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2108) · their vote meant: to adopt article 3 of the text “l'article 3 du projet de loi relatif à la bioéthique (première lecture).” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 26 Sep 2019 | contre | MODEM (at the vote) | [l'amendement n° 2218 de M. Touraine à l'article premier du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2088) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 26 Sep 2019 | contre | MODEM (at the vote) | [l'amendement n° 1711 (rect.) de M. Naegelen à l'article premier du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2087) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 26 Sep 2019 | contre | MODEM (at the vote) | [l'amendement n° 1724 de M. Saulignac à l'article premier du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2086) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 26 Sep 2019 | contre | MODEM (at the vote) | [l'amendement n° 1725 de M. Saulignac à l'article premier du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2085) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 26 Sep 2019 | contre | MODEM (at the vote) | [l'amendement n° 2186 de M. Gérard et l'amendement identique suivant à l'article premier du projet de loi relatif à la bioéthique (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2084) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 26 Sep 2019 | contre | MODEM (at the vote) | [l'amendement n° 2277 de M. Coquerel à l'article premier du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2083) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 25 Sep 2019 | abstention | MODEM (at the vote) | [l'amendement n° 15 de M. Breton et les amendements identiques suivants à l'article premier du projet de loi relatif à la bioéthique (premiè…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2081) | surrogacy and embryology, tier 1 |
+| 24 Sep 2019 | contre | MODEM (at the vote) | [la motion de rejet préalable, déposée par Mme Emmanuelle Ménard, du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthiq…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2080) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 9 Jul 2019 | pour | MODEM (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
+| 4 Jul 2019 | pour | MODEM (at the vote) | [l'amendement n° 315 de Mme Avia et l'amendement identique suivant à l'article 2 de la proposition de loi visant à lutter contre la haine su…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2032) · bill's areas | free speech and civil liberties |
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

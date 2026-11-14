@@ -26,13 +26,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 16 April 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 5 June 2024); RN (first 9 October 2024, last 9 November 2026); PO0 (first 7 April 2025, last 16 April 2026).
 
-## Votes on our ground (387)
+## Votes on our ground (431)
 
-Recorded positions (387): “pour” 250, “contre” 120, “abstention” 17.
-By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 225, “contre” 54, “abstention” 14; sex-based rights: “pour” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 18, “pour” 16, “abstention” 3; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 32, “pour” 3; prostitution and trafficking: “pour” 2, “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 369 vote(s): with their party's majority 364, against it 5.
+Recorded positions (431): “pour” 279, “contre” 129, “abstention” 23.
+By area (every vote): abortion: “pour” 4, “abstention” 2, “contre” 2; assisted dying: “pour” 251, “contre” 61, “abstention” 18; sex-based rights: “pour” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 18, “pour” 16, “abstention” 3; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 2, “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 407 vote(s): with their party's majority 402, against it 5.
 With us or against us, on the 243 recorded vote(s) with a verdict: with us 222, against us 21 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 24 Feb 2026 | contre | RN (at the vote) | [l'article 19 bis de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5717) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | RN (at the vote) | [l'article 19 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5716) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-367 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+411 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission de la défense nationale et des forces armées**: attended 54 of 90 sitting(s), 2024-07-20 to 2025-09-30.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 34 of 83 sitting(s) (1 excused or with a reason given), 2025-03-05 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 35 of 85 sitting(s) (1 excused or with a reason given), 2025-03-05 to 2026-11-10.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 9 of 44 sitting(s), 2024-10-02 to 2026-10-27.
 - **Commission des affaires étrangères**: attended 14 of 24 sitting(s), 2025-02-18 to 2025-12-17.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 5 sitting(s), 2024-10-18 to 2026-05-13.

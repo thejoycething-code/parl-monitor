@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 23 October 2024, last 4 November 2026).
+- Recorded at votes in the store: NI (first 23 October 2024, last 12 November 2026).
 
 ## Votes on our ground (162)
 
@@ -78,7 +78,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 39 of 105 sitting(s) (11 excused or with a reason given), 2025-10-02 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 39 of 107 sitting(s) (11 excused or with a reason given), 2025-10-02 to 2026-11-10.
 - **Commission de la défense nationale et des forces armées**: attended 35 of 90 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2025-09-30.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 8 of 52 sitting(s) (5 excused or with a reason given), 2025-06-24 to 2026-02-11.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 2 of 49 sitting(s), 2024-10-22 to 2025-04-02.

@@ -17,12 +17,12 @@ Group spells, as the source dates them: NI (2 March 2026 to 22 March 2026); HOR 
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 1 April 2026, last 4 November 2026).
+- Recorded at votes in the store: HOR (first 1 April 2026, last 12 November 2026).
 
 ## Votes on our ground (45)
 
@@ -66,9 +66,21 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Activité professionnelle (cinq dernières années) | Education Nationale | Directrice d'école | rémunéré | 2021-08 to 2024-08 |
+| Mandat électif | Adjointe au Maire |  | rémunéré | 2020-03 to 2026-03 |
+| Mandat électif | VP à la communauté de communes Senlis Sud Oise |  | rémunéré | 2020-08 to 2026-03 |
+
+From the declaration lodged with the HATVP on 7 July 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/ludmann-veronique-30226).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 37 of 54 sitting(s), 2026-03-24 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 39 of 56 sitting(s), 2026-03-24 to 2026-11-10.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 7 of 14 sitting(s), 2026-06-09 to 2026-11-04.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 8 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.

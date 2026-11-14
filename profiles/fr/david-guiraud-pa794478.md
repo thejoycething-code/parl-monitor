@@ -22,13 +22,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 7 April 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 4 June 2024); LFI-NFP (first 8 October 2024, last 7 April 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (35)
+## Votes on our ground (46)
 
-Recorded positions (35): “contre” 22, “pour” 9, “abstention” 4.
-By area (every vote): assisted dying: “contre” 19, “pour” 7, “abstention” 4; sex-based rights: “contre” 1; free speech and civil liberties: “contre” 2, “pour” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 31 vote(s): with their party's majority 31, against it 0.
+Recorded positions (46): “contre” 27, “pour” 14, “abstention” 5.
+By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 22, “pour” 7, “abstention” 5; sex-based rights: “contre” 1; free speech and civil liberties: “contre” 2, “pour” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 41 vote(s): with their party's majority 41, against it 0.
 With us or against us, on the 23 recorded vote(s) with a verdict: with us 1, against us 22 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 19 May 2025 | contre | LFI-NFP (at the vote) | [l'amendement n° 490 de M. Isaac-Sibille et les amendements identiques suivants à l'article 4 de la proposition de loi relative au droit à l…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1819) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 17 May 2025 | contre | LFI-NFP (at the vote) | [l'amendement de suppression n° 17 de M. Hetzel et les amendements identiques suivants à l'article 3 de la proposition de loi relative au dr…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1806) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+26 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

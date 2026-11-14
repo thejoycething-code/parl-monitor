@@ -23,12 +23,12 @@ Group spells, as the source dates them: NI (24 January 2005 to 19 June 2012); NI
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 14 October 2024, last 4 November 2026).
+- Recorded at votes in the store: NI (first 20 November 2012, last 11 October 2016); NI (first 21 July 2022, last 3 June 2024); NI (first 14 October 2024, last 4 November 2026).
 
-## Votes on our ground (190)
+## Votes on our ground (192)
 
-Recorded positions (190): “pour” 140, “contre” 45, “abstention” 5.
-By area (every vote): assisted dying: “pour” 136, “contre” 29, “abstention” 4; sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 1; religious freedom: “contre” 15, “pour” 2; marriage and family: “contre” 1; prostitution and trafficking: “pour” 1.
+Recorded positions (192): “pour” 141, “contre” 46, “abstention” 5.
+By area (every vote): abortion: “contre” 1; assisted dying: “pour” 137, “contre” 29, “abstention” 4; sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 1; religious freedom: “contre” 15, “pour” 2; marriage and family: “contre” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 111 vote(s): with their party's majority 55, against it 56.
 With us or against us, on the 130 recorded vote(s) with a verdict: with us 121, against us 9 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -57,7 +57,13 @@ The latest 20:
 | 24 Jun 2026 | pour | NI (at the vote) | [l’amendement n° 30 de M. Hetzel et les amendements identiques suivants de suppression de l’article 3 de la proposition de loi relative au d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7495) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 30 (to delete the provision) to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | pour | NI (at the vote) | [l'amendement n° 153 de Mme Hamelet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7476) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 153 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-170 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+172 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 12 Feb 2015 | [Développement de la formation, de l'information et l'accès aux soins palliatifs sur tout le territoire](https://www.assemblee-nationale.fr/dyn/14/dossiers/developpement_information_soins_palliatifs) | DLR5L14N33763 | first author (initiator of the dossier) | assisted dying |
 
 ## Committees and groups (22)
 
@@ -90,7 +96,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 68 of 185 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 68 of 186 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 4 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 0 of 29 sitting(s), 2025-03-05 to 2025-07-02.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 2 of 10 sitting(s) (1 excused or with a reason given), 2026-06-23 to 2026-07-15.

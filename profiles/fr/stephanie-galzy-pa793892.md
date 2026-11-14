@@ -24,13 +24,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RN (first 12 July 2022, last 3 June 2024); RN (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (205)
+## Votes on our ground (217)
 
-Recorded positions (205): “pour” 99, “contre” 64, “abstention” 42.
-By area (every vote): assisted dying: “pour” 96, “contre” 51, “abstention” 42; religious freedom: “contre” 13, “pour” 1; prostitution and trafficking: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 163 vote(s): with their party's majority 134, against it 29.
+Recorded positions (217): “pour” 105, “contre” 66, “abstention” 46.
+By area (every vote): abortion: “abstention” 2, “pour” 2; assisted dying: “pour” 100, “contre” 52, “abstention” 44; religious freedom: “contre” 13, “pour” 1; marriage and family: “contre” 1; prostitution and trafficking: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 171 vote(s): with their party's majority 142, against it 29.
 With us or against us, on the 102 recorded vote(s) with a verdict: with us 64, against us 38 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 24 Feb 2026 | pour | RN (at the vote) | [le sous-amendement n° 2163 de M. Bazin et les sous-amendements identiques suivants à l'amendement n° 261 de M. Valletoux à l'article 17 (ex…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5702) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 2163 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 393 de Mme Gruet et les amendements identiques suivants à l'article 17 (examen prioritaire) de la proposition de loi relati…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5701) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 393 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-185 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+197 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 65 of 180 sitting(s) (39 excused or with a reason given), 2025-09-30 to 2026-11-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 65 of 182 sitting(s) (40 excused or with a reason given), 2025-09-30 to 2026-11-12.
 - **Commission de la défense nationale et des forces armées**: attended 45 of 90 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2025-09-30.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2025-10-15 to 2026-09-29.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-04-08 to 2026-04-08.

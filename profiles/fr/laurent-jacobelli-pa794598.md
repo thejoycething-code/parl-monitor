@@ -24,13 +24,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 15 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 16 April 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 15 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 16 April 2026).
 
-## Votes on our ground (232)
+## Votes on our ground (255)
 
-Recorded positions (232): “pour” 155, “contre” 65, “abstention” 12.
-By area (every vote): assisted dying: “pour” 145, “contre” 42, “abstention” 11; sex-based rights: “contre” 1; free speech and civil liberties: “contre” 6, “pour” 4, “abstention” 1; religious freedom: “contre” 14, “pour” 2; marriage and family: “pour” 4, “contre” 2; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 220 vote(s): with their party's majority 219, against it 1.
+Recorded positions (255): “pour” 171, “contre” 70, “abstention” 14.
+By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “pour” 153, “contre” 45, “abstention” 12; sex-based rights: “pour” 5, “contre” 1; free speech and civil liberties: “contre” 6, “pour” 5, “abstention” 2; religious freedom: “contre” 14, “pour” 2; marriage and family: “pour” 4, “contre” 3; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 241 vote(s): with their party's majority 240, against it 1.
 With us or against us, on the 166 recorded vote(s) with a verdict: with us 154, against us 12 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 23 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 153 de Mme Hamelet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7476) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 153 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 1125 de Mme Pollet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7475) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1125 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-212 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+235 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 

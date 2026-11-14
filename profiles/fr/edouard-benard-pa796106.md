@@ -25,13 +25,13 @@ Group spells, as the source dates them: GDR - NUPES (11 January 2024 to 9 June 2
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: GDR-NUPES (first 23 January 2024, last 6 June 2024); GDR (first 8 October 2024, last 12 November 2026).
 
-## Votes on our ground (160)
+## Votes on our ground (173)
 
-Recorded positions (160): “contre” 86, “pour” 62, “abstention” 12.
-By area (every vote): assisted dying: “contre” 81, “pour” 38, “abstention” 11; sex-based rights: “pour” 2; free speech and civil liberties: “pour” 2, “abstention” 1; religious freedom: “pour” 13, “contre” 2; marriage and family: “pour” 7, “contre” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 98 vote(s): with their party's majority 98, against it 0.
+Recorded positions (173): “contre” 93, “pour” 68, “abstention” 12.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 88, “pour” 43, “abstention” 11; sex-based rights: “pour” 2; free speech and civil liberties: “pour” 2, “abstention” 1; religious freedom: “pour” 13, “contre” 2; marriage and family: “pour” 7, “contre” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 110 vote(s): with their party's majority 109, against it 1.
 With us or against us, on the 96 recorded vote(s) with a verdict: with us 19, against us 77 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 20 Feb 2026 | contre | GDR (at the vote) | [l'amendement n° 2170 de M. Hetzel à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5605) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 20 Feb 2026 | contre | GDR (at the vote) | [l'amendement n° 280 de M. Bazin et l'amendement identique suivant à l'article 6 de la proposition de loi relative au droit à l'aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5604) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-140 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+153 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

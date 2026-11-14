@@ -21,18 +21,19 @@ Group spells, as the source dates them: RN (8 October 2026 to now).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 8 October 2026, last 4 November 2026).
+- Recorded at votes in the store: RN (first 8 October 2026, last 9 November 2026).
 
 ## Committees and groups (5)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 7 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** **Commission des affaires sociales (Membre, since 10 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** Cheval (Membre, since 3 November 2026); Déserts médicaux et accès aux soins (Membre, since 3 November 2026); Santé mentale (Membre, since 6 November 2026); Vigne, vin et œnologie (Membre, since 3 November 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 18 of 19 sitting(s), 2026-10-12 to 2026-11-04.
+- **Commission des affaires sociales**: attended 18 of 20 sitting(s), 2026-10-12 to 2026-11-10.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 1 sitting(s), 2026-11-09 to 2026-11-09.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

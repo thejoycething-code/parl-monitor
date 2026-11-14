@@ -24,13 +24,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: SOC (first 19 July 2022, last 14 March 2024); SOC-A (first 20 October 2023, last 4 June 2024); SOC (first 8 October 2024, last 29 October 2026).
 
-## Votes on our ground (63)
+## Votes on our ground (67)
 
-Recorded positions (63): “contre” 36, “pour” 26, “abstention” 1.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 33, “pour” 18; free speech and civil liberties: “abstention” 1, “contre” 1; religious freedom: “pour” 7, “contre” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 62 vote(s): with their party's majority 62, against it 0.
+Recorded positions (67): “contre” 37, “pour” 29, “abstention” 1.
+By area (every vote): abortion: “pour” 2; assisted dying: “contre” 34, “pour” 20; free speech and civil liberties: “abstention” 1, “contre” 1; religious freedom: “pour” 7, “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 66 vote(s): with their party's majority 66, against it 0.
 With us or against us, on the 52 recorded vote(s) with a verdict: with us 3, against us 49 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,11 +58,11 @@ The latest 20:
 | 24 Feb 2026 | contre | SOC (at the vote) | [l'amendement n° 1710 de M. Juvin à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5707) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Jan 2026 | contre | SOC (at the vote) | [l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musulmans sur la liste européenne des…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5106) | religious freedom, tier 2 |
 
-43 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 4 October 2024); Commission du développement durable et de l'aménagement du territoire (Membre, since 7 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 10 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 4 October 2024); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Delegations:** Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024).
 - **Other bodies:** Mission d'information sur l’évaluation de la mise en œuvre de la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic (Membre, since 17 December 2025); Mission d'information sur l’évaluation de la mise en œuvre de la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic (Rapporteur, since 17 December 2025).
 
@@ -93,15 +93,15 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Participation à un organe dirigeant | Syndicat mixte du Schéma de cohérence territoriale (SCOT) | Membre suppléant | non rémunéré | 2019-01 to 2020-07 |
 | Participation à un organe dirigeant | Syndicat mixte du schéma de cohérence territoriale de Lille Métropole | Membre suppléant au titre de la MEL | non rémunéré | 2020-07 to 2022-07 |
 
-From the declaration lodged with the HATVP on 26 August 2025; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/vicot-roger).
+From the declaration lodged with the HATVP on 13 July 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/vicot-roger).
 
 The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 102 of 192 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 102 of 193 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 23 sitting(s), 2025-04-08 to 2026-10-14.
-- **Comité d'évaluation et de contrôle des politiques publiques**: attended 0 of 16 sitting(s) (1 excused or with a reason given), 2024-11-14 to 2026-10-13.
+- **Comité d'évaluation et de contrôle des politiques publiques**: attended 0 of 17 sitting(s) (2 excused or with a reason given), 2024-11-14 to 2026-11-10.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 7 sitting(s), 2025-04-02 to 2025-12-10.
 - **Commission des affaires économiques**: attended 0 of 5 sitting(s), 2025-03-12 to 2026-04-29.
 - **Commission des affaires sociales**: attended 0 of 3 sitting(s) (3 excused or with a reason given), 2026-05-27 to 2026-05-27.

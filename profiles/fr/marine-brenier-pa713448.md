@@ -1,0 +1,63 @@
+# Marine Brenier
+
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `PA713448`
+
+## Length of service
+
+- **Last period ended:** 21 June 2022
+- **Periods:** 30 May 2016 to 21 June 2022 (Assemblée nationale; legislature 14, 15)
+- **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: Les Républicains (30 May 2016 to 20 June 2017); NI (21 June 2017 to 26 June 2017); LC (27 June 2017 to 28 November 2017); UDI-AGIR (29 November 2017 to 23 January 2018); LR (24 January 2018 to 21 June 2022).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 12 December 2017, last 19 December 2017); LR (first 30 January 2018, last 22 February 2022).
+
+## Votes on our ground (14)
+
+Recorded positions (14): “pour” 9, “contre” 4, “abstention” 1.
+By area (every vote): assisted dying: “contre” 1, “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 1, “contre” 1; religious freedom: “pour” 2, “contre” 1; surrogacy and embryology: “pour” 5, “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 13 vote(s): with their party's majority 8, against it 5.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 29 Jun 2021 | pour | LR (at the vote) | [l'amendement n° 407 de M. Ciotti et les amendements identiques suivants à l'article 2 ter du projet de loi confortant le respect des princi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3859) · bill's areas | religious freedom |
+| 29 Jun 2021 | pour | LR (at the vote) | [l'amendement n° 572 de M. Ravier à l'article 2 ter du projet de loi confortant le respect des principes de la République (nouvelle lecture)…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3858) · bill's areas | religious freedom |
+| 29 Jun 2021 | pour | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · **against their party's majority** (derived from the roll call) · their vote meant: to pass the text “l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 8 Jun 2021 | pour | LR (at the vote) | [l'article premier du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3800) · **against their party's majority** (derived from the roll call) · their vote meant: to adopt the amendment or part put to the vote (“l'article premier du projet de loi relatif à la bioéthique (nouvelle…”) on the text “l'article premier du projet de loi relatif à la bioéthique (nouvelle lecture).” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 8 Apr 2021 | pour | LR (at the vote) | [l'amendement n° 2929 de M. Chiche à l'article premier de la proposition de loi donnant le droit à une fin de vie libre et choisie (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3571) · **against their party's majority** (derived from the roll call) | assisted dying, tier 2 |
+| 8 Apr 2021 | contre | LR (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) · **against their party's majority** (derived from the roll call) | assisted dying, tier 2 |
+| 16 Feb 2021 | contre | LR (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
+| 13 May 2020 | contre | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 15 Oct 2019 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
+| 15 Oct 2019 | pour | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · **against their party's majority** (derived from the roll call) · their vote meant: to pass the text “l'ensemble du projet de loi relatif à la bioéthique (première lecture).” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 1 Oct 2019 | pour | LR (at the vote) | [l'amendement n° 80 de M. Breton et les amendements identiques suivants à l'article 3 du projet de loi relatif à la bioéthique (première lec…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2105) · their vote meant: to adopt amendment 80 to the text “l'amendement n° 80 de M. Breton et les amendements identiques suivants à l'article 3 du…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 1 Oct 2019 | pour | LR (at the vote) | [l'amendement n° 2580 de M. Brindeau à l'article 3 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2104) · their vote meant: to adopt amendment 2580 to the text “l'amendement n° 2580 de M. Brindeau à l'article 3 du projet de loi relatif à la…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 26 Sep 2019 | contre | LR (at the vote) | [l'amendement n° 1153 de M. Favennec-Becot et les amendements identiques suivants à l'article premier du projet de loi relatif à la bioéthiq…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2082) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 9 Jul 2019 | abstention | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
+
+## Bills and items on our ground they authored or introduced (5)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 19 Jan 2021 | [Libre choix de la fin de vie](https://www.assemblee-nationale.fr/dyn/15/dossiers/choix_fin_de_vie) | DLR5L15N41288 | first author (initiator of the dossier) | assisted dying |
+| 11 Sep 2019 | [Présomption de légitime défense pour violences conjugales](https://www.assemblee-nationale.fr/dyn/15/dossiers/presomption_legitime_defense_violences_conjugales) | DLR5L15N37718 | first author (initiator of the dossier) | sex-based rights |
+| 11 Sep 2019 | [Circonstance de légitime défense pour violences conjugales](https://www.assemblee-nationale.fr/dyn/15/dossiers/circonstance_legitime_defense_violences_conjugales) | DLR5L15N37717 | first author (initiator of the dossier) | sex-based rights |
+| 4 Aug 2017 | [Financement, gestion et influence exercée par les Etats étrangers sur le lieu de culte niçois d’En-Nour](https://www.assemblee-nationale.fr/dyn/15/dossiers/financement_gestion_lieu_culte_en-nour) | DLR5L15N35892 | first author (initiator of the dossier) | religious freedom |
+| 10 Apr 2017 | [Conditions de financement, de gestion et influence potentielle exercée par les États étrangers sur le lieu de culte niçois d’En-Nour](https://www.assemblee-nationale.fr/dyn/14/dossiers/lieu_culte_nicois_en-nour) | DLR5L14N35724 | first author (initiator of the dossier) | religious freedom |
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

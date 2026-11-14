@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (14 April 2026 to 14 April 2026); RN 
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 28 April 2026, last 4 November 2026).
+- Recorded at votes in the store: RN (first 28 April 2026, last 12 November 2026).
 
 ## Votes on our ground (123)
 
@@ -66,9 +66,21 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Activité professionnelle (cinq dernières années) | VILLE DU PONTET | CONSEILLERE TECHNIQUE | rémunéré | 2020-09 to 2025-12 |
+| Mandat électif | CONSEILLERE COMMUNAUTAIRE |  | rémunéré | 2026-04 to now |
+| Mandat électif | CONSEILLERE MUNICIPALE |  | non rémunéré | 2026-03 to now |
+
+From the declaration lodged with the HATVP on 20 July 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/dellong-meng-catherine-30332).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 70 of 92 sitting(s) (1 excused or with a reason given), 2026-05-12 to 2026-11-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 72 of 94 sitting(s) (1 excused or with a reason given), 2026-05-12 to 2026-11-12.
 - **Commission des affaires sociales**: attended 3 of 6 sitting(s), 2026-04-15 to 2026-05-06.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 2 sitting(s), 2026-06-16 to 2026-07-07.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-09-29 to 2026-09-29.

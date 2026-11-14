@@ -16,19 +16,19 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 15 July 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SRC (first 12 February 2013, last 10 February 2016); LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 4 June 2024); EPR (first 9 October 2024, last 15 July 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (182)
+## Votes on our ground (289)
 
-Recorded positions (182): “contre” 146, “pour” 36.
-By area (every vote): abortion: “pour” 3; assisted dying: “contre” 115, “pour” 27; sex-based rights: “pour” 2, “contre” 1; marriage and family: “contre” 30, “pour” 2; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 182 vote(s): with their party's majority 180, against it 2.
+Recorded positions (289): “contre” 186, “pour” 102, “abstention” 1.
+By area (every vote): abortion: “pour” 10, “contre” 2; assisted dying: “contre” 120, “pour” 27; sex-based rights: “pour” 3, “contre” 1; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “pour” 50, “contre” 27; marriage and family: “contre” 30, “pour” 4; surrogacy and embryology: “contre” 5, “pour” 4, “abstention” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 288 vote(s): with their party's majority 286, against it 2.
 With us or against us, on the 142 recorded vote(s) with a verdict: with us 14, against us 128 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1277 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7803) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | EPR (at the vote) | [l'article 16 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7802) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 16 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-162 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+269 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

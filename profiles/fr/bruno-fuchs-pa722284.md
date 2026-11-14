@@ -18,18 +18,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 15 October 2024, last 3 November 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 31 July 2020); DEM (first 29 September 2020, last 23 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 15 October 2024, last 3 November 2026).
 
-## Votes on our ground (59)
+## Votes on our ground (160)
 
-Recorded positions (59): “contre” 32, “pour” 23, “abstention” 4.
-By area (every vote): assisted dying: “contre” 20, “pour” 19, “abstention” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “contre” 11, “abstention” 3, “pour” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 54 vote(s): with their party's majority 52, against it 2.
+Recorded positions (160): “contre” 80, “pour” 75, “abstention” 5.
+By area (every vote): abortion: “contre” 4, “pour” 3; assisted dying: “contre” 49, “pour” 28, “abstention” 1; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 4, “contre” 1; religious freedom: “contre” 11, “abstention” 3, “pour” 3; marriage and family: “abstention” 1; surrogacy and embryology: “pour” 29, “contre” 14; prostitution and trafficking: “pour” 1; organ donation: “pour” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 149 vote(s): with their party's majority 129, against it 20.
 With us or against us, on the 39 recorded vote(s) with a verdict: with us 11, against us 28 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 22 Jan 2026 | contre | DEM (at the vote) | [l'amendement n° 11 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères mus…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5103) | religious freedom, tier 2 |
 | 22 Jan 2026 | contre | DEM (at the vote) | [l'amendement n° 10 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères mus…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5102) | religious freedom, tier 2 |
 
-39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+140 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 
@@ -98,7 +98,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 144 of 185 sitting(s) (30 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 145 of 186 sitting(s) (30 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission de la défense nationale et des forces armées**: attended 6 of 6 sitting(s), 2024-11-13 to 2026-09-30.
 - **Commission des affaires économiques**: attended 3 of 3 sitting(s), 2025-02-18 to 2026-09-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2025-04-01 to 2025-05-14.

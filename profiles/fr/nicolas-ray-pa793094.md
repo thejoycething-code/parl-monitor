@@ -18,19 +18,19 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 15 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LR (first 11 July 2022, last 6 June 2024); DR (first 15 October 2024, last 12 November 2026).
 
-## Votes on our ground (100)
+## Votes on our ground (129)
 
-Recorded positions (100): “pour” 71, “contre” 26, “abstention” 3.
-By area (every vote): assisted dying: “pour” 65, “contre” 14, “abstention” 3; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “contre” 11, “pour” 1; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 97 vote(s): with their party's majority 96, against it 1.
+Recorded positions (129): “pour” 90, “contre” 33, “abstention” 6.
+By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “pour” 81, “contre” 20, “abstention” 6; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “contre” 11, “pour” 1; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 123 vote(s): with their party's majority 120, against it 3.
 With us or against us, on the 78 recorded vote(s) with a verdict: with us 76, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,11 +58,11 @@ The latest 20:
 | 24 Feb 2026 | pour | DR (at the vote) | [l'amendement n° 261 de M. Valletoux à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5704) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 261 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | DR (at the vote) | [le sous-amendement n° 2187 de M. Bentz à l'amendement n° 261 de M. Valletoux à l'article 17 (examen prioritaire) de la proposition de loi r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5703) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 2187 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-80 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+109 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (24)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 7 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 10 November 2026).
 - **Cross-party groups:** Alzheimer et maladies neurodégénératives (Membre, since 25 February 2025); Cancer (Membre, since 8 January 2025); Cheval (Membre, since 8 January 2025); Cheval (Vice-Président, since 12 February 2025); Condition et bien-être des animaux (Membre, since 8 January 2025); Déserts médicaux et accès aux soins (Membre, since 8 January 2025); Élevage et pastoralisme (Membre, since 8 January 2025); Élevage et pastoralisme (Vice-Président, since 4 March 2025); Forêt et filière bois (Membre, since 8 January 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 3 February 2025); Longévité et adaptation de la société au vieillissement (Membre, since 8 January 2025); Polices municipales (Membre, since 8 January 2025); Ruralité (Membre, since 8 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 8 January 2025); Simplification administrative (Membre, since 8 January 2025); Thermalisme (Membre, since 8 January 2025); Thermalisme (Vice-Président, since 11 March 2025); Tourisme et patrimoine (Membre, since 8 January 2025).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 20 September 2024); Délégation aux collectivités territoriales et à la décentralisation (Vice-Président, since 3 October 2024).
 - **Other bodies:** Comité des finances locales (Membre suppléant, since 6 November 2024); Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
@@ -97,13 +97,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 169 of 311 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 169 of 312 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-11-12.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 5 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 15 of 32 sitting(s) (3 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission des affaires sociales**: attended 9 of 9 sitting(s), 2024-10-23 to 2026-10-16.
 - **Commission des affaires économiques**: attended 4 of 7 sitting(s), 2025-04-30 to 2026-04-08.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 7 of 7 sitting(s), 2024-10-02 to 2026-01-28.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 5 sitting(s), 2024-10-02 to 2026-03-30.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 6 sitting(s), 2024-10-02 to 2026-11-09.
 - **Commission des affaires culturelles et de l'éducation**: attended 4 of 4 sitting(s), 2025-06-17 to 2026-10-06.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 2 sitting(s), 2025-05-28 to 2025-05-28.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2025-10-15 to 2026-04-14.

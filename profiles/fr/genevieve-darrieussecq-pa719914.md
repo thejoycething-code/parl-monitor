@@ -18,18 +18,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 4 July 2017); DEM (first 25 September 2023, last 7 June 2024); DEM (first 8 October 2024, last 10 November 2026).
 
-## Votes on our ground (490)
+## Votes on our ground (608)
 
-Recorded positions (490): “contre” 408, “pour” 81, “abstention” 1.
-By area (every vote): abortion: “contre” 1; assisted dying: “contre” 402, “pour” 73, “abstention” 1; sex-based rights: “contre” 2; free speech and civil liberties: “pour” 3, “contre” 1; marriage and family: “contre” 1; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 2, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 482 vote(s): with their party's majority 464, against it 18.
+Recorded positions (608): “contre” 501, “pour” 104, “abstention” 3.
+By area (every vote): abortion: “contre” 2, “pour” 1; assisted dying: “contre” 494, “pour” 95, “abstention” 3; sex-based rights: “contre” 2; free speech and civil liberties: “pour” 3, “contre” 1; marriage and family: “contre” 1; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 2, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 596 vote(s): with their party's majority 576, against it 20.
 With us or against us, on the 428 recorded vote(s) with a verdict: with us 69, against us 359 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 27 Jun 2026 | pour | DEM (at the vote) | [l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7780) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 10 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 1203 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7779) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-470 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+588 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 

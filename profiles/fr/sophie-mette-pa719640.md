@@ -19,19 +19,19 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2024, last 4 November 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 23 September 2020); DEM (first 29 September 2020, last 23 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 9 October 2024, last 12 November 2026).
 
-## Votes on our ground (382)
+## Votes on our ground (448)
 
-Recorded positions (382): “contre” 318, “pour” 58, “abstention” 6.
-By area (every vote): abortion: “pour” 2; assisted dying: “contre” 271, “pour” 44, “abstention” 3; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 2, “pour” 2; religious freedom: “contre” 11, “abstention” 3, “pour” 1; marriage and family: “contre” 33, “pour” 2; surrogacy and embryology: “pour” 3; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 372 vote(s): with their party's majority 352, against it 20.
+Recorded positions (448): “contre” 356, “pour” 84, “abstention” 8.
+By area (every vote): abortion: “pour” 6, “contre” 3; assisted dying: “contre” 295, “pour” 46, “abstention” 4; conversion practices: “pour” 1; sex-based rights: “pour” 3, “contre” 1; parental rights and education: “pour” 4; free speech and civil liberties: “contre” 5, “pour” 5; religious freedom: “contre” 12, “pour” 6, “abstention” 3; marriage and family: “contre” 33, “pour” 2; surrogacy and embryology: “pour” 8, “contre” 7, “abstention” 1; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “pour” 2, “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 436 vote(s): with their party's majority 416, against it 20.
 With us or against us, on the 267 recorded vote(s) with a verdict: with us 37, against us 230 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,11 +59,11 @@ The latest 20:
 | 24 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 40 de M. Hetzel à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7558) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 1059 de Mme Erodi à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7557) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-362 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+428 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (27)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 1 October 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 11 November 2026).
 - **Cross-party groups:** Cinéma et production audiovisuelle (Membre, since 4 February 2025); Cinéma et production audiovisuelle (Vice-Président, since 12 February 2025); Commerce, artisanat et métiers d'art (Membre, since 4 February 2025); Commerce, artisanat et métiers d'art (Vice-Président, since 5 March 2025); Eau et biodiversité (Membre, since 4 February 2025); Eau et biodiversité (Secrétaire, since 24 March 2025); Économie fluviale et maritime et filière halieutique (Membre, since 4 February 2025); Économie fluviale et maritime et filière halieutique (Vice-Président, since 5 March 2025); Forêt et filière bois (Membre, since 4 February 2025); Forêt et filière bois (Secrétaire, since 18 February 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 4 February 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 14 April 2026); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 4 February 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Vice-Président, since 4 March 2025); Vigne, vin et œnologie (Membre, since 4 February 2025); Vigne, vin et œnologie (Vice-Président, since 19 February 2025).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 20 September 2024)** (on our ground: the children's rights delegation); **Délégation aux droits des enfants (Secrétaire, since 2 October 2024)** (on our ground: the children's rights delegation); Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024); Groupe français de l'Union interparlementaire (U.I.P.) (Secrétaire, since 15 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 7 November 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre du Bureau, since 17 June 2025).
 - **Other bodies:** Comité de bassin Adour-Garonne (Membre titulaire, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Mission d'information commune sur les moyens consacrés au volet diplomatique de notre réorientation stratégique (Membre, since 4 June 2025); Mission d'information commune sur les moyens consacrés au volet diplomatique de notre réorientation stratégique (Rapporteur, since 4 June 2025).
@@ -85,12 +85,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 168 of 295 sitting(s), 2024-07-20 to 2026-11-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 168 of 297 sitting(s), 2024-07-20 to 2026-11-12.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 21 of 64 sitting(s) (1 excused or with a reason given), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 5 of 44 sitting(s) (2 excused or with a reason given), 2025-07-09 to 2025-12-10.
 - **Délégation aux droits des enfants**: attended 15 of 38 sitting(s) (4 excused or with a reason given), 2024-10-02 to 2026-11-04.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 3 of 27 sitting(s), 2024-10-31 to 2025-04-01.
-- **Commission des affaires culturelles et de l'éducation**: attended 18 of 24 sitting(s), 2024-12-18 to 2026-06-29.
+- **Commission des affaires culturelles et de l'éducation**: attended 18 of 26 sitting(s), 2024-12-18 to 2026-11-10.
 - **Commission des affaires étrangères**: attended 8 of 14 sitting(s), 2025-05-07 to 2026-10-06.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 3 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 6 sitting(s), 2025-10-21 to 2025-10-22.

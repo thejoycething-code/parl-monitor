@@ -24,13 +24,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 15 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 15 October 2024, last 9 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
-## Votes on our ground (260)
+## Votes on our ground (274)
 
-Recorded positions (260): “pour” 192, “contre” 63, “abstention” 5.
-By area (every vote): assisted dying: “pour” 187, “contre” 35, “abstention” 3; sex-based rights: “abstention” 2; free speech and civil liberties: “contre” 1; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 13, “pour” 2; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 254 vote(s): with their party's majority 254, against it 0.
+Recorded positions (274): “pour” 201, “contre” 68, “abstention” 5.
+By area (every vote): abortion: “contre” 4, “pour” 2; assisted dying: “pour” 188, “contre” 35, “abstention” 3; sex-based rights: “pour” 6, “abstention” 2; free speech and civil liberties: “contre” 1; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 14, “pour” 2; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 268 vote(s): with their party's majority 265, against it 3.
 With us or against us, on the 197 recorded vote(s) with a verdict: with us 188, against us 9 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 652 de M. Monnet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7552) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 652 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 409 de Mme Gruet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7550) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 409 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-240 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+254 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (22)
 
@@ -85,10 +85,10 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires étrangères**: attended 84 of 149 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-05-11.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 20 of 52 sitting(s) (1 excused or with a reason given), 2024-12-02 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 21 of 54 sitting(s) (1 excused or with a reason given), 2024-12-02 to 2026-11-10.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 9 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 9 of 43 sitting(s), 2024-12-19 to 2025-05-28.
-- **Commission des affaires européennes**: attended 16 of 37 sitting(s), 2025-07-02 to 2026-11-04.
+- **Commission des affaires européennes**: attended 16 of 38 sitting(s), 2025-07-02 to 2026-11-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 4 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Délégation aux outre-mer**: attended 6 of 22 sitting(s), 2024-10-31 to 2026-10-29.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.

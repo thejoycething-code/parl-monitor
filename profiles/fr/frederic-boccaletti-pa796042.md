@@ -4,16 +4,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 - **Party:** RN; latest seen in the member list
 - **Constituency or region:** Var, circonscription 7
-- **Status:** sitting, on the source's current list
+- **Status:** not on the source's current list
 - **Source id:** `PA796042`
 
 ## Length of service
 
-- **Serving since:** 8 July 2024 (Assemblée nationale; legislature 17; the current unbroken run of periods, as the source dates them)
-- **Earlier periods:** 22 June 2022 to 9 June 2024 (legislature 16)
+- **Last period ended:** 9 November 2026
+- **Periods:** 8 July 2024 to 9 November 2026 (Assemblée nationale; legislature 17); 22 June 2022 to 9 June 2024 (Assemblée nationale; legislature 16)
 - **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); RN (19 July 2024 to now).
+Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); RN (19 July 2024 to 9 November 2026).
 
 ## 5CA placement
 
@@ -23,13 +23,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
-## Votes on our ground (292)
+## Votes on our ground (367)
 
-Recorded positions (292): “pour” 176, “contre” 80, “abstention” 36.
-By area (every vote): assisted dying: “pour” 165, “abstention” 34, “contre” 33; sex-based rights: “abstention” 2, “contre” 1; free speech and civil liberties: “pour” 4, “contre” 1; religious freedom: “contre” 12, “pour” 2; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 255 vote(s): with their party's majority 252, against it 3.
+Recorded positions (367): “pour” 226, “contre” 99, “abstention” 42.
+By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “pour” 206, “contre” 49, “abstention” 40; sex-based rights: “pour” 6, “abstention” 2, “contre” 1; free speech and civil liberties: “pour” 5, “contre” 1; religious freedom: “contre” 12, “pour” 2; marriage and family: “contre” 34, “pour” 3; surrogacy and embryology: “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 324 vote(s): with their party's majority 320, against it 4.
 With us or against us, on the 155 recorded vote(s) with a verdict: with us 151, against us 4 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,29 +57,7 @@ The latest 20:
 | 23 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 390 de Mme Gruet et les amendements identiques suivants à l'article 17 (examen prioritaire) de la proposition de loi relati…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5686) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 390 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 2008 de M. Bentz à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5685) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 2008 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-272 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
-
-## Committees and groups (10)
-
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 20 July 2024).
-- **Cross-party groups:** Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 18 February 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Vice-Président, since 18 February 2025); Gens du voyage (Membre, since 15 January 2025); Polices municipales (Membre, since 15 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 15 January 2025); Vigne, vin et œnologie (Membre, since 15 January 2025).
-- **Delegations:** **Délégation aux droits des enfants (Membre, since 20 September 2024)** (on our ground: the children's rights delegation).
-- **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Haut Conseil de la famille, de l'enfance et de l'âge - Enfance et adolescence (Membre titulaire, since 6 November 2024).
-
-As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
-
-## Declared interests (4)
-
-| Category | Interest | Function | Paid | Period |
-|---|---|---|---|---|
-| Mandat électif | Conseiller régional |  | rémunéré | 2021-07 to 2024-07 |
-| Mandat électif | Député |  | rémunéré | 2022-06 to 2024-06 |
-| Participation à un organe dirigeant | Rassemblement National | Secrétaire départemental | non rémunéré | 2019-01 to 2020-09 |
-| Participation à un organe dirigeant | Rassemblement National | Secrétaire de circonscription | non rémunéré | 2020-10 to 2024-08 |
-
-From the declaration lodged with the HATVP on 30 November 2025; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/boccaletti-frederic-24220).
-
-The register's own words; nothing here is a judgement of the interest.
+347 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

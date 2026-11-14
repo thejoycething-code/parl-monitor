@@ -18,18 +18,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 22 October 2024, last 4 November 2026).
+- Recorded at votes in the store: LR (first 4 July 2017, last 16 January 2022); LR (first 11 July 2022, last 5 June 2024); LIOT (first 22 October 2024, last 4 November 2026).
 
-## Votes on our ground (59)
+## Votes on our ground (88)
 
-Recorded positions (59): “contre” 31, “pour” 24, “abstention” 4.
-By area (every vote): assisted dying: “contre” 16, “pour” 15, “abstention” 2; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 14, “pour” 5, “abstention” 2; surrogacy and embryology: “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 33 vote(s): with their party's majority 32, against it 1.
+Recorded positions (88): “contre” 42, “pour” 40, “abstention” 6.
+By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “contre” 18, “pour” 15, “abstention” 3; sex-based rights: “pour” 13, “contre” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 15, “pour” 6, “abstention” 3; religious freedom: “contre” 1, “pour” 1; surrogacy and embryology: “contre” 6, “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 60 vote(s): with their party's majority 56, against it 4.
 With us or against us, on the 33 recorded vote(s) with a verdict: with us 8, against us 25 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,13 @@ The latest 20:
 | 25 Feb 2026 | pour | LIOT (at the vote) | [l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5720) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 3 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | contre | LIOT (at the vote) | [le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5719) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+68 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 6 Apr 2022 | [Replacer les assistants maternels agréés au cœur de la politique familiale française](https://www.assemblee-nationale.fr/dyn/15/dossiers/assistants_maternels_pol_familiale) | DLR5L15N45510 | first author (initiator of the dossier) | marriage and family |
 
 ## Committees and groups (15)
 
@@ -91,7 +97,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 90 of 218 sitting(s) (25 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires sociales**: attended 91 of 219 sitting(s) (25 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 56 sitting(s) (4 excused or with a reason given), 2025-03-05 to 2025-07-10.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 0 of 44 sitting(s) (2 excused or with a reason given), 2025-07-09 to 2025-12-10.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 4 of 33 sitting(s) (4 excused or with a reason given), 2026-01-06 to 2026-06-02.

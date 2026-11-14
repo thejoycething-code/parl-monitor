@@ -18,20 +18,20 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR -
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: GDR-NUPES (first 19 July 2022, last 5 June 2024); GDR (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (82)
+## Votes on our ground (86)
 
-Recorded positions (82): “contre” 51, “pour” 29, “abstention” 2.
-By area (every vote): assisted dying: “contre” 47, “pour” 20, “abstention” 1; free speech and civil liberties: “pour” 2; marriage and family: “pour” 5, “contre” 3, “abstention” 1; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 69 vote(s): with their party's majority 68, against it 1.
+Recorded positions (86): “contre” 52, “pour” 32, “abstention” 2.
+By area (every vote): abortion: “pour” 3, “contre” 1; assisted dying: “contre” 47, “pour” 20, “abstention” 1; free speech and civil liberties: “pour” 2; marriage and family: “pour” 5, “contre” 3, “abstention” 1; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 73 vote(s): with their party's majority 72, against it 1.
 With us or against us, on the 40 recorded vote(s) with a verdict: with us 5, against us 35 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,11 +59,11 @@ The latest 20:
 | 27 Jun 2026 | contre | GDR (at the vote) | [l'amendement n° 935 de M. Juvin à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7770) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | GDR (at the vote) | [l'amendement n° 1196 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7769) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-62 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+66 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 17 June 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 11 November 2026).
 - **Cross-party groups:** Illettrisme et illectronisme (Membre, since 12 February 2025); Illettrisme et illectronisme (Vice-Président, since 19 February 2025); Langues et cultures régionales (Membre, since 12 February 2025).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024).
 
@@ -98,8 +98,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 10 of 21 sitting(s), 2024-11-04 to 2026-10-26.
 - **Commission des affaires économiques**: attended 8 of 14 sitting(s) (2 excused or with a reason given), 2024-12-04 to 2026-10-07.
 - **Commission des affaires sociales**: attended 6 of 8 sitting(s) (2 excused or with a reason given), 2024-10-21 to 2026-06-03.
+- **Commission des affaires étrangères**: attended 1 of 2 sitting(s) (1 excused or with a reason given), 2026-11-04 to 2026-11-10.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-10-07 to 2026-10-07.
-- **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 1 sitting(s), 2025-12-10 to 2025-12-10.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 1 of 1 sitting(s), 2025-03-25 to 2025-03-25.
 

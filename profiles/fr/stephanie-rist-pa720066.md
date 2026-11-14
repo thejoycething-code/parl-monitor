@@ -22,13 +22,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 26 February 2026); PO0 (first 2 December 2024, last 2 December 2024); NI (first 27 January 2026, last 29 January 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 7 June 2024); EPR (first 9 October 2024, last 26 February 2026); PO0 (first 2 December 2024, last 2 December 2024); NI (first 27 January 2026, last 29 January 2026).
 
-## Votes on our ground (391)
+## Votes on our ground (526)
 
-Recorded positions (391): “nonVotant” 297, “contre” 69, “pour” 24, “abstention” 1.
-By area (every vote): abortion: “nonVotant” 1; assisted dying: “nonVotant” 294, “contre” 61, “pour” 20, “abstention” 1; free speech and civil liberties: “contre” 2; marriage and family: “contre” 5, “pour” 1; surrogacy and embryology: “pour” 3, “nonVotant” 1; prostitution and trafficking: “contre” 1; organ donation: “nonVotant” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 93 vote(s): with their party's majority 89, against it 4.
+Recorded positions (526): “nonVotant” 297, “contre” 155, “pour” 72, “abstention” 2.
+By area (every vote): abortion: “contre” 5, “pour” 4, “nonVotant” 1; assisted dying: “nonVotant” 294, “contre” 131, “pour” 36, “abstention” 2; conversion practices: “pour” 3; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 3, “pour” 2; religious freedom: “pour” 18, “contre” 7; marriage and family: “contre” 5, “pour” 1; surrogacy and embryology: “pour” 7, “contre” 3, “nonVotant” 1; prostitution and trafficking: “contre” 1; organ donation: “nonVotant” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 226 vote(s): with their party's majority 213, against it 13.
 With us or against us, on the 40 recorded vote(s) with a verdict: with us 11, against us 29 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 24 Feb 2026 | nonVotant | EPR (at the vote) | [l'article 16 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5711) · **watched** | assisted dying, tier 1 |
 | 24 Feb 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 506 de Mme Mansouri et les amendements identiques suivants de suppression de l'article 16 de la proposition de loi relative…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5710) · **watched** | assisted dying, tier 1 |
 
-371 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+506 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

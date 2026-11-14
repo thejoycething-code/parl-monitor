@@ -23,13 +23,13 @@ Group spells, as the source dates them: GDR (26 June 2012 to 20 June 2017); NI (
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 4 November 2026).
+- Recorded at votes in the store: GDR (first 3 July 2012, last 8 November 2016); GDR (first 4 July 2017, last 16 January 2022); LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 12 November 2026).
 
-## Votes on our ground (47)
+## Votes on our ground (63)
 
-Recorded positions (47): “contre” 22, “pour” 14, “abstention” 11.
-By area (every vote): assisted dying: “contre” 21, “pour” 12, “abstention” 11; free speech and civil liberties: “pour” 2, “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 36 vote(s): with their party's majority 32, against it 4.
+Recorded positions (63): “contre” 29, “pour” 21, “abstention” 13.
+By area (every vote): abortion: “pour” 4, “contre” 2; assisted dying: “contre” 26, “pour” 14, “abstention” 11; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “abstention” 1; surrogacy and embryology: “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 49 vote(s): with their party's majority 45, against it 4.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 6, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 14 May 2025 | contre | LFI-NFP (at the vote) | [l'amendement n° 85 de M. Bazin à l'article 5 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lecture…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1655) | assisted dying, tier 2 |
 | 14 May 2025 | abstention | LFI-NFP (at the vote) | [l'amendement n° 395 de M. Bentz à l'article 5 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lectur…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1654) | assisted dying, tier 1 |
 
-27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+43 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 38 of 177 sitting(s) (129 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires sociales**: attended 38 of 178 sitting(s) (130 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 5 of 45 sitting(s), 2025-07-09 to 2025-11-27.
 - **Délégation aux outre-mer**: attended 10 of 23 sitting(s), 2024-10-02 to 2026-10-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 12 sitting(s) (4 excused or with a reason given), 2025-02-19 to 2026-10-29.

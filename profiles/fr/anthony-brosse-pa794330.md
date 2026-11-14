@@ -17,21 +17,21 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 15 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RE (first 11 July 2022, last 7 June 2024); EPR (first 15 October 2024, last 10 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (1003)
+## Votes on our ground (1029)
 
-Recorded positions (1003): “contre” 852, “pour” 148, “abstention” 3.
-By area (every vote): abortion: “contre” 3, “pour” 3; assisted dying: “contre” 812, “pour” 134, “abstention” 3; sex-based rights: “pour” 1; parental rights and education: “contre” 2; free speech and civil liberties: “contre” 6, “pour” 4; religious freedom: “contre” 10, “pour” 1; marriage and family: “contre” 20; surrogacy and embryology: “contre” 1, “pour” 1; prostitution and trafficking: “pour” 4, “contre” 1; organ donation: “contre” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 996 vote(s): with their party's majority 976, against it 20.
+Recorded positions (1029): “contre” 867, “pour” 159, “abstention” 3.
+By area (every vote): abortion: “contre” 6, “pour” 6; assisted dying: “contre” 822, “pour” 137, “abstention” 3; sex-based rights: “pour” 3; parental rights and education: “contre” 2; free speech and civil liberties: “contre” 8, “pour” 6; religious freedom: “contre” 10, “pour” 1; marriage and family: “contre” 20, “pour” 1; surrogacy and embryology: “contre” 1, “pour” 1; prostitution and trafficking: “pour” 4, “contre” 1; organ donation: “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1022 vote(s): with their party's majority 1002, against it 20.
 With us or against us, on the 821 recorded vote(s) with a verdict: with us 73, against us 748 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,11 +59,11 @@ The latest 20:
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1278 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7810) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1112 de M. Bernhardt et l'amendement identique suivant de rétablissement de l'article 17 (supprimé) de la proposition de lo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7809) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-983 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1009 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (14)
 
-- **Committees:** Commission des affaires économiques (Membre, since 7 November 2026).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 14 November 2026).
 - **Cross-party groups:** Déserts médicaux et accès aux soins (Membre, since 17 January 2025); Eau et biodiversité (Membre, since 17 January 2025); Forêt et filière bois (Membre, since 17 January 2025); Forêt et filière bois (Vice-Président, since 18 February 2025); Gestion des déchets, économie circulaire et économie verte (Membre, since 17 January 2025); Gestion des déchets, économie circulaire et économie verte (Secrétaire, since 19 February 2025); Logement et écoconstruction (Membre, since 17 January 2025); Logement et écoconstruction (Secrétaire, since 4 March 2025); Longévité et adaptation de la société au vieillissement (Membre, since 17 January 2025); Ruralité (Membre, since 17 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 17 January 2025); Vie associative, éducation populaire et bénévolat (Secrétaire, since 6 February 2025).
 - **Other bodies:** Conseil supérieur de la forêt et du bois (Membre titulaire, since 6 November 2024).
 
@@ -95,9 +95,9 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission du développement durable et de l'aménagement du territoire**: attended 24 of 90 sitting(s) (48 excused or with a reason given), 2024-07-20 to 2026-07-15.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 34 sitting(s) (3 excused or with a reason given), 2026-04-28 to 2026-11-03.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 35 sitting(s) (3 excused or with a reason given), 2026-04-28 to 2026-11-10.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 12 sitting(s) (2 excused or with a reason given), 2025-04-09 to 2026-10-21.
-- **Commission des affaires économiques**: attended 2 of 6 sitting(s), 2024-10-23 to 2025-06-11.
+- **Commission des affaires économiques**: attended 2 of 7 sitting(s), 2024-10-23 to 2026-11-09.
 - **PO853879**: attended 0 of 5 sitting(s) (3 excused or with a reason given), 2024-12-17 to 2025-06-24.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 4 sitting(s), 2025-05-21 to 2026-05-19.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 3 sitting(s), 2024-11-27 to 2024-12-04.

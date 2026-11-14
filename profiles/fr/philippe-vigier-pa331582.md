@@ -24,13 +24,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LC (2
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 22 October 2024, last 3 November 2026).
+- Recorded at votes in the store: UDI (first 23 January 2013, last 8 November 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 7 December 2017, last 17 October 2018); LT (first 19 October 2018, last 29 July 2020); DEM (first 5 October 2020, last 8 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 22 October 2024, last 3 November 2026).
 
-## Votes on our ground (782)
+## Votes on our ground (918)
 
-Recorded positions (782): “contre” 686, “pour” 95, “abstention” 1.
-By area (every vote): abortion: “contre” 2; assisted dying: “contre” 680, “pour” 94, “abstention” 1; free speech and civil liberties: “contre” 4; marriage and family: “pour” 1; surrogacy and embryology: “contre” 1; organ donation: “contre” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 752 vote(s): with their party's majority 735, against it 17.
+Recorded positions (918): “contre” 769, “pour” 146, “abstention” 3.
+By area (every vote): abortion: “contre” 4, “pour” 2; assisted dying: “contre” 746, “pour” 103, “abstention” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 5, “abstention” 1; religious freedom: “pour” 32, “contre” 8, “abstention” 1; marriage and family: “pour” 1; surrogacy and embryology: “contre” 7, “pour” 7; organ donation: “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 877 vote(s): with their party's majority 853, against it 24.
 With us or against us, on the 705 recorded vote(s) with a verdict: with us 66, against us 639 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 27 Jun 2026 | pour | DEM (at the vote) | [l'article 15 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7800) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 15 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 948 de M. Juvin à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7799) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-762 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+898 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 
@@ -89,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 108 of 220 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires sociales**: attended 108 of 221 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Délégation aux outre-mer**: attended 0 of 22 sitting(s) (3 excused or with a reason given), 2024-10-31 to 2026-10-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 11 of 14 sitting(s), 2025-05-21 to 2026-03-25.
 - **Commission des affaires économiques**: attended 3 of 8 sitting(s), 2025-12-17 to 2026-10-07.

@@ -24,13 +24,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 3 June 2024); ECOS (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (136)
+## Votes on our ground (148)
 
-Recorded positions (136): “pour” 92, “contre” 39, “abstention” 5.
-By area (every vote): abortion: “pour” 2; assisted dying: “contre” 25, “pour” 16, “abstention” 3; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 23, “contre” 8, “abstention” 2; religious freedom: “pour” 7, “contre” 2; marriage and family: “pour” 40, “contre” 4; surrogacy and embryology: “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 130 vote(s): with their party's majority 127, against it 3.
+Recorded positions (148): “pour” 101, “contre” 42, “abstention” 5.
+By area (every vote): abortion: “pour” 6, “contre” 1; assisted dying: “contre” 27, “pour” 16, “abstention” 3; sex-based rights: “pour” 5; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 23, “contre” 8, “abstention” 2; religious freedom: “pour” 7, “contre” 2; marriage and family: “pour” 41, “contre” 4; surrogacy and embryology: “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 141 vote(s): with their party's majority 138, against it 3.
 With us or against us, on the 36 recorded vote(s) with a verdict: with us 17, against us 19 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,11 +58,11 @@ The latest 20:
 | 17 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 146 de Mme Firmin Le Bodo de suppression de l'article 7 de la proposition de loi visant à garantir l'égal accès de tous à l…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5462) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 17 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 48 de Mme Loir et l'amendement identique suivant à l'article 6 bis (supprimé) de la proposition de loi visant à garantir l'…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5461) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 
-116 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+128 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (17)
 
-- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 23 September 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires économiques (Membre, since 7 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 23 September 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires étrangères (Membre, since 10 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** **Racisme et discriminations raciales ou religieuses (Membre, since 23 January 2025)** (on our ground: the study group on racial and religious discrimination); **Racisme et discriminations raciales ou religieuses (Vice-Président, since 10 February 2025)** (on our ground: the study group on racial and religious discrimination); Antisémitisme (Membre, since 6 March 2025); Gestion des déchets, économie circulaire et économie verte (Membre, since 23 January 2025); Groupe d'études à vocation internationale France-Syrie (Membre, since 23 January 2025); Villes et banlieues (Co-Président, since 28 January 2025); Villes et banlieues (Membre, since 23 January 2025).
 - **Delegations:** Délégation aux outre-mer (Membre, since 20 September 2024); Délégation chargée des groupes d’amitié et des groupes d’études à vocation internationale (Membre, since 6 January 2026); Délégation chargée du patrimoine artistique et culturel (Membre, since 6 January 2026); Délégation française à l'Assemblée parlementaire du Conseil de l'Europe (Membre suppléant, since 6 March 2025).
 - **Other bodies:** Commission d'évaluation de l'aide publique au développement (Membre titulaire, since 24 March 2025); Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Conseil d'administration de Campus France (Membre titulaire, since 18 September 2024).
@@ -97,7 +97,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 67 of 173 sitting(s) (99 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 67 of 174 sitting(s) (100 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 0 of 29 sitting(s) (4 excused or with a reason given), 2025-03-05 to 2025-07-02.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 5 of 23 sitting(s) (3 excused or with a reason given), 2025-04-08 to 2026-10-14.
 - **Délégation aux outre-mer**: attended 2 of 23 sitting(s) (3 excused or with a reason given), 2024-10-02 to 2026-10-29.
@@ -107,7 +107,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 9 of 10 sitting(s), 2024-10-30 to 2026-05-19.
 - **Commission des affaires européennes**: attended 8 of 8 sitting(s), 2025-02-05 to 2026-05-06.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 5 sitting(s), 2025-10-15 to 2026-10-20.
-- **Commission des affaires économiques**: attended 2 of 3 sitting(s), 2026-09-30 to 2026-11-03.
+- **Commission des affaires économiques**: attended 3 of 4 sitting(s), 2026-09-30 to 2026-11-09.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.
 - 4 more body(ies) in the store.
 

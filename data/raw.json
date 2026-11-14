@@ -3643,7 +3643,7 @@
       "sha256": "31dd2ce3bc4e08a79daf0e5298cd1eee221dd40e1d5b04d251ad9e95b6ceb82c"
     },
     "2026-11-14": {
-      "bytes": 178982061,
+      "bytes": 252883355,
       "feeds": [
         "at-agenda",
         "at-chamber",
@@ -3655,6 +3655,7 @@
         "at-regional-agenda",
         "at-ris",
         "at-rollcalls",
+        "attendance",
         "be-agenda",
         "be-chamber",
         "be-govdocs-health",
@@ -3676,7 +3677,18 @@
         "do-rollcalls",
         "ec-rollcalls",
         "es-rollcalls",
+        "eu-amendment-text",
+        "eu-ministers",
+        "fr-agenda",
+        "fr-chamber",
+        "fr-courts",
+        "fr-govdocs-dd",
+        "fr-govdocs-solidarites",
+        "fr-hatvp",
+        "fr-petitions",
+        "fr-pq-answers",
         "fr-rollcalls",
+        "fr-senat",
         "hr-agenda",
         "hr-govdocs",
         "hr-ministers",
@@ -3704,11 +3716,11 @@
         "prov-pe",
         "pt-rollcalls"
       ],
-      "files": 9790,
-      "parts": 7,
+      "files": 10309,
+      "parts": 8,
       "published_by": "local",
-      "published_utc": "2026-11-14T12:02:41Z",
-      "sha256": "91715715e1132bb1a633f62d1e24d367df1b9ef26296c771690985349855572e"
+      "published_utc": "2026-11-14T14:06:30Z",
+      "sha256": "9815e26b588b8fe0c0de83c43307c57f296b86bdbdc4832ad478016886132fb3"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

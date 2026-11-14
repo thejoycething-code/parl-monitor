@@ -24,13 +24,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 22 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 22 October 2024, last 10 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
-## Votes on our ground (337)
+## Votes on our ground (388)
 
-Recorded positions (337): “pour” 255, “contre” 70, “abstention” 12.
-By area (every vote): assisted dying: “pour” 233, “contre” 48, “abstention” 8; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “pour” 2; free speech and civil liberties: “contre” 21, “pour” 19, “abstention” 2; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 324 vote(s): with their party's majority 317, against it 7.
+Recorded positions (388): “pour” 279, “contre” 84, “abstention” 25.
+By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “pour” 255, “contre” 60, “abstention” 21; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “pour” 2; free speech and civil liberties: “contre” 21, “pour” 19, “abstention” 2; marriage and family: “contre” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 362 vote(s): with their party's majority 353, against it 9.
 With us or against us, on the 267 recorded vote(s) with a verdict: with us 249, against us 18 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,15 @@ The latest 20:
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 37 de M. Hetzel et les amendements identiques suivants à l’article 4 de la proposition de loi relative au droit à l’aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7539) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 37 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 185 de M. Le Fur et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7538) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 185 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-317 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+368 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 11 Apr 2024 | [Exclure de l'enseignement public les élèves convaincus de radicalisation islamiste](https://www.assemblee-nationale.fr/dyn/16/dossiers/exclure_eleves_radicalisation_islamiste) | DLR5L16N49769 | first author (initiator of the dossier) | religious freedom |
+| 6 Dec 2022 | [Respecter le principe de laïcité dans les établissements d’enseignement supérieur et de la recherche](https://www.assemblee-nationale.fr/dyn/16/dossiers/laicite_enseignement_superieur) | DLR5L16N46776 | first author (initiator of the dossier) | religious freedom |
+| 20 Sep 2022 | [Renforcer l’application du principe de laïcité dans les écoles et établissements publics d’enseignement](https://www.assemblee-nationale.fr/dyn/16/dossiers/renforcer_laicite_ecoles) | DLR5L16N46225 | first author (initiator of the dossier) | religious freedom |
 
 ## Committees and groups (8)
 
@@ -80,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 102 of 213 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 103 of 215 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 6 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 5 of 55 sitting(s), 2025-03-05 to 2025-06-13.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 1 of 8 sitting(s), 2026-06-23 to 2026-07-02.

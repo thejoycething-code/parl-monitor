@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
-## Votes on our ground (325)
+## Votes on our ground (404)
 
-Recorded positions (325): “contre” 145, “pour” 121, “abstention” 59.
-By area (every vote): abortion: “abstention” 1; assisted dying: “pour” 89, “contre” 74, “abstention” 53; sex-based rights: “abstention” 2; parental rights and education: “abstention” 1, “contre” 1; free speech and civil liberties: “contre” 21, “pour” 19, “abstention” 3; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 36, “pour” 10; prostitution and trafficking: “contre” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 266 vote(s): with their party's majority 204, against it 62.
+Recorded positions (404): “contre” 164, “pour” 149, “abstention” 91.
+By area (every vote): abortion: “pour” 4, “abstention” 3, “contre” 2; assisted dying: “pour” 104, “contre” 90, “abstention” 82; sex-based rights: “pour” 6, “abstention” 2; parental rights and education: “abstention” 1, “contre” 1; free speech and civil liberties: “pour” 22, “contre” 21, “abstention” 4; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 37, “pour” 10; prostitution and trafficking: “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 313 vote(s): with their party's majority 245, against it 68.
 With us or against us, on the 138 recorded vote(s) with a verdict: with us 65, against us 73 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 19 Feb 2026 | abstention | RN (at the vote) | [l'amendement n° 851 de M. Sitzenstuhl à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5558) · **watched** | assisted dying, tier 1 |
 | 19 Feb 2026 | abstention | RN (at the vote) | [l'amendement n° 1296 de M. Lenoir à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5556) · **watched** | assisted dying, tier 1 |
 
-305 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+384 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (19)
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 105 of 200 sitting(s) (27 excused or with a reason given), 2024-07-20 to 2026-11-03.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 106 of 202 sitting(s) (27 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 3 of 54 sitting(s) (21 excused or with a reason given), 2025-06-18 to 2025-11-27.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 19 of 33 sitting(s) (2 excused or with a reason given), 2025-01-14 to 2025-06-10.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 1 of 31 sitting(s) (19 excused or with a reason given), 2024-11-06 to 2026-10-13.

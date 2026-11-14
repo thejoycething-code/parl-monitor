@@ -16,9 +16,9 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (17)
 
-- **Committees:** Commission des affaires économiques (Membre, since 7 November 2026).
+- **Committees:** Commission des affaires étrangères (Membre, since 13 November 2026).
 - **Cross-party groups:** Francophonie (Membre, since 23 January 2025); Groupe d'études à vocation internationale France-Syrie (Membre, since 6 February 2025); Groupe d'études à vocation internationale France-Syrie (Vice-Président, since 6 February 2025); Kurdes (Membre, since 23 January 2025); Kurdes (Vice-Président, since 5 March 2025); Logement et écoconstruction (Membre, since 23 January 2025); Ouïghours (Membre, since 18 March 2025); Polices municipales (Membre, since 23 January 2025); Spectacle vivant (Membre, since 23 January 2025); Thermalisme (Membre, since 23 January 2025); Thermalisme (Vice-Président, since 11 March 2025); Villes et banlieues (Membre, since 23 January 2025).
 - **Delegations:** Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Trésorier adjoint, since 6 March 2025).
 - **Inquiries:** Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Membre, since 20 July 2026).
@@ -99,14 +99,16 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 101 of 163 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 102 of 164 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 6 of 64 sitting(s) (1 excused or with a reason given), 2025-11-12 to 2026-04-27.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 2 of 15 sitting(s), 2026-07-21 to 2026-11-03.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 2 of 17 sitting(s), 2026-07-21 to 2026-11-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 8 sitting(s), 2024-10-31 to 2026-09-29.
 - **Commission de la défense nationale et des forces armées**: attended 3 of 6 sitting(s) (1 excused or with a reason given), 2024-10-30 to 2026-02-04.
 - **Commission des affaires européennes**: attended 5 of 6 sitting(s), 2025-04-09 to 2026-10-14.
 - **Commission des affaires sociales**: attended 3 of 6 sitting(s), 2025-10-22 to 2026-02-03.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.
+- **Commission des affaires culturelles et de l'éducation**: attended 0 of 2 sitting(s), 2026-11-10 to 2026-11-10.
+- **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-11-09 to 2026-11-09.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2026-09-30 to 2026-09-30.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 1 of 1 sitting(s), 2026-09-07 to 2026-09-07.
 

@@ -23,13 +23,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: FI (first 4 July 2017, last 22 February 2022); LFI-NUPES (first 12 July 2022, last 3 June 2024); ECOS (first 8 October 2024, last 29 October 2026).
 
-## Votes on our ground (54)
+## Votes on our ground (71)
 
-Recorded positions (54): “contre” 25, “pour” 25, “abstention” 4.
-By area (every vote): assisted dying: “contre” 24, “pour” 21, “abstention” 3; free speech and civil liberties: “abstention” 1; marriage and family: “pour” 4, “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 50 vote(s): with their party's majority 50, against it 0.
+Recorded positions (71): “pour” 35, “contre” 31, “abstention” 5.
+By area (every vote): abortion: “pour” 4, “contre” 2; assisted dying: “contre” 25, “pour” 21, “abstention” 3; sex-based rights: “pour” 5, “abstention” 1; free speech and civil liberties: “contre” 2, “abstention” 1; religious freedom: “contre” 1; marriage and family: “pour” 4, “contre” 1; surrogacy and embryology: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 61 vote(s): with their party's majority 61, against it 0.
 With us or against us, on the 19 recorded vote(s) with a verdict: with us 3, against us 16 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 21 May 2025 | abstention | ECOS (at the vote) | [l'amendement n° 1803 de Mme Colin-Oesterlé et l'amendement identique suivant à l'article 5 de la proposition de loi relative au droit à l'a…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1924) · **watched** | assisted dying, tier 1 |
 | 21 May 2025 | contre | ECOS (at the vote) | [l'amendement n° 1458 de Mme Colin-Oesterlé à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1923) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 
@@ -68,7 +68,7 @@ The latest 20:
 
 ## Committees and groups (2)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 7 November 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 10 November 2026).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -89,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 36 of 197 sitting(s) (30 excused or with a reason given), 2024-10-24 to 2026-11-04.
+- **Commission des affaires économiques**: attended 36 of 198 sitting(s) (30 excused or with a reason given), 2024-10-24 to 2026-11-10.
 - **Commission de la défense nationale et des forces armées**: attended 12 of 43 sitting(s), 2024-07-20 to 2026-10-21.
 - **Commission des affaires sociales**: attended 9 of 10 sitting(s), 2024-10-16 to 2026-10-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 7 sitting(s), 2025-10-20 to 2026-06-03.

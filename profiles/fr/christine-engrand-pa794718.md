@@ -19,18 +19,18 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 29 October 2024, last 12 November 2024); NI (first 26 November 2024, last 20 October 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 29 October 2024, last 12 November 2024); NI (first 26 November 2024, last 20 October 2026).
 
-## Votes on our ground (81)
+## Votes on our ground (102)
 
-Recorded positions (81): “pour” 59, “contre” 18, “abstention” 4.
-By area (every vote): abortion: “pour” 1; assisted dying: “pour” 56, “contre” 17, “abstention” 2; sex-based rights: “abstention” 2; free speech and civil liberties: “pour” 2, “contre” 1; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 44 vote(s): with their party's majority 30, against it 14.
+Recorded positions (102): “pour” 77, “contre” 20, “abstention” 5.
+By area (every vote): abortion: “pour” 4, “abstention” 1, “contre” 1; assisted dying: “pour” 65, “contre” 17, “abstention” 2; sex-based rights: “pour” 6, “abstention” 2; free speech and civil liberties: “pour” 2, “contre” 1; marriage and family: “contre” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 64 vote(s): with their party's majority 49, against it 15.
 With us or against us, on the 62 recorded vote(s) with a verdict: with us 53, against us 9 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 23 Jun 2026 | contre | NI (at the vote) | [l'amendement n° 1281 de Mme Battistel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7477) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | pour | NI (at the vote) | [l'amendement n° 153 de Mme Hamelet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7476) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 153 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (14)
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 86 of 163 sitting(s) (15 excused or with a reason given), 2024-11-27 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 86 of 164 sitting(s) (15 excused or with a reason given), 2024-11-27 to 2026-11-10.
 - **Commission des affaires économiques**: attended 2 of 23 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2025-02-18.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 4 sitting(s), 2024-10-29 to 2024-11-13.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 2 sitting(s), 2025-02-18 to 2026-09-30.

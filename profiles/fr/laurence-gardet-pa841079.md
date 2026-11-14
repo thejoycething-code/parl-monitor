@@ -22,7 +22,7 @@ Group spells, as the source dates them: RN (8 October 2026 to now).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 8 October 2026, last 4 November 2026).
+- Recorded at votes in the store: RN (first 8 October 2026, last 12 November 2026).
 
 ## Votes on our ground (2)
 
@@ -47,7 +47,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 19 of 30 sitting(s), 2026-10-08 to 2026-11-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 21 of 32 sitting(s), 2026-10-08 to 2026-11-12.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

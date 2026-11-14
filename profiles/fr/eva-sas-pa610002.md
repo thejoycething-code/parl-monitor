@@ -18,20 +18,20 @@ Group spells, as the source dates them: Écolo (26 June 2012 to 19 May 2016); NI
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOLO (first 10 October 2012, last 3 May 2016); NI (first 9 June 2016, last 22 November 2016); ECOLO (first 12 July 2022, last 7 June 2024); ECOS (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (193)
+## Votes on our ground (229)
 
-Recorded positions (193): “contre” 137, “pour” 53, “abstention” 3.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 133, “pour” 33, “abstention” 3; free speech and civil liberties: “pour” 4, “contre” 2; religious freedom: “pour” 11, “contre” 2; marriage and family: “pour” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 2, “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 190 vote(s): with their party's majority 188, against it 2.
+Recorded positions (229): “contre” 153, “pour” 71, “abstention” 5.
+By area (every vote): abortion: “pour” 5, “contre” 1; assisted dying: “contre” 148, “pour” 47, “abstention” 5; free speech and civil liberties: “pour” 4, “contre” 2; religious freedom: “pour” 11, “contre” 2; marriage and family: “pour” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 2, “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 220 vote(s): with their party's majority 218, against it 2.
 With us or against us, on the 145 recorded vote(s) with a verdict: with us 11, against us 134 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,11 +59,11 @@ The latest 20:
 | 19 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 1125 de M. Juvin à l'article 3 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5554) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 446 de Mme Gruet et les amendements identiques suivants à l'article 3 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5553) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-173 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+209 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 30 October 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 11 November 2026).
 - **Cross-party groups:** **Discriminations et LGBTQI-phobies (Membre, since 4 February 2025)** (on our ground: the study group on LGBTQI discrimination); **Discriminations et LGBTQI-phobies (Vice-Président, since 11 March 2025)** (on our ground: the study group on LGBTQI discrimination); **Prostitution (Membre, since 4 February 2025)** (on our ground: the study group on prostitution); **Prostitution (Vice-Président, since 18 February 2025)** (on our ground: the study group on prostitution); Antisémitisme (Membre, since 22 January 2025); Antisémitisme (Vice-Président, since 11 February 2025).
 - **Other bodies:** Conseil de surveillance du Fonds de réserve pour les retraites (Membre titulaire, since 27 November 2024).
 
@@ -83,9 +83,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 137 of 295 sitting(s) (70 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 138 of 297 sitting(s) (70 excused or with a reason given), 2024-07-20 to 2026-11-12.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 14 of 38 sitting(s), 2026-02-25 to 2026-06-17.
-- **Commission des affaires sociales**: attended 6 of 6 sitting(s), 2025-04-11 to 2026-02-04.
+- **Commission des affaires sociales**: attended 7 of 7 sitting(s), 2025-04-11 to 2026-11-10.
 - **Commission des affaires économiques**: attended 2 of 6 sitting(s) (3 excused or with a reason given), 2026-04-08 to 2026-10-28.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 3 sitting(s) (2 excused or with a reason given), 2024-10-29 to 2025-04-30.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 2 sitting(s), 2025-11-05 to 2025-11-05.

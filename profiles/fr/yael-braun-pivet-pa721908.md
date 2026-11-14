@@ -22,13 +22,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 8 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 October 2022, last 7 June 2024); EPR (first 8 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (1250)
+## Votes on our ground (1371)
 
-Recorded positions (1250): “nonVotant” 1231, “contre” 10, “pour” 9.
-By area (every vote): abortion: “nonVotant” 6; assisted dying: “nonVotant” 1100, “contre” 10, “pour” 9; sex-based rights: “nonVotant” 3; parental rights and education: “nonVotant” 4; free speech and civil liberties: “nonVotant” 46; religious freedom: “nonVotant” 17; marriage and family: “nonVotant” 46; surrogacy and embryology: “nonVotant” 5; prostitution and trafficking: “nonVotant” 6; organ donation: “nonVotant” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 19 vote(s): with their party's majority 19, against it 0.
+Recorded positions (1371): “nonVotant” 1300, “pour” 40, “contre” 31.
+By area (every vote): abortion: “nonVotant” 8, “pour” 2; assisted dying: “nonVotant” 1167, “contre” 11, “pour” 10; conversion practices: “pour” 1; sex-based rights: “contre” 6, “pour” 4, “nonVotant” 3; parental rights and education: “nonVotant” 4, “pour” 1; free speech and civil liberties: “nonVotant” 46, “pour” 6, “contre” 5; religious freedom: “nonVotant” 17, “pour” 12, “contre” 9; marriage and family: “nonVotant” 46, “pour” 2; surrogacy and embryology: “nonVotant” 5, “pour” 2; prostitution and trafficking: “nonVotant” 6; organ donation: “nonVotant” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 71 vote(s): with their party's majority 70, against it 1.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 4, against us 6 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 27 Jun 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 1278 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7810) · **watched** | assisted dying, tier 1 |
 | 27 Jun 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 1112 de M. Bernhardt et l'amendement identique suivant de rétablissement de l'article 17 (supprimé) de la proposition de lo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7809) · **watched** | assisted dying, tier 1 |
 
-1230 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1351 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 
@@ -89,9 +89,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 93 sitting(s) (82 excused or with a reason given), 2025-11-17 to 2026-10-21.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 95 sitting(s) (84 excused or with a reason given), 2025-11-17 to 2026-11-12.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 50 sitting(s) (39 excused or with a reason given), 2024-07-20 to 2025-10-15.
-- **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 17 sitting(s) (16 excused or with a reason given), 2024-10-03 to 2026-10-13.
+- **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 18 sitting(s) (17 excused or with a reason given), 2024-10-03 to 2026-11-10.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 13 sitting(s) (13 excused or with a reason given), 2024-10-16 to 2025-11-04.
 - **Commission des affaires économiques**: attended 0 of 11 sitting(s) (4 excused or with a reason given), 2025-01-22 to 2026-10-07.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 9 sitting(s) (7 excused or with a reason given), 2024-10-09 to 2026-05-20.

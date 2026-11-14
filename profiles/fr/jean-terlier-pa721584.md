@@ -24,13 +24,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 5 June 2024); EPR (first 9 October 2024, last 9 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (97)
+## Votes on our ground (144)
 
-Recorded positions (97): “contre” 75, “pour” 22.
-By area (every vote): abortion: “contre” 2; assisted dying: “contre” 32, “pour” 15; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 14, “pour” 3; marriage and family: “contre” 26, “pour” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 97 vote(s): with their party's majority 96, against it 1.
+Recorded positions (144): “contre” 99, “pour” 45.
+By area (every vote): abortion: “contre” 5, “pour” 3; assisted dying: “contre” 43, “pour” 15; sex-based rights: “pour” 4, “contre” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 18, “pour” 7; religious freedom: “pour” 4, “contre” 2; marriage and family: “contre” 26, “pour” 3; surrogacy and embryology: “pour” 6, “contre” 3; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 144 vote(s): with their party's majority 143, against it 1.
 With us or against us, on the 38 recorded vote(s) with a verdict: with us 3, against us 35 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 26 Jan 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (premiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5192) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 83 de Mme Belluco après l'article 7 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5191) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+124 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 124 of 189 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 125 of 191 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission des affaires sociales**: attended 11 of 13 sitting(s), 2024-10-09 to 2026-10-14.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 8 sitting(s), 2025-04-03 to 2026-04-08.
 - **Commission des affaires économiques**: attended 6 of 7 sitting(s), 2025-11-18 to 2026-05-06.

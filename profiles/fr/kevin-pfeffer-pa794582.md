@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 7 June 2024); RN (first 9 October 2024, last 12 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
-## Votes on our ground (274)
+## Votes on our ground (323)
 
-Recorded positions (274): “contre” 144, “pour” 85, “abstention” 45.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 77, “pour” 60, “abstention” 40; sex-based rights: “abstention” 2, “contre” 1; free speech and civil liberties: “contre” 18, “pour” 18, “abstention” 3; religious freedom: “contre” 15, “pour” 2; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 229 vote(s): with their party's majority 167, against it 62.
+Recorded positions (323): “contre” 156, “pour” 101, “abstention” 66.
+By area (every vote): abortion: “pour” 4, “abstention” 2, “contre” 1; assisted dying: “contre” 87, “pour” 72, “abstention” 59; sex-based rights: “abstention” 2, “contre” 1, “pour” 1; free speech and civil liberties: “contre” 18, “pour” 18, “abstention” 3; religious freedom: “contre” 15, “pour” 2; marriage and family: “contre” 34, “pour” 3; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 257 vote(s): with their party's majority 191, against it 66.
 With us or against us, on the 131 recorded vote(s) with a verdict: with us 54, against us 77 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,11 +59,11 @@ The latest 20:
 | 24 Feb 2026 | abstention | RN (at the vote) | [l'amendement n° 560 de Mme Mansouri et l'amendement identique suivant à l'article 17 (examen prioritaire) de la proposition de loi relative…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5697) · **watched** | assisted dying, tier 1 |
 | 24 Feb 2026 | abstention | RN (at the vote) | [l'amendement n° 535 de Mme Mansouri à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5696) · **watched** | assisted dying, tier 1 |
 
-254 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+303 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 
-- **Committees:** Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026); Commission des affaires économiques (Membre, since 7 November 2026).
+- **Committees:** Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026); Commission des affaires étrangères (Membre, since 10 November 2026).
 - **Cross-party groups:** Condition et bien-être des animaux (Membre, since 29 January 2025); Enjeux frontaliers et transfrontaliers (Membre, since 20 January 2025).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024).
 
@@ -92,13 +92,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 99 of 182 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 99 of 183 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 6 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Commission des affaires européennes**: attended 1 of 3 sitting(s), 2026-05-20 to 2026-06-03.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 2 sitting(s), 2024-11-13 to 2026-09-30.
+- **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2026-09-30 to 2026-11-09.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2025-11-12 to 2025-11-12.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 2 sitting(s), 2025-07-09 to 2025-07-10.
-- **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-09-30 to 2026-09-30.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 1 of 1 sitting(s), 2026-04-27 to 2026-04-27.
 - **Délégation aux droits des enfants**: attended 1 of 1 sitting(s), 2025-05-21 to 2025-05-21.
 

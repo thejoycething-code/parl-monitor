@@ -24,7 +24,7 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 28 October 2026).
+- Recorded at votes in the store: SRC (first 23 July 2014, last 9 February 2016); SOC (first 8 October 2024, last 28 October 2026).
 
 ## Votes on our ground (534)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (14)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 21 May 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 13 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** Antisémitisme (Membre, since 23 January 2025); Autisme (Membre, since 17 February 2025); Autisme (Secrétaire, since 18 February 2025); Chasse et pêche (Membre, since 29 September 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 20 October 2026); Handicap et inclusion (Membre, since 9 January 2025); Jeu vidéo (Membre, since 9 January 2025); Langues et cultures régionales (Membre, since 9 January 2025); Santé mentale (Membre, since 9 January 2025); Vigne, vin et œnologie (Membre, since 9 January 2025); Villes et banlieues (Membre, since 23 January 2025).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 4 October 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024).
@@ -98,8 +98,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 7 of 31 sitting(s) (4 excused or with a reason given), 2024-11-06 to 2026-10-13.
 - **Commission des affaires économiques**: attended 0 of 8 sitting(s), 2024-10-24 to 2025-05-07.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 5 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-02-04.
+- **Commission des affaires culturelles et de l'éducation**: attended 2 of 4 sitting(s), 2025-12-10 to 2026-11-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 4 sitting(s), 2026-05-20 to 2026-05-20.
-- **Commission des affaires culturelles et de l'éducation**: attended 1 of 2 sitting(s), 2025-12-10 to 2025-12-10.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 1 sitting(s), 2024-11-20 to 2024-11-20.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 1 sitting(s), 2025-03-26 to 2025-03-26.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à interdire les dispositifs électroniques de vapotage à usage unique**: attended 0 of 1 sitting(s), 2025-01-23 to 2025-01-23.

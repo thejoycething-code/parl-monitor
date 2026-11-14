@@ -24,13 +24,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 15 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 4 June 2024); RN (first 15 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
-## Votes on our ground (584)
+## Votes on our ground (626)
 
-Recorded positions (584): “pour” 457, “contre” 117, “abstention” 10.
-By area (every vote): assisted dying: “pour” 436, “contre” 73, “abstention” 8; sex-based rights: “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 14, “contre” 10, “abstention” 2; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 4; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 574 vote(s): with their party's majority 574, against it 0.
+Recorded positions (626): “pour” 488, “contre” 124, “abstention” 14.
+By area (every vote): abortion: “contre” 2, “pour” 2, “abstention” 1; assisted dying: “pour” 456, “contre” 77, “abstention” 10; sex-based rights: “pour” 6, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 17, “contre” 10, “abstention” 3; marriage and family: “contre” 34, “pour” 3; prostitution and trafficking: “pour” 4; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 612 vote(s): with their party's majority 610, against it 2.
 With us or against us, on the 508 recorded vote(s) with a verdict: with us 492, against us 16 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 27 Jun 2026 | contre | RN (at the vote) | [l'amendement n° 687 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7807) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | RN (at the vote) | [l'amendement n° 5 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir (n…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7806) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-564 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+606 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 
@@ -96,7 +96,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 72 of 182 sitting(s) (42 excused or with a reason given), 2024-07-20 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 72 of 183 sitting(s) (42 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 2 sitting(s), 2025-07-09 to 2025-07-10.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

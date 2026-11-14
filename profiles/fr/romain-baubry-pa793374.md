@@ -22,13 +22,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 22 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 22 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
-## Votes on our ground (87)
+## Votes on our ground (120)
 
-Recorded positions (87): “pour” 62, “contre” 20, “abstention” 5.
-By area (every vote): assisted dying: “pour” 62, “contre” 20, “abstention” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 82 vote(s): with their party's majority 82, against it 0.
+Recorded positions (120): “pour” 80, “contre” 28, “abstention” 12.
+By area (every vote): abortion: “abstention” 3, “contre” 1; assisted dying: “pour” 80, “contre” 26, “abstention” 9; marriage and family: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 108 vote(s): with their party's majority 107, against it 1.
 With us or against us, on the 66 recorded vote(s) with a verdict: with us 62, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 19 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 271 de M. Hetzel à l'article 3 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5550) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 271 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 44 de M. Hetzel et l'amendement identique suivant à l'article 3 de la proposition de loi relative au droit à l'aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5549) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 44 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-67 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+100 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -92,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 52 of 154 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-05-11.
-- **Commission des affaires étrangères**: attended 11 of 35 sitting(s), 2025-06-17 to 2026-11-04.
+- **Commission des affaires étrangères**: attended 11 of 36 sitting(s), 2025-06-17 to 2026-11-10.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 3 sitting(s), 2024-10-31 to 2026-09-29.
 

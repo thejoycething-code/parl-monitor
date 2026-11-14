@@ -24,13 +24,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 4 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
-## Votes on our ground (119)
+## Votes on our ground (157)
 
-Recorded positions (119): “pour” 68, “contre” 47, “abstention” 4.
-By area (every vote): abortion: “abstention” 1, “contre” 1; assisted dying: “pour” 58, “contre” 13, “abstention” 2; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 2; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “pour” 3, “abstention” 1; prostitution and trafficking: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 115 vote(s): with their party's majority 115, against it 0.
+Recorded positions (157): “pour” 95, “contre” 56, “abstention” 6.
+By area (every vote): abortion: “pour” 4, “abstention” 2, “contre” 2; assisted dying: “pour” 75, “contre” 20, “abstention” 3; sex-based rights: “pour” 6; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 2; marriage and family: “contre” 34, “pour” 3; surrogacy and embryology: “pour” 3, “abstention” 1; prostitution and trafficking: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 151 vote(s): with their party's majority 151, against it 0.
 With us or against us, on the 67 recorded vote(s) with a verdict: with us 66, against us 1 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 22 Jun 2026 | pour | RN (at the vote) | [la motion de rejet péalable, déposée par M. Patrick Hetzel, de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture)…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7432) · **watched** · **with us** (confirmed reading) · their vote meant: to reject DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-99 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+137 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (9)
 

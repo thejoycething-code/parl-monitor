@@ -20,13 +20,47 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 8 October 2024, last 15 October 2024).
+- Recorded at votes in the store: UMP (first 21 November 2012, last 19 February 2015); LES-REP (first 29 September 2015, last 5 April 2016); LR (first 4 July 2017, last 16 February 2022); LR (first 11 July 2022, last 6 June 2024); DR (first 8 October 2024, last 15 October 2024).
 
-## Bills and items on our ground they authored or introduced (1)
+## Votes on our ground (213)
+
+Recorded positions (213): “pour” 96, “contre” 81, “nonVotant” 21, “abstention” 15.
+By area (every vote): abortion: “nonVotant” 3, “contre” 2, “pour” 1; assisted dying: “pour” 38, “contre” 15; sex-based rights: “nonVotant” 4, “pour” 1; free speech and civil liberties: “pour” 2, “contre” 1, “nonVotant” 1; religious freedom: “pour” 29, “contre” 14, “abstention” 10, “nonVotant” 8; marriage and family: “abstention” 1, “nonVotant” 1; surrogacy and embryology: “contre” 49, “pour” 25, “nonVotant” 4, “abstention” 3; prostitution and trafficking: “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 175 vote(s): with their party's majority 174, against it 1.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 6 Jun 2024 | contre | LR (at the vote) | [l'amendement n° 2204 de Mme Battistel et l'amendement identique suivant à l'article 6 du projet de loi relatif à l'accompagnement des malad…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4070) | assisted dying, tier 2 |
+| 6 Jun 2024 | pour | LR (at the vote) | [l'amendement n° 76 de M. Bazin et les amendements identiques suivants de suppression de l'article 6 du projet de loi relatif à l'accompagne…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4069) | assisted dying, tier 2 |
+| 6 Jun 2024 | contre | LR (at the vote) | [l'amendement n° 3308 de Mme Maillart-Méhaignerie de rédaction globale de l'article 5 bis du projet de loi relatif à l'accompagnement des ma…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4068) | assisted dying, tier 2 |
+| 6 Jun 2024 | contre | LR (at the vote) | [l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lecture).; on: Accompagnement des malades…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4067) | assisted dying, tier 2 |
+| 6 Jun 2024 | contre | LR (at the vote) | [l'amendement n° 2467 de Mme Simonnet à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4066) | assisted dying, tier 2 |
+| 6 Jun 2024 | pour | LR (at the vote) | [l'amendement n° 147 de M. Hetzel et l'amendement identique suivant à l'article 5 du projet de loi relatif à l'accompagnement des malades et…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4065) | assisted dying, tier 2 |
+| 6 Jun 2024 | pour | LR (at the vote) | [l'amendement n° 2379 de Mme Genevard à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4064) | assisted dying, tier 2 |
+| 6 Jun 2024 | pour | LR (at the vote) | [l'amendement n° 2853 de Mme Gatel à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lectu…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4063) | assisted dying, tier 2 |
+| 6 Jun 2024 | pour | LR (at the vote) | [l'amendement n° 555 de Mme Petex et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des malad…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4062) | assisted dying, tier 2 |
+| 4 Jun 2024 | pour | LR (at the vote) | [l'amendement n° 546 de Mme Ménard et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des mala…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4047) | assisted dying, tier 2 |
+| 4 Jun 2024 | pour | LR (at the vote) | [l'amendement n° 874 de M. Ray et l'amendement identique suivant à l'article 5 du projet de loi relatif à l'accompagnement des malades et de…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4046) | assisted dying, tier 2 |
+| 4 Jun 2024 | pour | LR (at the vote) | [l'amendement n° 649 de M. Juvin à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lecture…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4045) | assisted dying, tier 2 |
+| 4 Jun 2024 | contre | LR (at the vote) | [l'amendement n° 12 de Mme Frédérique Meunier et l'amendement identique suivant à l'article 5 du projet de loi relatif à l'accompagnement de…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4044) | assisted dying, tier 2 |
+| 4 Jun 2024 | contre | LR (at the vote) | [l'amendement n° 2199 de Mme Pires Beaune à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (premièr…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4043) | assisted dying, tier 2 |
+| 4 Jun 2024 | contre | LR (at the vote) | [l'amendement n° 925 de Mme Frédérique Meunier à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (pr…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4042) | assisted dying, tier 2 |
+| 4 Jun 2024 | pour | LR (at the vote) | [l'amendement n° 63 de Mme Dogor-Such à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4041) | assisted dying, tier 2 |
+| 4 Jun 2024 | pour | LR (at the vote) | [l'amendement n° 387 de Mme Genevard et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des ma…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4040) | assisted dying, tier 2 |
+| 4 Jun 2024 | contre | LR (at the vote) | [l'amendement n° 2992 de M. Dharréville à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4039) | assisted dying, tier 2 |
+| 4 Jun 2024 | pour | LR (at the vote) | [l'amendement n° 52 de M. Bazin à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lecture)…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4038) | assisted dying, tier 2 |
+| 4 Jun 2024 | pour | LR (at the vote) | [l'amendement n° 1330 de Mme Blin et l'amendement identique suivant à l'article 5 du projet de loi relatif à l'accompagnement des malades et…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4037) | assisted dying, tier 2 |
+
+193 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 17 Sep 2024 | [Rétablir le régime de déclaration de l’instruction en famille](https://www.assemblee-nationale.fr/dyn/17/dossiers/declaration_instruction_en_famille) | DLR5L17N50388 | first author (initiator of the dossier) | parental rights and education |
+| 20 Dec 2017 | [Police et sécurité : dispositif d'écoute et de signalement contre la radicalisation islamiste dans les établissements de l’enseignement sup…](https://www.assemblee-nationale.fr/dyn/15/dossiers/ecoute_signalement_islamistes_enseignement_superieur) | DLR5L15N36238 | first author (initiator of the dossier) | religious freedom |
 
 ## Attendance
 

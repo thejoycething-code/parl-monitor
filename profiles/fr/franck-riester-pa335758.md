@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); UMP (
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 14 April 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: UMP (first 9 April 2013, last 25 February 2014); LES-REP (first 29 September 2015, last 5 April 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 7 December 2017, last 10 October 2018); RE (first 4 March 2024, last 4 March 2024); EPR (first 9 October 2024, last 14 April 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (64)
 

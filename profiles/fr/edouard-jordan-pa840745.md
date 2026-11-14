@@ -67,8 +67,8 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 26 of 53 sitting(s), 2026-04-28 to 2026-11-03.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 3 of 15 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-11-03.
+- **Commission des affaires économiques**: attended 26 of 55 sitting(s), 2026-04-28 to 2026-11-10.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 3 of 17 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-11-10.
 - **Commission des affaires sociales**: attended 4 of 10 sitting(s), 2026-09-23 to 2026-10-12.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 2 sitting(s), 2026-06-16 to 2026-07-07.
 
