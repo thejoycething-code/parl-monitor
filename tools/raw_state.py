@@ -71,9 +71,11 @@ A push now records, in data/.raw-index.json (local, untracked), the exact
 files behind each digest it published. When the folder's published digest is
 one this copy published itself and every one of those files is still here
 unchanged, only the new files go up, as the next part
-(raw-<folder>.part<n>.tar); the parts already there stay. Parts never
-overlap, so the digest over every part is still the folder's. Anything else
-(a changed file, more than MAX_PARTS parts)
+(raw-<folder>.part<n>.tar); the parts already there stay. Since 14 November
+2026 a file whose bytes changed goes up again in the add-on too, and a pull
+unpacks the parts in order with the later copy winning, so the digest over
+every part (later wins) is still the folder's. Anything else
+(a published file gone from here, more than MAX_PARTS parts)
 sends the folder whole, as before, which also drops the add-on parts.
 Since 13 November 2026 a folder another writer moved is merged first (as
 above) and then, when every published file is here unchanged, only the files
@@ -337,10 +339,16 @@ def make_tars(folder_path, folder, tmp, part_bytes=None, rels=None, first=1):
     return out
 
 
-def extract_union(tar_path, folder_path):
+def extract_union(tar_path, folder_path, written=None):
     """Unpack beneath the folder WITHOUT overwriting any local file: the
     merge for two runs that archived into the same day. Rejects members
-    that would escape the folder."""
+    that would escape the folder.
+
+    `written`: a set shared across the parts of ONE folder, unpacked in part
+    order. A file an earlier part wrote in this same unpack is replaced by a
+    later part's copy (an add-on may carry a newer version of a published
+    file, 14 November 2026); a file that was here before is still never
+    touched."""
     folder_path = os.path.abspath(folder_path)    # a relative path failed the escape check
     os.makedirs(folder_path, exist_ok=True)
     added = 0
@@ -351,20 +359,25 @@ def extract_union(tar_path, folder_path):
             dest = os.path.normpath(os.path.join(folder_path, m.name))
             if not dest.startswith(os.path.abspath(folder_path) + os.sep) and dest != os.path.abspath(folder_path):
                 raise ValueError("tar member escapes the folder: {0}".format(m.name))
-            if os.path.exists(dest):
+            replace = written is not None and m.name in written
+            if os.path.exists(dest) and not replace:
                 continue
             os.makedirs(os.path.dirname(dest), exist_ok=True)
             src = tar.extractfile(m)
             with open(dest, "wb") as handle:
                 shutil.copyfileobj(src, handle)
-            added += 1
+            if written is not None:
+                written.add(m.name)
+            if not replace:
+                added += 1
     return added
 
 
-def extract_matching(tar_path, folder_path, patterns):
+def extract_matching(tar_path, folder_path, patterns, written=None):
     """extract_union for the members whose name matches one of `patterns`,
     and only those. -> {rel: bytes} of every matching member (unpacked now or
-    already here). The folder is made only when something matches."""
+    already here). The folder is made only when something matches.
+    `written` as extract_union's."""
     folder_path = os.path.abspath(folder_path)
     got = {}
     with tarfile.open(tar_path, "r") as tar:
@@ -375,11 +388,13 @@ def extract_matching(tar_path, folder_path, patterns):
             if not dest.startswith(folder_path + os.sep):
                 raise ValueError("tar member escapes the folder: {0}".format(m.name))
             got[m.name] = m.size
-            if os.path.exists(dest):
+            if os.path.exists(dest) and not (written is not None and m.name in written):
                 continue
             os.makedirs(os.path.dirname(dest), exist_ok=True)
             with open(dest, "wb") as handle:
                 shutil.copyfileobj(tar.extractfile(m), handle)
+            if written is not None:
+                written.add(m.name)
     return got
 
 
@@ -445,16 +460,19 @@ def added_files(files, record, published_sha, held):
     """The files to send as an add-on, or None when the folder must go up
     whole. An add-on is safe only when this copy published the current
     digest itself (`record` names it and it is held), every file behind that
-    digest is still here unchanged, and something new is there: the parts
-    then stay disjoint, so the union over every part hashes to the folder."""
+    digest is still here, and something is new or changed. A changed file
+    goes up again in the add-on and the later part's copy wins (pull,
+    tar_files): since 14 November 2026, when Brazil's two member lists,
+    re-read with new bytes by every history-backfill step, sent the day
+    folder whole six times in a night (360 MB)."""
     if not record or not published_sha or record.get("sha256") != published_sha:
         return None
     if published_sha not in (held or []):
         return None
     old = record.get("files") or {}
-    if any(files.get(rel) != sha for rel, sha in old.items()):
+    if any(rel not in files for rel in old):
         return None
-    new = sorted(rel for rel in files if rel not in old)
+    new = sorted(rel for rel in files if old.get(rel) != files[rel])
     return new or None
 
 
@@ -798,9 +816,9 @@ def pull(log=print, since_days=None, today=None, include=None, feeds=None):
                 continue
             try:
                 if folder in filtered:
-                    got = {}
+                    got, written = {}, set()
                     for part in dest:
-                        got.update(extract_matching(part, path, feeds))
+                        got.update(extract_matching(part, path, feeds, written))
                     if got:
                         rec = partial.get(folder)
                         if rec and rec.get("sha256") == meta["sha256"]:
@@ -811,8 +829,9 @@ def pull(log=print, since_days=None, today=None, include=None, feeds=None):
                     # The published tar is the union of everything anyone archived;
                     # local files that are not in it (this run's own new payloads,
                     # or a laptop's) stay, because nothing here deletes or overwrites.
+                    written = set()
                     for part in dest:
-                        extract_union(part, path)
+                        extract_union(part, path, written)
                     partial.pop(folder, None)
             finally:
                 # Each tar goes as soon as it is unpacked (24 October 2026:
@@ -882,25 +901,10 @@ def map_digest(files):
 
 def tar_digest(tar_paths):
     """The same content digest folder_digest() gives, computed from a tar's
-    members (or every part's, for a folder published in parts): what the
-    ASSET holds, independent of any local file."""
-    if isinstance(tar_paths, str):
-        tar_paths = [tar_paths]
-    entries = []
-    for tar_path in tar_paths:
-        with tarfile.open(tar_path, "r") as tar:
-            for m in tar.getmembers():
-                if not m.isfile():
-                    continue
-                fh = hashlib.sha256()
-                src = tar.extractfile(m)
-                for chunk in iter(lambda: src.read(1 << 20), b""):
-                    fh.update(chunk)
-                entries.append((m.name, fh.hexdigest()))
-    h = hashlib.sha256()
-    for name, hexd in sorted(entries):
-        h.update(name.encode("utf-8") + b"\0" + hexd.encode() + b"\n")
-    return h.hexdigest()
+    members (or every part's, for a folder published in parts; a later part's
+    copy of a file wins, as on a pull): what the ASSET holds, independent of
+    any local file."""
+    return map_digest(tar_files(tar_paths))
 
 
 class publish_guard:
@@ -1006,9 +1010,9 @@ def push(log=print):
                     theirs_files = tar_files(dest)
                     if map_digest(theirs_files) == published_sha:
                         moved_record[folder] = {"sha256": published_sha, "files": theirs_files}
-                    added = 0
+                    added, written = 0, set()
                     for part in dest:
-                        added += extract_union(part, path)
+                        added += extract_union(part, path, written)
                         os.remove(part)
                     if added or remote != current:
                         log("  {0}: merged {1} published file(s) in before uploading".format(
@@ -1052,7 +1056,7 @@ def push(log=print):
             if folder in moved_record:
                 # Merged from another writer's copy: every published file is
                 # here (the merge never overwrites, so a local file that
-                # differs keeps its own content and added_files refuses).
+                # differs keeps its own content and goes up in the add-on).
                 new = added_files(files, moved_record[folder], published_sha, [published_sha])
             else:
                 new = added_files(files, index.get(folder), published_sha, held.get(folder))

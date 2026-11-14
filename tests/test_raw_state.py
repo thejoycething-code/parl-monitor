@@ -842,12 +842,39 @@ class AddOnTests(RawReleaseFixture):
         self.pull_fresh()
         self.assertEqual(rs.folder_digest(self.folder)[0], digest)
 
-    def test_a_changed_published_file_sends_the_folder_whole(self):
+    def test_a_changed_published_file_goes_up_in_the_add_on(self):
+        # 14 November 2026: Brazil's member lists, re-read with new bytes by
+        # every history-backfill step, sent the day folder whole six times.
         self.push()
         self.add("a.json.gz", b"changed")
+        self.add("f.json.gz")
         entry = self.push()
-        self.assertNotIn("parts", entry)
-        self.assertEqual(entry["sha256"], rs.folder_digest(self.folder)[0])
+        self.assertEqual(entry["parts"], 2)
+        self.assertEqual(rs._tar_names_of(self.store[rs.asset_name("2026-11-10", 2)]),
+                         ["a.json.gz", "f.json.gz"])
+        digest = rs.folder_digest(self.folder)[0]
+        self.assertEqual(entry["sha256"], digest)
+        self.pull_fresh()                     # the later part's copy wins
+        self.assertEqual(rs.folder_digest(self.folder)[0], digest)
+        with open(os.path.join(self.folder, "a.json.gz"), "rb") as fh:
+            self.assertEqual(fh.read(), b"changed")
+
+    def test_a_file_changed_twice_pulls_back_as_the_latest(self):
+        self.push()
+        self.add("a.json.gz", b"second")
+        self.push()
+        self.add("a.json.gz", b"third")
+        entry = self.push()
+        self.assertEqual(entry["parts"], 3)
+        digest = rs.folder_digest(self.folder)[0]
+        self.pull_fresh()
+        self.assertEqual(rs.folder_digest(self.folder)[0], digest)
+
+    def test_a_published_file_gone_from_here_sends_the_folder_whole(self):
+        self.push()
+        os.remove(os.path.join(self.folder, "a.json.gz"))
+        self.add("f.json.gz")
+        self.assertNotIn("parts", self.push())
 
     def test_a_folder_another_writer_moved_sends_only_this_copys_files(self):
         # 13 November 2026: after GitHub's US-weekly half republished the
@@ -893,13 +920,18 @@ class AddOnTests(RawReleaseFixture):
         self.pull_fresh()
         self.assertEqual(rs.folder_digest(self.folder)[0], digest)
 
-    def test_a_merged_folder_with_a_clashing_file_goes_up_whole(self):
+    def test_a_merged_folder_with_a_clashing_file_sends_this_copys_version(self):
         self.push()
         self.other_writer_adds("both.json.gz", b"github's copy")
         self.add("both.json.gz", b"the mini's copy")
         entry = self.push()
-        self.assertNotIn("parts", entry)
-        self.assertEqual(entry["sha256"], rs.folder_digest(self.folder)[0])
+        self.assertEqual(entry["parts"], 2)
+        self.assertEqual(rs._tar_names_of(self.store[rs.asset_name("2026-11-10", 2)]),
+                         ["both.json.gz"])
+        digest = rs.folder_digest(self.folder)[0]
+        self.assertEqual(entry["sha256"], digest)
+        self.pull_fresh()
+        self.assertEqual(rs.folder_digest(self.folder)[0], digest)
 
     def test_nothing_new_after_the_merge_adopts_the_published_entry(self):
         self.push()

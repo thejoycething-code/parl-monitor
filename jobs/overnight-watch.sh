@@ -2,8 +2,10 @@
 # The overnight division watches, paired (13 November 2026, Chris: "Build
 # all"): the US and Australian watches woke separately within 20 minutes of
 # each other (us 01:40 and 04:40, au 01:20 and 06:20), each with its own lock,
-# clone update and raw publish. Now one job at 01:35 and 06:15 London,
-# Tuesday to Saturday: the US watch every time (the House's last vote fell
+# clone update and raw publish. Now one job at 01:35 (Tuesday to Friday) and
+# 06:15 (Tuesday to Saturday) London; no Saturday 01:35, since hr-weekly holds
+# the lock 01:30 to about 03:35 and on 14 November the watch gave up after
+# its two hours in the queue. The US watch every time (the House's last vote fell
 # 21:00-01:00 London on 45 of 72 days, 02:00-04:00 on 5), the Australian one
 # Tuesday to Friday (OpenAustralia posts a sitting day 22:05-00:05 London).
 # Each member's raw publish is deferred to the one at the end
