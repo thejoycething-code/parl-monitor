@@ -436,7 +436,7 @@ class BelgiumTests(unittest.TestCase):
         asked = []
 
         class Client:
-            def get_bytes(self, url, feed, name):
+            def get_bytes(self, url, feed, name, headers=None):
                 asked.append(url)
                 return b"<result><start>0</start><total>0</total><items></items></result>"
 

@@ -1852,3 +1852,15 @@ Read live from the MacBook Air through `src/http.py` on 13 November 2026 (sittin
   sitting record of the 52nd to 55th is already in the raw archive (read by
   be_rollcalls in October), so tools/be_chamber.py reads them from data/raw
   or from ~/runner/cache/be-criv, filled once from the published archive.
+
+### data.lachambre.be answers in the first type the Accept names (14 November 2026)
+
+The Belgian open-data service (`/v0/qrva`) honours the first media type in
+the request's Accept header. `src/http.py` sends
+`application/json, text/xml, ...` by default, so the history backfill's first
+run of `leg-55-od` got JSON (`{"start","total","items":[...]}`, values
+untrimmed) and the XML reader saw "no total". Asked with
+`Accept: application/xml` the same URL answers `Content-Type: application/xml`
+(probed from the Mini). Every open-data request now sends
+`pq_answers_be.OD_ACCEPT`, and a JSON reply is recorded as a gap. A plain
+curl (`*/*`) gets XML, which is why the 13 November probes did not show it.
