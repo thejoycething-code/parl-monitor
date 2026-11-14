@@ -3643,7 +3643,7 @@
       "sha256": "31dd2ce3bc4e08a79daf0e5298cd1eee221dd40e1d5b04d251ad9e95b6ceb82c"
     },
     "2026-11-14": {
-      "bytes": 281523323,
+      "bytes": 283690164,
       "feeds": [
         "at-agenda",
         "at-chamber",
@@ -3735,11 +3735,11 @@
         "pt-regional-agenda",
         "pt-rollcalls"
       ],
-      "files": 10813,
-      "parts": 15,
+      "files": 11605,
+      "parts": 16,
       "published_by": "local",
-      "published_utc": "2026-11-14T16:10:03Z",
-      "sha256": "dd7725d7d5f8bb667810863b1bbe11f13aaa21d4affb2a46f7181ad42312b01a"
+      "published_utc": "2026-11-14T17:00:29Z",
+      "sha256": "fa260a1ec0b8f431c8f5a7b8d498506a2191fd6981e0024cdaa76133eb4be098"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
