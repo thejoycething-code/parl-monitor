@@ -132,11 +132,15 @@ class RoundTripTests(unittest.TestCase):
                          '{"sent": 1}\n')
         self.assertEqual(open(os.path.join(self.stage_dir, ".workflow")).read().strip(),
                          "Brazil weekly")
+        # What the merge wrote, for the publish (only those shards export).
+        names = json.load(open(os.path.join(self.stage_dir, ".tables")))
+        self.assertTrue({"br_speeches", "source_runs", "_delta_applied"} <= set(names), names)
         # Saving twice (a publish that failed, then a retry) changes nothing.
         self.assertEqual(writers.save(self.stage_dir, log=self.out.append), 0)
         conn = sqlite3.connect(self.writers.db)
         self.assertEqual(conn.execute("SELECT count(*) FROM br_speeches").fetchone()[0], 3)
         conn.close()
+        self.assertEqual(json.load(open(os.path.join(self.stage_dir, ".tables"))), [])
         writers.done(self.stage_dir, log=self.out.append)
         self.assertEqual(writers.pending(self.stage_dir), [])
         self.assertEqual(writers.save(self.stage_dir, log=self.out.append), 4)

@@ -13,6 +13,11 @@
 #
 # mini_run: no-store   (neither watch reads or writes the store)
 # mini_run: chain au-division-watch us-division-watch
+# Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c, 14 November
+# 2026, Chris: "Build all of this"): in a lane, its members' deferred
+# publishes are deferred to the save, which merges and publishes once under
+# the lock. MINI_COLLECT=0 runs it the old way.
+# mini_run: collect-outside-lock
 set -o pipefail
 cd "$(dirname "$0")/.."
 DOW="${CHAIN_WEEKDAY:-$(TZ=Europe/London date +%u)}"

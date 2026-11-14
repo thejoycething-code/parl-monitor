@@ -7,6 +7,15 @@ on:
   # Dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
+      stage_only:
+        # The Mini's collect lane asking (tools/github_half.sh, 14 November
+        # 2026): with the half's own box, collect on a copy with change
+        # capture on and hand the change back as the artifact "half-stage";
+        # publish and commit nothing. The Mini's save merges it under its
+        # lock. Never by hand.
+        description: "With the half: stage the change for the Mini's save; publish nothing"
+        type: boolean
+        default: false
       reclassify:
         # After a watchlist-br change, or once config/taxonomy-pt.yaml
         # exists: re-derive every stored BR bill's and division's areas,
@@ -125,6 +134,9 @@ jobs:
         # card embeds its thumbnail), never the whole archive, which outgrows
         # a runner's disk (24 October 2026: Chris, "Apply all these fixes").
         run: python3 tools/raw_state.py --pull --since-days 1 --include member-photos
+      - name: Change capture (the Mini's lane asked)
+        if: inputs.stage_only == true && steps.fetch.outcome == 'success'
+        run: python3 tools/collect_stage.py begin
       - name: Members, nominal votes and their bills (Câmara and Senado); publish
         # jobs/br-weekly.sh is shared with the Mac Mini runner. It publishes
         # the raw archive and then the store itself (tools/raw_state.py,
@@ -132,6 +144,7 @@ jobs:
         # included; the next step commits the sidecars.
         if: steps.fetch.outcome == 'success'
         env:
+          COLLECT_PHASE: ${{ inputs.stage_only == true && 'collect' || '' }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BR_RECLASSIFY: ${{ inputs.reclassify }}
           BR_STATES_GITHUB: ${{ inputs.states_github }}
@@ -139,6 +152,16 @@ jobs:
           SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
           SLACK_DM_USER_ID: U05LJP0BT61
         run: bash jobs/br-weekly.sh | tee /tmp/br-weekly.log
+      - name: Stage the change for the Mini's save
+        if: always() && inputs.stage_only == true && steps.fetch.outcome == 'success'
+        run: python3 tools/collect_stage.py stage --job br-weekly --stage "$RUNNER_TEMP/half-stage"
+      - uses: actions/upload-artifact@v4
+        if: always() && inputs.stage_only == true && steps.fetch.outcome == 'success'
+        with:
+          name: half-stage
+          path: ${{ runner.temp }}/half-stage
+          retention-days: 3
+          include-hidden-files: true
       - name: Health summary
         if: always()
         run: |
@@ -159,7 +182,7 @@ jobs:
         # Paired with the publish inside the job script -- an uncommitted
         # sidecar next to a published store is the divergence this repo has
         # already paid for.
-        if: always() && steps.fetch.outcome == 'success'
+        if: always() && steps.fetch.outcome == 'success' && inputs.stage_only != true
         run: |
           git config user.name "parl-monitor bot"
           git config user.email "actions@users.noreply.github.com"

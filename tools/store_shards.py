@@ -68,7 +68,11 @@ CORE = "core"
 # Tables with a shard of their own whatever their name. source_runs is the
 # heartbeat every push stamps (db_state.stamp_heartbeat): alone, it costs a
 # few kilobytes a push instead of making core (about 21 MB) change every time.
-TABLE_SHARDS = {"source_runs": "runs"}
+TABLE_SHARDS = {"source_runs": "runs",
+                # The merge's own ledger (src/store_delta.APPLIED, 14 November
+                # 2026): every save writes it, so in core it would make core
+                # change on every save.
+                "_delta_applied": "runs"}
 # Shared tables keyed by country are split BY ROW on this column.
 ROW_KEY = "cc"
 # cc values that belong to a group rather than a shard of their own name.
@@ -216,9 +220,10 @@ def _fast(conn):
     conn.execute("PRAGMA synchronous=OFF")
 
 
-def export(db, out_dir, log=None):
+def export(db, out_dir, log=None, only=None):
     """Write one SQLite file per shard into out_dir from the store at `db`.
-    -> {shard: path}. The store is opened read-only."""
+    -> {shard: path}. The store is opened read-only. `only`: export just
+    these shards (a save that knows what it touched; touched_shards)."""
     os.makedirs(out_dir, exist_ok=True)
     src = sqlite3.connect(uri(db, "ro"), uri=True)
     try:
@@ -237,6 +242,8 @@ def export(db, out_dir, log=None):
         src.close()
     paths = {}
     for shard in sorted(layout):
+        if only is not None and shard not in only:
+            continue
         path = os.path.join(out_dir, shard + ".db")
         _fresh(path)
         conn = sqlite3.connect(uri(path), uri=True, isolation_level=None)
@@ -276,6 +283,36 @@ def export(db, out_dir, log=None):
             log("  shard {0}: {1} table(s), {2:.1f} MB".format(
                 shard, len(layout[shard]), os.path.getsize(path) / 1e6))
     return paths
+
+
+def shard_tables(db):
+    """{shard: set(tables)} for the store at `db`: where export puts each
+    table (a cc-split table is listed under every shard it spans)."""
+    conn = sqlite3.connect(uri(db, "ro"), uri=True)
+    try:
+        layout = plan(conn)
+        for _type, _name, on, _sql in _others(conn):
+            layout.setdefault(table_shard(on), [])
+    finally:
+        conn.close()
+    return {shard: {t for t, _w, _p in entries} for shard, entries in layout.items()}
+
+
+def touched_shards(layout, names):
+    """The shards a change to tables `names` can alter, given shard_tables'
+    layout: every shard holding one of them (a split table's every shard), a
+    view or a table not in the layout by its name, and "runs" (every push
+    stamps its heartbeat there)."""
+    names = set(names)
+    out = {TABLE_SHARDS["source_runs"]}
+    listed = set()
+    for shard, tables in layout.items():
+        hit = tables & names
+        if hit:
+            out.add(shard)
+            listed |= hit
+    out |= {table_shard(n) for n in names - listed}
+    return out
 
 
 def rebuild(shard_paths, dest, prepare=None, done=None):

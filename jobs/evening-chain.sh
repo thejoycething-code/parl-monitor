@@ -17,6 +17,11 @@
 # fails does not stop the others; the chain fails at the end, after publishing.
 #
 # mini_run: chain division-watch vote-briefs-daily day-sweep ie-division-watch us-division-watch
+# Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c, 14 November
+# 2026, Chris: "Build all of this"): in a lane, its members' deferred
+# publishes are deferred to the save, which merges and publishes once under
+# the lock. MINI_COLLECT=0 runs it the old way.
+# mini_run: collect-outside-lock
 set -o pipefail
 cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Day sweep}"   # the chain's own publish: the sweep's heartbeat

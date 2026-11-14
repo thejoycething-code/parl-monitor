@@ -24,7 +24,14 @@ wf=$(cat "$COLLECT_STAGE/.workflow" 2>/dev/null)
 [ -n "$wf" ] && export GITHUB_WORKFLOW="$wf"
 prc=0
 python3 tools/raw_state.py --push || prc=1
-python3 tools/db_state.py --push || prc=1
+# Only the shards holding the tables the merge wrote are exported
+# (tools/db_state.py SAVE_TABLES; 14 November 2026). A no-store job (no store
+# here: mini_run sets it aside) merged nothing, so there is no store to publish.
+if [ -f data/parl-monitor.db ]; then
+  SAVE_TABLES="$COLLECT_STAGE/.tables" python3 tools/db_state.py --push || prc=1
+else
+  echo "save: a no-store job; the store is not published"
+fi
 [ "$prc" = 0 ] || exit 1
 python3 tools/collect_stage.py done
 [ -s "$COLLECT_STAGE/.conflict" ] && exit 5
