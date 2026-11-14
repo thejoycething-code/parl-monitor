@@ -197,11 +197,18 @@ class RunTests(unittest.TestCase):
         sleeper = __import__("subprocess").Popen(["sleep", "30"])
         self.addCleanup(sleeper.wait)
         self.addCleanup(sleeper.kill)
-        with open(os.path.join(qdir, "%017d-%d" % (1, sleeper.pid)), "w") as h:
-            h.write("edition-publish\n")
         env = {"MINI_YIELD_QUEUE": qdir, "MINI_YIELD_FLAG": flag, "MINI_YIELD_AFTER": "0"}
-        r = Runner([(0, "8 sittings read\n")] * 4)
-        with mock.patch.dict(os.environ, env), mock.patch.dict(drain._yield, {"at": None, "who": None}):
+
+        class Arrives(Runner):
+            # The edition publish queues while the first period runs.
+            def __call__(self, argv, env, timeout, log=print):
+                with open(os.path.join(qdir, "%017d-%d" % (1, sleeper.pid)), "w") as h:
+                    h.write("edition-publish\n")
+                return super().__call__(argv, env, timeout, log)
+
+        r = Arrives([(0, "8 sittings read\n")] * 4)
+        with mock.patch.dict(os.environ, env), mock.patch.dict(drain._yield, {"at": None, "who": None}), \
+                mock.patch.object(drain, "YIELD_CHECK_S", 0):
             self.assertEqual(self.run_(r), hb.EXIT_OK)
         self.assertEqual(len(r.calls), 1)
         self.assertTrue(any("stopped before t8: yielded the lock" in line for line in self.out))

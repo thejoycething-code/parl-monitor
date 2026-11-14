@@ -298,6 +298,10 @@ def camara_speeches(run):
     listed = []
     failed = 0
     for start, end in windows(run.since, until, SPEECH_WINDOW_DAYS):
+        # The lists too may wait for a scheduled job (14 November 2026): a
+        # year is twelve of them, each up to 120 s, before the first speech.
+        if run.out_of_time("speech lists", len(listed)):
+            break
         try:
             raw = run.client.get_text(LIST.format(_br(start), _br(end)), FEED,
                                       "discursos-{0}-{1}".format(start, end), timeout=120)
@@ -438,7 +442,11 @@ def _ymd(iso):
 def senado_speeches(run):
     until = getattr(run, "until", None) or run.today
     listed, failed = [], 0
+    if run.out_of_time("Senate speech lists", 0):
+        return
     for start, end in windows(run.since, until, SPEECH_WINDOW_DAYS):
+        if run.out_of_time("Senate speech lists", len(listed)):
+            break
         try:
             obj = run.client.get_json(SENADO_LIST.format(_ymd(start), _ymd(end)), FEED,
                                       "senado-discursos-{0}-{1}".format(start, end), timeout=120)

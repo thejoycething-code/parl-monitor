@@ -186,6 +186,7 @@ def run_pool(keys, plans, db_path, since, minutes, workers=WORKERS_DEFAULT, extr
     """Run the plans `keys` (parse_plans) up to `workers` at a time, never
     two on one site. Returns the job's exit code."""
     from src import history_backfill as hb
+    from src import drain
     min_left_s = hb.MIN_PERIOD_S if min_left_s is None else min_left_s
     workers = max(1, int(workers))
     deadline = clock() + minutes * 60
@@ -250,6 +251,14 @@ def run_pool(keys, plans, db_path, since, minutes, workers=WORKERS_DEFAULT, extr
                         proc.kill()
             left = deadline - clock()
             busy = set().union(*[v[1] for v in running.values()]) if running else set()
+            # No new plan once a scheduled job waits for the Mini's lock (14
+            # November 2026: the pool went from Brazil's speeches straight on
+            # with the edition publish waiting); the running ones stop at
+            # their own checks, and the rest are "not started; next run".
+            if waiting and len(running) < workers and drain.yield_now():
+                log("history backfill pool: a scheduled job waits; {0} plan(s) not started "
+                    "this turn".format(len(waiting)))
+                waiting = []
             while waiting and len(running) < workers and left >= min_left_s:
                 key = next_startable(waiting, busy)
                 if key is None:

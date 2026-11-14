@@ -416,14 +416,16 @@ def run(conn, plan, since=SINCE_DEFAULT, minutes=MINUTES_DEFAULT, runner=None, c
     # BETWEEN PERIODS TOO (14 November 2026): Brazil's 2019 speeches period
     # ended and the run went straight on to 2015 while the edition publish and
     # the vote briefs had waited since 06:30. A collector checks only inside
-    # its own loop; the run now asks before starting each next period, so a
-    # waiting scheduled job gets the lock the moment a period ends.
+    # its own loop; the run now asks before starting each period (the first
+    # too: a pool starts a plan's process after another plan ended), so a
+    # waiting scheduled job gets the lock the moment a period ends. Never in
+    # the job's first ten minutes (src/drain.py MINI_YIELD_AFTER).
     if os.environ.get("PUBLISH_GUARD") and not os.environ.get("MINI_YIELD_QUEUE"):
         log("  yielding is OFF for this run (MINI_YIELD=0, or no queue): it holds the Mini's "
             "lock to its end")
     try:
         for n_done, p in enumerate(todo):
-            if n_done and drain.yield_now():
+            if drain.yield_now():
                 log("  stopped before {0}: yielded the lock to a waiting job; the rest next "
                     "turn".format(p.label))
                 break
