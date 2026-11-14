@@ -6,13 +6,13 @@ Topic,Family & Education
 Main Purposes,[CAMPAIGNER: no decision date in the record: confirm the purpose]
 Background / Context,"What: Es-gibt-nur-zwei-Geschlechter-Novelle (FPÖ). Who: [CAMPAIGNER: who brought it]. The decision lies with the Bundesrat. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-09-23). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 6 with us, 23 against, 31 undecided or with no record (Bundesrat). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 6 with us, 16 against, 38 undecided or with no record (Bundesrat). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Es-gibt-nur-zwei-Geschlechter-Novelle (FPÖ) (XXVIII/A/1021)
 - Who: [CAMPAIGNER: who brought it]; Bundesrat
 - Stage: ? (2026-09-23)
 - Next date: none published
-- 5CA summary: 6 with us, 23 against, 31 undecided or with no record (Bundesrat).
+- 5CA summary: 6 with us, 16 against, 38 undecided or with no record (Bundesrat).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]"
 Estimated Launch date,"2026-10-21 (the earliest: submission plus three working days; weekends counted, public holidays not checked)"
 Estimated date for Delivering Signatures,"2026-11-11 (estimate: launch plus 21 days; the record publishes no key date)
@@ -34,7 +34,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 60; all
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]"
 What are we asking for in the petition?,"[CAMPAIGNER: the ask, once CitizenGO's position on this bill is confirmed]"
 Why would they listen to us?,"[CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 6 with us, 23 against, 31 undecided or with no record (Bundesrat).
+1. **Vote arithmetic:** 6 with us, 16 against, 38 undecided or with no record (Bundesrat).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]"
 What is happening that we are responding to?,"2026-09-23: Es-gibt-nur-zwei-Geschlechter-Novelle (FPÖ), stage '?'.
@@ -65,7 +65,7 @@ RF#4/1,What's the gain for freedom and our values if we win?,,See the good outco
 RF#4/2,What's the cost to freedom and our values if we lose?,,See the bad outcome. No backlash risk identified: expect 0.,,,
 TOTAL IF WE WIN,,0,,0,0,
 TOTAL IF WE LOSE,,0,,0,0,
-FIVE COLUMNS ANALYSIS,Five Column Analysis (Bundesrat): ++ x0  + x6  0 x31  - x23  -- x0. Targets (Y): 60. The sheet is beside this file: at-es-gibt-nur-zwei-geschlechter-novelle-fpo-xxviii-a-1021-5ca.csv.
+FIVE COLUMNS ANALYSIS,Five Column Analysis (Bundesrat): ++ x0  + x6  0 x38  - x16  -- x0. Targets (Y): 60. The sheet is beside this file: at-es-gibt-nur-zwei-geschlechter-novelle-fpo-xxviii-a-1021-5ca.csv.
 EVALUATE DASHBOARD
 Emails Bluebook link related to this campaign,
 Number of total emails sent for this campaign,
@@ -114,3 +114,4 @@ Changelog: 2026-10-17 tools/country_briefs.py drafted every cell
 Changelog: 2026-10-21 tools/country_briefs.py refreshed by the builder
 Changelog: 2026-10-24 tools/country_briefs.py refreshed by the builder
 Changelog: 2026-10-31 tools/country_briefs.py refreshed by the builder
+Changelog: 2026-11-14 tools/country_briefs.py refreshed by the builder

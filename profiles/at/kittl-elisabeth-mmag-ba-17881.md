@@ -16,8 +16,8 @@ Group spells, as the source dates them: Grüne Fraktion im Bundesrat (24 Novembe
 
 ## 5CA placement
 
-- prostitution and trafficking (Bundesrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), last week; thin (only 1 evidence item on record)).
-- surrogacy and embryology (Bundesrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), last week; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Bundesrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; thin (only 1 evidence item on record)).
+- surrogacy and embryology (Bundesrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/at-5ca-*.csv): 2 of these 2 rest on speech readings.
 
 ## Votes on our ground (1)

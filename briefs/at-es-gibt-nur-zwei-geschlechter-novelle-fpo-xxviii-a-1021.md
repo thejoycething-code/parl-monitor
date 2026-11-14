@@ -35,13 +35,13 @@ Family & Education
 
 What: Es-gibt-nur-zwei-Geschlechter-Novelle (FPÖ). Who: [CAMPAIGNER: who brought it]. The decision lies with the Bundesrat. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-09-23). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 6 with us, 23 against, 31 undecided or with no record (Bundesrat). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 6 with us, 16 against, 38 undecided or with no record (Bundesrat). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Es-gibt-nur-zwei-Geschlechter-Novelle (FPÖ) (XXVIII/A/1021)
 - Who: [CAMPAIGNER: who brought it]; Bundesrat
 - Stage: ? (2026-09-23)
 - Next date: none published
-- 5CA summary: 6 with us, 23 against, 31 undecided or with no record (Bundesrat).
+- 5CA summary: 6 with us, 16 against, 38 undecided or with no record (Bundesrat).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 60; all
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 6 with us, 23 against, 31 undecided or with no record (Bundesrat).
+1. **Vote arithmetic:** 6 with us, 16 against, 38 undecided or with no record (Bundesrat).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Bundesrat): ++ x0  + x6  0 x31  - x23  -- x0. Targets (Y): 60. The sheet is beside this file: at-es-gibt-nur-zwei-geschlechter-novelle-fpo-xxviii-a-1021-5ca.csv.
+Five Column Analysis (Bundesrat): ++ x0  + x6  0 x38  - x16  -- x0. Targets (Y): 60. The sheet is beside this file: at-es-gibt-nur-zwei-geschlechter-novelle-fpo-xxviii-a-1021-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -179,3 +179,4 @@ Changelog:
 - 2026-10-21 tools/country_briefs.py refreshed by the builder
 - 2026-10-24 tools/country_briefs.py refreshed by the builder
 - 2026-10-31 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

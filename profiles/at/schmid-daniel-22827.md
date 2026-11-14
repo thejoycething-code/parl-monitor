@@ -61,7 +61,7 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (24)
+## Declared interests (25)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -74,8 +74,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FSG Tirol | koop. Mitglied | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Gewerkschaft vida | Ersatzmitglied im FSG Bundespräsidium (ab 19.11.2024) | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Gewerkschaft vida | Ersatzmitglied im FSG Bundesvorstand (ab 19.11.2024) | keine Vermögensvorteile |  |
-| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Gewerkschaft vida | Ersatzmitglied im Bundespräsidium (ab 21.11.2024) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Gewerkschaft vida | Ersatzmitglied im Bundespräsidium (21.11.2024 - 07.10.2026) | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Gewerkschaft vida | Ersatzmitglied im Bundesvorstand (ab 21.11.2024) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Gewerkschaft vida | Mitglied im Bundespräsidium (ab 07.10.2026) | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Gewerkschaft vida Region Innsbruck und Umgebung | Mitglied im Regionsvorstand (ab 10.11.2023) | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Gewerkschaft vida Region Innsbruck und Umgebung | Ersatzmitglied im Regionskontrollausschuss (ab 10.11.2023) | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Gewerkschaft vida Tirol | Mitglied im FSG Landespräsidium (ab 09.04.2024) | keine Vermögensvorteile |  |
@@ -90,7 +91,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Tiroler Bergwacht | Landesleiterstellvertreter (ab 24.04.2026) | keine Vermögensvorteile |  |
 | Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | ÖBB Produktion GmbH | ÖBB Lokführer | Vermögensvorteile (lit. a) |  |
 
-From the declaration lodged with the the register on 12 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
+From the declaration lodged with the the register on 9 November 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
 
 The register's own words; nothing here is a judgement of the interest.
 

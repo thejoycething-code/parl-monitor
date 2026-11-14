@@ -8,7 +8,7 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 ## Length of service
 
-- Not in the service source read (at-biografien, 7 November 2026: every Nationalrat and Bundesrat mandate the Parliament's biographies list): nothing is said about this member's service.
+- Not in the service source read (at-biografien, 14 November 2026: every Nationalrat and Bundesrat mandate the Parliament's biographies list): nothing is said about this member's service.
 
 ## 5CA placement
 

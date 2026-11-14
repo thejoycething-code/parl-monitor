@@ -3643,8 +3643,18 @@
       "sha256": "31dd2ce3bc4e08a79daf0e5298cd1eee221dd40e1d5b04d251ad9e95b6ceb82c"
     },
     "2026-11-14": {
-      "bytes": 68351848,
+      "bytes": 72947040,
       "feeds": [
+        "at-agenda",
+        "at-chamber",
+        "at-courts",
+        "at-govdocs",
+        "at-landtage",
+        "at-ministers",
+        "at-petitions",
+        "at-regional-agenda",
+        "at-ris",
+        "at-rollcalls",
         "be-agenda",
         "be-chamber",
         "be-govdocs-health",
@@ -3690,10 +3700,11 @@
         "niassembly",
         "nl-rollcalls"
       ],
-      "files": 1761,
+      "files": 2070,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-14T04:08:32Z",
-      "sha256": "49c4013a5c75a3c0aadf6bc43f867963ed8e8a661ff0fdaa244d02b67c0fa6b9"
+      "published_utc": "2026-11-14T04:25:38Z",
+      "sha256": "5acb214073a2d8d31a04c7eb024e9cc1bd232400d5f8d074fcc411a693f67c9c"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
