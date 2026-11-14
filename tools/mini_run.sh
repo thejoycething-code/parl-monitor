@@ -276,11 +276,16 @@ queue_live() {   # the live tickets, oldest first; dead ones are removed
 # waiter goes ahead of it. On 14 November the 06:15 overnight-watch queued
 # behind three history-backfill tickets that had arrived first, and each
 # backfill that took the lock worked its ten minutes before yielding to it.
-queue_ranked() {   # the live tickets on stdin, scheduled jobs first, each kind oldest first
+# Saves first of all (14 November 2026): a judge's or collector's save phase
+# (JUDGE_PHASE / COLLECT_PHASE=save, ticket "<job> (save)") holds the lock
+# for minutes, so it goes ahead of jobs that hold it for an hour. That
+# morning ni-weekly's save, the first, queued behind ten whole jobs.
+queue_ranked() {   # the live tickets on stdin: saves, scheduled jobs, backfills; each kind oldest first
   tickets=$(cat)
-  for want in other backfill; do
+  for want in save other backfill; do
     for qt in $tickets; do
       case "$(cat "$QUEUE/$qt" 2>/dev/null)" in
+        *" (save)") [ "$want" = save ] && echo "$qt" ;;
         *-backfill) [ "$want" = backfill ] && echo "$qt" ;;
         *) [ "$want" = other ] && echo "$qt" ;;
       esac
@@ -326,7 +331,12 @@ while :; do
     TICKET="$QUEUE/$(perl -MTime::HiRes=time -e 'printf "%017d", time() * 1000000')-$$"
     [ -n "$MYKEY" ] && echo "$MYKEY" > "$KEYS/${TICKET##*/}"
   fi
-  [ -f "$TICKET" ] || echo "$JOB" > "$TICKET"   # (again, if something removed it)
+  if [ "${JUDGE_PHASE:-}" = save ] || [ "${COLLECT_PHASE:-}" = save ]; then
+    tlabel="$JOB (save)"
+  else
+    tlabel="$JOB"
+  fi
+  [ -f "$TICKET" ] || echo "$tlabel" > "$TICKET"   # (again, if something removed it)
   live=$(queue_live | queue_ranked)
   if [ "$(echo "$live" | head -n 1)" = "${TICKET##*/}" ]; then
     mkdir "$LOCK" 2>/dev/null && break

@@ -137,6 +137,25 @@ class LockQueueTests(unittest.TestCase):
         self.assertEqual(self.order(), ["co-gaceta-backfill", "overnight-watch",
                                         "history-backfill", "prov-backfill"])
 
+    def test_a_save_phase_goes_ahead_of_whole_jobs(self):
+        # 14 November 2026: ni-weekly's first save queued behind ten jobs,
+        # each holding the lock for far longer than the save's minutes.
+        first = self.start("co-gaceta-backfill", hold=1.0)
+        self.until(lambda: self.holder() == "co-gaceta-backfill", "the holder")
+        procs = []
+        waiters = [("history-backfill", {}), ("br-weekly", {}),
+                   ("ni-weekly", {"COLLECT_PHASE": "save"}),
+                   ("vote-verdicts-judge", {"JUDGE_PHASE": "save"})]
+        for n, (job, extra) in enumerate(waiters, 1):
+            procs.append(self.start(job, hold=0.2, extra=extra))
+            self.until(lambda n=n: len(self.tickets()) == n, job + "'s ticket")
+        for p in [first] + procs:
+            rc, out = self.finish(p)
+            self.assertEqual(rc, 0, out)
+        self.assertEqual(self.order(), ["co-gaceta-backfill", "ni-weekly",
+                                        "vote-verdicts-judge", "br-weekly",
+                                        "history-backfill"])
+
     def test_a_backfill_already_queued_with_the_same_settings_steps_aside(self):
         # 14 November 2026: four extra history-backfill tickets waited at once.
         first = self.start("co-gaceta-backfill", hold=1.5)
