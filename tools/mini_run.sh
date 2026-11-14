@@ -398,14 +398,23 @@ if [ -n "${LOCK_SUFFIX:-}" ] && [ ! -d "$CLONE/.git" ]; then
       && echo "  raw archive started as a clone of the writers' copy" \
       || { rm -rf "$CLONE/data/raw"; echo "  raw archive: no APFS clone here; the pull fetches it"; }
   fi
-  # A collect lane's store shards too (step 0c): the pull then fetches only
-  # the shards published since.
-  if [ -n "${COLLECT_PHASE:-}" ] && [ -n "${WRITERS_CLONE:-}" ] && [ -d "$WRITERS_CLONE/data/.shard-cache" ]; then
-    mkdir -p "$CLONE/data"
-    cp -cR "$WRITERS_CLONE/data/.shard-cache" "$CLONE/data/" 2>/dev/null \
-      && echo "  store shards started as a clone of the writers' copy" \
-      || rm -rf "$CLONE/data/.shard-cache"
-  fi
+fi
+# A collect lane (step 0c) starts EVERY run from clones of the writers' raw
+# archive and store shards, and clears them, with its store, once its work
+# is staged (step 3c). 14 November 2026, first trial: two lanes kept theirs
+# between runs and cost 16 GB of real disk (27 GB free fell to 11 GB): each
+# lane's raw (12 GB) outgrew the writers' (8.7 GB, pruned to 30 days), and a
+# store copy (2.7 GB) sat in each idle lane. An APFS clone costs only the
+# files the job writes; the pull then fetches only shards published since.
+if [ "${COLLECT_PHASE:-}" = collect ] && [ -n "${WRITERS_CLONE:-}" ]; then
+  mkdir -p "$CLONE/data"
+  for d in raw .shard-cache; do
+    rm -rf "$CLONE/data/$d"
+    [ -d "$WRITERS_CLONE/data/$d" ] || continue
+    cp -cR "$WRITERS_CLONE/data/$d" "$CLONE/data/" 2>/dev/null \
+      && echo "  data/$d starts as a clone of the writers' copy" \
+      || { rm -rf "$CLONE/data/$d"; echo "  data/$d: no APFS clone here; the pull fetches it"; }
+  done
 fi
 cd "$CLONE" || fail "no runner clone at $CLONE"
 git rebase --abort >/dev/null 2>&1
@@ -467,13 +476,14 @@ if grep -q '^# mini_run: no-store' "jobs/$JOB.sh"; then
   fi
   rm -f data/.store-pulled data/parl-monitor.db
 else
-  if [ ! -e data/parl-monitor.db ] && [ -f "$KEPT/parl-monitor.db" ]; then
+  # Not into a collect lane: the store set aside is the writers' (step 0c).
+  if [ "${COLLECT_PHASE:-}" != collect ] && [ ! -e data/parl-monitor.db ] && [ -f "$KEPT/parl-monitor.db" ]; then
     for f in $STORE_FILES; do
       [ -e "$KEPT/$f" ] && mv -f "$KEPT/$f" "data/$f"
     done
     echo "  put back the store a no-store job set aside"
   fi
-  rm -rf "$KEPT"
+  [ "${COLLECT_PHASE:-}" = collect ] || rm -rf "$KEPT"
   python3 tools/db_state.py --pull || fail "db_state --pull"
 fi
 # The score phase's copy (step 0b) gets the queues staged but not yet saved,
@@ -583,6 +593,12 @@ if [ "${COLLECT_PHASE:-}" = collect ]; then
   src=0
   python3 tools/collect_stage.py stage --job "$JOB" --rc "$rc" || src=$?
   [ "$src" -eq 0 ] || [ "$src" -eq 4 ] || fail "collect_stage.py stage (exit $src)"
+  # Staged (the stage's raw files are clones of their own): the lane's copies
+  # go, so an idle lane costs only its git clone (see step 2).
+  rm -rf data/raw data/.shard-cache
+  rm -f data/parl-monitor.db data/parl-monitor.db-wal data/parl-monitor.db-shm \
+    data/.store-pulled data/.store-local.json
+  echo "  collect phase: the lane's store, raw and shard copies cleared"
   [ -n "$job_failed" ] && { echo "  collect phase: the job itself: $job_failed (what it did is staged)"; exit 3; }
   echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) mini_run $JOB collect phase done"
   exit 0

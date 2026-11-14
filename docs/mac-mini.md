@@ -1029,10 +1029,12 @@ Safety:
 - One pace per host across every job (src/http.py `shared_gap`, folder
   `~/runner/hostpace`): two jobs reading one parliament keep the host's gap
   between them, as one job would.
-- Disk: each lane keeps its own copy of the store (about 3.5 GB) and starts
-  its raw archive and shard cache as APFS clones of the writers' copies. With
-  less than `MINI_COLLECT_MIN_FREE_GB` (default 15) free, a job collects the
-  old way. Three lanes by default: about 10.5 GB.
+- Disk: each collect run starts its lane's raw archive and shard cache as
+  fresh APFS clones of the writers' copies and pulls its own store (about
+  2.7 GB, real) and, once the work is staged, clears all three: an idle lane
+  is only its git clone (about 0.6 GB). The first trial (14 November 2026)
+  kept them between runs and two lanes cost 16 GB. With less than
+  `MINI_COLLECT_MIN_FREE_GB` (default 15) free, a job collects the old way.
 - A backfill in its lane does not yield (it holds no lock anyone waits for);
   its save is minutes.
 - `MINI_COLLECT=0` in the environment runs a job the old way, all under the
