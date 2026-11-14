@@ -30,7 +30,7 @@ import urllib.parse
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db, intel, stance
+from src import db, intel, party_summary, stance
 
 
 def main():
@@ -123,6 +123,23 @@ def main():
         # Totals as a row, as the Brief does for a party (Christopher, 2026-08-07).
         writer.writerow(["Totals - {0} decision-makers".format(len(rows))]
                         + [tally[c] for c in stance.COLUMNS] + ["", "", "", "", "", ""])
+        # PARTY ROWS (Chris, 14 November 2026: party summaries; the handbook's
+        # 5CA carries party rows). One row per party, today's placements, and
+        # beside the sheet a page with each party's votes year by year.
+        party_of = {r["id"]: r["party"] for r in conn.execute("SELECT id, party FROM members")}
+        over = party_summary.overview(rows, party_of)
+        for d in over:
+            writer.writerow(["Party - {0} ({1} members)".format(d["party"], d["n"])]
+                            + [d[c] for c in stance.COLUMNS]
+                            + ["", "", "", "", "",
+                               "{0}% with us, {1}% against; {2} leading opponent{3}".format(
+                                   d["with_pct"], d["against_pct"], d["opponents"],
+                                   "" if d["opponents"] == 1 else "s")])
+    page = os.path.splitext(out)[0].replace("/5ca-", "/parties-", 1) + ".md"
+    if page != os.path.splitext(out)[0] + ".md":
+        with open(page, "w", encoding="utf-8") as handle:
+            handle.write(party_summary.markdown(label, over,
+                                                party_summary.history(conn, area, house), house))
 
     dist = {}
     for r in rows:
