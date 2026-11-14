@@ -3643,17 +3643,27 @@
       "sha256": "31dd2ce3bc4e08a79daf0e5298cd1eee221dd40e1d5b04d251ad9e95b6ceb82c"
     },
     "2026-11-14": {
-      "bytes": 2565632,
+      "bytes": 36124757,
       "feeds": [
         "br-rollcalls",
+        "ch-rollcalls",
+        "cl-rollcalls",
         "co-gaceta",
         "co-rollcalls",
-        "do-rollcalls"
+        "do-rollcalls",
+        "ec-rollcalls",
+        "es-rollcalls",
+        "fr-rollcalls",
+        "hr-rollcalls",
+        "ie-rollcalls",
+        "it-rollcalls",
+        "niassembly"
       ],
-      "files": 70,
+      "files": 364,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-14T01:11:05Z",
-      "sha256": "55327e4a54bb301ec9d64359db63abad649013ba365288e1ff59b5d1ab8db3d0"
+      "published_utc": "2026-11-14T02:44:16Z",
+      "sha256": "a8aec249ea527281c7cbd373f6699f995d8c930cd4e86bbbf504f71e3610e794"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
