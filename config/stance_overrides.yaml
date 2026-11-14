@@ -111,6 +111,15 @@ floors:
     floor: 0
     note: "FIXED at 0 : mixed record - voted against decriminalising abortion (NC1, 2025) but for the Northern Ireland abortion regulations (2021)"
 
+# CHAMPIONS (Chris, 14 Nov 2026: "++ is a champion on an issue, they speak
+# out, they're on committees etc."). ++ needs every vote with us AND
+# leadership: min_acts speeches, written questions or tabled EDMs of the
+# member's own on our side, or office in an APPG that campaigns on our side
+# (src/stance.CHAMPION_APPGS). Otherwise +. -- is unchanged (Chris, 14 Nov:
+# "champion rule for ++ only"). Floors above still apply afterwards. Remove this block to switch the test off.
+champions:
+  min_acts: 3
+
 # Areas collated in the ledger but NOT turned into 5CA sheets (Christopher,
 # 2026-08-05). Migration evidence keeps accruing for MP intelligence,
 # timelines and the weekly edition; it simply does not drive campaign

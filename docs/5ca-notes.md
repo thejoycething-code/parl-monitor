@@ -671,3 +671,20 @@ abortion decriminalisation floor keeps those members at --). Germany's
 
 On the store of 13 November the UK sheets carry 1,603 mixed rows: 735 at +,
 670 at -, 198 at 0 (1,557 of them were ++ or -- before).
+
+## ++ means a champion (2026-11-14)
+
+Chris, 14 November 2026: "++ is a champion on an issue, they speak out,
+they're on committees etc." On the UK sheets (`stance.suggest_rows`), a member
+whose every vote went with us is ++ only if they also lead on the issue: at
+least 3 speeches, written questions or tabled EDMs of their own on our side
+(`champions: min_acts` in config/stance_overrides.yaml), or office in an APPG
+that campaigns on our side (`stance.CHAMPION_APPGS`: Pro-Life, Dying Well;
+Choice at the End of Life counts for the other side). Everyone else whose votes
+all went with us is +, with a "NOT A CHAMPION" note. -- is unchanged: every
+vote against us, plus the decriminalisation floor (Chris chose "champion rule
+for ++ only").
+
+Store of 13 November, Commons ++ before -> after: abortion 76 -> 17, assisted
+dying 273 -> 42, gender 137 -> 21, single-sex spaces 129 -> 20, parental
+rights 51 -> 1, free speech 96 -> 47, marriage 30 -> 6.
