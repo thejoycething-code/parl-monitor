@@ -101,6 +101,11 @@ class EveryTableWrittenIsDeclaredTests(unittest.TestCase):
                     continue
                 if os.path.basename(path) in DerivedStateSurvivesADeployTests.OUTSIDE_THE_STORE:
                     continue
+                # Merges a collect lane's changes into whatever tables they
+                # touched, by name, and keeps its own change-capture tables
+                # (_delta_*), which db_state.py refuses to publish (14 November 2026).
+                if os.path.basename(path) == "store_delta.py":
+                    continue
                 with open(path, encoding="utf-8") as fh:
                     text = fh.read()
                 for table in set(self.WRITE.findall(text)):

@@ -45,6 +45,12 @@ echo "$STARTED mini_run $JOB (ref $REF)"
 
 STAGE=start
 TICKET=
+# A collect/save phase (step 0c) is this job's own: a wrapper for another job
+# started from inside one (monday-publish.after.sh queues the deploy) or a
+# re-queue of this one starts afresh.
+if [ "${COLLECT_FOR:-}" != "$JOB" ] || [ -n "${COLLECT_FRESH:-}" ]; then
+  unset COLLECT_PHASE COLLECT_RC COLLECT_STAGE COLLECT_FOR COLLECT_FRESH
+fi
 fail() {
   echo "  FAILED at $STAGE: $*"
   [ -n "$TICKET" ] && rm -f "$TICKET"
@@ -53,7 +59,7 @@ fail() {
   # Never let the alerter mask the failure: it prints when Slack is down.
   ( cd "$CLONE" 2>/dev/null &&
     FAILED_DETAIL="$(tail -n 15 "${JOBLOG:-/dev/null}" 2>/dev/null)" \
-    FAILED_WORKFLOW="Mini: $JOB${JUDGE_PHASE:+ ($JUDGE_PHASE phase)}" FAILED_STEP="$STAGE" \
+    FAILED_WORKFLOW="Mini: $JOB${JUDGE_PHASE:+ ($JUDGE_PHASE phase)}${COLLECT_PHASE:+ ($COLLECT_PHASE phase)}" FAILED_STEP="$STAGE" \
     FAILED_RUN_URL="Mac Mini log: $RUNNER/logs/$JOB.log" \
     python3 tools/alert_failure.py )
   exit 1
@@ -152,6 +158,89 @@ if [ -z "${LOCK_SUFFIX:-}" ] && [ "${MINI_JUDGE_SPLIT:-1}" != 0 ] &&
       export JOB_TIMEOUT
       echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) mini_run $JOB: save phase (JOB_TIMEOUT ${JOB_TIMEOUT}s)" ;;
   esac
+fi
+
+# 0c. COLLECTORS WORK OUTSIDE THE LOCK (14 November 2026; Chris: "Can we
+# start running jobs simultaneously now", "let's focus on the longer term
+# one"). A job whose script says "# mini_run: collect-outside-lock" spends
+# hours fetching and minutes publishing, yet held the writers' lock for all
+# of it: a Brazil speeches step kept the edition publish, the vote briefs and
+# two weeklies waiting for four hours that morning. Now it runs twice, as the
+# judges do (step 0b):
+#   COLLECT: this wrapper again with COLLECT_PHASE=collect, in one of
+#     MINI_COLLECT_LANES (default 2) collect lanes (~/runner/lane-collect-N,
+#     each its own clone and lock; the least busy is taken), or for a
+#     *-backfill one of MINI_BACKFILL_LANES (default 1) of its own
+#     (~/runner/lane-backfill-N), so collectors run side by side, never wait
+#     for writers, and never wait behind a backfill. A backfill in its lane
+#     does not yield (step 2b): it holds no lock anyone else needs. The
+#     published store is pulled there as a COPY with change capture on (tools/collect_stage.py
+#     begin, src/store_delta.py); the job runs as ever, its store and raw
+#     publishes deferred; then what it changed (store rows, raw files, repo
+#     files) is staged in ~/runner/collect-stage/<job>/. Nothing is
+#     committed or published from the lane.
+#   SAVE: then this run carries on as a writer with COLLECT_PHASE=save and
+#     JOB_TIMEOUT=COLLECT_SAVE_TIMEOUT (2700 s): the lock, the latest store,
+#     and tools/collect_save.sh in place of the job: merge every staged
+#     change, publish the raw archive and the store, commit. Minutes under
+#     the lock instead of hours.
+# A save that does not happen loses nothing: the stage waits for the next
+# save. A stage the merge refuses (src/store_delta Conflict) queues the job
+# again the old way (MINI_COLLECT=0). Less than MINI_COLLECT_MIN_FREE_GB
+# (default 15) free on the disk, or MINI_COLLECT=0: the old way, one pass
+# under the lock. A run that already holds the writers' lock does not split.
+COLLECT_LANE=
+if [ -z "${LOCK_SUFFIX:-}" ] && [ "${MINI_COLLECT:-1}" != 0 ] && [ -z "${JUDGE_PHASE:-}" ] &&
+   [ "$(cat "$LOCK/pid" 2>/dev/null)" != "$$" ] &&
+   grep -qs '^# mini_run: collect-outside-lock' "$CLONE/jobs/$JOB.sh" \
+     "$(cd "$(dirname "$0")/.." 2>/dev/null && pwd)/jobs/$JOB.sh"; then
+  free_kb=$(df -Pk "$RUNNER" 2>/dev/null | awk 'NR==2 {print $4}')
+  case "$free_kb" in ''|*[!0-9]*) free_kb=0 ;; esac
+  free_gb=$(( free_kb / 1048576 ))
+  if [ -z "${COLLECT_PHASE:-}" ] && [ "$free_gb" -lt "${MINI_COLLECT_MIN_FREE_GB:-15}" ]; then
+    echo "  only ${free_gb} GB free: collecting under the writers' lock this time (the old way)"
+  else
+    export COLLECT_STAGE="$RUNNER/collect-stage/$JOB"
+    mkdir -p "$COLLECT_STAGE"
+    case "${COLLECT_PHASE:-}" in
+      collect)
+        # The least busy collect lane: free first, then the shortest queue.
+        # Backfills have lanes of their own (MINI_BACKFILL_LANES, default 1),
+        # so a scheduled job never waits behind a four-hour backfill.
+        case "$JOB" in
+          *-backfill) pool=backfill; lanes="${MINI_BACKFILL_LANES:-1}" ;;
+          *) pool=collect; lanes="${MINI_COLLECT_LANES:-2}" ;;
+        esac
+        # A re-exec (step 2) already holds its lane: the same PID, the same lane.
+        best=1; best_load=
+        for i in $(seq 1 "$lanes"); do
+          [ "$(cat "$RUNNER/locks/state-$pool-$i/pid" 2>/dev/null)" = "$$" ] && { best=$i; break; }
+          load=$(ls -1 "$RUNNER/locks/queue-$pool-$i" 2>/dev/null | wc -l | tr -d ' ')
+          lpid=$(cat "$RUNNER/locks/state-$pool-$i/pid" 2>/dev/null)
+          [ -n "$lpid" ] && kill -0 "$lpid" 2>/dev/null && load=$(( load + 1 ))
+          if [ -z "$best_load" ] || [ "$load" -lt "$best_load" ]; then best=$i; best_load=$load; fi
+        done
+        COLLECT_LANE="$pool-$best"
+        WRITERS_CLONE="$CLONE"
+        CLONE="$RUNNER/lane-$COLLECT_LANE"
+        LOCK_SUFFIX="-$COLLECT_LANE"
+        LOCK="$RUNNER/locks/state$LOCK_SUFFIX"
+        echo "  collect phase: lane $COLLECT_LANE ($CLONE), its own lock; its store is a copy, never published" ;;
+      save) ;;   # the save phase again, after step 2 found a newer wrapper
+      *)
+        echo "  collecting outside the writers' lock first, then saving under it"
+        export COLLECT_FOR="$JOB"
+        COLLECT_PHASE=collect bash "$0" "$JOB"
+        COLLECT_RC=$?
+        [ "$COLLECT_RC" -eq 0 ] || echo "  the collect phase ended with exit $COLLECT_RC; saving whatever it staged"
+        export COLLECT_RC
+        export COLLECT_PHASE=save
+        export COLLECT_JOB_TIMEOUT="$JOB_TIMEOUT"
+        JOB_TIMEOUT="${COLLECT_SAVE_TIMEOUT:-2700}"
+        export JOB_TIMEOUT
+        echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) mini_run $JOB: save phase (JOB_TIMEOUT ${JOB_TIMEOUT}s)" ;;
+    esac
+  fi
 fi
 
 # 1. The lock, first in, first out (11 October 2026). mkdir is atomic; macOS
@@ -278,7 +367,7 @@ cleanup() {
   return 0
 }
 trap cleanup EXIT
-if [ "$REF" = main ] && [ "${JUDGE_PHASE:-}" != score ]; then
+if [ "$REF" = main ] && [ "${JUDGE_PHASE:-}" != score ] && [ "${COLLECT_PHASE:-}" != collect ]; then
   STAGE="mark running"
   gh variable set "MINI_RUN_$UPPER" --body "$STARTED" -R thejoycething-code/parl-monitor >/dev/null \
     || fail "gh variable set MINI_RUN_$UPPER"
@@ -298,6 +387,14 @@ if [ -n "${LOCK_SUFFIX:-}" ] && [ ! -d "$CLONE/.git" ]; then
     cp -cR "$WRITERS_CLONE/data/raw" "$CLONE/data/" 2>/dev/null \
       && echo "  raw archive started as a clone of the writers' copy" \
       || { rm -rf "$CLONE/data/raw"; echo "  raw archive: no APFS clone here; the pull fetches it"; }
+  fi
+  # A collect lane's store shards too (step 0c): the pull then fetches only
+  # the shards published since.
+  if [ -n "${COLLECT_PHASE:-}" ] && [ -n "${WRITERS_CLONE:-}" ] && [ -d "$WRITERS_CLONE/data/.shard-cache" ]; then
+    mkdir -p "$CLONE/data"
+    cp -cR "$WRITERS_CLONE/data/.shard-cache" "$CLONE/data/" 2>/dev/null \
+      && echo "  store shards started as a clone of the writers' copy" \
+      || rm -rf "$CLONE/data/.shard-cache"
   fi
 fi
 cd "$CLONE" || fail "no runner clone at $CLONE"
@@ -375,6 +472,11 @@ if [ "${JUDGE_PHASE:-}" = score ]; then
   STAGE="replay staged queues"
   python3 tools/judge_stage.py replay || :   # 4: nothing staged; a failure only risks a re-score the save refuses
 fi
+# The collect phase's copy (step 0c): change capture on before the job runs.
+if [ "${COLLECT_PHASE:-}" = collect ]; then
+  STAGE="change capture"
+  python3 tools/collect_stage.py begin || fail "collect_stage.py begin"
+fi
 
 # The hosts that refused us in this job (src/http.py, "a host that refuses us
 # is closed for the run", 22 October 2026): each collector step adds a host it
@@ -383,6 +485,10 @@ fi
 mkdir -p "$RUNNER/breaker"
 export PM_HOST_BREAKER="$RUNNER/breaker/$JOB.json"
 rm -f "$PM_HOST_BREAKER"
+# One pace per host across every job on the Mini (src/http.py shared_gap,
+# 14 November 2026): collectors now run side by side (step 0c), and two
+# jobs reading one parliament must not ask it twice as often.
+export PM_HOST_PACE_DIR="$RUNNER/hostpace"
 
 # 2b. A backfill YIELDS the lock (12 November 2026, Chris: "Do that fix
 # now"): a hand-run backfill with a four-hour clock held the lock from 10:37
@@ -396,7 +502,8 @@ case "$JOB" in
   *-backfill)
     # Not a split judge (step 0b): its score phase holds no writers' lock,
     # and its save phase is minutes.
-    if [ "${MINI_YIELD:-1}" != 0 ] && [ -z "${JUDGE_PHASE:-}" ]; then
+    # Nor a collect lane or a save (step 0c): neither holds the lock for long.
+    if [ "${MINI_YIELD:-1}" != 0 ] && [ -z "${JUDGE_PHASE:-}" ] && [ -z "${COLLECT_PHASE:-}" ]; then
       export MINI_YIELD_QUEUE="$QUEUE"
       YIELD_FLAG="$RUNNER/locks/yielded-$JOB-$$"
       export MINI_YIELD_FLAG="$YIELD_FLAG"
@@ -441,7 +548,10 @@ JOBLOG="$RUNNER/logs/$JOB.last"
 # (tools/timelimit.pl, PUBLISH_GUARD; 13 November 2026).
 export PUBLISH_GUARD="$RUNNER/locks/publishing-$JOB"
 rm -f "$PUBLISH_GUARD"
-perl tools/timelimit.pl "$JOB_TIMEOUT" bash "jobs/$JOB.sh" 2>&1 | tee "$JOBLOG"
+# The save phase (step 0c) runs tools/collect_save.sh in place of the job.
+RUN_SCRIPT="jobs/$JOB.sh"
+[ "${COLLECT_PHASE:-}" = save ] && { RUN_SCRIPT=tools/collect_save.sh; STAGE="tools/collect_save.sh ($JOB)"; }
+perl tools/timelimit.pl "$JOB_TIMEOUT" bash "$RUN_SCRIPT" 2>&1 | tee "$JOBLOG"
 rc=${PIPESTATUS[0]}
 job_failed=
 [ "$rc" -eq 142 ] && job_failed="timed out after ${JOB_TIMEOUT}s"
@@ -454,6 +564,32 @@ if [ "${JUDGE_PHASE:-}" = score ]; then
   echo "  score phase done: $(python3 tools/judge_stage.py count 2>/dev/null || echo 0) queue(s) staged for the save"
   echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) mini_run $JOB score phase done"
   exit 0
+fi
+
+# 3c. The collect phase (step 0c) ends here too: what the job changed is
+# staged for the save phase, which merges and publishes it under the lock.
+if [ "${COLLECT_PHASE:-}" = collect ]; then
+  STAGE="stage the change"
+  src=0
+  python3 tools/collect_stage.py stage --job "$JOB" --rc "$rc" || src=$?
+  [ "$src" -eq 0 ] || [ "$src" -eq 4 ] || fail "collect_stage.py stage (exit $src)"
+  [ -n "$job_failed" ] && { echo "  collect phase: the job itself: $job_failed (what it did is staged)"; exit 3; }
+  echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) mini_run $JOB collect phase done"
+  exit 0
+fi
+# 3d. A save the merge partly refused (exit 5): what it could merge is
+# published; the job is queued again the old way, under the lock.
+if [ "${COLLECT_PHASE:-}" = save ] && [ "$rc" -eq 5 ]; then
+  job_failed=
+  COLLECT_FRESH=1 MINI_COLLECT=0 JOB_TIMEOUT="${COLLECT_JOB_TIMEOUT:-3600}" nohup perl -MPOSIX -e 'POSIX::setsid(); exec(@ARGV) or die "exec: $!"' \
+    bash "$RUNNER/parl-monitor/tools/mini_run.sh" "$JOB" \
+    >> "$RUNNER/logs/$JOB.log" 2>&1 < /dev/null &
+  echo "  the merge refused a stage (see conflict/ in $COLLECT_STAGE); queued again the old way (pid $!)"
+fi
+# The collect phase's own failure (a job that exits 3 for gaps, a timeout)
+# is the run's failure, reported once its work is saved and committed.
+if [ "${COLLECT_PHASE:-}" = save ] && [ -z "$job_failed" ] && [ "${COLLECT_RC:-0}" -ne 0 ]; then
+  job_failed="collect phase: exit $COLLECT_RC"
 fi
 
 # 4. Commit data/, plus any folder the job names. EVEN WHEN THE JOB FAILED,

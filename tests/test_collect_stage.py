@@ -1,0 +1,237 @@
+"""tools/collect_stage.py: collect in a lane's copy, save into the writers' clone.
+
+Two temporary git clones stand in for a collect lane and the writers' clone:
+the lane begins capture, a "job" writes store rows, raw files and repo files,
+the stage is kept, the writers' store moves on meanwhile, and the save puts
+both sides' work together. Also tools/mini_run.sh step 0c's wiring.
+"""
+
+import importlib.util
+import json
+import os
+import shutil
+import sqlite3
+import subprocess
+import tempfile
+import time
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BASH = "/bin/bash" if os.path.exists("/bin/bash") else shutil.which("bash")
+
+
+def load_tool():
+    spec = importlib.util.spec_from_file_location(
+        "collect_stage_t", os.path.join(ROOT, "tools", "collect_stage.py"))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def git(cwd, *args):
+    return subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", *args], cwd=cwd,
+                          check=True, capture_output=True, text=True).stdout
+
+
+class Clone:
+    def __init__(self, path):
+        self.path = path
+        self.db = os.path.join(path, "data", "parl-monitor.db")
+        self.raw = os.path.join(path, "data", "raw")
+
+
+class RoundTripTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, self.tmp, True)
+        origin = os.path.join(self.tmp, "origin")
+        os.makedirs(os.path.join(origin, "data", "briefs"))
+        os.makedirs(os.path.join(origin, "jobs"))
+        with open(os.path.join(origin, ".gitignore"), "w") as h:
+            h.write("data/raw/\ndata/parl-monitor.db\ndata/.collect-began\n")
+        with open(os.path.join(origin, "data", "briefs", "br.json"), "w") as h:
+            h.write("{}\n")
+        with open(os.path.join(origin, "jobs", "br-weekly.sh"), "w") as h:
+            h.write('export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Brazil weekly}"\n')
+        git(origin, "init", "-q")
+        git(origin, "add", "-A")
+        git(origin, "commit", "-q", "-m", "base")
+        self.lane = Clone(os.path.join(self.tmp, "lane"))
+        self.writers = Clone(os.path.join(self.tmp, "writers"))
+        for c in (self.lane, self.writers):
+            git(self.tmp, "clone", "-q", origin, c.path)
+        pub = os.path.join(self.tmp, "pub.db")
+        conn = sqlite3.connect(pub)
+        conn.executescript("""
+            CREATE TABLE br_speeches (speech_id TEXT PRIMARY KEY, text TEXT);
+            CREATE TABLE source_runs (source TEXT PRIMARY KEY, last_run TEXT, run_id TEXT);
+            INSERT INTO br_speeches VALUES ('old', 'x');
+        """)
+        conn.commit()
+        conn.close()
+        for c in (self.lane, self.writers):
+            shutil.copy(pub, c.db)
+        os.makedirs(os.path.join(self.lane.raw, "2026-11-01", "br"))
+        old = os.path.join(self.lane.raw, "2026-11-01", "br", "pulled.json")
+        with open(old, "w") as h:
+            h.write("{}")
+        os.utime(old, (time.time() - 3600, time.time() - 3600))
+        self.stage_dir = os.path.join(self.tmp, "stage")
+        self.out = []
+
+    def tool(self, clone):
+        mod = load_tool()
+        mod.ROOT = clone.path
+        mod.DB = clone.db
+        mod.SIDECAR = clone.db + ".json"
+        mod.RAW = clone.raw
+        mod.MARK = os.path.join(clone.path, "data", ".collect-began")
+        return mod
+
+    def collect(self, rows=(("s1", "oi"),)):
+        lane = self.tool(self.lane)
+        self.assertEqual(lane.begin(log=self.out.append), 0)
+        conn = sqlite3.connect(self.lane.db)
+        conn.executemany("INSERT INTO br_speeches VALUES (?,?)", rows)
+        conn.execute("INSERT OR REPLACE INTO source_runs VALUES ('Brazil weekly', '2026-11-14', NULL)")
+        conn.commit()
+        conn.close()
+        os.makedirs(os.path.join(self.lane.raw, "2026-11-14", "br"), exist_ok=True)
+        with open(os.path.join(self.lane.raw, "2026-11-14", "br", "list.xml"), "w") as h:
+            h.write("<x/>")
+        with open(os.path.join(self.lane.path, "data", "briefs", "br.json"), "w") as h:
+            h.write('{"sent": 1}\n')
+        with open(os.path.join(self.lane.path, "data", "briefs", "new.json"), "w") as h:
+            h.write("{}\n")
+        return lane.stage("br-weekly", 0, self.stage_dir, log=self.out.append)
+
+    def test_a_round_trip_keeps_both_sides(self):
+        self.assertEqual(self.collect(), 0)
+        rec = [json.load(open(os.path.join(self.stage_dir, n)))
+               for n in os.listdir(self.stage_dir) if n.endswith(".json")][0]
+        self.assertEqual(rec["raw"], ["2026-11-14/br/list.xml"])  # not the pulled file
+        self.assertEqual(rec["files"], ["data/briefs/br.json", "data/briefs/new.json"])
+        self.assertEqual(rec["workflow"], "Brazil weekly")
+        # Another writer published meanwhile.
+        conn = sqlite3.connect(self.writers.db)
+        conn.execute("INSERT INTO br_speeches VALUES ('w1', 'theirs')")
+        conn.commit()
+        conn.close()
+        writers = self.tool(self.writers)
+        self.assertEqual(writers.save(self.stage_dir, log=self.out.append), 0)
+        conn = sqlite3.connect(self.writers.db)
+        self.assertEqual(sorted(r[0] for r in conn.execute("SELECT speech_id FROM br_speeches")),
+                         ["old", "s1", "w1"])
+        self.assertEqual(conn.execute("SELECT source FROM source_runs").fetchall(),
+                         [("Brazil weekly",)])
+        self.assertFalse(conn.execute("SELECT 1 FROM sqlite_master WHERE name LIKE '\\_delta\\_%' "
+                                      "ESCAPE '\\' AND name != '_delta_applied'").fetchall())
+        conn.close()
+        self.assertTrue(os.path.exists(os.path.join(self.writers.raw, "2026-11-14", "br", "list.xml")))
+        self.assertEqual(open(os.path.join(self.writers.path, "data", "briefs", "br.json")).read(),
+                         '{"sent": 1}\n')
+        self.assertEqual(open(os.path.join(self.stage_dir, ".workflow")).read().strip(),
+                         "Brazil weekly")
+        # Saving twice (a publish that failed, then a retry) changes nothing.
+        self.assertEqual(writers.save(self.stage_dir, log=self.out.append), 0)
+        conn = sqlite3.connect(self.writers.db)
+        self.assertEqual(conn.execute("SELECT count(*) FROM br_speeches").fetchone()[0], 3)
+        conn.close()
+        writers.done(self.stage_dir, log=self.out.append)
+        self.assertEqual(writers.pending(self.stage_dir), [])
+        self.assertEqual(writers.save(self.stage_dir, log=self.out.append), 4)
+
+    def test_nothing_changed_stages_nothing(self):
+        lane = self.tool(self.lane)
+        lane.begin(log=self.out.append)
+        self.assertEqual(lane.stage("br-weekly", 0, self.stage_dir, log=self.out.append), 4)
+        self.assertEqual(lane.pending(self.stage_dir), [])
+
+    def test_an_unfinished_stage_is_never_applied(self):
+        self.assertEqual(self.collect(), 0)
+        for n in os.listdir(self.stage_dir):
+            if n.endswith(".json"):
+                os.remove(os.path.join(self.stage_dir, n))
+        self.assertEqual(self.tool(self.writers).save(self.stage_dir, log=self.out.append), 4)
+
+    def test_the_lane_copy_is_never_published(self):
+        lane = self.tool(self.lane)
+        lane.begin(log=self.out.append)
+        spec = importlib.util.spec_from_file_location("db_state_t", os.path.join(ROOT, "tools",
+                                                                                "db_state.py"))
+        db_state = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(db_state)
+        self.assertTrue(db_state.has_capture(self.lane.db))
+        self.assertFalse(db_state.has_capture(self.writers.db))
+
+
+class WrapperTests(unittest.TestCase):
+    def src(self):
+        with open(os.path.join(ROOT, "tools", "mini_run.sh"), encoding="utf-8") as h:
+            return h.read()
+
+    def test_the_wrapper_parses(self):
+        out = subprocess.run([BASH, "-n", os.path.join(ROOT, "tools", "mini_run.sh")],
+                             capture_output=True, text=True)
+        self.assertEqual(out.returncode, 0, out.stderr)
+        out = subprocess.run([BASH, "-n", os.path.join(ROOT, "tools", "collect_save.sh")],
+                             capture_output=True, text=True)
+        self.assertEqual(out.returncode, 0, out.stderr)
+
+    def test_collect_phase_never_publishes_or_marks_running(self):
+        src = self.src()
+        self.assertIn('[ "${COLLECT_PHASE:-}" != collect ]; then\n  STAGE="mark running"', src)
+        block = src[src.index("# 3c. The collect phase"):src.index("# 4. Commit data/")]
+        self.assertIn("python3 tools/collect_stage.py stage", block)
+        self.assertIn("exit 0", block)
+        self.assertIn('RUN_SCRIPT=tools/collect_save.sh', src)
+
+    def test_a_backfill_in_its_lane_does_not_yield(self):
+        src = self.src()
+        block = src[src.index("# 2b. A backfill"):src.index("# 3. The job")]
+        self.assertIn('[ -z "${COLLECT_PHASE:-}" ]', block)
+
+    def test_lane_choice(self):
+        """The 0c lane picker: a backfill gets a backfill lane, others the
+        least busy collect lane."""
+        src = self.src()
+        start = src.index("        # Backfills have lanes of their own")
+        end = src.index('        COLLECT_LANE="$pool-$best"')
+        pick = src[start:end] + '        echo "$pool-$best"\n'
+        tmp = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, tmp, True)
+        # Lane 1 busy (a live pid), lane 2 free.
+        os.makedirs(os.path.join(tmp, "locks", "state-collect-1"))
+        with open(os.path.join(tmp, "locks", "state-collect-1", "pid"), "w") as h:
+            h.write(str(os.getpid()))
+
+        def run(job):
+            script = 'RUNNER="{0}"; JOB="{1}"\n{2}'.format(tmp, job, pick)
+            return subprocess.run([BASH, "-c", script], capture_output=True, text=True).stdout.strip()
+
+        self.assertEqual(run("ni-weekly"), "collect-2")
+        self.assertEqual(run("history-backfill"), "backfill-1")
+
+    def test_a_job_started_inside_a_phase_starts_afresh(self):
+        src = self.src()
+        self.assertIn('if [ "${COLLECT_FOR:-}" != "$JOB" ] || [ -n "${COLLECT_FRESH:-}" ]; then', src)
+
+
+class MarkedJobsTests(unittest.TestCase):
+    def test_every_marked_job_publishes_through_the_deferred_pushes(self):
+        """A job collecting outside the lock must publish only through
+        db_state.py / raw_state.py --push (deferred in the lane), never by
+        another route the lane would run for real."""
+        jobs = os.path.join(ROOT, "jobs")
+        marked = [n for n in os.listdir(jobs) if n.endswith(".sh") and
+                  "# mini_run: collect-outside-lock" in open(os.path.join(jobs, n)).read()]
+        for name in marked:
+            text = open(os.path.join(jobs, name)).read()
+            self.assertNotIn("mini_run: read-only", text, name)
+            self.assertNotIn("mini_run: score-outside-lock", text, name)
+            self.assertNotIn("mini_run: own-lane", text, name)
+            self.assertNotIn("slack", text.lower(), name)
+
+
+if __name__ == "__main__":
+    unittest.main()

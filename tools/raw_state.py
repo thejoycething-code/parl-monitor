@@ -937,6 +937,10 @@ def push(log=print):
     if os.environ.get("MINI_CHAIN_DEFER") == "1":
         log("raw archive publish deferred to the end of the chain")
         return 0
+    if os.environ.get("COLLECT_PHASE") == "collect":
+        # tools/collect_stage.py stages the files; the save phase publishes them.
+        log("raw archive publish deferred: collect phase; the save phase publishes it")
+        return 0
     folders = local_folders()
     if not folders:
         log("no raw folders to publish under {0}".format(RAW))
