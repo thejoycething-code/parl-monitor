@@ -375,10 +375,11 @@ def pull(conn, client, today, log=print, days=None, refetch=False, on_day=None,
                     # The decision's own label ("§ 10", "Request for an
                     # urgent decision") names what was actually decided;
                     # the subject label alone hides it.
-                    dl = (e.get("activity_label") or {}).get("en") \
-                        or (e.get("activity_label") or {}).get("mul")
-                    if dl and dl.strip() and dl.strip() != label:
-                        ev_label = "{0} — {1}".format(label, annotate(dl.strip(), splits))
+                    al = e.get("activity_label") or {}
+                    al = al if isinstance(al, dict) else {"en": al}
+                    dl = eulabel._text(al.get("en")) or eulabel._text(al.get("mul"))
+                    if dl and dl != label:
+                        ev_label = "{0} — {1}".format(label, annotate(dl, splits))
                     for pos in ("favor", "against", "abstention"):
                         for voter in e.get("had_voter_" + pos) or []:
                             conn.execute(
