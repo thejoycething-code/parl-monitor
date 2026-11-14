@@ -466,6 +466,42 @@ class AutoDrainTests(unittest.TestCase):
         self.assertEqual(tool.auto_keys(conn, plans, "2010-01-01", limit=1), [("fr", "votes")])
         self.assertEqual(tool.auto_keys(conn, plans, "2010-01-01", skip=("fr", "pl")), [])
 
+    def test_yields_and_time_outs_never_make_a_plan_stuck(self):
+        # 14 November 2026: the first night's runs yielded the lock at once,
+        # again and again, and auto then left out br, cl, do, ec and it votes.
+        tool = self._load_tool()
+        conn = sqlite3.connect(":memory:")
+        hb.ensure_schema(conn)
+        plans = self._plans()
+        fr, it = plans[("fr", "votes")], plans[("it", "votes")]
+        for _ in range(5):
+            hb.record(conn, fr, fr.periods[0], "partial", 3, 1,
+                      "  yielding the lock: it-weekly is waiting", counts=False)
+            hb.record(conn, it, it.periods[0], "partial", 3, 1,
+                      "time budget reached after 0 sitting(s); the rest next run")
+        rows = hb.progress(conn)
+        self.assertEqual(rows[("fr", "votes", "a")]["runs"], 0)
+        self.assertEqual(rows[("it", "votes", "a")]["runs"], 5)
+        keys = tool.auto_keys(conn, plans, "2010-01-01")
+        self.assertIn(("fr", "votes"), keys)
+        self.assertIn(("it", "votes"), keys)
+        # A refusal still counts.
+        hb.record(conn, it, it.periods[0], "partial", 3, 1, "[breaker] host closed for this run")
+        self.assertNotIn(("it", "votes"), tool.auto_keys(conn, plans, "2010-01-01"))
+
+    def test_a_yield_stops_the_plan_and_is_not_counted(self):
+        conn = sqlite3.connect(":memory:")
+        hb.ensure_schema(conn)
+        plan = self._plans()[("pl", "votes")]
+        calls = []
+
+        def runner(argv, env, left, log):
+            calls.append(argv)
+            return 3, "read 0\n  yielding the lock: it-weekly is waiting; ...\n"
+        hb.run(conn, plan, "2010-01-01", 60, runner=runner, log=lambda *a: None, force_hours=True)
+        self.assertEqual(len(calls), 1)
+        self.assertEqual(hb.progress(conn)[("pl", "votes", "a")]["runs"], 0)
+
     def test_the_job_and_its_nightly_slot(self):
         src = open(os.path.join(ROOT, "jobs", "history-backfill.sh"), encoding="utf-8").read()
         self.assertIn('"${HB_PLANS:-}" = "auto"', src)

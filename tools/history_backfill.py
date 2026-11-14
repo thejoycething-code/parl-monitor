@@ -50,11 +50,22 @@ NOTHING_LEFT = 4         # --left: every period of the plan is done
 # speeches, questions and the rest; a plan whose every owed period has
 # already run AUTO_MAX_RUNS times without finishing is left out (a host that
 # refuses us, a reader that needs a fix) and listed, so the drain never
-# loops on it.
+# loops on it. Runs that yielded the lock are not counted (src/history_backfill
+# .record), and a plan whose last run of some owed period merely ran out of
+# time or yielded is never left out.
 KIND_ORDER = ("votes", "speeches", "questions", "members", "bills", "committees",
               "secondary", "petitions", "registers")
 AUTO_LIMIT = 12
 AUTO_MAX_RUNS = 3
+
+
+def _stopped_for_time(note):
+    """True when a period's last line says it ran out of time or yielded the
+    Mini's lock, and not that a host refused it."""
+    note = note or ""
+    if hb.REFUSED.search(note):
+        return False
+    return bool(hb.UNFINISHED.search(note) or hb.YIELDED in note)
 
 
 def auto_keys(conn, plans, since, limit=AUTO_LIMIT, max_runs=AUTO_MAX_RUNS, now=None,
@@ -72,8 +83,13 @@ def auto_keys(conn, plans, since, limit=AUTO_LIMIT, max_runs=AUTO_MAX_RUNS, now=
         left = hb.due(plan, since, rows)
         if not left:
             continue
-        tries = [(rows.get((cc, kind, p.label)) or {}).get("runs") or 0 for p in left]
-        if min(tries) >= max_runs:
+        owed = [rows.get((cc, kind, p.label)) or {} for p in left]
+        tries = [r.get("runs") or 0 for r in owed]
+        # A period whose last run only ran out of time or yielded the lock
+        # (14 November 2026: the first night's runs yielded at once, again
+        # and again) is not evidence of a refusal or a broken reader.
+        timed_out = any(_stopped_for_time(r.get("note")) for r in owed)
+        if min(tries) >= max_runs and not timed_out:
             stuck.append("{0}:{1}".format(cc, kind))
             continue
         out.append((cc, kind))

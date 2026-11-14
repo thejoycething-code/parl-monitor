@@ -232,21 +232,32 @@ def progress(conn, cc=None, kind=None):
     return {(r[0], r[1], r[2]): dict(zip(cols, r)) for r in cur.fetchall()}
 
 
-def record(conn, plan, period, status, exit_code, seconds, note, now=None):
+# The line src/drain.yield_now prints when a backfill gives up the lock.
+YIELDED = "yielding the lock:"
+
+
+def record(conn, plan, period, status, exit_code, seconds, note, now=None, counts=True):
     """One period's outcome, committed at once. Retried with backoff on
     "database is locked" (24 October 2026: Chris, "fix the Ecuador lock issue
     now"): on 23 October another plan's collector held the store's write lock
-    and this progress row, the last write of ec:votes, failed with it."""
+    and this progress row, the last write of ec:votes, failed with it.
+
+    counts=False (a run that yielded the Mini's lock to a waiting job, 14
+    November 2026) records the outcome without adding to `runs`: the nightly
+    drain leaves out a plan after AUTO_MAX_RUNS runs, and a yield is not a
+    refusal or a reader to fix."""
     from src import db
     now = now or datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    inc = 1 if counts else 0
+    sql = ("INSERT INTO history_backfill_progress (cc, kind, period, period_from, period_to, "
+           "status, runs, exit_code, seconds, first_run, last_run, note) "
+           "VALUES (?,?,?,?,?,?,{0},?,?,?,?,?) ON CONFLICT(cc, kind, period) DO UPDATE SET "
+           "status=excluded.status, runs=history_backfill_progress.runs+{0}, "
+           "exit_code=excluded.exit_code, "
+           "seconds=COALESCE(history_backfill_progress.seconds, 0)+excluded.seconds, "
+           "last_run=excluded.last_run, note=excluded.note").format(inc)
     db.write_retry(conn, lambda: conn.execute(
-        "INSERT INTO history_backfill_progress (cc, kind, period, period_from, period_to, "
-        "status, runs, exit_code, seconds, first_run, last_run, note) "
-        "VALUES (?,?,?,?,?,?,1,?,?,?,?,?) ON CONFLICT(cc, kind, period) DO UPDATE SET "
-        "status=excluded.status, runs=history_backfill_progress.runs+1, "
-        "exit_code=excluded.exit_code, "
-        "seconds=COALESCE(history_backfill_progress.seconds, 0)+excluded.seconds, "
-        "last_run=excluded.last_run, note=excluded.note",
+        sql,
         (plan.cc, plan.kind, period.label, period.start, period.end or "", status, exit_code,
          round(seconds, 1), now, now, (note or "")[:400])), attempts=RECORD_ATTEMPTS,
         base_s=RECORD_BACKOFF_S, log=print)
@@ -413,9 +424,16 @@ def run(conn, plan, since=SINCE_DEFAULT, minutes=MINUTES_DEFAULT, runner=None, c
             env.update(p.env or {})
             rc, out = runner(argv, env, left, log)
             status, stop = outcome(rc, out)
-            record(conn, plan, p, status, rc, clock() - t0, last_line(out))
+            yielded = YIELDED in (out or "")
+            record(conn, plan, p, status, rc, clock() - t0, last_line(out), counts=not yielded)
             ran += 1
             log("  -> {0} {1}: {2} (exit {3})".format(plan.cc, p.label, status, rc))
+            if yielded:
+                # The collector gave the Mini's lock to a waiting job: so
+                # would the next period's, so this plan stops here and the
+                # job queues again (src/drain.py). Not counted as a run.
+                log("  stopped: yielded the lock to a waiting job; the rest next turn")
+                break
             # The drain's own ceiling, not a refusal: the run's share is sent.
             cap_spent = (stop and plan.drain_cap and CAP_SPENT.search(out or "")
                          and not REFUSED.search(out or ""))

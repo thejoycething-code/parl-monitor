@@ -12,6 +12,15 @@ import re
 EN_WORDS = frozenset("the and of on to for in a with its".split())
 
 
+def _text(value):
+    """A label value as one string. Older EP Open Data (2019-2020 sittings,
+    read by the history backfill on 14 November 2026) sometimes holds a
+    language's label as a list of strings, not a string."""
+    if isinstance(value, (list, tuple)):
+        return " ".join(_text(v) for v in value if v).strip()
+    return str(value or "").strip()
+
+
 def english_label(labels, any_language=False):
     """Return (label, provisional).
 
@@ -26,11 +35,11 @@ def english_label(labels, any_language=False):
     if not isinstance(labels, dict):
         text = str(labels).strip()
         return text, False
-    en = (labels.get("en") or "").strip()
+    en = _text(labels.get("en"))
     if en:
         return en, False
     best, score = "", 0
-    for seg in (labels.get("mul") or "").split(" - "):
+    for seg in _text(labels.get("mul")).split(" - "):
         words = {w.strip(",.:;'’()\"").lower() for w in seg.split()}
         hits = len(words & EN_WORDS)
         if hits > score:
@@ -39,8 +48,8 @@ def english_label(labels, any_language=False):
         return best, True
     if any_language:
         for lang in ("fr", "de", "es", "it"):
-            if (labels.get(lang) or "").strip():
-                return labels[lang].strip(), True
+            if _text(labels.get(lang)):
+                return _text(labels.get(lang)), True
     return "", True
 
 
