@@ -15,7 +15,7 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 
 ## Party history
 
-- Recorded at votes in the store: RP (first 5 August 2026, last 29 October 2026).
+- Recorded at votes in the store: RP (first 5 August 2026, last 29 October 2026); RP (first 10 November 2026, last 10 November 2026).
 
 ## Bills and items on our ground they authored or introduced (6)
 
@@ -30,9 +30,9 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 13 of 21 recorded vote(s) (6 absent, 2 excused or on leave), 2026-08-05 to 2026-10-29.
+- **Plenary votes** (derived): cast a vote in 21 of 30 recorded vote(s) (7 absent, 2 excused or on leave), 2026-08-05 to 2026-11-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-10-29. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-11-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

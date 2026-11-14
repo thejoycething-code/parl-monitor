@@ -93,13 +93,14 @@
  },
  "pe-proposicion-legislativa-que-modifica-el-codigo-p-00785-2026-2031-cd": {
   "changelog": [
-   "2026-11-07 tools/country_briefs.py drafted every cell"
+   "2026-11-07 tools/country_briefs.py drafted every cell",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "5fa5efe38356df1712456ea912c2fdd3888975ae0c8e8dc548616360eb14e541",
+  "content": "ef4d18dbb22ddc40414dae226f2238750d9bab9b67638fa8a1ea4f79aabd6528",
   "generated": "2026-11-07",
   "key": "00785-2026-2031-CD",
   "ready": false,
-  "sha": "88f0957efa682d0b61a78b6212ec1eb2ad0e99b9b33e69b1730f0f0b444ca864",
+  "sha": "4563d0630483393104b65d0cd4e4863bccb92acf796249af2243c0c315a0a09c",
   "title": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL PARA TIPIFICAR LA TRATA DE PERSONAS CON FINES DE RECLUTAMIENTO PARA CONFLICTOS ARMADOS"
  },
  "pe-proposicion-legislativa-que-modifica-la-ley-n-32-00502-2026-2031-cd": {
@@ -139,13 +140,14 @@
  },
  "pe-proposicion-legislativa-sobre-la-proteccion-de-l-00780-2026-2031-cd": {
   "changelog": [
-   "2026-11-07 tools/country_briefs.py drafted every cell"
+   "2026-11-07 tools/country_briefs.py drafted every cell",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "822773f518b211536116a0285be08b46b4e6edd069c5e4e2ed3d254e8894eed7",
+  "content": "8c0752470645786c0fdcc7cac39014cc7c9917cf90de1234a443e5621b9be014",
   "generated": "2026-11-07",
   "key": "00780-2026-2031-CD",
   "ready": false,
-  "sha": "85d7286e3c37dabcecae04dce3e0ae78d088b545ea7f82cac1d6f6f2e04ef5bb",
+  "sha": "eca36fa167eff7155d037d3eb021c5aae24f31fca4b64b8c0e09521ac3048f6c",
   "title": "PROPOSICIÓN LEGISLATIVA SOBRE LA PROTECCIÓN DE LA SALUD MENTAL Y BIENESTAR DIGITAL DE NIÑOS Y ADOLESCENTES EN ENTORNOS DIGITALES."
  }
 }

@@ -15,21 +15,22 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 
 ## Party history
 
-- Recorded at votes in the store: AN (first 5 August 2026, last 29 October 2026).
+- Recorded at votes in the store: AN (first 5 August 2026, last 29 October 2026); AN (first 10 November 2026, last 10 November 2026).
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 10 Nov 2026 | PROPOSICIÓN LEGISLATIVA QUE PROHÍBE EL ACCESO A CUENTAS PERSONALES EN REDES SOCIALES A MENORES DE QUINCE AÑOS PARA FORTALECER LA PROTECCIÓN… | 00819-2026-2031-CD | author | parental rights and education, free speech and civil liberties |
 | 5 Nov 2026 | PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PROHIBICIÓN DE DISCRIMINACIÓN EN RAZÓN DE MATERNIDAD, PATERNIDAD Y CONTRA LA INFANCIA. | 00777-2026-2031-CD | author | abortion |
 | 13 Aug 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 230 DEL CODIGO PROCESAL PENAL, CON EL FIN DE AMPLIAR EL PLAZO DE INTERVENCIÓN DE LAS COMUN… | 00029-2026-2031-CD | author | free speech and civil liberties |
 | 5 Aug 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL PARA PREVENIR Y SANCIONAR LA VIOLENCIA SEXUAL DIGITAL MEDIANTE INTELIGENCIA ARTIFICIAL | 00006-2026-2031-CD | author | sex-based rights, prostitution and trafficking |
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 19 of 21 recorded vote(s) (2 absent), 2026-08-05 to 2026-10-29.
+- **Plenary votes** (derived): cast a vote in 27 of 30 recorded vote(s) (3 absent), 2026-08-05 to 2026-11-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-10-29. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-11-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

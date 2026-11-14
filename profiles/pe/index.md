@@ -1,6 +1,6 @@
 # Peru: member profiles
 
-Store read 7 November 2026. 189 member(s) listed (sitting, or with a record), 72 with a record on our ground (a profile each); 0 vote(s) on our ground in the store.
+Store read 14 November 2026. 189 member(s) listed (sitting, or with a record), 79 with a record on our ground (a profile each); 0 vote(s) on our ground in the store.
 1 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions |
@@ -12,7 +12,7 @@ Store read 7 November 2026. 189 member(s) listed (sitting, or with a record), 72
 | Alcorta Suero, María Lourdes Pía Luisa | renovacion-popular | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |
 | Alegría García, Luis Arturo | fuerza-popular | Cámara de Diputados | san-martin | in the source: 2026-2031 |  |  |  |
 | Alvaron de la Cruz, Edgar Adrián | partido-civico-obras | Cámara de Diputados | ancash | in the source: 2026-2031 |  |  |  |
-| [Ambrosio Dominguez, Yuli Liliana](ambrosio-dominguez-yuli-liliana-diputados-ambrosio-dominguez-yuli-lilian.md) | juntos-por-el-peru | Cámara de Diputados | huanuco | in the source: 2026-2031 |  | 1 |  |
+| [Ambrosio Dominguez, Yuli Liliana](ambrosio-dominguez-yuli-liliana-diputados-ambrosio-dominguez-yuli-lilian.md) | juntos-por-el-peru | Cámara de Diputados | huanuco | in the source: 2026-2031 |  | 2 |  |
 | Ampuero Meza, Katherine Milagros | renovacion-popular | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |
 | Andrade Salguero de Alvarez, Gladys Griselda | fuerza-popular | Cámara de Diputados | lima-provincias | in the source: 2026-2031 |  |  |  |
 | Andrés Luján, Serafín | juntos-por-el-peru | Senado | huanuco | in the source: 2026-2031 |  |  |  |
@@ -32,7 +32,7 @@ Store read 7 November 2026. 189 member(s) listed (sitting, or with a record), 72
 | Bobadilla Galindo, Angel Bruno | fuerza-popular | Cámara de Diputados | callao | in the source: 2026-2031 |  |  |  |
 | Bonifaz Carmona, Nora | partido-del-buen-gobierno | Senado | lima-metropolitana | in the source: 2026-2031 |  |  |  |
 | [Bravo Quispe, Aldo Antonio](bravo-quispe-aldo-antonio-diputados-bravo-quispe-aldo-antonio.md) | renovacion-popular | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 |  | 7 |  |
-| [Buitron Martínez, Freshman](buitron-martinez-freshman-diputados-buitron-martinez-freshman.md) | ahora-nacion | Cámara de Diputados | ayacucho | in the source: 2026-2031 |  | 4 |  |
+| [Buitron Martínez, Freshman](buitron-martinez-freshman-diputados-buitron-martinez-freshman.md) | ahora-nacion | Cámara de Diputados | ayacucho | in the source: 2026-2031 |  | 5 |  |
 | Caballero León, Carlos David | partido-del-buen-gobierno | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |
 | Cabrera Nieto, Juan César | partido-civico-obras | Cámara de Diputados | tacna | in the source: 2026-2031 |  |  |  |
 | Cahuaza Mitivire, Oswar Elbis | juntos-por-el-peru | Cámara de Diputados | ucayali | in the source: 2026-2031 |  |  |  |
@@ -63,7 +63,7 @@ Store read 7 November 2026. 189 member(s) listed (sitting, or with a record), 72
 | [Dominguez Herrera, Carlos Alberto](dominguez-herrera-carlos-alberto-diputados-dominguez-herrera-carlos-alber.md) | fuerza-popular | Cámara de Diputados | ancash | in the source: 2026-2031 |  | 1 |  |
 | Duarte, Georgina | partido-del-buen-gobierno | Cámara de Diputados | junin | in the source: 2026-2031 |  |  |  |
 | [Espinoza Huillca, Edwin](espinoza-huillca-edwin-diputados-espinoza-huillca-edwin.md) | partido-del-buen-gobierno | Cámara de Diputados | cusco | in the source: 2026-2031 |  | 1 |  |
-| Eusebio Padilla, Arturo César | partido-civico-obras | Cámara de Diputados | lima-provincias | in the source: 2026-2031 |  |  |  |
+| [Eusebio Padilla, Arturo César](eusebio-padilla-arturo-cesar-diputados-eusebio-padilla-arturo-cesar.md) | partido-civico-obras | Cámara de Diputados | lima-provincias | in the source: 2026-2031 |  | 1 |  |
 | Fernández de la Torre, Hilda Judit | partido-del-buen-gobierno | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 |  |  |  |
 | [Fernández Gonzalez, Svieta Valia](fernandez-gonzalez-svieta-valia-diputados-fernandez-gonzalez-svieta-vali.md) | juntos-por-el-peru | Cámara de Diputados | tacna | in the source: 2026-2031 |  | 1 |  |
 | Fernández Nina, Nery Rodolfo | partido-del-buen-gobierno | Cámara de Diputados | moquegua | in the source: 2026-2031 |  |  |  |
@@ -72,27 +72,27 @@ Store read 7 November 2026. 189 member(s) listed (sitting, or with a record), 72
 | Flores Córdova, Agripina María del Pilar | partido-civico-obras | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |
 | Flores Ruiz, Víctor Seferino | fuerza-popular | Senado | la-libertad | in the source: 2026-2031 |  |  |  |
 | Flores Suárez, Juver Nilson | partido-del-buen-gobierno | Senado | arequipa | in the source: 2026-2031 |  |  |  |
-| Flores Valdizan, Marco Antonio | juntos-por-el-peru | Cámara de Diputados | huanuco | in the source: 2026-2031 |  |  |  |
+| [Flores Valdizan, Marco Antonio](flores-valdizan-marco-antonio-diputados-flores-valdizan-marco-antonio.md) | juntos-por-el-peru | Cámara de Diputados | huanuco | in the source: 2026-2031 |  | 1 |  |
 | Gago Rodríguez, Walter Francisco | partido-civico-obras | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |
 | [Gamarra Pita, Luzmila María del Carmen](gamarra-pita-luzmila-maria-del-carmen-diputados-gamarra-pita-luzmila-maria-del.md) | fuerza-popular | Cámara de Diputados | ancash | in the source: 2026-2031 |  | 1 |  |
 | [García Huby, Fernando Alberto](garcia-huby-fernando-alberto-diputados-garcia-huby-fernando-alberto.md) | partido-del-buen-gobierno | Cámara de Diputados | callao | in the source: 2026-2031 |  | 1 |  |
 | Gatica Vega, Francisco Javier | fuerza-popular | Cámara de Diputados | san-martin | in the source: 2026-2031 |  |  |  |
 | Gavidia Rodríguez, Jorge Octavio | partido-del-buen-gobierno | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |
-| [Gonzales Delgado, Gabriel Robertino](gonzales-delgado-gabriel-robertino-diputados-gonzales-delgado-gabriel-rober.md) | juntos-por-el-peru | Cámara de Diputados | cajamarca | in the source: 2026-2031 |  | 5 |  |
+| [Gonzales Delgado, Gabriel Robertino](gonzales-delgado-gabriel-robertino-diputados-gonzales-delgado-gabriel-rober.md) | juntos-por-el-peru | Cámara de Diputados | cajamarca | in the source: 2026-2031 |  | 6 |  |
 | [Gonzales Polar, Edgar Dember](gonzales-polar-edgar-dember-diputados-gonzales-polar-edgar-dember.md) | partido-del-buen-gobierno | Cámara de Diputados | arequipa | in the source: 2026-2031 |  | 1 |  |
-| [Guevara Ramírez, Jessica Roxana](guevara-ramirez-jessica-roxana-diputados-guevara-ramirez-jessica-roxana.md) | juntos-por-el-peru | Cámara de Diputados | cajamarca | in the source: 2026-2031 |  | 3 |  |
+| [Guevara Ramírez, Jessica Roxana](guevara-ramirez-jessica-roxana-diputados-guevara-ramirez-jessica-roxana.md) | juntos-por-el-peru | Cámara de Diputados | cajamarca | in the source: 2026-2031 |  | 4 |  |
 | [Guillen Valencia, Héctor](guillen-valencia-hector-diputados-guillen-valencia-hector.md) | juntos-por-el-peru | Cámara de Diputados | huancavelica | in the source: 2026-2031 |  | 1 |  |
-| Hancco Hancco, Dina Irene | partido-civico-obras | Cámara de Diputados | puno | in the source: 2026-2031 |  |  |  |
+| [Hancco Hancco, Dina Irene](hancco-hancco-dina-irene-diputados-hancco-hancco-dina-irene.md) | partido-civico-obras | Cámara de Diputados | puno | in the source: 2026-2031 |  | 1 |  |
 | [Hirache Pizarro, Gloria Charito](hirache-pizarro-gloria-charito-diputados-hirache-pizarro-gloria-charito.md) | partido-del-buen-gobierno | Cámara de Diputados | arequipa | in the source: 2026-2031 |  | 1 |  |
-| [Holguin Aguirre, James Arturo](holguin-aguirre-james-arturo-diputados-holguin-aguirre-james-arturo.md) | juntos-por-el-peru | Cámara de Diputados | madre-de-dios | in the source: 2026-2031 |  | 1 |  |
-| [Holguin Loaiza, Cesar Augusto](holguin-loaiza-cesar-augusto-diputados-holguin-loaiza-cesar-augusto.md) | ahora-nacion | Cámara de Diputados | cusco | in the source: 2026-2031 |  | 4 |  |
+| [Holguin Aguirre, James Arturo](holguin-aguirre-james-arturo-diputados-holguin-aguirre-james-arturo.md) | juntos-por-el-peru | Cámara de Diputados | madre-de-dios | in the source: 2026-2031 |  | 2 |  |
+| [Holguin Loaiza, Cesar Augusto](holguin-loaiza-cesar-augusto-diputados-holguin-loaiza-cesar-augusto.md) | ahora-nacion | Cámara de Diputados | cusco | in the source: 2026-2031 |  | 5 |  |
 | [Huamán Cornejo, Miguel Felix](huaman-cornejo-miguel-felix-diputados-huaman-cornejo-miguel-felix.md) | partido-del-buen-gobierno | Cámara de Diputados | piura | in the source: 2026-2031 |  | 1 |  |
-| [Huilca Flores, Indira Isabel](huilca-flores-indira-isabel-diputados-huilca-flores-indira-isabel.md) | ahora-nacion | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 |  | 3 |  |
+| [Huilca Flores, Indira Isabel](huilca-flores-indira-isabel-diputados-huilca-flores-indira-isabel.md) | ahora-nacion | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 |  | 4 |  |
 | [Infantes Castañeda, Mery Eliana](infantes-castaneda-mery-eliana-diputados-infantes-castaneda-mery-eliana.md) | fuerza-popular | Cámara de Diputados | amazonas | in the source: 2026-2031 |  | 1 |  |
 | [Isla Rojas, Azucena](isla-rojas-azucena-diputados-isla-rojas-azucena.md) | juntos-por-el-peru | Cámara de Diputados | loreto | in the source: 2026-2031 |  | 1 |  |
 | Iturregui Byrne, Patricia Milagros | partido-del-buen-gobierno | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |
 | Jauregui Martínez de Aguayo, María de los Milagros Jackeline | renovacion-popular | Senado | lima-metropolitana | in the source: 2026-2031 |  |  |  |
-| [Jibaja Ramos, Luis Angel](jibaja-ramos-luis-angel-diputados-jibaja-ramos-luis-angel.md) | juntos-por-el-peru | Cámara de Diputados | cajamarca | in the source: 2026-2031 |  | 3 |  |
+| [Jibaja Ramos, Luis Angel](jibaja-ramos-luis-angel-diputados-jibaja-ramos-luis-angel.md) | juntos-por-el-peru | Cámara de Diputados | cajamarca | in the source: 2026-2031 |  | 4 |  |
 | Jiménez Heredia, David Julio | fuerza-popular | Senado | junin | in the source: 2026-2031 |  |  |  |
 | Juárez Gallegos, Carmen Patricia | fuerza-popular | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |
 | [Krklec Torres, Frank](krklec-torres-frank-diputados-krklec-torres-frank.md) | renovacion-popular | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 |  | 7 |  |
@@ -100,28 +100,28 @@ Store read 7 November 2026. 189 member(s) listed (sitting, or with a record), 72
 | [Leiva Baylon, Leticia Maruja](leiva-baylon-leticia-maruja-diputados-leiva-baylon-leticia-maruja.md) | fuerza-popular | Cámara de Diputados | la-libertad | in the source: 2026-2031 |  | 1 |  |
 | Llaque Linares, Nora María | partido-del-buen-gobierno | Cámara de Diputados | la-libertad | in the source: 2026-2031 |  |  |  |
 | López Chau Nava, Pablo Alfonso | ahora-nacion | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |
-| López Letona, Heber | partido-civico-obras | Cámara de Diputados | cusco | in the source: 2026-2031 |  |  |  |
+| [López Letona, Heber](lopez-letona-heber-diputados-lopez-letona-heber.md) | partido-civico-obras | Cámara de Diputados | cusco | in the source: 2026-2031 |  | 1 |  |
 | Luque Ibarra, Ruth | ahora-nacion | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |
 | Manay Pillaca, Alejandro José | juntos-por-el-peru | Cámara de Diputados | ayacucho | in the source: 2026-2031 |  |  |  |
 | Mancha Pineda, Estanislao Edgar | renovacion-popular | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |
 | [Manrique Olivera, Bernardino Jair](manrique-olivera-bernardino-jair-diputados-manrique-olivera-bernardino-ja.md) | ahora-nacion | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 |  | 4 |  |
 | Maraví Olarte, Iber Antenor | juntos-por-el-peru | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |
 | Marcelo Salazar, José Miguel | ahora-nacion | Cámara de Diputados | ancash | in the source: 2026-2031 |  |  |  |
-| Marquez Huanca, Analí | juntos-por-el-peru | Cámara de Diputados | cusco | in the source: 2026-2031 |  |  |  |
+| Marquez Huanca, Anali | juntos-por-el-peru | Cámara de Diputados | cusco | in the source: 2026-2031 |  |  |  |
 | [Martínez Paitán, Paola Isabel](martinez-paitan-paola-isabel-diputados-martinez-paitan-paola-isabel.md) | renovacion-popular | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 |  | 9 |  |
 | Masco Cáceres, Luis Aurelio | partido-civico-obras | Cámara de Diputados | arequipa | in the source: 2026-2031 |  |  |  |
 | Matute Charún, Susana Flor de María | partido-del-buen-gobierno | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |
 | Medina Stein, Andrea Dayna | partido-civico-obras | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 |  |  |  |
 | Melgar Váldez, Elard Galo | fuerza-popular | Senado | lima-provincias | in the source: 2026-2031 |  |  |  |
 | Mendoza Bernedo, Liz Huli | fuerza-popular | Cámara de Diputados | peruanos-en-el-extranjero | in the source: 2026-2031 |  |  |  |
-| [Meneses Crispin, Angel Renato](meneses-crispin-angel-renato-diputados-meneses-crispin-angel-renato.md) | ahora-nacion | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 |  | 2 |  |
+| [Meneses Crispin, Angel Renato](meneses-crispin-angel-renato-diputados-meneses-crispin-angel-renato.md) | ahora-nacion | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 |  | 3 |  |
 | Mesía Ramírez, Carlos Fernando | fuerza-popular | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |
 | [Meza Rivera, Flor de Jesús](meza-rivera-flor-de-jesus-diputados-meza-rivera-flor-de-jesus.md) | fuerza-popular | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 |  | 2 |  |
 | Miyashiro Arashiro, Marco Enrique | fuerza-popular | Senado | lima-metropolitana | in the source: 2026-2031 |  |  |  |
 | [Molina Soto, Nathaly Milagros](molina-soto-nathaly-milagros-diputados-molina-soto-nathaly-milagros.md) | partido-del-buen-gobierno | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 |  | 1 |  |
 | Morales Ramírez, Edyson Humberto | juntos-por-el-peru | Senado | ayacucho | in the source: 2026-2031 |  |  |  |
 | Moyano Delgado, Martha Lupe | fuerza-popular | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |
-| [Muedas Balbiese, Cesar Augusto](muedas-balbiese-cesar-augusto-diputados-muedas-balbiese-cesar-augusto.md) | ahora-nacion | Cámara de Diputados | junin | in the source: 2026-2031 |  | 3 |  |
+| [Muedas Balbiese, Cesar Augusto](muedas-balbiese-cesar-augusto-diputados-muedas-balbiese-cesar-augusto.md) | ahora-nacion | Cámara de Diputados | junin | in the source: 2026-2031 |  | 4 |  |
 | Muñante Barrios, Alejandro | renovacion-popular | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |
 | [Muñoz Yurivilca, Kim Tami](munoz-yurivilca-kim-tami-diputados-munoz-yurivilca-kim-tami.md) | fuerza-popular | Cámara de Diputados | pasco | in the source: 2026-2031 |  | 1 |  |
 | Navas Sánchez, Jessica Lizbeth | fuerza-popular | Cámara de Diputados | ucayali | in the source: 2026-2031 |  |  |  |
@@ -140,7 +140,7 @@ Store read 7 November 2026. 189 member(s) listed (sitting, or with a record), 72
 | [Pérez Alccahuaman, Jesús](perez-alccahuaman-jesus-diputados-perez-alccahuaman-jesus.md) | juntos-por-el-peru | Cámara de Diputados | apurimac | in the source: 2026-2031 |  | 1 |  |
 | Pérez Mallqui, Julián Luis | juntos-por-el-peru | Cámara de Diputados | cusco | in the source: 2026-2031 |  |  |  |
 | [Perez Quispe, Jessica Sadith](perez-quispe-jessica-sadith-diputados-perez-quispe-jessica-sadith.md) | juntos-por-el-peru | Cámara de Diputados | puno | in the source: 2026-2031 |  | 2 |  |
-| Piñán Mamani, Víctor Eduardo | partido-civico-obras | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 |  |  |  |
+| [Piñán Mamani, Víctor Eduardo](pinan-mamani-victor-eduardo-diputados-pinan-mamani-victor-eduardo.md) | partido-civico-obras | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 |  | 1 |  |
 | Pinasco Montenegro, Nary Benvinda | fuerza-popular | Cámara de Diputados | loreto | in the source: 2026-2031 |  |  |  |
 | [Poma Huamaní, Haydee Celinda](poma-huamani-haydee-celinda-diputados-poma-huamani-haydee-celinda.md) | juntos-por-el-peru | Cámara de Diputados | madre-de-dios | in the source: 2026-2031 |  | 2 |  |
 | [Prado Vallejos, Lila Marianela](prado-vallejos-lila-marianela-diputados-prado-vallejos-lila-marianela.md) | partido-del-buen-gobierno | Cámara de Diputados | ica | in the source: 2026-2031 |  | 1 |  |
@@ -156,13 +156,13 @@ Store read 7 November 2026. 189 member(s) listed (sitting, or with a record), 72
 | Rodrich Ackerman, Jacques Salomón | fuerza-popular | Senado | callao | in the source: 2026-2031 |  |  |  |
 | Rospigliosi Capurro, Fernando Miguel | fuerza-popular | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |
 | Salas Rivera, Alexander | fuerza-popular | Cámara de Diputados | lima-provincias | in the source: 2026-2031 |  |  |  |
-| Samanez Gonzales Vigil, Jeenny Cristina | partido-civico-obras | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 |  |  |  |
+| [Samanez Gonzales Vigil, Jeenny Cristina](samanez-gonzales-vigil-jeenny-cristina-diputados-samanez-gonzales-vigil-jeenny.md) | partido-civico-obras | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 |  | 1 |  |
 | [Santana Vera, Milagros Karina](santana-vera-milagros-karina-diputados-santana-vera-milagros-karina.md) | partido-del-buen-gobierno | Cámara de Diputados | lima-provincias | in the source: 2026-2031 |  | 1 |  |
 | Schaefer Cuculiza, Karla Melissa | fuerza-popular | Senado | piura | in the source: 2026-2031 |  |  |  |
 | [Segura Figueroa, Gustavo Alexander](segura-figueroa-gustavo-alexander-diputados-segura-figueroa-gustavo-alexan.md) | renovacion-popular | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 |  | 5 |  |
 | [Silupu Inga, María Luisa](silupu-inga-maria-luisa-diputados-silupu-inga-maria-luisa.md) | fuerza-popular | Cámara de Diputados | piura | in the source: 2026-2031 |  | 1 |  |
-| [Sonco Villanueva, Helard Bladimir](sonco-villanueva-helard-bladimir-diputados-sonco-villanueva-helard-bladim.md) | ahora-nacion | Cámara de Diputados | puno | in the source: 2026-2031 |  | 1 |  |
-| Soto Ferrari, Luz Mérida | juntos-por-el-peru | Cámara de Diputados | apurimac | in the source: 2026-2031 |  |  |  |
+| [Sonco Villanueva, Helard Bladimir](sonco-villanueva-helard-bladimir-diputados-sonco-villanueva-helard-bladim.md) | ahora-nacion | Cámara de Diputados | puno | in the source: 2026-2031 |  | 2 |  |
+| [Soto Ferrari, Luz Mérida](soto-ferrari-luz-merida-diputados-soto-ferrari-luz-merida.md) | juntos-por-el-peru | Cámara de Diputados | apurimac | in the source: 2026-2031 |  | 1 |  |
 | Sulca Castillo, Pilar | juntos-por-el-peru | Cámara de Diputados | ayacucho | in the source: 2026-2031 |  |  |  |
 | [Takayama Jimenez, Liliana Milagros](takayama-jimenez-liliana-milagros-diputados-takayama-jimenez-liliana-milag.md) | fuerza-popular | Cámara de Diputados | lambayeque | in the source: 2026-2031 |  | 3 |  |
 | Tapia Bernal, Segundo Leocadio | fuerza-popular | Senado | cajamarca | in the source: 2026-2031 |  |  |  |
@@ -183,7 +183,7 @@ Store read 7 November 2026. 189 member(s) listed (sitting, or with a record), 72
 | Ventura Ángel, Héctor José | fuerza-popular | Senado | tumbes | in the source: 2026-2031 |  |  |  |
 | Verano Saravia, Wilfredo | juntos-por-el-peru | Senado | cusco | in the source: 2026-2031 |  |  |  |
 | Vidaurre Floridas, César Manuel | fuerza-popular | Cámara de Diputados | loreto | in the source: 2026-2031 |  |  |  |
-| [Villanueva Calderón, Juan Amilcar](villanueva-calderon-juan-amilcar-diputados-villanueva-calderon-juan-amilc.md) | juntos-por-el-peru | Cámara de Diputados | cajamarca | in the source: 2026-2031 |  | 3 |  |
+| [Villanueva Calderón, Juan Amilcar](villanueva-calderon-juan-amilcar-diputados-villanueva-calderon-juan-amilc.md) | juntos-por-el-peru | Cámara de Diputados | cajamarca | in the source: 2026-2031 |  | 4 |  |
 | [Yalta Sotelo, Carlos Alberto](yalta-sotelo-carlos-alberto-diputados-yalta-sotelo-carlos-alberto.md) | renovacion-popular | Cámara de Diputados | callao | in the source: 2026-2031 |  | 5 |  |
 | Yamashiro Oré, Rafael Gustavo | fuerza-popular | Senado | ica | in the source: 2026-2031 |  |  |  |
 | [Yarrow Lumbreras, Norma Martina](yarrow-lumbreras-norma-martina-diputados-yarrow-lumbreras-norma-martina.md) | renovacion-popular | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 |  | 3 |  |
@@ -203,6 +203,6 @@ Store read 7 November 2026. 189 member(s) listed (sitting, or with a record), 72
 - No verdicts: which way a vote cut for our side is a signed judgement (5CA) or an automatic verdict from our settled positions, and no vote here has either yet.
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-pe.yaml (which wins); it is what the vote did, never whose side it was on.
 - 5CA placement: the country's 5CA sheets (data/5ca/pe-5ca-*.csv, src/country5ca.py), from votes a named person signed off; where none places the member, from SPEECH READINGS, the free session judge's reading of their own speeches and questions (src/stance_pass.py), and then from AUTOMATIC verdicts, neither signed off.
-- Length of service: the parliament's own record of each member's periods (src/member_service.py; pe-roster read 7 November 2026: the current period on the member roster only; earlier periods are not read). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
-- Attendance: plenary vote participation derived from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-10-29. Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
+- Length of service: the parliament's own record of each member's periods (src/member_service.py; pe-roster read 14 November 2026: the current period on the member roster only; earlier periods are not read). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
+- Attendance: plenary vote participation derived from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-11-11. Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

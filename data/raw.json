@@ -3643,7 +3643,7 @@
       "sha256": "31dd2ce3bc4e08a79daf0e5298cd1eee221dd40e1d5b04d251ad9e95b6ceb82c"
     },
     "2026-11-14": {
-      "bytes": 271647038,
+      "bytes": 281523323,
       "feeds": [
         "at-agenda",
         "at-chamber",
@@ -3714,6 +3714,15 @@
         "member-service",
         "niassembly",
         "nl-rollcalls",
+        "pe-agenda",
+        "pe-courts",
+        "pe-govdocs",
+        "pe-petitions",
+        "pe-pq-answers",
+        "pe-questions",
+        "pe-regional-agenda",
+        "pe-regions",
+        "pe-rollcalls",
         "pl-rollcalls",
         "prov-pe",
         "pt-agenda",
@@ -3726,11 +3735,11 @@
         "pt-regional-agenda",
         "pt-rollcalls"
       ],
-      "files": 10698,
-      "parts": 14,
+      "files": 10813,
+      "parts": 15,
       "published_by": "local",
-      "published_utc": "2026-11-14T16:00:20Z",
-      "sha256": "75e10956872467d84663dedcd3bd98197d26c65e9b5ffab9499cdf06f60161bc"
+      "published_utc": "2026-11-14T16:10:03Z",
+      "sha256": "dd7725d7d5f8bb667810863b1bbe11f13aaa21d4affb2a46f7181ad42312b01a"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
