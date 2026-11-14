@@ -233,33 +233,41 @@ def _capture_sql(n, name, d):
     key = d["key"]
     keyt = "{0}_key".format(pre)
     kc = ", ".join(q(c) for c in key)
-    new = ", ".join("NEW." + q(c) for c in key)
-    old = ", ".join("OLD." + q(c) for c in key)
+
+    # Never INSERT OR IGNORE in a trigger: SQLite applies the OUTER
+    # statement's conflict rule to the trigger's own statements, so an
+    # upsert's DO UPDATE or an UPDATE OR ABORT made "OR IGNORE" fail with
+    # "UNIQUE constraint failed: _delta_N_key" and the job's write with it
+    # (14 November 2026, first trial: ni_divisions, br_rollcalls, ...).
+    # A guarded plain INSERT never meets the unique index at all.
+    def note(table, cols, row, match):
+        return ("INSERT INTO {0} SELECT {1} WHERE NOT EXISTS (SELECT 1 FROM {0} WHERE {2});"
+                .format(q(table), ", ".join(row.format(q(c)) for c in cols),
+                        " AND ".join("{0} IS {1}".format(q(c), row.format(q(c))) for c in match)))
+
+    new_k = note(keyt, key, "NEW.{0}", key)
+    old_k = note(keyt, key, "OLD.{0}", key)
     out = [
         "CREATE TABLE {0} ({1})".format(q(keyt), kc),
         "CREATE UNIQUE INDEX {0} ON {1} ({2})".format(q(keyt + "_u"), q(keyt), kc),
-        "CREATE TRIGGER {0} AFTER INSERT ON {1} BEGIN "
-        "INSERT OR IGNORE INTO {2} VALUES ({3}); END".format(q(pre + "_i"), t, q(keyt), new),
-        "CREATE TRIGGER {0} AFTER UPDATE ON {1} BEGIN "
-        "INSERT OR IGNORE INTO {2} VALUES ({3}); INSERT OR IGNORE INTO {2} VALUES ({4}); "
-        "END".format(q(pre + "_u"), t, q(keyt), old, new),
-        "CREATE TRIGGER {0} AFTER DELETE ON {1} BEGIN "
-        "INSERT OR IGNORE INTO {2} VALUES ({3}); END".format(q(pre + "_d"), t, q(keyt), old),
+        "CREATE TRIGGER {0} AFTER INSERT ON {1} BEGIN {2} END".format(q(pre + "_i"), t, new_k),
+        "CREATE TRIGGER {0} AFTER UPDATE ON {1} BEGIN {2} {3} END".format(
+            q(pre + "_u"), t, old_k, new_k),
+        "CREATE TRIGGER {0} AFTER DELETE ON {1} BEGIN {2} END".format(q(pre + "_d"), t, old_k),
     ]
     if d["mode"] == "surrogate":
         # The row as it was before the job first touched it, so the merge can
         # tell the job's own change of a row from another writer's row.
         oldt = "{0}_old".format(pre)
         cols = d["cols"]
+        first = note(oldt, cols, "OLD.{0}", key)
         out += [
             "CREATE TABLE {0} ({1}, PRIMARY KEY ({2}))".format(
                 q(oldt), ", ".join(q(c) for c in cols), kc),
-            "CREATE TRIGGER {0} BEFORE UPDATE ON {1} BEGIN "
-            "INSERT OR IGNORE INTO {2} VALUES ({3}); END".format(
-                q(pre + "_bu"), t, q(oldt), ", ".join("OLD." + q(c) for c in cols)),
-            "CREATE TRIGGER {0} BEFORE DELETE ON {1} BEGIN "
-            "INSERT OR IGNORE INTO {2} VALUES ({3}); END".format(
-                q(pre + "_bd"), t, q(oldt), ", ".join("OLD." + q(c) for c in cols)),
+            "CREATE TRIGGER {0} BEFORE UPDATE ON {1} BEGIN {2} END".format(
+                q(pre + "_bu"), t, first),
+            "CREATE TRIGGER {0} BEFORE DELETE ON {1} BEGIN {2} END".format(
+                q(pre + "_bd"), t, first),
         ]
     return out
 

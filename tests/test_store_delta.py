@@ -212,6 +212,46 @@ class SurrogateTests(Base):
         self.assertEqual(self.rows("SELECT k FROM keys WHERE id=1"), [("yes",)])
 
 
+class WriteFormsTests(Base):
+    """Every way a collector writes a row it already has, under capture.
+    14 November 2026, the first trial on the Mini: the capture triggers used
+    INSERT OR IGNORE, which SQLite overrides with the outer statement's
+    conflict rule, so every upsert (ni_divisions, br_rollcalls, br speeches,
+    ...) died with "UNIQUE constraint failed: _delta_N_key"."""
+
+    def schema(self, conn):
+        super().schema(conn)
+        conn.executescript("""
+            CREATE TABLE keys (id INTEGER PRIMARY KEY, k TEXT NOT NULL UNIQUE);
+            INSERT INTO keys VALUES (1, 'aye'), (2, 'no');
+        """)
+
+    def test_upserts_and_conflict_clauses_on_rows_already_touched(self):
+        m = self.mine
+        for text in ("a", "b", "c"):   # the same row, again and again
+            m.execute("INSERT INTO speeches VALUES ('s1', ?, '[]') "
+                      "ON CONFLICT(speech_id) DO UPDATE SET text=excluded.text", (text,))
+        m.execute("INSERT INTO speeches VALUES ('s3', 'new', '[]') "
+                  "ON CONFLICT(speech_id) DO UPDATE SET text=excluded.text")
+        m.execute("INSERT INTO speeches VALUES ('s3', 'new2', '[]') "
+                  "ON CONFLICT(speech_id) DO UPDATE SET text=excluded.text")
+        m.execute("INSERT OR REPLACE INTO speeches VALUES ('s2', 'r1', '[]')")
+        m.execute("INSERT OR REPLACE INTO speeches VALUES ('s2', 'r2', '[]')")
+        for rule in ("ABORT", "FAIL", "ROLLBACK", "REPLACE", "IGNORE"):
+            m.execute("UPDATE OR {0} progress SET status=? WHERE cc='br'".format(rule), (rule,))
+        m.execute("INSERT INTO progress VALUES ('br', 'speeches', '2019', 'done') "
+                  "ON CONFLICT(cc, kind, period) DO UPDATE SET status=excluded.status")
+        m.execute("UPDATE OR ABORT keys SET k='yes' WHERE id=1")
+        m.execute("UPDATE OR ABORT keys SET k='yea' WHERE id=1")
+        m.execute("INSERT INTO keys VALUES (2, 'nay') ON CONFLICT(id) DO UPDATE SET k=excluded.k")
+        self.theirs.execute("INSERT INTO speeches VALUES ('t1', 'theirs', '[]')")
+        self.merge()
+        self.assertEqual(self.rows("SELECT speech_id, text FROM speeches ORDER BY 1"),
+                         [("s1", "c"), ("s2", "r2"), ("s3", "new2"), ("t1", "theirs")])
+        self.assertEqual(self.rows("SELECT status FROM progress"), [("done",)])
+        self.assertEqual(self.rows("SELECT * FROM keys ORDER BY 1"), [(1, "yea"), (2, "nay")])
+
+
 class InternedTests(Base):
     """A vote table stored as numbers merges as text, through each store's view."""
 
