@@ -52,6 +52,12 @@
 # allowance, tools/session_judge.sh, which removes any API key). Then the
 # federal 5CA sheets are rebuilt (tools/ca_5ca.py --all, offline), and the
 # store is published. Its own heartbeat (tools/coverage.py ON_DEMAND).
+#
+# mini_run: score-outside-lock
+# (14 November 2026, tools/judge_stage.py): on the Mini the scoring runs in
+# the judge's own clone against a copy of the store, outside the writers'
+# lock; then, under the lock, JUDGE_PHASE=save applies the staged queues and
+# the rest of this script runs as before. Unset (GitHub, by hand): one pass.
 set -o pipefail
 cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Canada stance backfill}"
@@ -68,6 +74,19 @@ PROMPT="$(python3 -c 'import sys; sys.path.insert(0, "tools"); import uk_stance_
 rc=0
 if [ -n "${CA_SB_IMPORT:-}" ]; then
   python3 tools/ca_stance.py --import-rows "$CA_SB_IMPORT" || { echo "  [gap] ca-stance: the import failed"; rc=1; }
+fi
+if [ "${JUDGE_PHASE:-}" = save ]; then
+  # The save phase (mini_run.sh step 0b): the readings scored outside the
+  # lock go into the store, then the sheets and the publish below. With no
+  # import and nothing staged there is nothing to publish.
+  python3 tools/judge_stage.py apply
+  jrc=$?
+  if [ "$jrc" -eq 4 ]; then
+    [ -z "${CA_SB_IMPORT:-}" ] && exit "$rc"
+  elif [ "$jrc" -ne 0 ]; then
+    rc=1
+  fi
+  CHUNK=0; SP_SKIP=1
 fi
 python3 tools/ca_stance.py "${PICK[@]}" || rc=1
 while [ "$CHUNK" -gt 0 ]; do
@@ -110,6 +129,7 @@ done
 # mini_run.sh re-queues a yielded backfill with the same environment).
 SP_CHUNK="${STANCE_SB_CHUNK:-240}"
 [ "${STANCE_SB:-1}" = 0 ] && SP_CHUNK=0
+[ -n "${SP_SKIP:-}" ] && SP_CHUNK=0
 SP_MAX="${STANCE_SB_MAX:-0}"
 SP_DONE_FILE="${STANCE_SB_DONE:-}"
 sp_done=0
@@ -121,7 +141,7 @@ while [ "$rc" -eq 0 ] && [ "$SP_CHUNK" -gt 0 ]; do
     echo "  stance-pass: time budget spent; the next run goes on"
     break
   fi
-  if python3 tools/mini_yield.py; then
+  if [ "${JUDGE_PHASE:-}" != score ] && python3 tools/mini_yield.py; then
     echo "  stance-pass: another job is waiting; the next run goes on"
     break
   fi
@@ -147,6 +167,10 @@ while [ "$rc" -eq 0 ] && [ "$SP_CHUNK" -gt 0 ]; do
   [ -n "$SP_DONE_FILE" ] && echo "$sp_done" > "$SP_DONE_FILE"
   echo "  stance-pass: $((before - after)) read this chunk, $after left${SP_MAX:+ ($sp_done of ${SP_MAX} this pass)}"
 done
+
+# The score phase's store is a copy: its readings are staged, and the save
+# phase rebuilds the sheets and publishes.
+[ "${JUDGE_PHASE:-}" = score ] && exit $rc
 
 python3 tools/ca_5ca.py --all || { echo "  [gap] the 5CA sheets failed; last week's stand"; rc=1; }
 

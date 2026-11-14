@@ -890,6 +890,50 @@ Tests: `tests/test_mini_run_lock.py` runs the lock block itself under
 `/bin/bash` with several waiters in a temp folder (arrival order, a dead
 waiter's ticket, the stale lock, the failure line, the re-exec).
 
+## Judges score outside the lock (14 November 2026)
+
+Chris: "restructure the judge to score outside the lock and then take the
+lock briefly to save the results". The judges spent hours of Claude time
+holding the writers' lock, so they queued behind the history backfills and
+often gave up at LOCK_WAIT, while the backfills had to yield to them. Only
+saving the scores touches the store, and that takes seconds.
+
+A job marked `# mini_run: score-outside-lock` now runs in two phases
+(tools/mini_run.sh step 0b, tools/judge_stage.py):
+
+1. **Score**, outside the writers' lock: in its own clone
+   (`~/runner/judge`) under its own lock (`locks/state-judge`, so judges
+   queue behind judges, never behind writers). The published store is pulled
+   there as a copy; queues staged but not yet saved are replayed onto it, so
+   nothing is scored twice; the job scores as before (12 sessions at once
+   where it did), and each scored queue is staged in
+   `~/runner/judge-stage/<job>/`. Nothing is committed or published from the
+   copy. Clock: `JUDGE_SCORE_TIMEOUT` (default the job's `JOB_TIMEOUT`).
+2. **Save**, under the writers' lock like any job, clock
+   `JUDGE_SAVE_TIMEOUT` (2700 s): `judge_stage.py apply` applies each staged
+   queue to the real store with the tool's own `--queue-in`, which refuses
+   any item read, decided or signed meanwhile, and the job then rebuilds its
+   sheets or editions and publishes as before. Nothing staged: nothing to
+   publish, exit 0.
+
+Marked: ca-stance-backfill (the stance pass), vote-verdicts-judge, and the
+au, ie, us, prov, europe and uk session judges. Not yet: the Sunday
+editions-session-judge (its rewrites check what was scored "today"), the
+Monday publish and brief-narratives.
+
+- A save that never happens loses nothing: the queues wait in the staging
+  folder for the next save. A queue whose tool fails three times moves to
+  `failed/`; applied ones to `done/<day>/`, pruned after 30 days.
+- The judge clone keeps its own copy of the store (about 2.5 GB on disk) and
+  its own shard cache; its first pull downloads every shard once.
+- Start judges with `launchctl kickstart`, as before (SSH cannot read the
+  keychain). `MINI_JUDGE_SPLIT=0` in the environment runs a job the old way,
+  all under the writers' lock.
+- `JUDGE_SCORE_TIMEOUT` can now be longer than the old clock without holding
+  anyone up, for example 10800 for the stance pass.
+
+Tests: `tests/test_judge_stage.py`.
+
 ## Backfills run on the Mini (9 October 2026)
 
 Dispatching a backfill to GitHub cost 2,604 Actions minutes in one week

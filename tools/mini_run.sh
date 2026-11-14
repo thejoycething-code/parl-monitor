@@ -53,7 +53,7 @@ fail() {
   # Never let the alerter mask the failure: it prints when Slack is down.
   ( cd "$CLONE" 2>/dev/null &&
     FAILED_DETAIL="$(tail -n 15 "${JOBLOG:-/dev/null}" 2>/dev/null)" \
-    FAILED_WORKFLOW="Mini: $JOB" FAILED_STEP="$STAGE" \
+    FAILED_WORKFLOW="Mini: $JOB${JUDGE_PHASE:+ ($JUDGE_PHASE phase)}" FAILED_STEP="$STAGE" \
     FAILED_RUN_URL="Mac Mini log: $RUNNER/logs/$JOB.log" \
     python3 tools/alert_failure.py )
   exit 1
@@ -75,6 +75,52 @@ if grep -q '^# mini_run: read-only' "$CLONE/jobs/$JOB.sh" 2>/dev/null; then
   LOCK_SUFFIX=-readonly
   LOCK="$RUNNER/locks/state$LOCK_SUFFIX"
   echo "  read-only job: own clone ($CLONE) and lock; writers are not waited for"
+fi
+
+# 0b. A JUDGE SCORES OUTSIDE THE LOCK (14 November 2026; Chris: "restructure
+# the judge to score outside the lock and then take the lock briefly to save
+# the results"). A job whose script says "# mini_run: score-outside-lock"
+# (the stance pass, the vote verdicts, the country session judges) spends
+# hours of Claude time scoring and seconds saving, yet held the writers' lock
+# throughout, so it queued behind the history backfills and often gave up at
+# LOCK_WAIT. Now it runs twice:
+#   SCORE: this wrapper again with JUDGE_PHASE=score, in a clone of its own
+#     (~/runner/judge) under a lock of its own (judges queue behind judges,
+#     never behind writers): the published store is pulled there as a COPY,
+#     the job scores against it, and tools/session_judge.sh stages every
+#     scored queue in ~/runner/judge-stage/<job>/ (tools/judge_stage.py).
+#     Nothing is committed or published from the copy. JUDGE_SCORE_TIMEOUT
+#     (default: the job's JOB_TIMEOUT) bounds it.
+#   SAVE: then this run carries on as any writer, with JUDGE_PHASE=save and
+#     JOB_TIMEOUT=JUDGE_SAVE_TIMEOUT (2700 s): the lock, the store, and the
+#     job, which applies the staged queues (tools/judge_stage.py apply, each
+#     item vetted against the real store) and then rebuilds and publishes as
+#     it always did. Minutes under the lock instead of hours.
+# A save that does not happen (lock wait, power cut) loses nothing: the
+# queues stay staged, the next score phase replays them onto its copy so
+# they are not scored twice, and the next save applies them.
+# MINI_JUDGE_SPLIT=0 runs the job the old way, all under the writers' lock.
+if [ -z "${LOCK_SUFFIX:-}" ] && [ "${MINI_JUDGE_SPLIT:-1}" != 0 ] &&
+   grep -q '^# mini_run: score-outside-lock' "$CLONE/jobs/$JOB.sh" 2>/dev/null; then
+  export JUDGE_STAGE="$RUNNER/judge-stage/$JOB"
+  mkdir -p "$JUDGE_STAGE"
+  case "${JUDGE_PHASE:-}" in
+    score)
+      CLONE="$RUNNER/judge"
+      LOCK_SUFFIX=-judge
+      LOCK="$RUNNER/locks/state$LOCK_SUFFIX"
+      echo "  score phase: own clone ($CLONE) and lock; its store is a copy, never published" ;;
+    save) ;;   # the save phase again, after step 2 found a newer wrapper
+    *)
+      echo "  scoring outside the writers' lock first, then saving under it"
+      JUDGE_PHASE=score JOB_TIMEOUT="${JUDGE_SCORE_TIMEOUT:-$JOB_TIMEOUT}" bash "$0" "$JOB"
+      src=$?
+      [ "$src" -eq 0 ] || echo "  the score phase ended with exit $src; saving whatever it staged"
+      export JUDGE_PHASE=save
+      JOB_TIMEOUT="${JUDGE_SAVE_TIMEOUT:-2700}"
+      export JOB_TIMEOUT
+      echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) mini_run $JOB: save phase (JOB_TIMEOUT ${JOB_TIMEOUT}s)" ;;
+  esac
 fi
 
 # 1. The lock, first in, first out (11 October 2026). mkdir is atomic; macOS
@@ -161,7 +207,7 @@ cleanup() {
   return 0
 }
 trap cleanup EXIT
-if [ "$REF" = main ]; then
+if [ "$REF" = main ] && [ "${JUDGE_PHASE:-}" != score ]; then
   STAGE="mark running"
   gh variable set "MINI_RUN_$UPPER" --body "$STARTED" -R thejoycething-code/parl-monitor >/dev/null \
     || fail "gh variable set MINI_RUN_$UPPER"
@@ -173,7 +219,7 @@ fi
 # are kept, so data a crashed run committed but never pushed goes out now.
 STAGE="update clone"
 if [ -n "${LOCK_SUFFIX:-}" ] && [ ! -d "$CLONE/.git" ]; then
-  echo "  first read-only run: cloning $CLONE"
+  echo "  first run in $CLONE: cloning it"
   git clone -q "$(git -C "$RUNNER/parl-monitor" remote get-url origin)" "$CLONE" \
     || fail "git clone into $CLONE"
 fi
@@ -246,6 +292,12 @@ else
   rm -rf "$KEPT"
   python3 tools/db_state.py --pull || fail "db_state --pull"
 fi
+# The score phase's copy (step 0b) gets the queues staged but not yet saved,
+# so they are not offered to the judge a second time.
+if [ "${JUDGE_PHASE:-}" = score ]; then
+  STAGE="replay staged queues"
+  python3 tools/judge_stage.py replay || :   # 4: nothing staged; a failure only risks a re-score the save refuses
+fi
 
 # The hosts that refused us in this job (src/http.py, "a host that refuses us
 # is closed for the run", 22 October 2026): each collector step adds a host it
@@ -265,7 +317,9 @@ rm -f "$PM_HOST_BREAKER"
 # night run nobody waits on). At most MINI_YIELD_MAX (8) re-queues a chain.
 case "$JOB" in
   *-backfill)
-    if [ "${MINI_YIELD:-1}" != 0 ]; then
+    # Not a split judge (step 0b): its score phase holds no writers' lock,
+    # and its save phase is minutes.
+    if [ "${MINI_YIELD:-1}" != 0 ] && [ -z "${JUDGE_PHASE:-}" ]; then
       export MINI_YIELD_QUEUE="$QUEUE"
       YIELD_FLAG="$RUNNER/locks/yielded-$JOB-$$"
       export MINI_YIELD_FLAG="$YIELD_FLAG"
@@ -315,6 +369,15 @@ rc=${PIPESTATUS[0]}
 job_failed=
 [ "$rc" -eq 142 ] && job_failed="timed out after ${JOB_TIMEOUT}s"
 [ "$rc" -ne 0 ] && [ -z "$job_failed" ] && job_failed="exit $rc"
+
+# 3b. The score phase (step 0b) ends here: its store is a copy and its
+# results are staged, so there is nothing to commit, publish or record.
+if [ "${JUDGE_PHASE:-}" = score ]; then
+  [ -n "$job_failed" ] && fail "$job_failed"
+  echo "  score phase done: $(python3 tools/judge_stage.py count 2>/dev/null || echo 0) queue(s) staged for the save"
+  echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) mini_run $JOB score phase done"
+  exit 0
+fi
 
 # 4. Commit data/, plus any folder the job names. EVEN WHEN THE JOB FAILED,
 # as GitHub's "Commit state" steps do (if: always()): a job publishes what it
