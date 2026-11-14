@@ -955,6 +955,100 @@ writers' lane.
 
 Tests: `tests/test_judge_stage.py`.
 
+## Collectors work outside the lock (14 November 2026)
+
+Chris: "Can we start running jobs simultaneously now. Go through existing
+jobs and start doing just that", then "let's focus on the longer term one".
+Every job that writes the store held the writers' lock from its first request
+to its publish, because it wrote into the one store and then published it: two
+at once would each publish their own copy, and the later one would discard
+the earlier one's work. That morning a single Brazil speeches step (2019)
+held the lock from 06:21 to about 10:15 with the edition publish, the vote
+briefs and two weeklies queued behind it.
+
+A job marked `# mini_run: collect-outside-lock` now runs in two phases
+(tools/mini_run.sh step 0c, tools/collect_stage.py, src/store_delta.py), the
+same shape as the judges above:
+
+1. **Collect**, outside the writers' lock, in a lane of its own:
+   `~/runner/lane-collect-N` (`MINI_COLLECT_LANES`, default 2) for scheduled
+   jobs, `~/runner/lane-backfill-N` (`MINI_BACKFILL_LANES`, default 1) for
+   `*-backfill` jobs, so a scheduled job never waits behind a four-hour
+   backfill. Each lane is its own clone and lock; the least busy lane is
+   taken. The published store is pulled there as a copy and
+   `collect_stage.py begin` turns on change capture: triggers on every table
+   note each key the job touches. The job then runs exactly as before; its
+   `db_state.py --push` and `raw_state.py --push` see `COLLECT_PHASE=collect`
+   and only stamp the heartbeat. Afterwards `collect_stage.py stage` keeps
+   what it did in `~/runner/collect-stage/<job>/<id>.*`: the store's net
+   change (`.db`, only the rows touched), the raw files it wrote (`.raw/`,
+   APFS clones) and the repo files it wrote (`.files/`, under `data/` and its
+   `# mini_run: commit` folders). Nothing is committed or published from a
+   lane, and `db_state.py --push` refuses to publish a store with capture on.
+2. **Save**, under the writers' lock, clock `COLLECT_SAVE_TIMEOUT` (2700 s):
+   the latest store is pulled and `tools/collect_save.sh` runs in place of
+   the job: it merges every finished stage into that store (one transaction
+   per stage), puts the raw and repo files in place, publishes the raw
+   archive and then the store, and the wrapper commits as for any job.
+   Minutes under the lock, not hours.
+
+How the merge treats a table (src/store_delta.py):
+
+- **Keyed** (a primary key): the job's final row replaces the row with the
+  same key, and a key the job deleted is deleted. Rows it did not touch are
+  not touched, so another writer's rows survive. This is what running the job
+  after that writer would have done.
+- **Vote tables stored as numbers** (src/vote_intern.py) merge as text
+  through the latest store's own view, so new strings are numbered by its
+  dictionary, never the copy's.
+- **No key**: rows the job added are appended; a row it changed or deleted is
+  found by its old values and removed first.
+- **A table the job rebuilt** (dropped and re-created) replaces the latest
+  store's whole. **A new table** is created with its rows. **A table the job
+  dropped is kept**: a merge never deletes records the job did not delete.
+- A column the job added is added; a column the latest store gained
+  meanwhile keeps its values.
+- **Refused** (`Conflict`): a table whose id is the store's own number
+  (an `INTEGER PRIMARY KEY` beside another UNIQUE key) where the latest store
+  gave the same id to another row, or any error in the merge. That stage's
+  store change waits in `conflict/` (its raw and repo files still go in, so a
+  brief it sent is recorded as sent), the rest is published, and the job is
+  queued again the old way (`MINI_COLLECT=0`), under the lock.
+
+Safety:
+
+- A save that never happens loses nothing: the stage waits for the next
+  save. A stage is merged at most once (its id goes in the store's
+  `_delta_applied` table), so a save that merged but did not publish simply
+  runs again on a fresh pull. A stage without its `.json` was never finished
+  and is never applied. Saved stages move to `done/<day>/` (record only),
+  pruned after 14 days.
+- One pace per host across every job (src/http.py `shared_gap`, folder
+  `~/runner/hostpace`): two jobs reading one parliament keep the host's gap
+  between them, as one job would.
+- Disk: each lane keeps its own copy of the store (about 3.5 GB) and starts
+  its raw archive and shard cache as APFS clones of the writers' copies. With
+  less than `MINI_COLLECT_MIN_FREE_GB` (default 15) free, a job collects the
+  old way. Three lanes by default: about 10.5 GB.
+- A backfill in its lane does not yield (it holds no lock anyone waits for);
+  its save is minutes.
+- `MINI_COLLECT=0` in the environment runs a job the old way, all under the
+  writers' lock.
+
+Marked first (14 November 2026): `history-backfill` and `ni-weekly`. The
+others follow once these two have run side by side on the Mini; check with
+
+    grep -h "collect phase\|save:" ~/runner/logs/history-backfill.log ~/runner/logs/ni-weekly.log | tail -40
+    ls ~/runner/collect-stage/*/ ~/runner/collect-stage/*/conflict 2>/dev/null
+
+Not to be marked: jobs that post the edition or read the store to publish
+pages others rely on being current (monday-publish, edition-publish, the
+deploy, which has its own lane), the judges (step 0b), read-only jobs, and
+chains whose members already defer their publishes.
+
+Tests: `tests/test_store_delta.py`, `tests/test_collect_stage.py`,
+`tests/test_host_pace.py`.
+
 ## Backfills run on the Mini (9 October 2026)
 
 Dispatching a backfill to GitHub cost 2,604 Actions minutes in one week

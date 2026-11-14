@@ -779,6 +779,54 @@ def slugify(value, max_length=80):
     return value or "response"
 
 
+# ONE PACE PER HOST ACROSS JOBS (14 November 2026). Collectors now run side
+# by side on the Mac Mini (tools/mini_run.sh step 0c), and each process's
+# throttle knows only its own requests: a history backfill and the weekly of
+# the same parliament would each keep their own gap and together ask the host
+# twice as often. tools/mini_run.sh exports PM_HOST_PACE_DIR; every request
+# then also waits out the host's gap since ANY job's last request to it, kept
+# in <dir>/<host> (wall-clock seconds) under an flock. Unset (tests, GitHub,
+# a laptop): nothing changes. Never fails a request: no fcntl or an
+# unwritable folder means no shared wait.
+HOST_PACE_ENV = "PM_HOST_PACE_DIR"
+
+
+def shared_gap(host, gap, sleep=time.sleep, wall=time.time, env=None):
+    """Wait until `gap` seconds have passed since any job's last request to
+    `host`, then record this one. True when it waited."""
+    folder = (os.environ if env is None else env).get(HOST_PACE_ENV)
+    if not folder or not host or gap <= 0:
+        return False
+    try:
+        import fcntl
+    except ImportError:                                      # pragma: no cover
+        return False
+    name = re.sub(r"[^A-Za-z0-9._-]", "_", host.lower())[:200]
+    path = os.path.join(folder, name)
+    waited = False
+    try:
+        os.makedirs(folder, exist_ok=True)
+        with open(path + ".lock", "a") as fh:
+            fcntl.flock(fh.fileno(), fcntl.LOCK_EX)
+            try:
+                try:
+                    with open(path) as last_fh:
+                        last = float(last_fh.read().strip() or 0)
+                except (OSError, ValueError):
+                    last = 0.0
+                wait = last + gap - wall()
+                if 0 < wait <= gap:
+                    sleep(wait)
+                    waited = True
+                with open(path, "w") as out:
+                    out.write("{0:.3f}".format(wall()))
+            finally:
+                fcntl.flock(fh.fileno(), fcntl.LOCK_UN)
+    except OSError:
+        return waited
+    return waited
+
+
 class _HostState:
     """Per-host throttle lock + concurrency semaphore."""
 
@@ -980,7 +1028,7 @@ class HttpClient:
             state = self._host_state(urlsplit(url).netloc)
             with state.semaphore:
                 self._breaker_check(url, feed, slug)
-                self._throttle(state)
+                self._throttle(state, urlsplit(url).netloc)
                 return self._request_with_retries(
                     url, feed, slug, timeout or self.default_timeout,
                     extra_headers={"Range": spec})
@@ -1016,7 +1064,7 @@ class HttpClient:
 
         with state.semaphore:
             self._breaker_check(url, feed, slug)
-            self._throttle(state)
+            self._throttle(state, urlsplit(url).netloc)
             raw = self._guarded(url, feed, slug, send)
         self._archive(raw, feed, slug)
         return json.loads(raw.decode("utf-8"))
@@ -1059,7 +1107,7 @@ class HttpClient:
 
         with state.semaphore:
             self._breaker_check(url, feed, slug)
-            self._throttle(state)
+            self._throttle(state, urlsplit(url).netloc)
             raw = self._guarded(url, feed, slug, send)
         if archive:
             self._archive(raw, feed, slug)
@@ -1284,7 +1332,7 @@ class HttpClient:
                 # A closed host is refused before the throttle: a request
                 # never sent does not wait out a Crawl-delay either.
                 self._breaker_check(url, feed, slug)
-                self._throttle(state)
+                self._throttle(state, urlsplit(url).netloc)
                 raw = self._request_with_retries(url, feed, slug, timeout, extra_headers)
             except RobotsRefused:
                 # A refused redirect hop: never served from the archive.
@@ -1334,17 +1382,22 @@ class HttpClient:
         state = self._host_state(host)
         return max(self.throttle, state.min_interval or 0.0)
 
-    def _throttle(self, state):
+    def _throttle(self, state, host=None):
         """Ensure at least `throttle` seconds (or the host's own floor) since
-        this host's last request."""
+        this host's last request -- this process's, and since 14 November
+        2026 any job's on the Mini (shared_gap)."""
         _release_store_writes()      # before the wait, not only before the send
         with state.lock:
             now = self._clock()
+            gap = max(self.throttle, state.min_interval or 0.0)
             if state.last_request_at is not None:
                 elapsed = now - state.last_request_at
-                wait = max(self.throttle, state.min_interval or 0.0) - elapsed
+                wait = gap - elapsed
                 if wait > 0:
                     self._sleep(wait)
+                    now = self._clock()
+            if host:
+                if shared_gap(host, gap, sleep=self._sleep):
                     now = self._clock()
             state.last_request_at = now
 

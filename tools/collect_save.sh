@@ -1,0 +1,31 @@
+#!/bin/bash
+# The SAVE phase of a job that collected outside the Mini's lock
+# (tools/mini_run.sh step 0c, tools/collect_stage.py; 14 November 2026). Run
+# by the wrapper in place of jobs/<job>.sh, in the writers' clone, under the
+# writers' lock, with the latest store just pulled: merge every finished
+# stage of the job, put its raw files and repo files in place, then publish
+# as every collector does: the raw archive, then the store. A stage the merge
+# refused is reported after the publish (exit 5) and the wrapper queues the
+# job again the old way.
+set -o pipefail
+cd "$(dirname "$0")/.."
+export PYTHONUNBUFFERED=1
+: "${COLLECT_STAGE:?COLLECT_STAGE (the staging folder) is required}"
+rm -f "$COLLECT_STAGE/.conflict"
+rc=0
+python3 tools/collect_stage.py save || rc=$?
+if [ "$rc" = 4 ]; then
+  echo "save: nothing staged; nothing to publish"
+  exit 0
+fi
+[ "$rc" = 0 ] || [ "$rc" = 5 ] || exit "$rc"
+# The heartbeat goes under the job's own pipeline name (its stage records it).
+wf=$(cat "$COLLECT_STAGE/.workflow" 2>/dev/null)
+[ -n "$wf" ] && export GITHUB_WORKFLOW="$wf"
+prc=0
+python3 tools/raw_state.py --push || prc=1
+python3 tools/db_state.py --push || prc=1
+[ "$prc" = 0 ] || exit 1
+python3 tools/collect_stage.py done
+[ -s "$COLLECT_STAGE/.conflict" ] && exit 5
+exit 0

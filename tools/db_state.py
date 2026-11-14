@@ -1361,9 +1361,41 @@ def chain_deferred():
     return os.environ.get("MINI_CHAIN_DEFER") == "1"
 
 
+def collect_phase():
+    """True in a collect lane (tools/mini_run.sh step 0c, COLLECT_PHASE=collect):
+    the job's store is a copy with change capture on, never published; the
+    save phase merges its change into the latest store and publishes that."""
+    return os.environ.get("COLLECT_PHASE") == "collect"
+
+
+def has_capture(path=None):
+    """True when the store carries change capture (src/store_delta.begin): a
+    collect lane's copy, which must never be published."""
+    import sqlite3
+    try:
+        conn = sqlite3.connect("file:{0}?mode=ro".format(path or DB), uri=True)
+        try:
+            return bool(conn.execute("SELECT 1 FROM sqlite_master WHERE name='_delta_meta'")
+                        .fetchone())
+        finally:
+            conn.close()
+    except sqlite3.Error:
+        return False
+
+
 def push():
     if not os.path.exists(DB):
         print("no store to publish at {0}".format(DB))
+        return 1
+    if collect_phase():
+        stamp_heartbeat()
+        print("store publish deferred: collect phase; the save phase merges this run's "
+              "change into the latest store and publishes it ({0} stamped)".format(
+                  os.environ.get("GITHUB_WORKFLOW") or "local"))
+        return 0
+    if has_capture():
+        print("REFUSING TO PUBLISH: this store is a collect lane's copy (change capture "
+              "is on). Its change goes through tools/collect_stage.py save.")
         return 1
     if chain_deferred():
         # The member's heartbeat goes in now, under its own pipeline name;
