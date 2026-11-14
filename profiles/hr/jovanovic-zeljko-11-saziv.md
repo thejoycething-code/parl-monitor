@@ -9,8 +9,8 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
-- **Terms in the source:** saziv 11, SDP (the source says which terms the member sat in, not when they took or left the seat)
-- **What the source covers:** the 10th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+- **Terms in the source:** saziv 6, SDP; saziv 7, SDP; saziv 8, SDP; saziv 9, SDP; saziv 11, SDP (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 

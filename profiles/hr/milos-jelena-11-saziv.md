@@ -9,19 +9,17 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
+- **Serving since:** at least 16 May 2024 (Sabor; saziv 11; Možemo!; the current unbroken run of periods, as the source dates them)
 - **Terms in the source:** saziv 10, Možemo!; saziv 11, Možemo! (the source says which terms the member sat in, not when they took or left the seat)
-- **What the source covers:** the 10th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+- **What the source covers:** the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
-- free speech and civil liberties (Sabor): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Sabor): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Sabor): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/hr-5ca-*.csv).
+Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- Možemo!: 16 May 2024 to 13 October 2026 (the Sabor's transcripts, seen in debate 105 time(s))
+- Možemo!: 16 May 2024 to 10 November 2026 (the Sabor's transcripts, seen in debate 106 time(s))
 
 ## Votes on our ground (16)
 
@@ -50,9 +48,9 @@ Every vote:
 | 11 Oct 2024 | abstained | Možemo! (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH US…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-provedbi-uredbe-eu-2022/2065-europskog-parlamenta-i-vijeca-od-19?t=149408&tid=212876) | free speech and civil liberties, tier 1 |
 | 21 Jun 2024 | for | Možemo! (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2022. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2022-godinu-4?t=146926&tid=212732) | sex-based rights, tier 2 |
 
-## Committees and groups (10)
+## Committees and groups (11)
 
-- **Committees:** Odbor za europske poslove (Predsjednica); Odbor za poljoprivredu (Članovi); Odbor za vanjsku politiku (Članovi).
+- **Committees:** Odbor za europske poslove (Predsjednica); Odbor za poljoprivredu (Članovi); Odbor za rad, mirovinski sustav i socijalno partnerstvo (Članovi); Odbor za vanjsku politiku (Članovi).
 - **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Francuska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Novi Zeland (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Portugal (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Sjeverna Makedonija (Voditeljica); Međuparlamentarna skupina prijateljstva Hrvatska - Slovenija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Španjolska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Ukrajina (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

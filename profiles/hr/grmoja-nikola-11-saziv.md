@@ -9,15 +9,13 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
-- **Terms in the source:** saziv 10, Most; saziv 11, Most (the source says which terms the member sat in, not when they took or left the seat)
-- **What the source covers:** the 10th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+- **Serving since:** at least 16 May 2024 (Sabor; saziv 11; Most; the current unbroken run of periods, as the source dates them)
+- **Terms in the source:** saziv 9, Most; saziv 10, Most; saziv 11, Most (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
-- parental rights and education (Sabor): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; thin (only 1 evidence item on record)).
-- religious freedom (Sabor): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; thin (only 1 evidence item on record)).
-- sex-based rights (Sabor): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; consistent (3 items)).
-- From the sheets (data/5ca/hr-5ca-*.csv): 3 of these 3 rest on speech readings.
+Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
@@ -38,9 +36,9 @@ Every vote:
 | 21 Nov 2025 | against | MOST (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O DOPUNI ZAKONA O ODGOJU I OBRAZOVANJU U OSNOVNOJ I SREDNJOJ ŠKOLI, prvo čitanje, P.Z. br. 10 - predlagateljica: zastupnic…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopuni-zakona-o-odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-25?t=157061&tid=213987) · question put: a conclusion not to accept the bill, so 'for' was to reject it | parental rights and education, tier 2 |
 | 21 Jun 2024 | against | MOST (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2022. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2022-godinu-4?t=146926&tid=212732) | sex-based rights, tier 2 |
 
-## Committees and groups (1)
+## Committees and groups (2)
 
-- **Committees:** Odbor za ravnopravnost spolova (Članovi).
+- **Committees:** Odbor za ravnopravnost spolova (Članovi); Odbor za zakonodavstvo (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

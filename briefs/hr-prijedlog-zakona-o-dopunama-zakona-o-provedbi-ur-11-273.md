@@ -35,13 +35,13 @@ Freedom
 
 What: PRIJEDLOG ZAKONA O DOPUNAMA ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH USLUGA I IZMJENI DIREKTIVE 2000/31/EZ (AKT O DIGITALNIM USLUGAMA), prvo čitanje, P.Z. br. 273 - predlagateljica: zastupnica Marija Selak Raspudić. Who: [CAMPAIGNER: who brought it]. The decision lies with the Sabor. Where it stands: not yet debated (last recorded event: 2026-10-31). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 75 with us, 56 against, 19 undecided or with no record (Sabor). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 4 with us, 126 against, 171 undecided or with no record (Sabor). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: PRIJEDLOG ZAKONA O DOPUNAMA ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH USLUGA I IZMJENI DIREKTIVE 2000/31/EZ (AKT O DIGITALNIM USLUGAMA), prvo čitanje, P.Z. br. 273 - predlagateljica: zastupnica Marija Selak Raspudić (11/273)
 - Who: [CAMPAIGNER: who brought it]; Sabor
 - Stage: not yet debated (2026-10-31)
 - Next date: none published
-- 5CA summary: 75 with us, 56 against, 19 undecided or with no record (Sabor).
+- 5CA summary: 4 with us, 126 against, 171 undecided or with no record (Sabor).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Sabor (zastupnici).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 32; allies (++): 75; firm opponents (--): 43, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 254; allies (++): 4; firm opponents (--): 43, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 32; all
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 75 with us, 56 against, 19 undecided or with no record (Sabor).
+1. **Vote arithmetic:** 4 with us, 126 against, 171 undecided or with no record (Sabor).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Sabor): ++ x75  + x0  0 x19  - x13  -- x43. Targets (Y): 32. The sheet is beside this file: hr-prijedlog-zakona-o-dopunama-zakona-o-provedbi-ur-11-273-5ca.csv.
+Five Column Analysis (Sabor): ++ x4  + x0  0 x171  - x83  -- x43. Targets (Y): 254. The sheet is beside this file: hr-prijedlog-zakona-o-dopunama-zakona-o-provedbi-ur-11-273-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -179,3 +179,4 @@ Changelog:
 - 2026-10-21 tools/country_briefs.py refreshed by the builder
 - 2026-10-24 tools/country_briefs.py refreshed by the builder
 - 2026-10-31 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

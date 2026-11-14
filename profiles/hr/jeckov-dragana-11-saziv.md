@@ -9,18 +9,17 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
-- **Terms in the source:** saziv 10, SDSS; saziv 11, SDSS (the source says which terms the member sat in, not when they took or left the seat)
-- **What the source covers:** the 10th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+- **Serving since:** at least 16 May 2024 (Sabor; saziv 11; SDSS; the current unbroken run of periods, as the source dates them)
+- **Terms in the source:** saziv 9, SDSS; saziv 10, SDSS; saziv 11, SDSS (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
-- marriage and family (Sabor): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; neutral (spoke, no stance)).
-- sex-based rights (Sabor): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/hr-5ca-*.csv): 2 of these 2 rest on speech readings.
+Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- SDSS: 16 May 2024 to 28 October 2026 (the Sabor's transcripts, seen in debate 73 time(s))
+- SDSS: 16 May 2024 to 10 November 2026 (the Sabor's transcripts, seen in debate 74 time(s))
 
 ## Votes on our ground (3)
 

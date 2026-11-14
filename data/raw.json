@@ -3643,7 +3643,7 @@
       "sha256": "31dd2ce3bc4e08a79daf0e5298cd1eee221dd40e1d5b04d251ad9e95b6ceb82c"
     },
     "2026-11-14": {
-      "bytes": 40710687,
+      "bytes": 45775994,
       "feeds": [
         "br-rollcalls",
         "ch-rollcalls",
@@ -3654,7 +3654,13 @@
         "ec-rollcalls",
         "es-rollcalls",
         "fr-rollcalls",
+        "hr-agenda",
+        "hr-govdocs",
+        "hr-ministers",
+        "hr-pq-answers",
+        "hr-questions",
         "hr-rollcalls",
+        "hr-transcripts",
         "ie-rollcalls",
         "it-agenda",
         "it-chamber",
@@ -3671,10 +3677,11 @@
         "member-service",
         "niassembly"
       ],
-      "files": 930,
+      "files": 1431,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-14T03:18:46Z",
-      "sha256": "1a96ba4681edfa8cd7dc9d86d76db840cfc4baff27a68651126d58f28d211126"
+      "published_utc": "2026-11-14T03:34:33Z",
+      "sha256": "703d014e43b2df89a8d89163b11481d24c5c3b17b1f96da8f639a57ece0c1e86"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

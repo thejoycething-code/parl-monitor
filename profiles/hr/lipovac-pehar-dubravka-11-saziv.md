@@ -9,8 +9,9 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
+- **Serving since:** at least 16 May 2024 (Sabor; saziv 11; DP; the current unbroken run of periods, as the source dates them)
 - **Terms in the source:** saziv 11, DP (the source says which terms the member sat in, not when they took or left the seat)
-- **What the source covers:** the 10th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+- **What the source covers:** the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
@@ -21,7 +22,7 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Party history
 
-- DP: 16 May 2024 to 28 October 2026 (the Sabor's transcripts, seen in debate 106 time(s))
+- DP: 16 May 2024 to 11 November 2026 (the Sabor's transcripts, seen in debate 108 time(s))
 
 ## Votes on our ground (20)
 
@@ -56,7 +57,7 @@ Every vote:
 
 ## Committees and groups (7)
 
-- **Committees:** Odbor za poljoprivredu (Članovi); Odbor za regionalni razvoj i fondove Europske unije (Predsjednica).
+- **Committees:** Odbor za poljoprivredu (Članovi); Odbor za rad, mirovinski sustav i socijalno partnerstvo (Članovi).
 - **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Austrija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Bosna i Hercegovina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Francuska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Italija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Španjolska (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
