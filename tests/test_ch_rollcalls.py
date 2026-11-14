@@ -482,6 +482,82 @@ class SrBulletinTests(unittest.TestCase):
         self.assertFalse(any("Transcript" in u for u in client.calls))
 
 
+SPECIAL = os.path.join(FIX, "special_sessions")
+
+
+def special_json(name):
+    with gzip.open(os.path.join(SPECIAL, name), "rt", encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+class SpecialSessionTests(unittest.TestCase):
+    """14 November 2026: five special sessions (5003, 5008, 5017, 5119, 5120)
+    were closed with no votes because the run that closed them never reached
+    them; the API has 80 to 169 NR votes for each (special_sessions/PROBE.md)."""
+
+    S5119 = {"id": 5119, "name": "Ausserordentliche Session 2023", "start": "2023-04-11",
+             "end": "2023-04-13", "type": 16, "period": 51}
+    S5120 = {"id": 5120, "name": "Sondersession Mai 2023", "start": "2023-05-02",
+             "end": "2023-05-05", "type": 3, "period": 51}
+
+    def setUp(self):
+        self.conn = store()
+        for s in (self.S5119, self.S5120):
+            self.conn.execute("INSERT INTO ch_sessions (session_id, name, start_date, end_date) "
+                              "VALUES (?, ?, ?, ?)", (s["id"], s["name"], s["start"], s["end"]))
+
+    def complete_at(self, sid):
+        return self.conn.execute("SELECT complete_at FROM ch_sessions WHERE session_id=?",
+                                 (sid,)).fetchone()[0]
+
+    def test_a_session_the_run_did_not_reach_stays_open(self):
+        class Spent:
+            def exhausted(self):
+                return True
+
+            def disclose(self, what, done):
+                return "spent"
+        client = FakeClient(json_routes={"Vote?": {"d": []}})
+        sessions = [self.S5119, self.S5120]
+        _nr, _sr, _g, _c, found, nr_gaps = chr_.pull_divisions(
+            self.conn, client, TAX, "2026-11-13", sessions, log=lambda *a: None, budget=Spent())
+        self.assertEqual(client.calls, [])
+        chr_.session_counts(self.conn, "2026-11-13", sessions, found, nr_gaps)
+        self.assertIsNone(self.complete_at(5119))
+        self.assertIsNone(self.complete_at(5120))
+
+    def test_a_session_closed_with_no_votes_is_asked_again(self):
+        self.conn.execute("UPDATE ch_sessions SET complete_at='2026-11-13', nr_votes=0, sr_votes=0 "
+                          "WHERE session_id=5120")
+        rows = [nr_vote(30324 + i, 20230001, session=5120) for i in range(3)]
+        client = FakeClient(json_routes={"Vote?": {"d": rows}, "Transcript?": special_json(
+            "transcript_sr_2023-05.json.gz"), "MemberCouncilHistory?": {"d": []}})
+        nr, _sr, gaps, _c, found, nr_gaps = chr_.pull_divisions(
+            self.conn, client, TAX, "2026-11-14", [self.S5120], log=lambda *a: None)
+        self.assertEqual((nr, gaps), (3, 0))
+        self.assertTrue(found[5120])            # the Staenderat did not sit: nothing owed
+        chr_.session_counts(self.conn, "2026-11-14", [self.S5120], found, nr_gaps)
+        self.assertEqual(self.conn.execute("SELECT nr_votes FROM ch_sessions WHERE session_id=5120"
+                                           ).fetchone()[0], 3)
+        # with votes stored it stays closed
+        client.calls.clear()
+        chr_.pull_divisions(self.conn, client, TAX, "2026-11-15", [self.S5120], log=lambda *a: None)
+        self.assertEqual(client.calls, [])
+
+    def test_the_staenderat_in_a_special_session_comes_from_the_bulletin(self):
+        listing = special_json("transcript_sr_2023-04.json.gz")
+        named = len({r["VoteId"] for r in listing["d"] if "[NAM]" in (r.get("Text") or "")})
+        client = FakeClient(json_routes={"Vote?": {"d": []}, "Transcript?": listing,
+                                         "MemberCouncilHistory?": srb_json("member_council_history_sr.json.gz")})
+        _nr, sr, gaps, _c, found, _g = chr_.pull_divisions(
+            self.conn, client, TAX, "2026-11-14", [self.S5119], log=lambda *a: None)
+        self.assertGreater(named, 0)
+        # every named vote's protocol is asked (404 here, so each is a gap)
+        self.assertEqual((sr, gaps), (0, named))
+        self.assertTrue(any("/51/out/Abstimmung_51_" in u for u in client.calls))
+        self.assertFalse(any("Abstimmungen_SR" in u for u in client.calls))
+
+
 class BatchTests(unittest.TestCase):
     def test_older_businesses_are_read_forty_to_a_request(self):
         conn = store()

@@ -1032,7 +1032,8 @@ def pdf_text(blob):
 
 def pull_sr_bulletin_session(conn, client, tax, session, today, budget=None, log=print,
                              history=None):
-    """Every name-list Staenderat vote of a session before spring 2022, with
+    """Every name-list Staenderat vote of a session before spring 2022 (or of a
+    special session, which no sheet covers), with
     every member's position (src/ch_sr_bulletin.py). Returns (new, gaps,
     finished): finished is False when the listing failed or the budget ran
     out, so the session is asked again on the next run."""
@@ -1197,8 +1198,7 @@ def session_counts(conn, today, sessions, sr_found, nr_gaps):
         done = None
         ended = s["end"] and (datetime.date.fromisoformat(today) -
                               datetime.date.fromisoformat(s["end"])).days > SESSION_GRACE_DAYS
-        sr_needed = bool(sr_spellings(s["name"])) and (sr_sheet_expected(s) or
-                                                      (s["start"] or "") >= srb.PDF_FROM)
+        sr_needed = sr_wanted(s)
         if ended and s["id"] not in nr_gaps and (sr_found.get(s["id"]) or not sr_needed):
             done = today
         conn.execute("UPDATE ch_sessions SET nr_votes=?, sr_votes=?, "
@@ -1207,18 +1207,37 @@ def session_counts(conn, today, sessions, sr_found, nr_gaps):
     conn.commit()
 
 
+def sr_wanted(session):
+    """True when the Staenderat's names for this session are to be read: an
+    ordinary session from spring 2014 (sheet or Bulletin), and a special
+    session from spring 2014 whenever the council sat (the Bulletin; the
+    sheets never cover one: Ausserordentliche Session April 2023)."""
+    start = session.get("start") or ""
+    if not sr_spellings(session["name"]):
+        return start >= srb.PDF_FROM
+    return sr_sheet_expected(session) or start >= srb.PDF_FROM
+
+
 def pull_divisions(conn, client, tax, today, sessions, log=print, budget=None):
     """Both councils, every session of the legislature that has started and is
-    not yet complete. Returns (nr_new, sr_new, gaps, cache, sr_found, nr_gaps)."""
+    not yet complete. Returns (nr_new, sr_new, gaps, cache, sr_found, nr_gaps):
+    nr_gaps also holds every session the run did not reach (budget spent or
+    the lock yielded), so session_counts never closes a session unread.
+
+    A session closed with no vote in either council is asked again: before
+    14 November 2026 a run that ran out of time closed the special sessions
+    it never reached (5003, 5008, 5017, 5119, 5120 had 80 to 169 NR votes
+    each). One request each when a session truly had none."""
     nr_new = sr_new = gaps = 0
     cache, sr_found, nr_gap_ids = {}, {}, set()
     complete = {i for (i,) in conn.execute(
-        "SELECT session_id FROM ch_sessions WHERE complete_at IS NOT NULL")}
-    for s in sessions:
-        if s["id"] in complete or not s["start"] or s["start"] > today:
-            continue
+        "SELECT session_id FROM ch_sessions WHERE complete_at IS NOT NULL AND "
+        "(COALESCE(nr_votes, 0) > 0 OR COALESCE(sr_votes, 0) > 0)")}
+    todo = [s for s in sessions if s["id"] not in complete and s["start"] and s["start"] <= today]
+    for i, s in enumerate(todo):
         if budget is not None and budget.exhausted():
             log(budget.disclose("sessions", nr_new + sr_new))
+            nr_gap_ids.update(t["id"] for t in todo[i:])
             break
         n_nr, g = pull_nr_session(conn, client, tax, s["id"], today, log=log)
         nr_new += n_nr
@@ -1226,7 +1245,17 @@ def pull_divisions(conn, client, tax, today, sessions, log=print, budget=None):
         if g:
             nr_gap_ids.add(s["id"])
         sr_note = "no Staenderat sitting"
-        if sr_spellings(s["name"]) and not sr_sheet_expected(s):
+        if not sr_spellings(s["name"]) and sr_wanted(s):
+            # A special session: the Bulletin lists the council's votes if it sat.
+            n_sr, g, found = pull_sr_bulletin_session(conn, client, tax, s, today, budget=budget,
+                                                      log=log)
+            sr_new += n_sr
+            gaps += g
+            sr_found[s["id"]] = found
+            if n_sr or not found:
+                sr_note = "{0} new SR from the Bulletin's protocols{1}".format(
+                    n_sr, "" if found else " (not finished)")
+        elif sr_spellings(s["name"]) and not sr_sheet_expected(s):
             if (s["start"] or "") >= srb.PDF_FROM:
                 n_sr, g, found = pull_sr_bulletin_session(conn, client, tax, s, today, budget=budget,
                                                           log=log)
