@@ -1847,6 +1847,62 @@ def prune_shard_assets(keep, api_tok=None, log=print):
     return gone
 
 
+# A SAVE EXPORTS ONLY WHAT IT TOUCHED (14 November 2026). A save
+# (tools/collect_save.sh) starts from the store just pulled, which is the
+# published one, and changes it only by merging stages and stamping the
+# heartbeat. tools/collect_stage.py save lists the tables the merge wrote
+# (SAVE_TABLES, a JSON list); only the shards holding them, and "runs", are
+# exported; every other shard is the published one as it stands. Checked
+# after the export: a table in an untouched shard whose row count differs
+# from the published record, or that the record lacks, means something else
+# wrote the store, and every shard is exported after all.
+_layout_cache = {"layout": {}}
+
+
+def save_shards(store_shards, side, log=print):
+    """The shards to export for a save, or None (all)."""
+    _layout_cache["layout"] = {}
+    path = os.environ.get("SAVE_TABLES")
+    if not path or side.get("form") != "shards" or not side.get("shards"):
+        return None
+    try:
+        with open(path, encoding="utf-8") as handle:
+            names = json.load(handle)
+    except (OSError, ValueError):
+        return None
+    if not isinstance(names, list):
+        return None
+    try:
+        with open(PULLED, encoding="utf-8") as handle:
+            pulled = handle.read().split()
+    except OSError:
+        pulled = []
+    if not pulled or pulled[-1] != side.get("sha256"):
+        log("  save: the store was not pulled as the published one; exporting every shard")
+        return None
+    layout = store_shards.shard_tables(DB)
+    _layout_cache["layout"] = layout
+    only = store_shards.touched_shards(layout, names)
+    only |= {s for s in layout if s not in side["shards"]}   # a shard new since the publish
+    log("  save: exporting {0} of {1} shards ({2}); the rest stand as published".format(
+        len(only & set(layout)), len(layout), ", ".join(sorted(only & set(layout)))))
+    return only
+
+
+def skipped_moved(store_shards, only, side, counts):
+    """Tables in shards the save did not export whose rows differ from the
+    published record (or are not in it). Empty when all is as published."""
+    published = side.get("tables") or {}
+    out = []
+    for shard, tables in _layout_cache["layout"].items():
+        if shard in only:
+            continue
+        for t in sorted(tables):
+            if t not in published or published[t] != counts.get(t):
+                out.append(t)
+    return out
+
+
 def _publish_shards(tok, counts, digest, size, log=print):
     """Export the store as shards, upload the changed ones, then the manifest
     (swapped in like the single store, so the release always has one), then
@@ -1858,17 +1914,30 @@ def _publish_shards(tok, counts, digest, size, log=print):
     shutil.rmtree(work, ignore_errors=True)
     started = time.time()
     try:
-        paths = store_shards.export(DB, work)
+        only = save_shards(store_shards, side, log=log)
+        paths = store_shards.export(DB, work, only=only)
         if sha256(DB) != digest:
             log("REFUSING TO PUBLISH: the store changed while it was being exported. "
                 "Is another process writing it?")
             return 1
-        shards = store_shards.describe(paths, old)
-        fresh = store_shards.changed(shards, old)
         # The counts a pull checks its rebuild against, taken from the bytes
         # being published: push()'s were read before stamp_heartbeat, which
         # may add a source_runs row or (init_db) a table.
         counts = store_shards.table_rows(DB)
+        if only is not None:
+            moved = skipped_moved(store_shards, only, side, counts)
+            if moved:
+                log("  a shard the save did not touch changed ({0}); exporting all".format(
+                    ", ".join(moved[:5])))
+                only = None
+                paths = store_shards.export(DB, work)
+        shards = store_shards.describe(paths, old)
+        if only is not None:
+            # Untouched: the published shard stands as it is.
+            for shard in old:
+                if shard not in shards and shard in _layout_cache["layout"]:
+                    shards[shard] = dict(old[shard])
+        fresh = store_shards.changed(shards, old)
         gz_total = sum(m["gz_bytes"] for m in shards.values())
         sending = sum(shards[s]["gz_bytes"] for s in fresh)
         log("  exported {0} shards in {1:.0f}s; {2} changed: {3:.1f} MB to upload of "
@@ -1890,6 +1959,8 @@ def _publish_shards(tok, counts, digest, size, log=print):
             if (rec and rec.get("state") == "uploaded" and rec.get("size") == meta["gz_bytes"]
                     and (not rec.get("digest") or rec["digest"] == meta["gz_sha256"])):
                 continue                                  # already there: nothing to send
+            if shard not in paths:                        # untouched by a save, asset missing
+                paths.update(store_shards.export(DB, work, only={shard}))
             gz = paths[shard] + ".gz"
             if not os.path.exists(gz):                    # unchanged, but its asset went missing
                 gz_sha, gz_size = store_shards.compress(paths[shard], gz)

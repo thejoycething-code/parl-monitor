@@ -491,7 +491,7 @@ def apply(conn, path, log=print):
     conn.commit()
     conn.execute("ATTACH DATABASE ? AS st", (path,))
     summary = {"id": sid, "job": info.get("job", ""), "tables": 0, "rows": 0, "deletes": 0,
-               "conflicts": 0}
+               "conflicts": 0, "names": touched(path)}
     try:
         conn.execute("BEGIN IMMEDIATE")
         try:
@@ -510,6 +510,21 @@ def apply(conn, path, log=print):
     finally:
         conn.execute("DETACH DATABASE st")
     return summary
+
+
+def touched(path):
+    """Every table (or view) a staging file can write when merged: its
+    tables, the tables its indexes, views and triggers hang on, and the
+    ledger. A save publishes only the shards these live in
+    (tools/store_shards.touched_shards; 14 November 2026)."""
+    conn = sqlite3.connect(path)
+    try:
+        names = {r[0] for r in conn.execute("SELECT name FROM _stage_tables")}
+        names |= {r[0] for r in conn.execute("SELECT tbl FROM _stage_ddl") if r[0]}
+        names |= {r[0] for r in conn.execute("SELECT name FROM _stage_ddl") if r[0]}
+    finally:
+        conn.close()
+    return sorted(names | {APPLIED})
 
 
 def _apply_all(conn, summary, log):

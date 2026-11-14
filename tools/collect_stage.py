@@ -296,7 +296,7 @@ def save(folder=None, db=None, log=print):
         log("  save: nothing staged")
         return EXIT_NOTHING
     conn = sqlite3.connect(db) if os.path.exists(db) else None
-    applied, conflicts = [], []
+    applied, conflicts, names = [], [], set()
     try:
         for rec in stages:
             sid = rec["id"]
@@ -306,6 +306,7 @@ def save(folder=None, db=None, log=print):
                     return 1
                 try:
                     out = store_delta.apply(conn, os.path.join(folder, rec["db"]), log=log)
+                    names.update(out.get("names") or ())
                 except (store_delta.Conflict, sqlite3.Error) as exc:
                     # Its store change waits in conflict/ and the job runs again
                     # the old way; its raw and repo files still go in below (a
@@ -313,6 +314,7 @@ def save(folder=None, db=None, log=print):
                     log("  save: {0} REFUSED by the merge (none of its store change applied; "
                         "kept in conflict/): {1}".format(sid, exc))
                     conflicts.append(sid)
+                    out = {"skipped": True}
                 if not out.get("skipped"):
                     log("  save: {0}: merged {1} table(s), {2} row(s), {3} delete(s)".format(
                         sid, out["tables"], out["rows"], out["deletes"]))
@@ -349,6 +351,11 @@ def save(folder=None, db=None, log=print):
             conn.close()
     with open(os.path.join(folder, ".saved"), "w", encoding="utf-8") as handle:
         json.dump(applied, handle)
+    # What the merge wrote, for the publish (tools/db_state.py SAVE_TABLES):
+    # only the shards holding these are exported. A stage applied before
+    # (skipped) wrote nothing now.
+    with open(os.path.join(folder, ".tables"), "w", encoding="utf-8") as handle:
+        json.dump(sorted(names), handle)
     workflows = [r.get("workflow") for r in stages if r["id"] in applied and r.get("workflow")]
     with open(os.path.join(folder, ".workflow"), "w", encoding="utf-8") as handle:
         handle.write((workflows[-1] if workflows else "") + "\n")

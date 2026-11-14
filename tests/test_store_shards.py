@@ -358,6 +358,73 @@ class ShardPublishTests(Base):
         self.assertEqual(sorted(os.listdir(cache)),
                          sorted(m["asset"] for m in side["shards"].values()))
 
+    def save_push(self, names):
+        tables = self.p("save-tables.json")
+        with open(tables, "w") as h:
+            json.dump(names, h)
+        exported = []
+        real = ss.export
+
+        def spy(db, out, log=None, only=None):
+            got = real(db, out, log=log, only=only)
+            exported.append(sorted(got))
+            return got
+        with mock.patch.dict(os.environ, {"SAVE_TABLES": tables}), \
+                mock.patch.object(ss, "export", spy):
+            rc = self.push()
+        return rc, exported
+
+    def test_a_save_exports_only_the_shards_it_touched(self):
+        """14 November 2026: a save re-exported all 48 shards for one
+        country's change."""
+        self.push()
+        conn = sqlite3.connect(self.db)
+        conn.execute("INSERT INTO it_votes (member, vote) VALUES ('z', 'no')")
+        conn.commit()
+        conn.close()
+        self.rel.uploads.clear()
+        rc, exported = self.save_push(["it_votes", "_delta_applied"])
+        self.assertEqual(rc, 0)
+        self.assertEqual(exported, [["it", "runs"]])
+        side = db_state.read_sidecar(self.paths["SIDECAR"])
+        self.assertEqual(self.rel.uploads, [side["shards"]["it"]["asset"], db_state.MANIFEST_ASSET])
+        other = self.p("other.db")
+        rc, side, _pulled = self.pull_into(other)
+        self.assertEqual(rc, 0)
+        self.assertTrue(ss.same_content(self.db, other))
+
+    def test_a_split_table_touches_every_shard_it_spans(self):
+        self.push()
+        layout = ss.shard_tables(self.db)
+        got = ss.touched_shards(layout, ["amendment_text"])
+        self.assertEqual(got, {"it", "fr", "uk", "core", "runs"})
+        self.assertEqual(ss.touched_shards(layout, ["xx_view_only"]), {"core", "runs"})
+
+    def test_an_untouched_shard_that_changed_means_a_full_export(self):
+        self.push()
+        conn = sqlite3.connect(self.db)
+        conn.execute("INSERT INTO bills VALUES (999, 'not from the merge')")
+        conn.execute("INSERT INTO it_votes (member, vote) VALUES ('z', 'no')")
+        conn.commit()
+        conn.close()
+        rc, exported = self.save_push(["it_votes"])
+        self.assertEqual(rc, 0)
+        self.assertEqual(len(exported), 2)
+        self.assertIn("core", exported[1])
+        other = self.p("other.db")
+        rc, _side, _pulled = self.pull_into(other)
+        self.assertEqual(rc, 0)
+        self.assertTrue(ss.same_content(self.db, other))
+
+    def test_a_store_not_pulled_as_the_published_one_exports_all(self):
+        self.push()
+        with open(self.paths["PULLED"], "a") as h:
+            h.write("something-else\n")
+        rc, exported = self.save_push(["it_votes"])
+        self.assertEqual(rc, 0)
+        self.assertEqual(len(exported), 1)
+        self.assertIn("core", exported[0])
+
     def test_a_pull_whose_counts_disagree_leaves_the_store_alone(self):
         self.push()
         side = db_state.read_sidecar(self.paths["SIDECAR"])
