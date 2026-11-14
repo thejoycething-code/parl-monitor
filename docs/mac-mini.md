@@ -1570,3 +1570,45 @@ Chris: "Build all of this".
 Tests: `tests/test_store_shards.py` (save exports), `tests/test_collect_stage.py`,
 `tests/test_mini_run_shared_git.py`, `tests/test_collect_marks.py`,
 `tests/test_github_half_stage.py`.
+
+## The runner on the external SSD (14 November 2026)
+
+Chris added a 1 TB SSD ("M6 Mini SSD", APFS, on a Satechi dock; about 1 GB/s
+writes) and chose to move all of `~/runner` to it: the internal disk had 15
+GB free, and APFS clones (lanes, the store copy, raw) only stay free within
+one volume, so the runner moves whole. `~/runner` stays as a symlink to
+`/Volumes/M6 Mini SSD/runner`, so no plist, `~/runner/env` line or venv path
+changes.
+
+The move, by hand or over ssh, in a quiet slot (nothing in a lane):
+
+    cd ~ && git -C ~/runner/parl-monitor fetch -q origin main
+    for f in mini_pause.sh move_runner_to_ssd.sh; do
+      git -C ~/runner/parl-monitor show origin/main:tools/$f > ~/$f; done
+    bash ~/mini_pause.sh pause 14400    # waits for running jobs; holds every lock
+    bash ~/move_runner_to_ssd.sh check
+    bash ~/move_runner_to_ssd.sh go     # copy, verify, keep ~/runner.internal, link
+    bash ~/mini_pause.sh resume
+    # at the Mini, once (launchd refuses this from Claude):
+    launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.ssd-watch.plist
+
+- `tools/mini_pause.sh` holds every lock (writers', judge, read-only,
+  deploy, each lane) as it comes free, with a live `sleep` as the holder,
+  and never stops a running job. Jobs that start meanwhile queue and run on
+  `resume`; one that waits longer than its LOCK_WAIT (2 h) gives up with its
+  usual DM.
+- `move_runner_to_ssd.sh go` copies with `ditto`, leaving out the lanes and
+  the judge and read-only clones (they rebuild on their next run, borrowing
+  the writers' git objects), checks entry counts and the store's sha, then
+  renames `~/runner` to `~/runner.internal` (nothing is deleted) and links.
+  `back` switches to the internal copy again.
+- **The SSD watch** (`tools/ssd_watch.py`, plist `ssd-watch`): every ten
+  minutes, from `~/Library/Application Support/parl-monitor` on the internal
+  disk with its own copy of the DM token, it DMs when `~/runner` is not
+  reachable (dock unplugged, SSD not mounted after a restart: every job then
+  fails before it can say so), again every six hours, and once when it is
+  back. External APFS volumes mount at login: the Mini must log in after a
+  restart, as it already must for the launchd jobs.
+- Delete `~/runner.internal` only after a day of clean runs, with Chris's go.
+
+Tests: `tests/test_ssd_move.py`.
