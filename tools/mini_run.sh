@@ -420,13 +420,44 @@ fi
 STAGE="update clone"
 if [ -n "${LOCK_SUFFIX:-}" ] && [ ! -d "$CLONE/.git" ]; then
   echo "  first run in $CLONE: cloning it"
-  git clone -q "$(git -C "$RUNNER/parl-monitor" remote get-url origin)" "$CLONE" \
-    || fail "git clone into $CLONE"
+  # Borrows the writers' git objects (step 2a): seconds, not 0.7 GB.
+  if [ "${MINI_SHARED_GIT:-1}" != 0 ] && [ -d "$RUNNER/parl-monitor/.git/objects" ]; then
+    git clone -q --reference "$RUNNER/parl-monitor" \
+      "$(git -C "$RUNNER/parl-monitor" remote get-url origin)" "$CLONE" \
+      || fail "git clone into $CLONE"
+  else
+    git clone -q "$(git -C "$RUNNER/parl-monitor" remote get-url origin)" "$CLONE" \
+      || fail "git clone into $CLONE"
+  fi
   if [ -n "${WRITERS_CLONE:-}" ] && [ -d "$WRITERS_CLONE/data/raw" ]; then
     mkdir -p "$CLONE/data"
     cp -cR "$WRITERS_CLONE/data/raw" "$CLONE/data/" 2>/dev/null \
       && echo "  raw archive started as a clone of the writers' copy" \
       || { rm -rf "$CLONE/data/raw"; echo "  raw archive: no APFS clone here; the pull fetches it"; }
+  fi
+fi
+# 2a. ONE GIT OBJECT STORE (14 November 2026). Every other clone (lanes,
+# judge, read-only, deploy) borrows the writers' clone's git objects
+# (objects/info/alternates) and keeps only the ones it fetched since: each
+# kept a full 0.6 to 0.8 GB copy of the history. An older clone is converted
+# once (git repack -l keeps only its own objects). History on main is never
+# rewritten, so nothing a clone borrows is pruned from the writers' clone.
+# NEVER delete or re-clone ~/runner/parl-monitor without deleting the other
+# clones too (they re-clone on their next run). MINI_SHARED_GIT=0: off.
+WRITERS_GIT="$RUNNER/parl-monitor/.git"
+if [ -n "${LOCK_SUFFIX:-}" ] && [ "${MINI_SHARED_GIT:-1}" != 0 ] && [ -d "$WRITERS_GIT/objects" ] &&
+   [ -d "$CLONE/.git/objects" ] && [ ! -s "$CLONE/.git/objects/info/alternates" ] &&
+   [ "$(cd "$CLONE" && pwd -P)" != "$(cd "$RUNNER/parl-monitor" && pwd -P)" ]; then
+  mkdir -p "$CLONE/.git/objects/info"
+  echo "$(cd "$WRITERS_GIT/objects" && pwd -P)" > "$CLONE/.git/objects/info/alternates"
+  # A failed repack leaves the clone's own packs in place: it then simply
+  # keeps its own objects. Once it succeeded, the borrowing must stay.
+  if git -C "$CLONE" repack -a -d -l -q; then
+    git -C "$CLONE" prune-packed 2>/dev/null
+    echo "  git objects now borrowed from the writers' clone ($(du -sh "$CLONE/.git" 2>/dev/null | cut -f1) of its own)"
+  else
+    rm -f "$CLONE/.git/objects/info/alternates"
+    echo "  could not borrow the writers' git objects; this clone keeps its own"
   fi
 fi
 # A collect lane (step 0c) starts EVERY run from clones of the writers' raw
@@ -541,7 +572,13 @@ export GH_TOKEN
 # published store (already_current); anything else is pulled as before.
 KEPT="$RUNNER/cache/store-kept"
 STORE_FILES="parl-monitor.db .store-pulled .store-local.json"
-if grep -q '^# mini_run: no-store' "jobs/$JOB.sh"; then
+if grep -q '^# mini_run: no-store' "jobs/$JOB.sh" && [ "${COLLECT_PHASE:-}" = collect ]; then
+  # A no-store job in a collect lane (the overnight watch, 14 November
+  # 2026): the lane's copy goes; the writers' set-aside is not the lane's.
+  echo "  no store needed"
+  rm -f data/parl-monitor.db data/parl-monitor.db-wal data/parl-monitor.db-shm \
+    data/.store-pulled data/.store-local.json
+elif grep -q '^# mini_run: no-store' "jobs/$JOB.sh"; then
   echo "  no store needed"
   if [ -f data/parl-monitor.db ]; then
     rm -rf "$KEPT" && mkdir -p "$KEPT"
