@@ -14,7 +14,7 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - abortion (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, signed reading)).
+- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 4 weeks ago; strong (recorded vote, signed reading)).
 - religious freedom (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
@@ -22,7 +22,7 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 Recorded positions (12): “yes” 9, “no” 2, “abstain” 1.
 By area (every vote): abortion: “yes” 1; assisted dying: “yes” 2; sex-based rights: “yes” 3, “abstain” 1, “no” 1; religious freedom: “no” 1, “yes” 1; marriage and family: “yes” 1; prostitution and trafficking: “yes” 1.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -33,7 +33,7 @@ Every vote:
 | 25 Jun 2026 | yes | VB (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van de regelgeving met betrekking tot de vrijwil…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) · **watched** · **with us** (confirmed reading) · their vote meant: to reject 56/40 (Bill amending the abortion rules) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | abortion |
 | 25 Jun 2026 | yes | VB (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp houdende de eerste aanpassing van de Algemene uitgavenbegroting voor het begrotings…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) | prostitution and trafficking |
 | 11 Jun 2026 | yes | VB (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/56/ip127x.html) | marriage and family |
-| 21 May 2026 | yes | VB (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de politieke, veiligheids- en humanitaire situatie in Libanon (1514/1-3)…](https://www.lachambre.be/doc/PCRI/html/56/ip118x.html) | religious freedom |
+| 21 May 2026 | yes | VB (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de politieke, veiligheids- en humanitaire situatie in Libanon (1514/1-3)…](https://www.lachambre.be/doc/PCRI/html/56/ip118x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 12 Mar 2026 | yes | VB (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van daders van seksuele mi…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | abstain | VB (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | yes | VB (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |

@@ -35,13 +35,13 @@ Freedom
 
 What: Voorstel van resolutie betreffende de bestrijding van de wereldwijde christenvervolging en christenhaat. Who: [CAMPAIGNER: who brought it]. The decision lies with the Kamer. Where it stands: PENDANT CHAMBRE (last recorded event: 2026-09-01). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 42 with us, 94 against, 14 undecided or with no record (Kamer). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 27 with us, 102 against, 21 undecided or with no record (Kamer). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Voorstel van resolutie betreffende de bestrijding van de wereldwijde christenvervolging en christenhaat. (56/1713)
 - Who: [CAMPAIGNER: who brought it]; Kamer
 - Stage: PENDANT CHAMBRE (2026-09-01)
 - Next date: none published
-- 5CA summary: 42 with us, 94 against, 14 undecided or with no record (Kamer).
+- 5CA summary: 27 with us, 102 against, 21 undecided or with no record (Kamer).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Kamer (Kamerleden).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 22; allies (++): 37; firm opponents (--): 91, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 63; allies (++): 13; firm opponents (--): 74, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 22; all
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 42 with us, 94 against, 14 undecided or with no record (Kamer).
+1. **Vote arithmetic:** 27 with us, 102 against, 21 undecided or with no record (Kamer).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Kamer): ++ x37  + x5  0 x14  - x3  -- x91. Targets (Y): 22. The sheet is beside this file: be-voorstel-van-resolutie-betreffende-de-bestrijdin-56-1713-5ca.csv.
+Five Column Analysis (Kamer): ++ x13  + x14  0 x21  - x28  -- x74. Targets (Y): 63. The sheet is beside this file: be-voorstel-van-resolutie-betreffende-de-bestrijdin-56-1713-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -168,7 +168,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: bill direction `56/1713` = with is a DRAFT (Resolution on combating the persecution of Christians worldwide (christenvervolging / christianophobie). A text CitizenGO would SUPPORT.). Confirm with `python3 tools/country_5ca.py --cc be --confirm-direction 56/1713 --by NAME`; the ask, the storytelling line and the campaign name wait for it.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: kamer religious freedom, from CONFIRMED readings only. Readings for area 8: 1 signed, 1 unsigned; 1 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: kamer religious freedom, from CONFIRMED readings only. Readings for area 8: 1 signed, 2 unsigned; 2 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Dutch (Belgian).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -179,3 +179,4 @@ Changelog:
 - 2026-10-10 tools/country_briefs.py drafted every cell
 - 2026-10-21 tools/country_briefs.py refreshed by the builder
 - 2026-10-31 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

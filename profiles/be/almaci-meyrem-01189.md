@@ -14,27 +14,28 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - abortion (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, signed reading)).
+- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 4 weeks ago; strong (recorded vote, signed reading)).
 - religious freedom (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (116)
+## Votes on our ground (117)
 
-Recorded positions (116): “yes” 84, “no” 25, “abstain” 7.
-By area (every vote): abortion: “yes” 8, “no” 7; assisted dying: “yes” 18, “no” 11, “abstain” 2; gender medicine and children: “yes” 1; sex-based rights: “yes” 7, “no” 1; parental rights and education: “yes” 4, “no” 1; free speech and civil liberties: “abstain” 1, “yes” 1; religious freedom: “yes” 9, “abstain” 1, “no” 1; marriage and family: “yes” 33, “abstain” 3, “no” 3; surrogacy and embryology: “yes” 1; prostitution and trafficking: “yes” 8, “no” 1; organ donation: “yes” 4, “abstain” 1.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3.
+Recorded positions (117): “yes” 85, “no” 25, “abstain” 7.
+By area (every vote): abortion: “yes” 8, “no” 7; assisted dying: “yes” 18, “no” 11, “abstain” 2; gender medicine and children: “yes” 1; sex-based rights: “yes” 7, “no” 1; parental rights and education: “yes” 4, “no” 1; free speech and civil liberties: “yes” 2, “abstain” 1; religious freedom: “yes” 9, “abstain” 1, “no” 1; marriage and family: “yes” 33, “abstain” 3, “no” 3; surrogacy and embryology: “yes” 1; prostitution and trafficking: “yes” 8, “no” 1; organ donation: “yes” 4, “abstain” 1.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 15 Oct 2026 | yes | Ecolo-Groen (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 19 juli 1991 betreffende de bevolkingsregisters, de identiteitskaarten, de vreemdelingenkaarten e…](https://www.lachambre.be/doc/PCRI/html/56/ip145x.html) | free speech and civil liberties |
 | 8 Oct 2026 | yes | Ecolo-Groen (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (confirmed reading) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
 | 8 Oct 2026 | yes | Ecolo-Groen (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie e…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · their vote meant: to adopt the amendment and article held over from the earlier vote to 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) (by rule, from the vote's wording and the bill) | assisted dying |
 | 25 Jun 2026 | no | Ecolo-Groen (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van de regelgeving met betrekking tot de vrijwil…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) · **watched** · **against us** (confirmed reading) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | abortion |
 | 25 Jun 2026 | no | Ecolo-Groen (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp houdende de eerste aanpassing van de Algemene uitgavenbegroting voor het begrotings…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) | prostitution and trafficking |
 | 11 Jun 2026 | no | Ecolo-Groen (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/56/ip127x.html) | marriage and family |
 | 4 Jun 2026 | yes | Ecolo-Groen (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, teneinde de uitsluiting van de poging tot zelfdoding o…](https://www.lachambre.be/doc/PCRI/html/56/ip124x.html) | assisted dying |
-| 21 May 2026 | no | Ecolo-Groen (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de politieke, veiligheids- en humanitaire situatie in Libanon (1514/1-3)…](https://www.lachambre.be/doc/PCRI/html/56/ip118x.html) | religious freedom |
+| 21 May 2026 | no | Ecolo-Groen (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de politieke, veiligheids- en humanitaire situatie in Libanon (1514/1-3)…](https://www.lachambre.be/doc/PCRI/html/56/ip118x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 26 Feb 2026 | yes | Ecolo-Groen (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken van het wetsvoorstel betreffende d…](https://www.lachambre.be/doc/PCRI/html/56/ip095x.html) · **watched** · **against us** (confirmed reading) · their vote meant: to reject 56/149 (Ban on visible religious or philosophical symbols (signes convictionnels) for federal civil servants) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | religious freedom |
 | 18 Dec 2025 | no | Ecolo-Groen (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel teneinde vrouwenmoord in het Strafwetboek op te nemen (355/1-2…](https://www.lachambre.be/doc/PCRI/html/56/ip088x.html) | sex-based rights |
 | 25 Apr 2019 | yes | Ecolo-Groen (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
@@ -47,9 +48,8 @@ The latest 20:
 | 25 Apr 2019 | yes | Ecolo-Groen (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
 | 25 Apr 2019 | yes | Ecolo-Groen (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
 | 4 Apr 2019 | yes | Ecolo-Groen (as listed, not at the vote) | [Wetsvoorstel betreffende de verandering van de vermelding "uit de echt gescheiden" en "weduwnaar/ weduwe" in de administratieve akten (nieu…](https://www.lachambre.be/doc/PCRI/html/54/ip281x.html) | marriage and family |
-| 28 Mar 2019 | yes | Ecolo-Groen (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het koninklijk besluit van 16 september 2013 ter vaststelling van een specifieke tegemoetkoming in de kostpr…](https://www.lachambre.be/doc/PCRI/html/54/ip278x.html) | abortion |
 
-96 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+97 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (8)
 

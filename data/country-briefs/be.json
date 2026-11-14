@@ -58,13 +58,14 @@
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
-   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "eaddf02a06644013df93db53c986e670e60ad9d854f1c9d36cdebe2b2438f8e5",
+  "content": "1c4f1c458b616d2a478db06f0fa67196cabf9bc035f271745b2407245f872a25",
   "generated": "2026-10-10",
   "key": "56/1713",
   "ready": false,
-  "sha": "0e74e0434eb05f28e8a2d45af930f71773335661d2fd0a4a0ea6814c5c258f8b",
+  "sha": "10552c0d11fc8b293c14e071cd9082ff5c3233f0654258547d36e513b619a08e",
   "title": "Voorstel van resolutie betreffende de bestrijding van de wereldwijde christenvervolging en christenhaat."
  },
  "be-vraag-van-aurore-tourneur-les-engages-over-seksu-112440084-40": {
@@ -122,6 +123,17 @@
   "sha": "0b4d0b345d8e3934774caef2334d600b586b4351139a79db7cc741f16b0c5416",
   "title": "Vraag van Dieter Keuten (VB) over \"De onthouding van België bij de stemming in verband met de Chat Control-verordening in de Raad\" (56018760C)"
  },
+ "be-vraag-van-dieter-keuten-vb-over-de-onthouding-va-29859971-1": {
+  "changelog": [
+   "2026-11-14 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "537dbf43585402942d029eb7f77669dfe21babc358fa14de44dbd7f069dec4d0",
+  "generated": "2026-11-14",
+  "key": "29859971-1",
+  "ready": false,
+  "sha": "37ad5c47db0eaf8d0a5db7f3d4fc94e238f2d9aa09ea9544f0edc9bd2bff0dec",
+  "title": "Vraag van Dieter Keuten (VB) over \"De onthouding van België bij de stemming in verband met de Chat Control-verordening in de Raad\" (56018760C)"
+ },
  "be-vraag-van-dieter-keuten-vb-over-de-onthouding-va-53409541-9": {
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell"
@@ -155,6 +167,17 @@
   "sha": "7f882e9992734f237e76afdbe2dc99e67f3a48bdb507013acf3ac1563e98ee6e",
   "title": "Vraag van Frieda Gijbels (N-VA) over \"De toename van het aantal gevallen van euthanasie bij patiënten met polypathologie\" (56019937C)"
  },
+ "be-vraag-van-frieda-gijbels-n-va-over-de-toename-va-29861331-35": {
+  "changelog": [
+   "2026-11-14 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "1f5a484827a7c7227c3d0a1d80a67f9b13f5064edf125cce11656393fa8cc3f0",
+  "generated": "2026-11-14",
+  "key": "29861331-35",
+  "ready": false,
+  "sha": "94ce3bf1a222563127f8a136b38190a5d796aa8227265a91d2525e212d05cb09",
+  "title": "Vraag van Frieda Gijbels (N-VA) over \"De toename van het aantal gevallen van euthanasie bij patiënten met polypathologie\" (56019937C)"
+ },
  "be-vraag-van-frieda-gijbels-n-va-over-de-toename-va-53410561-124": {
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell"
@@ -186,6 +209,17 @@
   "key": "272094473-72",
   "ready": false,
   "sha": "85f1c2a83a70479f4c7e0648eb03e52d5bd16d6f6a4467aaead005573ffc8c0b",
+  "title": "Vraag van Irina De Knop (Anders.) over \"Het voorontwerp van wet inzake euthanasie bij verworven wilsonbekwaamheid\" (56019750C)"
+ },
+ "be-vraag-van-irina-de-knop-anders-over-het-voorontw-29861331-27": {
+  "changelog": [
+   "2026-11-14 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "31006c08dbbc2cd9a0b3ed3f10ab4daf6f600fd90e8cc33d6a47cd3cda1b9ac0",
+  "generated": "2026-11-14",
+  "key": "29861331-27",
+  "ready": false,
+  "sha": "a701506923dd0a6e69ffc447e4dd6bf02e4aaa5ddd4828f8455e5119e08abfa1",
   "title": "Vraag van Irina De Knop (Anders.) over \"Het voorontwerp van wet inzake euthanasie bij verworven wilsonbekwaamheid\" (56019750C)"
  },
  "be-vraag-van-irina-de-knop-anders-over-het-voorontw-53410561-107": {
@@ -253,6 +287,17 @@
   "ready": false,
   "sha": "363e512a8ac32fbe74eeb19aed13b3612aa006cf14a0c87389ca8c70ab9903c2",
   "title": "Vraag van Jeroen Van Lysebettens (Ecolo-Groen) over \"Het dalende aantal spermadonoren\" (56018752C)"
+ },
+ "be-vraag-van-michel-de-maegd-les-engages-over-de-do-29859971-37": {
+  "changelog": [
+   "2026-11-14 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "60ae808eeebf11e10d4f4893931e731ca0c4f4e2be6529b29af32034fb6ebf5b",
+  "generated": "2026-11-14",
+  "key": "29859971-37",
+  "ready": false,
+  "sha": "27518dde3df5d226004b1306877acc48a30df0d46a0051bea8a494551d71b162",
+  "title": "Vraag van Michel De Maegd (Les Engagés) over \"De door Rusland opgezette mensenhandel vanuit sommige landen uit het Zuiden\" (56020815C)"
  },
  "be-vraag-van-sofie-merckx-pvda-ptb-over-de-internat-160014630-37": {
   "changelog": [
