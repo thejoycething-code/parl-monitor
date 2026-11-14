@@ -1530,3 +1530,43 @@ The pulls ran only because the Sunday pull had not stored those tables since 25 
 - **Filling the tables:** the Sunday pull, and once by hand `jobs/uk-fill-backfill.sh`. That job runs the Sunday pull's later steps (judgments, committees, councils, elections and SIs with `--if-empty`, then APPGs, interests, division rolls, petitions, GOV.UK and the statistics calendars) and publishes. It is a backfill by name, so it yields the lock.
   `cd ~ && JOB_TIMEOUT=7200 nohup ~/runner/parl-monitor/tools/mini_run.sh uk-fill-backfill >> ~/runner/logs/uk-fill-backfill.log 2>&1 &`
 - **The hand Sunday pull of 12 November** stopped after 33 minutes because it ran with mini_run's default `JOB_TIMEOUT` of 3600. The plist gives 5400. When running it by hand, set `JOB_TIMEOUT=5400`.
+
+## More of the lanes: smaller saves, one git copy, chains and GitHub halves (14 November 2026)
+
+Chris: "Build all of this".
+
+- **A save exports only the shards it touched.** `tools/collect_stage.py save`
+  writes the tables the merge wrote to `<stage>/.tables`, and
+  `tools/collect_save.sh` hands it to `db_state.py --push` as `SAVE_TABLES`.
+  The save's store was just pulled as the published one, so only the shards
+  holding those tables, and `runs` (the heartbeat, and since this change the
+  merge's ledger `_delta_applied`), are exported; every other shard stands
+  as published. After the export, a table in an untouched shard whose row
+  count differs from the published record means something else wrote the
+  store, and every shard is exported after all (`a shard the save did not
+  touch changed`). Log line: `save: exporting N of 48 shards (...)`.
+- **One git copy.** Every other clone (lanes, judge, read-only, deploy)
+  borrows the writers' clone's git objects (`objects/info/alternates`;
+  mini_run step 2a) and keeps only what it fetched since. An existing clone
+  is converted once on its next run (`git objects now borrowed from the
+  writers' clone (N of its own)`); a new one is cloned with `--reference`.
+  **Never delete or re-clone `~/runner/parl-monitor` alone**: delete the
+  other clones with it (they re-clone on their next run). `MINI_SHARED_GIT=0`
+  turns it off for new runs.
+- **The evening chain and the overnight watch collect in a lane.** Their
+  members' publishes were already deferred to the chain's end; in a lane
+  they go to the save. The overnight watch reads no store: in its lane the
+  store copy is dropped, and its save publishes the raw archive and its
+  briefs, not the store.
+- **Argentina, Brazil and US weeklies collect in a lane, GitHub halves
+  included.** In a lane, `tools/github_half.sh` dispatches the half with
+  `stage_only=true`: GitHub collects on a copy with change capture on
+  (`collect_stage.py begin`, `COLLECT_PHASE=collect`), publishes and commits
+  nothing, and uploads its change as the artifact `half-stage` (kept 3
+  days). The lane downloads it into the job's stage folder, does not pull
+  the store, and carries on; the save merges both changes. Under the lock
+  (`MINI_COLLECT=0`) the half publishes as before.
+
+Tests: `tests/test_store_shards.py` (save exports), `tests/test_collect_stage.py`,
+`tests/test_mini_run_shared_git.py`, `tests/test_collect_marks.py`,
+`tests/test_github_half_stage.py`.
