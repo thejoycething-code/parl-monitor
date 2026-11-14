@@ -57,6 +57,21 @@ YIELD_AFTER_S = 600.0
 _STARTED = time.monotonic()
 
 
+def _worked(clock):
+    """Seconds this backfill has worked: since MINI_JOB_STARTED (epoch, set by
+    tools/mini_run.sh when the job takes the lock) where it is set, so a shell
+    loop's tools/mini_yield.py, a fresh process at every check, still counts
+    the job's time (14 November 2026: the stance pass in ca-stance-backfill
+    could otherwise never yield); else since this process started."""
+    started = os.environ.get("MINI_JOB_STARTED")
+    if started:
+        try:
+            return time.time() - float(started)
+        except ValueError:
+            pass
+    return clock() - _STARTED
+
+
 def _yield_after():
     try:
         return float(os.environ.get("MINI_YIELD_AFTER", YIELD_AFTER_S))
@@ -100,7 +115,7 @@ def yield_now(clock=time.monotonic):
     if _yield["who"]:
         return True
     now = clock()
-    if now - _STARTED < _yield_after():
+    if _worked(clock) < _yield_after():
         return False
     if _yield["at"] is not None and now - _yield["at"] < YIELD_CHECK_S:
         return False

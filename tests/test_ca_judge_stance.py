@@ -309,6 +309,7 @@ class JobTests(unittest.TestCase):
         self.assertLess(text.index("tools/session_judge.sh tools/ca_stance.py"), sp)
         self.assertLess(sp, text.rindex("python3 tools/ca_5ca.py --all"))
         self.assertIn('STANCE_SB:-1', text)
+        self.assertIn('STANCE_SB_MAX', text)   # a capped one-off pass (14 November 2026)
         self.assertIn("tools/mini_yield.py", text)
         self.assertIn("total queueable", text)
 
