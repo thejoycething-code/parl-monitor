@@ -42,6 +42,9 @@
 #
 # mini_run: commit partner_site/uk-votes.html partner_site/sp-votes.html partner_site/sd-votes.html partner_site/ni-votes.html partner_site/eu-votes.html
 # mini_run: build-only
+# mini_run: own-lane deploy
+# (14 November 2026: the deploy publishes no store, so it no longer waits
+# behind the writers, nor they behind it; tools/mini_run.sh step 0a.)
 # (a failed deploy commits none of its pages, only the sidecars: mini_run.sh step 4)
 set -o pipefail
 cd "$(dirname "$0")/.."

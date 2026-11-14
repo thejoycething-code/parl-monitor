@@ -916,10 +916,31 @@ A job marked `# mini_run: score-outside-lock` now runs in two phases
    sheets or editions and publishes as before. Nothing staged: nothing to
    publish, exit 0.
 
-Marked: ca-stance-backfill (the stance pass), vote-verdicts-judge, and the
-au, ie, us, prov, europe and uk session judges. Not yet: the Sunday
-editions-session-judge (its rewrites check what was scored "today"), the
-Monday publish and brief-narratives.
+Marked: ca-stance-backfill (the stance pass), vote-verdicts-judge, the
+au, ie, us, prov, europe and uk session judges, and (same day, Chris: "build
+both") the Sunday editions-session-judge: its score phase runs only the rule
+steps and the judges; the 5CA steps, canvases, digest DM and Drive, the
+rewrites, vote pages and Latam alerts all run in the save phase, as before.
+A score phase that finds claude signed out leaves a `gap` mark in the
+staging folder, so the save runs the gap path (vote pages, store). Not
+split: the Monday publish and brief-narratives.
+
+`MINI_JUDGE_SPLIT` aside, a judge started from an up-to-date clone (for
+example `~/runner/judge/tools/mini_run.sh`, from a one-off plist) splits even
+while `~/runner/parl-monitor` is stale behind a long lock holder (#686).
+
+### The deploy's own lane (14 November 2026)
+
+`jobs/deploy-tracker.sh` says `# mini_run: own-lane deploy`: it publishes no
+store, so it runs in `~/runner/lane-deploy` under `locks/state-deploy`
+(tools/mini_run.sh step 0a), neither waiting for the writers nor making them
+wait for its 10 to 50 minutes. It commits its pages with the same
+pull-rebase-push, `-X ours` so that a page a writer committed meanwhile keeps
+the writer's copy; `data/raw.json` keeps its own per-folder merge driver.
+Its first run clones the repo, starts its raw archive as an APFS clone of
+the writers' copy (no extra disk until files differ) and pulls the store's
+shards (about 3.5 GB on disk). `MINI_OWN_LANE=0` puts it back in the
+writers' lane.
 
 - A save that never happens loses nothing: the queues wait in the staging
   folder for the next save. A queue whose tool fails three times moves to

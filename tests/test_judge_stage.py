@@ -167,7 +167,7 @@ class WiringTests(unittest.TestCase):
         names = {os.path.basename(f)[:-3] for f in self.split_jobs()}
         for job in ("ca-stance-backfill", "vote-verdicts-judge", "au-session-judge",
                     "ie-session-judge", "us-session-judge", "prov-session-judge",
-                    "europe-session-judge", "uk-session-judge"):
+                    "europe-session-judge", "uk-session-judge", "editions-session-judge"):
             self.assertIn(job, names)
 
     def test_each_split_job_saves_and_stops_its_score_phase_before_publishing(self):
@@ -292,3 +292,77 @@ class WrapperPhaseTests(unittest.TestCase):
             out = self.run_block(job, **env)
             self.assertNotIn("CHILD", out)
             self.assertIn("AFTER phase= timeout=5400 clone={0}".format(self.clone), out)
+
+
+def lane_block():
+    with open(os.path.join(ROOT, "tools", "mini_run.sh"), encoding="utf-8") as h:
+        src = h.read()
+    return src[src.index("# 0a. A LANE OF ITS OWN"):src.index("# 0b. A JUDGE SCORES OUTSIDE THE LOCK")]
+
+
+class OwnLaneTests(unittest.TestCase):
+    """Step 0a of tools/mini_run.sh: the deploy's lane of its own."""
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.runner = os.path.join(self.tmp, "runner")
+        self.clone = os.path.join(self.runner, "parl-monitor")
+        os.makedirs(os.path.join(self.clone, "jobs"))
+        with open(os.path.join(self.clone, "jobs", "deploy.sh"), "w") as h:
+            h.write("#!/bin/bash\n# mini_run: build-only\n# mini_run: own-lane deploy\n")
+        with open(os.path.join(self.clone, "jobs", "weekly.sh"), "w") as h:
+            h.write("#!/bin/bash\n")
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp, ignore_errors=True)
+
+    def run_block(self, job, **env):
+        script = ('set -u\nRUNNER={runner}\nCLONE="$RUNNER/parl-monitor"\nLOCK="$RUNNER/locks/state"\n'
+                  'JOB={job}\nLOCK_SUFFIX=\n{block}\n'
+                  'echo "AFTER clone=$CLONE lock=$LOCK x=${{PULL_X[*]:-}}"\n'
+                  ).format(job=job, runner=self.runner, block=lane_block())
+        e = dict(os.environ)
+        e.update(env)
+        return subprocess.run(["bash", "-c", script], capture_output=True, text=True, env=e,
+                              timeout=30).stdout
+
+    def test_the_deploy_takes_its_own_clone_and_lock(self):
+        out = self.run_block("deploy")
+        self.assertIn("AFTER clone={0}/lane-deploy lock={0}/locks/state-deploy x=-X ours".format(
+            self.runner), out)
+
+    def test_other_jobs_and_the_switch_off_stay_with_the_writers(self):
+        for job, env in (("weekly", {}), ("deploy", {"MINI_OWN_LANE": "0"})):
+            out = self.run_block(job, **env)
+            self.assertIn("AFTER clone={0} lock={1}/locks/state x=".format(self.clone, self.runner), out)
+
+    def test_the_real_deploy_job_is_in_its_own_lane(self):
+        job = open(os.path.join(ROOT, "jobs", "deploy-tracker.sh"), encoding="utf-8").read()
+        self.assertRegex(job, r"(?m)^# mini_run: own-lane deploy$")
+        self.assertNotIn("db_state.py --push", job)        # a lane job never publishes the store
+
+    def test_a_conflicting_page_goes_to_the_writers_copy(self):
+        # `git pull --rebase -X ours` in the lane: upstream (the writer) wins
+        # a conflict; the lane's other changes still go up.
+        def git(cwd, *a):
+            subprocess.run(["git", "-c", "user.email=t@t", "-c", "user.name=t"] + list(a),
+                           cwd=cwd, check=True, capture_output=True)
+        origin = os.path.join(self.tmp, "origin.git")
+        git(self.tmp, "init", "-q", "--bare", "-b", "main", origin)
+        a, b = os.path.join(self.tmp, "a"), os.path.join(self.tmp, "b")
+        git(self.tmp, "clone", "-q", origin, a)
+        with open(os.path.join(a, "page.html"), "w") as h:
+            h.write("v0\n")
+        git(a, "add", "."); git(a, "commit", "-qm", "0"); git(a, "push", "-q", "origin", "HEAD:main")
+        git(self.tmp, "clone", "-q", origin, b)
+        with open(os.path.join(a, "page.html"), "w") as h:
+            h.write("writer\n")
+        git(a, "commit", "-qam", "w"); git(a, "push", "-q", "origin", "HEAD:main")
+        with open(os.path.join(b, "page.html"), "w") as h:
+            h.write("deploy\n")
+        with open(os.path.join(b, "other.html"), "w") as h:
+            h.write("deploy only\n")
+        git(b, "add", "."); git(b, "commit", "-qm", "d")
+        git(b, "pull", "-q", "--rebase", "--autostash", "-X", "ours", "origin", "main")
+        self.assertEqual(open(os.path.join(b, "page.html")).read(), "writer\n")
+        self.assertEqual(open(os.path.join(b, "other.html")).read(), "deploy only\n")
