@@ -51,6 +51,16 @@ TIMELIMIT="$(cd "$(dirname "$0")" && pwd)/timelimit.pl"   # absolute: each sessi
 WORKERS="${JUDGE_WORKERS:-1}"
 [[ "$WORKERS" =~ ^[1-9][0-9]*$ ]] || { echo "JUDGE_WORKERS must be a number from 1"; exit 2; }
 unset ANTHROPIC_API_KEY ANTHROPIC_AUTH_TOKEN
+# JUDGE_PHASE=score with JUDGE_STAGE (tools/mini_run.sh, a job marked
+# "# mini_run: score-outside-lock"): the store is a copy in the judge's own
+# clone, and every scored queue is also staged for the save phase.
+STAGE_DIR=
+if [ "${JUDGE_PHASE:-}" = score ]; then
+  STAGE_DIR="${JUDGE_STAGE:?JUDGE_PHASE=score needs JUDGE_STAGE}"
+elif [ "${JUDGE_PHASE:-}" = save ]; then
+  echo "[gap] session judge: called in the save phase, which scores nothing (tools/judge_stage.py apply saves)"
+  exit 3
+fi
 
 if ! command -v claude >/dev/null 2>&1; then
   echo "[gap] session judge: the claude CLI is not installed here; nothing scored, store untouched"
@@ -134,6 +144,13 @@ while [ "$offered" -lt "$MAX" ]; do
     echo "$out"
     got=$(sed -n 's/.*session queue: \([0-9][0-9]*\) item(s) scored.*/\1/p' <<<"$out" | tail -1)
     got_round=$((got_round + ${got:-0}))
+    # SCORE PHASE (14 November 2026, tools/judge_stage.py): the store above
+    # is a copy; the filled-in queue is kept for the save phase, which
+    # applies it to the real store under the writers' lock.
+    if [ -n "$STAGE_DIR" ] && [ "${got:-0}" -gt 0 ]; then
+      python3 "$(dirname "$0")/judge_stage.py" stage --stage "$STAGE_DIR" "$TOOL" "$WORK/queue.md" \
+        "${TOOL_ARGS[@]+"${TOOL_ARGS[@]}"}" || { echo "  [gap] staging a scored queue failed"; rc=1; }
+    fi
   done
   total=$((total + got_round))
   [ "$got_round" -gt 0 ] || { echo "  round $round scored nothing; stopping"; break; }

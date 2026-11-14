@@ -44,6 +44,12 @@
 # signed in, a [gap] line: nothing is scored and nothing is published.
 #
 # mini_run: commit reviews
+#
+# mini_run: score-outside-lock
+# (14 November 2026, tools/judge_stage.py): on the Mini the scoring runs in
+# the judge's own clone against a copy of the store, outside the writers'
+# lock; then, under the lock, JUDGE_PHASE=save applies the staged queues and
+# the rest of this script runs as before. Unset (GitHub, by hand): one pass.
 set -o pipefail
 cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-UK session judge}"
@@ -58,33 +64,40 @@ offered() { sed -n 's/.*; \([0-9][0-9]*\) offered, cap.*/\1/p' "$1" | tail -1; }
 LOG=$(mktemp "${TMPDIR:-/tmp}/uk-judge.XXXXXX")
 trap 'rm -f "$LOG"' EXIT
 
-[ "$PULL_MAX" -gt "$MAX" ] && PULL_MAX=$MAX
-bash tools/session_judge.sh tools/uk_pull_judge.py "$PULL_MAX" 25 > "$LOG" 2>&1
-jrc=$?
-cat "$LOG"
-if [ "$jrc" -eq 3 ]; then
-  exit 0                      # a gap, already logged: nothing scored, nothing to publish
-fi
-[ "$jrc" -eq 0 ] || rc=1
-n=$(offered "$LOG"); left=$((MAX - ${n:-0}))
-
-if [ "$left" -gt 0 ]; then
-  want=$DEVOLVED_MAX; [ "$left" -lt "$want" ] && want=$left
-  bash tools/session_judge.sh tools/devolved_triage.py "$want" 20 > "$LOG" 2>&1 || rc=1
-  cat "$LOG"
-  n=$(offered "$LOG"); left=$((left - ${n:-0}))
-fi
-
-if [ "$left" -gt 0 ]; then
-  SESSION_JUDGE_PROMPT="$(python3 -c 'import sys; sys.path.insert(0, "tools"); import uk_stance_judge as s; print(s.STANCE_PROMPT)')" \
-    bash tools/session_judge.sh tools/uk_stance_judge.py "$left" 25 || rc=1
+if [ "${JUDGE_PHASE:-}" = save ]; then
+  python3 tools/judge_stage.py apply
+  jrc=$?
+  [ "$jrc" -eq 4 ] && exit 0  # nothing scored since the last save: nothing to publish
+  [ "$jrc" -eq 0 ] || rc=1
 else
-  echo "stances: the scores used the week's $MAX session items; the stances wait a week"
-fi
-if [ "$LOOSE_MAX" -gt 0 ]; then
-  bash tools/session_judge.sh tools/loose_judge.py "$LOOSE_MAX" 25 || rc=1
-fi
+  [ "$PULL_MAX" -gt "$MAX" ] && PULL_MAX=$MAX
+  bash tools/session_judge.sh tools/uk_pull_judge.py "$PULL_MAX" 25 > "$LOG" 2>&1
+  jrc=$?
+  cat "$LOG"
+  if [ "$jrc" -eq 3 ]; then
+    exit 0                      # a gap, already logged: nothing scored, nothing to publish
+  fi
+  [ "$jrc" -eq 0 ] || rc=1
+  n=$(offered "$LOG"); left=$((MAX - ${n:-0}))
 
+  if [ "$left" -gt 0 ]; then
+    want=$DEVOLVED_MAX; [ "$left" -lt "$want" ] && want=$left
+    bash tools/session_judge.sh tools/devolved_triage.py "$want" 20 > "$LOG" 2>&1 || rc=1
+    cat "$LOG"
+    n=$(offered "$LOG"); left=$((left - ${n:-0}))
+  fi
+
+  if [ "$left" -gt 0 ]; then
+    SESSION_JUDGE_PROMPT="$(python3 -c 'import sys; sys.path.insert(0, "tools"); import uk_stance_judge as s; print(s.STANCE_PROMPT)')" \
+      bash tools/session_judge.sh tools/uk_stance_judge.py "$left" 25 || rc=1
+  else
+    echo "stances: the scores used the week's $MAX session items; the stances wait a week"
+  fi
+  if [ "$LOOSE_MAX" -gt 0 ]; then
+    bash tools/session_judge.sh tools/loose_judge.py "$LOOSE_MAX" 25 || rc=1
+  fi
+  [ "${JUDGE_PHASE:-}" = score ] && exit $rc  # a copy: the save phase applies what was staged
+fi
 # The archive before the store; both merge, never clobber.
 python3 tools/raw_state.py --push || rc=1
 python3 tools/db_state.py --push || rc=1

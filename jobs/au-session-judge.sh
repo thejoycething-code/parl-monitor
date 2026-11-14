@@ -25,18 +25,32 @@
 # 690 speeches) drains at some 70 a week.
 #
 # mini_run: commit editions
+#
+# mini_run: score-outside-lock
+# (14 November 2026, tools/judge_stage.py): on the Mini the scoring runs in
+# the judge's own clone against a copy of the store, outside the writers'
+# lock; then, under the lock, JUDGE_PHASE=save applies the staged queues and
+# the rest of this script runs as before. Unset (GitHub, by hand): one pass.
 set -o pipefail
 cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Australia session judge}"
 export PYTHONUNBUFFERED=1
 
 rc=0
-bash tools/session_judge.sh tools/au_triage.py "${SESSION_JUDGE_MAX:-100}" 25
-jrc=$?
-if [ "$jrc" -eq 3 ]; then
-  exit 0                      # a gap, already logged; nothing to publish
+if [ "${JUDGE_PHASE:-}" = save ]; then
+  python3 tools/judge_stage.py apply
+  jrc=$?
+  [ "$jrc" -eq 4 ] && exit 0  # nothing scored since the last save: nothing to publish
+  [ "$jrc" -eq 0 ] || rc=1
+else
+  bash tools/session_judge.sh tools/au_triage.py "${SESSION_JUDGE_MAX:-100}" 25
+  jrc=$?
+  if [ "$jrc" -eq 3 ]; then
+    exit 0                      # a gap, already logged; nothing to publish
+  fi
+  [ "$jrc" -eq 0 ] || rc=1
+  [ "${JUDGE_PHASE:-}" = score ] && exit $rc  # a copy: the save phase applies what was staged
 fi
-[ "$jrc" -eq 0 ] || rc=1
 
 # The latest edition, rewritten with the scores. Its date fixes its window,
 # so it is the same edition, ordered and annotated by the judge. No DM.
