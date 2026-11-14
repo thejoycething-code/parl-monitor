@@ -19,6 +19,7 @@ class SpeechPlanTests(unittest.TestCase):
         client = mock.Mock()
         client.get_text.side_effect = br_chamber.FetchError("u", "f", "s", 1, "stop")
         run = mock.Mock(since="2012-01-01", today="2026-10-23", until="2012-12-31", client=client)
+        run.out_of_time.return_value = False
         br_chamber.camara_speeches(run)
         urls = [c[0][0] for c in client.get_text.call_args_list]
         self.assertIn(br_chamber._br("2012-12-31"), urls[0])
@@ -32,11 +33,25 @@ class SpeechPlanTests(unittest.TestCase):
         client = mock.Mock()
         client.get_text.side_effect = br_chamber.FetchError("u", "f", "s", 1, "timed out")
         run = mock.Mock(since="2026-01-01", today="2026-11-13", until="2026-12-31", client=client)
+        run.out_of_time.return_value = False
         br_chamber.camara_speeches(run)
         urls = [c[0][0] for c in client.get_text.call_args_list]
         self.assertEqual(len(urls), 12)
         self.assertIn("dataIni=" + br_chamber._br("2026-01-01"), urls[-1])
         self.assertEqual(run.gap.call_count, 12)
+
+    def test_brazil_speech_lists_stop_for_a_waiting_job(self):
+        # 14 November 2026: a year's twelve lists are asked before the first
+        # speech; a waiting scheduled job now stops them between lists.
+        import br_chamber
+        client = mock.Mock()
+        client.get_text.return_value = "<x/>"
+        run = mock.Mock(since="2015-01-01", today="2026-11-14", until="2015-12-31", client=client)
+        run.out_of_time.side_effect = [False, False, True] + [True] * 50
+        with mock.patch.object(br_chamber, "listed_speeches", return_value=[]), \
+                mock.patch.object(br_chamber, "deputies", return_value={}):
+            br_chamber.camara_speeches(run)
+        self.assertEqual(client.get_text.call_count, 2)
 
     def test_slovak_speeches_read_the_corpora_never_the_nrsr_record(self):
         # 23 October 2026: Chris, 'Try everything here now'. The NR SR's own
