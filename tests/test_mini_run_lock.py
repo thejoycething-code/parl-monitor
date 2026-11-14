@@ -115,9 +115,27 @@ class LockQueueTests(unittest.TestCase):
         for p in [first] + procs:
             rc, out = self.finish(p)
             self.assertEqual(rc, 0, out)
-        self.assertEqual(self.order(), ["hr-weekly"] + jobs)
+        # A backfill waits behind every scheduled job, whatever its arrival
+        # (14 November 2026); the scheduled ones keep arrival order.
+        self.assertEqual(self.order(), ["hr-weekly", "at-weekly", "be-weekly",
+                                        "us-division-watch", "latam-courts-backfill"])
         self.assertEqual(self.tickets(), [])  # every holder removed its ticket
         self.assertFalse(os.path.exists(self.lock))
+
+    def test_backfills_queued_first_still_wait_behind_a_scheduled_job(self):
+        # 14 November 2026: the 06:15 overnight-watch queued behind three
+        # history-backfill tickets that had arrived before it.
+        first = self.start("co-gaceta-backfill", hold=1.0)
+        self.until(lambda: self.holder() == "co-gaceta-backfill", "the holder")
+        procs = []
+        for n, job in enumerate(["history-backfill", "prov-backfill", "overnight-watch"], 1):
+            procs.append(self.start(job, hold=0.2))
+            self.until(lambda n=n: len(self.tickets()) == n, job + "'s ticket")
+        for p in [first] + procs:
+            rc, out = self.finish(p)
+            self.assertEqual(rc, 0, out)
+        self.assertEqual(self.order(), ["co-gaceta-backfill", "overnight-watch",
+                                        "history-backfill", "prov-backfill"])
 
     def test_a_dead_waiters_ticket_is_skipped(self):
         os.makedirs(self.queue)
@@ -158,22 +176,22 @@ class LockQueueTests(unittest.TestCase):
         holder = self.start("hr-weekly", hold=4)
         self.until(lambda: self.holder() == "hr-weekly", "the holder")
         ahead = []
-        for n, job in enumerate(["latam-courts-backfill", "be-weekly"], 1):
+        for n, job in enumerate(["us-weekly", "be-weekly"], 1):
             ahead.append(self.start(job, hold=0.1))
             self.until(lambda n=n: len(self.tickets()) == n, job + "'s ticket")
         late = self.start("at-weekly", wait=1)
         rc, out = self.finish(late)
         self.assertEqual(rc, 1, out)
-        self.assertIn("queued for the lock; ahead of us: latam-courts-backfill, be-weekly; "
+        self.assertIn("queued for the lock; ahead of us: us-weekly, be-weekly; "
                       "holder: hr-weekly", out)
         # The wait is whole seconds and a loaded machine (the full suite)
         # can take longer than LOCK_WAIT to look once: any count will do.
         self.assertRegex(out, r"FAILED at lock: waited \d+s; ahead of us when we gave up: "
-                              r"latam-courts-backfill, be-weekly; holder: hr-weekly\n")
+                              r"us-weekly, be-weekly; holder: hr-weekly\n")
         self.assertEqual(len(self.tickets()), 2)  # its own ticket went with it
         for p in [holder] + ahead:
             self.assertEqual(self.finish(p)[0], 0)
-        self.assertEqual(self.order(), ["hr-weekly", "latam-courts-backfill", "be-weekly"])
+        self.assertEqual(self.order(), ["hr-weekly", "us-weekly", "be-weekly"])
 
     def test_a_re_exec_keeps_its_place_and_never_queues(self):
         # Step 2's re-exec: the same PID already holds the lock when the new

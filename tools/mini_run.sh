@@ -139,7 +139,8 @@ fi
 # of it. So each waiter writes a ticket in locks/queue, named by its arrival
 # (microseconds since the epoch) and its PID, holding its job name. Only the
 # oldest LIVE ticket may take the lock; a ticket whose process is gone (or
-# whose PID now belongs to something that is not mini_run) is removed. The
+# whose PID now belongs to something that is not mini_run) is removed (and
+# since 14 November 2026 a *-backfill ticket ranks behind every other). The
 # holder removes its ticket once it has the lock. A lock whose owner is dead
 # is stale (a crash or a power cut) and the head of the queue takes it over.
 # LOCK_WAIT is counted from this job's own arrival.
@@ -159,6 +160,22 @@ queue_live() {   # the live tickets, oldest first; dead ones are removed
     rm -f "$QUEUE/$qt"
   done
 }
+# Scheduled jobs before backfills (14 November 2026): a re-queued or hand-run
+# *-backfill ticket keeps arrival order among backfills, but every other
+# waiter goes ahead of it. On 14 November the 06:15 overnight-watch queued
+# behind three history-backfill tickets that had arrived first, and each
+# backfill that took the lock worked its ten minutes before yielding to it.
+queue_ranked() {   # the live tickets on stdin, scheduled jobs first, each kind oldest first
+  tickets=$(cat)
+  for want in other backfill; do
+    for qt in $tickets; do
+      case "$(cat "$QUEUE/$qt" 2>/dev/null)" in
+        *-backfill) [ "$want" = backfill ] && echo "$qt" ;;
+        *) [ "$want" = other ] && echo "$qt" ;;
+      esac
+    done
+  done
+}
 queue_jobs() {   # job names of the tickets given on stdin, comma-separated
   out=
   while read -r qt; do
@@ -176,7 +193,7 @@ while :; do
     TICKET="$QUEUE/$(perl -MTime::HiRes=time -e 'printf "%017d", time() * 1000000')-$$"
   fi
   [ -f "$TICKET" ] || echo "$JOB" > "$TICKET"   # (again, if something removed it)
-  live=$(queue_live)
+  live=$(queue_live | queue_ranked)
   if [ "$(echo "$live" | head -n 1)" = "${TICKET##*/}" ]; then
     mkdir "$LOCK" 2>/dev/null && break
     owner=$(cat "$LOCK/pid" 2>/dev/null)

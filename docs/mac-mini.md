@@ -436,7 +436,7 @@ Chris, "Build all": jobs that ran within an hour of each other now run back to b
 | Chain | Mini (London) | Members |
 |---|---|---|
 | `evening-chain` | 22:00 Mon-Fri | division-watch (Mon-Thu), vote-briefs-daily, day-sweep, ie-division-watch (Tue-Thu), us-division-watch (last) |
-| `overnight-watch` | 01:35 and 06:15 Tue-Sat | au-division-watch (Tue-Fri), us-division-watch |
+| `overnight-watch` | 01:35 Tue-Fri, 06:15 Tue-Sat (no Saturday 01:35: hr-weekly holds the lock 01:30 to about 03:35, and the 14 November run gave up after two hours) | au-division-watch (Tue-Fri), us-division-watch |
 
 The members keep their other slots (division-watch 19:00 and Fridays, vote-briefs-daily 06:40, day-sweep 08:00, ie-division-watch 07:50). The US and Australian watches have no plist of their own any more.
 
@@ -466,7 +466,7 @@ Christopher: "start the same-day vote briefs" for the US, Ireland and Australia,
 
 | Job | Mini (London, launchd) | GitHub backup (UTC, gated by `mini-check`) | Why (measured 9 October 2026) |
 |---|---|---|---|
-| `us-division-watch` (House) | in `evening-chain` 22:00 Mon-Fri and `overnight-watch` 01:35 and 06:15 Tue-Sat (was 22:40; 01:40 and 04:40) | `40 21 * * 1-5`, `40 0,3 * * 2-6` (`US_DIVISION_WATCH`) | the last House vote of a 2026 sitting day fell 21:00-01:00 London on 45 of 72 days, 15:00-16:00 on getaway days, 02:00-04:00 on 5; the Clerk's file is up within the hour |
+| `us-division-watch` (House) | in `evening-chain` 22:00 Mon-Fri and `overnight-watch` 01:35 Tue-Fri and 06:15 Tue-Sat (was 22:40; 01:40 and 04:40) | `40 21 * * 1-5`, `40 0,3 * * 2-6` (`US_DIVISION_WATCH`) | the last House vote of a 2026 sitting day fell 21:00-01:00 London on 45 of 72 days, 15:00-16:00 on getaway days, 02:00-04:00 on 5; the Clerk's file is up within the hour |
 | US Senate half | the Mini, from the Congressional Record, after the House half (`jobs/us-division-watch.sh`) | none since 6 November 2026; the `senate` job is a hand dispatch | senate.gov refuses GitHub too since late October |
 | `ie-division-watch` | in `evening-chain` 22:00 Tue-Thu (was 22:50); 07:50 Wed-Fri | `50 21 * * 2-4`, `50 6 * * 3-5` (`IE_DIVISION_WATCH`) | Wednesday deferred divisions 19:00-19:40, late nights to 23:30; the API's lag is unmeasured (no per-division stamp), so an evening and a next-morning slot |
 | `au-division-watch` | in `overnight-watch` 01:35 and 06:15 Tue-Fri (was 01:20 and 06:20) | `20 0,5 * * 2-5` (`AU_DIVISION_WATCH`) | OpenAustralia posts a sitting day at 09:05 Canberra the next morning: 22:05-00:05 London by season |
