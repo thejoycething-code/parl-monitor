@@ -495,6 +495,8 @@ def load_overrides(path):
     return {"overrides": overrides,
             "caps": list(raw.get("caps") or []),
             "floors": list(raw.get("floors") or []),
+            # The champion test (14 November 2026): None leaves it off.
+            "champions": raw.get("champions"),
             "free_vote_titles": list(raw.get("free_vote_titles") or []),
             "excluded_from_5ca": [int(a) for a in (raw.get("excluded_from_5ca") or [])]}
 
@@ -1276,7 +1278,7 @@ def suggest_rows(conn, area, full_roster=False, overrides_cfg=None,
     maj = majorities(conn)
     # The champion test runs only where the config asks for it (champions:
     # in config/stance_overrides.yaml), like the caps and floors.
-    champions = (overrides_cfg or {}).get("champions")
+    champions = (overrides_cfg or {}).get("champions") if CHAMPIONS_ON else None
     offices = appg_offices(conn) if champions is not None else {}
     for mid, evs in per_member.items():
         # A free vote is the member's own conviction; at equal strength and

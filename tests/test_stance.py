@@ -1019,3 +1019,11 @@ class AbsenceTests(unittest.TestCase):
         self.assertNotIn(1, notes)
         self.assertEqual(notes[2], "ABSENT: cast no vote on Bill X: Third Reading (2025-06-20)")
         self.assertNotIn(3, notes)      # not yet an MP on the day
+
+
+class LoaderTests(unittest.TestCase):
+    def test_the_real_config_switches_the_champion_test_on(self):
+        import os
+        cfg = stance.load_overrides(os.path.join(os.path.dirname(os.path.dirname(
+            os.path.abspath(__file__))), "config", "stance_overrides.yaml"))
+        self.assertEqual(cfg["champions"], {"min_acts": 3})
