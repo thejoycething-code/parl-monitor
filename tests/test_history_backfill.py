@@ -227,6 +227,20 @@ class RunTests(unittest.TestCase):
         self.assertEqual(r2.calls[0][0][2], "9")
         self.assertEqual(hb.progress(self.conn)[("pl", "votes", "t9")]["runs"], 2)
 
+    def test_more_to_do_is_not_a_gap(self):
+        # 14 November 2026: Brazil's speeches ran out of clock with 17
+        # periods left; every such run exited 3 and alerted as a failure.
+        stopped = (-15, "  read 40 sessions\n" + hb.PAST_TIME + "\n")
+        self.assertEqual(hb.outcome(*stopped), ("partial", False))
+        self.assertEqual(self.run_(Runner([stopped]), minutes=10), hb.EXIT_OK)
+        self.assertEqual(hb.progress(self.conn)[("pl", "votes", "t9")]["status"], "partial")
+        budget = (3, "  stopped by the time budget, the rest next run\n")
+        self.assertEqual(self.run_(Runner([budget]), minutes=10), hb.EXIT_OK)
+        # A real gap beside the clock still counts.
+        self.assertEqual(self.run_(Runner([(3, "  [gap] votings 8/12: HTTP 500\n")]), minutes=10),
+                         hb.EXIT_GAPS)
+        self.assertEqual(hb.outcome(-15, "[breaker] h\n" + hb.PAST_TIME + "\n"), ("failed", True))
+
     def test_gaps_exit_3_and_a_closed_host_stops_the_run(self):
         r = Runner([(3, "  [gap] votings 8/12: HTTP 500\n"),
                     (3, "  [breaker] api.sejm.gov.pl: refused 2 request(s) in a row (HTTP 429)\n")])
