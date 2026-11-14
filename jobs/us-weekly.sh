@@ -66,6 +66,11 @@
 # unenacted bills as fallen. tools/us_schedule.py derives the Congress itself.
 #
 # mini_run: commit editions partner_site docs briefs
+# Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c, 14 November
+# 2026, Chris: "Build all of this"), its GitHub half too: in a lane,
+# tools/github_half.sh asks GitHub to stage its change (stage_only) instead
+# of publishing, and the save merges both. MINI_COLLECT=0 runs it the old way.
+# mini_run: collect-outside-lock
 set -eo pipefail
 cd "$(dirname "$0")/.."
 # The heartbeat (source_runs, stamped when the store is published) is keyed on the

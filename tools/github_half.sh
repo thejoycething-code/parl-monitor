@@ -40,6 +40,17 @@ github_half() {
   local branch since run_id=
   branch=$(git rev-parse --abbrev-ref HEAD)
   since=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+  # IN A COLLECT LANE (tools/mini_run.sh step 0c; 14 November 2026) the
+  # Mini holds no lock, so GitHub must not publish: it runs with stage_only,
+  # collects on a copy with change capture on and hands its change back as
+  # the artifact "half-stage", which goes into this job's stage folder; the
+  # save merges it with the lane's own under the lock. No store pull here:
+  # the lane's copy must stay the one its capture began on.
+  local stage_mode=
+  if [ "${COLLECT_PHASE:-}" = collect ] && [ -n "${COLLECT_STAGE:-}" ]; then
+    stage_mode=1
+    set -- "$@" -f stage_only=true
+  fi
   if ! gh workflow run "$workflow" -R "$repo" --ref "$branch" "$@"; then
     echo "  github-half: could not dispatch $workflow"
     return 3
@@ -63,6 +74,29 @@ github_half() {
     local pulled
     pulled=$(gh run view "$run_id" -R "$repo" --json jobs \
              --jq '[.jobs[] | select(.name == "pull")][0].conclusion // "missing"')
+    if [ -n "$stage_mode" ]; then
+      local got="$COLLECT_STAGE/.half-$run_id" f
+      rm -rf "$got"
+      if gh run download "$run_id" -R "$repo" -n half-stage -D "$got" >/dev/null 2>&1; then
+        # Data first, each stage's .json last: a stage without its .json is
+        # never applied (tools/collect_stage.py pending).
+        for f in "$got"/* "$got"/.[!.]*; do
+          [ -e "$f" ] || continue
+          case "$f" in *.json) ;; *) mv -f "$f" "$COLLECT_STAGE/" ;; esac
+        done
+        for f in "$got"/*.json; do [ -e "$f" ] && mv -f "$f" "$COLLECT_STAGE/"; done
+        rm -rf "$got"
+        if [ "$pulled" = "success" ]; then
+          echo "  github-half: run $run_id of $workflow staged its change for this job's save"
+          return 0
+        fi
+        echo "  github-half: run $run_id of $workflow: its pull job ended '$pulled'; what it staged is kept"
+        return 1
+      fi
+      rm -rf "$got"
+      echo "  github-half: run $run_id of $workflow staged nothing (pull job '$pulled')"
+      return 1
+    fi
     git pull -q --rebase --autostash origin "$branch"
     python3 tools/db_state.py --pull
     if [ "$pulled" = "success" ]; then

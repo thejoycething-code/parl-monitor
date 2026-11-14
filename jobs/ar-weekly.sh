@@ -40,6 +40,11 @@
 # store.
 #
 # mini_run: commit editions profiles briefs reviews
+# Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c, 14 November
+# 2026, Chris: "Build all of this"), its GitHub half too: in a lane,
+# tools/github_half.sh asks GitHub to stage its change (stage_only) instead
+# of publishing, and the save merges both. MINI_COLLECT=0 runs it the old way.
+# mini_run: collect-outside-lock
 set -eo pipefail
 cd "$(dirname "$0")/.."
 # The heartbeat (source_runs, stamped by db_state.py --push) is keyed on the
