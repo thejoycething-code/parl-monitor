@@ -179,7 +179,7 @@ queue_live() {   # the live tickets, oldest first; dead ones are removed
       case "$(ps -p "$qpid" -o command= 2>/dev/null)" in *mini_run*) echo "$qt"; continue ;; esac
     fi
     echo "  dropped the ticket of pid $qpid ($(cat "$QUEUE/$qt" 2>/dev/null)): not running" >&2
-    rm -f "$QUEUE/$qt"
+    rm -f "$QUEUE/$qt" "$RUNNER/locks/queue-keys${LOCK_SUFFIX:-}/$qt"
   done
 }
 # Scheduled jobs before backfills (14 November 2026): a re-queued or hand-run
@@ -205,14 +205,37 @@ queue_jobs() {   # job names of the tickets given on stdin, comma-separated
   done
   echo "${out:-none}"
 }
-trap '[ -n "$TICKET" ] && rm -f "$TICKET"' EXIT
+# ONE COPY OF A BACKFILL IN THE QUEUE (14 November 2026): four extra
+# history-backfill tickets waited at once that morning (re-queues of yields
+# and hand runs on top of the nightly). A *-backfill whose settings match a
+# live waiter's exactly steps aside, exit 0: the waiter does the same work.
+# Its settings are its environment less the wrapper's own and the shell's
+# (job_key); a different HB_COUNTRY, PROVINCES or clock is different work.
+KEYS="$RUNNER/locks/queue-keys${LOCK_SUFFIX:-}"
+job_key() {
+  env | LC_ALL=C sort | grep -vE '^(MINI_YIELD_COUNT|MINI_JOB_STARTED|MINI_YIELD_FLAG|MINI_YIELD_QUEUE|MINI_YIELD_AFTER|MINI_RUN_FRESH|PUBLISH_GUARD|PM_HOST_BREAKER|GH_TOKEN|JUDGE_STAGE|JUDGE_PHASE|PWD|OLDPWD|SHLVL|_|SSH_[A-Z_]*|TERM[A-Za-z_]*|TMPDIR|XPC_[A-Z_]*|__CF[A-Za-z_]*|LaunchInstanceID|SECURITYSESSIONID|COMMAND_MODE|LOGNAME|USER|HOME|SHELL|MAIL|LANG|LC_[A-Z]*|PATH)=' \
+    | shasum | cut -c1-40
+}
+MYKEY=
+trap '[ -n "$TICKET" ] && rm -f "$TICKET" "$KEYS/${TICKET##*/}"' EXIT
 said=
 while :; do
   # A re-run of a newer wrapper (step 2) keeps the PID, so the lock is still
   # ours: it takes no ticket and never queues a second time.
   [ "$(cat "$LOCK/pid" 2>/dev/null)" = "$$" ] && break
   if [ -z "$TICKET" ]; then
+    case "$JOB" in
+      *-backfill)
+        MYKEY="$JOB $(job_key)"
+        mkdir -p "$KEYS"
+        for qt in $(queue_live); do
+          [ "$(cat "$KEYS/$qt" 2>/dev/null)" = "$MYKEY" ] || continue
+          echo "  already queued with the same settings (pid ${qt##*-}); this copy steps aside"
+          exit 0
+        done ;;
+    esac
     TICKET="$QUEUE/$(perl -MTime::HiRes=time -e 'printf "%017d", time() * 1000000')-$$"
+    [ -n "$MYKEY" ] && echo "$MYKEY" > "$KEYS/${TICKET##*/}"
   fi
   [ -f "$TICKET" ] || echo "$JOB" > "$TICKET"   # (again, if something removed it)
   live=$(queue_live | queue_ranked)
@@ -237,7 +260,7 @@ while :; do
   sleep "$LOCK_POLL"
 done
 echo $$ > "$LOCK/pid"; echo "$JOB" > "$LOCK/job"
-[ -n "$TICKET" ] && rm -f "$TICKET"
+[ -n "$TICKET" ] && rm -f "$TICKET" "$KEYS/${TICKET##*/}"
 TICKET=
 
 # 1b. Say so on GitHub: MINI_RUN_<JOB> makes every GitHub trigger of this job
