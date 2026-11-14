@@ -120,6 +120,24 @@ floors:
 champions:
   min_acts: 3
 
+# PARTY LINE (Chris, 14 November 2026: "Yes + or - when whipped", only where
+# "it has to be obvious they do and repeatedly so", and "I wouldn't do party
+# estimates for conscience issues"). A member with no votes of their own on an
+# issue takes + or - from a party that voted as one on it again and again this
+# Parliament (src/stance.party_lines). Never ++ or --; the member's own vote
+# always wins, so the floors above still make decriminalisation and assisted
+# suicide voters --. Remove this block to switch it off.
+party_line:
+  min_divisions: 3     # whipped-looking divisions on the issue, all one way
+  cohesion: 0.95       # share of the party's voters in one lobby
+  min_voters: 10       # of the party, for a division to count
+  max_split: 0.1       # share of its divisions on which the party may split
+  since: "2024-07-04"  # this Parliament
+  exclude_areas:       # conscience issues: free votes, no party estimate
+    - 1    # abortion
+    - 2    # assisted dying
+    - 10   # surrogacy and embryology
+
 # Areas collated in the ledger but NOT turned into 5CA sheets (Christopher,
 # 2026-08-05). Migration evidence keeps accruing for MP intelligence,
 # timelines and the weekly edition; it simply does not drive campaign

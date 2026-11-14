@@ -1021,6 +1021,68 @@ class AbsenceTests(unittest.TestCase):
         self.assertNotIn(3, notes)      # not yet an MP on the day
 
 
+class PartyLineTests(unittest.TestCase):
+    """Chris, 14 November 2026: + or - from a party that plainly and
+    repeatedly whips the issue, for members with no votes of their own."""
+
+    def _conn(self, parties):
+        import sqlite3
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE member_party (member_id, party, started, ended)")
+        conn.execute("CREATE TABLE members (id, party)")
+        conn.executemany("INSERT INTO members VALUES (?,?)", parties.items())
+        return conn
+
+    def _events(self, divisions, votes):
+        """votes: {member_id: [stance per division]} (None = no vote)."""
+        out = {}
+        for mid, stances in votes.items():
+            out[mid] = [{"kind": "vote", "ref": "div:c%d:aye" % d, "stance": st,
+                         "date": "2025-0%d-01" % (i + 1), "line": "Voted Aye: Bill %d" % d}
+                        for i, (d, st) in enumerate(zip(divisions, stances)) if st is not None]
+        return out
+
+    def test_three_cohesive_divisions_make_a_line(self):
+        parties = {i: "Labour" for i in range(12)}
+        parties.update({100 + i: "Conservative" for i in range(12)})
+        conn = self._conn(parties)
+        votes = {i: [-1, -1, -1] for i in range(12)}
+        votes.update({100 + i: [1, 1, 1 if i else -1] for i in range(12)})
+        lines = stance.party_lines(conn, self._events([1, 2, 3], votes))
+        self.assertEqual(lines["Labour"][0], -1)
+        self.assertIn("against us on 3 of its 3 divisions", lines["Labour"][1])
+        # 11 of 12 on the third is under 95%: a split, and two is not repeated
+        self.assertNotIn("Conservative", lines)
+
+    def test_two_divisions_are_not_repeated(self):
+        conn = self._conn({i: "Labour" for i in range(12)})
+        lines = stance.party_lines(conn, self._events([1, 2], {i: [-1, -1] for i in range(12)}))
+        self.assertEqual(lines, {})
+
+    def test_free_votes_and_whipping_both_ways_never_count(self):
+        conn = self._conn({i: "Labour" for i in range(12)})
+        ev = self._events([1, 2, 3, 4], {i: [-1, -1, -1, 1] for i in range(12)})
+        self.assertEqual(stance.party_lines(conn, ev), {})          # whipped both ways
+        for evs in ev.values():
+            evs[-1]["line"] = "Voted Aye: Abortion Bill"
+        self.assertEqual(stance.party_lines(conn, ev, free_titles=["Abortion"])["Labour"][0], -1)
+
+    def test_party_at_the_date_of_the_vote(self):
+        conn = self._conn({i: "Independent" for i in range(12)})
+        conn.executemany("INSERT INTO member_party VALUES (?,?,?,?)",
+                         [(i, "Labour (Co-op)", "2024-07-04", None) for i in range(12)])
+        lines = stance.party_lines(conn, self._events([1, 2, 3], {i: [1, 1, 1] for i in range(12)}))
+        self.assertEqual(list(lines), ["Labour"])
+        self.assertEqual(lines["Labour"][0], 1)
+
+    def test_the_real_config_leaves_conscience_issues_out(self):
+        import os
+        cfg = stance.load_overrides(os.path.join(os.path.dirname(os.path.dirname(
+            os.path.abspath(__file__))), "config", "stance_overrides.yaml"))
+        self.assertEqual(cfg["party_line"]["min_divisions"], 3)
+        self.assertTrue({1, 2}.issubset(set(cfg["party_line"]["exclude_areas"])))
+
+
 class LoaderTests(unittest.TestCase):
     def test_the_real_config_switches_the_champion_test_on(self):
         import os

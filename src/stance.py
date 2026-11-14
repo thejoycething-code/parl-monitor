@@ -497,6 +497,8 @@ def load_overrides(path):
             "floors": list(raw.get("floors") or []),
             # The champion test (14 November 2026): None leaves it off.
             "champions": raw.get("champions"),
+            # The party line (14 November 2026): None leaves it off.
+            "party_line": raw.get("party_line"),
             "free_vote_titles": list(raw.get("free_vote_titles") or []),
             "excluded_from_5ca": [int(a) for a in (raw.get("excluded_from_5ca") or [])]}
 
@@ -563,6 +565,105 @@ def whip_note(title, ref, whip_map, free_vote_titles):
     if flag is None:
         return None
     return "whipped" if flag else "free vote"
+
+
+# PARTY LINE (Chris, 14 November 2026: "Maybe a + or - where a party whips the
+# vote but it has to be obvious they do and repeatedly so"; then "Yes + or -
+# when whipped"; and earlier "I wouldn't do party estimates for conscience
+# issues"). A member with NO votes of their own on the area takes + or - from
+# their party, and only where the party has plainly whipped it again and again.
+# Never ++ or --: those need the member's own record. A member's own vote always
+# wins, so a vote for decriminalisation or assisted suicide is still -- by the
+# floors. Members at 0 on a mixed record, or placed on their own words, keep it.
+#
+# The Commons votes API publishes no whip, so "obvious and repeated" is read
+# from the lobbies: in the window, at least PARTY_LINE_MIN_DIVS divisions on the
+# area where at least PARTY_LINE_MIN_VOTERS of the party voted and at least
+# PARTY_LINE_COHESION of them went the same way, every one of those the same
+# way, and the party never split (below the cohesion bar) on more than
+# PARTY_LINE_MAX_SPLIT of its divisions. Conscience-convention titles
+# (free_vote_titles) and divisions flagged free (Lords isWhipped=0) never count,
+# and conscience areas are listed out in config.
+
+PARTY_LINE_MIN_DIVS = 3
+PARTY_LINE_COHESION = 0.95
+PARTY_LINE_MIN_VOTERS = 10
+PARTY_LINE_MAX_SPLIT = 0.1
+PARTY_LINE_SINCE = "2024-07-04"          # this Parliament: a party's line is its current one
+PARTY_MERGE = {"Labour (Co-op)": "Labour"}
+
+
+def _party_norm(party):
+    party = (party or "").strip()
+    return PARTY_MERGE.get(party, party)
+
+
+def party_lines(conn, events_by_member, house="Commons", cfg=None, whip_map=None,
+                free_titles=(), as_at=None):
+    """{party: (+1|-1, note)} for the parties that plainly whip the area.
+
+    events_by_member: {member_id: [event rows]} for the area, every member.
+    cfg: the party_line block of config/stance_overrides.yaml."""
+    cfg = cfg or {}
+    min_divs = int(cfg.get("min_divisions", PARTY_LINE_MIN_DIVS))
+    cohesion = float(cfg.get("cohesion", PARTY_LINE_COHESION))
+    min_voters = int(cfg.get("min_voters", PARTY_LINE_MIN_VOTERS))
+    max_split = float(cfg.get("max_split", PARTY_LINE_MAX_SPLIT))
+    since = str(cfg.get("since", PARTY_LINE_SINCE))
+    prefix = "div:l" if house == "Lords" else "div:c"
+    whip_map = whip_map or {}
+    spans = {}
+    for r in conn.execute("SELECT member_id, party, started, ended FROM member_party"):
+        spans.setdefault(r[0], []).append((r[2], r[3], r[1]))
+    current = {r[0]: r[1] for r in conn.execute("SELECT id, party FROM members")}
+
+    def party_on(mid, date):
+        for started, ended, party in spans.get(mid, ()):
+            if (started or "") <= date <= (ended or "9999"):
+                return _party_norm(party)
+        return _party_norm(current.get(mid))
+
+    tally = {}                                  # (party, division) -> [with, against]
+    for mid, evs in events_by_member.items():
+        for r in evs:
+            if r["kind"] != "vote" or not (r["ref"] or "").startswith(prefix):
+                continue
+            if r["date"] < since or (as_at and r["date"] >= as_at):
+                continue
+            if not r["stance"]:
+                continue
+            if whip_note(r["line"], r["ref"], whip_map, free_titles) == "free vote":
+                continue
+            party = party_on(mid, r["date"])
+            if not party:
+                continue
+            t = tally.setdefault((party, r["ref"].rsplit(":", 1)[0]), [0, 0])
+            t[0 if r["stance"] > 0 else 1] += 1
+
+    per_party = {}
+    for (party, _div), (w, a) in tally.items():
+        if w + a < min_voters:
+            continue
+        p = per_party.setdefault(party, {"with": 0, "against": 0, "split": 0, "n": 0})
+        p["n"] += 1
+        if w >= cohesion * (w + a):
+            p["with"] += 1
+        elif a >= cohesion * (w + a):
+            p["against"] += 1
+        else:
+            p["split"] += 1
+    out = {}
+    for party, p in per_party.items():
+        if p["with"] and p["against"]:
+            continue                            # whipped both ways: no line
+        n_line = p["with"] or p["against"]
+        if n_line < min_divs or p["split"] > max_split * p["n"]:
+            continue
+        sign = 1 if p["with"] else -1
+        out[party] = (sign, "PARTY LINE: no votes of their own here; {0} voted as one {1} us "
+                            "on {2} of its {3} divisions on this issue since {4}".format(
+                                party, "with" if sign > 0 else "against", n_line, p["n"], since))
+    return out
 
 
 # -- 5CA sheet generation -----------------------------------------------------
@@ -1271,7 +1372,12 @@ def suggest_rows(conn, area, full_roster=False, overrides_cfg=None,
         per_member = {mid: evs for mid, evs in per_member.items() if mid in roster}
         absent = absence_notes(conn, all_events, roster) if house == "Commons" else {}
     else:
+        all_events = per_member
         absent = {}
+    pl_cfg = (overrides_cfg or {}).get("party_line") if CHAMPIONS_ON else None
+    lines = {}
+    if pl_cfg is not None and area not in [int(a) for a in (pl_cfg.get("exclude_areas") or [])]:
+        lines = party_lines(conn, all_events, house, pl_cfg, whip_map, free_titles, as_at)
 
     out = []
     targets = campaign_targets(conn)
@@ -1328,6 +1434,10 @@ def suggest_rows(conn, area, full_roster=False, overrides_cfg=None,
                                (area, -1) in (offices.get(mid) or ()))
             if opp:
                 cap_notes = [opp] + cap_notes
+        line = lines.get(_party_norm(evs[0]["party"]))
+        if line and stance == 0 and not any(r["kind"] == "vote" for r in evs):
+            stance = line[0]
+            cap_notes = [line[1]] + cap_notes
         signs = {(1 if (r["stance"] or 0) > 0 else -1)
                  for r in evs if (r["stance"] or 0) != 0}
         conflict = len(signs) > 1
@@ -1388,18 +1498,20 @@ def suggest_rows(conn, area, full_roster=False, overrides_cfg=None,
         if mid in per_member:
             continue
         detail = ", ".join(x for x in (m["party"], m["seat"]) if x)
+        line = lines.get(_party_norm(m["party"]))
         out.append({
             "member_id": mid,
             "decision_maker": (m["name"] or "Member {0}".format(mid))
                               + (" ({0})".format(detail) if detail else ""),
             "house": house,
-            "column": "0",
+            "column": stance_to_column(line[0]) if line else "0",
             "conflict": False,
             "wavering": False, "wavering_why": "", "targeted": [],
             "n_events": 0,
             "confidence": None,
             "confidence_why": None,
-            "comments": " | ".join(([absent[mid]] if absent.get(mid) else []) +
+            "comments": " | ".join(([line[1]] if line else []) +
+                                   ([absent[mid]] if absent.get(mid) else []) +
                                    ["No recorded activity on this area (ledger from 2026-02-03)"]),
             "decided_kind": None, "decided_date": None, "decided_ref": None,
         })

@@ -50,6 +50,27 @@ class EvaluateTests(unittest.TestCase):
         self.assertIn("## Gains: placed against us, voted our way (1)", md)
         self.assertIn("* M2 at -", md)
 
+    def test_new_flags_are_scored_from_the_comments(self):
+        rows = [row(1, "--", comments="SHIFTING? their most recent vote went with us | ABSENT: cast no vote on X"),
+                row(2, "--", comments="LEADING OPPONENT: 5 of their own speeches"), row(3, "--")]
+        rec = ev.evaluate(rows, {1: "aye", 2: "no", 3: "no"}, "aye")
+        self.assertEqual(rec["flags"]["shifting"], {"n": 1, "ours": 1, "against": 0, "abstained": 0, "silent": 0})
+        self.assertEqual(rec["flags"]["absent"]["n"], 1)
+        self.assertEqual(rec["flags"]["opponent"]["against"], 1)
+        self.assertEqual(rec["flags"]["none"]["n"], 1)
+        self.assertEqual(rec["gains"][0]["flags"], ["shifting", "absent"])
+        self.assertIn("SHIFTING?", rec["gains"][0]["why"])
+        md = ev.render(rec, "t", "2026-11-14", 1, "2026-11-13")
+        self.assertIn("| SHIFTING | 1 | 1 |", md)
+        self.assertIn("never changes a placement", md)
+        self.assertIn("sheet said: SHIFTING?", md)
+
+    def test_render_reads_an_older_banked_record(self):
+        rec = ev.evaluate([row(1, "++")], {1: "no"}, "no")
+        for f in ("shifting", "absent", "opponent"):
+            del rec["flags"][f]
+        self.assertIn("| WAVERING |", ev.render(rec, "t", "d", 1, "d"))
+
 
 if __name__ == "__main__":
     unittest.main()
