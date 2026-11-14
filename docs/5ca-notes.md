@@ -698,3 +698,18 @@ a vote, an automatic verdict, a signature or a co-sponsorship). In the
 Bundestag only speeches and questions count, because bills and motions belong
 to the group; in the European Parliament, speech readings. Threshold 3 "for
 now" (Chris).
+
+## Flags that never move a column (2026-11-14)
+
+Chris, 14 November 2026: "Add leading opponent tags without changing columns",
+"An absence should add a flag", "flag if someone is showing signs of changing
+position but keep the weighting".
+
+- LEADING OPPONENT (every sheet, `stance.opponent_tag`): a member at - or --
+  with 3 own speeches, questions or motions against us (UK: or office in an
+  APPG campaigning against us).
+- SHIFTING? (every sheet, `stance.shift_note`): the member's most recent vote
+  went the other way from most of their earlier votes.
+- ABSENT (Commons sheets, `stance.absence_notes`): a sitting MP who held the
+  seat on the day of one of the area's 2 latest key divisions this Parliament
+  (400 or more MPs voting) and cast no vote.

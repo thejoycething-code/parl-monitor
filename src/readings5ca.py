@@ -248,6 +248,9 @@ def finish_row(pid, lines, scored, weights, name, party, where, sitting, cap_not
         comments.insert(0, stance.mixed_note(got[2], got[3], got[0]) if got else
                         "MIXED RECORD: directional evidence on both sides -- read the acts, "
                         "not the column")
+        shift = stance.shift_note(stance._votes_of(scored))
+        if shift:
+            comments.insert(0, shift)
     if decided:
         kind = {"vote": "vote", "sponsored": "a bill sponsored",
                 "cosponsored": "a bill cosponsored"}.get(decided[3], decided[3])

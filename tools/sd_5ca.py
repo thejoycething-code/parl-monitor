@@ -234,11 +234,15 @@ def build_rows(conn, area, entries, automatic=None):
         comments = list(reversed(sorted(rec["lines"])))
         # ++ is a champion (Chris, 14 November 2026; stance.champion_cap).
         column, champ = stance.champion_cap(column, rec["scored"])
+        champ = champ or stance.opponent_tag(column, rec["scored"])
         if conflict:
             comments.insert(0, "MIXED RECORD: directional evidence on both "
                                "sides -- read the acts, not the column")
         if champ:
             comments.insert(0, champ)
+        shift = stance.shift_note(stance._votes_of(rec["scored"]))
+        if shift:
+            comments.insert(0, shift)
         if decided:
             based = stance.based_on("vote", decided[1] or today)
             confidence = "strong (recorded vote, human-confirmed meaning line)"

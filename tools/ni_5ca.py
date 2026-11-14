@@ -258,6 +258,7 @@ def build_rows(conn, area, entries, motion_entries=None, automatic=None):
         comments = list(reversed(sorted(rec["lines"])))
         # ++ is a champion (Chris, 14 November 2026; stance.champion_cap).
         column, champ = stance.champion_cap(column, rec["scored"])
+        champ = champ or stance.opponent_tag(column, rec["scored"])
         # Conflict is information, not anomaly (Christopher, 2026-08-21):
         # whipped members WILL show mixed records, and a CHOSEN act (tabling
         # or signing a motion) against the voting record is the persuadable
@@ -277,6 +278,9 @@ def build_rows(conn, area, entries, motion_entries=None, automatic=None):
                                "sides -- read the acts, not the column")
         if champ:
             comments.insert(0, champ)
+        shift = stance.shift_note(stance._votes_of(rec["scored"]))
+        if shift:
+            comments.insert(0, shift)
         if decided:
             kind = decided[3]
             based = stance.based_on(
