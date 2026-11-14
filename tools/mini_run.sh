@@ -489,10 +489,16 @@ fi
 # store already is that one keeps its own; a collect lane or a judge's score
 # phase changes its copy every run, so it always starts afresh.
 SNAP="$RUNNER/cache/store-published"
+# Newer to the nanosecond: macOS's bash 3.2 compares `-nt` to the whole
+# second, so a store rewritten in the second of its pull looked unchanged
+# (14 November 2026, test_mini_run_snapshot on the Mini).
+newer_than() {
+  python3 -c 'import os,sys; sys.exit(0 if os.stat(sys.argv[1]).st_mtime_ns > os.stat(sys.argv[2]).st_mtime_ns else 1)' "$1" "$2" 2>/dev/null
+}
 snapshot_store() {   # in the writers' clone, after a pull or a publish
   [ -z "${LOCK_SUFFIX:-}" ] && [ -f data/parl-monitor.db ] && [ -f data/.store-pulled ] || return 0
   [ -e data/parl-monitor.db-journal ] || [ -e data/parl-monitor.db-wal ] && return 0
-  [ data/parl-monitor.db -nt data/.store-pulled ] && return 0   # changed, not published
+  newer_than data/parl-monitor.db data/.store-pulled && return 0   # changed, not published
   rm -rf "$SNAP.tmp" && mkdir -p "$SNAP.tmp" || return 0
   if cp -c data/parl-monitor.db "$SNAP.tmp/parl-monitor.db" 2>/dev/null; then
     for f in .store-pulled .store-local.json; do
@@ -742,7 +748,7 @@ fi
 # sidecar did not was never published: committing then would go out half.
 STAGE="commit state"
 store_unpublished=
-if [ data/parl-monitor.db -nt data/.store-pulled ] && git diff --quiet -- data/parl-monitor.db.json; then
+if newer_than data/parl-monitor.db data/.store-pulled && git diff --quiet -- data/parl-monitor.db.json; then
   store_unpublished="the job changed the store but did not publish it (db_state.py --push)${job_failed:+; the job itself: $job_failed}"
 fi
 [ -z "$store_unpublished" ] && snapshot_store
