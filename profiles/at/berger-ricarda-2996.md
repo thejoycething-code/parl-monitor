@@ -69,10 +69,13 @@ The latest 20:
 | 15 Oct 2025 | [Schluss mit Gender-Ideologie an Schulen! (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/A/504) | XXVIII/A/504 | named on the item (Selbständiger Entschließungsantrag) | gender medicine and children, sex-based rights, parental rights and education, **watched** |
 | 5 Dec 2018 | [Patientenverfügungs-Gesetz (PatVG-Novelle 2018)](https://www.parlament.gv.at/gegenstand/XXVI/I/440) | XXVI/I/440 | named on the item (Ausschussbericht) | assisted dying |
 
-## Questions on our ground (7)
+## Questions on our ground (10)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 13 Nov 2026 | [Politische Agitation durch schulfremde Organisationen während des Unterrichts und Mobilisierung von Schülern für Demonstrationen gegen das…](https://www.parlament.gv.at/gegenstand/XXVIII/J/7486) | XXVIII/J/7486 | named on the item (Schriftliche Anfrage) | religious freedom |
+| 9 Nov 2026 | [Konsequenzen der OGH-Entscheidung zum Wochengeld nach Schwangerschaftsabbruch - Frist für die Beantwortung 09.01.2027 (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7468) | XXVIII/J/7468 | named on the item (Schriftliche Anfrage) | abortion |
+| 9 Nov 2026 | [Konsequenzen der OGH-Entscheidung zum Wochengeld nach Schwangerschaftsabbruch - Frist für die Beantwortung 09.01.2027 (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7467) | XXVIII/J/7467 | named on the item (Schriftliche Anfrage) | abortion |
 | 2 Nov 2026 | [Benachteiligung christlicher Schüler und organisatorische Missstände beim Religionsunterricht an Wiener Pflichtschulen - Frist für die Bean…](https://www.parlament.gv.at/gegenstand/XXVIII/J/7447) | XXVIII/J/7447 | named on the item (Schriftliche Anfrage) | religious freedom |
 | 18 Sep 2026 | [Prognostizierte Bezieherzahlen der Familienbeihilfe per 1. Jänner 2027 aufgeschlüsselt nach Staatsbürgerschaften - Frist für die Beantwortu…](https://www.parlament.gv.at/gegenstand/XXVIII/J/6897) | XXVIII/J/6897 | named on the item (Schriftliche Anfrage) | marriage and family |
 | 25 Aug 2026 | [Bundesweite Schutzzonen vor Einrichtungen, in denen Schwangerschaftsabbrüche durchgeführt werden - Datengrundlage, konkrete Vorfälle und Au…](https://www.parlament.gv.at/gegenstand/XXVIII/J/6815) | XXVIII/J/6815 | named on the item (Schriftliche Anfrage) | abortion |

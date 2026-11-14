@@ -7,7 +7,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Length of service
 
-- Not in the service source read (it-camera, 12 October 2026: every Camera dei deputati mandate of the Republic (legislatures 1 to 19); the Senate is not read (its SPARQL refuses us)): nothing is said about this member's service.
+- Not in the service source read (it-camera, 14 November 2026: every Camera dei deputati mandate of the Republic (legislatures 1 to 19); the Senate is not read (its SPARQL refuses us)): nothing is said about this member's service.
 
 ## 5CA placement
 

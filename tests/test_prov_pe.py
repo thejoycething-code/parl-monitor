@@ -16,6 +16,7 @@ import unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
+from src import prov_store as ps  # noqa: E402
 from src.ingest import prov_pe as pe  # noqa: E402
 from src.ingest import prov_pe_hansard as ph  # noqa: E402
 
@@ -114,6 +115,28 @@ class OlderLayouts(unittest.TestCase):
         labels = {t["label"] for t in turns}
         self.assertIn("Premier King", labels)
         self.assertIn("Mr. Gallant", labels)
+
+
+class TitledKeys(unittest.TestCase):
+    def test_a_title_is_not_a_given_name(self):
+        text = ("Member and Party Constituency (District) Other Responsibilities\n"
+                "Bevan-Baker, Dr. Peter (G) New Haven-Rocky Point (17) Third Party House Leader\n")
+        m = pe.parse_cover(text)["members"][0]
+        self.assertEqual((m["key"], m["given"]), ("peter-bevan-baker", "Peter"))
+
+    def test_a_titled_key_folds_into_the_plain_one(self):
+        from src import db
+        conn = db.init_db(db.connect(":memory:"))
+        for key, given in (("dr-peter-bevan-baker", "Dr. Peter"), ("peter-bevan-baker", "Peter")):
+            ps.upsert_member(conn, "pe", key, name=given + " Bevan-Baker", surname="Bevan-Baker", given=given)
+            ps.replace_terms(conn, "pe", key, [{"legislature": 67, "party": "Green", "riding": "x"}], "hansard-cover",
+                             legislature=67)
+        conn.execute("INSERT INTO prov_speeches (prov, member_key) VALUES ('pe', 'dr-peter-bevan-baker')")
+        self.assertEqual(pe.merge_titled(conn), ["dr-peter-bevan-baker"])
+        keys = [r[0] for r in conn.execute("SELECT member_key FROM prov_members WHERE prov='pe'")]
+        self.assertEqual(keys, ["peter-bevan-baker"])
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM prov_member_terms WHERE prov='pe'").fetchone()[0], 1)
+        self.assertEqual(conn.execute("SELECT member_key FROM prov_speeches").fetchone()[0], "peter-bevan-baker")
 
 
 class Divisions(unittest.TestCase):

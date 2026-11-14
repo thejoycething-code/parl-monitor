@@ -256,6 +256,18 @@ def _json_first(raw):
     return got
 
 
+# A printed asker with co-signers after the first name (13 November 2026):
+# "Alicja Łepkowska-Gołaś and 3 other(s)" (the Sejm's interpellations, Brazil's
+# requerimentos), "Blanco y otros", "Silva e outros". The first-named member is
+# the asker; until this was stripped, 282 Polish and 58 Brazilian questions on
+# our ground matched nobody and were never read ("not on the roster").
+COSIGNERS = re.compile(r"\s+(?:and \d+ others?(?:\(s\))?|y otros|e outros|et al\.?)\s*$", re.I)
+
+
+def _first_asker(who):
+    return COSIGNERS.sub("", who).strip() if isinstance(who, str) else who
+
+
 def _display(raw):
     """A printed name, or a JSON list of names (Peru, Bolivia) joined."""
     if isinstance(raw, str) and raw.startswith("["):
@@ -305,7 +317,7 @@ class Members:
         if csv_.is_government(row.get("role")):
             return None, "government"
         member_id = _json_first(row.get("member"))
-        who = _json_first(row.get("who"))
+        who = _first_asker(_json_first(row.get("who")))
         m, how = cl.match_member(ros, who, row.get("party"), member_id)
         if m is None:
             return None, how

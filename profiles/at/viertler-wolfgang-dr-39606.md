@@ -15,7 +15,7 @@ Group spells, as the source dates them: FPÖ (25 March 2026 to now).
 
 ## 5CA placement
 
-- prostitution and trafficking (Bundesrat): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), last week; neutral (spoke, no stance)).
+- prostitution and trafficking (Bundesrat): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/at-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Votes on our ground (6)

@@ -8,7 +8,8 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (be-legislatures, 17 October 2026: the Chamber's member list of each legislature from the 48th; no seat dates): nothing is said about this member's service.
+- **Terms in the source:** legislature 48; legislature 54 (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** the Chamber's member list of each legislature from the 48th; no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 

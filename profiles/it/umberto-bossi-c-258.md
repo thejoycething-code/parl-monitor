@@ -7,11 +7,7 @@ Italy, Camera dei deputati. From the parliamentary monitor's store; positions ar
 
 ## Length of service
 
-- **Last period ended:** 19 March 2026
-- **Periods:** 10 October 2022 to 19 March 2026 (Camera dei deputati; legislature 19); 22 April 2008 to 22 March 2018 (Camera dei deputati; legislature 16, 17); 21 April 2006 to 28 April 2006 (Camera dei deputati; legislature 15); 17 April 1992 to 19 July 2004 (Camera dei deputati; legislature 11, 12, 13, 14)
-- **What the source covers:** every Camera dei deputati mandate of the Republic (legislatures 1 to 19); the Senate is not read (its SPARQL refuses us). Service outside it is not in it, and nothing here says whether this is a first term.
-
-Group spells, as the source dates them: LEGA NORD (30 April 1992 to 14 April 1994); LEGA NORD (21 April 1994 to 8 May 1996); LEGA PADANIA (15 May 1996 to 29 May 2001); LEGA NORD PADANIA (4 June 2001 to 19 July 2004); LEGA NORD PADANIA (5 May 2008 to 14 March 2013); LEGA NORD E AUTONOMIE (19 March 2013 to 22 March 2018); LEGA - SALVINI PREMIER (18 October 2022 to 19 March 2026).
+- Not in the service source read (it-camera, 14 November 2026: every Camera dei deputati mandate of the Republic (legislatures 1 to 19); the Senate is not read (its SPARQL refuses us)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -19,12 +15,12 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LEGA (first 23 November 2022, last 11 March 2026).
+- Recorded at votes in the store: LEGA (first 10 November 2022, last 11 March 2026).
 
-## Votes on our ground (373)
+## Votes on our ground (392)
 
-Recorded positions (373): “absent” 373.
-By area (every vote): abortion: “absent” 16; assisted dying: “absent” 11; sex-based rights: “absent” 131; parental rights and education: “absent” 82; free speech and civil liberties: “absent” 22; religious freedom: “absent” 13; marriage and family: “absent” 66; surrogacy and embryology: “absent” 45; prostitution and trafficking: “absent” 20.
+Recorded positions (392): “absent” 392.
+By area (every vote): abortion: “absent” 16; assisted dying: “absent” 18; gender medicine and children: “absent” 1; sex-based rights: “absent” 131; parental rights and education: “absent” 90; free speech and civil liberties: “absent” 24; religious freedom: “absent” 13; marriage and family: “absent” 74; surrogacy and embryology: “absent” 45; prostitution and trafficking: “absent” 22.
 
 The latest 20:
 
@@ -51,13 +47,13 @@ The latest 20:
 | 11 Dec 2025 | absent | LEGA (at the vote) | MOZ 1-524 - Votazione · bill's areas | free speech and civil liberties, tier 1 |
 | 11 Dec 2025 | absent | LEGA (at the vote) | MOZ 1-519 NF - Votazione · bill's areas | free speech and civil liberties, tier 1 |
 
-353 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+372 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 0 of 1936 recorded vote(s) (1936 absent), 2025-11-05 to 2026-03-11.
+- **Plenary votes** (derived): cast a vote in 0 of 1899 recorded vote(s) (1899 absent), 2025-11-12 to 2026-03-11.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-05. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -70,11 +70,12 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (7)
+## Declared interests (8)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 | Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 (von 4.001 bis 8.000 Euro) für 2024 |  | 3 (von 4.001 bis 8.000 Euro) | 2024-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Arbeiterheim Floridsdorf reg.Gen.m.b.H. | Mitglied des Vorstands (ab 28.08.2026) | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Förderverein der Volkshochschule Floridsdorf | Vorstandsmitglied (ab 20.11.2025) | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Naturfreunde Österreich, Ortsgruppe Floridsdorf | Vorsitzender | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Floridsdorf | Vorstandsmitglied (bis 17.03.2025) | keine Vermögensvorteile |  |
@@ -82,7 +83,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Floridsdorf-Sektion 29 (Großfeldsiedlung) | stellvertretender Vorsitzender | keine Vermögensvorteile |  |
 | Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Allgemeine Wirtschaftsholding Beteiligungsgesellschaft m.b.H. (A.W.H.) | Projektleiter (bis 31.12.2024) | Vermögensvorteile (lit. a) |  |
 
-From the declaration lodged with the the register on 16 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+From the declaration lodged with the the register on 11 November 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
 
 The register's own words; nothing here is a judgement of the interest.
 

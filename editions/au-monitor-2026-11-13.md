@@ -216,12 +216,19 @@ _...and 31 more._
 
 *None on our ground.*
 
-#### Before the state parliaments (7)
+#### Before the state parliaments (14)
 
 *Bills and motions on our ground that the sources still list as before Parliament, newest stage first, state by state. Tasmania's titles carry no stage and are left out.*
 
 - **NSW** [Education Legislation Amendment (Parental Rights) Bill 2026](https://www.parliament.nsw.gov.au/bills/Pages/bill-details.aspx?pk=18918): Second Reading Speech (2026-06-03). *Areas: Parental rights education.*
 - **NSW** [Crimes Amendment (Deepfake Sexual Material) Bill 2025](https://www.parliament.nsw.gov.au/bills/Pages/bill-details.aspx?pk=18782): Second Reading Speech (2025-08-08). *Areas: Free speech, privacy and civil liberties.*
+- **NSW** [Conversion Practices Prohibition Bill 2023](https://www.parliament.nsw.gov.au/bills/Pages/bill-details.aspx?pk=18461): Second Reading Speech (2023-08-24). *Areas: Conversion practices.*
+- **NSW** [Anti-Discrimination Amendment (Sex Workers) Bill 2020](https://www.parliament.nsw.gov.au/bills/Pages/bill-details.aspx?pk=3774): Second Reading Debate (2021-11-24). *Areas: Prostitution, trafficking and sexual exploitation.*
+- **NSW** [Abortion Law Reform (Sex Selection Prohibition) Amendment Bill 2021](https://www.parliament.nsw.gov.au/bills/Pages/bill-details.aspx?pk=3934): Second Reading Speech (2021-11-17). *Areas: Abortion.*
+- **NSW** [Anti-Discrimination Amendment (Religious Vilification) Bill 2021](https://www.parliament.nsw.gov.au/bills/Pages/bill-details.aspx?pk=3869): Second Reading Debate (2021-11-12). *Areas: Free speech, privacy and civil liberties.*
+- **NSW** [Education Legislation Amendment (Parental Rights) Bill 2020](https://www.parliament.nsw.gov.au/bills/Pages/bill-details.aspx?pk=3776): Second Reading Speech (2020-08-05). *Areas: Parental rights education.*
+- **NSW** [Child Protection (Nicole's Law) Bill 2019](https://www.parliament.nsw.gov.au/bills/Pages/bill-details.aspx?pk=3685): Second Reading Debate (2020-06-03). *Areas: Parental rights education.*
+- **NSW** [Voluntary Assisted Dying Bill 2017](https://www.parliament.nsw.gov.au/bills/Pages/bill-details.aspx?pk=3422): Second Reading Debate (2017-11-16). *Areas: Assisted dying.*
 - **SA** [Correctional Services (Transgender Prisoners - Female Prisons) Amendment](https://salt.parliament.sa.gov.au/bill/5699): Adj 2nd Reading; introduced by Hon S L Game (Hon S L Game (MLC)). *Areas: Sex based rights.*
 - **SA** [Criminal Procedure (Child Protection Restraining Orders) Amendment](https://salt.parliament.sa.gov.au/bill/5672): Passed in LC; introduced by Deputy Premier (Hon K J Maher (MLC)). *Areas: Parental rights education.*
 - **SA** [Termination of Pregnancy (Restrictions on Terminations After 24 Weeks and 6 Days) Amendment](https://salt.parliament.sa.gov.au/bill/5632): Passed in LC with amendments; introduced by Hon S L Game (Hon S L Game (MLC)). *Areas: Abortion.*
@@ -230,7 +237,7 @@ _...and 31 more._
 
 #### State coverage
 
-- **Collected:** 748 bills and motions across the eight (22 on our ground), 314 Acts, 1189 divisions with every member's vote (NSW 768, Vic 267, Qld 51, SA 60, Tas 37, ACT 6) from 429 House sitting days' records. NSW read 2026-11-13; Vic read 2026-11-13; Qld read 2026-11-13; SA read 2026-11-13; WA read 2026-11-13; Tas read 2026-11-13 (empty); ACT read 2026-11-13; NT read 2026-11-13.
+- **Collected:** 1597 bills and motions across the eight (44 on our ground), 314 Acts, 5109 divisions with every member's vote (NSW 4688, Vic 267, Qld 51, SA 60, Tas 37, ACT 6) from 1895 House sitting days' records. NSW read 2026-11-13; Vic read 2026-11-13; Qld read 2026-11-13; SA read 2026-11-13; WA read 2026-11-13; Tas read 2026-11-13 (empty); ACT read 2026-11-13; NT read 2026-11-13.
 - **Blocked:** every parliament's own website except Victoria's and South Australia's refuses our collectors with a bot challenge (Cloudflare: New South Wales, Tasmania, the ACT, the Northern Territory; Azure WAF: Queensland, Western Australia), from GitHub's runners as from the laptop, as do South Australia's Hansard search and the NSW and SA legislation registers. Divisions come from other official hosts: NSW's Hansard API, Victoria's and South Australia's Votes and Proceedings and Minutes, Tasmania's Hansard search engine, the ACT's Hansard site. None for Queensland, Western Australia or the Northern Territory, whose every record of a division is behind the challenges. Queensland bills read 'introduced' until passed or an Act of their name appears; Western Australia shows Acts only; Tasmania names its bills without a stage; the ACT shows only what its register listed in the last seven days.
 
 ### Coverage
@@ -240,11 +247,11 @@ _...and 31 more._
 - Sitting days: no published calendar read for the Senate's calendar and business (aph.gov.au refuses our collectors; the Senate's days shown are the Federal Register's disallowance clocks; the House's are its own, from HouseLive), so the line leaves it out.
 - Big dates are rows the free session judge scored 3 (0 of 4 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - **Secondary legislation:** Federal Register of Legislation (disallowance list and scrutiny record): read 2026-11-13, 305 in the window, 1 on our ground.
-- **Collected:** 288 bills of the 48th Parliament (21 on our ground, 154 became Acts), 2064 House and 6875 Senate divisions with every member's vote and the Senate's pairs, from 1751 Hansard sitting-day files. Last pull: 2026-11-13.
+- **Collected:** 288 bills of the 48th Parliament (21 on our ground, 154 became Acts), 3452 House and 6875 Senate divisions with every member's vote and the Senate's pairs, from 2092 Hansard sitting-day files. Last pull: 2026-11-13.
 - **Blocked:** aph.gov.au and ParlInfo refuse our collectors (an Azure WAF block page on every request). So this edition has no bill texts, explanatory memoranda, bills digests or sponsors, no amendment sheets (committee-stage amendments read "bill only"), no Votes and Proceedings or Journals of the Senate, no Senate sitting calendar (the Senate's days in this edition are the Federal Register of Legislation's disallowance clock), no Senate Notice Paper or Order of Business, no Senate estimates, no committee inquiries or submissions, and no open e-petitions (petitions are collected once presented, from the Hansard). Divisions and bill stages come from the OpenAustralia Foundation's parse of the official Hansard; Acts from the Federal Register of Legislation.
 - **Debates:** 6159 speech(es) and motion(s) on our ground from 2092 Hansard day file(s) read for debates (the speeches themselves are never stored).
 - **Petitions:** 616 petition(s) presented to the House or tabled in the Senate and 141 ministerial response(s), from 71 Hansard day(s) read (the official Hansard XML, tools/au_petitions.py).
-- **States and territories:** 748 bills and motions and 314 Acts from the eight state and territory sources (tools/au_states.py); what each answered and what is blocked is under State coverage above.
+- **States and territories:** 1597 bills and motions and 314 Acts from the eight state and territory sources (tools/au_states.py); what each answered and what is blocked is under State coverage above.
 - **Not yet collected:** the High Court.
 - **Migration** is matched and stored but not shown, as in every edition here.
 - Specification and decisions: [docs/australia-scope.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/australia-scope.md).

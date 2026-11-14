@@ -317,6 +317,29 @@ REFUSALS_TO_CLOSE = 3
 REFUSAL_STATUS = frozenset({401, 403, 429})
 BREAKER_ENV = "PM_HOST_BREAKER"
 
+# BREAKER SCOPES (13 November 2026). A keyed API that shares its host with
+# public pages gets a breaker of its own, so a refused key closes the API and
+# nothing else. Hungary's W-API answers HTTP 401 to our access code since 4
+# November while the rest of www.parlament.hu (papers' PDFs, member pages)
+# answers the Mac Mini normally; the 11 November run closed the whole host
+# after three W-API refusals and lost the 29 amendment PDFs with it. A URL
+# under a listed prefix counts and is closed under '<host><prefix>'; every
+# other URL on the host keeps the host's own breaker.
+BREAKER_SCOPES = {
+    "www.parlament.hu": ("/cgi-bin/web-api-pub/",),
+}
+
+
+def breaker_key(url):
+    """The breaker a URL counts under: its host, or '<host><prefix>' when the
+    path is under one of the host's BREAKER_SCOPES."""
+    parts = urlsplit(url)
+    host = parts.netloc
+    for prefix in BREAKER_SCOPES.get(host.lower(), ()):
+        if parts.path.startswith(prefix):
+            return host + prefix
+    return host
+
 
 # PACING FOR THE HISTORY BACKFILL (23 October 2026: Chris, "backfill everyone
 # back to 2010"). tools/history_backfill.py runs the existing collectors as
@@ -922,7 +945,7 @@ class HttpClient:
         return raw.decode("utf-8", errors="replace")
 
     def get_bytes(self, url, feed, slug, timeout=None, first_bytes=None, archive=True,
-                  headers=None):
+                  headers=None, last_bytes=None):
         """Fetch and archive a response, returning the raw bytes.
 
         first_bytes issues a Range request. docs.un.org honours it (206 with
@@ -933,6 +956,14 @@ class HttpClient:
         is not provenance, and writing it under the document's slug would
         overwrite a real copy with a stub. archive=False for large documents
         whose URL is the provenance (a 2010 Canada Gazette issue is 1-2 MB).
+
+        last_bytes (13 November 2026) asks for the file's LAST n bytes
+        ("bytes=-n"), throttled and not archived like first_bytes. A PDF keeps
+        its page tree and cross-reference table at the end, so the first
+        256 KB plus the last 512 KB of a Gaceta del Congreso issue is enough
+        for pypdf to read page 1 (tools/co_gaceta.py), whatever the file's
+        size (0.3 to 130 MB). A server that ignores Range sends the whole
+        file with a 200, which is still a correct answer.
         """
         if headers:
             # A KEYED request (9 October 2026: Congress.gov's X-Api-Key). The
@@ -941,16 +972,18 @@ class HttpClient:
             # because the archive is published and the URL is the provenance.
             return self._request_with_retries(
                 url, feed, slug, timeout or self.default_timeout, extra_headers=headers)
-        if first_bytes:
+        if first_bytes or last_bytes:
             # Throttled like every other request (13 October 2026, additive):
             # a ranged check on legnb.ca must wait out its 10 s Crawl-delay too.
+            spec = ("bytes=0-{0}".format(int(first_bytes) - 1) if first_bytes
+                    else "bytes=-{0}".format(int(last_bytes)))
             state = self._host_state(urlsplit(url).netloc)
             with state.semaphore:
                 self._breaker_check(url, feed, slug)
                 self._throttle(state)
                 return self._request_with_retries(
                     url, feed, slug, timeout or self.default_timeout,
-                    extra_headers={"Range": "bytes=0-{0}".format(int(first_bytes) - 1)})
+                    extra_headers={"Range": spec})
         return self._fetch(url, feed, slug, timeout, archive=archive)
 
     def post_json(self, url, body, feed, slug, headers=None, timeout=None):
@@ -1121,12 +1154,12 @@ class HttpClient:
         """Count a request to a closed host that a wrapper refused before it
         reached this client (src/robots_guard: a host whose robots.txt
         refused us), so the run's one line counts it too."""
-        host = urlsplit(url).netloc
+        host = breaker_key(url)
         if self.host_closed(host):
             self._breaker(host).skipped += 1
 
     def _breaker_check(self, url, feed, slug):
-        host = urlsplit(url).netloc
+        host = breaker_key(url)
         why = self.host_closed(host)
         if why:
             self._breaker(host).skipped += 1
@@ -1136,7 +1169,7 @@ class HttpClient:
     def _breaker_count(self, url, exc):
         """Count one request's outcome: a refusal adds to the host's run of
         refusals and closes it at refusals_to_close; anything else resets."""
-        host = urlsplit(url).netloc
+        host = breaker_key(url)
         b = self._breaker(host)
         status = refusal_status(exc) if exc is not None else None
         shared = self.__dict__.get("_breaker_file")

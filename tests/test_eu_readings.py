@@ -208,15 +208,16 @@ class AbsenceRuleTests(unittest.TestCase):
     def test_placed_on_the_strongest_most_recent_act_not_a_tally(self):
         # 28 October 2026 (Chris, "move first, then sign"): readings5ca.place().
         # 'Sat, skipped' voted with us on A and D, against on C: a tally made
-        # them "-"; now their most recent signed vote decides, flagged mixed.
+        # them "-"; 13 November 2026 the majority of their signed votes decides
+        # again, but a mixed record is never ++, so "+", flagged mixed.
         divisions = [{"vote_id": "A", "short": "a", "our_side": "favor", "date": "2026-07-09"},
                      {"vote_id": "D", "short": "d", "our_side": "favor", "date": "2026-09-16"},
                      {"vote_id": "C", "short": "c", "our_side": "favor", "date": "2026-09-17"}]
         rows = {r["name"]: r for r in fca.placements(self.store(), divisions)}
         mixed = rows["Sat, skipped"]
-        self.assertEqual(mixed["column"], "-", "a mixed record is + or -, never -- (Chris, 28 October 2026)")
+        self.assertEqual(mixed["column"], "+", "a mixed record is + or -, by the majority of votes")
         self.assertTrue(mixed["comments"].startswith("MIXED RECORD: with us on a, d; against us on c"))
-        self.assertIn("most recent, c (2026-09-17)", mixed["comments"])
+        self.assertIn("majority of votes; latest on that side d (2026-09-16)", mixed["comments"])
         one = [{"vote_id": "A", "short": "a", "our_side": "favor", "date": "2026-07-09"}]
         rows = {r["name"]: r for r in fca.placements(self.store(), one)}
         self.assertEqual(rows["Voted both"]["column"], "++", "one signed decisive vote places at ++")
@@ -228,8 +229,10 @@ class AbsenceRuleTests(unittest.TestCase):
         same_day = [{"vote_id": "D", "short": "d", "our_side": "against", "date": "2026-09-17"},
                     {"vote_id": "C", "short": "c", "our_side": "against", "date": "2026-09-17"}]
         rows = {r["name"]: r for r in fca.placements(self.store(), same_day)}
-        self.assertEqual(rows["Sat, skipped"]["column"], "+")
-        self.assertIn("most recent, c (2026-09-17)", rows["Sat, skipped"]["comments"])
+        # One vote each way is an even split: 0 (Chris, 13 November 2026:
+        # "mixed (0) is also a score").
+        self.assertEqual(rows["Sat, skipped"]["column"], "0")
+        self.assertIn("Split evenly, so 0", rows["Sat, skipped"]["comments"])
 
 
 if __name__ == "__main__":

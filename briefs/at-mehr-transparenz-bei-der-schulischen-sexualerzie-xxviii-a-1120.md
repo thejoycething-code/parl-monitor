@@ -35,13 +35,13 @@ Family & Education
 
 What: Mehr Transparenz bei der schulischen Sexualerziehung (FPÖ). Who: [CAMPAIGNER: who brought it]. The decision lies with the Nationalrat. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-10-15). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 56 with us, 126 against, 1 undecided or with no record (Nationalrat). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 88 with us, 71 against, 24 undecided or with no record (Nationalrat). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Mehr Transparenz bei der schulischen Sexualerziehung (FPÖ) (XXVIII/A/1120)
 - Who: [CAMPAIGNER: who brought it]; Nationalrat
 - Stage: ? (2026-10-15)
 - Next date: none published
-- 5CA summary: 56 with us, 126 against, 1 undecided or with no record (Nationalrat).
+- 5CA summary: 88 with us, 71 against, 24 undecided or with no record (Nationalrat).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Nationalrat (Abgeordneten).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 1; allies (++): 56; firm opponents (--): 126, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 56; allies (++): 56; firm opponents (--): 71, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 1; alli
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 56 with us, 126 against, 1 undecided or with no record (Nationalrat).
+1. **Vote arithmetic:** 88 with us, 71 against, 24 undecided or with no record (Nationalrat).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Nationalrat): ++ x56  + x0  0 x1  - x0  -- x126. Targets (Y): 1. The sheet is beside this file: at-mehr-transparenz-bei-der-schulischen-sexualerzie-xxviii-a-1120-5ca.csv.
+Five Column Analysis (Nationalrat): ++ x56  + x32  0 x24  - x0  -- x71. Targets (Y): 56. The sheet is beside this file: at-mehr-transparenz-bei-der-schulischen-sexualerzie-xxviii-a-1120-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -178,3 +178,4 @@ Changelog:
 - 2026-10-17 tools/country_briefs.py drafted every cell
 - 2026-10-21 tools/country_briefs.py refreshed by the builder
 - 2026-10-31 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

@@ -25,7 +25,7 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 Recorded positions (183): “yes” 116, “no” 60, “abstain” 7.
 By area (every vote): abortion: “no” 14, “yes” 12; assisted dying: “yes” 19, “no” 15, “abstain” 4; gender medicine and children: “no” 4, “yes” 2; conversion practices: “yes” 1; sex-based rights: “yes” 19, “no” 17; parental rights and education: “yes” 4, “no” 2; free speech and civil liberties: “yes” 3, “no” 2, “abstain” 1; religious freedom: “no” 9, “yes” 5; marriage and family: “yes” 34, “no” 5, “abstain” 2; surrogacy and embryology: “yes” 6, “no” 3, “abstain” 1; prostitution and trafficking: “yes” 12, “no” 1; organ donation: “yes” 8, “no” 3.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 2, against us 5 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 2, against us 6 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -35,7 +35,7 @@ The latest 20:
 | 25 Jun 2026 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp houdende de eerste aanpassing van de Algemene uitgavenbegroting voor het begrotings…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) | prostitution and trafficking |
 | 11 Jun 2026 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/56/ip127x.html) | marriage and family |
 | 4 Jun 2026 | yes | cd&v (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, teneinde de uitsluiting van de poging tot zelfdoding o…](https://www.lachambre.be/doc/PCRI/html/56/ip124x.html) | assisted dying |
-| 21 May 2026 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de politieke, veiligheids- en humanitaire situatie in Libanon (1514/1-3)…](https://www.lachambre.be/doc/PCRI/html/56/ip118x.html) | religious freedom |
+| 21 May 2026 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de politieke, veiligheids- en humanitaire situatie in Libanon (1514/1-3)…](https://www.lachambre.be/doc/PCRI/html/56/ip118x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 12 Mar 2026 | yes | cd&v (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van daders van seksuele mi…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
@@ -54,10 +54,11 @@ The latest 20:
 
 163 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (55)
+## Bills and items on our ground they authored or introduced (56)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 12 Nov 2026 | [Proposition de loi visant à accroître la flexibilité du congé parental d'accueil et du congé d'adoption.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1894) | 56/1894 | author | marriage and family |
 | 21 Sep 2026 | [Proposition de loi relative à la prolongation du congé de naissance pour les pères ou les coparents en cas d'hospitalisation de l'enfant.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1753) | 56/1753 | author | marriage and family |
 | 21 Sep 2026 | [Proposition de loi modifiant la loi relative aux contrats de travail en ce qui concerne le droit aux congés de naissance en cas de naissanc…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1749) | 56/1749 | author | marriage and family |
 | 18 Sep 2026 | [Proposition de loi octroyant le droit au congé parental jusqu'à ce que l'enfant ait atteint l'âge de 18 ans.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1746) | 56/1746 | author | marriage and family |
@@ -77,9 +78,8 @@ The latest 20:
 | 14 Jul 2020 | [Proposition de loi octroyant le droit au congé parental jusqu'à ce que l'enfant ait atteint l'âge de 18 ans.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=1450) | 55/1450 | author | marriage and family |
 | 14 May 2020 | [Proposition de loi accordant le droit au congé parental aux parents d'accueil dans le cadre du placement familial de longue durée.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=1255) | 55/1255 | author | marriage and family |
 | 22 Oct 2019 | [Proposition de loi complétant le Code pénal par des dispositions relatives à la commercialisation de la maternité de substitution et à la m…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=0666) | 55/666 | author | surrogacy and embryology |
-| 11 Sep 2019 | [Proposition de loi modifiant la loi du 6 juillet 2007 relative à la procréation médicalement assistée et à la destination des embryons surn…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=0310) | 55/310 | author | surrogacy and embryology |
 
-35 earlier item(s) are in the store.
+36 earlier item(s) are in the store.
 
 ## Committees and groups (9)
 

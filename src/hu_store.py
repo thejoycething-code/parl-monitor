@@ -372,7 +372,9 @@ def is_wapi(source):
 # 20 October 2026, and the store's (POSITIONS above, karzat's codes).
 WAPI_POSITIONS = {"igen": "igen", "nem": "nem", "tart.": "tartozkodott",
                   "tartózkodik": "tartozkodott", "tartózkodott": "tartozkodott",
-                  "jelen, nem szav.": "jelen_nem_szavazott", "nem szav.": "nem_szavazott",
+                  "tartózkodás": "tartozkodott",
+                  "jelen, nem szav.": "jelen_nem_szavazott",
+                  "jelen, nem szavazott": "jelen_nem_szavazott", "nem szav.": "nem_szavazott",
                   "nem szavazott": "nem_szavazott",
                   "előre bejelentett hiányzó": "bejelentett_hianyzo",
                   "ig.távol": "igazoltan_tavol", "igazoltan távol": "igazoltan_tavol"}

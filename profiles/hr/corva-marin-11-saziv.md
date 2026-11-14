@@ -9,8 +9,9 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
+- **Serving since:** at least 25 June 2026 (Sabor; saziv 11; NZ; the current unbroken run of periods, as the source dates them)
 - **Terms in the source:** saziv 11, NZ (the source says which terms the member sat in, not when they took or left the seat)
-- **What the source covers:** the 10th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+- **What the source covers:** the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
@@ -18,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- Nezavisni: 25 June 2026 to 25 June 2026 (the Sabor's transcripts, seen in debate 1 time(s))
+- Nezavisni: 25 June 2026 to 11 November 2026 (the Sabor's transcripts, seen in debate 2 time(s))
 
 ## Votes on our ground (1)
 
@@ -29,7 +30,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 25 Sep 2026 | for | NZ (as listed, not at the vote) | [PRIJEDLOG ZAKONA O DOPUNI ZAKONA O ODGOJU I OBRAZOVANJU U OSNOVNOJ I SREDNJOJ ŠKOLI, prvo čitanje, P.Z. br. 236 - predlagatelj: Klub zastup…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopuni-zakona-o-odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-37?t=161379&tid=214631) · question put: a conclusion not to accept the bill, so 'for' was to reject it | parental rights and education, tier 2 |
+| 25 Sep 2026 | for | Nezavisni (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O DOPUNI ZAKONA O ODGOJU I OBRAZOVANJU U OSNOVNOJ I SREDNJOJ ŠKOLI, prvo čitanje, P.Z. br. 236 - predlagatelj: Klub zastup…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopuni-zakona-o-odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-37?t=161379&tid=214631) · question put: a conclusion not to accept the bill, so 'for' was to reject it | parental rights and education, tier 2 |
 
 ## Committees and groups (2)
 

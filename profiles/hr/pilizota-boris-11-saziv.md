@@ -9,7 +9,9 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
-- Not in the service source read (hr-sazivi, 17 October 2026: the 10th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates): nothing is said about this member's service.
+- **Serving since:** at least 16 May 2024 (Sabor; saziv 11; NZ; the current unbroken run of periods, as the source dates them)
+- **Terms in the source:** saziv 11, NZ (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 

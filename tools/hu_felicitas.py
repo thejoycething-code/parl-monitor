@@ -1,0 +1,287 @@
+"""Hungary: recorded votes and members' positions from the Országgyűlés's
+public website while the W-API refuses our access code (13 November 2026).
+
+    python3 tools/hu_felicitas.py                       # the weekly step
+    python3 tools/hu_felicitas.py --since 2026-10-19    # from this date
+    python3 tools/hu_felicitas.py --budget-seconds 600
+
+The W-API (tools/hu_rollcalls.py) has answered HTTP 401 since 4 November
+2026. This step reads the same record from the JSON service behind the
+site's votes page (src/hu_felicitas.py): every vote from the last fully read
+sitting day (less RECHECK_DAYS) to today, and for each vote the store lacks,
+or holds without positions, every member's position (one call: yes, no,
+abstain, present not voting, not voting, absence announced in advance).
+
+It only fills. A vote the W-API already stored with its positions is left as
+it is: the W-API's record is richer (absences, the split by group). Votes
+stored here carry source = 'felicitas' and positions_read = 1 once the list
+is whole and its yes, no and abstain counts match the vote's tally; their
+group tallies count each of the six positions and the group's total.
+When the W-API answers again its upsert takes the row over and re-reads the
+positions (tools/hu_rollcalls.store_division).
+
+Members are keyed on the record's own id (kepviseloId, the W-API's p_azon);
+an id the store does not hold is added as a member from the record's name; a
+row with no id is joined by name, else kept as 'hu-name:<name>' and reported,
+never guessed. A position word the store does not know is kept verbatim and
+reported. Secret ballots and quorum calls have no names.
+
+Requests: the site's own queries, POST with a JSON body, at least 2 s apart,
+through the robots-guarded client (robots.txt allows everything), archived.
+Exit 3 when gaps were recorded, as the other collectors.
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime
+import json
+import os
+import sys
+import time
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+from src import db, drain, hu_felicitas, hu_store  # noqa: E402
+import hu_rollcalls  # noqa: E402
+
+SOURCE = "felicitas"
+FEED = hu_felicitas.FEED
+BUDGET_S = 600
+RECHECK_DAYS = 14
+NAME = "the Országgyűlés's public votes pages (www.parlament.hu/web/guest/szavazasok)"
+ATTRIBUTION = "From the Országgyűlés's own record, through its public votes pages (www.parlament.hu)"
+
+
+# A group's tally: every position the site lists (src/hu_store.POSITIONS).
+GROUP_POSITIONS = ("igen", "nem", "tartozkodott", "jelen_nem_szavazott", "nem_szavazott",
+                   "bejelentett_hianyzo")
+
+
+def _gap(conn, today, detail):
+    db.record_gap(conn, FEED, detail, today)
+
+
+def start_date(conn, since=None):
+    """The first day to read: `since`, else RECHECK_DAYS before the last day
+    whose votes all carry positions, else the term's first day."""
+    if since:
+        return since
+    row = conn.execute("SELECT MAX(date) FROM hu_divisions WHERE COALESCE(positions_read, 0) = 1 "
+                       "AND date >= ?", (hu_felicitas.TERM_START,)).fetchone()
+    if not row or not row[0]:
+        return hu_felicitas.TERM_START
+    d = datetime.date.fromisoformat(row[0]) - datetime.timedelta(days=RECHECK_DAYS)
+    return max(d.isoformat(), hu_felicitas.TERM_START)
+
+
+def stored_key(conn, v):
+    """The key the store already holds this vote under: its own, or one a few
+    hours away on the same day with the same motion and tally (a clock offset
+    the reader has not seen measured). (key, hours off) or (None, None)."""
+    motion = (v["motions"] or [{}])[0].get("iromany")
+    for ts, date, time_ in conn.execute(
+            "SELECT vote_ts, date, time FROM hu_divisions WHERE date = ? AND yes IS ? AND no IS ? "
+            "AND abstain IS ? AND COALESCE(motion, '') = ?",
+            (v["date"], v["yes"], v["no"], v["abstain"], motion or "")).fetchall():
+        if ts == v["ts"]:
+            return ts, 0
+        try:
+            a = datetime.datetime.strptime(v["ts"], "%Y.%m.%d.%H:%M:%S")
+            b = datetime.datetime.strptime(ts, "%Y.%m.%d.%H:%M:%S")
+        except ValueError:
+            continue
+        off = (b - a).total_seconds() / 3600.0
+        if abs(off) <= 3 and abs(off - round(off)) < 0.01:
+            return ts, int(round(off))
+    return None, None
+
+
+def izon_map(conn, votes):
+    """{izon: paper key}: the store's, plus the papers the votes name themselves
+    ('T/961' makes '961/2' a sub-document of T/961)."""
+    out = hu_rollcalls.by_izon(conn)
+    for v in votes:
+        for m in v["motions"]:
+            key = m.get("iromany") or ""
+            if "/" in key and key[0].isalpha():
+                out.setdefault(key.split("/", 1)[1], key)
+    return out
+
+
+def store_vote(conn, v, tax, wl, today, izon):
+    hu_rollcalls.store_division(conn, v, tax, wl, today, izon, source=SOURCE)
+
+
+def store_positions(conn, ts, voters, index, today, complete=True):
+    """Replace a vote's positions with the site's lists. Returns (stored,
+    unplaced names, group tallies)."""
+    known = {r[0]: r[1] for r in conn.execute("SELECT member_id, name FROM hu_members")}
+    rows, unplaced, groups = [], [], {}
+    for pid, name, faction, position in voters:
+        # The record's own id is the W-API's p_azon: kept even for a member the
+        # store does not hold yet (a new member, read while the W-API's
+        # members list is refused), who is added from the record's name.
+        mid = pid or index.get(hu_rollcalls.name_key(name))
+        if not mid:
+            mid = "hu-name:" + name
+            unplaced.append(name)
+        elif mid not in known:
+            conn.execute("INSERT OR IGNORE INTO hu_members (member_id, name, faction, source, "
+                         "as_of, first_seen, last_seen) VALUES (?,?,?,?,?,?,?)",
+                         (mid, name, faction, SOURCE, today, today, today))
+            known[mid] = name
+        stored = known.get(mid) or getattr(index, "names", {}).get(mid) or name
+        rows.append((ts, mid, stored, faction, position, SOURCE, today))
+        g = groups.setdefault(faction or "", dict({"faction": faction, "osszesen": 0},
+                                                  **{p: 0 for p in GROUP_POSITIONS}))
+        g[position] = g.get(position, 0) + 1
+        g["osszesen"] += 1
+    conn.execute("DELETE FROM hu_votes WHERE vote_ts = ?", (ts,))
+    conn.executemany("INSERT OR REPLACE INTO hu_votes (vote_ts, member_id, name, faction, position, "
+                     "source, as_of) VALUES (?,?,?,?,?,?,?)", rows)
+    tallies = sorted(groups.values(), key=lambda g: -g["osszesen"])
+    # positions_read stays 0 while a list fell short of its tally, so the vote
+    # is asked again while it is inside the window (RECHECK_DAYS).
+    conn.execute("UPDATE hu_divisions SET positions_read = ?, group_tallies = ? WHERE vote_ts = ?",
+                 (1 if complete else 0, json.dumps(tallies, ensure_ascii=False), ts))
+    return len(rows), unplaced, tallies
+
+
+def needs_positions(conn, ts):
+    row = conn.execute("SELECT COALESCE(positions_read, 0), secret, kind FROM hu_divisions "
+                       "WHERE vote_ts = ?", (ts,)).fetchone()
+    return bool(row) and not row[0] and not row[1] and row[2] == "dontes"
+
+
+def run(conn, site, today, budget, tax, wl, since=None, until=None, log=print):
+    s = {"listed": 0, "new": 0, "kept": 0, "positions_read": 0, "positions": 0, "gaps": 0,
+         "unplaced": set(), "offsets": {}, "mismatch": 0, "left": 0}
+    from src.http import FetchError
+
+    def gap(detail):
+        s["gaps"] += 1
+        _gap(conn, today, detail)
+
+    first = start_date(conn, since)
+    last = until or today
+    try:
+        listed = site.votes(first, last, today)
+    except (FetchError, ValueError) as exc:
+        gap("felicitas vote list {0} to {1} failed: {2}".format(first, last, exc))
+        return s
+    votes = [v for v in (hu_felicitas.parse_vote(d) for d in listed) if v]
+    s["listed"] = len(votes)
+    izon = izon_map(conn, votes)
+    index = hu_rollcalls.member_index(conn)
+    for v in votes:
+        key, off = stored_key(conn, v)
+        if key is not None:
+            s["offsets"][off] = s["offsets"].get(off, 0) + 1
+            v["ts"] = key
+            src = conn.execute("SELECT source FROM hu_divisions WHERE vote_ts = ?",
+                               (key,)).fetchone()[0]
+            if src != SOURCE:
+                s["kept"] += 1          # the W-API's (or karzat's) row stands
+            else:
+                store_vote(conn, v, tax, wl, today, izon)
+        else:
+            store_vote(conn, v, tax, wl, today, izon)
+            s["new"] += 1
+        conn.commit()
+        if not needs_positions(conn, v["ts"]):
+            continue
+        if budget.exhausted():
+            s["left"] += 1
+            continue
+        try:
+            got, size = site.voters(v["felicitas_id"])
+        except (FetchError, ValueError) as exc:
+            gap("felicitas voters {0} ({1}) failed: {2}".format(v["ts"], v["felicitas_id"], exc))
+            continue
+        voters = [(pid, name, faction, hu_store.wapi_position(word))
+                  for pid, name, faction, word in got]
+        if not voters:
+            # an empty list never replaces positions the store holds
+            gap("felicitas {0}: no members listed".format(v["ts"]))
+            continue
+        complete = size is None or size == len(voters)
+        if not complete:
+            gap("felicitas {0}: {1} of {2} member(s) listed".format(v["ts"], len(voters), size))
+        unknown = sorted({p for _, _, _, p in voters if p not in hu_store.POSITIONS.values()})
+        if unknown:
+            gap("felicitas {0}: unknown position word(s) {1}".format(v["ts"], ", ".join(unknown)))
+        for position, field in hu_felicitas.TALLIED:
+            listed = sum(1 for _, _, _, p in voters if p == position)
+            if v.get(field) is not None and listed != v[field]:
+                complete = False
+                s["mismatch"] += 1
+                gap("felicitas {0} {1}: {2} name(s) listed for a tally of {3}".format(
+                    v["ts"], position, listed, v[field]))
+        n, unplaced, _ = store_positions(conn, v["ts"], voters, index, today, complete)
+        s["positions_read"] += 1
+        s["positions"] += n
+        s["unplaced"].update(unplaced)
+        conn.commit()
+    hu_rollcalls.link_divisions(conn, tax, wl)
+    if s["unplaced"]:
+        gap("felicitas: {0} name(s) join no member: {1}".format(
+            len(s["unplaced"]), ", ".join(sorted(s["unplaced"])[:10])))
+    if s["left"]:
+        log("  {0} vote(s)' positions left for the next run (budget)".format(s["left"]))
+    record_source(conn, today)
+    conn.commit()
+    return s
+
+
+def record_source(conn, today):
+    """The site's hu_sources row (one, updated each run), as the W-API keeps its own."""
+    one = lambda sql: conn.execute(sql, (SOURCE,)).fetchone()[0]  # noqa: E731
+    counts = {"divisions": one("SELECT COUNT(*) FROM hu_divisions WHERE source = ?"),
+              "positions": one("SELECT COUNT(*) FROM hu_votes WHERE source = ?")}
+    conn.execute(
+        "INSERT INTO hu_sources (source, name, url, licence, attribution, data_from, data_to, "
+        "loaded_at, counts) VALUES (?,?,?,?,?,?,?,?,?) ON CONFLICT(source) DO UPDATE SET "
+        "data_from=excluded.data_from, data_to=excluded.data_to, loaded_at=excluded.loaded_at, "
+        "counts=excluded.counts, licence=excluded.licence, attribution=excluded.attribution",
+        (SOURCE, NAME, hu_felicitas.BASE, None, ATTRIBUTION,
+         one("SELECT MIN(date) FROM hu_divisions WHERE source = ?"),
+         one("SELECT MAX(date) FROM hu_divisions WHERE source = ?"), today,
+         json.dumps(counts)))
+    return counts
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__,
+                                 formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
+    ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
+    ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
+    ap.add_argument("--since", help="read votes from this ISO date")
+    ap.add_argument("--until", help="read votes up to this ISO date (default today)")
+    args = ap.parse_args(argv)
+    conn = db.connect(args.db)
+    hu_store.ensure_schema(conn)
+    today = datetime.date.today().isoformat()
+    tax, wl = hu_store.load_taxonomy(), hu_store.watchlist()
+    from src.http import HttpClient
+    from src.robots_guard import guard
+    client = guard(HttpClient(raw_dir=args.raw_dir, throttle=hu_felicitas.THROTTLE_S), FEED)
+    site = hu_felicitas.Felicitas(client)
+    started = time.monotonic()
+    s = run(conn, site, today, drain.Budget(args.budget_seconds), tax, wl,
+            since=args.since, until=args.until)
+    offs = ", ".join("{0:+d} h: {1}".format(k, v) for k, v in sorted(s["offsets"].items())) or "none"
+    print("hu-felicitas: {listed} vote(s) listed, {new} new, {kept} kept from the W-API; positions "
+          "of {positions_read} vote(s) ({positions} positions); {mismatch} list(s) not matching "
+          "their tally; matched stored votes by clock offset: {offs}; {gaps} gap(s); {req} "
+          "request(s) in {secs:.0f}s".format(offs=offs, req=site.requests,
+                                            secs=time.monotonic() - started, **s))
+    conn.close()
+    return 3 if s["gaps"] else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -30,7 +30,7 @@ PROMPTS FOR AI - PLAN PHASE
 What is the language for this petition?,"Italian. deputati e senatori, l'Aula, la Commissione, il disegno di legge, la votazione finale, gli emendamenti"
 Who will sign the emails for this petition?,Christopher Joyce
 Who is the petition addressed to?,"All members of the Camera dei deputati (parlamentari).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 83; allies (++): 171; firm opponents (--): 161, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 212; allies (++): 44; firm opponents (--): 159, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]"
 What are we asking for in the petition?,"[CAMPAIGNER: the ask, once CitizenGO's position on this bill is confirmed]"
 Why would they listen to us?,"[CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
@@ -65,7 +65,7 @@ RF#4/1,What's the gain for freedom and our values if we win?,,See the good outco
 RF#4/2,What's the cost to freedom and our values if we lose?,,See the bad outcome. No backlash risk identified: expect 0.,,,
 TOTAL IF WE WIN,,0,,0,0,
 TOTAL IF WE LOSE,,0,,0,0,
-FIVE COLUMNS ANALYSIS,Five Column Analysis (Camera dei deputati): ++ x171  + x65  0 x18  - x0  -- x161. Targets (Y): 83. The sheet is beside this file: it-introduzione-dell-insegnamento-scolastico-dell-e-19-s-1394-5ca.csv.
+FIVE COLUMNS ANALYSIS,Five Column Analysis (Camera dei deputati): ++ x44  + x192  0 x18  - x2  -- x159. Targets (Y): 212. The sheet is beside this file: it-introduzione-dell-insegnamento-scolastico-dell-e-19-s-1394-5ca.csv.
 EVALUATE DASHBOARD
 Emails Bluebook link related to this campaign,
 Number of total emails sent for this campaign,
@@ -113,3 +113,4 @@ Changelog: 2026-10-17 tools/country_briefs.py drafted every cell
 Changelog: 2026-10-19 tools/country_briefs.py refreshed by the builder
 Changelog: 2026-10-24 tools/country_briefs.py refreshed by the builder
 Changelog: 2026-10-31 tools/country_briefs.py refreshed by the builder
+Changelog: 2026-11-14 tools/country_briefs.py refreshed by the builder

@@ -308,3 +308,67 @@ class RobotsRefusalTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ScopedBreakerTests(unittest.TestCase):
+    """13 November 2026: Hungary's W-API answers 401 to our access code while
+    the rest of www.parlament.hu answers; three W-API refusals close the
+    W-API alone, never the papers' PDFs on the same host."""
+
+    WAPI = "https://www.parlament.hu/cgi-bin/web-api-pub/"
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        patcher = mock.patch.dict(os.environ, {}, clear=False)
+        patcher.start()
+        os.environ.pop(http.BREAKER_ENV, None)
+        self.addCleanup(patcher.stop)
+
+    def test_breaker_key(self):
+        self.assertEqual(http.breaker_key(self.WAPI + "kepviselok.cgi?x=1"),
+                         "www.parlament.hu/cgi-bin/web-api-pub/")
+        self.assertEqual(http.breaker_key("https://www.parlament.hu/irom43/00566/00566.pdf"),
+                         "www.parlament.hu")
+        self.assertEqual(http.breaker_key(HOUSE + "/x"), "www.ourcommons.ca")
+
+    def test_api_refusals_close_the_api_and_not_the_pdfs(self):
+        class PathOpener(HostOpener):
+            def open(self, request, timeout=None):
+                url = request.full_url
+                self.sent.append(url)
+                if "/cgi-bin/web-api-pub/" in url:
+                    raise urllib.error.HTTPError(url, 401, "Unauthorized", {}, None)
+                return Body(b"%PDF-1.4")
+
+        opener = PathOpener({})
+        client = client_for(self.tmp, opener)
+        with redirect_stdout(io.StringIO()):
+            for n in range(10):
+                with self.assertRaises(http.FetchError) as cm:
+                    client.get_bytes(self.WAPI + "iromany.cgi?p_izon={0}".format(n), "hu-wapi",
+                                     "i{0}".format(n), archive=False)
+            self.assertIsInstance(cm.exception, http.HostClosed)
+            got = client.get_bytes("https://www.parlament.hu/irom43/00566/00566-0010.pdf",
+                                   "hu-amendtext", "a", archive=False)
+        self.assertEqual(got, b"%PDF-1.4")
+        self.assertEqual(sum("/cgi-bin/" in u for u in opener.sent), 3)
+        self.assertIsNone(client.host_closed("www.parlament.hu"))
+        self.assertEqual(client.breaker_lines(), [
+            "  [gap] host www.parlament.hu/cgi-bin/web-api-pub/ closed for this run: refused 3 "
+            "request(s) in a row (HTTP 401); 7 request(s) not sent"])
+
+    def test_scoped_closure_is_shared_across_a_jobs_steps(self):
+        shared = os.path.join(self.tmp, "breaker.json")
+        os.environ[http.BREAKER_ENV] = shared
+        opener = HostOpener({"www.parlament.hu": [401]})
+        first = client_for(self.tmp, opener)
+        with redirect_stdout(io.StringIO()):
+            for n in range(3):
+                with self.assertRaises(http.FetchError):
+                    first.get_bytes(self.WAPI + "k.cgi?n={0}".format(n), "f", "s{0}".format(n),
+                                    archive=False)
+        second = client_for(self.tmp, HostOpener({"www.parlament.hu": [b"ok"]}))
+        self.assertTrue(second.host_closed("www.parlament.hu/cgi-bin/web-api-pub/"))
+        self.assertIsNone(second.host_closed("www.parlament.hu"))
+        self.assertEqual(second.get_bytes("https://www.parlament.hu/irom43/x.pdf", "f", "p",
+                                          archive=False), b"ok")

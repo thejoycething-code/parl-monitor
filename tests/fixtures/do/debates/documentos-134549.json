@@ -1,0 +1,51 @@
+{
+ "page": 1,
+ "pageSize": 10,
+ "total": 4,
+ "results": [
+  {
+   "id": 265592,
+   "documento": "Debates de la sesión 16 del miércoles 21 de octubre de 2026",
+   "descripcion": "Debates de la sesión 16 del miércoles 21 de octubre de 2026.",
+   "extension": "pdf",
+   "cargado": "2026-10-21T16:12:36.6709103",
+   "orden": null,
+   "ruta": null,
+   "tagKey": 134549,
+   "tipoAgenda": null
+  },
+  {
+   "id": 265589,
+   "documento": "Sesión 16 del miércoles 21 de octubre de 2026",
+   "descripcion": "Orden del día conocido por el Pleno en la sesión 16 del miércoles 21 de octubre de 2026",
+   "extension": "pdf",
+   "cargado": "2026-10-21T15:40:10.0623948",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 134549,
+   "tipoAgenda": null
+  },
+  {
+   "id": 265588,
+   "documento": "Votaciones verificadas sesión 16 del miércoles 21 de octubre de 2026",
+   "descripcion": "Transcripción de las mociones sometidas a votación en la sesión 16 del miércoles 21 de octubre de 2026",
+   "extension": "pdf",
+   "cargado": "2026-10-21T15:39:36.4177359",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 134549,
+   "tipoAgenda": null
+  },
+  {
+   "id": 265520,
+   "documento": "SESIÓN ORDINARIA NO.00016, MIÉRCOLES 21 DE OCTUBRE DE 2026, 10.00 AM",
+   "descripcion": "Orden del día presentado para la sesión correspondiente al miércoles 21 de octubre de 2026.",
+   "extension": "pdf",
+   "cargado": "2026-10-20T15:05:32.4025589",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 134549,
+   "tipoAgenda": 1
+  }
+ ]
+}

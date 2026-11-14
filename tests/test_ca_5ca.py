@@ -156,7 +156,9 @@ class PlacementTests(unittest.TestCase):
     def test_a_sign_conflict_is_flagged_never_averaged(self):
         votes = dict(VOTES, **{"commons-44-1-646": {"1": "Yea", "2": "Yea", "3": "Yea"}})
         rows, _ = rows_by_id(store(votes=votes))
-        self.assertEqual(rows["2"]["column"], "--", "-2 and +1 is a flagged -2, not -0.5")
+        # Never averaged; since 13 November 2026 a mixed voting record is + or -
+        # by the most recent vote, never ++ or -- (stance.mixed_record).
+        self.assertEqual(rows["2"]["column"], "-", "a mixed record is + or -, never --")
         self.assertTrue(rows["2"]["comments"][0].startswith("MIXED RECORD"))
 
     def test_bill_sponsorship_places_only_when_confirmed(self):

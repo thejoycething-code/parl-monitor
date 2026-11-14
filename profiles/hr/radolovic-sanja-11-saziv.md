@@ -9,14 +9,12 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
-- Not in the service source read (hr-sazivi, 17 October 2026: the 10th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates): nothing is said about this member's service.
+- **Terms in the source:** saziv 10, SDP; saziv 11, SDP (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
-- free speech and civil liberties (Sabor): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Sabor): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Sabor): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/hr-5ca-*.csv).
+Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
@@ -43,9 +41,9 @@ Every vote:
 | 11 Oct 2024 | for | SDP (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH US…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-provedbi-uredbe-eu-2022/2065-europskog-parlamenta-i-vijeca-od-19?t=149408&tid=212876) · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: voted to accept at first reading the government's bill implementing the EU Digital Services Act in Croatia (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 24 May 2024 | for | SDP (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2022. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2022-godinu-podnositeljica-4?t=145970&tid=212661) | parental rights and education, tier 2 |
 
-## Committees and groups (19)
+## Committees and groups (18)
 
-- **Committees:** Odbor za regionalni razvoj i fondove Europske unije (Članovi); Odbor za turizam (Predsjednica).
+- **Committees:** Odbor za turizam (Predsjednica).
 - **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Albanija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Bosna i Hercegovina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Crna Gora (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Francuska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Grčka (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Island (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Italija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Izrael (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kanada (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kolumbija (Voditeljica); Međuparlamentarna skupina prijateljstva Hrvatska - Kuba (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Luksemburg (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Meksiko (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - SAD (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Slovenija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Španjolska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Srbija (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

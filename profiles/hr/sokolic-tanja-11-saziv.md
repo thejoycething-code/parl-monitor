@@ -9,7 +9,8 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
-- Not in the service source read (hr-sazivi, 17 October 2026: the 10th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates): nothing is said about this member's service.
+- **Terms in the source:** saziv 11, SDP (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
@@ -55,7 +56,7 @@ Every vote:
 ## Committees and groups (7)
 
 - **Committees:** Odbor za obitelj, mlade i sport (Članovi); Odbor za obrazovanje, znanost i kulturu (Članovi).
-- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Brazil (Voditeljica); Međuparlamentarna skupina prijateljstva Hrvatska - Japan (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Norveška (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Novi Zeland (Članovi).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Brazil (Voditeljica); Međuparlamentarna skupina prijateljstva Hrvatska - Danska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Norveška (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Novi Zeland (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -9,19 +9,17 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
-- **Terms in the source:** saziv 10, HDZ; saziv 11, HDZ (the source says which terms the member sat in, not when they took or left the seat)
-- **What the source covers:** the 10th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+- **Serving since:** at least 16 May 2024 (Sabor; saziv 11; HDZ; the current unbroken run of periods, as the source dates them)
+- **Terms in the source:** saziv 6, HDZ; saziv 7, HDZ; saziv 8, HDZ; saziv 9, HDZ; saziv 10, HDZ; saziv 11, HDZ (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
-- free speech and civil liberties (Sabor): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Sabor): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Sabor): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/hr-5ca-*.csv).
+Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- HDZ: 16 May 2024 to 28 October 2026 (the Sabor's transcripts, seen in debate 64 time(s))
+- HDZ: 16 May 2024 to 10 November 2026 (the Sabor's transcripts, seen in debate 65 time(s))
 
 ## Votes on our ground (20)
 

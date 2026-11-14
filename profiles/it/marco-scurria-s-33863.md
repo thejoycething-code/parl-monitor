@@ -7,7 +7,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Length of service
 
-- Not in the service source read (it-camera, 12 October 2026: every Camera dei deputati mandate of the Republic (legislatures 1 to 19); the Senate is not read (its SPARQL refuses us)): nothing is said about this member's service.
+- Not in the service source read (it-camera, 14 November 2026: every Camera dei deputati mandate of the Republic (legislatures 1 to 19); the Senate is not read (its SPARQL refuses us)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -20,7 +20,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 - FdI: 18 October 2022 to 7 May 2024 (the Senate's group spells)
 - FdI: 8 May 2024 to now (the Senate's group spells)
-- Recorded at votes in the store: FdI (first 24 November 2022, last 4 November 2026).
+- Recorded at votes in the store: FdI (first 24 November 2022, last 11 November 2026).
 
 ## Votes on our ground (73)
 
@@ -64,9 +64,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 538 of 619 recorded vote(s) (25 excused or on leave, 56 present, not voting), 2025-11-26 to 2026-11-04.
+- **Plenary votes** (derived): cast a vote in 579 of 660 recorded vote(s) (25 excused or on leave, 56 present, not voting), 2025-11-26 to 2026-11-11.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-05. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

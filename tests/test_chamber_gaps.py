@@ -457,8 +457,42 @@ class BrazilTests(unittest.TestCase):
                  "<p>O SR. FULANO (PL - SP) - E concluo.</p>")
         self.assertEqual(self.br.speech_words(mixed).split(), "Falo do aborto. E concluo.".split())
 
+    def test_senate_speeches_by_date_and_their_own_words(self):
+        # 13 November 2026: the Senate's speeches were never collected. The
+        # list by date (fixture: 3 of October 2026's 244, captured from the
+        # Mini) gives the Senate's summary and index; 524318 and 524315 are
+        # on our ground by them and read whole, 524604 is not.
+        import json as _json
+        listed = self.br.listed_senado_speeches(
+            _json.loads(fixture("br", "senado-discursos-2026-10.json.gz")))
+        self.assertEqual(sorted(sp["id"] for sp in listed), ["524315", "524318", "524604"])
+        own = ("A SRA. DAMARES ALVES (Bloco Parlamentar Aliança/REPUBLICANOS - DF. Para discursar.) "
+               "– Sr. Presidente, defendo a vida desde a concepção e sou contra o aborto e a "
+               "legalização do aborto no Brasil.\n"
+               "O SR. PRESIDENTE (Davi Alcolumbre. Bloco Parlamentar Democracia/UNIÃO - AP) – "
+               "Obrigado, Senadora.")
+        off = "O SR. PAULO PAIM (Bloco Parlamentar/PT - RS) – Falo da escala 6x1 e do descanso."
+        client = FakeClient({"ListarDiscursosPlenario": "<sessoesDiscursos/>",
+                             "plenario/lista/discursos": fixture("br", "senado-discursos-2026-10.json.gz"),
+                             "texto-integral/524318": own, "texto-integral/524315": off,
+                             "texto-integral/524604": fixture("br", "senado-texto-524604.txt.gz")})
+        conn = store()
+        conn.execute("INSERT INTO br_members (member_key, chamber, source_id, name, uf) VALUES "
+                     "('senado-6335', 'senado', '6335', 'Damares Alves', 'DF')")
+        self.br.speeches(run_for("br", conn, client, "2026-10-01"))
+        self.assertNotIn("texto-integral/524604", client.fetched)
+        rows = conn.execute("SELECT speech_id, speaker, person_id, role, chamber, text FROM "
+                            "br_speeches").fetchall()
+        self.assertEqual([r[:5] for r in rows],
+                         [("sf-524318", "Damares Alves", "senado-6335", "member", "Senado Federal")])
+        self.assertNotIn("Obrigado, Senadora", rows[0][5])
+        client.fetched.clear()
+        self.br.speeches(run_for("br", conn, client, "2026-10-01"))
+        self.assertNotIn("texto-integral/524318", client.fetched)   # remembered
+
     def test_only_summaries_on_our_ground_are_read_whole(self):
-        client = FakeClient({"ListarDiscursosPlenario": self.xml, "TextoHTML.asp": self.page})
+        client = FakeClient({"ListarDiscursosPlenario": self.xml, "TextoHTML.asp": self.page,
+                             "plenario/lista/discursos": {"DiscursosSessao": {}}})
         conn = store()
         conn.execute("INSERT INTO br_members (member_key, chamber, source_id, name, uf) VALUES "
                      "('camara-220574', 'camara', '220574', 'Cabo Gilberto Silva', 'PB')")

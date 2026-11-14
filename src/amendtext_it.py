@@ -338,6 +338,16 @@ _ALINEA = re.compile(r"\bpremessa\s+(?:della|alla)\s+parte\s+dispositiva\b", re.
 _DISPOSITIVE = re.compile(r"\b(?:dispositiv[oa]|impegn[oi]|IMP|CPV|capovers[oi])\b", re.I)
 
 
+_DISP_ITEM = re.compile(r"\bsul\s+capoverso\s+(?P<n>\d+|{0})\)?\s+della\s+parte\s+dispositiva\b".format(
+    "|".join(sorted(ORDINALS, key=len, reverse=True))), re.I)
+# the premises named first, then the paragraphs: "sulla premessa, ad eccezione dei capoversi", "PREMESSA RIF, NO CPV"
+_PREMISE_FIRST = re.compile(r"\b(?:sull[ae]\s+premess[ae]|limitat\w*\s+alla\s+premessa|PREMESSA\s+RIF)\s*,?\s+"
+                            r"(?:ad\s+eccezione|eccetto|NO\b|sui\s+capoversi|sul\s+capoverso)", re.I)
+# "sui capoversi diciottesimo, ventiaquattresimo (sic), ... della premessa": a misspelt ordinal breaks the list
+_PREMISE_PARAS = re.compile(r"\bsu[il]\s+capovers[oi]\b[^()]*?\bdell[ae]\s+premess[ae]\b", re.I)
+_DISPOSITIVE_WORD = re.compile(r"\bdispositiv|\bDISP\b", re.I)
+
+
 def vote_part(title):
     """What part of a motion or resolution a vote put: ('whole', []), ('premise', []),
     ('alinea', []), ('part', []) (named but not locatable: review only), ('items', [n, ...]) or ('except', [n, ...]), from the Camera's
@@ -351,6 +361,18 @@ def vote_part(title):
         return "alinea", []
     if _UNLOCATED.search(head):
         return "part", []
+    # PREMISE PARAGRAPHS BY NUMBER (13 November 2026). "sulla premessa, ad eccezione
+    # dei capoversi diciassettesimo ...", "sulle premesse, ad eccezione del capoverso
+    # diciottesimo", "MOZ 1-344 PREMESSA RIF, NO CPV 13": the numbers are premise
+    # paragraphs, never commitments, so the vote is on the premises (context only).
+    # With "e sul capoverso 2) della parte dispositiva" the commitment named there
+    # is what the vote decided.
+    disp = _DISP_ITEM.search(head)
+    if disp and _PREMISE.search(head[:disp.start()]):
+        n = disp.group("n").lower()
+        return "items", [int(n) if n.isdigit() else ORDINALS[n]]
+    if (_PREMISE_FIRST.search(head) or _PREMISE_PARAS.search(head)) and not _DISPOSITIVE_WORD.search(head):
+        return "premise", []
     m = _ITEMS.search(head) or _ITEMS_AFTER.search(head)       # "CPV 4", "al ventunesimo capoverso"
     nums = []
     if m:
@@ -412,6 +434,33 @@ def _plain(fragment):
 
 
 _BOUND = re.compile(r"<p\s+id=\"|<p\s+class=\"(?:center|tipologia|titoloSezione|sottoTitolo)|<div\b|</div>", re.I)
+# a bold amendment number, as printed: "3.201.", "*3.2.", "13-<em>bis</em>.01."
+_SFX = r"(?:-(?:<em>)?[a-z]+(?:</em>)?)*"
+_PRINTED_NUM = r"\d+{0}(?:\.\d+{0})+".format(_SFX)
+_TRAILER = re.compile(r"<strong>\s*\**\s*{0}\.".format(_PRINTED_NUM), re.I)
+
+
+def _eme_end(page, pos):
+    """Where the amendment whose <p id="eme..."> ends at pos stops.
+
+    ADDED ARTICLES (13 November 2026). An article an amendment adds is printed
+    inside it, under a centred heading of its own: "Dopo l'articolo 13-bis,
+    aggiungere il seguente:" then <p class="center">Art. 13-bis.1. ...</p>, the
+    article's text, and only then the bold number and signatories. A centred
+    paragraph was read as the end of the amendment, so every added article's
+    text was its opening line alone (91 of the 359 amendments of sitting 499,
+    56 of 251 of sitting 503). A centred paragraph ends the amendment only
+    after its bold number has been printed (it is then the next article's
+    heading, "ART. 2.")."""
+    first = end = _BOUND.search(page, pos)
+    while end and re.match(r"<p\s+class=\"center", page[end.start():end.start() + 20], re.I):
+        if _TRAILER.search(page, pos, end.start()):
+            break
+        end = _BOUND.search(page, end.end())
+    stop = end.start() if end else len(page)
+    if not _TRAILER.search(page, pos, stop):
+        return first.start() if first else len(page)   # no bold number: the first boundary, as before
+    return stop
 
 
 def parse_allegato(page):
@@ -420,15 +469,96 @@ def parse_allegato(page):
     with '.mod.vN' kept) of one Allegato A page."""
     out = {}
     for m in re.finditer(r"<p\s+id=\"eme\.(?P<ids>[^\"]+?)_ac\.0*(?P<ac>\d+)(?:-[A-Za-z0-9-]+)?\"", page):
-        end = _BOUND.search(page, m.end())
-        body = _plain(page[m.start():end.start() if end else len(page)])
+        body = _plain(page[m.start():_eme_end(page, m.end())])
         nums = [x.strip(".").lower() for x in m.group("ids").split("._") if x.strip(".")]
         for n in nums:
             out.setdefault("eme {0} ac {1}".format(n, int(m.group("ac"))), body)
     for m in re.finditer(r"<div\s+id=\"(?P<id>si\.[^\"]+)\"[^>]*>", page):
         end = page.find("</div>", m.end())
         out[m.group("id")] = _plain(page[m.end():end if end >= 0 else len(page)])
+    for key, body in _unmarked_amendments(page):
+        out.setdefault(key, body)
     return out
+
+
+# AMENDMENTS PRINTED WITHOUT AN ID (13 November 2026). Some Allegati A print a
+# bill's amendments with no eme.* id at all: sitting 527 (10 September 2025)
+# has none on the page, and the art. 86 c.4-bis amendments 3.200, 3.201, 4.200
+# and 4.201 to A.C. 1451, 1501 and 1502 were gaps "not printed in the
+# Allegato A" although they are there. Each sits in its article's "PROPOSTE
+# EMENDATIVE" section (<p id="ac.1451-A.eme_art_3" class="tipologia">), its
+# text first and then its number in bold ("<strong>3.201. (da votare ai sensi
+# dell'articolo 86, comma 4-bis, del Regolamento)</strong>"), the outcome after
+# it ("(Approvato)"). So a section whose amendments carry no eme.* id is cut at
+# each bold number; an amendment that has an id is always read from its id.
+_EME_SECTION = re.compile(r"<p\s+id=\"ac\.0*(?P<ac>\d+)(?:-[A-Za-z0-9-]+)?\.eme_art_[^\"]*\"[^>]*>.*?</p>",
+                          re.I | re.S)
+_SECTION_END = re.compile(r"<p\s+id=\"|<div\b|</div>", re.I)
+_BOLD_NUM = re.compile(r"<strong>\s*\**\s*(?P<nums>(?:{0})\.(?:\s*,\s*\**(?:{0})\.)*)(?P<rest>.*?)</strong>(?P<tail>.*?)</p>"
+                       .format(_PRINTED_NUM), re.I | re.S)
+_OUTCOME = re.compile(r"<p\s+class=\"(?:right|center)\"[^>]*>.*?</p>", re.I | re.S)
+
+
+def _unmarked_amendments(page):
+    """[(identifier, text)] of the amendments in the PROPOSTE EMENDATIVE
+    sections whose amendments carry no eme.* id."""
+    found = []
+    for sec in _EME_SECTION.finditer(page):
+        end = _SECTION_END.search(page, sec.end())
+        if end and page.startswith('<p id="eme.', end.start()):
+            continue                      # this section's amendments have their ids
+        body = page[sec.end():end.start() if end else len(page)]
+        start = 0
+        for m in _BOLD_NUM.finditer(body):
+            text = _plain(_OUTCOME.sub("", body[start:m.start()]) + "<br />" + m.group(0))
+            start = m.end()
+            for n in re.split(r"\s*,\s*", re.sub(r"<[^>]+>", "", m.group("nums"))):
+                n = n.strip().strip("*.").lower()
+                if n:
+                    found.append(("eme {0} ac {1}".format(n, int(sec.group("ac"))), text))
+    return found
+
+
+# NEAR MISSES IN THE VOTE'S OWN SITTING (13 November 2026). Two kinds of
+# amendment vote were gaps although the vote's own Allegato A prints the text:
+#   * the title drops a trailing zero: "EM 1.100" (sitting 625, A.C. 2713) and
+#     "EM 5.100" (668, A.C. 2669) are the committee's 1.1000 and 5.1000, the
+#     only ones printed; a number ending in 00 is tried with one more 0, to
+#     the same act, when the exact one is absent (PR #656 first, folded in here);
+#   * the act is the wrong one of two bills examined together: sitting 625's
+#     "EM 2.1" to "EM 2.5" and "ART AGG 2.01" are recorded under A.C. 2067,
+#     whose amendments run 1.500, 2.1000, 3.1000 ..., and are printed under
+#     A.C. 2304, which has exactly 2.1 to 2.5 and 2.01. The number is taken
+#     under another act only when exactly one act on the page has it.
+#   * an added article's title drops the leading zero: "Articolo aggiuntivo
+#     13-bis.1 SIMIANI" (sitting 503) is 13-bis.01, Simiani's; tried only for
+#     a title that says it is an added article (ART AGG, Articolo aggiuntivo).
+# Only the vote's own sitting is read for any of these, and the label says which.
+_ADDED_TITLE = re.compile(r"^\s*(?:ART\.?\s*AGG|Articol[oi]\s+aggiuntiv)", re.I)
+
+
+def near_miss(ref, page, added=False):
+    """(identifier, label note) of the text a vote names under a misprinted
+    number or the other act of its sitting, or None. added: the vote's title
+    names an added article."""
+    m = re.match(r"^eme (?P<num>\S+) ac (?P<ac>\d+)$", ref)
+    if not m or ref in page:
+        return None
+    num, ac = m.group("num"), m.group("ac")
+    alts = []
+    if num.endswith("00"):
+        alts.append((num + "0", " (printed as {0}0: the vote's title drops its last zero)".format(num)))
+    if added:
+        alt = re.sub(r"\.([1-9]\d*)$", r".0\1", num)
+        alts.append((alt, " (printed as {0}: the added article's title drops its leading zero)".format(alt)))
+    for alt, note in alts:
+        key = "eme {0} ac {1}".format(alt, ac)
+        if alt != num and key in page:
+            return key, note
+    others = [k for k in page if k.startswith("eme {0} ac ".format(num)) and k != ref]
+    if len(others) == 1:
+        return others[0], " (printed under A.C. {0})".format(others[0].rsplit(" ", 1)[1])
+    return None
 
 
 def _si_ids(ref):
@@ -592,9 +722,10 @@ def parse_sparql(reply, leg=LEGISLATURE):
 
 class ItalyReader(amendtext.Reader):
     cc, table, key_col = "it", "it_divisions", "division_key"
-    version = "5"     # (unchanged 20 October 2026: the title fixes and SPARQL only reach votes not yet read)
+    version = "6"     # (unchanged 20 October 2026: the title fixes and SPARQL only reach votes not yet read)
                       # 2: premises / named commitments only; 3: capoversi; 4: capoversi of the premises;
                       # 5: the whole operative part (no 3,000-character clip), line-opening verbs, amendments' whole text
+                      # 6 (13 November 2026): added articles read to their bold number, not cut at their heading
 
     def __init__(self, client):
         self.client = client
@@ -679,6 +810,13 @@ class ItalyReader(amendtext.Reader):
                     break
         except Exception as exc:                        # noqa: BLE001 - fail loud
             return amendtext.unreadable(refs, "Allegato A unavailable: {0}".format(str(exc)[:140]))
+        note = ""
+        if not found and ref.startswith("eme "):
+            near = near_miss(ref, self._page(sed), bool(_ADDED_TITLE.match(row.get("title") or "")))
+            if near:
+                key, note = near
+                page = self._page(sed)
+                found = (sed, key, page[key], [(key, page[key])])
         via = None
         if not found and not ref.startswith("eme "):
             try:
@@ -693,8 +831,8 @@ class ItalyReader(amendtext.Reader):
                 ref, max(1, sed - LOOKBACK + 1), sed, "" if ref.startswith("eme ") else ", nor in dati.camera.it"))
         s, ident, text, versions = found
         part = _PART.search(row.get("title") or "")
-        label = ref + (" (part put to the vote: '{0}'; whole text read)".format(part.group(0).strip(" ,"))
-                       if part else "")
+        label = ref + note + (" (part put to the vote: '{0}'; whole text read)".format(part.group(0).strip(" ,"))
+                              if part else "")
         limit = PURPOSE_CHARS
         if via:
             label += " (text from {0}, latest version{1})".format(via, ", sitting {0}".format(s) if s else "")

@@ -242,6 +242,16 @@ class PortugalTests(unittest.TestCase):
         self.assertTrue(all(t["name"] == "Joaquim Miranda Sarmento" for t in minister))
         self.assertTrue(all(not t["text"].startswith("(Aplausos") for t in turns))
 
+    def test_dar_lookback_covers_the_publication_lag(self):
+        # 13 November 2026: issues appear about three weeks after the sitting,
+        # so the weekly reads back DAR_LOOKBACK_DAYS, not only its 21 days.
+        run = Recorder("pt", store())
+        run.since = "2026-09-30"
+        self.assertEqual(self.pt.dar_since(run, self.pt.LEG, "9999"), "2026-06-23")
+        # A history backfill (an earlier term, or a bounded window) keeps --since.
+        self.assertEqual(self.pt.dar_since(run, "XV", "9999"), "2026-09-30")
+        self.assertEqual(self.pt.dar_since(run, self.pt.LEG, "2026-10-01"), "2026-09-30")
+
     def test_agenda_item(self):
         self.assertTrue(self.pt.agenda_item(
             "Chegados ao fim deste ponto da ordem do dia, despeço-me. Passamos ao ponto seguinte, "

@@ -39,13 +39,14 @@
  },
  "at-ausschussbegutachtung-betr-ja-zum-schutz-der-kin-xxviii-aua-107": {
   "changelog": [
-   "2026-10-31 tools/country_briefs.py drafted every cell"
+   "2026-10-31 tools/country_briefs.py drafted every cell",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "3b05c6b2640a9269619516b718850d1aee96fd45de3dc5806ea40f11e04ea11f",
+  "content": "783daef5495216cd9064a631457b1b668ed7faaf3b6e513ca32303a76e824146",
   "generated": "2026-10-31",
   "key": "XXVIII/AUA/107",
   "ready": false,
-  "sha": "95017abf893fe32fb3b87137cc7562ae06b1f786808cb0a937ec4982fa5ecffc",
+  "sha": "4d3f2f9b2bcd2165531d2aee6e9cb077e86325ec171582592d83142fd57cb39e",
   "title": "Ausschussbegutachtung betr. \"JA zum Schutz der Kinderrechte. JA zum 3. Fakultativprotokoll (individuelles Beschwerderecht für Kinder). NEIN zu den IGV der WHO, die Kinder- und Elternrechte nicht explizit schützen.\""
  },
  "at-burgerinitiative-betreffend-ja-zum-schutz-der-ki-a-pb-1-00932-top-24": {
@@ -65,13 +66,14 @@
    "2026-10-17 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "1dac31017fd8ab9de4e43e1464573a5d09bab50c8b1f5d621481295a13e5b412",
+  "content": "deea732d34ddff46b391e2682e4dfb8aa2ad68e7dc63ca3f969c90fa6fe446a8",
   "generated": "2026-10-17",
   "key": "XXVIII/A/1021",
   "ready": false,
-  "sha": "98197b4fd697ad95597c29318649098647662dc4c8ed9b1c7e823cbfcda63e00",
+  "sha": "1b09b8a91191e4a9a2c3feadb171bc50dad3bbf2d719efe39843f4c9ba707d54",
   "title": "Es-gibt-nur-zwei-Geschlechter-Novelle (FPÖ)"
  },
  "at-es-gibt-nur-zwei-geschlechter-novelle-xxviii-a-1021": {
@@ -102,13 +104,14 @@
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
-   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "896a8d69f1503ee19825d852af8817d536eb9ac7ca9b7019cd9b6a925d8d6ec6",
+  "content": "19ff43d51a134419729c3038b41a58a8d7406f78aad5f0581862d07f70c9ccb8",
   "generated": "2026-10-17",
   "key": "XXVIII/A/1120",
   "ready": false,
-  "sha": "8703e480b7abd81779a90fd9cef4dee4fb402eea91f07c291c97b7a096ee5126",
+  "sha": "14e2415b6b00e38d8483e8ec6bef92b741bff0878895ba4680a9aba8f4b43722",
   "title": "Mehr Transparenz bei der schulischen Sexualerziehung (FPÖ)"
  },
  "at-osterreichische-familien-entlasten-statt-weiter-xxviii-a-1143": {
@@ -116,13 +119,14 @@
    "2026-10-17 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "df04872725c3fb3e639ca9bdc9c7b9b32509ced9215e686893a72bf694e7a9ab",
+  "content": "ff80ba5899c99600f2290cb11dbba5ee3e41e3491e0e963fee72b91a6895c59f",
   "generated": "2026-10-17",
   "key": "XXVIII/A/1143",
   "ready": false,
-  "sha": "c3508092fb3ef312e7fb17df3ca5c3ab4402472582c3511191814a5c27d938ac",
+  "sha": "ee2cd1c2f453f87fe4f8941cba91490dbc9361ce3f49201860bb671aefe457dd",
   "title": "Österreichische Familien entlasten statt weiter vertrösten - Elterngeld jetzt! (FPÖ)"
  },
  "at-schutz-christlicher-minderheiten-als-voraussetzu-xxviii-a-1022": {

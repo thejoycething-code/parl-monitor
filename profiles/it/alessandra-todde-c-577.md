@@ -23,13 +23,13 @@ Group spells, as the source dates them: MOVIMENTO 5 STELLE (18 October 2022 to 9
 
 ## Party history
 
-- Recorded at votes in the store: M5S (first 23 November 2022, last 4 April 2024).
+- Recorded at votes in the store: M5S (first 10 November 2022, last 4 April 2024).
 
-## Votes on our ground (163)
+## Votes on our ground (165)
 
-Recorded positions (163): “absent” 107, “aye” 52, “abstain” 2, “no” 2.
-By area (every vote): abortion: “absent” 5, “aye” 2, “abstain” 1; assisted dying: “absent” 2, “aye” 1; sex-based rights: “absent” 78, “aye” 4; parental rights and education: “absent” 9, “aye” 3; free speech and civil liberties: “absent” 4, “aye” 1; marriage and family: “absent” 8, “aye” 8, “abstain” 1; surrogacy and embryology: “aye” 36, “absent” 4, “no” 2, “abstain” 1; prostitution and trafficking: “absent” 4, “aye” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 54 vote(s): with their party's majority 54, against it 0.
+Recorded positions (165): “absent” 108, “aye” 53, “abstain” 2, “no” 2.
+By area (every vote): abortion: “absent” 5, “aye” 2, “abstain” 1; assisted dying: “absent” 3, “aye” 1; sex-based rights: “absent” 78, “aye” 4; parental rights and education: “absent” 12, “aye” 3; free speech and civil liberties: “absent” 4, “aye” 1; marriage and family: “absent” 11, “aye” 9, “abstain” 1; surrogacy and embryology: “aye” 36, “absent” 4, “no” 2, “abstain” 1; prostitution and trafficking: “absent” 5, “aye” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 55 vote(s): with their party's majority 55, against it 0.
 With us or against us, on the 40 recorded vote(s) with a verdict: with us 1, against us 39.
 
 The latest 20:
@@ -44,6 +44,7 @@ The latest 20:
 | 17 Jan 2024 | absent | M5S (at the vote) | Risoluzione n. 6-00086, ad eccezione dei capoversi sesto, nono, undicesimo, dodicesimo, quattordicesimo, ventitreesimo, ventiquattresimo e… · bill's areas | assisted dying, parental rights and education, free speech and civil liberties, tier 1 |
 | 28 Dec 2023 | absent | M5S (at the vote) | [Emendamento 1.61 SCARPA RACHELE (PD-IDP) - Votazione Emendamento 1.61 DDL n. 1627; on: Bilancio di previsione dello Stato per l'anno finanz…](https://www.camera.it/leg19/126?leg=19&idDocumento=1627) · bill's areas | assisted dying, tier 1 |
 | 28 Dec 2023 | absent | M5S (at the vote) | [Emendamento 1.17 ASCARI STEFANIA (M5S) - Votazione Emendamento 1.17 DDL n. 1627; on: Bilancio di previsione dello Stato per l'anno finanzia…](https://www.camera.it/leg19/126?leg=19&idDocumento=1627) · bill's areas | parental rights and education, marriage and family, tier 1 |
+| 19 Dec 2023 | absent | M5S (at the vote) | [Articolo aggiuntivo 6.01 COSTA SERGIO (M5S) - Votazione Emendamento 6.01 DDL n. 1555; on: Legge annuale per il mercato e la concorrenza 2022](https://www.camera.it/leg19/126?leg=19&idDocumento=1555) · bill's areas | assisted dying, tier 1 |
 | 7 Nov 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1517/11 FURFARO MARCO (PD-IDP) - Votazione Ordine del giorno 9/1517/11 DDL n. 1517; on: Conversione in legge, con mo…](https://www.camera.it/leg19/126?leg=19&idDocumento=1517) · bill's areas | parental rights and education, tier 1 |
 | 26 Oct 2023 | absent | M5S (at the vote) | [Norme per il contrasto della violenza di genere; on: Disposizioni per il contrasto della violenza sulle donne e della violenza domestica](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) | sex-based rights, tier 2 |
 | 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/27, come riformulato, DI BIASE MICHELA (PD-IDP) - Votazione Ordine del giorno 9/1294 E ABB/27, DDL n. 129…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
@@ -55,9 +56,8 @@ The latest 20:
 | 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/12 SERRACCHIANI DEBORA (PD-IDP) - Votazione Ordine del giorno 9/1294 E ABB/12 DDL n. 1294; on: Disposizio…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
 | 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/10 BONETTI ELENA (AIV-RE) - Votazione Ordine del giorno 9/1294 E ABB/10 DDL n. 1294; on: Disposizioni per…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
 | 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/6 BERRUTO MAURO (PD-IDP) - Votazione Ordine del giorno 9/1294 E ABB/6 DDL n. 1294; on: Disposizioni per i…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/129 E ABB/5, come riformulato, GIULIANO CARLA (M5S) - Votazione Ordine del giorno 9/129 E ABB/5, DDL n. 1294; on: Di…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
 
-143 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+145 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

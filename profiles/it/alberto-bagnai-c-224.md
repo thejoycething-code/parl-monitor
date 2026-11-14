@@ -7,27 +7,20 @@ Italy, Camera dei deputati. From the parliamentary monitor's store; positions ar
 
 ## Length of service
 
-- **Last period ended:** 15 September 2026
-- **Periods:** 30 September 2022 to 15 September 2026 (Camera dei deputati; legislature 19)
-- **What the source covers:** every Camera dei deputati mandate of the Republic (legislatures 1 to 19); the Senate is not read (its SPARQL refuses us). Service outside it is not in it, and nothing here says whether this is a first term.
-
-Group spells, as the source dates them: LEGA - SALVINI PREMIER (18 October 2022 to 15 September 2026).
+- Not in the service source read (it-camera, 14 November 2026: every Camera dei deputati mandate of the Republic (legislatures 1 to 19); the Senate is not read (its SPARQL refuses us)): nothing is said about this member's service.
 
 ## 5CA placement
 
-- assisted dying (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
-- parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/it-5ca-*.csv).
+Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LEGA (first 23 November 2022, last 10 September 2026).
+- Recorded at votes in the store: LEGA (first 10 November 2022, last 10 September 2026).
 
-## Votes on our ground (404)
+## Votes on our ground (423)
 
-Recorded positions (404): “mission” 287, “absent” 64, “no” 40, “aye” 12, “abstain” 1.
-By area (every vote): abortion: “mission” 8, “absent” 5, “aye” 3; assisted dying: “absent” 5, “mission” 5, “no” 1; sex-based rights: “mission” 118, “absent” 13, “no” 1; parental rights and education: “mission” 70, “absent” 10, “no” 6, “abstain” 1; free speech and civil liberties: “absent” 12, “mission” 12, “aye” 1; religious freedom: “mission” 26, “absent” 1; marriage and family: “mission” 56, “no” 10, “absent” 5, “aye” 4, “abstain” 1; surrogacy and embryology: “no” 23, “absent” 18, “aye” 4; prostitution and trafficking: “mission” 11, “absent” 5, “no” 2, “abstain” 1, “aye” 1.
+Recorded positions (423): “mission” 302, “absent” 68, “no” 40, “aye” 12, “abstain” 1.
+By area (every vote): abortion: “mission” 8, “absent” 5, “aye” 3; assisted dying: “mission” 12, “absent” 5, “no” 1; gender medicine and children: “mission” 1; sex-based rights: “mission” 118, “absent” 13, “no” 1; parental rights and education: “mission” 75, “absent” 13, “no” 6, “abstain” 1; free speech and civil liberties: “absent” 13, “mission” 13, “aye” 1; religious freedom: “mission” 26, “absent” 1; marriage and family: “mission” 64, “no” 10, “absent” 5, “aye” 4, “abstain” 1; surrogacy and embryology: “no” 23, “absent” 18, “aye” 4; prostitution and trafficking: “mission” 13, “absent” 5, “no” 2, “abstain” 1, “aye” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 52 vote(s): with their party's majority 52, against it 0.
 With us or against us, on the 28 recorded vote(s) with a verdict: with us 28, against us 0.
 
@@ -56,13 +49,13 @@ The latest 20:
 | 29 Apr 2026 | mission | LEGA (at the vote) | [ARTICOLO 5 - Votazione Articolo 5; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
 | 29 Apr 2026 | mission | LEGA (at the vote) | [ARTICOLO 4 - Votazione Articolo 4; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
 
-384 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+403 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 230 of 4300 recorded vote(s) (2125 absent, 1945 excused or on leave), 2025-11-05 to 2026-09-10.
+- **Plenary votes** (derived): cast a vote in 223 of 4263 recorded vote(s) (2098 absent, 1942 excused or on leave), 2025-11-12 to 2026-09-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-05. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

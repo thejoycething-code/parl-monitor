@@ -7,7 +7,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Length of service
 
-- Not in the service source read (it-camera, 12 October 2026: every Camera dei deputati mandate of the Republic (legislatures 1 to 19); the Senate is not read (its SPARQL refuses us)): nothing is said about this member's service.
+- Not in the service source read (it-camera, 14 November 2026: every Camera dei deputati mandate of the Republic (legislatures 1 to 19); the Senate is not read (its SPARQL refuses us)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -19,7 +19,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 - IV-CR: 18 October 2022 to 8 November 2023 (the Senate's group spells)
 - Misto: 9 November 2023 to 26 November 2024 (the Senate's group spells)
 - Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP: 27 November 2024 to now (the Senate's group spells)
-- Recorded at votes in the store: IV-CR (first 24 November 2022, last 1 February 2023); Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP (first 12 February 2025, last 4 November 2026).
+- Recorded at votes in the store: IV-CR (first 24 November 2022, last 1 February 2023); Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP (first 12 February 2025, last 11 November 2026).
 
 ## Votes on our ground (31)
 
@@ -57,9 +57,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 462 of 585 recorded vote(s) (93 excused or on leave, 30 present, not voting), 2025-12-03 to 2026-11-04.
+- **Plenary votes** (derived): cast a vote in 462 of 626 recorded vote(s) (134 excused or on leave, 30 present, not voting), 2025-12-03 to 2026-11-11.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-05. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

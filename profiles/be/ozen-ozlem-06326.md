@@ -8,13 +8,14 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (be-legislatures, 17 October 2026: the Chamber's member list of each legislature from the 48th; no seat dates): nothing is said about this member's service.
+- **Terms in the source:** legislature 53; legislature 54; legislature 55 (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** the Chamber's member list of each legislature from the 48th; no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
 - conversion practices (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-20; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-05-02; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Kamer): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 10 years ago; thin (only 1 evidence item on record)).
+- surrogacy and embryology (Kamer): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 10 years ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/be-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Votes on our ground (134)

@@ -35,13 +35,13 @@ Life
 
 What: Disposizioni in materia di prevenzione dell'infertilità e di preservazione della fertilità femminile. Who: Sen. Sensi Filippo ed altri. The decision lies with the Camera dei deputati. Where it stands: assegnato (no esame) (last recorded event: 2026-10-06). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 211 with us, 139 against, 65 undecided or with no record (Camera dei deputati). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 212 with us, 137 against, 66 undecided or with no record (Camera dei deputati). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Disposizioni in materia di prevenzione dell'infertilità e di preservazione della fertilità femminile (19/S.2057)
 - Who: Sen. Sensi Filippo ed altri; Camera dei deputati
 - Stage: assegnato (no esame) (2026-10-06)
 - Next date: none published
-- 5CA summary: 211 with us, 139 against, 65 undecided or with no record (Camera dei deputati).
+- 5CA summary: 212 with us, 137 against, 66 undecided or with no record (Camera dei deputati).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Camera dei deputati (parlamentari).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 107; allies (++): 169; firm opponents (--): 139, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 364; allies (++): 16; firm opponents (--): 35, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 107; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 211 with us, 139 against, 65 undecided or with no record (Camera dei deputati).
+1. **Vote arithmetic:** 212 with us, 137 against, 66 undecided or with no record (Camera dei deputati).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Camera dei deputati): ++ x169  + x42  0 x65  - x0  -- x139. Targets (Y): 107. The sheet is beside this file: it-disposizioni-in-materia-di-prevenzione-dell-infe-19-s-2057-5ca.csv.
+Five Column Analysis (Camera dei deputati): ++ x16  + x196  0 x66  - x102  -- x35. Targets (Y): 364. The sheet is beside this file: it-disposizioni-in-materia-di-prevenzione-dell-infe-19-s-2057-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -180,3 +180,4 @@ Changelog:
 - 2026-10-24 tools/country_briefs.py refreshed by the builder
 - 2026-10-31 tools/country_briefs.py refreshed by the builder
 - 2026-11-07 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

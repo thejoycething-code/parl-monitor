@@ -47,7 +47,8 @@ class WaitingJobTests(unittest.TestCase):
         self.assertIsNone(drain.waiting_job(self.queue))
 
     def test_budget_is_spent_once_someone_waits(self):
-        env = {"MINI_YIELD_QUEUE": self.queue, "MINI_YIELD_FLAG": os.path.join(self.queue, "..flag")}
+        env = {"MINI_YIELD_QUEUE": self.queue, "MINI_YIELD_FLAG": os.path.join(self.queue, "..flag"),
+               "MINI_YIELD_AFTER": "0"}
         old = {k: os.environ.get(k) for k in env}
         os.environ.update(env)
         try:
@@ -59,6 +60,24 @@ class WaitingJobTests(unittest.TestCase):
             self.assertTrue(drain.Budget(10000).exhausted())   # stays yielded
             with open(env["MINI_YIELD_FLAG"]) as h:
                 self.assertEqual(h.read().strip(), "deploy-tracker")
+        finally:
+            for k, v in old.items():
+                if v is None:
+                    os.environ.pop(k, None)
+                else:
+                    os.environ[k] = v
+
+    def test_no_yield_in_the_first_ten_minutes(self):
+        # 14 November 2026: Brazil's backfill yielded at its first check on
+        # every one of its nine turns and read nothing.
+        old = {k: os.environ.get(k) for k in ("MINI_YIELD_QUEUE", "MINI_YIELD_AFTER")}
+        os.environ["MINI_YIELD_QUEUE"] = self.queue
+        os.environ.pop("MINI_YIELD_AFTER", None)
+        try:
+            self.ticket("br-weekly", self.sleeper.pid)
+            self.assertFalse(drain.yield_now(clock=lambda: drain._STARTED + 599))
+            drain._yield["at"] = None
+            self.assertTrue(drain.yield_now(clock=lambda: drain._STARTED + 601))
         finally:
             for k, v in old.items():
                 if v is None:

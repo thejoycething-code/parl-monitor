@@ -38,9 +38,11 @@ debates:
     for every URL. Crawl-delay 20 s, which the guard applies to the host.
   * Measured 21 October 2026: the newest issue was of 30 September (issue 7,
     published 1 October), so the record follows the sitting by about three
-    weeks; the run reads every issue of the session dated since --since
-    that it has not read, so the lag costs nothing but timeliness. Not a
-    same-day source.
+    weeks. That lag matched the weekly's 21-day lookback, so most issues
+    were published already outside it and never read (only 3 of the first
+    14 of session 2 by 13 November). The weekly now looks back
+    DAR_LOOKBACK_DAYS (120) and reads every issue in that span it has not
+    read, at most MAX_ISSUES a run. Not a same-day source.
 
 THE SHAPE. The text is the official record's, extracted by the Assembleia
 ("obtido de forma automática ... podendo conter erros"), with lines broken
@@ -154,6 +156,13 @@ DAR_FEED = "pt-dar"
 LEG_NUM = {"XI": "11", "XII": "12", "XIII": "13", "XIV": "14", "XV": "15", "XVI": "16",
            "XVII": "17", "XVIII": "18"}
 MAX_ISSUES = 12           # issues read in one run, at most (each costs 20 s of crawl-delay)
+# The record follows the sitting by about three weeks, as long as the
+# weekly's default lookback (21 days): an issue was often published already
+# outside the window and never read (13 November 2026: 3 of the session's
+# first 14 issues read). The current legislature's weekly therefore looks
+# back DAR_LOOKBACK_DAYS by sitting date, skipping issues already read
+# (no request for those), within MAX_ISSUES a run.
+DAR_LOOKBACK_DAYS = 120
 # An earlier legislature (--term, the history backfill): every session of it,
 # and as many issues as the run's budget allows (at 20 s each, robots.txt).
 MAX_ISSUES_TERM = 400
@@ -251,6 +260,18 @@ def issues(run):
     return sorted(out, key=lambda x: (x[4], x[3]))
 
 
+def dar_since(run, roman, until):
+    """The earliest sitting date the speeches step reads: the run's --since,
+    or for the current legislature's weekly (no --until) DAR_LOOKBACK_DAYS
+    back when that is earlier, because the record lags the sitting."""
+    if roman != LEG or until != "9999":
+        return run.since
+    import datetime
+    back = (datetime.date.fromisoformat(run.today)
+            - datetime.timedelta(days=DAR_LOOKBACK_DAYS)).isoformat()
+    return min(run.since, back)
+
+
 def speeches(run):
     try:
         listed = issues(run)
@@ -258,10 +279,11 @@ def speeches(run):
         run.gap("Diário da Assembleia catalogue unreadable: {0}".format(str(exc)[:100]))
         return
     until = getattr(run, "until", None) or "9999"
-    todo = [x for x in listed if run.since <= x[4] <= until]
     roman = leg_of(run)
+    since = dar_since(run, roman, until)
+    todo = [x for x in listed if since <= x[4] <= until]
     cap = MAX_ISSUES if roman == LEG else MAX_ISSUES_TERM
-    run.log("  [DAR] {0} issue(s) of the I Série since {1}".format(len(todo), run.since))
+    run.log("  [DAR] {0} issue(s) of the I Série since {1}".format(len(todo), since))
     fetched = 0
     for path, lg, sn, num, date in todo:
         doc_id = "{0}/{1}/{2}".format(roman, sn, num)

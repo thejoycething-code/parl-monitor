@@ -9,8 +9,9 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
-- **Terms in the source:** saziv 11, SDP (the source says which terms the member sat in, not when they took or left the seat)
-- **What the source covers:** the 10th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+- **Serving since:** at least 16 May 2024 (Sabor; saziv 11; SDP; the current unbroken run of periods, as the source dates them)
+- **Terms in the source:** saziv 6, SDP; saziv 7, SDP; saziv 11, SDP (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
@@ -21,7 +22,7 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Party history
 
-- SDP: 16 May 2024 to 28 October 2026 (the Sabor's transcripts, seen in debate 163 time(s))
+- SDP: 16 May 2024 to 11 November 2026 (the Sabor's transcripts, seen in debate 164 time(s))
 
 ## Votes on our ground (19)
 
@@ -55,8 +56,8 @@ Every vote:
 
 ## Committees and groups (18)
 
-- **Committees:** Odbor za obrazovanje, znanost i kulturu (Članovi); Odbor za ravnopravnost spolova (Predsjednica).
-- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Armenija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Australija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Finska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Irska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Island (Voditeljica); Međuparlamentarna skupina prijateljstva Hrvatska - Japan (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Južna Afrika (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kanada (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Meksiko (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Norveška (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Novi Zeland (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Republika Koreja (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - SAD (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Švedska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Vijetnam (Članovi).
+- **Committees:** Odbor za obrazovanje, znanost i kulturu (Članovi); Odbor za ravnopravnost spolova (Predsjednica); Odbor za zakonodavstvo (Članovi).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Armenija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Australija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Estonija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Finska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Island (Voditeljica); Međuparlamentarna skupina prijateljstva Hrvatska - Južna Afrika (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kanada (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Meksiko (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Norveška (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Novi Zeland (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Republika Koreja (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - SAD (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Švedska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Vijetnam (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

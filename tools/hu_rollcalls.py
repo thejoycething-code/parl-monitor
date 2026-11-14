@@ -122,6 +122,7 @@ MANDATES_S = 420          # at most this much of a run on members' records (step
 EMPTY_RETRY_DAYS = 7      # see mandates_queue
 BUDGET_S = 1200
 SOURCE = hu_store.WAPI
+FELICITAS = "felicitas"      # tools/hu_felicitas.py (13 November 2026)
 DETAIL_FIRST = ("T", "H", "B", "I")
 LICENCE = ("Registered use of the Országgyűlés's W-API (access code issued by the Office of the "
            "National Assembly, 20 October 2026); the record is the House's own")
@@ -292,7 +293,7 @@ def by_izon(conn):
                                                   "WHERE izon IS NOT NULL")}
 
 
-def store_division(conn, v, tax, wl, today, izon=None):
+def store_division(conn, v, tax, wl, today, izon=None, source=SOURCE):
     """Upsert one vote from szavazasok (or szavazas). Returns its paper key."""
     izon = izon if izon is not None else by_izon(conn)
     motion = (v.get("motions") or [None])[0] or {}
@@ -314,6 +315,11 @@ def store_division(conn, v, tax, wl, today, izon=None):
         "motion=excluded.motion, motion_kind=excluded.motion_kind, outcome=excluded.outcome, "
         "paper_key=excluded.paper_key, title=excluded.title, "
         "group_tallies=COALESCE(excluded.group_tallies, hu_divisions.group_tallies), "
+        # A vote first read from the public site (tools/hu_felicitas.py, while
+        # the W-API refused us) has yes, no and abstain only: when the W-API
+        # takes it over, its positions are read again from the W-API.
+        "positions_read=CASE WHEN hu_divisions.source = 'felicitas' AND excluded.source != "
+        "'felicitas' THEN 0 ELSE hu_divisions.positions_read END, "
         "areas=excluded.areas, matched_terms=excluded.matched_terms, tier=excluded.tier, "
         "rule=excluded.rule, watched=excluded.watched, source=excluded.source, "
         "as_of=excluded.as_of, last_seen=excluded.last_seen, note=excluded.note, "
@@ -322,7 +328,7 @@ def store_division(conn, v, tax, wl, today, izon=None):
          v["abstain"], v["total"], hu_store.passed_of(v["result"]), v["result"],
          motion.get("iromany") or None, kind_m, motion.get("outcome"), paper_key, title,
          json.dumps(v["groups"], ensure_ascii=False) if v.get("groups") else None,
-         hu_store.dumps(areas), hu_store.dumps(terms), tier, rule, int(watched), SOURCE, today,
+         hu_store.dumps(areas), hu_store.dumps(terms), tier, rule, int(watched), source, today,
          today, today, v.get("note"),
          json.dumps(motion.get("by") or [], ensure_ascii=False) if motion else None))
     return paper_key
@@ -415,7 +421,7 @@ def link_divisions(conn, tax, wl):
     for ts, motion, paper, title, kind, outcome, src, old in conn.execute(
             "SELECT vote_ts, motion, paper_key, title, motion_kind, outcome, source, "
             "areas || '|' || COALESCE(rule, '') || '|' || COALESCE(watched, 0) FROM hu_divisions "
-            "WHERE source = ?", (SOURCE,)).fetchall():
+            "WHERE source IN (?, ?)", (SOURCE, FELICITAS)).fetchall():
         key = paper or (hu_store.paper_of(motion or "", izon) if motion else None)
         t = _paper_title(conn, key) or title
         areas, terms, tier, rule, watched = hu_store.classify_division(tax, wl, key, t, kind, outcome)

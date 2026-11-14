@@ -9,7 +9,8 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
-- Not in the service source read (hr-sazivi, 17 October 2026: the 10th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates): nothing is said about this member's service.
+- **Terms in the source:** saziv 11, Možemo! (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
@@ -20,7 +21,7 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Party history
 
-- Možemo!: 12 July 2024 to 30 October 2026 (the Sabor's transcripts, seen in debate 160 time(s))
+- Možemo!: 12 July 2024 to 10 November 2026 (the Sabor's transcripts, seen in debate 161 time(s))
 
 ## Votes on our ground (17)
 

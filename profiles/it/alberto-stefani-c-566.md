@@ -25,13 +25,13 @@ Group spells, as the source dates them: LEGA - SALVINI PREMIER (27 March 2018 to
 
 ## Party history
 
-- Recorded at votes in the store: LEGA (first 23 November 2022, last 4 December 2025).
+- Recorded at votes in the store: LEGA (first 10 November 2022, last 4 December 2025).
 
-## Votes on our ground (352)
+## Votes on our ground (371)
 
-Recorded positions (352): “mission” 146, “no” 83, “absent” 76, “aye” 46, “abstain” 1.
-By area (every vote): abortion: “absent” 5, “no” 4, “aye” 3, “mission” 2; assisted dying: “no” 7, “mission” 2, “absent” 1; sex-based rights: “mission” 46, “absent” 35, “aye” 27, “no” 22; parental rights and education: “mission” 57, “no” 16, “absent” 2, “abstain” 1, “aye” 1; free speech and civil liberties: “absent” 5, “no” 5, “aye” 4, “mission” 1; religious freedom: “aye” 5, “absent” 1, “mission” 1; marriage and family: “mission” 42, “no” 9, “absent” 8, “aye” 4, “abstain” 1; surrogacy and embryology: “no” 24, “absent” 18, “aye” 2; prostitution and trafficking: “mission” 7, “absent” 6, “no” 3, “abstain” 1, “aye” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 129 vote(s): with their party's majority 129, against it 0.
+Recorded positions (371): “mission” 155, “no” 88, “absent” 81, “aye” 46, “abstain” 1.
+By area (every vote): abortion: “absent” 5, “no” 4, “aye” 3, “mission” 2; assisted dying: “mission” 8, “no” 7, “absent” 2; gender medicine and children: “absent” 1; sex-based rights: “mission” 46, “absent” 35, “aye” 27, “no” 22; parental rights and education: “mission” 58, “no” 18, “absent” 7, “abstain” 1, “aye” 1; free speech and civil liberties: “no” 7, “absent” 5, “aye” 4, “mission” 1; religious freedom: “aye” 5, “absent” 1, “mission” 1; marriage and family: “mission” 46, “no” 11, “absent” 10, “aye” 4, “abstain” 1; surrogacy and embryology: “no” 24, “absent” 18, “aye” 2; prostitution and trafficking: “absent” 7, “mission” 7, “no” 4, “abstain” 1, “aye” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 134 vote(s): with their party's majority 134, against it 0.
 With us or against us, on the 42 recorded vote(s) with a verdict: with us 38, against us 4.
 
 The latest 20:
@@ -59,13 +59,13 @@ The latest 20:
 | 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/6 - Votazione Ordine del giorno 9/2423-A E ABB/6; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education, tier 1 |
 | 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/5 - Votazione Ordine del giorno 9/2423-A E ABB/5; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education, tier 1 |
 
-332 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+351 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1 of 582 recorded vote(s) (486 absent, 95 excused or on leave), 2025-11-05 to 2025-12-04.
+- **Plenary votes** (derived): cast a vote in 0 of 545 recorded vote(s) (453 absent, 92 excused or on leave), 2025-11-12 to 2025-12-04.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-05. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

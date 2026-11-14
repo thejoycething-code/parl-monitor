@@ -33,15 +33,15 @@ Freedom
 
 ### 🔒 Background / Context
 
-What: Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso. Who: Dep. Kelany Sara ed altri. The decision lies with the Camera dei deputati. Where it stands: esame in comm. (last recorded event: 2026-10-21). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso. Who: Dep. Kelany Sara ed altri. The decision lies with the Camera dei deputati. Where it stands: esame in comm. (last recorded event: 2026-11-12). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 203 with us, 141 against, 71 undecided or with no record (Camera dei deputati). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 328 with us, 13 against, 74 undecided or with no record (Camera dei deputati). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso (19/C.2562)
 - Who: Dep. Kelany Sara ed altri; Camera dei deputati
-- Stage: esame in comm. (2026-10-21)
+- Stage: esame in comm. (2026-11-12)
 - Next date: none published
-- 5CA summary: 203 with us, 141 against, 71 undecided or with no record (Camera dei deputati).
+- 5CA summary: 328 with us, 13 against, 74 undecided or with no record (Camera dei deputati).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Camera dei deputati (parlamentari).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 157; allies (++): 117; firm opponents (--): 141, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 285; allies (++): 117; firm opponents (--): 13, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,13 +91,13 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 157; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 203 with us, 141 against, 71 undecided or with no record (Camera dei deputati).
+1. **Vote arithmetic:** 328 with us, 13 against, 74 undecided or with no record (Camera dei deputati).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
 ### 🔒 What is happening that we are responding to?
 
-2026-10-21: Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso, stage 'esame in comm.'.
+2026-11-12: Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso, stage 'esame in comm.'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Camera dei deputati): ++ x117  + x86  0 x71  - x0  -- x141. Targets (Y): 157. The sheet is beside this file: it-modifiche-al-codice-penale-e-altre-disposizioni-19-c-2562-5ca.csv.
+Five Column Analysis (Camera dei deputati): ++ x117  + x211  0 x74  - x0  -- x13. Targets (Y): 285. The sheet is beside this file: it-modifiche-al-codice-penale-e-altre-disposizioni-19-c-2562-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -162,8 +162,8 @@ Left blank at build time (rulebook cell 35).
 
 - Tier: B (open parliamentary data, the IT store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `19/C.2562`, https://www.camera.it/leg19/126?leg=19&idDocumento=2562, areas 8 (religious freedom).
-- Store takeaway: Ordinary bill 19/C.2562 in the Camera; presented by Dep. Kelany Sara ed altri; status changed on 21 October 2026
-- Key dates: introduced 2025-08-05; last recorded event 2026-10-21; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Store takeaway: Ordinary bill 19/C.2562 in the Camera; presented by Dep. Kelany Sara ed altri; status changed on 12 November 2026
+- Key dates: introduced 2025-08-05; last recorded event 2026-11-12; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-28; delivery 2026-11-18 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `19/C.2562`. Add a `bill_directions` line (direction with/against, why) to config/it_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc it --confirm-direction 19/C.2562 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
@@ -177,3 +177,4 @@ Changelog:
 
 - 2026-10-24 tools/country_briefs.py drafted every cell
 - 2026-10-31 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

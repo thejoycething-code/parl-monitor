@@ -7,7 +7,7 @@ Belgium. From the parliamentary monitor's store; positions are as the record giv
 
 ## Length of service
 
-- Not in the service source read (be-legislatures, 17 October 2026: the Chamber's member list of each legislature from the 48th; no seat dates): nothing is said about this member's service.
+- Not in the service source read (be-legislatures, 14 November 2026: the Chamber's member list of each legislature from the 48th; no seat dates): nothing is said about this member's service.
 
 ## 5CA placement
 

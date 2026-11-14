@@ -695,3 +695,144 @@ and four Cámara committees list nobody this week (the member-intel
 docstring names them). No sitting on our ground was on either chamber's paper
 for 21 to 29 October; the classification was checked on fixtures (a
 watchlisted bill's key, "eutanasia" in a bill's title).
+
+## Senate roll calls since September 2024, from the Gaceta (13 November 2026)
+
+The audit of 13 November found Colombia's votes ending on 25 September 2024,
+where the Senate's open-data file (`ucmr-52df`) stops. Re-checked the same
+day: that file's newest vote is still 2024-09-25 (data last updated 29
+October 2024); the datos.gov.co catalogue lists no other Congress vote set;
+the Senate's open-data pages (Documentos, Analítica) carry no votes; the
+Cámara's site has no votes section; Congreso Visible shows chamber totals
+only, newest 2022. The plenary actas in the Gaceta del Congreso are the only
+per-member record.
+
+| | Senate plenary actas | Cámara plenary actas |
+|---|---|---|
+| Format of the vote | **text**: "Votación nominal a ..." + "Por el Sí" / "Por el No", one senator per line, surname first (same form as `ucmr-52df`) | the electronic register is a **scanned 1-bit picture** (about 1700x2800 px a page); text has only the hand votes and the totals |
+| Measured | Gaceta 769 of 2026 (Acta 74, 3 June 2025): 15 headings, 10 votes; Gaceta 815 (Acta 48, 7 April 2026): 1 vote | Gacetas 366, 464, 738 of 2026: 4 to 9 registers each |
+| Lag | 3 to 13 months (3 June 2025 printed 22 June 2026) | about 3 to 4 months |
+| Read by | `tools/co_gaceta.py` | `tools/co_camara_ocr.py` (OCR, on the Mini only; below) |
+
+**Source.** redjurista.com keeps every issue keyless at
+`/Compilaciones2018/gacetasCongreso/<year>/gc_<NNNN>_<year>.pdf` (robots.txt
+allows it; the 2026 folder was current to 12 November). The Imprenta's own
+index timed out from the home line. Years run to about 2,300 to 2,400 issues
+(2024: 2,269; 2025: 2,389). No index says what an issue holds, so each new
+number is classified from page 1, read from the first 256 KB and last 512 KB
+(two Range requests; pypdf needs the tail for the page tree). Only Senate
+actas are then fetched whole (15 to 130 MB) and their extracted text
+archived.
+
+**Rules.** Each side of a two-sided vote is printed as its own block under
+the same heading; the reader joins them. A vote is stored when its names add
+up to the Secretaría's totals, or fall exactly one short (the
+one-member-unknown rule, `tally_note` starting `*`: Gaceta 769 prints 82
+names under a total of 83). Anything else is a [gap] line. Sittings on or
+before 25 September 2024 are skipped (the open data holds them).
+
+**Running.** Measured on the Mini: classifying an issue takes 2.5 to 3.5 s
+(about 15 a minute); a Senate acta downloads at about 250 KB/s (25 MB in 100
+s, 98 MB in about 400 s). So the weekly (`jobs/co-weekly.sh`) only
+classifies the week's new issues (five minutes), and
+`jobs/co-gaceta-backfill.sh` runs nightly at 20:45 on the Mini (plist in
+`ops/launchd/`, to install by hand): it reads the owed Senate actas and,
+while it lasts, works through the backlog from September 2024 (about 5,000
+issues: some six hours of classifying plus the downloads, so a few nights),
+three hours a night. A night with nothing to do publishes nothing. A 404
+below a number that exists is asked again a week later (60 a run, the open
+years only): on 13 November 2026 the 21 numbers missing between 1748 and
+1782 of 2026 were the newest issues, not yet uploaded.
+
+**Measured on five actas (13 November 2026, Gacetas 769, 776, 778, 782,
+815 of 2026):** 22 nominal votes; 21 stored (3 under the asterisk rule: one
+name short, or one senator printed twice on a side), 1 refused (a senator
+printed on both sides). Two layout quirks handled: totals printed with or
+without a colon ("Por el Sí 28" in Acta 55), and "Honorables Senadores"
+repeated before the No list.
+
+**Names.** Senators are matched to the keys already stored: the office
+words the open-data file put in two keys ("2do Vicepresidente ...") are
+ignored, and a printed name matches a stored one when both surnames are
+within one letter and the first given names agree, provided exactly one
+stored senator fits. Measured on four actas: 89 of 109 printed names matched
+exactly; 14 of the other 20 were spelling variants of a stored senator.
+Senators seated after September 2024 (Muñoz Lopera, Andrade Serrano, Bitar
+Castilla, Ortega Narváez, ...) get keys of their own.
+
+## Cámara roll calls since September 2024, by OCR of the Gaceta (13 November 2026)
+
+The Cámara's plenary actas print each electronic register as a picture:
+"Nombre de la votación: PL.510/25 SUBSIDIO DE VIVIENDA ... / Inicio de la
+votación: 18/03/2026 14:05:45 / Resultados de la Votación: No 65 74,31% / Si
+22 25,29%", then one row per representative, "1 ACOSTA INFANTE YENICA SUGEIN
+Si", surnames first, alphabetical. `tools/co_camara_ocr.py` reads them with
+Tesseract (spa) on the Mini, through `tools/co_gaceta.py`: the nightly
+backfill downloads each Cámara acta it has classified and OCRs every
+picture in it (a machine without Tesseract leaves them owed and says so).
+
+**OCR.** Three readings a picture (psm 6 and psm 4 at native size, psm 4
+at twice the size by macOS `sips`), keeping the one with the most rows that
+end in a readable vote. Measured on the Mini: the shaded sheets (Gaceta
+738) read best at native size and lose rows when enlarged; a clean sheet
+(464) read 41 rows of about 45 enlarged against 34 native. About a second a
+picture. Hand-kept sheets ("TEMA A VOTAR", X marks in columns) are never
+stored: the OCR loses which column a mark is in.
+
+**Nothing is guessed.** A register is stored only when the totals are read
+(a count the OCR broke, "Si 2 25,29%", is restored from the other side's
+count and the percentages only when the result gives the printed percentage
+to the hundredth), every row read resolves to exactly one representative, no
+one appears twice, and the rows' tally equals the totals, or is exactly one
+short (stored with an asterisk note, as for the Senate). A unanimous register
+("si 109 100%") needs only the names. Everything else stays in
+`co_registers` with its reason, and every run settles the open ones again
+(no download) as the roster grows.
+
+**Who is who.** The store's Cámara roster (`co_members`, from the attendance
+file 48i3-vuny) is the 2026-2030 Cámara only, and no open list of the
+2022-2026 Cámara was found (datos.gov.co, camara.gov.co, 13 November 2026).
+So representatives are learned from the registers: a name printed
+identically in three registers is a representative, unless it is a stored
+member spelled another way ("John"/"Jhon") or a near spelling of a name
+printed three times as often. A row is matched by spelling similarity and
+must beat the next candidate clearly. A learned member gets a key of its own
+(`co_members.source = 'gaceta-ocr'`).
+
+**Assembly.** A register runs over several pictures (two columns, often
+continued on the next page). It is cut off by the next heading, a hand-kept
+sheet's heading (also as the OCR breaks it, "REGISTROMANYAL"), an attendance
+report (rows stamped with a time), or, after its footer
+("[734be843-...]"), a picture with no rows. pypdf lists a page's pictures by
+name as text (Im13 before Im2); they are read in drawing order.
+
+**Totals.** Read as printed when a count agrees with its percentage; a count
+the OCR broke is restored from the other count only when the result gives
+its printed percentage to the hundredth; with one side read, the total is
+the one whole number that gives that percentage to the hundredth, or the
+register's last row number when it agrees within 0.6 points; a 100% line
+with its side unreadable takes the side every readable vote cell shows.
+
+**Vote cells the OCR loses** (the shaded rows) are settled only when the
+totals leave no choice: 98 Sí and 2 No printed, 96 Sí and 2 No read, two
+names left, so both Sí. Otherwise the register is not stored.
+
+**Who is who.** The attendance report printed in every acta ("Reporte de
+la sesión ... Presentes ... Ausentes", rows stamped with the time) reads
+almost perfectly and is the main source of the 2022-2026 names; register
+rows count too. A name is matched on the stretch of the row that lines up
+with it (junk off the shading and a garbled row number cost nothing), which
+must start and end at a word break, and it must beat the next member by
+0.05. A printed name that is a stored name with a given name more or less
+("MOSQUERA TORRES JAMES") is that member. Known limit: a member printed
+differently in the 2026 attendance file and in the registers ("RODRIGUEZ
+BELTRAN CANCHIMBO EDISON" / "RODRIGUEZ CANCHIMBO EDINSON") gets two keys.
+
+**Measured on 14 actas (13 November 2026, Gacetas 309 to 1712 of 2026,
+readings in `tests/fixtures/co/gaceta/ocr-issues/`).** 62 electronic
+registers: **15 stored** (3 unanimous, 12 split; 7 with an asterisk; 22 vote
+cells settled by the totals). Of the rest, 22 lack a total or a date the
+OCR could read, and 25 lose too many vote cells on shaded rows (both
+sides open) or too many rows. Hand-checked: Gaceta 1712, PL.348/24 (98-2),
+both No votes; Gaceta 793, the order of the day of 26 March 2026 (40-50).
+Also 75 hand-kept sheets, never stored. About 2.5 minutes of OCR an acta.

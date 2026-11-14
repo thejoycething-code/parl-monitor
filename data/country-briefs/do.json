@@ -172,13 +172,14 @@
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
    "2026-10-25 tools/country_briefs.py refreshed by the builder",
-   "2026-11-01 tools/country_briefs.py refreshed by the builder"
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-13 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "c6627a538eabe41d3b61975665c0dc637651de39b4ed0253c8de4b21fc18b53a",
+  "content": "6566ef5f299856e9fb0c7d6ad5c51731ce83565a4a92dc9e60ea0500f794720b",
   "generated": "2026-10-11",
   "key": "06115-2024-2028-CD",
   "ready": false,
-  "sha": "cd3234af05cd161209568e31c471c4929b1520d8ba874fb92b3adec307211b21",
+  "sha": "a592875ce235429343fc4079ade27d309f842a4a090f667400705ba765a86f8e",
   "title": "Proyecto de ley que reconoce el derecho preferente de los padres, madres o tutores a elegir la educación sexual de sus hijos y prohíbe la educación sexual integral, la sexualización prematura y la ideología de género en el sistema educativo dominicano."
  },
  "do-proyecto-de-ley-que-regula-la-libertad-religiosa-04711-2024-2028-cd": {
@@ -224,26 +225,28 @@
   "changelog": [
    "2026-10-18 tools/country_briefs.py drafted every cell",
    "2026-10-25 tools/country_briefs.py refreshed by the builder",
-   "2026-11-01 tools/country_briefs.py refreshed by the builder"
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-13 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "53a0afe615e56ce709b44e856dfc62e4bf13eb5afd94c6bc8a4bf3f202f350a7",
+  "content": "b820d898ffde024e03ee277c84bc514a0441c349a07b03089fd4cd1ba1f4e326",
   "generated": "2026-10-18",
   "key": "00677-2024-2028-CD",
   "ready": false,
-  "sha": "874274f757de329e04a6d6b7a2536f19d26285df4ec7c9f3ad65a0b4164ef518",
+  "sha": "b5b4355682ab245b57f8fc0026c084bdcceb85a3c2e384796f3a8eb1f2e9cb78",
   "title": "Proyecto de resolución de la Cámara de Diputados mediante el cual solicita al Poder Ejecutivo la adhesión y firma de la declaración del consenso de Ginebra sobre la promoción de la salud de la mujer y el fortalecimiento de la familia."
  },
  "do-proyecto-de-resolucion-de-la-camara-de-diputados-05858-2024-2028-cd": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
    "2026-10-25 tools/country_briefs.py refreshed by the builder",
-   "2026-11-01 tools/country_briefs.py refreshed by the builder"
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-13 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "01638ff40082f122751f57ce3c9a8c7126533b68096fec364850698dc8089598",
+  "content": "09bbd48aba1f6707a9bf2211eb1484982382baa16390c0ffe7d4f57c907409e0",
   "generated": "2026-10-11",
   "key": "05858-2024-2028-CD",
   "ready": false,
-  "sha": "bcfd648eaa3bae0121975cdd0640c205539c00a6fa64cf80a21be95069fd80f4",
+  "sha": "9d0ca01dff3f95bd68a359ff4a3f295a38db213396d4c8cf7523047f904acf06",
   "title": "Proyecto de resolución de la Cámara de Diputados mediante la cual solicita al presidente de República instruir al Ministerio de Relaciones Exteriores (MIREX) firmar la declaración del consenso de Ginebra sobre la promoción de la salud de la mujer y el fortalecimiento de la familia."
  }
 }

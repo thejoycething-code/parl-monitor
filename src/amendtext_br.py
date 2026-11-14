@@ -181,6 +181,34 @@ _FURNITURE = re.compile(r"\*CD\d+\*|Assinad[oa] eletronicamente pel[oa]\(a\)[^\n
                         r"\b[A-Z]{2,4} \d+ => [^\n]*|SF/\d{5}\.\d{5}-\d{2}[^\n]*|=====PAGE", re.I)
 
 
+_EMS_HEADING = re.compile(r"(?im)^[ \t]*emenda\s+n[º°o]\.?\s*(\d+)[ \t]*$")
+_EMS_END = re.compile(r"(?im)^[ \t]*Senado\s+Federal,\s+em\b")
+
+
+def ems_section(text, n):
+    """The words of Emenda nº n in the Senate's amendments paper (EMS): from
+    its own heading line to the next heading, or to the closing 'Senado
+    Federal, em ...'. Headings are 'Emenda nº 18' or 'EMENDA Nº 3'. None
+    when the paper has no such heading, or more than one."""
+    heads = list(_EMS_HEADING.finditer(text or ""))
+    mine = [i for i, m in enumerate(heads) if int(m.group(1)) == n]
+    if len(mine) != 1:
+        return None
+    i = mine[0]
+    start = heads[i].start()
+    end = heads[i + 1].start() if i + 1 < len(heads) else len(text)
+    closing = _EMS_END.search(text, heads[i].end(), end)
+    return text[start:closing.start() if closing else end].strip()
+
+
+def ems_purpose(part):
+    """An EMS amendment's operative words: everything after its heading line
+    (the Senate's papers carry no JUSTIFICAÇÃO), the first PURPOSE_TEXT
+    characters."""
+    body = _EMS_HEADING.sub("", part or "", count=1)
+    return " ".join(clean(body).split())[:PURPOSE_TEXT]
+
+
 def clean(text):
     return _FURNITURE.sub(" ", text or "")
 
@@ -229,14 +257,14 @@ class BrazilReader(amendtext.Reader):
     def candidates(self, conn):
         rows = conn.execute(
             "SELECT d.division_key, d.chamber, d.source_id, d.date, d.description, d.areas, d.bill_key, "
-            "b.senado_codigo FROM br_divisions d LEFT JOIN br_bills b USING (bill_key) "
+            "b.senado_codigo, b.camara_id FROM br_divisions d LEFT JOIN br_bills b USING (bill_key) "
             "WHERE d.description LIKE '%Emenda%' OR d.description LIKE '%texto%' OR d.description LIKE '%Destaque%' "
             "OR d.description LIKE '%express%' OR d.description LIKE '%dispositivo%' "
             "ORDER BY d.date DESC, d.division_key DESC")
         out = []
         for r in rows:
             d = dict(zip(("key", "chamber", "source_id", "date", "description", "areas", "bill_key",
-                          "senado_codigo"), r))
+                          "senado_codigo", "camara_id"), r))
             d["title"] = "{0} ({1})".format(" ".join((d["description"] or "").split())[:160], d["bill_key"] or "-")
             out.append(d)
         return out
@@ -301,6 +329,18 @@ class BrazilReader(amendtext.Reader):
                 return amendtext.Lookup("ok", refs=refs, texts=texts)
             kind, n = kind_of(m.group("kind")), _int(m.group("n"))
         entry, why = self._camara_emenda(objetos, kind, n, refs)
+        if entry is None and kind == "senado":
+            # 13 November 2026: a vote on "a Emenda do Senado Federal nº 18"
+            # never lists the EMS among its objetosPossiveis (14 of the 26
+            # unread on 7 November). The Senate's amendments are ONE
+            # proposição EMS of the bill, among its /relacionadas, whose PDF
+            # holds every one under an "Emenda nº N" heading (probed from
+            # the Mini, branch claude/br-senado-probe).
+            ems, ems_why = self._ems_emenda(row, n)
+            if ems is not None:
+                entry = ems
+            else:
+                why = "{0}; the bill's EMS: {1}".format(why, ems_why)
         if entry is None and re.match(r"(?:MPV|PLV) ", row.get("bill_key") or ""):
             # An emenda to a medida provisória is filed with the Congress's
             # mixed committee and numbered there: the Senate's record of the
@@ -316,6 +356,33 @@ class BrazilReader(amendtext.Reader):
                 return lk
             return amendtext.unreadable(refs, "votação {0}: {1}".format(vid, why))
         return amendtext.Lookup("ok", refs=refs, texts=texts + [entry])
+
+    def _ems_emenda(self, row, n):
+        """Emenda nº n of the Senate's amendments to the vote's bill, from the
+        bill's one EMS proposição. (entry, None) or (None, why)."""
+        cid = row.get("camara_id")
+        if not cid:
+            return None, "no Câmara id stored for {0}".format(row.get("bill_key"))
+        rel = self.client.get_json("{0}/proposicoes/{1}/relacionadas".format(CAMARA_API, cid), FEED,
+                                   "relacionadas-{0}".format(cid), archive=False)
+        ems = [o for o in ((rel or {}).get("dados") or []) if (o.get("siglaTipo") or "").upper() == "EMS"]
+        if len(ems) != 1:
+            return None, "{0} EMS among proposição {1}'s relacionadas".format(len(ems), cid)
+        o = ems[0]
+        prop = self.client.get_json("{0}/proposicoes/{1}".format(CAMARA_API, o["id"]), FEED,
+                                    "proposicao-{0}".format(o["id"]), archive=False)
+        url = ((prop or {}).get("dados") or {}).get("urlInteiroTeor")
+        label = "Emenda nº {0} do Senado Federal".format(n)
+        if not url:
+            return None, "EMS (proposição {0}) has no inteiro teor".format(o["id"])
+        text = self._paper(url, "EMS-{0}-{1}".format(o["id"], n))
+        if not text.strip():
+            return None, "the EMS paper is an image-only PDF ({0})".format(https(url))
+        part = ems_section(text, n)
+        if not part:
+            return None, "no 'Emenda nº {0}' heading in the EMS paper ({1})".format(n, https(url))
+        return amendtext.entry(label, "emenda", "camara:{0}:{1}".format(o["id"], n), https(url),
+                               ems_purpose(part), clean(part)), None
 
     def _codigo(self, bill_key, stored=None):
         """The Senate's codigoMateria of a bill: the one stored, or the one

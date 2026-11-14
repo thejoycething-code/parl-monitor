@@ -139,6 +139,17 @@ if [ "${GITHUB_ACTIONS:-}" != "true" ]; then
 else
   echo "ar-hcdn-actas: not run on GitHub (AR4: www.hcdn.gob.ar is read by the Mac Mini's scheduled monitor only)"
 fi
+# THE JEFE DE GABINETE'S WRITTEN ANSWERS (13 November 2026, Chris: "build the
+# mini reader", tools/ar_jgm_informes.py): the Cámara's copies of the Informes
+# de Gestión (argentina.gob.ar's robots.txt shuts out its PDFs). The index on
+# www.hcdn.gob.ar, then at most two informe PDFs not yet read, newest first,
+# back to 2010; questions on our ground go to ar_questions (kind
+# 'jgm-informe') with the answer in pq_answers. robots.txt first, no retry, a
+# 10 s floor; Mac Mini only (AR4). A gap never costs the run.
+if [ "${GITHUB_ACTIONS:-}" != "true" ]; then
+  python3 tools/ar_jgm_informes.py --budget-seconds "$(bash tools/collector_budget.sh 420 "$SECONDS" 600)" \
+    || echo "  [gap] ar-jgm-informes recorded gaps or failed; the next weekly asks once more"
+fi
 # What a Senate vote "en particular" is ON (21 October 2026, tools/amendment_text.py,
 # src/amendtext_ar.py): the article or title of the dictamen in the acta's Orden
 # del Día (the Senate's own PDF, never HCDN), matched with the Spanish terms; a
@@ -292,5 +303,6 @@ python3 tools/country_debate_packs.py --cc ar \
   || echo "  [gap] debate packs failed for ar; last week's packs stand"
 # The archive before the store: a store that cites payloads the archive
 # lacks is the worse of the two failures. Both merge, never clobber.
-python3 tools/raw_state.py --push
+python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
 python3 tools/db_state.py --push
+[ -z "${RAW_PUSH_FAILED:-}" ] || exit 1

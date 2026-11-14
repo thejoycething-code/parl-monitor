@@ -55,8 +55,9 @@ if [ "${BR_STATES_GITHUB:-}" = "true" ]; then
   # archive and the store. br_states.py exits 3 on gaps: still published.
   python3 tools/br_states.py --sources "$BR_GH_SOURCES" --budget-seconds 600 \
     || echo "  [gap] br-states: the GitHub-only sources ($BR_GH_SOURCES) recorded gaps or failed"
-  python3 tools/raw_state.py --push
+  python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
   python3 tools/db_state.py --push
+  [ -z "${RAW_PUSH_FAILED:-}" ] || exit 1
   exit 0
 fi
 # Where the GitHub-only sources are read this week: here (GitHub's own run),
@@ -269,5 +270,6 @@ if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
 fi
 # The archive before the store: a store that cites payloads the archive
 # lacks is the worse of the two failures. Both merge, never clobber.
-python3 tools/raw_state.py --push
+python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
 python3 tools/db_state.py --push
+[ -z "${RAW_PUSH_FAILED:-}" ] || exit 1

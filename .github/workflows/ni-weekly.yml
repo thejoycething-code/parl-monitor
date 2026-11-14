@@ -135,6 +135,11 @@ jobs:
         # committees exist". It is NOT committee scrutiny: NI committee
         # transcripts are not in the Open Data API at all.
         run: python3 tools/ni_committees.py | tee /tmp/ni-committees.log
+      - name: Plenary speeches on our ground (the last 60 days)
+        if: always()
+        # 13 November 2026: the store held no Assembly speech; until then
+        # tools/ni_speeches.py ran only as a history-backfill plan.
+        run: python3 tools/ni_speeches.py --since-days 60 --budget-seconds 600 | tee /tmp/ni-speeches.log
       - name: Pull open NI Executive consultations
         if: always()
         run: python3 tools/dg_consultations.py --nation ni | tee /tmp/ni-consultations.log

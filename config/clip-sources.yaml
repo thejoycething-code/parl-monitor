@@ -312,3 +312,10 @@ mx:
     Crónica's versiones estenográficas and the Diario de los Debates
     (tools/mx_chamber.py, on GitHub's runners); the video's reuse terms were
     not looked for. Not built.
+do:
+  status: not-built
+  source: "Cámara de Diputados de la República Dominicana (its plenary broadcast)"
+  terms: >-
+    Cámara de Diputados speeches are collected from 13 November 2026 from the
+    SIL's Debates and Actas (tools/do_chamber.py); the video's reuse terms
+    were not looked for. Not built.

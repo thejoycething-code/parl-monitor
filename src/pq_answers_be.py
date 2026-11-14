@@ -33,6 +33,22 @@ question was written in it (a second request, five seconds later), so the
 question and the answer are the Chamber's original words, never its
 translation. language is 'nl' or 'fr' accordingly.
 
+EARLIER LEGISLATURES (13 November 2026): THE CHAMBER'S OPEN DATA. The
+history backfill's questions of the 52nd to 55th come from
+data.lachambre.be/v0/qrva (tools/be_chamber.py), whose record of one
+question (/v0/qrva/<SDOCNAME>, XML) holds the question's texts and every
+answer in both languages: LANG, DEPOTDAT, DELAIDAT, DEPTN/DEPTF, AUT,
+TEXTQN/TEXTQF, and per answer n (NUMAn > 0) PUBLICAn ("B103, , 14/02/2023,
+20222023": the bulletin and its date), STATUSAn, CASAn and TEXTAnN/TEXTAnF.
+The collector hands that record to od_answer() and so to pq_answers.process
+as it reads it, and keeps the open-data id (SDOCNAME) among the answer's
+refs ("od:<SDOCNAME>"). A later read of such a question (an unanswered one, re-checked) asks
+the open data again by that id, never www.lachambre.be: the Chamber's
+firewall refused our crawl of the old legislatures' pages on 13 November
+2026. The id is only that, the Chamber's own: it cannot be derived from the
+page's dossier id (it carries DEPTPRES, the department's order in the
+government, where the page carries DEPTNUM).
+
 STATUS. A Reponse: 'answered', dated by its Date publication (the bulletin
 that printed it: the Chamber publishes no date of the answer itself). An
 answer sent straight to the member because of its size ("reponse directe
@@ -152,6 +168,109 @@ def answer_from(page, key, url, lang):
     return a
 
 
+OD_HOST = "data.lachambre.be"
+OD_DOC = "https://data.lachambre.be/v0/qrva/{0}"
+OD_THROTTLE_S = 5.0          # no robots.txt (404); the main site's crawl delay, kept
+# The open-data id kept among an answer's refs, marked so it is never taken
+# for the main site's dossier id (which the www reader keeps there too).
+OD_REF = re.compile(r"^od:(\d{2}-(?:B\d{3})?-\d+-\d+-\d{10,})$")
+OD_PUBLICA = re.compile(r"(B\d{3})?[^/]*?(\d{2}/\d{2}/\d{4})")
+
+
+def od_fields(raw):
+    """{TAG: text} of the one QRVADOC (or QRVADOCSUMMARY) record in an open-data reply."""
+    t = _decode(raw)
+    rec = re.search(r"(?s)<(QRVADOC(?:SUMMARY)?)>(.*)</\1>", t)
+    t = rec.group(2) if rec else t
+    out = {}
+    for tag, val in re.findall(r"(?s)<([A-Z][A-Z0-9_]*)>(.*?)</\1>", t):
+        out.setdefault(tag, " ".join(htmlmod.unescape(val).split()))
+    return out
+
+
+def od_records(raw, tag="QRVADOCSUMMARY"):
+    """[{TAG: text}] of each record of a list reply."""
+    return [od_fields(m) for m in re.findall(r"(?s)<{0}>.*?</{0}>".format(tag), _decode(raw))]
+
+
+def od_key(doc):
+    """'<legislature>-<DEPTNUM>-<QUESTNUM>', the key the main site's dossier id
+    gives (tools/be_chamber.question_key: '56-1454-0196'), or None."""
+    leg, dept, num = doc.get("LEGISL"), doc.get("DEPTNUM"), doc.get("QUESTNUM")
+    if not (leg and dept and num and dept.isdigit() and num.isdigit()):
+        return None
+    return "{0}-{1}-{2}".format(leg, dept.zfill(4), num.zfill(4))
+
+
+def od_page_id(doc):
+    """The main site's dossier id for the question's page: '<leg>-<bulletin or
+    Bxxx>-<DEPTNUM>-<QUESTNUM>-<DOCNAME>' (the page ignores the bulletin part)."""
+    key = od_key(doc)
+    if not key or not doc.get("DOCNAME"):
+        return None
+    bul = re.match(r"^\d+-(B\d{3})-", doc.get("SDOCNAME") or "")
+    leg, dept, num = key.split("-")
+    return "{0}-{1}-{2}-{3}-{4}".format(leg, bul.group(1) if bul else "Bxxx", dept, num,
+                                        doc["DOCNAME"])
+
+
+def _iso8(ymd):
+    ymd = (ymd or "").strip()
+    return "{0}-{1}-{2}".format(ymd[:4], ymd[4:6], ymd[6:8]) if re.match(r"^\d{8}$", ymd) else None
+
+
+def od_answer(doc, url=None):
+    """The Answer one open-data record holds, in the member's own language."""
+    key = od_key(doc)
+    if not key:
+        return pq_answers.unreadable("open-data record {0} has no department or number".format(
+            doc.get("SDOCNAME")), [doc.get("SDOCNAME")] if doc.get("SDOCNAME") else [])
+    lang = LANG.get((doc.get("LANG") or "n")[:1].lower(), "nl")
+    mine, other = ("F", "N") if lang == "fr" else ("N", "F")
+    refs = [key] + (["od:" + doc["SDOCNAME"]] if doc.get("SDOCNAME") else [])
+    a = pq_answers.Answer("unanswered", question_text=doc.get("TEXTQ" + mine) or doc.get("TEXTQ" + other),
+                          ministry=doc.get("DEPT" + mine) or doc.get("DEPT" + other), url=url,
+                          refs=refs, language=lang)
+    au = AUTHOR.match(doc.get("AUT") or "")
+    if au:
+        a.asker, a.asker_id = " ".join(au.group(1).split()), au.group(3)
+    else:
+        a.asker = doc.get("AUT") or None
+    texts, dates = [], []
+    n = 0
+    while True:                                         # NUMA1, NUMA2, ... while printed
+        n += 1
+        if "NUMA{0}".format(n) not in doc and "TEXTA{0}{1}".format(n, mine) not in doc:
+            break
+        text = doc.get("TEXTA{0}{1}".format(n, mine)) or doc.get("TEXTA{0}{1}".format(n, other))
+        if not text:
+            continue
+        texts.append(text)
+        pub = OD_PUBLICA.search(doc.get("PUBLICA{0}".format(n)) or "")
+        if pub:
+            dates.append(_iso(pub.group(2)))
+            if pub.group(1) and pub.group(1) not in a.refs:
+                a.refs.append(pub.group(1))
+    if texts:
+        a.status, a.answer_text = "answered", "\n\n".join(texts)
+        a.answered = sorted(d for d in dates if d)[-1] if any(dates) else None
+        return a
+    if WITHDRAWN.search(doc.get("STATUSQ") or "") or re.search(r"withdr", doc.get("STATUSQ") or "", re.I):
+        a.status = "withdrawn"
+        return a
+    a.due = _iso8(doc.get("DELAIDAT"))
+    return a
+
+
+def od_id_of(refs):
+    """The open-data id among a stored answer's refs, or None."""
+    for r in refs or []:
+        m = OD_REF.match(str(r))
+        if m:
+            return m.group(1)
+    return None
+
+
 class BelgiumReader(pq_answers.Reader):
     cc, table, key_col = "be", "be_questions", "question_id"
     member_table, member_key = "be_members", "member_key"
@@ -162,12 +281,33 @@ class BelgiumReader(pq_answers.Reader):
         self.client = client
         try:
             client.set_host_throttle("www.lachambre.be", CRAWL_DELAY_S)
+            client.set_host_throttle(OD_HOST, OD_THROTTLE_S)
         except AttributeError:                          # a test's stub client
             pass
 
     def candidates(self, conn):
-        return pq_answers.on_ground_rows(
+        # The open-data id a question read from data.lachambre.be keeps among
+        # its answer's refs (pq_refs), so a re-check asks the open data again.
+        rows = pq_answers.on_ground_rows(
+            conn, "SELECT q.question_id AS key, q.date, q.title, q.text, q.areas, q.url, "
+            "p.refs AS pq_refs FROM be_questions q LEFT JOIN pq_answers p "
+            "ON p.cc='be' AND p.question_key=q.question_id")
+        return rows or pq_answers.on_ground_rows(
             conn, "SELECT question_id AS key, date, title, text, areas, url FROM be_questions")
+
+    def _od(self, row, od_id):
+        key = str(row["key"])
+        try:
+            raw = self.client.get_bytes(OD_DOC.format(od_id), FEED, "qrva-od-{0}".format(key),
+                                        archive=False)
+        except Exception as exc:                        # noqa: BLE001 - fail loud
+            return pq_answers.unreadable("open-data record of question {0}: {1}".format(
+                key, str(exc)[:140]), [key, od_id])
+        doc = od_fields(raw or b"")
+        if od_key(doc) != key:
+            return pq_answers.unreadable("open-data record {0} is not question {1}".format(
+                od_id, key), [key, od_id])
+        return od_answer(doc, row.get("url"))
 
     def _page(self, url, key, lang):
         raw = self.client.get_bytes(url, FEED, "qrva-{0}-{1}".format(key, lang), archive=False)
@@ -175,6 +315,9 @@ class BelgiumReader(pq_answers.Reader):
 
     def fetch(self, row):
         key, url = str(row["key"]), row.get("url")
+        od_id = od_id_of(pq_answers._jl(row.get("pq_refs")))
+        if od_id:
+            return self._od(row, od_id)
         if not url or not dossier_id(url):
             return pq_answers.unreadable("question {0} has no page address stored".format(key), [key])
         first = "fr" if "language=fr" in url else "nl"

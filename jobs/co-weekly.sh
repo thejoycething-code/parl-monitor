@@ -1,6 +1,8 @@
 #!/bin/bash
-# Colombia weekly: both chambers' bill registers, Cámara plenary attendance
-# and the Senate's published roll calls (tools/co_rollcalls.py), both
+# Colombia weekly: the Senate's roll calls printed in the Gaceta del Congreso
+# since September 2024 (tools/co_gaceta.py), both chambers' bill registers,
+# Cámara plenary attendance and the Senate's published roll calls
+# (tools/co_rollcalls.py), both
 # chambers' committee seats and their sittings ahead (since 21 October 2026),
 # then publish the raw archive and the store.
 #
@@ -40,6 +42,16 @@ if [ "${CO_RECLASSIFY:-}" = "true" ]; then
   python3 tools/co_rollcalls.py --reclassify
 fi
 rc=0
+# The Senate's roll calls since September 2024 (tools/co_gaceta.py, 13
+# November 2026): the week's new Gaceta del Congreso issues, each classified
+# from page 1, so the nightly reader knows which are Senate actas.
+# Classified only (--no-read), five
+# minutes at most (a week adds about 50 issues): a Senate acta is a 100 to
+# 500 s download, too long for this hour, so the ones found stay owed for the
+# nightly jobs/co-gaceta-backfill.sh. Never fatal: a failure or a gap is a
+# [gap] line and the issues stay owed.
+python3 tools/co_gaceta.py --no-read --budget-seconds 300 \
+  || echo "  [gap] co-gaceta recorded gaps or failed; the next run retries"
 # The collector's budget is what the job's limit leaves after the publish and
 # the later steps, at most 30 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
@@ -132,5 +144,6 @@ python3 tools/country_briefs.py --cc co \
   || echo "  [gap] country-briefs failed for co; last week's briefs stand"
 # The archive before the store: a store that cites payloads the archive
 # lacks is the worse of the two failures. Both merge, never clobber.
-python3 tools/raw_state.py --push
+python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
 python3 tools/db_state.py --push
+[ -z "${RAW_PUSH_FAILED:-}" ] || exit 1

@@ -16,4 +16,8 @@
 set -eo pipefail
 cd "$(dirname "$0")/.."
 export PYTHONUNBUFFERED=1
+# The UK, devolved, US, Irish and Australian member profiles (13 November
+# 2026, src/mcp_profiles.py): rendered from the store into data/mcp-profiles/
+# for the sync to read. Never fatal: without them the MCP keeps last night's.
+python3 tools/mcp_profiles.py || echo "  [gap] mcp-profiles not rebuilt; the MCP keeps the last copy"
 python3 tools/mcp_sync.py

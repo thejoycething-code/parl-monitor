@@ -1816,3 +1816,39 @@ from the published raw archive):
 ## Argentina: the Boletín Oficial refuses the Mini, answers GitHub (13 November 2026)
 
 `www.boletinoficial.gob.ar` timed out at robots.txt from the Mac Mini on every Argentina weekly from 24 October 2026 (`<urlopen error timed out>`). A GitHub runner read robots.txt (200, 103 bytes) and `/seccion/primera` (200, 151 KB) on 13 November. `www.saij.gob.ar` answered the runner too, although it timed out once from the Mini on 31 October. datos.hcdn.gob.ar answered the Mini's one request a run on 29 and 31 October and refused it on 17 October and 7 November. The Argentina weekly now asks GitHub for a half (docs/argentina-scope.md, "Bills stale, Boletín blocked, two speeches").
+
+## Colombia: the Gaceta del Congreso on redjurista.com (13 November 2026)
+
+- `https://www.redjurista.com/Compilaciones2018/gacetasCongreso/<year>/gc_<NNNN>_<year>.pdf`:
+  IIS 10, keyless. HEAD gives Content-Length, Last-Modified, `Accept-Ranges: bytes`;
+  a missing number is a clean 404; the year folder's listing is 403. Range works
+  (`bytes=0-262143` and `bytes=-524288` both answer 206).
+- pypdf cannot read page 1 from the first 256 KB alone ("Invalid object in /Pages"):
+  the page tree and xref are at the end. Head plus the last 512 KB, concatenated,
+  read page 1 on all five issues tried (0.3 to 130 MB).
+- The Senate masthead is letter-spaced ("S E N A D O D E L A R E P Ú B L I C A");
+  running heads read "G aceta del Congreso" on even pages; "V otos" and
+  "Epiey ú" are pypdf's kerning splits.
+- `svrpubindc.imprenta.gov.co/senado/index.xhtml` timed out (http and https) from
+  the home line, 13 November 2026.
+
+## Italy: how the Camera's Allegato A prints amendments (13 November 2026)
+
+Read live from the MacBook Air through `src/http.py` on 13 November 2026 (sittings 371, 499, 503, 527, 625, 634 and 668 of the 19th legislature), for the 69 Camera votes the amendment-text reader could not link.
+
+* **No ids on some pages.** Sitting 527's Allegato A has no `eme.*` id at all. Its amendments sit in each article's `PROPOSTE EMENDATIVE` section (`<p id="ac.1451-A.eme_art_3" class="tipologia">`), text first, then the number in bold (`<strong>3.201. (da votare ai sensi dell'articolo 86, comma 4-bis, del Regolamento)</strong>`), then the outcome (`<p class="right">(Approvato)</p>`). Sitting 634 has id'd amendments for some acts and id-less sections for A.C. 2429.
+* **Bold numbers carry markup and stars.** `<strong>13-<em>bis</em>.01.</strong>`, `<strong>*3.2.</strong>` and `<strong>**17.06.</strong>` (the stars mark identical amendments).
+* **Added and replacement articles print a centred heading inside the amendment** (`<p class="center">Art. 13-<em>bis</em>.1.</p>`), the same markup as the bill's own article headings (`ART. 4.`) that separate amendments. Only a centred paragraph after the amendment's bold number ends it.
+* **Vote titles misprint amendment numbers.** "EM 1.100" (sitting 625) and "EM 5.100" (668) are the committee's 1.1000 and 5.1000, the only ones printed: the title drops a trailing zero.
+* **The act a vote is recorded under can be another act of the sitting.** Sitting 625's "EM 2.1" to "EM 2.5" and "ART AGG 2.01" sit under A.C. 2067 and are printed under A.C. 2304. The same happens in sitting 499 (A.C. 1049 votes, printed under 1298), 371 (107 under 976) and 634 (2592 under 2429). The reader takes the number under another act only when exactly one act on the vote's own page has it.
+* **Added-article titles drop the leading zero.** "Articolo aggiuntivo 13-bis.1 SIMIANI" (sitting 503) is the printed 13-bis.01, the one Simiani signs. The reader tries the zero only for a title that names an added article.
+
+## Hungary: W-API 401 since 4 November 2026; the public site answers the Mini (13 November 2026)
+
+- The Office exempted the Mac Mini's new address (31.51.160.193) from the CAPTCHA on 2 November. Since the 4 November weekly every W-API service answers **HTTP 401 with an empty body** to our access code (checked again from the Mini on 13 November: one `kepviselok.cgi` call, the code set and well formed). The cause is the Office's to name (code revoked, or still tied to the old address 31.51.160.254); asked on 13 November.
+- The rest of www.parlament.hu answers the Mini without a CAPTCHA (13 November): robots.txt is `User-Agent: *` / `Disallow:`, and the papers' PDFs (`/irom43/...`) download. The old per-member vote pages (`/internet/cplsql/ogy_szav.szav_lap_egy`, `ogy_szav.szav_lap`) answer 404. `/web/guest/szavazasok` is a shell filled by script from a JSON service under `/felicitas/api/` (not yet asked).
+- The breaker: three W-API 401s closed the whole host on 11 November, so the amendment PDFs were skipped too. `src/http.BREAKER_SCOPES` now gives `/cgi-bin/web-api-pub/` a breaker of its own.
+- Earlier legislatures' speeches no longer ask the Chamber at all: every
+  sitting record of the 52nd to 55th is already in the raw archive (read by
+  be_rollcalls in October), so tools/be_chamber.py reads them from data/raw
+  or from ~/runner/cache/be-criv, filled once from the published archive.

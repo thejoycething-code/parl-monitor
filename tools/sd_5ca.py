@@ -141,7 +141,9 @@ def place(scored):
                                     SD_KIND_WEIGHT.get(s[3] if len(s) > 3 else "vote", 0),
                                     s[1] or ""))
     signs = {(1 if s[0] > 0 else -1) for s in real if s[0]}
-    return stance.stance_to_column(best[0]), len(signs) > 1, best
+    # A mixed voting record is + or -, or 0 when evenly split (stance.place_mixed).
+    column, best, _note = stance.place_mixed(stance.stance_to_column(best[0]), best, real)
+    return column, len(signs) > 1, best
 
 
 def build_rows(conn, area, entries, automatic=None):

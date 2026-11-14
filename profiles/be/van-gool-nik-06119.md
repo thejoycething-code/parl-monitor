@@ -1,13 +1,15 @@
-# Van Gool Dominica
+# Van Gool Nik
 
-Belgium. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Belgium members](index.md).
+Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Belgium members](index.md).
 
 - **Party:** not given by the source
-- **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
+- **Status:** not on the source's current list
+- **Source id:** `06119`
 
 ## Length of service
 
-- Not in the service source read (be-legislatures, 17 October 2026: the Chamber's member list of each legislature from the 48th; no seat dates): nothing is said about this member's service.
+- **Terms in the source:** legislature 53 (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** the Chamber's member list of each legislature from the 48th; no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 

@@ -157,6 +157,8 @@ def parse_cover(text):
     members, speaker = [], None
     for m in _ROSTER.finditer(region):
         surname, given = m.group(1).strip(), m.group(3).strip()
+        # "Bevan-Baker, Dr. Peter (G)" on some covers: the title is not a name.
+        given = re.sub(r"^(?:Dr|Mr|Mrs|Ms)\.?[ \t]+", "", given)
         full = "{0} {1}".format(given, surname)
         member = {"key": slug(full), "name": full, "given": given, "surname": surname,
                   "riding": m.group(5).strip(), "party": PARTIES.get(m.group(4) or "", m.group(4)),
@@ -296,6 +298,36 @@ def fetch_day(ctx, day):
     # members table: the day is read against the members stored for its
     # General Assembly (stored_cover), and names not among them stay unknown.
     return text, parse_cover(text), leg, sess
+
+
+_TITLED = ("dr-", "mr-", "mrs-", "ms-")
+
+
+def merge_titled(conn):
+    """Members once stored under a key with a title ('dr-peter-bevan-baker',
+    from a cover printing "Dr. Peter") folded into the plain key, everywhere
+    a member key is kept. Returns the keys merged."""
+    merged = []
+    for (key,) in conn.execute("SELECT member_key FROM prov_members WHERE prov=?", (PROV,)).fetchall():
+        prefix = next((p for p in _TITLED if key.startswith(p)), None)
+        if not prefix:
+            continue
+        plain = key[len(prefix):]
+        for table, col in (("prov_member_terms", "member_key"), ("prov_votes", "member_key"),
+                           ("prov_speeches", "member_key"), ("prov_bills", "sponsor_key")):
+            where = "{0}=?".format(col) + ("" if table == "prov_votes" else " AND prov=?")
+            args = (plain, key) if table == "prov_votes" else (plain, key, PROV)
+            conn.execute("UPDATE {0} SET {1}=? WHERE {2}".format(table, col, where), args)
+        if conn.execute("SELECT 1 FROM prov_members WHERE prov=? AND member_key=?", (PROV, plain)).fetchone():
+            conn.execute("DELETE FROM prov_members WHERE prov=? AND member_key=?", (PROV, key))
+        else:
+            conn.execute("UPDATE prov_members SET member_key=?, given=REPLACE(REPLACE(given, 'Dr. ', ''), 'Dr ', ''), "
+                         "name=REPLACE(name, 'Dr. ', '') WHERE prov=? AND member_key=?", (plain, PROV, key))
+        merged.append(key)
+    # Two terms of one source for one legislature after the merge: keep one.
+    conn.execute("DELETE FROM prov_member_terms WHERE prov=? AND rowid NOT IN (SELECT MIN(rowid) FROM "
+                 "prov_member_terms WHERE prov=? GROUP BY member_key, legislature, source)", (PROV, PROV))
+    return merged
 
 
 def stored_cover(conn, legislature):
@@ -454,6 +486,10 @@ def collect(ctx, session=None, roster=True, bills=True):
     stats = {"days_listed": len(days)}
     if ctx.dry_run:
         return stats
+    merged = merge_titled(ctx.conn)
+    if merged:
+        ctx.log("  pe: folded titled member keys into their plain keys: {0}".format(", ".join(merged)))
+        ctx.conn.commit()
     if bills:
         stats.update(collect_bills(ctx, wl))
     newest = load_index()[-1]["date"] if load_index() else None

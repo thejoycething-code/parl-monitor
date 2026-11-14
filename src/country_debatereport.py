@@ -120,17 +120,19 @@ SOURCES = {
     "hu": "Országgyűlés speeches (the W-API's felszólalások)",
     # Canada (22 October 2026, branch ca-debate-report).
     "ca": "Hansard (ourcommons.ca), the Senate Debates (sencanada.ca) and committee evidence",
+    # Dominican Republic (13 November 2026, tools/do_chamber.py).
+    "do": "Cámara de Diputados Debates and Actas (diputadosrd.gob.do SIL)",
 }
 LANGUAGES = {"nl": "Dutch", "ch": "German, French or Italian", "at": "German", "fr": "French",
              "be": "Dutch or French", "hr": "Croatian", "sk": "Slovak", "pl": "Polish",
              "br": "Portuguese", "it": "Italian", "pt": "Portuguese", "ar": "Spanish",
-             "hu": "Hungarian", "ca": "English or French"}
+             "hu": "Hungarian", "ca": "English or French", "do": "Spanish"}
 CHAMBERS = {"nl": "Tweede Kamer", "ch": "Federal Assembly", "at": "Nationalrat",
             "fr": "Assemblée nationale", "be": "Chamber of Representatives",
             "hr": "Hrvatski sabor", "sk": "Národná rada", "pl": "Sejm",
             "br": "Câmara dos Deputados", "it": "Camera dei deputati",
             "pt": "Assembleia da República", "ar": "Senado de la Nación", "hu": "Országgyűlés",
-            "ca": "House of Commons"}
+            "ca": "House of Commons", "do": "Cámara de Diputados"}
 
 QUEUE_MARKER = "<!-- country-debate-report-translations v1 -->"
 PENDING = "[translation pending]"

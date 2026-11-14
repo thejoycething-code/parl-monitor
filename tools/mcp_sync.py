@@ -58,7 +58,17 @@ from src import vote_intern  # noqa: E402
 STORE = os.path.join(ROOT, "data", "parl-monitor.db")
 SIDECAR = os.path.join(ROOT, "data", "parl-monitor.db.json")
 FIVECA_DIR = os.path.join(ROOT, "data", "5ca")
+# The European Parliament's grid is written to briefs/, not data/5ca
+# (tools/make_eu_5ca.py OUT), as ONE sheet over every signed area with its
+# placement in a "Column" column. Until 13 November 2026 the MCP never saw it,
+# so get_5ca_sheet had no EU sheet for 747 MEPs. Read beside data/5ca.
+EU_SHEET = os.path.join(ROOT, "briefs", "eu-5ca.csv")
+EU_KEY = ("eu:ep-all-issues", "eu", "ep", "all-issues", None)
 PROFILES_DIR = os.path.join(ROOT, "profiles")
+# The UK, devolved, US, Irish and Australian members (src/mcp_profiles.py,
+# 13 November 2026), rendered by tools/mcp_profiles.py just before the sync
+# from the staff site's Politician Profiles data; not kept in git.
+MCP_PROFILES_DIR = os.path.join(ROOT, "data", "mcp-profiles")
 EDITIONS_DIR = os.path.join(ROOT, "editions")
 
 SCHEMA = "pm"
@@ -225,6 +235,16 @@ def sheet_of(stem):
     return None
 
 
+def eu_sheet_path(directory=FIVECA_DIR):
+    """briefs/eu-5ca.csv when reading the real data/5ca and it exists (a test's
+    own directory gets an eu-5ca.csv placed beside its sheets instead)."""
+    if os.path.abspath(directory) == os.path.abspath(FIVECA_DIR):
+        path = EU_SHEET
+    else:
+        path = os.path.join(directory, "eu-5ca.csv")
+    return path if os.path.exists(path) else None
+
+
 def latest_sheets(directory=FIVECA_DIR):
     """{key: (path, country, chamber, issue, date)}, the newest file of each sheet.
     An undated file is the sheet as it stands (its job rewrites it in place), so
@@ -242,6 +262,9 @@ def latest_sheets(directory=FIVECA_DIR):
         if key not in best or rank > best[key][0]:
             best[key] = (rank, (path, cc, chamber, issue, date))
     out = {k: v[1] for k, v in best.items()}
+    eu_sheet = eu_sheet_path(directory)
+    if eu_sheet:
+        out[EU_KEY[0]] = (eu_sheet,) + EU_KEY[1:]
     # The Westminster sheets are written as a set, every one dated the Monday it
     # was built. One whose latest file is older than its chamber's newest is a
     # retired name ("prostitution" became "prostitution-trafficking-and-sexual-
@@ -274,7 +297,9 @@ def placement_of(row):
     for p in PLACEMENTS:
         if str(row.get(p) or "").strip():
             return p
-    return None
+    # The EU grid (tools/make_eu_5ca.py) names the placement in one column.
+    col = str(row.get("Column") or "").strip()
+    return col if col in PLACEMENTS else None
 
 
 def _int(v):
@@ -301,8 +326,14 @@ def fiveca_rows(directory=FIVECA_DIR):
                        json.dumps({k: clean(v) for k, v in row.items() if k}, ensure_ascii=False))
 
 
-def profile_rows(directory=PROFILES_DIR):
-    for path in sorted(glob.glob(os.path.join(directory, "*", "*.md"))):
+def profile_paths(directories=(PROFILES_DIR, MCP_PROFILES_DIR)):
+    """[(directory, path)] of every profile file, the repo's first."""
+    return [(d, p) for d in directories for p in sorted(glob.glob(os.path.join(d, "*", "*.md")))]
+
+
+def profile_rows(directory=None):
+    dirs = (directory,) if directory else (PROFILES_DIR, MCP_PROFILES_DIR)
+    for directory, path in profile_paths(dirs):
         cc = os.path.basename(os.path.dirname(path))
         if cc == "samples" or os.path.basename(path) == "index.md":
             continue
@@ -468,11 +499,11 @@ def reload_set(pg, table, cols, rows):
 
 
 FILE_SETS = (
-    ("_fiveca", lambda: glob.glob(os.path.join(FIVECA_DIR, "*.csv")),
+    ("_fiveca", lambda: glob.glob(os.path.join(FIVECA_DIR, "*.csv")) + ([EU_SHEET] if os.path.exists(EU_SHEET) else []),
      ("sheet", "country", "chamber", "issue", "sheet_date", "row_no", "decision_maker",
       "placement", "target", "based_on", "confidence", "evidence_items", "data"),
      fiveca_rows),
-    ("_profiles", lambda: glob.glob(os.path.join(PROFILES_DIR, "*", "*.md")),
+    ("_profiles", lambda: [p for _d, p in profile_paths()],
      ("country", "file", "name", "body"), profile_rows),
     ("_editions", lambda: glob.glob(os.path.join(EDITIONS_DIR, "**", "*.md"), recursive=True),
      ("file", "country", "published", "body"), edition_rows),
