@@ -166,7 +166,7 @@ class LockQueueTests(unittest.TestCase):
                                                                 "MINI_YIELD_COUNT": "3"})
         rc, out = self.finish(again)
         self.assertEqual(rc, 0, out)
-        self.assertIn("already queued with the same settings", out)
+        self.assertIn("already queued or running with the same settings", out)
         other = self.start("history-backfill", hold=0.1, extra={"HB_COUNTRY": "do"})
         self.until(lambda: len(self.tickets()) == 2, "different work queues")
         for p in (first, br, other):
@@ -175,6 +175,31 @@ class LockQueueTests(unittest.TestCase):
         self.assertEqual(self.order(), ["co-gaceta-backfill", "history-backfill",
                                         "history-backfill"])
         self.assertEqual(os.listdir(os.path.join(self.tmp, "locks", "queue-keys")), [])
+
+    def test_a_backfill_already_running_with_the_same_settings_steps_aside(self):
+        # 14 November 2026, evening: three history-backfill copies at once,
+        # one running in a lane while others queued. A holder's key counts.
+        first = self.start("history-backfill", hold=1.5, extra={"HB_COUNTRY": "br"})
+        self.until(lambda: self.holder() == "history-backfill", "the holder")
+        again = self.start("history-backfill", hold=1.5, extra={"HB_COUNTRY": "br",
+                                                                "STEP_ASIDE_RC": "7"})
+        rc, out = self.finish(again)
+        self.assertEqual(rc, 7, out)
+        self.assertIn("already queued or running with the same settings", out)
+        rc, out = self.finish(first)
+        self.assertEqual(rc, 0, out)
+        self.assertEqual(self.order(), ["history-backfill"])
+
+    def test_a_save_never_steps_aside(self):
+        first = self.start("history-backfill", hold=1.0, extra={"HB_COUNTRY": "br",
+                                                                "COLLECT_PHASE": "save"})
+        self.until(lambda: self.holder() == "history-backfill", "the holder")
+        again = self.start("history-backfill", hold=0.1, extra={"HB_COUNTRY": "br",
+                                                                "COLLECT_PHASE": "save"})
+        for p in (first, again):
+            rc, out = self.finish(p)
+            self.assertEqual(rc, 0, out)
+        self.assertEqual(self.order(), ["history-backfill", "history-backfill"])
 
     def test_a_dead_waiters_ticket_is_skipped(self):
         os.makedirs(self.queue)

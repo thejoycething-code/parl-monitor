@@ -170,7 +170,7 @@ fi
 #   COLLECT: this wrapper again with COLLECT_PHASE=collect, in one of
 #     MINI_COLLECT_LANES (default 2) collect lanes (~/runner/lane-collect-N,
 #     each its own clone and lock; the least busy is taken), or for a
-#     *-backfill one of MINI_BACKFILL_LANES (default 1) of its own
+#     *-backfill one of MINI_BACKFILL_LANES (default 2) of its own
 #     (~/runner/lane-backfill-N), so collectors run side by side, never wait
 #     for writers, and never wait behind a backfill. A backfill in its lane
 #     does not yield (step 2b): it holds no lock anyone else needs. The
@@ -189,6 +189,16 @@ fi
 # again the old way (MINI_COLLECT=0). Less than MINI_COLLECT_MIN_FREE_GB
 # (default 15) free on the disk, or MINI_COLLECT=0: the old way, one pass
 # under the lock. A run that already holds the writers' lock does not split.
+# 0d. Free disk (tools/disk_check.py, 14 November 2026: 27 GB to 8 GB in an
+# afternoon, unsaid): under DISK_WARN_GB (20) a DM names the largest folders,
+# at most once in six hours. In the background; it deletes nothing.
+# DISK_CHECK=0 turns it off.
+if [ "${DISK_CHECK:-1}" != 0 ] && [ -z "${COLLECT_PHASE:-}${JUDGE_PHASE:-}" ] &&
+   [ -f "$(dirname "$0")/disk_check.py" ] && mkdir -p "$RUNNER/logs" "$RUNNER/locks"; then
+  RUNNER_HOME="$RUNNER" nohup python3 "$(dirname "$0")/disk_check.py" --alert \
+    >> "$RUNNER/logs/disk-check.log" 2>&1 < /dev/null &
+fi
+
 COLLECT_LANE=
 if [ -z "${LOCK_SUFFIX:-}" ] && [ "${MINI_COLLECT:-1}" != 0 ] && [ -z "${JUDGE_PHASE:-}" ] &&
    [ "$(cat "$LOCK/pid" 2>/dev/null)" != "$$" ] &&
@@ -205,10 +215,10 @@ if [ -z "${LOCK_SUFFIX:-}" ] && [ "${MINI_COLLECT:-1}" != 0 ] && [ -z "${JUDGE_P
     case "${COLLECT_PHASE:-}" in
       collect)
         # The least busy collect lane: free first, then the shortest queue.
-        # Backfills have lanes of their own (MINI_BACKFILL_LANES, default 1),
+        # Backfills have lanes of their own (MINI_BACKFILL_LANES, default 2),
         # so a scheduled job never waits behind a four-hour backfill.
         case "$JOB" in
-          *-backfill) pool=backfill; lanes="${MINI_BACKFILL_LANES:-1}" ;;
+          *-backfill) pool=backfill; lanes="${MINI_BACKFILL_LANES:-2}" ;;
           *) pool=collect; lanes="${MINI_COLLECT_LANES:-2}" ;;
         esac
         # A re-exec (step 2) already holds its lane: the same PID, the same lane.
@@ -230,8 +240,11 @@ if [ -z "${LOCK_SUFFIX:-}" ] && [ "${MINI_COLLECT:-1}" != 0 ] && [ -z "${JUDGE_P
       *)
         echo "  collecting outside the writers' lock first, then saving under it"
         export COLLECT_FOR="$JOB"
-        COLLECT_PHASE=collect bash "$0" "$JOB"
+        COLLECT_PHASE=collect STEP_ASIDE_RC=7 bash "$0" "$JOB"
         COLLECT_RC=$?
+        # The same backfill already queued or running elsewhere (step 1):
+        # nothing collected here, so nothing to save either.
+        [ "$COLLECT_RC" -eq 7 ] && exit 0
         [ "$COLLECT_RC" -eq 0 ] || echo "  the collect phase ended with exit $COLLECT_RC; saving whatever it staged"
         export COLLECT_RC
         export COLLECT_PHASE=save
@@ -307,8 +320,22 @@ queue_jobs() {   # job names of the tickets given on stdin, comma-separated
 # (job_key); a different HB_COUNTRY, PROVINCES or clock is different work.
 KEYS="$RUNNER/locks/queue-keys${LOCK_SUFFIX:-}"
 job_key() {
-  env | LC_ALL=C sort | grep -vE '^(MINI_YIELD_COUNT|MINI_JOB_STARTED|MINI_YIELD_FLAG|MINI_YIELD_QUEUE|MINI_YIELD_AFTER|MINI_RUN_FRESH|PUBLISH_GUARD|PM_HOST_BREAKER|GH_TOKEN|JUDGE_STAGE|JUDGE_PHASE|PWD|OLDPWD|SHLVL|_|SSH_[A-Z_]*|TERM[A-Za-z_]*|TMPDIR|XPC_[A-Z_]*|__CF[A-Za-z_]*|LaunchInstanceID|SECURITYSESSIONID|COMMAND_MODE|LOGNAME|USER|HOME|SHELL|MAIL|LANG|LC_[A-Z]*|PATH)=' \
+  env | LC_ALL=C sort | grep -vE '^(MINI_YIELD_COUNT|MINI_JOB_STARTED|STEP_ASIDE_RC|MINI_YIELD_FLAG|MINI_YIELD_QUEUE|MINI_YIELD_AFTER|MINI_RUN_FRESH|PUBLISH_GUARD|PM_HOST_BREAKER|GH_TOKEN|JUDGE_STAGE|JUDGE_PHASE|PWD|OLDPWD|SHLVL|_|SSH_[A-Z_]*|TERM[A-Za-z_]*|TMPDIR|XPC_[A-Z_]*|__CF[A-Za-z_]*|LaunchInstanceID|SECURITYSESSIONID|COMMAND_MODE|LOGNAME|USER|HOME|SHELL|MAIL|LANG|LC_[A-Z]*|PATH)=' \
     | shasum | cut -c1-40
+}
+# Across EVERY queue and every holder (14 November 2026, evening): with
+# collect lanes the same backfill could wait in the writers' queue, a lane's
+# queue and run in another lane at once (three history-backfill copies at
+# 17:58-18:20). A holder notes its key in its lock ($LOCK/key).
+same_backfill() {   # "pid N" of a live waiter or holder with this key, else nothing
+  for kf in "$RUNNER"/locks/queue-keys*/* "$RUNNER"/locks/state*/key; do
+    [ -f "$kf" ] && [ "$(cat "$kf" 2>/dev/null)" = "$1" ] || continue
+    case "$kf" in
+      */key) kp=$(cat "$(dirname "$kf")/pid" 2>/dev/null) ;;
+      *) kp=${kf##*-} ;;
+    esac
+    [ -n "$kp" ] && [ "$kp" != "$$" ] && kill -0 "$kp" 2>/dev/null && { echo "pid $kp"; return; }
+  done
 }
 MYKEY=
 trap '[ -n "$TICKET" ] && rm -f "$TICKET" "$KEYS/${TICKET##*/}"' EXIT
@@ -318,15 +345,17 @@ while :; do
   # ours: it takes no ticket and never queues a second time.
   [ "$(cat "$LOCK/pid" 2>/dev/null)" = "$$" ] && break
   if [ -z "$TICKET" ]; then
-    case "$JOB" in
-      *-backfill)
+    # A save never steps aside: it merges what its own collect staged.
+    case "$JOB${COLLECT_PHASE:+:$COLLECT_PHASE}${JUDGE_PHASE:+:$JUDGE_PHASE}" in
+      *:save) ;;
+      *-backfill|*-backfill:collect)
         MYKEY="$JOB $(job_key)"
         mkdir -p "$KEYS"
-        for qt in $(queue_live); do
-          [ "$(cat "$KEYS/$qt" 2>/dev/null)" = "$MYKEY" ] || continue
-          echo "  already queued with the same settings (pid ${qt##*-}); this copy steps aside"
-          exit 0
-        done ;;
+        twin=$(same_backfill "$MYKEY")
+        if [ -n "$twin" ]; then
+          echo "  already queued or running with the same settings ($twin); this copy steps aside"
+          exit "${STEP_ASIDE_RC:-0}"
+        fi ;;
     esac
     TICKET="$QUEUE/$(perl -MTime::HiRes=time -e 'printf "%017d", time() * 1000000')-$$"
     [ -n "$MYKEY" ] && echo "$MYKEY" > "$KEYS/${TICKET##*/}"
@@ -359,6 +388,7 @@ while :; do
   sleep "$LOCK_POLL"
 done
 echo $$ > "$LOCK/pid"; echo "$JOB" > "$LOCK/job"
+[ -n "$MYKEY" ] && echo "$MYKEY" > "$LOCK/key"
 [ -n "$TICKET" ] && rm -f "$TICKET" "$KEYS/${TICKET##*/}"
 TICKET=
 
@@ -415,19 +445,48 @@ if [ "${COLLECT_PHASE:-}" = collect ] && [ -n "${WRITERS_CLONE:-}" ]; then
       && echo "  data/$d starts as a clone of the writers' copy" \
       || { rm -rf "$CLONE/data/$d"; echo "  data/$d: no APFS clone here; the pull fetches it"; }
   done
-  # The store too, as a copy-on-write clone (second trial, 14 November 2026:
-  # a lane's own 2.7 GB store took free disk to the 15 GB floor while two
-  # lanes collected). A clone costs only the pages the job changes. The pull
-  # (db_state --pull, below) keeps it only if its bytes hash to the
-  # published store, so a clone taken while a writer had the store half
-  # changed, or changed and not yet published, is replaced as before.
-  rm -f "$CLONE/data/parl-monitor.db" "$CLONE/data/parl-monitor.db-wal" "$CLONE/data/parl-monitor.db-shm"
-  if [ -f "$WRITERS_CLONE/data/parl-monitor.db" ] && [ ! -e "$WRITERS_CLONE/data/parl-monitor.db-wal" ] && [ ! -e "$WRITERS_CLONE/data/parl-monitor.db-journal" ]; then
-    if cp -c "$WRITERS_CLONE/data/parl-monitor.db" "$CLONE/data/parl-monitor.db" 2>/dev/null; then
+fi
+# EVERY lane's store starts as a copy-on-write clone of the last published
+# store the writers held (second trial, 14 November 2026: a collect lane's
+# own 2.7 GB store took free disk to the 15 GB floor; the judge and
+# read-only clones kept 2.7 GB copies of their own). The writers' clone
+# keeps that copy, cache/store-published, as an APFS clone of its store
+# taken after each pull and each publish (snapshot_store, below), so later
+# writes to the writers' store never reach it. A clone costs only the pages
+# a job changes. db_state --pull keeps it only if it hashes to the published
+# store, and otherwise fetches as before. A read-only or own lane whose
+# store already is that one keeps its own; a collect lane or a judge's score
+# phase changes its copy every run, so it always starts afresh.
+SNAP="$RUNNER/cache/store-published"
+snapshot_store() {   # in the writers' clone, after a pull or a publish
+  [ -z "${LOCK_SUFFIX:-}" ] && [ -f data/parl-monitor.db ] && [ -f data/.store-pulled ] || return 0
+  [ -e data/parl-monitor.db-journal ] || [ -e data/parl-monitor.db-wal ] && return 0
+  [ data/parl-monitor.db -nt data/.store-pulled ] && return 0   # changed, not published
+  rm -rf "$SNAP.tmp" && mkdir -p "$SNAP.tmp" || return 0
+  if cp -c data/parl-monitor.db "$SNAP.tmp/parl-monitor.db" 2>/dev/null; then
+    for f in .store-pulled .store-local.json; do
+      [ -f "data/$f" ] && cp -p "data/$f" "$SNAP.tmp/$f"
+    done
+    rm -rf "$SNAP" && mv "$SNAP.tmp" "$SNAP"
+  else
+    rm -rf "$SNAP.tmp"   # no APFS clone here: lanes pull as before
+  fi
+}
+if [ -n "${LOCK_SUFFIX:-}" ] && [ -f "$SNAP/parl-monitor.db" ]; then
+  fresh=
+  case "${COLLECT_PHASE:-}${JUDGE_PHASE:-}" in collect|score) fresh=1 ;; esac
+  [ -f "$CLONE/data/parl-monitor.db" ] || fresh=1
+  [ "$(tail -n 1 "$CLONE/data/.store-pulled" 2>/dev/null)" = "$(tail -n 1 "$SNAP/.store-pulled" 2>/dev/null)" ] || fresh=1
+  if [ -n "$fresh" ]; then
+    mkdir -p "$CLONE/data"
+    rm -f "$CLONE/data/parl-monitor.db" "$CLONE/data/parl-monitor.db-wal" \
+      "$CLONE/data/parl-monitor.db-shm" "$CLONE/data/parl-monitor.db-journal"
+    if cp -c "$SNAP/parl-monitor.db" "$CLONE/data/parl-monitor.db" 2>/dev/null; then
       for f in .store-pulled .store-local.json; do
-        [ -f "$WRITERS_CLONE/data/$f" ] && cp "$WRITERS_CLONE/data/$f" "$CLONE/data/$f"
+        rm -f "$CLONE/data/$f"
+        [ -f "$SNAP/$f" ] && cp -p "$SNAP/$f" "$CLONE/data/$f"
       done
-      echo "  store starts as a clone of the writers' copy (kept only if it is the published one)"
+      echo "  store starts as a clone of the last published store (kept only if it is still the published one)"
     else
       rm -f "$CLONE/data/parl-monitor.db"
     fi
@@ -502,6 +561,7 @@ else
   fi
   [ "${COLLECT_PHASE:-}" = collect ] || rm -rf "$KEPT"
   python3 tools/db_state.py --pull || fail "db_state --pull"
+  snapshot_store
 fi
 # The score phase's copy (step 0b) gets the queues staged but not yet saved,
 # so they are not offered to the judge a second time.
@@ -648,6 +708,7 @@ store_unpublished=
 if [ data/parl-monitor.db -nt data/.store-pulled ] && git diff --quiet -- data/parl-monitor.db.json; then
   store_unpublished="the job changed the store but did not publish it (db_state.py --push)${job_failed:+; the job itself: $job_failed}"
 fi
+[ -z "$store_unpublished" ] && snapshot_store
 # A BUILD that failed commits nothing it built (22 October 2026: the first
 # Mini deploy stopped at its test gate yet committed a half-built
 # partner_site/mp-votes.html, 60 lines short). A job marked
