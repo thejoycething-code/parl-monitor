@@ -20,6 +20,10 @@
 #
 # Then the raw archive and the store are published, with every gated match
 # applied to its vote (the weekly's step does the same each week).
+# Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c, 14 November
+# 2026): in a lane of its own, on a copy of the store; the lock only to merge
+# and publish (tools/collect_save.sh). MINI_COLLECT=0 runs it the old way.
+# mini_run: collect-outside-lock
 set -o pipefail
 cd "$(dirname "$0")/.."
 # Its own heartbeat, never the weeklies' (tools/coverage.py ON_DEMAND).

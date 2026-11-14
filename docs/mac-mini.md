@@ -1030,8 +1030,9 @@ Safety:
   `~/runner/hostpace`): two jobs reading one parliament keep the host's gap
   between them, as one job would.
 - Disk: each collect run starts its lane's raw archive and shard cache as
-  fresh APFS clones of the writers' copies and pulls its own store (about
-  2.7 GB, real) and, once the work is staged, clears all three: an idle lane
+  fresh APFS clones of the writers' copies, its store too (kept only if it is
+  the published one, else pulled: 2.7 GB real), and, once the work is
+  staged, clears all three: an idle lane
   is only its git clone (about 0.6 GB). The first trial (14 November 2026)
   kept them between runs and two lanes cost 16 GB. With less than
   `MINI_COLLECT_MIN_FREE_GB` (default 15) free, a job collects the old way.
@@ -1040,19 +1041,36 @@ Safety:
 - `MINI_COLLECT=0` in the environment runs a job the old way, all under the
   writers' lock.
 
-Marked first (14 November 2026): `history-backfill` and `ni-weekly`. The
-others follow once these two have run side by side on the Mini; check with
+Marked first (14 November 2026): `history-backfill` and `ni-weekly`. Second
+trial that evening: ni-weekly collected in its lane for 30 minutes, its save
+ticket went first, and the save held the writers' lock for 4 minutes. Then
+(Chris, "Yes start building both now") every country weekly and backfill
+that can: the weeklies of at au be bo ca ch cl co de do ec es eu fr hn hr hu
+ie it nl pa pe pl prov pt sd sk sp sv uy, and amendtext- ca- ca-questions-
+co-gaceta- govuk- hu-karzat- latam-courts- pb- prov- questions-term-
+si-steps- sk-docs- sk-positions- uk-fill-backfill. Check with
 
-    grep -h "collect phase\|save:" ~/runner/logs/history-backfill.log ~/runner/logs/ni-weekly.log | tail -40
+    grep -h "collect phase\|save:\|clone\|cleared" ~/runner/logs/*.log | tail -60
     ls ~/runner/collect-stage/*/ ~/runner/collect-stage/*/conflict 2>/dev/null
 
-Not to be marked: jobs that post the edition or read the store to publish
-pages others rely on being current (monday-publish, edition-publish, the
-deploy, which has its own lane), the judges (step 0b), read-only jobs, and
-chains whose members already defer their publishes.
+Not marked (tests/test_collect_marks.py holds it):
+
+- jobs with a GitHub half that publishes the store while the Mini "holds the
+  lock" (ar-, br-, us-, gt-weekly, mx-*: tools/github_half.sh, `gh run`), and
+  any job that pulls the store mid-run;
+- the edition publishers (monday-publish, edition-publish, sunday-pull), the
+  chains and their members (evening-chain, overnight-watch, the division
+  watches, vote-briefs-daily, day-sweep), un-weekday;
+- the judges (step 0b), the deploy (own lane), read-only and no-store jobs;
+- table rebuilders and bulk rewrites (store-compact, votes-intern,
+  retag-backfill).
+
+A lane's store starts as an APFS clone of the writers' copy (kept only if it
+hashes to the published store), so a running lane costs the pages its job
+changes, not 2.7 GB.
 
 Tests: `tests/test_store_delta.py`, `tests/test_collect_stage.py`,
-`tests/test_host_pace.py`.
+`tests/test_host_pace.py`, `tests/test_collect_marks.py`.
 
 ## Backfills run on the Mini (9 October 2026)
 

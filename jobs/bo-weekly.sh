@@ -32,6 +32,10 @@
 # BO_PUBLISH=false the collector's exit code is passed straight through, so a
 # gap turns the GitHub step red and the failure alert hears of it.
 # mini_run: commit briefs
+# Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c, 14 November
+# 2026): in a lane of its own, on a copy of the store; the lock only to merge
+# and publish (tools/collect_save.sh). MINI_COLLECT=0 runs it the old way.
+# mini_run: collect-outside-lock
 set -eo pipefail
 cd "$(dirname "$0")/.."
 # The heartbeat (source_runs, stamped when the store is published) is keyed on

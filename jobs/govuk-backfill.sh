@@ -15,6 +15,10 @@
 # Reads only GOV.UK's Search and Content APIs (and Ofcom and NHS England, as
 # the Sunday pull does). About 1.3 s a text, four at a time: 30 days is
 # about 3,000 texts, 15 to 20 minutes. Then the raw archive and the store.
+# Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c, 14 November
+# 2026): in a lane of its own, on a copy of the store; the lock only to merge
+# and publish (tools/collect_save.sh). MINI_COLLECT=0 runs it the old way.
+# mini_run: collect-outside-lock
 set -o pipefail
 cd "$(dirname "$0")/.."
 # Its own heartbeat, never the Sunday pull's (tools/coverage.py ON_DEMAND).

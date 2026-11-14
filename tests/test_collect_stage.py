@@ -230,7 +230,11 @@ class MarkedJobsTests(unittest.TestCase):
             self.assertNotIn("mini_run: read-only", text, name)
             self.assertNotIn("mini_run: score-outside-lock", text, name)
             self.assertNotIn("mini_run: own-lane", text, name)
-            self.assertNotIn("slack", text.lower(), name)
+            # A DM (the country edition, vote briefs) may go from a lane: its
+            # once-a-day record (editions/, data/vote-briefs/) is a repo file
+            # the save puts in place even when the merge refuses the store
+            # change, so a re-run does not send it again (14 November 2026,
+            # every weekly marked). tests/test_collect_marks.py has the rest.
 
 
 if __name__ == "__main__":

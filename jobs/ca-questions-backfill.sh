@@ -25,6 +25,10 @@
 # its User-Agent, version=v1; never the House's hosts, never /search, never
 # the main openparliament.ca host. Exit 3: stored what it could, with gaps.
 # Then the raw archive and the store are published, as every collector's job.
+# Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c, 14 November
+# 2026): in a lane of its own, on a copy of the store; the lock only to merge
+# and publish (tools/collect_save.sh). MINI_COLLECT=0 runs it the old way.
+# mini_run: collect-outside-lock
 set -o pipefail
 cd "$(dirname "$0")/.."
 # Its own heartbeat, never the weekly's (tools/coverage.py ON_DEMAND).
