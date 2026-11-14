@@ -12,7 +12,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Serving since:** 19 October 2026 (Országgyűlés; term 43; Fidesz; the current unbroken run of periods, as the source dates them)
 - **First elected:** 2026 (the first mandate in the record, from 19 October 2026; term 43)
 - **Terms served:** 1 (term 43)
-- **Years of service:** 0 (the days of every mandate added up, to 4 November 2026)
+- **Years of service:** 0.1 (the days of every mandate added up, to 14 November 2026)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 2 May 1990), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
 Group spells, as the source dates them: Fidesz (19 October 2026 to now).
@@ -23,25 +23,29 @@ Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Fidesz (first 19 October 2026, last 19 October 2026).
+- Recorded at votes in the store: Fidesz (first 19 October 2026, last 3 November 2026).
 
-## Votes on our ground (1)
+## Votes on our ground (5)
 
-Recorded positions (1): “igen” 1.
-By area (every vote): free speech and civil liberties: “igen” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+Recorded positions (5): “igen” 3, “nem” 1, “tartozkodott” 1.
+By area (every vote): free speech and civil liberties: “igen” 3; marriage and family: “nem” 1, “tartozkodott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 3 Nov 2026 | tartozkodott | Fidesz (at the vote) | [összegző módosító javaslat elfogadva; on: A közvagyon védelmét és a közbizalom helyreállítását szolgáló egyes intézkedésekről és az ezekhez…](https://www.parlament.hu/irom43/00797/00797.pdf) | marriage and family, tier 1 |
+| 3 Nov 2026 | igen | Fidesz (at the vote) | [önálló indítvány elfogadva; on: A cégnyilvánosságról, a bírósági cégeljárásról és a végelszámolásról szóló 2006. évi V. törvény és a civil…](https://www.parlament.hu/irom43/00790/00790.pdf) | free speech and civil liberties, tier 2 |
+| 3 Nov 2026 | igen | Fidesz (at the vote) | [összegző módosító javaslat elfogadva; on: A cégnyilvánosságról, a bírósági cégeljárásról és a végelszámolásról szóló 2006. évi V. törvény é…](https://www.parlament.hu/irom43/00790/00790.pdf) | free speech and civil liberties, tier 2 |
+| 2 Nov 2026 | nem | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért a magyar édesanyákon akar takarékoskodni a kormány? | marriage and family, tier 2 |
 | 19 Oct 2026 | igen | Fidesz (at the vote) | [önálló indítvány elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjának megválasztásáról](https://www.parlament.hu/irom43/00874/00874.pdf) | free speech and civil liberties, tier 2 |
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 2 of 2 recorded vote(s), 2026-10-19 to 2026-10-19.
+- **Plenary votes** (derived): cast a vote in 29 of 29 recorded vote(s), 2026-10-19 to 2026-11-03.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-10-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-11-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

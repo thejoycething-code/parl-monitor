@@ -12,7 +12,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 22 September 2026
 - **First elected:** 2022 (the first mandate in the record, from 2 May 2022; term 42)
 - **Terms served:** 2 (term 42, 43)
-- **Years of service:** 4.4 (the days of every mandate added up, to 4 November 2026)
+- **Years of service:** 4.4 (the days of every mandate added up, to 14 November 2026)
 - **Periods:** 2 May 2022 to 22 September 2026 (Országgyűlés; term 42, 43; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 2 May 1990), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -32,7 +32,7 @@ Group spells, as the source dates them: Fidesz (2 May 2022 to 22 September 2026)
 Recorded positions (64): “nem” 29, “nem\_szavazott” 21, “bejelentett\_hianyzo” 7, “tartozkodott” 4, “igen” 3.
 By area (every vote): abortion: “nem\_szavazott” 2; parental rights and education: “nem\_szavazott” 4, “tartozkodott” 3, “bejelentett\_hianyzo” 2, “igen” 1, “nem” 1; free speech and civil liberties: “nem” 22, “nem\_szavazott” 8, “bejelentett\_hianyzo” 2, “igen” 1, “tartozkodott” 1; religious freedom: “nem\_szavazott” 1; marriage and family: “bejelentett\_hianyzo” 3, “nem” 3, “igen” 1, “nem\_szavazott” 1; prostitution and trafficking: “nem\_szavazott” 1; watched only: “nem\_szavazott” 5, “nem” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 32 vote(s): with their party's majority 32, against it 0.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 2, against us 3 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 2, against us 4 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -65,7 +65,7 @@ The latest 20:
 
 - **Plenary votes** (derived): cast a vote in 197 of 355 recorded vote(s) (90 absent, 67 excused or on leave, 1 present, not voting), 2026-05-09 to 2026-09-22.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-10-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-11-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -11,7 +11,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 20 August 2026
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 7 (term 37, 38, 39, 40, 41, 42, 43)
-- **Years of service:** 24.3 (the days of every mandate added up, to 4 November 2026)
+- **Years of service:** 24.3 (the days of every mandate added up, to 14 November 2026)
 - **Periods:** 15 May 2002 to 20 August 2026 (Országgyűlés; term 37, 38, 39, 40, 41, 42, 43; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 2 May 1990), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -19,7 +19,7 @@ Group spells, as the source dates them: Fidesz (15 May 2002 to 20 August 2026).
 
 ## 5CA placement
 
-- free speech and civil liberties (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
@@ -64,7 +64,7 @@ The latest 20:
 
 - **Plenary votes** (derived): cast a vote in 41 of 256 recorded vote(s) (111 absent, 98 excused or on leave, 6 present, not voting), 2026-05-09 to 2026-08-11.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-10-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-11-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

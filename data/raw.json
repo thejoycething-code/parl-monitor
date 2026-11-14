@@ -3643,7 +3643,7 @@
       "sha256": "31dd2ce3bc4e08a79daf0e5298cd1eee221dd40e1d5b04d251ad9e95b6ceb82c"
     },
     "2026-11-14": {
-      "bytes": 289189216,
+      "bytes": 292004075,
       "feeds": [
         "at-agenda",
         "at-chamber",
@@ -3698,6 +3698,10 @@
         "hr-questions",
         "hr-rollcalls",
         "hr-transcripts",
+        "hu-felicitas",
+        "hu-gazette",
+        "hu-govdocs",
+        "hu-ministers",
         "ie-rollcalls",
         "it-agenda",
         "it-chamber",
@@ -3738,11 +3742,11 @@
         "pt-regional-agenda",
         "pt-rollcalls"
       ],
-      "files": 12679,
-      "parts": 20,
+      "files": 12726,
+      "parts": 21,
       "published_by": "local",
-      "published_utc": "2026-11-14T18:00:10Z",
-      "sha256": "235cf050d609a942a654f5d87158ad0f72ff17218424d6b51a7eba95c5019568"
+      "published_utc": "2026-11-14T18:22:32Z",
+      "sha256": "ebfb36302fcce43f48338703af8b2e9b52bca2df453a6378c4be6300713f6cb2"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

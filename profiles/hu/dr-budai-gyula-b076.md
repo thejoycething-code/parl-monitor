@@ -11,7 +11,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 3 August 2026
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 5 (term 39, 40, 41, 42, 43)
-- **Years of service:** 15.7 (the days of every mandate added up, to 4 November 2026)
+- **Years of service:** 15.7 (the days of every mandate added up, to 14 November 2026)
 - **Periods:** 29 October 2018 to 3 August 2026 (Országgyűlés; term 41, 42, 43; Fidesz); 14 May 2010 to 7 May 2018 (Országgyűlés; term 39, 40; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 2 May 1990), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -19,7 +19,7 @@ Group spells, as the source dates them: Fidesz (14 May 2010 to 7 May 2018); Fide
 
 ## 5CA placement
 
-- abortion (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Országgyűlés): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
@@ -33,7 +33,7 @@ Group spells, as the source dates them: Fidesz (14 May 2010 to 7 May 2018); Fide
 Recorded positions (36): “nem\_szavazott” 22, “nem” 12, “tartozkodott” 2.
 By area (every vote): abortion: “nem” 1, “nem\_szavazott” 1; parental rights and education: “nem” 2, “tartozkodott” 2, “nem\_szavazott” 1; free speech and civil liberties: “nem\_szavazott” 14, “nem” 3; religious freedom: “nem” 1; marriage and family: “nem” 2, “nem\_szavazott” 1; prostitution and trafficking: “nem\_szavazott” 1; watched only: “nem\_szavazott” 5, “nem” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 12, against it 0.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 2, against us 3 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 2, against us 4 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -66,7 +66,7 @@ The latest 20:
 
 - **Plenary votes** (derived): cast a vote in 127 of 220 recorded vote(s) (89 absent, 4 present, not voting), 2026-05-09 to 2026-07-28.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-10-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-11-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Országgyűlés (képviselők).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 197; allies (++): 2; firm opponents (--): 0, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 198; allies (++): 1; firm opponents (--): 0, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Országgyűlés): ++ x2  + x44  0 x37  - x116  -- x0. Targets (Y): 197. The sheet is beside this file: hu-a-pedofil-bunelkovetok-kemia-kasztraciojanak-kul-t-573-5ca.csv.
+Five Column Analysis (Országgyűlés): ++ x1  + x45  0 x37  - x116  -- x0. Targets (Y): 198. The sheet is beside this file: hu-a-pedofil-bunelkovetok-kemia-kasztraciojanak-kul-t-573-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -180,3 +180,4 @@ Changelog:
 - 2026-10-21 tools/country_briefs.py refreshed by the builder
 - 2026-10-28 tools/country_briefs.py refreshed by the builder
 - 2026-11-04 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder
