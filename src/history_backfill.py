@@ -311,6 +311,12 @@ def fill(argv, budget_s):
             for a in argv]
 
 
+# What the runner adds when it stops a collector at the job's clock: the
+# period is unfinished, not failed (14 November 2026: Brazil's speeches ran
+# out of clock with 17 periods left and every such run alerted as a failure).
+PAST_TIME = "stopped by the history backfill: past its time"
+
+
 def subprocess_runner(argv, env, timeout, log=print):
     """Run one collector from the repo root, echoing its output as it goes.
     Returns (exit code, output)."""
@@ -327,7 +333,7 @@ def subprocess_runner(argv, env, timeout, log=print):
         log("    | " + line.rstrip("\n"))
         if time.monotonic() > deadline:
             proc.terminate()
-            lines.append("stopped by the history backfill: past its time\n")
+            lines.append(PAST_TIME + "\n")
             break
     try:
         rc = proc.wait(timeout=60)
@@ -348,6 +354,8 @@ def outcome(rc, out):
     """(status, stop_run) for one period from its collector's exit and words."""
     closed = bool(HOST_CLOSED.search(out or ""))
     unfinished = bool(UNFINISHED.search(out or ""))
+    if PAST_TIME in (out or "") and not closed:
+        return "partial", False                        # our clock, not the collector's fault
     if rc == 0 and not unfinished and not closed:
         return "done", False
     if rc == 0:
@@ -456,7 +464,13 @@ def run(conn, plan, since=SINCE_DEFAULT, minutes=MINUTES_DEFAULT, runner=None, c
             # The drain's own ceiling, not a refusal: the run's share is sent.
             cap_spent = (stop and plan.drain_cap and CAP_SPENT.search(out or "")
                          and not REFUSED.search(out or ""))
-            if status == "failed" or rc == 3 or (stop and not cap_spent):
+            # MORE TO DO IS NOT A GAP (14 November 2026): a period stopped by
+            # a clock (its own budget, or ours) is redone next run; only a
+            # failure, recorded gaps or a refusal make the run exit 3, so the
+            # failure alert means something.
+            more_to_do = status == "partial" and not stop and (
+                PAST_TIME in (out or "") or bool(UNFINISHED.search(out or "")))
+            if status == "failed" or (rc == 3 and not more_to_do) or (stop and not cap_spent):
                 rc_run = EXIT_GAPS
             if cap_spent:
                 log("  stopped: {0} requests to one host this run, the drain's cap; the rest "

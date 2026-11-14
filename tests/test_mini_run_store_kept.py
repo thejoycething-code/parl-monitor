@@ -15,10 +15,12 @@ def store_block():
     with open(os.path.join(ROOT, "tools", "mini_run.sh"), encoding="utf-8") as h:
         src = h.read()
     start = src.index('KEPT="$RUNNER/cache/store-kept"')
-    end = src.index('python3 tools/db_state.py --pull || fail "db_state --pull"\nfi\n')
-    end = src.index("fi\n", end) + 3
-    return src[start:end].replace('python3 tools/db_state.py --pull || fail "db_state --pull"',
-                                  "echo PULL")
+    end = src.index('python3 tools/db_state.py --pull || fail "db_state --pull"\n')
+    end = src.index("\nfi\n", end) + 4
+    # snapshot_store (the published store's copy for the lanes) is defined
+    # earlier in mini_run and has its own tests.
+    return "snapshot_store() { :; }\n" + src[start:end].replace(
+        'python3 tools/db_state.py --pull || fail "db_state --pull"', "echo PULL")
 
 
 class StoreKeptTests(unittest.TestCase):

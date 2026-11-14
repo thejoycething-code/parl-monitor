@@ -972,7 +972,7 @@ same shape as the judges above:
 
 1. **Collect**, outside the writers' lock, in a lane of its own:
    `~/runner/lane-collect-N` (`MINI_COLLECT_LANES`, default 2) for scheduled
-   jobs, `~/runner/lane-backfill-N` (`MINI_BACKFILL_LANES`, default 1) for
+   jobs, `~/runner/lane-backfill-N` (`MINI_BACKFILL_LANES`, default 2) for
    `*-backfill` jobs, so a scheduled job never waits behind a four-hour
    backfill. Each lane is its own clone and lock; the least busy lane is
    taken. The published store is pulled there as a copy and
@@ -1065,12 +1065,58 @@ Not marked (tests/test_collect_marks.py holds it):
 - table rebuilders and bulk rewrites (store-compact, votes-intern,
   retag-backfill).
 
-A lane's store starts as an APFS clone of the writers' copy (kept only if it
-hashes to the published store), so a running lane costs the pages its job
-changes, not 2.7 GB.
+A lane's store starts as an APFS clone of the last published store, so a
+running lane costs the pages its job changes, not 2.7 GB. Since the second
+round (14 November 2026, Chris: "Build all of this") that copy is
+`~/runner/cache/store-published/`: the writers' clone refreshes it (an APFS
+clone, seconds) after every pull and every publish, when nothing has written
+the store since, and every lane, judge and read-only clone starts from it,
+so none of them depends on the writers' copy being untouched at that moment.
+A clone whose copy no longer matches the published record pulls as before.
+
+**One copy of a backfill.** A `*-backfill` asked for again with the same
+settings (job_key) while a copy is queued or running, in a lane or under the
+writers' lock, steps aside at once (`already queued or running with the same
+settings (pid N)`). A save never steps aside.
+
+**Two backfill lanes** by default (`MINI_BACKFILL_LANES`), so a hand-run
+backfill does not wait behind the nightly history drain.
 
 Tests: `tests/test_store_delta.py`, `tests/test_collect_stage.py`,
-`tests/test_host_pace.py`, `tests/test_collect_marks.py`.
+`tests/test_host_pace.py`, `tests/test_collect_marks.py`,
+`tests/test_mini_run_snapshot.py`, `tests/test_mini_run_lock.py`.
+
+## Backfill "more to do" is not a failure (14 November 2026)
+
+The history backfill exited 3 (gaps) whenever a period ran out of clock:
+Brazil's speeches, 17 periods left, sent four failure alerts on 14
+November. A period stopped by a clock (the collector's own budget, or the
+history backfill stopping it at `HB_MINUTES`) is now recorded `partial` and
+redone next run, and the run exits 0. Exit 3 still means a collector failed,
+recorded gaps or a host refused us. Test:
+`tests/test_history_backfill.py::test_more_to_do_is_not_a_gap`.
+
+## Disk (14 November 2026)
+
+Free disk fell from 27 GB to 8 GB in an afternoon and nothing said so.
+
+- The 07:30 health DM has a line `Mini disk: N GB free of M GB`, with a
+  warning under 20 GB.
+- Every job starts `tools/disk_check.py --alert` in the background: under
+  `DISK_WARN_GB` (20) free it DMs the free space and the largest folders
+  under `~/runner` plus `~/.cache` and `~/Library/Caches` (du counts an APFS
+  clone in full), at most once in six hours (`DISK_ALERT_EVERY_H`; stamp
+  `~/runner/locks/disk-alerted`). Log: `~/runner/logs/disk-check.log`.
+  `DISK_CHECK=0` turns it off.
+- It deletes nothing. Safe to clear, by hand: an idle lane
+  (`~/runner/lane-*`, recreated on its next run), `~/runner/collect-stage/*/done`,
+  `~/runner/cache/store-kept`, pip and uv caches. Never the writers' clone
+  `~/runner/parl-monitor` or a stage that is not under `done/`.
+- Below 15 GB (`MINI_COLLECT_MIN_FREE_GB`) jobs collect the old way, under
+  the writers' lock.
+
+Test: `tests/test_disk_check.py`.
+
 
 ## Backfills run on the Mini (9 October 2026)
 

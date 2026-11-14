@@ -312,6 +312,16 @@ def raw_size(sidecar_path):
     return [line]
 
 
+def disk_lines():
+    """The Mini's free disk (tools/disk_check.py; 14 November 2026)."""
+    try:
+        import disk_check
+        line = disk_check.health_line()
+    except Exception:                                        # noqa: BLE001
+        return []
+    return [line] if line else []
+
+
 def london(when):
     try:
         from zoneinfo import ZoneInfo
@@ -472,7 +482,8 @@ def main(argv=None):
                   countries=countries, moved=moved,
                   country_jobs=country_health.all_jobs() if countries else (),
                   store=(store_size(os.path.join(ROOT, "data", "parl-monitor.db.json")) or [])
-                  + (raw_size(os.path.join(ROOT, "data", "raw.json")) or []) or None,
+                  + (raw_size(os.path.join(ROOT, "data", "raw.json")) or [])
+                  + disk_lines() or None,
                   stalls=stalls)
     print(text)
     if "--dm" in argv:
