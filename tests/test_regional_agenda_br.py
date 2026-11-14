@@ -110,27 +110,50 @@ class MinasGeraisTest(unittest.TestCase):
         self.assertTrue(items[1]["business"].startswith("Projeto de Lei nº 873/2023: Dispõe"))
         self.assertEqual(items[1]["detail"], "Votação - 2º Turno")
 
-    def test_never_pages(self):
-        with self.assertRaises(ValueError):
-            br.mg_url("comissoes/reunioes/pesquisa", formato="json", p=2)
+    def test_pages_but_never_resizes_or_sorts(self):
+        # ALMG lifted the robots.txt lines on 10 November 2026 and asked us
+        # to page; the page size and sort order stay at the defaults.
+        self.assertTrue(br.mg_url("comissoes/reunioes/pesquisa", formato="json", p=2)
+                        .endswith("?formato=json&p=2"))
+        for bad in ({"tp": 100}, {"ord": 0}, {"ordenacao": 1}):
+            with self.assertRaises(ValueError):
+                br.mg_url("comissoes/reunioes/pesquisa", formato="json", **bad)
 
-    def test_read_mg_splits_a_full_page(self):
-        full = fj("mg_comissoes.json")
-        full["resultadoPesquisa"]["numeroOcorrencias"] = 25     # more than a page of 20
-        empty = {"resultadoPesquisa": {"tamanhoPagina": 20, "numeroOcorrencias": 0,
-                                       "listaReuniao": []}}
+    def test_read_mg_pages_a_full_window(self):
+        page1 = fj("mg_comissoes.json")
+        page1["resultadoPesquisa"]["numeroOcorrencias"] = 25     # more than a page of 20
+        page1["resultadoPesquisa"]["totalPaginas"] = 2
+        page2 = fj("mg_comissoes.json")
+        page2["resultadoPesquisa"]["numeroPagina"] = 2
         asked = []
 
         class Client(FakeClient):
             def get_json(self, url, feed, slug, **kw):
                 asked.append(url)
                 if "comissoes" in url:
-                    return full if "ini=20261016&fim=20261211" in url else empty
+                    return page2 if url.endswith("&p=2") else page1
                 return json.loads(fx("mg_plenario_empty.json"))
         read = br.read_mg(Client({}), CTX)
-        self.assertGreater(len([u for u in asked if "comissoes" in u]), 1)
-        self.assertFalse(any("&p=" in u or "?p=" in u for u in asked))
-        self.assertEqual(read.items, [])
+        com = [u for u in asked if "comissoes" in u]
+        # One search over the whole window, then page 2: no date splitting.
+        self.assertEqual(len(com), 2)
+        self.assertTrue(all("ini=20261016&fim=20261211" in u for u in com))
+        self.assertNotIn("&p=", com[0])
+        self.assertTrue(com[1].endswith("&p=2"))
+        self.assertFalse([u for u in asked if br._MG_FORBIDDEN.search(u)])
+        self.assertEqual(len([i for i in read.items if i["body"] != "Plenário"]), 8)
+
+    def test_read_mg_page_cap_is_a_gap(self):
+        full = fj("mg_comissoes.json")
+        full["resultadoPesquisa"]["totalPaginas"] = br.MG_MAX_PAGES + 5
+
+        class Client(FakeClient):
+            def get_json(self, url, feed, slug, **kw):
+                if "comissoes" in url:
+                    return full
+                return json.loads(fx("mg_plenario_empty.json"))
+        read = br.read_mg(Client({}), CTX)
+        self.assertTrue(any("more than" in g for g in read.gaps))
 
 
 class RioTest(unittest.TestCase):
