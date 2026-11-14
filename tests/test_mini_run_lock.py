@@ -65,9 +65,9 @@ class LockQueueTests(unittest.TestCase):
             p.stdout.close()
         shutil.rmtree(self.tmp, ignore_errors=True)
 
-    def start(self, job, hold=0.3, wait=30, argv=None, poll=0.1):
+    def start(self, job, hold=0.3, wait=30, argv=None, poll=0.1, extra=None):
         env = {**os.environ, "T": self.tmp, "HOLD": str(hold), "LOCK_WAIT": str(wait),
-               "LOCK_POLL": str(poll)}
+               "LOCK_POLL": str(poll), **(extra or {})}
         p = subprocess.Popen(argv or [BASH, self.script, job], env=env, stdout=subprocess.PIPE,
                              stderr=subprocess.STDOUT, text=True)
         self.procs.append(p)
@@ -136,6 +136,26 @@ class LockQueueTests(unittest.TestCase):
             self.assertEqual(rc, 0, out)
         self.assertEqual(self.order(), ["co-gaceta-backfill", "overnight-watch",
                                         "history-backfill", "prov-backfill"])
+
+    def test_a_backfill_already_queued_with_the_same_settings_steps_aside(self):
+        # 14 November 2026: four extra history-backfill tickets waited at once.
+        first = self.start("co-gaceta-backfill", hold=1.5)
+        self.until(lambda: self.holder() == "co-gaceta-backfill", "the holder")
+        br = self.start("history-backfill", hold=0.1, extra={"HB_COUNTRY": "br"})
+        self.until(lambda: len(self.tickets()) == 1, "the first copy's ticket")
+        again = self.start("history-backfill", hold=0.1, extra={"HB_COUNTRY": "br",
+                                                                "MINI_YIELD_COUNT": "3"})
+        rc, out = self.finish(again)
+        self.assertEqual(rc, 0, out)
+        self.assertIn("already queued with the same settings", out)
+        other = self.start("history-backfill", hold=0.1, extra={"HB_COUNTRY": "do"})
+        self.until(lambda: len(self.tickets()) == 2, "different work queues")
+        for p in (first, br, other):
+            rc, out = self.finish(p)
+            self.assertEqual(rc, 0, out)
+        self.assertEqual(self.order(), ["co-gaceta-backfill", "history-backfill",
+                                        "history-backfill"])
+        self.assertEqual(os.listdir(os.path.join(self.tmp, "locks", "queue-keys")), [])
 
     def test_a_dead_waiters_ticket_is_skipped(self):
         os.makedirs(self.queue)
