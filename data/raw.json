@@ -3643,7 +3643,7 @@
       "sha256": "31dd2ce3bc4e08a79daf0e5298cd1eee221dd40e1d5b04d251ad9e95b6ceb82c"
     },
     "2026-11-14": {
-      "bytes": 271458763,
+      "bytes": 271647017,
       "feeds": [
         "at-agenda",
         "at-chamber",
@@ -3675,6 +3675,8 @@
         "co-gaceta",
         "co-rollcalls",
         "do-rollcalls",
+        "ec-courts",
+        "ec-govdocs",
         "ec-rollcalls",
         "es-rollcalls",
         "eu-amendment-text",
@@ -3724,11 +3726,11 @@
         "pt-regional-agenda",
         "pt-rollcalls"
       ],
-      "files": 10682,
-      "parts": 12,
+      "files": 10698,
+      "parts": 13,
       "published_by": "local",
-      "published_utc": "2026-11-14T15:35:00Z",
-      "sha256": "def020d381170c4cd44a39cb3f9f02cf3a7a3fd99fa00074dee14bb0c64a7c6a"
+      "published_utc": "2026-11-14T15:37:15Z",
+      "sha256": "eb80c029663a0078c08d3a5e026bcdfeda0b49e5e1cbba2c33bdd33fe68d5ceb"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
