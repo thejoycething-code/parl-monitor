@@ -4,41 +4,6 @@
     "reported": "2026-11-12",
     "reported_age": 12
   },
-  "feed:de_agenda": {
-    "first": "2026-11-13",
-    "reported": "2026-11-13",
-    "reported_age": 12
-  },
-  "feed:de_amendments": {
-    "first": "2026-11-13",
-    "reported": "2026-11-13",
-    "reported_age": 12
-  },
-  "feed:de_committee_reports": {
-    "first": "2026-11-13",
-    "reported": "2026-11-13",
-    "reported_age": 12
-  },
-  "feed:de_judgments": {
-    "first": "2026-11-13",
-    "reported": "2026-11-13",
-    "reported_age": 12
-  },
-  "feed:de_petition_snapshots": {
-    "first": "2026-11-13",
-    "reported": "2026-11-13",
-    "reported_age": 12
-  },
-  "feed:de_petitions": {
-    "first": "2026-11-13",
-    "reported": "2026-11-13",
-    "reported_age": 12
-  },
-  "feed:de_vorgaenge": {
-    "first": "2026-11-13",
-    "reported": "2026-11-13",
-    "reported_age": 12
-  },
   "feed:hu_committees": {
     "first": "2026-11-02",
     "reported": "2026-11-09",
@@ -64,24 +29,9 @@
     "reported": "2026-11-13",
     "reported_age": 33
   },
-  "feed:uss_people": {
-    "first": "2026-11-05",
-    "reported": "2026-11-12",
-    "reported_age": 22
-  },
-  "feed:uss_sessions": {
-    "first": "2026-11-02",
-    "reported": "2026-11-09",
-    "reported_age": 19
-  },
   "lost:Panama weekly:pa_bills": {
     "first": "2026-10-22",
     "reported": "2026-11-13",
     "reported_age": 33
-  },
-  "pipeline:Germany weekly": {
-    "first": "2026-11-13",
-    "reported": "2026-11-13",
-    "reported_age": 12
   }
 }
