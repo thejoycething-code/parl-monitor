@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Earlier periods:** 29 March 2022 to 8 January 2023 (legislature XV; PSD); 20 June 2011 to 24 October 2019 (legislature XII, XIII; PSD)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PSD (20 June 2011 to 24 October 2019); PSD (29 March 2022 to 16 October 2026).
+Group spells, as the source dates them: PSD (20 June 2011 to 24 October 2019); PSD (29 March 2022 to 13 November 2026).
 
 ## 5CA placement
 
@@ -25,10 +25,13 @@ Group spells, as the source dates them: PSD (20 June 2011 to 24 October 2019); P
 - sex-based rights (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (73)
+## Votes on our ground (578)
 
-DERIVED positions (73, from the group's vote, X5; not recorded per member): “Contra” 34, “Abstenção” 20, “A Favor” 19.
-By area (every vote): abortion: “Contra” 2; assisted dying: “Abstenção” 10, “Contra” 2, “A Favor” 1; gender medicine and children: “A Favor” 1; sex-based rights: “Contra” 3, “A Favor” 2; parental rights and education: “Abstenção” 6, “Contra” 4; free speech and civil liberties: “Contra” 6, “A Favor” 4; religious freedom: “A Favor” 4, “Contra” 3, “Abstenção” 1; marriage and family: “Contra” 12, “A Favor” 3, “Abstenção” 1; surrogacy and embryology: “A Favor” 1, “Contra” 1; prostitution and trafficking: “A Favor” 3, “Abstenção” 2, “Contra” 2.
+Recorded positions (29): “Contra” 28, “A Favor” 1.
+DERIVED positions (549, from the group's vote, X5; not recorded per member): “A Favor” 272, “Contra” 190, “Abstenção” 87.
+By area (every vote): abortion: “Contra” 37, “A Favor” 32, “Abstenção” 6; assisted dying: “Contra” 33, “A Favor” 30, “Abstenção” 22; gender medicine and children: “A Favor” 1; conversion practices: “A Favor” 2, “Contra” 2; sex-based rights: “A Favor” 37, “Contra” 36, “Abstenção” 6; parental rights and education: “Contra” 38, “A Favor” 23, “Abstenção” 19; free speech and civil liberties: “A Favor” 13, “Contra” 12, “Abstenção” 5; religious freedom: “A Favor” 12, “Contra” 7, “Abstenção” 1; marriage and family: “A Favor” 69, “Contra” 35, “Abstenção” 9; surrogacy and embryology: “A Favor” 41, “Contra” 15, “Abstenção” 9; prostitution and trafficking: “A Favor” 33, “Contra” 16, “Abstenção” 11; organ donation: “A Favor” 3, “Contra” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 29 vote(s): with their party's majority 29, against it 0.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,13 +58,16 @@ The latest 20:
 | 19 Jun 2026 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Aumenta para 1,5% a consignação de IRS às entidades de utilidade pública, ambientais e religiosas](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356907) · bill's areas | religious freedom |
 | 19 Jun 2026 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Procede à alteração do Código do Trabalho com incidência na parentalidade, na transparência salarial, na flexi…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356915) · bill's areas | marriage and family |
 
-53 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+558 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 6 Oct 2026 | [Reforça a proteção dos advogados em matéria de parentalidade, doença grave e gravidez de risco](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377345) | XVII/J/804 | author | marriage and family |
+| 20 Jun 2024 | [Recomenda ao Governo a autonomização dos crimes de ódio no Relatório Anual de Segurança Interna](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=263857) | XVI/R/162 | author | free speech and civil liberties |
+| 7 Mar 2023 | [Recomenda ao Governo a aprovação dos Planos de Ação que integram a Estratégia Nacional para a Igualdade e a Não Discriminação 2018-2030 e d…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=152623) | XV/R/538 | author | prostitution and trafficking |
+| 5 Dec 2022 | [Propõe a realização de um referendo sobre a não punibilidade da morte medicamente assistida quando praticada ou ajudada por profissionais d…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=152124) | XV/R/311 | author | abortion, assisted dying |
 
 ## Committees and groups (6)
 

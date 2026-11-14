@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Periods:** 31 March 2022 to 1 March 2026 (Assembleia da República; legislature XV, XVI, XVII; PS)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PS (25 October 2019 to 16 October 2026).
+Group spells, as the source dates them: PS (25 October 2019 to 13 November 2026).
 
 ## 5CA placement
 
@@ -23,10 +23,13 @@ Group spells, as the source dates them: PS (25 October 2019 to 16 October 2026).
 - religious freedom (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-10-17; derived (group vote, confirmed reading; not the member's own record)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (28)
+## Votes on our ground (215)
 
-DERIVED positions (28, from the group's vote, X5; not recorded per member): “Abstenção” 13, “A Favor” 8, “Contra” 7.
-By area (every vote): abortion: “Contra” 2; assisted dying: “Abstenção” 8, “A Favor” 3; parental rights and education: “A Favor” 2, “Abstenção” 2; free speech and civil liberties: “Contra” 4, “Abstenção” 2; religious freedom: “Contra” 1; marriage and family: “A Favor” 1, “Abstenção” 1; prostitution and trafficking: “A Favor” 2.
+Recorded positions (1): “Contra” 1.
+DERIVED positions (214, from the group's vote, X5; not recorded per member): “A Favor” 100, “Contra” 75, “Abstenção” 39.
+By area (every vote): abortion: “A Favor” 12, “Contra” 7, “Abstenção” 4; assisted dying: “A Favor” 27, “Contra” 19, “Abstenção” 16; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 25, “Contra” 3, “Abstenção” 2; parental rights and education: “Contra” 14, “A Favor” 7, “Abstenção” 3; free speech and civil liberties: “Contra” 10, “A Favor” 8, “Abstenção” 5; religious freedom: “A Favor” 2, “Contra” 2, “Abstenção” 1; marriage and family: “A Favor” 12, “Contra” 9, “Abstenção” 7; surrogacy and embryology: “A Favor” 9, “Contra” 2, “Abstenção” 1; prostitution and trafficking: “Contra” 15, “A Favor” 10.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,15 +56,16 @@ The latest 20:
 | 17 Oct 2025 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação final global; on: Recomenda ao Governo a adoção de orientações no que respeita às negociações europeias em curso sobre o Regulament…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315581) · bill's areas | prostitution and trafficking |
 | 17 Oct 2025 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Proíbe a ocultação do rosto em espaços públicos salvo determinadas exceções](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315166) · **watched** · bill's areas · their vote meant: against approving it in principle (by rule, from the vote's wording and the bill) | religious freedom |
 
-8 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+195 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 13 Feb 2026 | [Reforço da Rede Nacional de Cuidados Paliativos, assegurando uma resposta integrada ao longo do ciclo de vida](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356166) | XVII/R/601 | author | assisted dying |
 | 13 Feb 2026 | [Recomenda ao Governo a valorização dos Cuidados Paliativos Comunitários](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356165) | XVII/R/600 | author | assisted dying |
 | 11 Dec 2025 | [Recomenda a criação de um Projeto-Piloto de Literacia em Fertilidade e Parentalidade](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315860) | XVII/R/422 | author | marriage and family, surrogacy and embryology |
+| 17 Jun 2022 | [Simplifica o regime de proteção contra a desinformação, assegurando a sua articulação com o Plano Europeu de Ação Contra a Desinformação, p…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=131655) | XV/J/180 | author | free speech and civil liberties |
 
 ## Committees and groups (1)
 

@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Earlier periods:** 20 June 2011 to 25 October 2013 (legislature XII; PS)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PS (27 October 1995 to 24 October 1999); PS (20 June 2011 to 22 October 2015); PS (3 June 2025 to 16 October 2026).
+Group spells, as the source dates them: PS (27 October 1995 to 24 October 1999); PS (20 June 2011 to 22 October 2015); PS (3 June 2025 to 13 November 2026).
 
 ## 5CA placement
 
@@ -26,10 +26,12 @@ Group spells, as the source dates them: PS (27 October 1995 to 24 October 1999);
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (74)
+## Votes on our ground (146)
 
-DERIVED positions (74, from the group's vote, X5; not recorded per member): “A Favor” 34, “Abstenção” 23, “Contra” 17.
-By area (every vote): abortion: “Contra” 2; assisted dying: “Abstenção” 8, “A Favor” 5; gender medicine and children: “Contra” 1; sex-based rights: “A Favor” 3, “Contra” 2; parental rights and education: “A Favor” 6, “Abstenção” 4; free speech and civil liberties: “Contra” 5, “A Favor” 3, “Abstenção” 2; religious freedom: “A Favor” 5, “Contra” 2, “Abstenção” 1; marriage and family: “Abstenção” 7, “Contra” 5, “A Favor” 4; surrogacy and embryology: “A Favor” 2, “Abstenção” 1; prostitution and trafficking: “A Favor” 7.
+Recorded positions (1): “A Favor” 1.
+DERIVED positions (145, from the group's vote, X5; not recorded per member): “A Favor” 75, “Contra” 40, “Abstenção” 30.
+By area (every vote): abortion: “Contra” 12, “A Favor” 11, “Abstenção” 3; assisted dying: “A Favor” 14, “Abstenção” 9, “Contra” 2; gender medicine and children: “Contra” 1; sex-based rights: “A Favor” 3, “Contra” 2; parental rights and education: “A Favor” 9, “Abstenção” 7, “Contra” 6; free speech and civil liberties: “Contra” 5, “A Favor” 3, “Abstenção” 2; religious freedom: “A Favor” 9, “Contra” 2, “Abstenção” 1; marriage and family: “Abstenção” 7, “A Favor” 6, “Contra” 6; surrogacy and embryology: “A Favor” 8, “Contra” 2, “Abstenção” 1; prostitution and trafficking: “A Favor” 13, “Contra” 2; organ donation: “A Favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
 The latest 20:
 
@@ -56,7 +58,14 @@ The latest 20:
 | 25 Jun 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o desenvolvimento de uma Estratégia Nacional para a Natalidade nas áreas da fiscalidade e…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356927) · bill's areas | marriage and family |
 | 19 Jun 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Aumenta para 1,5% a consignação de IRS às entidades de utilidade pública, ambientais e religiosas](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356907) · bill's areas | religious freedom |
 
-54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+126 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 28 Sep 2012 | [Procede à 1.ª Alteração à Lei n.º 47/2006, de 28 de agosto, de forma a promover o empréstimo de manuais escolares em articulação com regime…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=37266) | XII/J/297 | author | parental rights and education |
+| 21 Sep 2011 | [Procede à 1.ª alteração à Lei n.º 47/2006, de 28 de Agosto, densificando o regime de empréstimos de manuais escolares e assegurando a sua a…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=36483) | XII/J/75 | author | parental rights and education |
 
 ## Committees and groups (8)
 

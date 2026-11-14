@@ -12,7 +12,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Serving since:** 3 June 2025 (Assembleia da República; legislature XVII; JPP; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: JPP (3 June 2025 to 16 October 2026).
+Group spells, as the source dates them: JPP (3 June 2025 to 13 November 2026).
 
 ## 5CA placement
 
@@ -66,11 +66,11 @@ The latest 20:
 | 8 Jun 2026 | [Recomenda ao Governo o reforço dos meios, da articulação territorial e da proteção das vítimas no combate ao tráfico de seres humanos](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356870) | XVII/R/1042 | author | prostitution and trafficking |
 | 8 Jun 2026 | [Recomenda ao Governo que assegure uma ponderação reforçada das famílias monoparentais, das famílias com dependentes com deficiência ou inca…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356868) | XVII/R/1040 | author | marriage and family |
 
-## Committees and groups (16)
+## Committees and groups (15)
 
 - **Committees:** Comissão da Reforma do Estado e Poder Local (CGP, since 26 June 2025); Comissão de Agricultura e Pescas (CGP, since 26 June 2025); Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias (CGP, since 26 June 2025); Comissão de Economia e Coesão Territorial (CGP, since 26 June 2025); Comissão de Infraestruturas, Mobilidade e Habitação (CGP, since 26 June 2025); Comissão Eventual para a Resiliência Nacional, Prevenção de Catástrofes Naturais e Acompanhamento do Portugal Transformação, Recuperação e Resiliência (PTRR) (CGP, since 27 May 2026); Subcomissão para a Igualdade e Não Discriminação (Efetivo, since 26 September 2025); Subcomissão para a Reinserção Social e Assuntos Prisionais (Efetivo, since 26 September 2025).
 - **Inquiries:** Comissão Parlamentar de Inquérito para avaliação da intervenção de Luís Neves enquanto diretor da Polícia Judiciária durante todos os seus mandatos (2018-2026) e eventual responsabilidade de membros do Governo que o nomearam e tutelaram (CGP, since 14 October 2026).
-- **Other bodies:** Grupo de Trabalho - Aliança Parlamentar Portuguesa pelo Direito à Alimentação (Efetivo, since 2 June 2026); Grupo de Trabalho - Audição de Peticionários e Audiências (Efetivo, since 9 July 2025); Grupo de Trabalho - Criação, modificação e extinção de Freguesias (Efetivo, since 14 October 2025); Grupo de Trabalho de Acompanhamento Parlamentar do processo de reprivatização parcial do capital social da TAP (Efetivo, since 28 January 2026); Grupo de Trabalho para a Implementação da Lei n.º 5-A 2026, de 28 de janeiro - Representação de Interesses (Efetivo, since 12 March 2026); Grupo de Trabalho sobre o Montado Nacional (Efetivo, since 30 September 2026); GT - Júri do Prémio Direitos Humanos 2026 (Efetivo, since 9 June 2026).
+- **Other bodies:** Grupo de Trabalho - Aliança Parlamentar Portuguesa pelo Direito à Alimentação (Efetivo, since 2 June 2026); Grupo de Trabalho - Audição de Peticionários e Audiências (Efetivo, since 9 July 2025); Grupo de Trabalho - Criação, modificação e extinção de Freguesias (Efetivo, since 14 October 2025); Grupo de Trabalho de Acompanhamento Parlamentar do processo de reprivatização parcial do capital social da TAP (Efetivo, since 28 January 2026); Grupo de Trabalho para a Implementação da Lei n.º 5-A 2026, de 28 de janeiro - Representação de Interesses (Efetivo, since 12 March 2026); Grupo de Trabalho sobre o Montado Nacional (Efetivo, since 30 September 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

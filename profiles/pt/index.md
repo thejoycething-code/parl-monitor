@@ -1,271 +1,1003 @@
 # Portugal: member profiles
 
-Store read 7 November 2026. 251 member(s) listed (sitting, or with a record), 249 with a record on our ground (a profile each); 94 vote(s) on our ground in the store.
+Store read 14 November 2026. 939 member(s) listed (sitting, or with a record), 933 with a record on our ground (a profile each); 791 vote(s) on our ground in the store.
+23 vote position(s) name someone not matched to exactly one listed member; they are shown under the printed name.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
 |---|---|---|---|---|---|---|---|---|
+| [Abel Baptista](abel-baptista-2167.md) | CDS-PP | Assembleia da República | Viana do Castelo | last period ended 15 September 2016 | 213 | 9 |  |  |
+| [Acácio Pinto](acacio-pinto-4208.md) | PS | Assembleia da República | Viseu | last period ended 22 October 2015 | 212 | 8 |  |  |
+| [Adão Silva](adao-silva-3.md) | PSD | Assembleia da República | Bragança | last period ended 25 March 2024 | 548 | 4 |  |  |
+| [Adelaide Canastro](adelaide-canastro-4401.md) | PSD | Assembleia da República | Porto | last period ended 22 October 2015 | 79 |  |  |  |
+| [Adolfo Mesquita Nunes](adolfo-mesquita-nunes-2849.md) | CDS-PP | Assembleia da República | Lisboa | last period ended 25 July 2013 | 57 |  |  |  |
 | [Adriana Rodrigues](adriana-rodrigues-7489.md) | PSD | Assembleia da República | Aveiro | serving since 3 June 2025 | 73 | 1 |  | 6 area(s) (1 auto) |
+| [Adriano Rafael Moreira](adriano-rafael-moreira-2027.md) | PSD | Assembleia da República | Porto | last period ended 31 December 2014 | 134 | 1 |  |  |
+| [Afonso Candal](afonso-candal-1488.md) | PS | Assembleia da República | Aveiro | last period ended 30 November 2010 | 29 |  |  |  |
+| [Afonso Oliveira](afonso-oliveira-4397.md) | PSD | Assembleia da República | Porto | last period ended 25 March 2024 | 360 | 1 |  |  |
+| [Agostinho Branquinho](agostinho-branquinho-2065.md) | PSD | Assembleia da República | Porto | last period ended 31 October 2010 | 27 |  |  |  |
+| [Agostinho Gonçalves Santa](agostinho-goncalves-santa-4363.md) | PS | Assembleia da República | Vila Real | last period ended 25 March 2024 | 211 | 8 |  |  |
+| [Agostinho Lopes](agostinho-lopes-208.md) | PCP | Assembleia da República | Braga | last period ended 31 December 2012 | 74 | 7 |  |  |
+| [Agostinho Santa](agostinho-santa-6236.md) | PS | Assembleia da República | Vila Real |  | 3 |  |  |  |
 | [Aida Carvalho](aida-carvalho-9194.md) | PS | Assembleia da República | Guarda | serving since 3 June 2025 | 74 | 1 |  | 7 area(s) (2 auto) |
-| [Alberto Fonseca](alberto-fonseca-5993.md) | PSD | Assembleia da República | Porto | serving since 6 June 2025; 2 earlier period(s) from 25 October 2019 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [Alberto Machado](alberto-machado-6937.md) | PSD | Assembleia da República | Porto | serving since 2 May 2024; 2 earlier period(s) from 25 October 2019 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [Alexandre Poço](alexandre-poco-7240.md) | PSD | Assembleia da República | Lisboa | serving since 25 October 2019 | 73 | 2 |  | 6 area(s) (1 auto) |
-| [Alfredo Maia](alfredo-maia-817.md) | PCP | Assembleia da República | Porto | serving since 15 September 2023; 1 earlier period(s) from 7 September 2022 | 74 | 3 |  | 6 area(s) (1 auto) |
-| [Almiro Moreira](almiro-moreira-8152.md) | PSD | Assembleia da República | Aveiro | serving since 26 March 2024 | 73 | 2 |  | 6 area(s) (1 auto) |
-| [Amílcar Almeida](amilcar-almeida-8157.md) | PSD | Assembleia da República | Vila Real | serving since 26 March 2024 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [Ana Bernardo](ana-bernardo-7913.md) | PS | Assembleia da República | Lisboa | serving since 29 March 2022 | 74 | 1 |  | 7 area(s) (2 auto) |
-| [Ana Catarina Peixoto](ana-catarina-peixoto-9112.md) | PSD | Assembleia da República | Braga |  | 73 |  |  | 6 area(s) (1 auto) |
-| [Ana Gabriela Cabilhas](ana-gabriela-cabilhas-8179.md) | PSD | Assembleia da República | Porto | serving since 26 March 2024 | 73 | 1 |  | 6 area(s) (1 auto) |
+| [Alberto Costa](alberto-costa-143.md) | PS | Assembleia da República | Lisboa | last period ended 22 October 2015 | 211 |  |  |  |
+| [Alberto Fonseca](alberto-fonseca-5993.md) | PSD | Assembleia da República | Porto | serving since 6 June 2025; 2 earlier period(s) from 25 October 2019 | 212 | 2 |  | 6 area(s) (1 auto) |
+| [Alberto Machado](alberto-machado-6937.md) | PSD | Assembleia da República | Porto | serving since 2 May 2024; 2 earlier period(s) from 25 October 2019 | 212 | 3 |  | 6 area(s) (1 auto) |
+| [Alberto Martins](alberto-martins-462.md) | PS | Assembleia da República | Porto | last period ended 19 July 2017 | 195 |  |  |  |
+| [Albino Ramos](albino-ramos-8004.md) | IL | Assembleia da República | Porto | last period ended 5 February 2025 | 18 | 1 |  |  |
+| [Alexandra Leitão](alexandra-leitao-6543.md) | PS | Assembleia da República | Santarém | last period ended 2 June 2025 | 187 | 7 |  |  |
+| [Alexandra Moura](alexandra-moura-5837.md) | PS | Assembleia da República | Lisboa | last period ended 9 September 2022 | 88 | 4 |  |  |
+| [Alexandre Poço](alexandre-poco-7240.md) | PSD | Assembleia da República | Lisboa | serving since 25 October 2019 | 329 | 3 |  | 6 area(s) (1 auto) |
+| [Alexandre Quintanilha](alexandre-quintanilha-5930.md) | PS | Assembleia da República | Porto | last period ended 25 March 2024 | 334 | 6 |  |  |
+| [Alexandre Simões](alexandre-simoes-1933.md) | PSD | Assembleia da República | Lisboa | last period ended 25 March 2024 | 117 |  |  |  |
+| [Alfredo Maia](alfredo-maia-817.md) | PCP | Assembleia da República | Porto | serving since 15 September 2023; 1 earlier period(s) from 7 September 2022 | 199 | 12 |  | 6 area(s) (1 auto) |
+| [Alma Rivera](alma-rivera-5706.md) | PCP | Assembleia da República | Lisboa | last period ended 25 March 2024 | 188 | 8 |  |  |
+| [Almiro Moreira](almiro-moreira-8152.md) | PSD | Assembleia da República | Aveiro | serving since 26 March 2024 | 142 | 2 |  | 6 area(s) (1 auto) |
+| [Altino Bessa](altino-bessa-1048.md) | CDS-PP | Assembleia da República | Braga | last period ended 22 October 2015 | 190 | 4 |  |  |
+| [Álvaro Almeida](alvaro-almeida-7093.md) | PSD | Assembleia da República | Porto | last period ended 28 March 2022 | 70 |  |  |  |
+| [Álvaro Castello-Branco](alvaro-castello-branco-1290.md) | CDS-PP | Assembleia da República | Porto | last period ended 5 June 2025 | 158 | 19 |  |  |
+| [Álvaro Reis Batista](alvaro-reis-batista-3966.md) | PSD | Assembleia da República | Castelo Branco | last period ended 24 October 2019 | 158 | 1 |  |  |
+| [Amadeu Soares Albergaria](amadeu-soares-albergaria-3919.md) | PSD | Assembleia da República | Aveiro | last period ended 24 October 2019 | 369 | 7 |  |  |
+| [Amílcar Almeida](amilcar-almeida-8157.md) | PSD | Assembleia da República | Vila Real | serving since 26 March 2024 | 142 | 1 |  | 6 area(s) (1 auto) |
+| [Ana Aragão](ana-aragao-7334.md) | PS | Assembleia da República | Castelo Branco | last period ended 2 June 2025 | 69 | 1 |  |  |
+| [Ana Bernardo](ana-bernardo-7913.md) | PS | Assembleia da República | Lisboa | serving since 29 March 2022 | 261 | 1 |  | 7 area(s) (2 auto) |
+| [Ana Catarina Mendonça Mendes](ana-catarina-mendonca-mendes-1212.md) | PS | Assembleia da República | Setúbal | last period ended 14 July 2024 | 444 | 7 |  |  |
+| Ana Catarina Peixoto | PSD | Assembleia da República | Braga | serving since 26 October 2026 |  |  |  | 6 area(s) (1 auto) |
+| [Ana Couto](ana-couto-2265.md) | PS | Assembleia da República | Lisboa | last period ended 19 June 2011 | 10 |  |  |  |
+| [Ana Drago](ana-drago-1941.md) | BE | Assembleia da República | Lisboa | last period ended 31 August 2013 | 109 | 18 |  |  |
+| [Ana Gabriela Cabilhas](ana-gabriela-cabilhas-8179.md) | PSD | Assembleia da República | Porto | serving since 26 March 2024 | 142 | 3 |  | 6 area(s) (1 auto) |
+| [Ana Godinho](ana-godinho-6532.md) | PS | Assembleia da República | Guarda | last period ended 2 June 2025 | 69 |  |  |  |
 | [Ana Isabel Ferreira](ana-isabel-ferreira-9506.md) | PSD | Assembleia da República | Porto | serving since 3 June 2025 | 73 | 3 |  | 6 area(s) (1 auto) |
+| [Ana Isabel Santos](ana-isabel-santos-6057.md) | PS | Assembleia da República | Setúbal | last period ended 25 March 2024 | 132 | 3 |  |  |
+| [Ana Jorge](ana-jorge-3986.md) | PS | Assembleia da República | Coimbra | last period ended 1 January 2012 | 11 |  |  |  |
+| [Ana Maria Silva](ana-maria-silva-7121.md) | PS | Assembleia da República | Braga | last period ended 2 December 2020 | 4 |  |  |  |
 | [Ana Martins](ana-martins-8196.md) | CH | Assembleia da República | Açores | serving since 3 June 2025 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Ana Oliveira](ana-oliveira-4330.md) | PSD | Assembleia da República | Coimbra | serving since 2 April 2024; 3 earlier period(s) from 16 July 2012 | 73 | 2 |  | 6 area(s) (1 auto) |
-| [Ana Silveira](ana-silveira-9629.md) | PSD | Assembleia da República | Vila Real | serving since 3 June 2025 | 73 | 2 |  | 6 area(s) (1 auto) |
-| [André Pinotes Batista](andre-pinotes-batista-6050.md) | PS | Assembleia da República | Setúbal | serving since 27 November 2015 | 74 |  |  | 7 area(s) (2 auto) |
-| [André Rijo](andre-rijo-8230.md) | PS | Assembleia da República | Lisboa | serving since 26 March 2024 | 74 | 2 |  | 7 area(s) (2 auto) |
-| [André Ventura](andre-ventura-6535.md) | CH | Assembleia da República | Lisboa | serving since 9 February 2026; 3 earlier period(s) from 25 October 2019 | 69 | 15 |  | 7 area(s) (2 auto) |
-| [Andreia Bernardo](andreia-bernardo-7753.md) | PSD | Assembleia da República | Lisboa | last period ended 31 October 2025 | 10 |  |  | 3 area(s) |
+| [Ana Mesquita](ana-mesquita-5705.md) | PCP | Assembleia da República | Lisboa | last period ended 28 March 2022 | 228 | 10 |  |  |
+| [Ana Miguel dos Santos](ana-miguel-dos-santos-6538.md) | PSD | Assembleia da República | Aveiro | last period ended 28 March 2022 | 70 |  |  |  |
+| [Ana Oliveira](ana-oliveira-4330.md) | PSD | Assembleia da República | Coimbra | serving since 2 April 2024; 3 earlier period(s) from 16 July 2012 | 350 | 5 |  | 6 area(s) (1 auto) |
+| [Ana Passos](ana-passos-5678.md) | PS | Assembleia da República | Faro | last period ended 28 March 2022 | 202 | 3 |  |  |
+| [Ana Paula Vitorino](ana-paula-vitorino-2263.md) | PS | Assembleia da República | Porto | last period ended 8 August 2021 | 259 |  |  |  |
+| [Ana Rita Bessa](ana-rita-bessa-5748.md) | CDS-PP | Assembleia da República | Lisboa | last period ended 3 October 2021 | 205 | 25 |  |  |
+| [Ana Santos](ana-santos-8175.md) | PSD | Assembleia da República | Braga | last period ended 2 June 2025 | 69 | 1 |  |  |
+| [Ana Silveira](ana-silveira-9629.md) | PSD | Assembleia da República | Vila Real | serving since 3 June 2025 | 73 | 2 |  |  |
+| [Ana Sofia Antunes](ana-sofia-antunes-5832.md) | PS | Assembleia da República | Lisboa | last period ended 2 June 2025 | 69 | 3 |  |  |
+| [Ana Sofia Bettencourt](ana-sofia-bettencourt-4435.md) | PSD | Assembleia da República | Lisboa | last period ended 24 October 2019 | 289 | 3 |  |  |
+| [Ana Virgínia Pereira](ana-virginia-pereira-5900.md) | PCP | Assembleia da República | Porto | last period ended 15 April 2018 | 50 | 1 |  |  |
+| [Anabela Freitas](anabela-freitas-4167.md) | PS | Assembleia da República | Santarém | last period ended 18 December 2012 | 40 |  |  |  |
+| [Anabela Real](anabela-real-7324.md) | PS | Assembleia da República | Braga | last period ended 25 March 2024 | 118 | 3 |  |  |
+| [Anabela Rodrigues](anabela-rodrigues-4199.md) | PS | Assembleia da República | Viana do Castelo | last period ended 25 March 2024 | 188 | 4 |  |  |
+| [André Amaral](andre-amaral-7970.md) | IL | Assembleia da República | Lisboa | last period ended 4 March 2025 | 10 |  |  |  |
+| [André Coelho Lima](andre-coelho-lima-6539.md) | PSD | Assembleia da República | Braga | last period ended 25 March 2024 | 187 |  |  |  |
+| [André Marques](andre-marques-7380.md) | PSD | Assembleia da República | Vila Real | last period ended 16 March 2025 | 20 |  |  |  |
+| [André Pardal](andre-pardal-4443.md) | PSD | Assembleia da República | Lisboa | last period ended 22 October 2015 | 102 | 1 |  |  |
+| [André Pinotes Batista](andre-pinotes-batista-6050.md) | PS | Assembleia da República | Setúbal | serving since 27 November 2015 | 489 | 7 |  | 7 area(s) (2 auto) |
+| [André Rijo](andre-rijo-8230.md) | PS | Assembleia da República | Lisboa | serving since 26 March 2024 | 143 | 5 |  | 7 area(s) (2 auto) |
+| [André Silva](andre-silva-5777.md) | PAN | Assembleia da República | Lisboa | last period ended 5 June 2021 | 194 | 19 |  |  |
+| [André Ventura](andre-ventura-6535.md) | CH | Assembleia da República | Lisboa | serving since 9 February 2026; 3 earlier period(s) from 25 October 2019 | 313 | 41 |  | 7 area(s) (2 auto) |
+| [Andreia Bernardo](andreia-bernardo-7753.md) | PSD | Assembleia da República | Lisboa | last period ended 31 October 2025 | 79 | 2 |  | 3 area(s) |
 | [Andreia Galvão](andreia-galvao-7257.md) | BE | Assembleia da República | Lisboa | last period ended 30 September 2026 | 8 |  |  | 2 area(s) (1 auto) |
-| [Andreia Neto](andreia-neto-4396.md) | PSD | Assembleia da República | Porto | serving since 7 March 2023; 2 earlier period(s) from 20 June 2011 | 73 | 1 |  | 6 area(s) (1 auto) |
+| [Andreia Neto](andreia-neto-4396.md) | PSD | Assembleia da República | Porto | serving since 7 March 2023; 2 earlier period(s) from 20 June 2011 | 578 | 4 |  | 6 area(s) (1 auto) |
+| [Ângela Almeida](angela-almeida-8244.md) | PSD | Assembleia da República | Aveiro | last period ended 2 June 2025 | 69 |  |  |  |
+| [Ângela Guerra](angela-guerra-4031.md) | PSD | Assembleia da República | Guarda | last period ended 24 October 2019 | 333 | 5 |  |  |
+| [Ângela Moreira](angela-moreira-5906.md) | PCP | Assembleia da República | Porto | last period ended 24 October 2019 | 108 | 5 |  |  |
 | [Angélique Da Teresa](angelique-da-teresa-8246.md) | IL | Assembleia da República | Lisboa | serving since 3 June 2025 | 74 | 11 |  | 6 area(s) (1 auto) |
+| [Antonieta Guerreiro](antonieta-guerreiro-4014.md) | PSD | Assembleia da República | Faro | last period ended 19 June 2011 | 39 |  |  |  |
+| [António Alberto Machado](antonio-alberto-machado-8248.md) | PSD | Assembleia da República | Vila Real | last period ended 2 June 2025 | 55 |  |  |  |
+| [António Almeida Henriques](antonio-almeida-henriques-2015.md) | PSD | Assembleia da República | Viseu | last period ended 21 October 2013 | 48 | 1 |  |  |
+| [António Borges](antonio-borges-6127.md) | PS | Assembleia da República | Viseu | last period ended 23 February 2017 | 6 | 1 |  |  |
+| [António Braga](antonio-braga-152.md) | PS | Assembleia da República | Braga | last period ended 22 October 2015 | 175 | 7 |  |  |
+| [António Cabeleira](antonio-cabeleira-4204.md) | PSD | Assembleia da República | Vila Real | last period ended 19 June 2011 | 39 |  |  |  |
+| [António Caracol](antonio-caracol-8000.md) | PS | Assembleia da República | Setúbal | last period ended 13 July 2022 | 10 |  |  |  |
+| [António Cardoso](antonio-cardoso-1550.md) | PS | Assembleia da República | Aveiro | last period ended 24 October 2019 | 204 | 5 |  |  |
+| [António Carlos Monteiro](antonio-carlos-monteiro-1656.md) | CDS-PP | Assembleia da República | Aveiro | last period ended 24 October 2019 | 158 | 19 |  |  |
+| [António Carlos Peixoto](antonio-carlos-peixoto-4030.md) | PSD | Assembleia da República | Guarda | last period ended 28 March 2022 | 439 | 3 |  |  |
 | [António Carneiro](antonio-carneiro-8255.md) | CH | Assembleia da República | Beja | serving since 3 November 2025 | 64 | 15 |  | 6 area(s) (2 auto) |
-| António Leitão Amaro | PSD | Assembleia da República | Viseu | last period ended 5 June 2025 |  |  |  |  |
-| [António Mendonça Mendes](antonio-mendonca-mendes-7888.md) | PS | Assembleia da República | Setúbal | serving since 2 April 2024 | 74 |  |  | 7 area(s) (2 auto) |
-| [António Rodrigues](antonio-rodrigues-1132.md) | PSD | Assembleia da República | Lisboa | serving since 5 April 2024; 2 earlier period(s) from 27 October 1995 | 73 | 2 |  | 6 area(s) (1 auto) |
-| [Armando Grave](armando-grave-8269.md) | CH | Assembleia da República | Aveiro | serving since 26 March 2024 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Armando Mourisco](armando-mourisco-9641.md) | PS | Assembleia da República | Viseu | serving since 3 June 2025 | 74 |  |  | 7 area(s) (2 auto) |
+| [António Costa Silva](antonio-costa-silva-5645.md) | PSD | Assembleia da República | Évora | last period ended 24 October 2019 | 158 | 3 |  |  |
+| [António Cunha](antonio-cunha-6571.md) | PSD | Assembleia da República | Porto | last period ended 25 March 2024 | 170 | 1 |  |  |
+| [António Eusébio](antonio-eusebio-5676.md) | PS | Assembleia da República | Faro | last period ended 11 March 2018 | 36 | 1 |  |  |
+| [António Filipe](antonio-filipe-209.md) | PCP | Assembleia da República | Lisboa | last period ended 2 June 2025 | 511 | 33 |  |  |
+| [António Gameiro](antonio-gameiro-1977.md) | PS | Assembleia da República | Santarém | last period ended 28 March 2022 | 372 | 1 |  |  |
+| [António José Seguro](antonio-jose-seguro-155.md) | PS | Assembleia da República | Braga | last period ended 7 October 2014 | 130 |  |  |  |
+| [António Leitão Amaro](antonio-leitao-amaro-4086.md) | PSD | Assembleia da República | Viseu | last period ended 5 June 2025 | 256 | 3 |  |  |
+| [António Lima Costa](antonio-lima-costa-6137.md) | PSD | Assembleia da República | Viseu | last period ended 28 March 2022 | 228 | 3 |  |  |
+| [António Maló de Abreu](antonio-malo-de-abreu-6853.md) | PSD | Assembleia da República | Coimbra | last period ended 25 March 2024 | 170 |  |  |  |
+| [António Mendonça Mendes](antonio-mendonca-mendes-7888.md) | PS | Assembleia da República | Setúbal | serving since 2 April 2024 | 143 | 1 |  | 7 area(s) (2 auto) |
+| [António Montalvão Machado](antonio-montalvao-machado-1245.md) | PSD | Assembleia da República | Vila Real | last period ended 1 February 2011 | 27 |  |  |  |
+| [António Monteirinho](antonio-monteirinho-7357.md) | PS | Assembleia da República | Guarda | last period ended 1 April 2024 | 118 |  |  |  |
+| [António Pedro Faria](antonio-pedro-faria-6848.md) | PS | Assembleia da República | Porto | last period ended 1 April 2024 | 118 | 2 |  |  |
+| [António Pinto Pereira](antonio-pinto-pereira-8256.md) | CH | Assembleia da República | Coimbra | last period ended 2 June 2025 | 69 |  |  |  |
+| [António Prôa](antonio-proa-4439.md) | PSD | Assembleia da República | Lisboa | last period ended 25 March 2024 | 290 |  |  |  |
+| [António Rodrigues](antonio-rodrigues-1132.md) | PSD | Assembleia da República | Lisboa | serving since 5 April 2024; 2 earlier period(s) from 27 October 1995 | 315 | 3 |  |  |
+| [António Sales](antonio-sales-6197.md) | PS | Assembleia da República | Leiria | last period ended 25 March 2024 | 258 | 1 |  |  |
+| [António Serrano](antonio-serrano-4451.md) | PS | Assembleia da República | Santarém | last period ended 26 May 2013 | 68 | 1 |  |  |
+| [António Silva Preto](antonio-silva-preto-1147.md) | PSD | Assembleia da República | Lisboa | last period ended 19 June 2011 | 39 |  |  |  |
+| [António Topa](antonio-topa-5489.md) | PSD | Assembleia da República | Aveiro | last period ended 14 October 2021 | 209 | 2 |  |  |
+| [António Topa Gomes](antonio-topa-gomes-7329.md) | PSD | Assembleia da República | Aveiro | last period ended 25 March 2024 | 117 |  |  |  |
+| [António Ventura](antonio-ventura-6148.md) | PSD | Assembleia da República | Açores | last period ended 23 November 2020 | 161 | 1 |  |  |
+| [Armando Grave](armando-grave-8269.md) | CH | Assembleia da República | Aveiro | serving since 26 March 2024 | 143 | 20 |  | 7 area(s) (2 auto) |
+| [Armando Mourisco](armando-mourisco-9641.md) | PS | Assembleia da República | Viseu | serving since 3 June 2025 | 74 |  |  |  |
+| [Arménio Santos](armenio-santos-26.md) | PSD | Assembleia da República | Lisboa | last period ended 22 October 2015 | 212 |  |  |  |
+| [Artur Rêgo](artur-rego-4018.md) | CDS-PP | Assembleia da República | Faro | last period ended 22 October 2015 | 213 | 11 |  |  |
+| [Artur Soveral Andrade](artur-soveral-andrade-6905.md) | PSD | Assembleia da República | Vila Real | last period ended 25 March 2024 | 188 |  |  |  |
+| [Ascenso Simões](ascenso-simoes-2010.md) | PS | Assembleia da República | Vila Real | last period ended 28 March 2022 | 228 |  |  |  |
+| [Assunção Cristas](assuncao-cristas-4057.md) | CDS-PP | Assembleia da República | Leiria | last period ended 26 January 2020 | 197 | 25 |  |  |
+| [Assunção Esteves](assuncao-esteves-2006.md) | PSD | Assembleia da República | Lisboa | last period ended 22 October 2015 | 173 |  |  |  |
+| [Augusto Santos Silva](augusto-santos-silva-1278.md) | PS | Assembleia da República | Porto | last period ended 25 March 2024 | 129 |  |  |  |
+| [Bacelar de Vasconcelos](bacelar-de-vasconcelos-1030.md) | PS | Assembleia da República | Porto | last period ended 28 March 2022 | 228 | 1 |  |  |
+| [Bárbara Dias](barbara-dias-7502.md) | PS | Assembleia da República | Setúbal | last period ended 25 March 2024 | 63 | 2 |  |  |
 | [Bárbara do Amaral Correia](barbara-do-amaral-correia-9184.md) | PSD | Assembleia da República | Faro | serving since 3 June 2025 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [Bernardo Pessanha](bernardo-pessanha-8736.md) | CH | Assembleia da República | Viseu | serving since 26 March 2024 | 74 | 18 |  | 7 area(s) (2 auto) |
+| [Basílio Horta](basilio-horta-1740.md) | PS | Assembleia da República | Leiria | last period ended 22 October 2013 | 72 | 1 |  |  |
+| [Beatriz Gomes Dias](beatriz-gomes-dias-4450.md) | BE | Assembleia da República | Lisboa | last period ended 28 March 2022 | 70 | 9 |  |  |
+| [Bebiana Cunha](bebiana-cunha-6549.md) | PAN | Assembleia da República | Porto | last period ended 28 March 2022 | 70 | 10 |  |  |
+| [Bernardino Soares](bernardino-soares-1058.md) | PCP | Assembleia da República | Lisboa | last period ended 20 October 2013 | 112 | 11 |  |  |
+| [Bernardo Blanco](bernardo-blanco-7393.md) | IL | Assembleia da República | Lisboa | last period ended 2 June 2025 | 172 | 10 |  |  |
+| [Bernardo Pessanha](bernardo-pessanha-8736.md) | CH | Assembleia da República | Viseu | serving since 26 March 2024 | 143 | 18 |  | 7 area(s) (2 auto) |
+| [Berta Cabral](berta-cabral-6147.md) | PSD | Assembleia da República | Açores | last period ended 24 October 2019 | 158 | 3 |  |  |
+| [Berta Nunes](berta-nunes-426.md) | PS | Assembleia da República | Bragança | last period ended 25 March 2024 | 118 | 2 |  |  |
+| [Bravo Nico](bravo-nico-2729.md) | PS | Assembleia da República | Évora | last period ended 22 October 2015 | 121 |  |  |  |
+| [Bruno Aragão](bruno-aragao-7083.md) | PS | Assembleia da República | Aveiro | last period ended 25 March 2024 | 188 | 2 |  |  |
+| [Bruno Coimbra](bruno-coimbra-4304.md) | PSD | Assembleia da República | Aveiro | last period ended 25 March 2024 | 518 | 7 |  |  |
+| [Bruno Dias](bruno-dias-1715.md) | PCP | Assembleia da República | Setúbal | last period ended 25 March 2024 | 559 | 29 |  |  |
 | [Bruno Faria](bruno-faria-9650.md) | PSD | Assembleia da República | Viseu | serving since 6 June 2025; 1 earlier period(s) from 3 June 2025 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [Bruno Nunes](bruno-nunes-7338.md) | CH | Assembleia da República | Lisboa | serving since 29 March 2022 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Bruno Ventura](bruno-ventura-2304.md) | PSD | Assembleia da República | Lisboa | serving since 26 March 2024; 1 earlier period(s) from 10 March 2005 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [Bruno Vitorino](bruno-vitorino-1713.md) | PSD | Assembleia da República | Setúbal | serving since 26 March 2024; 2 earlier period(s) from 25 October 1999 | 73 |  |  | 6 area(s) (1 auto) |
-| [Carla Barros](carla-barros-4147.md) | PSD | Assembleia da República | Porto | serving since 26 March 2024; 2 earlier period(s) from 15 October 2009 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [Carlos Alberto Gonçalves](carlos-alberto-goncalves-1458.md) | PSD | Assembleia da República | Europa | serving since 3 June 2025; 2 earlier period(s) from 5 April 2002 | 73 | 2 |  | 6 area(s) (1 auto) |
-| [Carlos Barbosa](carlos-barbosa-7948.md) | CH | Assembleia da República | Braga | serving since 26 March 2024 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Carlos Cação](carlos-cacao-7325.md) | PSD | Assembleia da República | Braga | serving since 29 March 2022 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [Carlos Guimarães Pinto](carlos-guimaraes-pinto-7343.md) | IL | Assembleia da República | Porto | serving since 20 February 2026; 2 earlier period(s) from 29 March 2022 | 69 | 9 |  | 6 area(s) (1 auto) |
-| [Carlos Pereira](carlos-pereira-6187.md) | PS | Assembleia da República | Setúbal | serving since 29 January 2018; 1 earlier period(s) from 23 October 2015 | 74 | 3 |  | 7 area(s) (2 auto) |
-| [Carlos Silva Santiago](carlos-silva-santiago-8783.md) | PSD | Assembleia da República | Viseu | serving since 2 April 2024 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [Carolina Marques](carolina-marques-8788.md) | PSD | Assembleia da República | Aveiro | serving since 6 June 2025; 1 earlier period(s) from 13 February 2025 | 73 | 1 |  | 6 area(s) (1 auto) |
+| [Bruno Inácio](bruno-inacio-4479.md) | PSD | Assembleia da República | Faro | last period ended 22 October 2015 | 80 |  |  |  |
+| [Bruno Nunes](bruno-nunes-7338.md) | CH | Assembleia da República | Lisboa | serving since 29 March 2022 | 259 | 37 |  | 7 area(s) (2 auto) |
+| [Bruno Ventura](bruno-ventura-2304.md) | PSD | Assembleia da República | Lisboa | serving since 26 March 2024; 1 earlier period(s) from 10 March 2005 | 142 | 1 |  | 6 area(s) (1 auto) |
+| [Bruno Vitorino](bruno-vitorino-1713.md) | PSD | Assembleia da República | Setúbal | serving since 26 March 2024; 2 earlier period(s) from 25 October 1999 | 472 | 4 |  | 6 area(s) (1 auto) |
+| [Capoulas Santos](capoulas-santos-197.md) | PS | Assembleia da República | Évora | last period ended 25 March 2024 | 188 | 1 |  |  |
+| [Carina Oliveira](carina-oliveira-4169.md) | PSD | Assembleia da República | Santarém | last period ended 22 October 2015 | 212 | 2 |  |  |
+| [Carla Azevedo](carla-azevedo-6875.md) | IL | Assembleia da República | Lisboa | last period ended 25 March 2024 | 118 | 8 |  |  |
+| [Carla Barros](carla-barros-4147.md) | PSD | Assembleia da República | Porto | serving since 26 March 2024; 2 earlier period(s) from 15 October 2009 | 408 | 1 |  | 6 area(s) (1 auto) |
+| [Carla Borges](carla-borges-6906.md) | PSD | Assembleia da República | Viseu | last period ended 14 October 2021 | 52 | 1 |  |  |
+| [Carla Cruz](carla-cruz-4297.md) | PCP | Assembleia da República | Braga | last period ended 24 October 2019 | 299 | 11 |  |  |
+| [Carla Madureira](carla-madureira-7007.md) | PSD | Assembleia da República | Aveiro | last period ended 25 March 2024 | 187 | 1 |  |  |
+| [Carla Rodrigues](carla-rodrigues-3920.md) | PSD | Assembleia da República | Aveiro | last period ended 22 October 2015 | 206 | 3 |  |  |
+| [Carla Sousa](carla-sousa-5933.md) | PS | Assembleia da República | Porto | last period ended 25 March 2024 | 346 | 6 |  |  |
+| Carla Spínola | PSD | Assembleia da República | Madeira | last period ended 2 June 2025 |  |  |  |  |
+| [Carla Tavares](carla-tavares-5501.md) | PS | Assembleia da República | Aveiro | last period ended 24 October 2019 | 158 | 5 |  |  |
+| [Carlos Abreu Amorim](carlos-abreu-amorim-4327.md) | PSD | Assembleia da República | Porto | last period ended 24 October 2019 | 331 | 8 |  |  |
+| [Carlos Alberto Gonçalves](carlos-alberto-goncalves-1458.md) | PSD | Assembleia da República | Europa | serving since 3 June 2025; 2 earlier period(s) from 5 April 2002 | 512 | 2 |  | 6 area(s) (1 auto) |
+| [Carlos Barbosa](carlos-barbosa-7948.md) | CH | Assembleia da República | Braga | serving since 26 March 2024 | 143 | 18 |  | 7 area(s) (2 auto) |
+| [Carlos Brás](carlos-bras-6661.md) | PS | Assembleia da República | Porto | last period ended 2 June 2025 | 257 |  |  |  |
+| [Carlos Cação](carlos-cacao-7325.md) | PSD | Assembleia da República | Braga | serving since 29 March 2022 | 255 | 1 |  | 6 area(s) (1 auto) |
+| [Carlos César](carlos-cesar-2952.md) | PS | Assembleia da República | Açores | last period ended 24 October 2019 | 158 | 3 |  |  |
+| [Carlos Costa Neves](carlos-costa-neves-3963.md) | PSD | Assembleia da República | Castelo Branco | last period ended 30 September 2018 | 281 |  |  |  |
+| [Carlos Eduardo Reis](carlos-eduardo-reis-6930.md) | PSD | Assembleia da República | Braga | last period ended 11 March 2025 | 254 |  |  |  |
+| [Carlos Enes](carlos-enes-4375.md) | PS | Assembleia da República | Açores | last period ended 22 October 2015 | 173 | 5 |  |  |
+| [Carlos Guimarães Pinto](carlos-guimaraes-pinto-7343.md) | IL | Assembleia da República | Porto | serving since 20 February 2026; 2 earlier period(s) from 29 March 2022 | 233 | 18 |  | 6 area(s) (1 auto) |
+| [Carlos Martins](carlos-martins-7893.md) | PS | Assembleia da República | Vila Real | last period ended 3 January 2024 | 8 |  |  |  |
+| [Carlos Matias](carlos-matias-792.md) | BE | Assembleia da República | Santarém | last period ended 24 October 2019 | 158 | 10 |  |  |
+| [Carlos Páscoa Gonçalves](carlos-pascoa-goncalves-2104.md) | PSD | Assembleia da República | Fora da Europa | last period ended 24 October 2019 | 369 |  |  |  |
+| [Carlos Pereira](carlos-pereira-6187.md) | PS | Assembleia da República | Setúbal | serving since 29 January 2018; 1 earlier period(s) from 23 October 2015 | 484 | 4 |  | 7 area(s) (2 auto) |
+| [Carlos Reis](carlos-reis-1646.md) | PSD | Assembleia da República | Lisboa | last period ended 2 November 2025 | 69 |  |  |  |
+| [Carlos Santos Silva](carlos-santos-silva-4437.md) | PSD | Assembleia da República | Lisboa | last period ended 28 March 2022 | 400 | 1 |  |  |
+| [Carlos São Martinho](carlos-sao-martinho-3964.md) | PSD | Assembleia da República | Castelo Branco | last period ended 22 October 2015 | 212 | 1 |  |  |
+| [Carlos Silva](carlos-silva-8774.md) | PS | Assembleia da República | Vila Real | last period ended 2 June 2025 | 69 |  |  |  |
+| [Carlos Silva e Sousa](carlos-silva-e-sousa-1365.md) | PSD | Assembleia da República | Faro | last period ended 24 July 2013 | 13 |  |  |  |
+| [Carlos Silva Santiago](carlos-silva-santiago-8783.md) | PSD | Assembleia da República | Viseu | serving since 2 April 2024 | 142 | 1 |  | 6 area(s) (1 auto) |
+| [Carlos Zorrinho](carlos-zorrinho-438.md) | PS | Assembleia da República | Évora | last period ended 30 June 2014 | 91 | 5 |  |  |
+| [Carolina Marques](carolina-marques-8788.md) | PSD | Assembleia da República | Aveiro | serving since 6 June 2025; 1 earlier period(s) from 13 February 2025 | 87 | 1 |  | 6 area(s) (1 auto) |
+| [Catarina Lobo](catarina-lobo-7726.md) | PS | Assembleia da República | Porto | last period ended 25 March 2024 | 100 | 1 |  |  |
 | [Catarina Louro](catarina-louro-8165.md) | PS | Assembleia da República | Leiria | serving since 3 June 2025; 1 earlier period(s) from 26 March 2024 | 74 |  |  | 7 area(s) (2 auto) |
+| [Catarina Marcelino](catarina-marcelino-2522.md) | PS | Assembleia da República | Setúbal | last period ended 5 September 2020 | 272 | 11 |  |  |
+| [Catarina Martins](catarina-martins-4161.md) | BE | Assembleia da República | Porto | last period ended 13 September 2023 | 537 | 67 |  |  |
+| [Catarina Rocha Ferreira](catarina-rocha-ferreira-6901.md) | PSD | Assembleia da República | Porto | last period ended 25 March 2024 | 190 | 2 |  |  |
 | [Catarina Salgueiro](catarina-salgueiro-7387.md) | CH | Assembleia da República | Santarém | serving since 3 June 2025 | 74 | 18 |  | 7 area(s) (2 auto) |
+| [Cecília Honório](cecilia-honorio-2194.md) | BE | Assembleia da República | Faro | last period ended 30 June 2015 | 180 | 38 |  |  |
+| [Cecília Meireles](cecilia-meireles-2419.md) | CDS-PP | Assembleia da República | Porto | last period ended 28 March 2022 | 384 | 33 |  |  |
+| [Celeste Amaro](celeste-amaro-4087.md) | PSD | Assembleia da República | Lisboa | last period ended 19 June 2011 | 39 |  |  |  |
+| [Celeste Correia](celeste-correia-614.md) | PS | Assembleia da República | Lisboa | last period ended 22 October 2015 | 121 | 1 |  |  |
 | [Célia Freire](celia-freire-7928.md) | PSD | Assembleia da República | Leiria | serving since 3 June 2025 | 73 | 1 |  | 6 area(s) (1 auto) |
+| [César Vasconcelos](cesar-vasconcelos-8041.md) | PSD | Assembleia da República | Porto | last period ended 25 March 2024 | 10 |  |  |  |
+| [Cidália Abreu](cidalia-abreu-7235.md) | PSD | Assembleia da República | Braga | last period ended 15 September 2024 | 4 |  |  |  |
+| [Clara Alves](clara-alves-8808.md) | PSD | Assembleia da República | Bragança | last period ended 28 February 2025 | 65 |  |  |  |
+| [Clara Carneiro](clara-carneiro-1991.md) | PSD | Assembleia da República | Lisboa | last period ended 19 June 2011 | 39 | 1 |  |  |
+| [Clara Marques Mendes](clara-marques-mendes-4299.md) | PSD | Assembleia da República | Braga | last period ended 5 June 2025 | 517 | 2 |  |  |
+| [Clarisse Campos](clarisse-campos-7250.md) | PS | Assembleia da República | Setúbal | last period ended 2 June 2025 | 257 | 4 |  |  |
+| [Cláudia André](claudia-andre-6529.md) | PSD | Assembleia da República | Castelo Branco | last period ended 25 March 2024 | 187 |  |  |  |
+| [Cláudia Bento](claudia-bento-6871.md) | PSD | Assembleia da República | Vila Real | last period ended 25 March 2024 | 169 |  |  |  |
+| Cláudia Cabrita | PS | Assembleia da República | Açores | last period ended 25 March 2024 |  |  |  |  |
 | [Cláudia Estêvão](claudia-estevao-8812.md) | CH | Assembleia da República | Setúbal | serving since 3 June 2025 | 74 | 20 |  | 7 area(s) (2 auto) |
-| [Cristina Rodrigues](cristina-rodrigues-6547.md) | CH | Assembleia da República | Porto | serving since 13 June 2025; 2 earlier period(s) from 25 October 2019 | 74 | 20 |  | 7 area(s) (2 auto) |
+| [Cláudia Monteiro de Aguiar](claudia-monteiro-de-aguiar-4373.md) | PSD | Assembleia da República | Madeira | last period ended 30 June 2014 | 91 | 2 |  |  |
+| [Claudia Santos](claudia-santos-6202.md) | PS | Assembleia da República | Leiria | last period ended 9 September 2022 | 18 | 2 |  |  |
+| [Cláudia Santos](claudia-santos-6859.md) | PS | Assembleia da República | Aveiro | last period ended 2 June 2025 | 257 | 2 |  |  |
+| [Conceição Bessa Ruão](conceicao-bessa-ruao-4391.md) | PSD | Assembleia da República | Porto | last period ended 24 October 2019 | 245 | 1 |  |  |
+| [Conceição Casa Nova](conceicao-casa-nova-3931.md) | PS | Assembleia da República | Beja | last period ended 19 June 2011 | 39 |  |  |  |
+| [Constança Urbano de Sousa](constanca-urbano-de-sousa-5932.md) | PS | Assembleia da República | Porto | last period ended 28 March 2022 | 202 |  |  |  |
+| [Correia de Jesus](correia-de-jesus-397.md) | PSD | Assembleia da República | Madeira | last period ended 22 October 2015 | 212 | 1 |  |  |
+| [Couto dos Santos](couto-dos-santos-356.md) | PSD | Assembleia da República | Aveiro | last period ended 22 October 2015 | 212 | 1 |  |  |
+| [Cristiana Ferreira](cristiana-ferreira-7381.md) | PSD | Assembleia da República | Viseu | last period ended 25 March 2024 | 117 |  |  |  |
+| [Cristina Jesus](cristina-jesus-5609.md) | PS | Assembleia da República | Coimbra | last period ended 28 March 2022 | 149 |  |  |  |
+| [Cristina Mendes da Silva](cristina-mendes-da-silva-7015.md) | PS | Assembleia da República | Porto | last period ended 25 March 2024 | 188 | 5 |  |  |
+| [Cristina Rodrigues](cristina-rodrigues-6547.md) | CH | Assembleia da República | Porto | serving since 13 June 2025; 2 earlier period(s) from 25 October 2019 | 213 | 43 |  | 7 area(s) (2 auto) |
+| [Cristina Sousa](cristina-sousa-6886.md) | PS | Assembleia da República | Guarda | last period ended 25 March 2024 | 192 | 4 |  |  |
 | [Cristina Vaz Tomé](cristina-vaz-tome-9355.md) | PSD | Assembleia da República | Lisboa | last period ended 31 December 2025 | 11 |  |  | 4 area(s) (1 auto) |
 | [Cristina Vieira Henriques](cristina-vieira-henriques-7890.md) | CH | Assembleia da República | Leiria | serving since 3 June 2025 | 74 | 20 |  | 7 area(s) (2 auto) |
-| [Cristóvão Norte](cristovao-norte-2297.md) | PSD | Assembleia da República | Faro | serving since 22 November 2024; 2 earlier period(s) from 20 June 2011 | 73 | 2 |  | 6 area(s) (1 auto) |
+| [Cristóvão Crespo](cristovao-crespo-4129.md) | PSD | Assembleia da República | Portalegre | last period ended 24 October 2019 | 369 |  |  |  |
+| [Cristóvão Norte](cristovao-norte-2297.md) | PSD | Assembleia da República | Faro | serving since 22 November 2024; 2 earlier period(s) from 20 June 2011 | 537 | 2 |  | 6 area(s) (1 auto) |
+| [Cristóvão Simão Ribeiro](cristovao-simao-ribeiro-4393.md) | PSD | Assembleia da República | Porto | last period ended 24 October 2019 | 332 | 5 |  |  |
+| [Custódia Fernandes](custodia-fernandes-1631.md) | PS | Assembleia da República | Lisboa | last period ended 19 June 2011 | 39 |  |  |  |
 | [Dália Miranda](dalia-miranda-9483.md) | PS | Assembleia da República | Porto | serving since 3 June 2025 | 74 | 3 |  | 7 area(s) (2 auto) |
-| [Daniel Teixeira](daniel-teixeira-8832.md) | CH | Assembleia da República | Setúbal | serving since 26 March 2024 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Davide Amado](davide-amado-5852.md) | PS | Assembleia da República | Lisboa | serving since 14 July 2024; 1 earlier period(s) from 26 March 2024 | 74 |  |  | 7 area(s) (2 auto) |
-| [Diogo Pacheco de Amorim](diogo-pacheco-de-amorim-6858.md) | CH | Assembleia da República | Porto | serving since 29 March 2022; 1 earlier period(s) from 9 September 2021 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Dulcineia Catarina Moura](dulcineia-catarina-moura-8863.md) | PSD | Assembleia da República | Guarda | serving since 26 March 2024 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [Edite Estrela](edite-estrela-162.md) | PS | Assembleia da República | Lisboa | serving since 23 October 2015; 2 earlier period(s) from 1 November 1988 | 74 |  |  | 7 area(s) (2 auto) |
-| [Eduardo Pinheiro](eduardo-pinheiro-7460.md) | PS | Assembleia da República | Porto | serving since 2 April 2024 | 74 | 1 |  | 7 area(s) (2 auto) |
-| [Eduardo Teixeira](eduardo-teixeira-2576.md) | CH | Assembleia da República | Viana do Castelo | serving since 26 March 2024; 2 earlier period(s) from 20 June 2011 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Eliseu Neves](eliseu-neves-8465.md) | CH | Assembleia da República | Coimbra | serving since 26 March 2024 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Elza Pais](elza-pais-4209.md) | PS | Assembleia da República | Viseu | serving since 26 March 2024; 2 earlier period(s) from 15 October 2009 | 74 | 5 |  | 8 area(s) (1 speech, 2 auto) |
+| [Daniel Teixeira](daniel-teixeira-8832.md) | CH | Assembleia da República | Setúbal | serving since 26 March 2024 | 143 | 18 |  | 7 area(s) (2 auto) |
+| [David Costa](david-costa-4447.md) | PCP | Assembleia da República | Lisboa | last period ended 31 August 2015 | 103 | 6 |  |  |
+| [Davide Amado](davide-amado-5852.md) | PS | Assembleia da República | Lisboa | serving since 14 July 2024; 1 earlier period(s) from 26 March 2024 | 139 |  |  | 7 area(s) (2 auto) |
+| [Defensor Moura](defensor-moura-3236.md) | PS | Assembleia da República | Viana do Castelo | last period ended 19 June 2011 | 39 |  |  |  |
+| [Diana Ferreira](diana-ferreira-4623.md) | PCP | Assembleia da República | Porto | last period ended 6 September 2022 | 330 | 15 |  |  |
+| [Diana Santos](diana-santos-6940.md) | BE | Assembleia da República | Setúbal | last period ended 28 March 2022 | 62 | 6 |  |  |
+| [Dinis Faísca](dinis-faisca-7416.md) | PSD | Assembleia da República | Faro | last period ended 2 June 2025 | 92 |  |  |  |
+| [Dinis Ramos](dinis-ramos-7402.md) | PSD | Assembleia da República | Madeira | last period ended 25 March 2024 | 71 |  |  |  |
+| [Diogo Cunha](diogo-cunha-7547.md) | PS | Assembleia da República | Braga | last period ended 25 March 2024 | 78 | 2 |  |  |
+| [Diogo Pacheco de Amorim](diogo-pacheco-de-amorim-6858.md) | CH | Assembleia da República | Porto | serving since 29 March 2022; 1 earlier period(s) from 9 September 2021 | 264 | 38 |  | 7 area(s) (2 auto) |
+| [Diogo Rodrigues](diogo-rodrigues-5831.md) | PS | Assembleia da República | Lisboa | last period ended 25 March 2024 | 346 | 1 |  |  |
+| [Diva Ribeiro](diva-ribeiro-8856.md) | CH | Assembleia da República | Beja | last period ended 2 June 2025 | 69 | 3 |  |  |
+| [Domicilia Costa](domicilia-costa-5950.md) | BE | Assembleia da República | Porto | last period ended 12 July 2017 | 23 | 4 |  |  |
+| [Domingos Pereira](domingos-pereira-5529.md) | PS | Assembleia da República | Braga | last period ended 4 May 2017 | 17 |  |  |  |
+| [Dora Brandão](dora-brandao-7020.md) | PS | Assembleia da República | Viana do Castelo | last period ended 1 April 2024 | 134 | 2 |  |  |
+| [Duarte Alves](duarte-alves-5710.md) | PCP | Assembleia da República | Lisboa | last period ended 25 March 2024 | 262 | 11 |  |  |
+| [Duarte Cordeiro](duarte-cordeiro-4066.md) | PS | Assembleia da República | Lisboa | last period ended 29 October 2013 | 111 | 2 |  |  |
+| [Duarte Filipe Marques](duarte-filipe-marques-4170.md) | PSD | Assembleia da República | Santarém | last period ended 28 March 2022 | 396 | 4 |  |  |
+| [Duarte Pacheco](duarte-pacheco-42.md) | PSD | Assembleia da República | Lisboa | last period ended 25 March 2024 | 556 |  |  |  |
+| [Dulcineia Catarina Moura](dulcineia-catarina-moura-8863.md) | PSD | Assembleia da República | Guarda | serving since 26 March 2024 | 142 | 3 |  | 6 area(s) (1 auto) |
+| [Durval Tiago Ferreira](durval-tiago-ferreira-1042.md) | CDS-PP | Assembleia da República | Braga | last period ended 13 February 2011 | 3 | 2 |  |  |
+| [Edite Estrela](edite-estrela-162.md) | PS | Assembleia da República | Lisboa | serving since 23 October 2015; 2 earlier period(s) from 1 November 1988 | 489 | 7 |  | 7 area(s) (2 auto) |
+| [Eduardo Alves](eduardo-alves-5896.md) | PS | Assembleia da República | Portalegre | last period ended 25 March 2024 | 118 | 3 |  |  |
+| [Eduardo Barroco de Melo](eduardo-barroco-de-melo-6685.md) | PS | Assembleia da República | Porto | last period ended 28 March 2022 | 70 | 1 |  |  |
+| [Eduardo Cabrita](eduardo-cabrita-1987.md) | PS | Assembleia da República | Setúbal | last period ended 28 March 2022 | 212 |  |  |  |
+| [Eduardo Oliveira](eduardo-oliveira-7949.md) | PS | Assembleia da República | Braga | last period ended 1 April 2024 | 118 | 2 |  |  |
+| [Eduardo Oliveira e Sousa](eduardo-oliveira-e-sousa-8871.md) | PSD | Assembleia da República | Santarém | last period ended 31 July 2024 | 4 |  |  |  |
+| [Eduardo Pinheiro](eduardo-pinheiro-7460.md) | PS | Assembleia da República | Porto | serving since 2 April 2024 | 143 | 1 |  | 7 area(s) (2 auto) |
+| [Eduardo Teixeira](eduardo-teixeira-2576.md) | CH | Assembleia da República | Viana do Castelo | serving since 26 March 2024; 2 earlier period(s) from 20 June 2011 | 386 | 19 |  | 7 area(s) (2 auto) |
+| [Eliseu Neves](eliseu-neves-8465.md) | CH | Assembleia da República | Coimbra | serving since 26 March 2024 | 143 | 18 |  | 7 area(s) (2 auto) |
+| [Elsa Cordeiro](elsa-cordeiro-4336.md) | PSD | Assembleia da República | Faro | last period ended 22 October 2015 | 173 | 2 |  |  |
+| [Elza Pais](elza-pais-4209.md) | PS | Assembleia da República | Viseu | serving since 26 March 2024; 2 earlier period(s) from 15 October 2009 | 544 | 32 |  | 8 area(s) (1 speech, 2 auto) |
 | [Emanuel Câmara](emanuel-camara-9389.md) | PS | Assembleia da República | Madeira | serving since 2 November 2025 | 64 |  |  | 6 area(s) (2 auto) |
-| [Emídio Guerreiro](emidio-guerreiro-2114.md) | PSD | Assembleia da República | Braga | serving since 26 March 2024; 2 earlier period(s) from 10 March 2005 | 73 |  |  | 6 area(s) (1 auto) |
-| [Eurico Brilhante Dias](eurico-brilhante-dias-5600.md) | PS | Assembleia da República | Leiria | serving since 29 March 2022; 2 earlier period(s) from 23 October 2015 | 74 | 2 |  | 7 area(s) (2 auto) |
-| [Eurídice Pereira](euridice-pereira-4186.md) | PS | Assembleia da República | Setúbal | serving since 15 October 2009 | 74 | 4 |  | 7 area(s) (2 auto) |
-| [Eva Brás Pinho](eva-bras-pinho-8476.md) | PSD | Assembleia da República | Lisboa | serving since 26 March 2024 | 73 | 2 |  | 6 area(s) (1 auto) |
+| [Emídio Guerreiro](emidio-guerreiro-2114.md) | PSD | Assembleia da República | Braga | serving since 26 March 2024; 2 earlier period(s) from 10 March 2005 | 471 | 6 |  | 6 area(s) (1 auto) |
+| [Emília Cerqueira](emilia-cerqueira-6119.md) | PSD | Assembleia da República | Viana do Castelo | last period ended 2 June 2025 | 410 | 5 |  |  |
+| [Emília Santos](emilia-santos-4394.md) | PSD | Assembleia da República | Porto | last period ended 24 October 2019 | 330 | 3 |  |  |
+| [Ernesto Ferraz](ernesto-ferraz-6167.md) | BE | Assembleia da República | Madeira | last period ended 24 October 2019 | 108 | 5 |  |  |
+| [Eugénia Duarte](eugenia-duarte-6139.md) | PSD | Assembleia da República | Viseu | last period ended 28 March 2022 | 24 |  |  |  |
+| [Eugénia Taveira](eugenia-taveira-4642.md) | BE | Assembleia da República | Faro | last period ended 22 October 2015 | 34 |  |  |  |
+| [Eunice Pratas](eunice-pratas-7975.md) | PS | Assembleia da República | Setúbal | last period ended 25 March 2023 | 55 | 3 |  |  |
+| [Eurico Brilhante Dias](eurico-brilhante-dias-5600.md) | PS | Assembleia da República | Leiria | serving since 29 March 2022; 2 earlier period(s) from 23 October 2015 | 284 | 6 |  | 7 area(s) (2 auto) |
+| [Eurídice Pereira](euridice-pereira-4186.md) | PS | Assembleia da República | Setúbal | serving since 15 October 2009 | 701 | 16 |  | 7 area(s) (2 auto) |
+| [Eva Brás Pinho](eva-bras-pinho-8476.md) | PSD | Assembleia da República | Lisboa | serving since 26 March 2024 | 142 | 2 |  | 6 area(s) (1 auto) |
 | [Eva Cruzeiro](eva-cruzeiro-9332.md) | PS | Assembleia da República | Lisboa | serving since 3 June 2025 | 74 | 2 |  | 7 area(s) (2 auto) |
-| [Fabian Figueiredo](fabian-figueiredo-7040.md) | BE | Assembleia da República | Lisboa | serving since 1 October 2026; 3 earlier period(s) from 26 April 2021 | 57 | 5 |  | 5 area(s) (1 auto) |
-| [Felicidade Vital](felicidade-vital-8017.md) | CH | Assembleia da República | Lisboa | serving since 26 March 2024 | 74 | 18 |  | 7 area(s) (2 auto) |
+| [Fabian Figueiredo](fabian-figueiredo-7040.md) | BE | Assembleia da República | Lisboa | serving since 1 October 2026; 3 earlier period(s) from 26 April 2021 | 135 | 18 |  | 5 area(s) (1 auto) |
+| [Fabíola Cardoso](fabiola-cardoso-6024.md) | BE | Assembleia da República | Santarém | last period ended 28 March 2022 | 70 | 9 |  |  |
+| [Fátima Correia Pinto](fatima-correia-pinto-7350.md) | PS | Assembleia da República | Vila Real | last period ended 2 June 2025 | 187 | 4 |  |  |
+| [Fátima Ramos](fatima-ramos-1597.md) | PSD | Assembleia da República | Coimbra | last period ended 25 March 2024 | 275 |  |  |  |
+| [Feliciano Barreiras Duarte](feliciano-barreiras-duarte-1619.md) | PSD | Assembleia da República | Leiria | last period ended 24 October 2019 | 267 |  |  |  |
+| [Felicidade Vital](felicidade-vital-8017.md) | CH | Assembleia da República | Lisboa | serving since 26 March 2024 | 143 | 27 |  | 7 area(s) (2 auto) |
+| [Fernanda Velez](fernanda-velez-6909.md) | PSD | Assembleia da República | Setúbal | last period ended 25 March 2024 | 187 |  |  |  |
+| [Fernando Anastácio](fernando-anastacio-4012.md) | PS | Assembleia da República | Faro | last period ended 28 March 2022 | 228 | 6 |  |  |
+| [Fernando Barbosa Pereira](fernando-barbosa-pereira-2038.md) | CDS-PP | Assembleia da República | Porto | last period ended 23 September 2014 | 16 | 1 |  |  |
+| [Fernando Cruz Macedo](fernando-cruz-macedo-4152.md) | PSD | Assembleia da República | Porto | last period ended 24 October 2019 | 330 | 2 |  |  |
+| [Fernando Jesus](fernando-jesus-487.md) | PS | Assembleia da República | Porto | last period ended 24 October 2019 | 370 |  |  |  |
+| [Fernando José](fernando-jose-7212.md) | PS | Assembleia da República | Setúbal | last period ended 2 June 2025 | 253 | 4 |  |  |
+| [Fernando Manuel Barbosa](fernando-manuel-barbosa-5954.md) | BE | Assembleia da República | Porto | last period ended 24 October 2019 | 84 | 2 |  |  |
+| [Fernando Marques](fernando-marques-4050.md) | PSD | Assembleia da República | Leiria | last period ended 22 October 2015 | 212 | 2 |  |  |
+| [Fernando Medina](fernando-medina-3930.md) | PS | Assembleia da República | Beja | last period ended 2 June 2025 | 140 |  |  |  |
+| [Fernando Negrão](fernando-negrao-1905.md) | PSD | Assembleia da República | Setúbal | last period ended 25 March 2024 | 556 | 7 |  |  |
+| [Fernando Paulo Ferreira](fernando-paulo-ferreira-6822.md) | PS | Assembleia da República | Lisboa | last period ended 17 October 2021 | 54 | 2 |  |  |
 | [Fernando Queiroga](fernando-queiroga-9628.md) | PSD | Assembleia da República | Vila Real | serving since 3 June 2025 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [Filipa Pinto](filipa-pinto-8491.md) | L | Assembleia da República | Porto | serving since 3 June 2025; 1 earlier period(s) from 7 October 2024 | 74 | 9 |  | 6 area(s) (1 auto) |
-| [Filipe Melo](filipe-melo-7332.md) | CH | Assembleia da República | Braga | serving since 4 November 2023; 1 earlier period(s) from 29 March 2022 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Filipe Neto Brandão](filipe-neto-brandao-1554.md) | PS | Assembleia da República | Aveiro | serving since 15 October 2009 | 74 | 1 |  | 7 area(s) (2 auto) |
+| [Fernando Rocha Andrade](fernando-rocha-andrade-5500.md) | PS | Assembleia da República | Aveiro | last period ended 24 October 2019 | 135 | 2 |  |  |
+| [Fernando Rosas](fernando-rosas-1652.md) | BE | Assembleia da República | Setúbal | last period ended 31 October 2010 | 27 | 6 |  |  |
+| [Fernando Ruas](fernando-ruas-1442.md) | PSD | Assembleia da República | Viseu | last period ended 12 October 2021 | 52 | 1 |  |  |
+| [Fernando Serrasqueiro](fernando-serrasqueiro-428.md) | PS | Assembleia da República | Castelo Branco | last period ended 22 October 2015 | 173 |  |  |  |
+| [Ferro Rodrigues](ferro-rodrigues-163.md) | PS | Assembleia da República | Lisboa | last period ended 28 March 2022 | 401 | 7 |  |  |
+| [Filipa Pinto](filipa-pinto-8491.md) | L | Assembleia da República | Porto | serving since 3 June 2025; 1 earlier period(s) from 7 October 2024 | 106 | 12 |  | 6 area(s) (1 auto) |
+| [Filipa Roseta](filipa-roseta-6541.md) | PSD | Assembleia da República | Lisboa | last period ended 24 October 2021 | 56 |  |  |  |
+| [Filipe Anacoreta Correia](filipe-anacoreta-correia-5751.md) | CDS-PP | Assembleia da República | Lisboa | last period ended 24 October 2019 | 158 | 20 |  |  |
+| [Filipe Lobo D' Ávila](filipe-lobo-d-avila-4172.md) | CDS-PP | Assembleia da República | Santarém | last period ended 23 March 2018 | 176 | 16 |  |  |
+| [Filipe Melo](filipe-melo-7332.md) | CH | Assembleia da República | Braga | serving since 4 November 2023; 1 earlier period(s) from 29 March 2022 | 259 | 37 |  | 7 area(s) (2 auto) |
+| [Filipe Neto Brandão](filipe-neto-brandao-1554.md) | PS | Assembleia da República | Aveiro | serving since 15 October 2009 | 701 | 8 |  | 7 area(s) (2 auto) |
+| [Filipe Pacheco](filipe-pacheco-7103.md) | PS | Assembleia da República | Setúbal | last period ended 27 October 2021 | 56 | 3 |  |  |
 | [Filipe Sousa](filipe-sousa-9378.md) | JPP | Assembleia da República | Madeira | serving since 3 June 2025 | 73 | 5 |  | 6 area(s) (2 auto) |
 | [Firmino Ferreira](firmino-ferreira-9060.md) | PSD | Assembleia da República | Aveiro | serving since 6 June 2025; 1 earlier period(s) from 3 June 2025 | 73 | 2 |  | 6 area(s) (1 auto) |
-| [Francisco César](francisco-cesar-7341.md) | PS | Assembleia da República | Açores | serving since 29 March 2022 | 74 |  |  | 7 area(s) (2 auto) |
-| [Francisco Covelinhas Lopes](francisco-covelinhas-lopes-2397.md) | PSD | Assembleia da República | Porto | serving since 26 March 2024 | 73 | 1 |  | 6 area(s) (1 auto) |
+| [Firmino Marques](firmino-marques-1580.md) | PSD | Assembleia da República | Braga | last period ended 25 March 2024 | 187 |  |  |  |
+| [Firmino Pereira](firmino-pereira-5985.md) | PSD | Assembleia da República | Porto | last period ended 25 March 2024 | 275 |  |  |  |
+| [Flávio Martins](flavio-martins-8499.md) | PSD | Assembleia da República | Fora da Europa | last period ended 4 June 2025 | 56 | 1 |  |  |
+| [Francisca Almeida](francisca-almeida-3942.md) | PSD | Assembleia da República | Braga | last period ended 22 October 2015 | 214 | 1 |  |  |
+| [Francisca Parreira](francisca-parreira-6051.md) | PS | Assembleia da República | Setúbal | last period ended 20 October 2017 | 26 | 1 |  |  |
+| [Francisco César](francisco-cesar-7341.md) | PS | Assembleia da República | Açores | serving since 29 March 2022 | 261 | 1 |  | 7 area(s) (2 auto) |
+| [Francisco Covelinhas Lopes](francisco-covelinhas-lopes-2397.md) | PSD | Assembleia da República | Porto | serving since 26 March 2024 | 142 | 1 |  | 6 area(s) (1 auto) |
+| [Francisco de Assis](francisco-de-assis-1262.md) | PS | Assembleia da República | Guarda | last period ended 23 June 2024 | 131 | 2 |  |  |
+| [Francisco Dinis](francisco-dinis-7055.md) | PS | Assembleia da República | Santarém | last period ended 25 March 2024 | 118 | 4 |  |  |
 | [Francisco Figueira](francisco-figueira-7359.md) | PSD | Assembleia da República | Évora | serving since 3 June 2025 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [Francisco Gomes](francisco-gomes-4223.md) | CH | Assembleia da República | Madeira | serving since 26 March 2024; 1 earlier period(s) from 1 July 2014 | 74 | 18 |  | 7 area(s) (2 auto) |
+| [Francisco Gomes](francisco-gomes-4223.md) | CH | Assembleia da República | Madeira | serving since 26 March 2024; 1 earlier period(s) from 1 July 2014 | 225 | 18 |  | 7 area(s) (2 auto) |
 | [Francisco José Martins](francisco-jose-martins-321.md) | PSD | Assembleia da República | Lisboa | serving since 6 June 2025; 14 earlier period(s) from 15 March 1992 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [Francisco Pimentel](francisco-pimentel-7351.md) | PSD | Assembleia da República | Açores | serving since 29 March 2022 | 73 | 2 |  | 6 area(s) (1 auto) |
-| [Francisco Sousa Vieira](francisco-sousa-vieira-7796.md) | PSD | Assembleia da República | Porto | serving since 26 March 2024 | 73 | 1 |  | 6 area(s) (1 auto) |
+| [Francisco Lopes](francisco-lopes-2077.md) | PCP | Assembleia da República | Setúbal | last period ended 29 October 2019 | 373 | 15 |  |  |
+| [Francisco Louçã](francisco-louca-1651.md) | BE | Assembleia da República | Lisboa | last period ended 24 October 2012 | 73 | 19 |  |  |
+| [Francisco Pereira Oliveira](francisco-pereira-oliveira-7036.md) | PS | Assembleia da República | Faro | last period ended 25 March 2024 | 184 | 5 |  |  |
+| [Francisco Pimentel](francisco-pimentel-7351.md) | PSD | Assembleia da República | Açores | serving since 29 March 2022 | 259 | 2 |  | 6 area(s) (1 auto) |
+| [Francisco Rocha](francisco-rocha-523.md) | PS | Assembleia da República | Vila Real | last period ended 26 March 2023 | 283 | 15 |  |  |
+| [Francisco Sousa Vieira](francisco-sousa-vieira-7796.md) | PSD | Assembleia da República | Porto | serving since 26 March 2024 | 142 | 3 |  | 6 area(s) (1 auto) |
+| [Frederico Castro](frederico-castro-3937.md) | PS | Assembleia da República | Braga | last period ended 19 June 2011 | 39 |  |  |  |
 | [Frederico Francisco](frederico-francisco-9331.md) | PS | Assembleia da República | Lisboa | serving since 3 June 2025 | 74 |  |  | 7 area(s) (2 auto) |
-| [Gabriel Mithá Ribeiro](gabriel-mitha-ribeiro-7340.md) | CH | Assembleia da República | Leiria | last period ended 21 September 2025 | 8 | 4 |  | 2 area(s) |
-| [Germana Rocha](germana-rocha-5984.md) | PSD | Assembleia da República | Porto | serving since 23 October 2015 | 73 | 1 |  | 6 area(s) (1 auto) |
+| [Gabriel Côrte-real Goucha](gabriel-corte-real-goucha-1140.md) | PSD | Assembleia da República | Lisboa | last period ended 22 October 2015 | 109 |  |  |  |
+| [Gabriel Mithá Ribeiro](gabriel-mitha-ribeiro-7340.md) | CH | Assembleia da República | Leiria | last period ended 21 September 2025 | 193 | 23 |  | 2 area(s) |
+| [Germana Rocha](germana-rocha-5984.md) | PSD | Assembleia da República | Porto | serving since 23 October 2015 | 487 | 7 |  | 6 area(s) (1 auto) |
+| [Gil Costa](gil-costa-7537.md) | PS | Assembleia da República | Setúbal | last period ended 25 March 2024 | 108 |  |  |  |
+| [Gilberto Anjos](gilberto-anjos-7483.md) | PS | Assembleia da República | Braga | last period ended 2 June 2025 | 187 | 2 |  |  |
+| [Glória Araújo](gloria-araujo-2107.md) | PS | Assembleia da República | Porto | last period ended 22 October 2015 | 200 | 1 |  |  |
 | [Gonçalo Dinis Capitão](goncalo-dinis-capitao-1478.md) | PSD | Assembleia da República | Porto | serving since 3 June 2025; 1 earlier period(s) from 5 April 2002 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [Gonçalo Lage](goncalo-lage-8526.md) | PSD | Assembleia da República | Lisboa | serving since 26 March 2024 | 73 | 2 |  | 6 area(s) (1 auto) |
-| [Gonçalo Valente](goncalo-valente-8525.md) | PSD | Assembleia da República | Beja | serving since 26 March 2024 | 73 |  |  | 6 area(s) (1 auto) |
-| [Helga Correia](helga-correia-5490.md) | PSD | Assembleia da República | Aveiro | serving since 6 June 2025; 1 earlier period(s) from 23 October 2015 | 73 | 2 |  | 6 area(s) (1 auto) |
-| [Hernâni Dias](hernani-dias-8546.md) | PSD | Assembleia da República | Bragança | serving since 1 March 2025; 1 earlier period(s) from 26 March 2024 | 73 | 2 |  | 6 area(s) (1 auto) |
+| [Gonçalo Lage](goncalo-lage-8526.md) | PSD | Assembleia da República | Lisboa | serving since 26 March 2024 | 142 | 2 |  | 6 area(s) (1 auto) |
+| [Gonçalo Valente](goncalo-valente-8525.md) | PSD | Assembleia da República | Beja | serving since 26 March 2024 | 142 |  |  | 6 area(s) (1 auto) |
+| [Guilherme Almeida](guilherme-almeida-7352.md) | PSD | Assembleia da República | Viseu | last period ended 25 March 2024 | 117 |  |  |  |
+| [Guilherme Silva](guilherme-silva-618.md) | PSD | Assembleia da República | Madeira | last period ended 22 October 2015 | 212 |  |  |  |
+| [Gustavo Duarte](gustavo-duarte-1910.md) | PSD | Assembleia da República | Guarda | last period ended 30 September 2022 | 17 |  |  |  |
+| [Heitor Sousa](heitor-sousa-4059.md) | BE | Assembleia da República | Leiria | last period ended 24 October 2019 | 197 | 21 |  |  |
+| [Helder Amaral](helder-amaral-1450.md) | CDS-PP | Assembleia da República | Viseu | last period ended 24 October 2019 | 371 | 34 |  |  |
+| [Hélder Sousa Silva](helder-sousa-silva-4438.md) | PSD | Assembleia da República | Lisboa | last period ended 15 October 2013 | 71 |  |  |  |
+| [Helena Lopes da Costa](helena-lopes-da-costa-1135.md) | PSD | Assembleia da República | Lisboa | last period ended 19 June 2011 | 39 |  |  |  |
+| [Helena Pinto](helena-pinto-2191.md) | BE | Assembleia da República | Lisboa | last period ended 22 October 2015 | 180 | 31 |  |  |
+| [Helena Roseta](helena-roseta-1154.md) | PS | Assembleia da República | Lisboa | last period ended 24 October 2019 | 158 |  |  |  |
+| [Helga Correia](helga-correia-5490.md) | PSD | Assembleia da República | Aveiro | serving since 6 June 2025; 1 earlier period(s) from 23 October 2015 | 417 | 3 |  | 6 area(s) (1 auto) |
+| [Heloísa Apolónia](heloisa-apolonia-834.md) | PCP | Assembleia da República | Setúbal | last period ended 24 October 2019 | 372 | 12 |  |  |
+| [Henrique Rocha de Freitas](henrique-rocha-de-freitas-1641.md) | CH | Assembleia da República | Portalegre | last period ended 2 June 2025 | 69 |  |  |  |
+| [Hermínia Azenha](herminia-azenha-4444.md) | PSD | Assembleia da República | Lisboa | last period ended 22 October 2015 | 8 |  |  |  |
+| [Hernâni Dias](hernani-dias-8546.md) | PSD | Assembleia da República | Bragança | serving since 1 March 2025; 1 earlier period(s) from 26 March 2024 | 77 | 2 |  | 6 area(s) (1 auto) |
 | [Hernâni Loureiro](hernani-loureiro-3939.md) | PS | Assembleia da República | Braga | serving since 2 June 2026; 1 earlier period(s) from 13 January 2026 | 62 |  |  | 6 area(s) (2 auto) |
-| [Hugo Carneiro](hugo-carneiro-7274.md) | PSD | Assembleia da República | Porto | serving since 25 October 2019 | 73 | 2 |  | 6 area(s) (1 auto) |
-| [Hugo Costa](hugo-costa-6013.md) | PS | Assembleia da República | Santarém | serving since 27 November 2015 | 74 |  |  | 7 area(s) (2 auto) |
-| [Hugo Oliveira](hugo-oliveira-5509.md) | PS | Assembleia da República | Aveiro | serving since 25 October 2019 | 74 | 1 |  | 7 area(s) (2 auto) |
-| [Hugo Patrício Oliveira](hugo-patricio-oliveira-6857.md) | PSD | Assembleia da República | Leiria | serving since 25 October 2019 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [Hugo Soares](hugo-soares-4300.md) | PSD | Assembleia da República | Braga | serving since 26 March 2024; 1 earlier period(s) from 21 June 2011 | 73 | 4 |  | 6 area(s) (1 auto) |
+| [Honório Novo](honorio-novo-1696.md) | PCP | Assembleia da República | Porto | last period ended 31 July 2013 | 110 | 8 |  |  |
+| [Horácio Antunes](horacio-antunes-437.md) | PS | Assembleia da República | Coimbra | last period ended 19 June 2011 | 39 |  |  |  |
+| [Hortense Martins](hortense-martins-2225.md) | PS | Assembleia da República | Castelo Branco | last period ended 28 March 2022 | 440 | 9 |  |  |
+| [Hugo Carneiro](hugo-carneiro-7274.md) | PSD | Assembleia da República | Porto | serving since 25 October 2019 | 329 | 4 |  | 6 area(s) (1 auto) |
+| [Hugo Carvalho](hugo-carvalho-5934.md) | PS | Assembleia da República | Porto | last period ended 1 April 2024 | 323 |  |  |  |
+| [Hugo Costa](hugo-costa-6013.md) | PS | Assembleia da República | Santarém | serving since 27 November 2015 | 489 | 3 |  | 7 area(s) (2 auto) |
+| [Hugo Maravilha](hugo-maravilha-7403.md) | PSD | Assembleia da República | Viseu | last period ended 25 March 2024 | 113 |  |  |  |
+| [Hugo Martins de Carvalho](hugo-martins-de-carvalho-6542.md) | PSD | Assembleia da República | Porto | last period ended 25 March 2024 | 179 |  |  |  |
+| [Hugo Oliveira](hugo-oliveira-5509.md) | PS | Assembleia da República | Aveiro | serving since 25 October 2019 | 331 | 1 |  | 7 area(s) (2 auto) |
+| [Hugo Patrício Oliveira](hugo-patricio-oliveira-6857.md) | PSD | Assembleia da República | Leiria | serving since 25 October 2019 | 329 | 3 |  | 6 area(s) (1 auto) |
+| [Hugo Pires](hugo-pires-3935.md) | PS | Assembleia da República | Braga | last period ended 3 January 2023 | 268 |  |  |  |
+| [Hugo Soares](hugo-soares-4300.md) | PSD | Assembleia da República | Braga | serving since 26 March 2024; 1 earlier period(s) from 21 June 2011 | 472 | 16 |  | 6 area(s) (1 auto) |
+| [Hugo Velosa](hugo-velosa-1537.md) | PSD | Assembleia da República | Madeira | last period ended 22 October 2015 | 212 | 1 |  |  |
 | [Humberto Brito](humberto-brito-9484.md) | PS | Assembleia da República | Porto | serving since 3 June 2025 | 74 |  |  | 7 area(s) (2 auto) |
+| [Idália Moniz](idalia-moniz-2132.md) | PS | Assembleia da República | Santarém | last period ended 3 January 2019 | 256 | 9 |  |  |
 | [Idalina Durães](idalina-duraes-8551.md) | CH | Assembleia da República | Porto | serving since 3 June 2025 | 74 | 19 |  | 7 area(s) (2 auto) |
-| [Inês Barroso](ines-barroso-7388.md) | PSD | Assembleia da República | Santarém | serving since 5 April 2024; 1 earlier period(s) from 29 March 2022 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [Inês de Sousa Real](ines-de-sousa-real-6864.md) | PAN | Assembleia da República | Lisboa | serving since 25 October 2019 | 74 | 11 |  | 6 area(s) (2 auto) |
-| [Irene Costa](irene-costa-7494.md) | PS | Assembleia da República | Braga | serving since 30 March 2022 | 74 | 4 |  | 7 area(s) (2 auto) |
-| [Isabel Alves Moreira](isabel-alves-moreira-4452.md) | PS | Assembleia da República | Lisboa | serving since 20 June 2011 | 74 | 3 |  | 7 area(s) (2 auto) |
+| [Ilda Maria Novo](ilda-maria-novo-2300.md) | CDS-PP | Assembleia da República | Viana do Castelo | last period ended 24 October 2019 | 158 | 19 |  |  |
+| [Ilídia Quadrado](ilidia-quadrado-6889.md) | PSD | Assembleia da República | Açores | last period ended 28 March 2022 | 66 |  |  |  |
+| [Inês Barroso](ines-barroso-7388.md) | PSD | Assembleia da República | Santarém | serving since 5 April 2024; 1 earlier period(s) from 29 March 2022 | 259 | 2 |  | 6 area(s) (1 auto) |
+| [Inês de Medeiros](ines-de-medeiros-4064.md) | PS | Assembleia da República | Lisboa | last period ended 23 January 2016 | 212 | 5 |  |  |
+| [Inês de Sousa Real](ines-de-sousa-real-6864.md) | PAN | Assembleia da República | Lisboa | serving since 25 October 2019 | 327 | 61 |  | 6 area(s) (2 auto) |
+| [Inês Domingos](ines-domingos-6136.md) | PSD | Assembleia da República | Viseu | last period ended 5 June 2025 | 157 |  |  |  |
+| [Inês Lamego](ines-lamego-4291.md) | PS | Assembleia da República | Aveiro | last period ended 24 November 2016 |  | 1 |  |  |
+| [Inês Teotónio Pereira](ines-teotonio-pereira-4428.md) | CDS-PP | Assembleia da República | Lisboa | last period ended 22 October 2015 | 171 | 5 |  |  |
+| [Irene Costa](irene-costa-7494.md) | PS | Assembleia da República | Braga | serving since 30 March 2022 | 261 | 7 |  | 7 area(s) (2 auto) |
+| [Isabel Alves Moreira](isabel-alves-moreira-4452.md) | PS | Assembleia da República | Lisboa | serving since 20 June 2011 | 662 | 29 |  | 7 area(s) (2 auto) |
 | [Isabel Costa](isabel-costa-9098.md) | PS | Assembleia da República | Braga | last period ended 1 June 2026 | 1 |  |  |  |
-| [Isabel Fernandes](isabel-fernandes-8558.md) | PSD | Assembleia da República | Viseu | serving since 6 June 2025; 1 earlier period(s) from 5 April 2024 | 73 | 3 |  | 6 area(s) (1 auto) |
-| [Isabel Mendes Lopes](isabel-mendes-lopes-7356.md) | L | Assembleia da República | Lisboa | serving since 11 April 2026; 1 earlier period(s) from 26 March 2024 | 68 | 8 |  | 4 area(s) (1 auto) |
-| [Isaura Morais](isaura-morais-6544.md) | PSD | Assembleia da República | Santarém | serving since 25 October 2019 | 73 | 2 |  | 6 area(s) (1 auto) |
-| [Joana Cordeiro](joana-cordeiro-7339.md) | IL | Assembleia da República | Setúbal | serving since 29 March 2022 | 74 | 11 |  | 6 area(s) (1 auto) |
-| [Joana Lima](joana-lima-2885.md) | PS | Assembleia da República | Porto | serving since 16 November 2018; 5 earlier period(s) from 28 October 2005 | 74 |  |  | 7 area(s) (2 auto) |
+| [Isabel Coutinho](isabel-coutinho-2213.md) | PS | Assembleia da República | Braga | last period ended 19 June 2011 | 39 |  |  |  |
+| [Isabel Fernandes](isabel-fernandes-8558.md) | PSD | Assembleia da República | Viseu | serving since 6 June 2025; 1 earlier period(s) from 5 April 2024 | 142 | 5 |  |  |
+| [Isabel Ferreira](isabel-ferreira-8559.md) | PS | Assembleia da República | Bragança | last period ended 2 June 2025 | 69 | 1 |  |  |
+| [Isabel Galriça Neto](isabel-galrica-neto-4096.md) | CDS-PP | Assembleia da República | Lisboa | last period ended 24 October 2019 | 371 | 30 |  |  |
+| [Isabel Guerreiro](isabel-guerreiro-7414.md) | PS | Assembleia da República | Faro | last period ended 25 March 2024 | 118 |  |  |  |
+| [Isabel Lopes](isabel-lopes-6551.md) | PSD | Assembleia da República | Bragança | last period ended 28 March 2022 | 70 |  |  |  |
+| [Isabel Meireles](isabel-meireles-6935.md) | PSD | Assembleia da República | Lisboa | last period ended 25 March 2024 | 183 |  |  |  |
+| [Isabel Mendes Lopes](isabel-mendes-lopes-7356.md) | L | Assembleia da República | Lisboa | serving since 11 April 2026; 1 earlier period(s) from 26 March 2024 | 137 | 20 |  | 4 area(s) (1 auto) |
+| [Isabel Oneto](isabel-oneto-4133.md) | PS | Assembleia da República | Porto | last period ended 2 June 2025 | 353 | 3 |  |  |
+| [Isabel Pires](isabel-pires-5854.md) | BE | Assembleia da República | Lisboa | last period ended 2 June 2025 | 325 | 29 |  |  |
+| [Isabel Rodrigues](isabel-rodrigues-6536.md) | PS | Assembleia da República | Açores | last period ended 1 May 2022 | 70 |  |  |  |
+| [Isabel Santos](isabel-santos-2103.md) | PS | Assembleia da República | Porto | last period ended 1 July 2019 | 311 |  |  |  |
+| [Isabel Sequeira](isabel-sequeira-4205.md) | PSD | Assembleia da República | Vila Real | last period ended 19 June 2011 | 39 |  |  |  |
+| [Isabel Simões Pinto](isabel-simoes-pinto-4306.md) | PSD | Assembleia da República | Aveiro | last period ended 4 July 2012 | 6 |  |  |  |
+| [Isaura Morais](isaura-morais-6544.md) | PSD | Assembleia da República | Santarém | serving since 25 October 2019 | 329 | 3 |  | 6 area(s) (1 auto) |
+| [Isaura Pedro](isaura-pedro-6138.md) | PSD | Assembleia da República | Viseu | last period ended 24 October 2019 | 157 | 2 |  |  |
+| [Isidro Araújo](isidro-araujo-2685.md) | PSD | Assembleia da República | Braga | last period ended 20 November 2014 | 30 |  |  |  |
+| [Isilda Aguincha](isilda-aguincha-4322.md) | PSD | Assembleia da República | Santarém | last period ended 22 October 2015 | 173 | 3 |  |  |
+| Isilda Gomes | PS | Assembleia da República | Faro | last period ended 19 June 2011 |  |  |  |  |
+| [Ivan Gonçalves](ivan-goncalves-6048.md) | PS | Assembleia da República | Setúbal | last period ended 1 April 2024 | 346 | 5 |  |  |
+| [Ivo Oliveira](ivo-oliveira-4553.md) | PS | Assembleia da República | Vila Real | last period ended 22 October 2015 | 82 | 6 |  |  |
+| [Jacinto Serrão](jacinto-serrao-2201.md) | PS | Assembleia da República | Madeira | last period ended 22 October 2015 | 162 |  |  |  |
+| [Jaime Gama](jaime-gama-173.md) | PS | Assembleia da República | Lisboa | last period ended 19 June 2011 | 39 |  |  |  |
+| [Jamila Madeira](jamila-madeira-1600.md) | PS | Assembleia da República | Faro | last period ended 2 June 2025 | 442 | 10 |  |  |
+| [Jerónimo de Sousa](jeronimo-de-sousa-210.md) | PCP | Assembleia da República | Lisboa | last period ended 7 November 2022 | 463 | 13 |  |  |
+| [Joacine Katar Moreira](joacine-katar-moreira-6540.md) | Ninsc | Assembleia da República | Lisboa | last period ended 28 March 2022 | 70 | 8 |  |  |
+| [Joana Barata Lopes](joana-barata-lopes-4436.md) | PSD | Assembleia da República | Lisboa | last period ended 25 March 2024 | 465 | 3 |  |  |
+| [Joana Bento](joana-bento-6914.md) | PS | Assembleia da República | Castelo Branco | last period ended 28 March 2022 | 70 | 1 |  |  |
+| [Joana Cordeiro](joana-cordeiro-7339.md) | IL | Assembleia da República | Setúbal | serving since 29 March 2022 | 256 | 21 |  | 6 area(s) (1 auto) |
+| [Joana Lima](joana-lima-2885.md) | PS | Assembleia da República | Porto | serving since 16 November 2018; 5 earlier period(s) from 28 October 2005 | 489 | 1 |  | 7 area(s) (2 auto) |
+| [Joana Mortágua](joana-mortagua-6063.md) | BE | Assembleia da República | Setúbal | last period ended 2 June 2025 | 415 | 42 |  |  |
+| [Joana Sá Pereira](joana-sa-pereira-7046.md) | PS | Assembleia da República | Aveiro | last period ended 25 March 2024 | 188 | 3 |  |  |
 | [Joana Seabra](joana-seabra-9149.md) | PSD | Assembleia da República | Coimbra | serving since 6 June 2025; 1 earlier period(s) from 3 June 2025 | 73 | 3 |  | 6 area(s) (1 auto) |
 | [João Alves Ambrósio](joao-alves-ambrosio-7401.md) | IL | Assembleia da República | Porto | last period ended 25 February 2026 | 4 | 2 |  |  |
-| [João Antunes dos Santos](joao-antunes-dos-santos-7317.md) | PSD | Assembleia da República | Leiria | serving since 26 March 2024 | 73 | 1 |  | 6 area(s) (1 auto) |
+| [João Antunes dos Santos](joao-antunes-dos-santos-7317.md) | PSD | Assembleia da República | Leiria | serving since 26 March 2024 | 142 | 2 |  | 6 area(s) (1 auto) |
+| [João Azevedo](joao-azevedo-6546.md) | PS | Assembleia da República | Viseu | last period ended 2 June 2025 | 261 |  |  |  |
+| [João Azevedo Castro](joao-azevedo-castro-6158.md) | PS | Assembleia da República | Açores | last period ended 20 February 2024 | 346 | 5 |  |  |
+| [João Barbosa de Melo](joao-barbosa-de-melo-7371.md) | PSD | Assembleia da República | Coimbra | last period ended 25 March 2024 | 117 |  |  |  |
+| [João Barreiras Duarte](joao-barreiras-duarte-308.md) | PSD | Assembleia da República | Leiria | last period ended 24 February 2023 | 33 |  |  |  |
+| [João Cotrim de Figueiredo](joao-cotrim-de-figueiredo-6550.md) | IL | Assembleia da República | Lisboa | last period ended 25 March 2024 | 187 | 9 |  |  |
+| [João Dias](joao-dias-5524.md) | PCP | Assembleia da República | Beja | last period ended 25 March 2024 | 313 | 13 |  |  |
+| [João Dias Coelho](joao-dias-coelho-7583.md) | PSD | Assembleia da República | Lisboa | last period ended 25 March 2024 | 39 |  |  |  |
+| [João Figueiredo](joao-figueiredo-4214.md) | PSD | Assembleia da República | Viseu | last period ended 22 October 2015 | 212 |  |  |  |
+| [João Fonseca](joao-fonseca-5936.md) | PS | Assembleia da República | Porto | last period ended 24 October 2019 | 19 |  |  |  |
+| [João Galamba](joao-galamba-4166.md) | PS | Assembleia da República | Santarém | last period ended 25 March 2024 | 301 | 5 |  |  |
+| [João Gomes Marques](joao-gomes-marques-1529.md) | PSD | Assembleia da República | Leiria | last period ended 25 March 2024 | 187 |  |  |  |
+| [João Gonçalves Pereira](joao-goncalves-pereira-2867.md) | CDS-PP | Assembleia da República | Lisboa | last period ended 4 April 2021 | 303 | 19 |  |  |
+| [João Gouveia](joao-gouveia-64.md) | PS | Assembleia da República | Coimbra | last period ended 28 March 2022 | 228 |  |  |  |
+| [João Lobo](joao-lobo-1013.md) | PSD | Assembleia da República | Braga | last period ended 22 October 2015 | 173 |  |  |  |
 | [João Lopes Aleixo](joao-lopes-aleixo-7589.md) | CH | Assembleia da República | Portalegre | serving since 3 June 2025 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [João Paulo Graça](joao-paulo-graca-7358.md) | CH | Assembleia da República | Faro | serving since 26 March 2024 | 74 | 18 |  | 7 area(s) (2 auto) |
+| [João Marques](joao-marques-5601.md) | PS | Assembleia da República | Castelo Branco | last period ended 24 October 2019 | 135 | 1 |  |  |
+| [João Matos Fernandes](joao-matos-fernandes-6900.md) | PS | Assembleia da República | Porto | last period ended 11 September 2022 | 18 | 2 |  |  |
+| [João Miguel Nicolau](joao-miguel-nicolau-6785.md) | PS | Assembleia da República | Lisboa | last period ended 25 March 2024 | 188 | 2 |  |  |
+| [João Montenegro](joao-montenegro-4216.md) | PSD | Assembleia da República | Viseu | last period ended 25 March 2024 | 117 |  |  |  |
+| [João Moura](joao-moura-1706.md) | PSD | Assembleia da República | Santarém | last period ended 5 June 2025 | 188 | 1 |  |  |
+| [João Oliveira](joao-oliveira-2234.md) | PCP | Assembleia da República | Évora | last period ended 28 March 2022 | 434 | 26 |  |  |
+| [João Paulo Correia](joao-paulo-correia-2129.md) | PS | Assembleia da República | Porto | last period ended 2 June 2025 | 441 | 3 |  |  |
+| [João Paulo Graça](joao-paulo-graca-7358.md) | CH | Assembleia da República | Faro | serving since 26 March 2024 | 143 | 19 |  | 7 area(s) (2 auto) |
+| [João Paulo Pedrosa](joao-paulo-pedrosa-456.md) | PS | Assembleia da República | Leiria | last period ended 11 July 2021 | 276 | 1 |  |  |
+| [João Paulo Rebelo](joao-paulo-rebelo-1735.md) | PS | Assembleia da República | Viseu | last period ended 2 June 2025 | 187 | 1 |  |  |
+| [João Paulo Viegas](joao-paulo-viegas-2327.md) | CDS-PP | Assembleia da República | Setúbal | last period ended 22 October 2015 | 174 | 3 |  |  |
 | [João Pedro Louro](joao-pedro-louro-7408.md) | PSD | Assembleia da República | Lisboa | serving since 3 June 2025 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [João Pinho de Almeida](joao-pinho-de-almeida-1657.md) | CDS-PP | Assembleia da República | Porto | serving since 6 June 2025; 4 earlier period(s) from 5 April 2002 | 74 | 7 |  | 7 area(s) (1 speech, 2 auto) |
-| [João Ribeiro](joao-ribeiro-8591.md) | CH | Assembleia da República | Castelo Branco | serving since 26 March 2024 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [João Tilly](joao-tilly-8596.md) | CH | Assembleia da República | Viseu | serving since 26 March 2024 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [João Torres](joao-torres-4405.md) | PS | Assembleia da República | Porto | serving since 31 March 2022; 2 earlier period(s) from 23 October 2015 | 74 | 1 |  | 7 area(s) (2 auto) |
-| [Joaquim Barbosa](joaquim-barbosa-8425.md) | PSD | Assembleia da República | Braga | serving since 16 September 2024 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [Jorge Botelho](jorge-botelho-6884.md) | PS | Assembleia da República | Faro | last period ended 1 March 2026 | 28 | 3 |  | 4 area(s) (1 auto) |
-| [Jorge Galveias](jorge-galveias-7330.md) | CH | Assembleia da República | Évora | serving since 29 March 2022 | 74 | 18 |  | 7 area(s) (2 auto) |
+| [João Pinho de Almeida](joao-pinho-de-almeida-1657.md) | CDS-PP | Assembleia da República | Porto | serving since 6 June 2025; 4 earlier period(s) from 5 April 2002 | 484 | 49 |  | 7 area(s) (1 speech, 2 auto) |
+| [João Portugal](joao-portugal-2230.md) | PS | Assembleia da República | Coimbra | last period ended 22 October 2015 | 213 |  |  |  |
+| [João Prata](joao-prata-303.md) | PSD | Assembleia da República | Guarda | last period ended 25 March 2024 | 297 | 2 |  |  |
+| [João Ramos](joao-ramos-3934.md) | PCP | Assembleia da República | Beja | last period ended 28 February 2018 | 233 | 12 |  |  |
+| [João Rebelo](joao-rebelo-1654.md) | CDS-PP | Assembleia da República | Lisboa | last period ended 24 October 2019 | 371 | 28 |  |  |
+| [João Ribeiro](joao-ribeiro-8591.md) | CH | Assembleia da República | Castelo Branco | serving since 26 March 2024 | 143 | 20 |  | 7 area(s) (2 auto) |
+| [João Rodrigues](joao-rodrigues-5681.md) | PS | Assembleia da República | Faro | last period ended 6 April 2018 | 2 |  |  |  |
+| [João Semedo](joao-semedo-803.md) | BE | Assembleia da República | Porto | last period ended 12 March 2015 | 147 | 33 |  |  |
+| [João Sequeira](joao-sequeira-1703.md) | PS | Assembleia da República | Santarém | last period ended 19 June 2011 | 39 |  |  |  |
+| [João Serpa Oliva](joao-serpa-oliva-3995.md) | CDS-PP | Assembleia da República | Coimbra | last period ended 26 November 2013 | 110 | 11 |  |  |
+| [João Serrano](joao-serrano-2266.md) | PS | Assembleia da República | Lisboa | last period ended 19 June 2011 | 39 |  |  |  |
+| [João Soares](joao-soares-1814.md) | PS | Assembleia da República | Faro | last period ended 24 October 2019 | 369 |  |  |  |
+| [João Tilly](joao-tilly-8596.md) | CH | Assembleia da República | Viseu | serving since 26 March 2024 | 143 | 18 |  | 7 area(s) (2 auto) |
+| [João Torres](joao-torres-4405.md) | PS | Assembleia da República | Porto | serving since 31 March 2022; 2 earlier period(s) from 23 October 2015 | 333 | 6 |  | 7 area(s) (2 auto) |
+| [João Vale e Azevedo](joao-vale-e-azevedo-8320.md) | PSD | Assembleia da República | Lisboa | last period ended 5 June 2025 | 69 |  |  |  |
+| [João Vasconcelos](joao-vasconcelos-4022.md) | BE | Assembleia da República | Faro | last period ended 28 March 2022 | 228 | 19 |  |  |
+| [Joaquim Barbosa](joaquim-barbosa-8425.md) | PSD | Assembleia da República | Braga | serving since 16 September 2024 | 138 | 1 |  | 6 area(s) (1 auto) |
+| [Joaquim Barreto](joaquim-barreto-419.md) | PS | Assembleia da República | Braga | last period ended 25 March 2024 | 350 | 3 |  |  |
+| [Joaquim Miranda Sarmento](joaquim-miranda-sarmento-7395.md) | PSD | Assembleia da República | Lisboa | last period ended 1 April 2024 | 117 | 3 |  |  |
+| [Joaquim Pinto Moreira](joaquim-pinto-moreira-7530.md) | PSD | Assembleia da República | Porto | last period ended 13 September 2023 | 70 | 1 |  |  |
+| [Joaquim Ponte](joaquim-ponte-1826.md) | PSD | Assembleia da República | Açores | last period ended 22 October 2015 | 212 |  |  |  |
+| [Joaquim Raposo](joaquim-raposo-1163.md) | PS | Assembleia da República | Lisboa | last period ended 24 October 2019 | 158 |  |  |  |
+| [Joaquim Seixas](joaquim-seixas-4215.md) | PSD | Assembleia da República | Viseu | last period ended 22 October 2015 | 34 |  |  |  |
+| [Joël Bouça Gomes](joel-bouca-gomes-7000.md) | PS | Assembleia da República | Leiria | last period ended 28 March 2022 | 25 |  |  |  |
+| [Joel Sá](joel-sa-2117.md) | PSD | Assembleia da República | Braga | last period ended 24 October 2019 | 157 |  |  |  |
+| [Jorge Bacelar Gouveia](jorge-bacelar-gouveia-4013.md) | PSD | Assembleia da República | Faro | last period ended 19 June 2011 | 39 |  |  |  |
+| [Jorge Botelho](jorge-botelho-6884.md) | PS | Assembleia da República | Faro | last period ended 1 March 2026 | 215 | 4 |  | 4 area(s) (1 auto) |
+| [Jorge Campos](jorge-campos-3387.md) | BE | Assembleia da República | Porto | last period ended 30 November 2018 | 74 | 8 |  |  |
+| Jorge Cordeiro | PCP | Assembleia da República | Lisboa | last period ended 22 October 2015 |  |  |  |  |
+| [Jorge Costa](jorge-costa-2064.md) | PSD | Assembleia da República | Porto | last period ended 19 June 2011 | 39 | 1 |  |  |
+| [Jorge Duarte Costa](jorge-duarte-costa-4194.md) | BE | Assembleia da República | Lisboa | last period ended 28 March 2022 | 240 | 21 |  |  |
+| [Jorge Falcato Simões](jorge-falcato-simoes-5855.md) | BE | Assembleia da República | Lisboa | last period ended 24 October 2019 | 158 | 10 |  |  |
+| [Jorge Fão](jorge-fao-2165.md) | PS | Assembleia da República | Viana do Castelo | last period ended 22 October 2015 | 212 | 3 |  |  |
+| [Jorge Gabriel Martins](jorge-gabriel-martins-2753.md) | PS | Assembleia da República | Leiria | last period ended 25 March 2024 | 134 | 2 |  |  |
+| [Jorge Galveias](jorge-galveias-7330.md) | CH | Assembleia da República | Évora | serving since 29 March 2022 | 259 | 37 |  | 7 area(s) (2 auto) |
+| [Jorge Gomes](jorge-gomes-5587.md) | PS | Assembleia da República | Bragança | last period ended 30 March 2022 | 202 | 1 |  |  |
+| [Jorge Lacão](jorge-lacao-179.md) | PS | Assembleia da República | Santarém | last period ended 28 March 2022 | 401 | 5 |  |  |
+| [Jorge Machado](jorge-machado-2069.md) | PCP | Assembleia da República | Porto | last period ended 24 October 2019 | 365 | 21 |  |  |
+| [Jorge Manuel Gonçalves](jorge-manuel-goncalves-1380.md) | PS | Assembleia da República | Leiria | last period ended 22 October 2015 | 140 |  |  |  |
 | [Jorge Miguel Teixeira](jorge-miguel-teixeira-8343.md) | IL | Assembleia da República | Lisboa | serving since 3 June 2025 | 74 | 11 |  | 6 area(s) (1 auto) |
-| [Jorge Pinto](jorge-pinto-8869.md) | L | Assembleia da República | Porto | serving since 1 February 2025; 1 earlier period(s) from 26 March 2024 | 74 | 9 |  | 6 area(s) (1 auto) |
-| [José Barreira Soares](jose-barreira-soares-7723.md) | CH | Assembleia da República | Lisboa | serving since 26 March 2024 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [José Carlos Barbosa](jose-carlos-barbosa-6731.md) | PS | Assembleia da República | Porto | serving since 29 March 2022 | 74 |  |  | 7 area(s) (2 auto) |
-| [José Carvalho](jose-carvalho-8353.md) | CH | Assembleia da República | Porto | serving since 26 March 2024 | 74 | 19 |  | 7 area(s) (2 auto) |
-| [José Cesário](jose-cesario-77.md) | PSD | Assembleia da República | Fora da Europa | serving since 5 June 2025; 6 earlier period(s) from 31 May 1983 | 73 |  |  | 6 area(s) (1 auto) |
-| [José Dias Fernandes](jose-dias-fernandes-8359.md) | CH | Assembleia da República | Europa | serving since 26 March 2024 | 74 | 18 |  | 7 area(s) (2 auto) |
+| [Jorge Paulo Oliveira](jorge-paulo-oliveira-2665.md) | PSD | Assembleia da República | Braga | last period ended 2 June 2025 | 586 | 5 |  |  |
+| [Jorge Pinto](jorge-pinto-8869.md) | L | Assembleia da República | Porto | serving since 1 February 2025; 1 earlier period(s) from 26 March 2024 | 111 | 18 |  |  |
+| [Jorge Rodrigues Pereira](jorge-rodrigues-pereira-4378.md) | PS | Assembleia da República | Açores | last period ended 22 October 2015 | 101 | 1 |  |  |
+| [Jorge Salgueiro Mendes](jorge-salgueiro-mendes-6545.md) | PSD | Assembleia da República | Viana do Castelo | last period ended 25 March 2024 | 179 | 1 |  |  |
+| [Jorge Seguro Sanches](jorge-seguro-sanches-2227.md) | PS | Assembleia da República | Castelo Branco | last period ended 25 March 2024 | 157 |  |  |  |
+| [Jorge Strecht](jorge-strecht-1270.md) | PS | Assembleia da República | Porto | last period ended 19 June 2011 | 39 |  |  |  |
+| [José Alberto Lourenço](jose-alberto-lourenco-2526.md) | PCP | Assembleia da República | Setúbal | last period ended 11 March 2013 | 25 |  |  |  |
+| [José António Silva](jose-antonio-silva-1620.md) | PSD | Assembleia da República | Leiria | last period ended 24 October 2019 | 157 |  |  |  |
+| [José Apolinário](jose-apolinario-183.md) | PS | Assembleia da República | Faro | last period ended 27 October 2020 | 4 |  |  |  |
+| [José Barreira Soares](jose-barreira-soares-7723.md) | CH | Assembleia da República | Lisboa | serving since 26 March 2024 | 143 | 18 |  | 7 area(s) (2 auto) |
+| [José Cancela Moura](jose-cancela-moura-6973.md) | PSD | Assembleia da República | Porto | last period ended 28 March 2022 | 70 | 1 |  |  |
+| [José Carlos Alexandrino](jose-carlos-alexandrino-7880.md) | PS | Assembleia da República | Coimbra | last period ended 25 March 2024 | 118 | 1 |  |  |
+| [José Carlos Barbosa](jose-carlos-barbosa-6731.md) | PS | Assembleia da República | Porto | serving since 29 March 2022 | 261 |  |  | 7 area(s) (2 auto) |
+| [José Carlos Barros](jose-carlos-barros-5685.md) | PSD | Assembleia da República | Faro | last period ended 24 October 2019 | 157 | 2 |  |  |
+| [José Carvalho](jose-carvalho-8353.md) | CH | Assembleia da República | Porto | serving since 26 March 2024 | 143 | 23 |  |  |
+| [José Cesário](jose-cesario-77.md) | PSD | Assembleia da República | Fora da Europa | serving since 5 June 2025; 6 earlier period(s) from 31 May 1983 | 339 | 1 |  | 6 area(s) (1 auto) |
+| [José Costa](jose-costa-7379.md) | PS | Assembleia da República | Viana do Castelo | last period ended 2 June 2025 | 69 |  |  |  |
+| [José de Bianchi](jose-de-bianchi-4202.md) | PS | Assembleia da República | Vila Real | last period ended 19 June 2011 | 39 | 1 |  |  |
+| [José de Matos Correia](jose-de-matos-correia-1643.md) | PSD | Assembleia da República | Lisboa | last period ended 24 October 2019 | 369 |  |  |  |
+| [José de Matos Rosa](jose-de-matos-rosa-1951.md) | PSD | Assembleia da República | Lisboa | last period ended 24 October 2019 | 369 |  |  |  |
+| [José Dias Fernandes](jose-dias-fernandes-8359.md) | CH | Assembleia da República | Europa | serving since 26 March 2024 | 143 | 18 |  | 7 area(s) (2 auto) |
 | [José Dotti](jose-dotti-7396.md) | CH | Assembleia da República | Santarém | serving since 3 June 2025 | 74 | 18 |  | 7 area(s) (2 auto) |
+| [José Eduardo Martins](jose-eduardo-martins-1639.md) | PSD | Assembleia da República | Viana do Castelo | last period ended 19 June 2011 | 39 |  |  |  |
+| [José Ferreira Gomes](jose-ferreira-gomes-3957.md) | PSD | Assembleia da República | Bragança | last period ended 19 June 2011 | 39 | 1 |  |  |
+| [José Gusmão](jose-gusmao-4174.md) | BE | Assembleia da República | Santarém | last period ended 19 June 2011 | 39 | 11 |  |  |
+| [José Junqueiro](jose-junqueiro-1435.md) | PS | Assembleia da República | Viseu | last period ended 22 October 2015 | 175 |  |  |  |
 | [José Lago Gonçalves](jose-lago-goncalves-7406.md) | PSD | Assembleia da República | Viana do Castelo | serving since 6 June 2025 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [José Luís Carneiro](jose-luis-carneiro-2105.md) | PS | Assembleia da República | Braga | serving since 2 April 2024; 3 earlier period(s) from 12 March 2005 | 74 |  |  | 7 area(s) (2 auto) |
-| [José Pedro Aguiar-Branco](jose-pedro-aguiar-branco-2061.md) | PSD | Assembleia da República | Viana do Castelo | serving since 26 March 2024; 2 earlier period(s) from 12 March 2005 | 73 |  |  | 6 area(s) (1 auto) |
-| [Júlia Rodrigues](julia-rodrigues-4551.md) | PS | Assembleia da República | Bragança | serving since 3 June 2025; 1 earlier period(s) from 27 November 2015 | 74 |  |  | 7 area(s) (2 auto) |
-| [Leandro Ferreira Luís](leandro-ferreira-luis-9110.md) | PSD | Assembleia da República | Braga |  | 63 | 1 |  | 5 area(s) (1 auto) |
+| [José Lello](jose-lello-187.md) | PS | Assembleia da República | Porto | last period ended 22 October 2015 | 212 |  |  |  |
+| [José Lino Ramos](jose-lino-ramos-4427.md) | CDS-PP | Assembleia da República | Lisboa | last period ended 7 June 2015 | 129 | 3 |  |  |
+| [José Luís Arnaut](jose-luis-arnaut-1638.md) | PSD | Assembleia da República | Viseu | last period ended 19 June 2011 | 39 |  |  |  |
+| [José Luís Carneiro](jose-luis-carneiro-2105.md) | PS | Assembleia da República | Braga | serving since 2 April 2024; 3 earlier period(s) from 12 March 2005 | 213 |  |  | 7 area(s) (2 auto) |
+| [José Luís Ferreira](jose-luis-ferreira-780.md) | PEV | Assembleia da República | Lisboa | last period ended 28 March 2022 | 441 | 14 |  |  |
+| [José Magalhães](jose-magalhaes-189.md) | PS | Assembleia da República | Porto | last period ended 28 March 2022 | 262 | 3 |  |  |
+| [José Manuel Canavarro](jose-manuel-canavarro-4325.md) | PSD | Assembleia da República | Coimbra | last period ended 22 October 2015 | 173 |  |  |  |
+| [José Manuel Carpinteira](jose-manuel-carpinteira-1432.md) | PS | Assembleia da República | Viana do Castelo | last period ended 17 October 2021 | 211 | 3 |  |  |
+| [José Manuel Pureza](jose-manuel-pureza-3998.md) | BE | Assembleia da República | Coimbra | last period ended 28 March 2022 | 266 | 31 |  |  |
+| [José Manuel Rodrigues](jose-manuel-rodrigues-4225.md) | CDS-PP | Assembleia da República | Madeira | last period ended 10 October 2012 | 69 | 9 |  |  |
+| [José Maria Cardoso](jose-maria-cardoso-3951.md) | BE | Assembleia da República | Braga | last period ended 28 March 2022 | 70 | 9 |  |  |
+| [José Mendes](jose-mendes-6862.md) | PS | Assembleia da República | Braga | last period ended 28 March 2022 | 66 |  |  |  |
+| [José Miguel Medeiros](jose-miguel-medeiros-682.md) | PS | Assembleia da República | Leiria | last period ended 23 July 2018 | 102 |  |  |  |
+| [José Moura Soeiro](jose-moura-soeiro-2433.md) | BE | Assembleia da República | Porto | last period ended 2 February 2025 | 460 | 49 |  |  |
+| [José Pedro Aguiar-Branco](jose-pedro-aguiar-branco-2061.md) | PSD | Assembleia da República | Viana do Castelo | serving since 26 March 2024; 2 earlier period(s) from 12 March 2005 | 265 |  |  | 6 area(s) (1 auto) |
+| [José Pedro Ferreira](jose-pedro-ferreira-7936.md) | PS | Assembleia da República | Castelo Branco | last period ended 25 March 2024 | 98 |  |  |  |
+| [José Pereira Marques](jose-pereira-marques-4026.md) | PS | Assembleia da República | Guarda | last period ended 14 June 2010 | 11 |  |  |  |
+| [José Ribeiro](jose-ribeiro-1683.md) | PS | Assembleia da República | Porto | last period ended 19 June 2011 | 39 |  |  |  |
+| [José Ribeiro e Castro](jose-ribeiro-e-castro-1584.md) | CDS-PP | Assembleia da República | Porto | last period ended 22 October 2015 | 213 | 9 |  |  |
+| [José Rui Cruz](jose-rui-cruz-4210.md) | PS | Assembleia da República | Viseu | last period ended 2 June 2025 | 453 | 8 |  |  |
+| [José Silvano](jose-silvano-271.md) | PSD | Assembleia da República | Bragança | last period ended 25 March 2024 | 342 |  |  |  |
+| [José Soeiro](jose-soeiro-1339.md) | PCP | Assembleia da República | Beja | last period ended 31 July 2010 | 15 | 3 |  |  |
+| [José Vera Jardim](jose-vera-jardim-185.md) | PS | Assembleia da República | Lisboa | last period ended 19 June 2011 | 39 |  |  |  |
+| [Júlia Rodrigues](julia-rodrigues-4551.md) | PS | Assembleia da República | Bragança | serving since 3 June 2025; 1 earlier period(s) from 27 November 2015 | 100 | 1 |  | 7 area(s) (2 auto) |
+| [Lara Martinho](lara-martinho-6157.md) | PS | Assembleia da República | Açores | last period ended 28 March 2022 | 227 | 4 |  |  |
+| [Laura Esperança](laura-esperanca-4350.md) | PSD | Assembleia da República | Leiria | last period ended 22 October 2015 | 173 | 1 |  |  |
+| [Laura Monteiro Magalhães](laura-monteiro-magalhaes-5580.md) | PSD | Assembleia da República | Braga | last period ended 24 October 2019 | 157 | 1 |  |  |
+| [Laurentino Dias](laurentino-dias-262.md) | PS | Assembleia da República | Braga | last period ended 22 October 2015 | 172 | 3 |  |  |
+| [Leandro Ferreira Luís](leandro-ferreira-luis-9110.md) | PSD | Assembleia da República | Braga | last period ended 25 October 2026 | 63 | 1 |  | 5 area(s) (1 auto) |
+| [Leonel Costa](leonel-costa-5989.md) | PSD | Assembleia da República | Porto | last period ended 24 October 2019 | 88 |  |  |  |
 | [Leonor Cipriano](leonor-cipriano-5595.md) | PSD | Assembleia da República | Castelo Branco | serving since 6 June 2025; 1 earlier period(s) from 3 June 2025 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [Lia Ferreira](lia-ferreira-8387.md) | PS | Assembleia da República | Aveiro | last period ended 21 April 2026 | 24 | 1 |  | 3 area(s) (1 auto) |
+| [Lia Ferreira](lia-ferreira-8387.md) | PS | Assembleia da República | Aveiro | last period ended 21 April 2026 | 92 | 3 |  | 3 area(s) (1 auto) |
+| [Lídia Dutra](lidia-dutra-3911.md) | PSD | Assembleia da República | Açores | last period ended 22 October 2015 | 173 |  |  |  |
 | [Liliana Fidalgo](liliana-fidalgo-7667.md) | PSD | Assembleia da República | Lisboa | serving since 3 November 2025 | 63 | 1 |  | 5 area(s) (1 auto) |
+| [Liliana Reis](liliana-reis-8391.md) | PSD | Assembleia da República | Castelo Branco | last period ended 2 June 2025 | 69 |  |  |  |
+| [Liliana Silva](liliana-silva-6121.md) | PSD | Assembleia da República | Viana do Castelo | last period ended 24 October 2019 | 74 |  |  |  |
 | [Liliana Sousa](liliana-sousa-7039.md) | PSD | Assembleia da República | Leiria | serving since 2 March 2026 | 45 | 2 |  | 5 area(s) (1 auto) |
+| [Lina Lopes](lina-lopes-5759.md) | PSD | Assembleia da República | Lisboa | last period ended 25 March 2024 | 187 | 1 |  |  |
 | [Lina Pinheiro](lina-pinheiro-9073.md) | CH | Assembleia da República | Braga | serving since 3 June 2025 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Luís Dias](luis-dias-8396.md) | PS | Assembleia da República | Évora | serving since 26 March 2024 | 74 |  |  | 7 area(s) (2 auto) |
+| [Lúcia Araújo Silva](lucia-araujo-silva-6129.md) | PS | Assembleia da República | Viseu | last period ended 25 March 2024 | 288 | 5 |  |  |
+| [Lucinda Fonseca](lucinda-fonseca-5533.md) | PS | Assembleia da República | Braga | last period ended 4 October 2018 | 7 |  |  |  |
+| [Lúcio Ferreira](lucio-ferreira-2109.md) | PS | Assembleia da República | Porto | last period ended 19 June 2011 | 39 |  |  |  |
+| [Luís Campos Ferreira](luis-campos-ferreira-1998.md) | PSD | Assembleia da República | Viana do Castelo | last period ended 31 December 2018 | 191 |  |  |  |
+| [Luís Capoulas](luis-capoulas-288.md) | PSD | Assembleia da República | Évora | last period ended 19 June 2011 | 39 |  |  |  |
+| [Luís Dias](luis-dias-8396.md) | PS | Assembleia da República | Évora | serving since 26 March 2024 | 143 |  |  | 7 area(s) (2 auto) |
+| [Luís Fazenda](luis-fazenda-263.md) | BE | Assembleia da República | Lisboa | last period ended 22 October 2015 | 214 | 38 |  |  |
+| [Luís Gomes](luis-gomes-1907.md) | PSD | Assembleia da República | Faro | last period ended 14 September 2023 | 90 | 1 |  |  |
 | [Luís Gonçalves Pereira](luis-goncalves-pereira-7904.md) | CH | Assembleia da República | Lisboa | last period ended 8 February 2026 | 5 | 4 |  | 1 area(s) (1 auto) |
-| [Luís Graça](luis-graca-5677.md) | PS | Assembleia da República | Faro | serving since 23 October 2015 | 74 |  |  | 7 area(s) (2 auto) |
-| [Luís Moreira Testa](luis-moreira-testa-4126.md) | PS | Assembleia da República | Portalegre | serving since 3 June 2025; 5 earlier period(s) from 23 October 2015 | 74 |  |  | 7 area(s) (2 auto) |
-| [Luís Paulo Fernandes](luis-paulo-fernandes-7353.md) | CH | Assembleia da República | Leiria | serving since 26 March 2024 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Madalena Cordeiro](madalena-cordeiro-8418.md) | CH | Assembleia da República | Lisboa | serving since 26 March 2024 | 74 | 20 |  | 7 area(s) (2 auto) |
-| [Manuel Magno](manuel-magno-7347.md) | CH | Assembleia da República | Fora da Europa | serving since 26 March 2024 | 74 | 18 |  | 7 area(s) (2 auto) |
+| [Luís Gonelha](luis-gonelha-2155.md) | PS | Assembleia da República | Setúbal | last period ended 19 June 2011 | 39 |  |  |  |
+| [Luís Graça](luis-graca-5677.md) | PS | Assembleia da República | Faro | serving since 23 October 2015 | 489 | 6 |  | 7 area(s) (2 auto) |
+| [Luís Leite Ramos](luis-leite-ramos-4364.md) | PSD | Assembleia da República | Vila Real | last period ended 28 March 2022 | 400 | 1 |  |  |
+| [Luís Marques Guedes](luis-marques-guedes-1239.md) | PSD | Assembleia da República | Lisboa | last period ended 28 March 2022 | 266 | 2 |  |  |
+| [Luís Menezes](luis-menezes-4145.md) | PSD | Assembleia da República | Porto | last period ended 5 December 2014 | 133 | 2 |  |  |
+| [Luís Miguel França](luis-miguel-franca-4220.md) | PS | Assembleia da República | Madeira | last period ended 19 June 2011 | 39 |  |  |  |
+| [Luís Miguel Reis](luis-miguel-reis-4416.md) | PS | Assembleia da República | Lisboa | last period ended 28 March 2022 | 16 |  |  |  |
+| [Luís Monteiro](luis-monteiro-5949.md) | BE | Assembleia da República | Porto | last period ended 28 March 2022 | 228 | 19 |  |  |
+| [Luís Montenegro](luis-montenegro-1561.md) | PSD | Assembleia da República | Aveiro | last period ended 1 April 2024 | 250 | 16 |  |  |
+| [Luís Moreira Testa](luis-moreira-testa-4126.md) | PS | Assembleia da República | Portalegre | serving since 3 June 2025; 5 earlier period(s) from 23 October 2015 | 257 | 1 |  | 7 area(s) (2 auto) |
+| [Luís Newton](luis-newton-8411.md) | PSD | Assembleia da República | Lisboa | last period ended 20 February 2025 | 63 |  |  |  |
+| [Luís Paulo Fernandes](luis-paulo-fernandes-7353.md) | CH | Assembleia da República | Leiria | serving since 26 March 2024 | 143 | 18 |  | 7 area(s) (2 auto) |
+| [Luís Pedro Pimentel](luis-pedro-pimentel-1733.md) | PSD | Assembleia da República | Vila Real | last period ended 24 October 2019 | 342 |  |  |  |
+| [Luís Pita Ameixa](luis-pita-ameixa-413.md) | PS | Assembleia da República | Beja | last period ended 22 October 2015 | 212 | 4 |  |  |
+| [Luís Rodrigues](luis-rodrigues-1825.md) | PSD | Assembleia da República | Setúbal | last period ended 19 June 2011 | 39 |  |  |  |
+| [Luís Soares](luis-soares-5531.md) | PS | Assembleia da República | Braga | last period ended 25 March 2024 | 339 | 2 |  |  |
+| [Luís Vales](luis-vales-4148.md) | PSD | Assembleia da República | Porto | last period ended 24 October 2019 | 334 | 2 |  |  |
+| [Luís Vilhena](luis-vilhena-6188.md) | PS | Assembleia da República | Madeira | last period ended 24 October 2019 | 158 | 1 |  |  |
+| [Luísa Areosa](luisa-areosa-8414.md) | CH | Assembleia da República | Santarém | last period ended 2 June 2025 | 69 | 3 |  |  |
+| [Luísa Roseira](luisa-roseira-4144.md) | PSD | Assembleia da República | Porto | last period ended 19 June 2011 | 39 |  |  |  |
+| [Luísa Salgueiro](luisa-salgueiro-2092.md) | PS | Assembleia da República | Porto | last period ended 20 October 2017 | 237 | 8 |  |  |
+| [Luiz Fagundes Duarte](luiz-fagundes-duarte-1666.md) | PS | Assembleia da República | Açores | last period ended 19 June 2011 | 39 |  |  |  |
+| [Madalena Cordeiro](madalena-cordeiro-8418.md) | CH | Assembleia da República | Lisboa | serving since 26 March 2024 | 143 | 22 |  | 7 area(s) (2 auto) |
+| [Manuel António Pereira](manuel-antonio-pereira-6214.md) | BE | Assembleia da República | Leiria | last period ended 16 January 2021 |  | 1 |  |  |
+| [Manuel Caldeira Cabral](manuel-caldeira-cabral-5528.md) | PS | Assembleia da República | Braga | last period ended 16 June 2019 | 65 |  |  |  |
+| [Manuel dos Santos Afonso](manuel-dos-santos-afonso-6976.md) | PS | Assembleia da República | Santarém | last period ended 25 March 2024 | 188 |  |  |  |
+| [Manuel Frexes](manuel-frexes-1434.md) | PSD | Assembleia da República | Castelo Branco | last period ended 24 October 2019 | 157 | 2 |  |  |
+| [Manuel Isaac](manuel-isaac-4353.md) | CDS-PP | Assembleia da República | Leiria | last period ended 26 November 2015 | 174 | 8 |  |  |
+| [Manuel Loff](manuel-loff-1777.md) | PCP | Assembleia da República | Porto | last period ended 14 September 2023 | 44 | 4 |  |  |
+| [Manuel Magno](manuel-magno-7347.md) | CH | Assembleia da República | Fora da Europa | serving since 26 March 2024 | 143 | 21 |  | 7 area(s) (2 auto) |
+| [Manuel Meirinho Martins](manuel-meirinho-martins-4371.md) | PSD | Assembleia da República | Guarda | last period ended 29 April 2012 | 17 | 1 |  |  |
+| [Manuel Mota](manuel-mota-2214.md) | PS | Assembleia da República | Braga | last period ended 22 October 2015 | 120 |  |  |  |
+| [Manuel Pizarro](manuel-pizarro-2098.md) | PS | Assembleia da República | Porto | last period ended 2 June 2025 | 144 | 2 |  |  |
+| [Manuel Rodrigues](manuel-rodrigues-5618.md) | PSD | Assembleia da República | Coimbra | last period ended 19 March 2017 | 11 |  |  |  |
+| [Manuel Seabra](manuel-seabra-4134.md) | PS | Assembleia da República | Porto | last period ended 18 June 2013 | 107 |  |  |  |
 | [Manuela Carvalho](manuela-carvalho-9617.md) | PSD | Assembleia da República | Viana do Castelo | serving since 3 June 2025 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [Manuela Tender](manuela-tender-4365.md) | CH | Assembleia da República | Vila Real | serving since 26 March 2024; 1 earlier period(s) from 20 June 2011 | 74 | 19 |  | 7 area(s) (2 auto) |
-| [Marco Claudino](marco-claudino-4484.md) | PSD | Assembleia da República | Lisboa | serving since 26 March 2024 | 73 | 2 |  | 6 area(s) (1 auto) |
-| [Marcos Perestrello](marcos-perestrello-2209.md) | PS | Assembleia da República | Santarém | serving since 15 October 2018; 3 earlier period(s) from 10 March 2005 | 74 |  |  | 7 area(s) (2 auto) |
-| [Marcus Santos](marcus-santos-7965.md) | CH | Assembleia da República | Porto | serving since 26 March 2024 | 74 | 18 |  | 7 area(s) (2 auto) |
+| [Manuela de Melo](manuela-de-melo-1969.md) | PS | Assembleia da República | Lisboa | last period ended 31 December 2010 | 29 |  |  |  |
+| [Manuela Ferreira Leite](manuela-ferreira-leite-319.md) | PSD | Assembleia da República | Lisboa | last period ended 19 June 2011 | 39 |  |  |  |
+| [Manuela Tender](manuela-tender-4365.md) | CH | Assembleia da República | Vila Real | serving since 26 March 2024; 1 earlier period(s) from 20 June 2011 | 473 | 29 |  | 7 area(s) (2 auto) |
+| [Mara Lagriminha Coelho](mara-lagriminha-coelho-7018.md) | PS | Assembleia da República | Santarém | last period ended 2 June 2025 | 257 | 5 |  |  |
+| [Márcia Passos](marcia-passos-6595.md) | PSD | Assembleia da República | Porto | last period ended 31 December 2023 | 177 | 1 |  |  |
+| [Marco António Costa](marco-antonio-costa-646.md) | PSD | Assembleia da República | Porto | last period ended 24 October 2019 | 157 |  |  |  |
+| [Marco Claudino](marco-claudino-4484.md) | PSD | Assembleia da República | Lisboa | serving since 26 March 2024 | 142 | 2 |  | 6 area(s) (1 auto) |
+| [Marcos Perestrello](marcos-perestrello-2209.md) | PS | Assembleia da República | Santarém | serving since 15 October 2018; 3 earlier period(s) from 10 March 2005 | 589 |  |  | 7 area(s) (2 auto) |
+| [Marcos Sá](marcos-sa-2268.md) | PS | Assembleia da República | Lisboa | last period ended 19 June 2011 | 39 |  |  |  |
+| [Marcus Santos](marcus-santos-7965.md) | CH | Assembleia da República | Porto | serving since 26 March 2024 | 143 | 18 |  | 7 area(s) (2 auto) |
 | [Margarida Afonso](margarida-afonso-9577.md) | PS | Assembleia da República | Setúbal | serving since 3 June 2025 | 74 | 2 |  | 7 area(s) (2 auto) |
-| [Margarida Saavedra](margarida-saavedra-4090.md) | PSD | Assembleia da República | Lisboa | serving since 26 March 2024 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [Maria Begonha](maria-begonha-6893.md) | PS | Assembleia da República | Lisboa | last period ended 29 September 2026 | 3 |  |  | 2 area(s) (1 auto) |
-| [Maria José Aguiar](maria-jose-aguiar-8613.md) | CH | Assembleia da República | Aveiro | serving since 26 March 2024 | 74 | 19 |  | 7 area(s) (2 auto) |
-| [Mariana Leitão](mariana-leitao-7973.md) | IL | Assembleia da República | Lisboa | serving since 26 March 2024 | 74 | 11 |  | 6 area(s) (1 auto) |
-| [Mariana Mortágua](mariana-mortagua-4557.md) | BE | Assembleia da República | Lisboa | last period ended 31 December 2025 | 2 | 2 |  | 2 area(s) (1 auto) |
-| [Mariana Vieira da Silva](mariana-vieira-da-silva-6934.md) | PS | Assembleia da República | Lisboa | serving since 2 April 2024; 1 earlier period(s) from 26 October 2019 | 74 | 3 |  | 7 area(s) (2 auto) |
-| [Marina Gonçalves](marina-goncalves-6870.md) | PS | Assembleia da República | Viana do Castelo | serving since 2 April 2024; 1 earlier period(s) from 25 October 2019 | 74 | 1 |  | 7 area(s) (2 auto) |
-| [Mário Amorim Lopes](mario-amorim-lopes-8636.md) | IL | Assembleia da República | Aveiro | serving since 26 March 2024 | 74 | 11 |  | 6 area(s) (1 auto) |
-| [Marta Martins da Silva](marta-martins-da-silva-7385.md) | CH | Assembleia da República | Lisboa | serving since 26 March 2024 | 74 | 20 |  | 7 area(s) (2 auto) |
+| [Margarida Almeida](margarida-almeida-4146.md) | PSD | Assembleia da República | Porto | last period ended 22 October 2015 | 212 | 4 |  |  |
+| [Margarida Balseiro Lopes](margarida-balseiro-lopes-6207.md) | PSD | Assembleia da República | Leiria | last period ended 28 March 2022 | 228 | 3 |  |  |
+| [Margarida Mano](margarida-mano-5617.md) | PSD | Assembleia da República | Coimbra | last period ended 24 October 2019 | 158 | 3 |  |  |
+| [Margarida Marques](margarida-marques-3339.md) | PS | Assembleia da República | Leiria | last period ended 1 July 2019 | 116 | 1 |  |  |
+| [Margarida Saavedra](margarida-saavedra-4090.md) | PSD | Assembleia da República | Lisboa | serving since 26 March 2024 | 142 | 1 |  | 6 area(s) (1 auto) |
+| [Maria Adelaide Ribeiro](maria-adelaide-ribeiro-6189.md) | PS | Assembleia da República | Madeira | last period ended 28 January 2018 | 5 |  |  |  |
+| [Maria Antónia de Almeida Santos](maria-antonia-de-almeida-santos-1594.md) | PS | Assembleia da República | Coimbra | last period ended 25 March 2024 | 558 | 10 |  |  |
+| [Maria Antonieta Dias](maria-antonieta-dias-3949.md) | CDS-PP | Assembleia da República | Braga | last period ended 14 February 2011 | 12 |  |  |  |
+| [Maria Augusta Santos](maria-augusta-santos-5530.md) | PS | Assembleia da República | Braga | last period ended 24 October 2019 | 158 | 10 |  |  |
+| [Maria Begonha](maria-begonha-6893.md) | PS | Assembleia da República | Lisboa | last period ended 29 September 2026 | 260 | 5 |  | 2 area(s) (1 auto) |
+| [Maria Conceição Loureiro](maria-conceicao-loureiro-4136.md) | PS | Assembleia da República | Porto | last period ended 24 October 2019 | 87 |  |  |  |
+| [Maria Conceição Pereira](maria-conceicao-pereira-4051.md) | PSD | Assembleia da República | Leiria | last period ended 26 November 2015 | 212 | 2 |  |  |
+| [Maria da Conceição Caldeira](maria-da-conceicao-caldeira-4442.md) | PSD | Assembleia da República | Lisboa | last period ended 22 October 2015 | 173 |  |  |  |
+| [Maria da Graça Reis](maria-da-graca-reis-6980.md) | PS | Assembleia da República | Viseu | last period ended 30 March 2022 | 70 | 2 |  |  |
+| [Maria da Luz Rosinha](maria-da-luz-rosinha-695.md) | PS | Assembleia da República | Lisboa | last period ended 25 March 2024 | 346 | 2 |  |  |
+| [Maria das Mercês Borges](maria-das-merces-borges-4193.md) | PSD | Assembleia da República | Setúbal | last period ended 24 October 2019 | 369 |  |  |  |
+| [Maria de Belém Roseira](maria-de-belem-roseira-1671.md) | PS | Assembleia da República | Aveiro | last period ended 22 October 2015 | 212 | 5 |  |  |
+| [Maria de Fátima Fonseca](maria-de-fatima-fonseca-7239.md) | PS | Assembleia da República | Lisboa | last period ended 25 March 2024 | 100 |  |  |  |
+| [Maria de Lurdes Ruivo](maria-de-lurdes-ruivo-1684.md) | PS | Assembleia da República | Porto | last period ended 19 June 2011 | 38 |  |  |  |
+| [Maria de Ribeiro](maria-de-ribeiro-4555.md) | PCP | Assembleia da República | Porto | last period ended 6 November 2015 | 8 | 1 |  |  |
+| [Maria do Rosário Carneiro](maria-do-rosario-carneiro-1023.md) | PS | Assembleia da República | Porto | last period ended 19 June 2011 | 39 |  |  |  |
+| [Maria Emília Felicíssimo](maria-emilia-felicissimo-4094.md) | PSD | Assembleia da República | Lisboa | last period ended 25 March 2024 | 117 |  |  |  |
+| [Maria Ester Vargas](maria-ester-vargas-4361.md) | PSD | Assembleia da República | Viseu | last period ended 30 June 2015 | 130 | 3 |  |  |
+| [Maria Evangelista](maria-evangelista-8439.md) | PSD | Assembleia da República | Faro | last period ended 21 November 2024 | 8 |  |  |  |
+| [Maria Gabriela Canavilhas](maria-gabriela-canavilhas-1851.md) | PS | Assembleia da República | Braga | last period ended 31 August 2018 | 237 | 4 |  |  |
+| [Maria Gabriela Fonseca](maria-gabriela-fonseca-7011.md) | PSD | Assembleia da República | Braga | last period ended 25 March 2024 | 171 | 1 |  |  |
+| [Maria Graça da Mota](maria-graca-da-mota-3948.md) | PSD | Assembleia da República | Braga | last period ended 22 October 2015 | 173 | 1 |  |  |
+| [Maria Helena André](maria-helena-andre-4290.md) | PS | Assembleia da República | Aveiro | last period ended 31 August 2013 | 69 |  |  |  |
+| [Maria Helena Rebelo](maria-helena-rebelo-4211.md) | PS | Assembleia da República | Viseu | last period ended 19 June 2011 | 39 |  |  |  |
+| [Maria João Ávila](maria-joao-avila-4354.md) | PSD | Assembleia da República | Fora da Europa | last period ended 26 November 2015 | 173 |  |  |  |
+| [Maria João Castro](maria-joao-castro-6801.md) | PS | Assembleia da República | Porto | last period ended 25 March 2024 | 118 | 2 |  |  |
+| [Maria Joaquina Matos](maria-joaquina-matos-6919.md) | PS | Assembleia da República | Faro | last period ended 28 March 2022 | 70 | 2 |  |  |
+| [Maria José Aguiar](maria-jose-aguiar-8613.md) | CH | Assembleia da República | Aveiro | serving since 26 March 2024 | 143 | 24 |  | 7 area(s) (2 auto) |
+| [Maria José Castelo Branco](maria-jose-castelo-branco-4390.md) | PSD | Assembleia da República | Porto | last period ended 22 October 2015 | 174 | 3 |  |  |
+| [Maria José Gamboa](maria-jose-gamboa-2095.md) | PS | Assembleia da República | Porto | last period ended 19 June 2011 | 39 |  |  |  |
+| [Maria José Moreno](maria-jose-moreno-4311.md) | PSD | Assembleia da República | Bragança | last period ended 22 October 2015 | 173 | 4 |  |  |
+| [Maria José Nogueira Pinto](maria-jose-nogueira-pinto-1084.md) | PSD | Assembleia da República | Lisboa | last period ended 5 July 2011 | 39 |  |  |  |
+| [Maria Lopes](maria-lopes-6014.md) | PS | Assembleia da República | Santarém | last period ended 24 October 2019 | 75 |  |  |  |
+| [Maria Luís Casanova](maria-luis-casanova-4380.md) | PSD | Assembleia da República | Setúbal | last period ended 24 October 2019 | 157 |  |  |  |
+| [Maria Luísa Santos](maria-luisa-santos-3906.md) | PS | Assembleia da República | Açores | last period ended 19 June 2011 | 39 |  |  |  |
+| [Maria Manuel Leitão Marques](maria-manuel-leitao-marques-6126.md) | PS | Assembleia da República | Viseu | last period ended 1 July 2019 | 51 |  |  |  |
+| [Maria Manuel Rola](maria-manuel-rola-5952.md) | BE | Assembleia da República | Porto | last period ended 28 March 2022 | 205 | 15 |  |  |
+| [Maria Manuela Augusto](maria-manuela-augusto-1172.md) | PS | Assembleia da República | Lisboa | last period ended 19 June 2011 | 39 |  |  |  |
+| [Maria Margarida Neto](maria-margarida-neto-4173.md) | CDS-PP | Assembleia da República | Santarém | last period ended 29 December 2013 | 74 | 1 |  |  |
+| [Maria Vieira](maria-vieira-5549.md) | BE | Assembleia da República | Braga | last period ended 28 March 2022 | 70 | 9 |  |  |
+| [Mariana Aiveca](mariana-aiveca-2156.md) | BE | Assembleia da República | Setúbal | last period ended 22 October 2015 | 214 | 39 |  |  |
+| [Mariana Leitão](mariana-leitao-7973.md) | IL | Assembleia da República | Lisboa | serving since 26 March 2024 | 138 | 13 |  | 6 area(s) (1 auto) |
+| [Mariana Mortágua](mariana-mortagua-4557.md) | BE | Assembleia da República | Lisboa | last period ended 31 December 2025 | 522 | 58 |  | 2 area(s) (1 auto) |
+| [Mariana Silva](mariana-silva-6933.md) | PCP | Assembleia da República | Lisboa | last period ended 28 March 2022 | 70 | 1 |  |  |
+| [Mariana Vieira da Silva](mariana-vieira-da-silva-6934.md) | PS | Assembleia da República | Lisboa | serving since 2 April 2024; 1 earlier period(s) from 26 October 2019 | 143 | 6 |  | 7 area(s) (2 auto) |
+| [Marina Gonçalves](marina-goncalves-6870.md) | PS | Assembleia da República | Viana do Castelo | serving since 2 April 2024; 1 earlier period(s) from 25 October 2019 | 143 | 2 |  | 7 area(s) (2 auto) |
+| [Mário Amorim Lopes](mario-amorim-lopes-8636.md) | IL | Assembleia da República | Aveiro | serving since 26 March 2024 | 138 | 13 |  | 6 area(s) (1 auto) |
+| [Mário Magalhães](mario-magalhaes-4395.md) | PSD | Assembleia da República | Porto | last period ended 22 October 2015 | 173 | 1 |  |  |
+| [Mário Mourão](mario-mourao-1973.md) | PS | Assembleia da República | Porto | last period ended 19 June 2011 | 39 |  |  |  |
+| [Mário Ruivo](mario-ruivo-4319.md) | PS | Assembleia da República | Coimbra | last period ended 22 October 2015 | 172 |  |  |  |
+| [Mário Simões](mario-simoes-4294.md) | PSD | Assembleia da República | Beja | last period ended 22 October 2015 | 173 |  |  |  |
+| [Marisa Macedo](marisa-macedo-2056.md) | PS | Assembleia da República | Aveiro | last period ended 19 June 2011 | 10 |  |  |  |
+| [Marisa Matias](marisa-matias-8642.md) | BE | Assembleia da República | Porto | last period ended 2 June 2025 | 55 | 8 |  |  |
+| [Marisabel Moutela](marisabel-moutela-6128.md) | PS | Assembleia da República | Viseu | last period ended 24 October 2019 | 158 | 1 |  |  |
+| [Marlene Teixeira](marlene-teixeira-7739.md) | PS | Assembleia da República | Porto | last period ended 28 February 2023 | 11 |  |  |  |
+| [Marques Júnior](marques-junior-148.md) | PS | Assembleia da República | Porto | last period ended 19 June 2011 | 39 |  |  |  |
+| [Marta Freitas](marta-freitas-6899.md) | PS | Assembleia da República | Madeira | last period ended 25 March 2024 | 188 | 8 |  |  |
+| [Marta Martins da Silva](marta-martins-da-silva-7385.md) | CH | Assembleia da República | Lisboa | serving since 26 March 2024 | 143 | 28 |  | 7 area(s) (2 auto) |
 | [Marta Patrícia Silva](marta-patricia-silva-9429.md) | IL | Assembleia da República | Porto | last period ended 27 March 2026 | 23 | 2 |  | 3 area(s) (1 auto) |
-| [Martim Syder](martim-syder-8650.md) | PSD | Assembleia da República | Coimbra | serving since 26 March 2024 | 73 |  |  | 6 area(s) (1 auto) |
-| [Maurício Marques](mauricio-marques-4328.md) | PSD | Assembleia da República | Coimbra | serving since 26 March 2024; 1 earlier period(s) from 20 June 2011 | 73 |  |  | 6 area(s) (1 auto) |
-| [Miguel Cabrita](miguel-cabrita-5841.md) | PS | Assembleia da República | Lisboa | serving since 31 March 2022 | 74 | 2 |  | 7 area(s) (2 auto) |
-| [Miguel Guimarães](miguel-guimaraes-8374.md) | PSD | Assembleia da República | Porto | serving since 26 March 2024 | 73 | 3 |  | 6 area(s) (1 auto) |
-| [Miguel Matos](miguel-matos-6706.md) | PS | Assembleia da República | Lisboa | serving since 30 September 2026; 1 earlier period(s) from 25 October 2019 | 71 |  |  | 7 area(s) (2 auto) |
+| [Marta Simões](marta-simoes-6530.md) | PS | Assembleia da República | Coimbra | last period ended 13 July 2024 | 104 | 1 |  |  |
+| [Martim Syder](martim-syder-8650.md) | PSD | Assembleia da República | Coimbra | serving since 26 March 2024 | 142 |  |  | 6 area(s) (1 auto) |
+| [Martina Jesus](martina-jesus-6877.md) | PS | Assembleia da República | Portalegre | last period ended 30 March 2022 | 66 | 2 |  |  |
+| [Maurício Marques](mauricio-marques-4328.md) | PSD | Assembleia da República | Coimbra | serving since 26 March 2024; 1 earlier period(s) from 20 June 2011 | 472 | 3 |  | 6 area(s) (1 auto) |
+| [Mendes Bota](mendes-bota-249.md) | PSD | Assembleia da República | Faro | last period ended 30 November 2014 | 132 | 3 |  |  |
+| [Michael Seufert](michael-seufert-4157.md) | CDS-PP | Assembleia da República | Porto | last period ended 22 October 2015 | 213 | 13 |  |  |
+| [Miguel Arrobas](miguel-arrobas-7115.md) | CDS-PP | Assembleia da República | Lisboa | last period ended 28 March 2022 | 23 |  |  |  |
+| [Miguel Arruda](miguel-arruda-8660.md) | Ninsc | Assembleia da República | Açores | last period ended 2 June 2025 | 60 | 1 |  |  |
+| [Miguel Cabrita](miguel-cabrita-5841.md) | PS | Assembleia da República | Lisboa | serving since 31 March 2022 | 261 | 2 |  | 7 area(s) (2 auto) |
+| [Miguel Coelho](miguel-coelho-1164.md) | PS | Assembleia da República | Lisboa | last period ended 24 October 2019 | 370 |  |  |  |
+| [Miguel dos Rodrigues](miguel-dos-rodrigues-6334.md) | PS | Assembleia da República | Porto | last period ended 25 March 2024 | 118 | 4 |  |  |
+| [Miguel Frasquilho](miguel-frasquilho-1990.md) | PSD | Assembleia da República | Porto | last period ended 24 April 2014 | 119 | 2 |  |  |
+| [Miguel Freitas](miguel-freitas-2250.md) | PS | Assembleia da República | Faro | last period ended 22 October 2015 | 212 | 2 |  |  |
+| [Miguel Guimarães](miguel-guimaraes-8374.md) | PSD | Assembleia da República | Porto | serving since 26 March 2024 | 142 | 5 |  | 6 area(s) (1 auto) |
+| [Miguel Iglésias](miguel-iglesias-7348.md) | PS | Assembleia da República | Madeira | last period ended 2 June 2025 | 187 | 2 |  |  |
+| [Miguel Laranjeiro](miguel-laranjeiro-2212.md) | PS | Assembleia da República | Braga | last period ended 22 October 2015 | 214 | 2 |  |  |
+| [Miguel Macedo](miguel-macedo-123.md) | PSD | Assembleia da República | Braga | last period ended 22 October 2015 | 119 | 2 |  |  |
+| [Miguel Matos](miguel-matos-6706.md) | PS | Assembleia da República | Lisboa | serving since 30 September 2026; 1 earlier period(s) from 25 October 2019 | 328 | 8 |  | 7 area(s) (2 auto) |
+| [Miguel Morgado](miguel-morgado-5986.md) | PSD | Assembleia da República | Porto | last period ended 24 October 2019 | 157 |  |  |  |
 | [Miguel Rangel](miguel-rangel-9428.md) | IL | Assembleia da República | Porto | serving since 28 March 2026; 1 earlier period(s) from 3 June 2025 | 52 | 9 |  | 4 area(s) (1 auto) |
-| [Miguel Santos](miguel-santos-2071.md) | PSD | Assembleia da República | Faro | serving since 5 April 2024; 6 earlier period(s) from 10 March 2005 | 73 | 1 |  | 6 area(s) (1 auto) |
+| [Miguel Rosado](miguel-rosado-2184.md) | PCP | Assembleia da República | Setúbal | last period ended 14 September 2018 | 278 | 21 |  |  |
+| [Miguel Santos](miguel-santos-2071.md) | PSD | Assembleia da República | Faro | serving since 5 April 2024; 6 earlier period(s) from 10 March 2005 | 589 | 11 |  | 6 area(s) (1 auto) |
+| [Miguel Vale Almeida](miguel-vale-almeida-4065.md) | PS | Assembleia da República | Lisboa | last period ended 30 December 2010 | 29 | 1 |  |  |
+| [Miranda Calha](miranda-calha-193.md) | PS | Assembleia da República | Portalegre | last period ended 24 October 2019 | 370 |  |  |  |
+| [Moisés Ferreira](moises-ferreira-4162.md) | BE | Assembleia da República | Porto | last period ended 28 March 2022 | 228 | 19 |  |  |
+| [Mónica Ferro](monica-ferro-4440.md) | PSD | Assembleia da República | Lisboa | last period ended 22 October 2015 | 173 | 3 |  |  |
+| [Mónica Quintela](monica-quintela-6531.md) | PSD | Assembleia da República | Coimbra | last period ended 25 March 2024 | 187 | 2 |  |  |
+| [Mota Amaral](mota-amaral-390.md) | PSD | Assembleia da República | Açores | last period ended 22 October 2015 | 212 | 1 |  |  |
+| [Mota Andrade](mota-andrade-1512.md) | PS | Assembleia da República | Bragança | last period ended 22 October 2015 | 211 |  |  |  |
+| [Natália Oliveira](natalia-oliveira-7289.md) | PS | Assembleia da República | Europa | last period ended 25 March 2024 | 118 | 2 |  |  |
+| [Nelson Brito](nelson-brito-1865.md) | PS | Assembleia da República | Beja | last period ended 2 June 2025 | 187 | 1 |  |  |
+| [Nelson Peralta](nelson-peralta-3928.md) | BE | Assembleia da República | Aveiro | last period ended 28 March 2022 | 70 | 9 |  |  |
+| [Nelson Silva](nelson-silva-6896.md) | PAN | Assembleia da República | Lisboa | last period ended 28 March 2022 | 33 | 5 |  |  |
+| [Nilza de Sena](nilza-de-sena-4326.md) | PSD | Assembleia da República | Coimbra | last period ended 24 October 2019 | 330 | 6 |  |  |
+| [Norberto Patinho](norberto-patinho-5635.md) | PS | Assembleia da República | Évora | last period ended 25 March 2024 | 346 | 2 |  |  |
 | [Nuna Menezes](nuna-menezes-9020.md) | PSD | Assembleia da República | Açores | serving since 3 June 2025 | 73 | 2 |  | 6 area(s) (1 auto) |
-| [Nuno Fazenda](nuno-fazenda-6878.md) | PS | Assembleia da República | Castelo Branco | serving since 2 April 2024; 1 earlier period(s) from 25 October 2019 | 74 |  |  | 7 area(s) (2 auto) |
-| [Nuno Gabriel](nuno-gabriel-8693.md) | CH | Assembleia da República | Setúbal | serving since 26 March 2024 | 74 | 19 |  | 7 area(s) (2 auto) |
-| [Nuno Jorge Gonçalves](nuno-jorge-goncalves-8689.md) | PSD | Assembleia da República | Bragança | serving since 26 March 2024 | 73 | 1 |  | 6 area(s) (1 auto) |
+| [Nuno André Figueiredo](nuno-andre-figueiredo-2259.md) | PS | Assembleia da República | Porto | last period ended 22 October 2015 | 172 | 1 |  |  |
+| [Nuno Araújo](nuno-araujo-4135.md) | PS | Assembleia da República | Porto | last period ended 19 June 2011 | 39 |  |  |  |
+| [Nuno Encarnação](nuno-encarnacao-3991.md) | PSD | Assembleia da República | Coimbra | last period ended 26 November 2015 | 212 | 2 |  |  |
+| [Nuno Fazenda](nuno-fazenda-6878.md) | PS | Assembleia da República | Castelo Branco | serving since 2 April 2024; 1 earlier period(s) from 25 October 2019 | 233 | 2 |  | 7 area(s) (2 auto) |
+| [Nuno Filipe Matias](nuno-filipe-matias-4382.md) | PSD | Assembleia da República | Setúbal | last period ended 22 October 2015 | 173 | 1 |  |  |
+| [Nuno Gabriel](nuno-gabriel-8693.md) | CH | Assembleia da República | Setúbal | serving since 26 March 2024 | 143 | 19 |  | 7 area(s) (2 auto) |
+| [Nuno Jorge Gonçalves](nuno-jorge-goncalves-8689.md) | PSD | Assembleia da República | Bragança | serving since 26 March 2024 | 142 | 2 |  | 6 area(s) (1 auto) |
+| [Nuno Magalhães](nuno-magalhaes-2084.md) | CDS-PP | Assembleia da República | Setúbal | last period ended 24 October 2019 | 371 | 43 |  |  |
 | Nuno Melo | CDS-PP | Assembleia da República | Porto | last period ended 5 June 2025 |  |  |  |  |
-| [Nuno Simões de Melo](nuno-simoes-de-melo-8778.md) | CH | Assembleia da República | Guarda | serving since 26 March 2024 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Olga Freire](olga-freire-8698.md) | PSD | Assembleia da República | Porto | serving since 26 March 2024 | 73 | 2 |  | 6 area(s) (1 auto) |
-| [Patrícia Almeida](patricia-almeida-7971.md) | CH | Assembleia da República | Lisboa | serving since 3 June 2025 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Patrícia Carvalho](patricia-carvalho-7355.md) | CH | Assembleia da República | Setúbal | serving since 26 March 2024 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Patrícia Faro](patricia-faro-6371.md) | PS | Assembleia da República | Porto | serving since 29 March 2022 | 74 | 2 |  | 7 area(s) (2 auto) |
-| [Patrícia Gonçalves](patricia-goncalves-6968.md) | L | Assembleia da República | Lisboa | serving since 3 June 2025 | 74 | 9 |  | 6 area(s) (1 auto) |
+| [Nuno Miguel Carvalho](nuno-miguel-carvalho-6548.md) | PSD | Assembleia da República | Setúbal | last period ended 25 March 2024 | 187 |  |  |  |
+| [Nuno Neves](nuno-neves-5499.md) | PSD | Assembleia da República | Aveiro | last period ended 28 March 2022 | 70 |  |  |  |
+| [Nuno Reis](nuno-reis-3943.md) | PSD | Assembleia da República | Braga | last period ended 22 October 2015 | 212 | 10 |  |  |
+| [Nuno Sá](nuno-sa-2215.md) | PS | Assembleia da República | Braga | last period ended 28 March 2022 | 423 | 7 |  |  |
+| [Nuno Sá Costa](nuno-sa-costa-2028.md) | PSD | Assembleia da República | Porto | last period ended 22 October 2015 | 101 |  |  |  |
+| [Nuno Serra](nuno-serra-4318.md) | PSD | Assembleia da República | Santarém | last period ended 24 October 2019 | 330 | 1 |  |  |
+| [Nuno Simões de Melo](nuno-simoes-de-melo-8778.md) | CH | Assembleia da República | Guarda | serving since 26 March 2024 | 143 | 18 |  | 7 area(s) (2 auto) |
+| [Odete João](odete-joao-2260.md) | PS | Assembleia da República | Leiria | last period ended 24 October 2019 | 329 | 16 |  |  |
+| [Odete Silva](odete-silva-4092.md) | PSD | Assembleia da República | Lisboa | last period ended 9 March 2016 | 175 | 1 |  |  |
+| [Ofélia Ramos](ofelia-ramos-6885.md) | PSD | Assembleia da República | Faro | last period ended 2 June 2025 | 256 | 2 |  |  |
+| [Olavo Câmara](olavo-camara-6865.md) | PS | Assembleia da República | Madeira | last period ended 28 March 2022 | 70 | 3 |  |  |
+| [Olga Freire](olga-freire-8698.md) | PSD | Assembleia da República | Porto | serving since 26 March 2024 | 142 | 2 |  | 6 area(s) (1 auto) |
+| [Olga Silvestre](olga-silvestre-4055.md) | PSD | Assembleia da República | Leiria | last period ended 25 March 2024 | 187 | 1 |  |  |
+| [Orísia Roque](orisia-roque-4097.md) | CDS-PP | Assembleia da República | Lisboa | last period ended 30 June 2013 | 11 |  |  |  |
+| [Osvaldo de Castro](osvaldo-de-castro-1373.md) | PS | Assembleia da República | Setúbal | last period ended 19 June 2011 | 39 |  |  |  |
+| [Otília Ferreira Gomes](otilia-ferreira-gomes-4296.md) | CDS-PP | Assembleia da República | Braga | last period ended 29 October 2015 | 8 | 2 |  |  |
+| [Pacheco Pereira](pacheco-pereira-78.md) | PSD | Assembleia da República | Santarém | last period ended 19 June 2011 | 39 |  |  |  |
+| [Palmira da Costa](palmira-da-costa-3936.md) | PS | Assembleia da República | Braga | last period ended 2 June 2025 | 350 | 8 |  |  |
+| [Patrícia Almeida](patricia-almeida-7971.md) | CH | Assembleia da República | Lisboa | serving since 3 June 2025 | 74 | 18 |  |  |
+| [Patrícia Caixinha](patricia-caixinha-8020.md) | PS | Assembleia da República | Setúbal | last period ended 2 June 2025 | 69 |  |  |  |
+| [Patrícia Carvalho](patricia-carvalho-7355.md) | CH | Assembleia da República | Setúbal | serving since 26 March 2024 | 143 | 19 |  | 7 area(s) (2 auto) |
+| [Patrícia Dantas](patricia-dantas-7382.md) | PSD | Assembleia da República | Madeira | last period ended 25 March 2024 | 117 |  |  |  |
+| [Patrícia Faro](patricia-faro-6371.md) | PS | Assembleia da República | Porto | serving since 29 March 2022 | 261 | 9 |  | 7 area(s) (2 auto) |
+| [Patrícia Fonseca](patricia-fonseca-6037.md) | CDS-PP | Assembleia da República | Santarém | last period ended 24 October 2019 | 158 | 17 |  |  |
+| [Patrícia Gilvaz](patricia-gilvaz-7349.md) | IL | Assembleia da República | Porto | last period ended 2 June 2025 | 182 | 10 |  |  |
+| [Patrícia Gonçalves](patricia-goncalves-6968.md) | L | Assembleia da República | Lisboa | serving since 3 June 2025 | 74 | 9 |  |  |
 | [Patrícia Nascimento](patricia-nascimento-9409.md) | CH | Assembleia da República | Porto | serving since 3 June 2025 | 74 | 20 |  | 7 area(s) (2 auto) |
-| [Paula Cardoso](paula-cardoso-3918.md) | PSD | Assembleia da República | Aveiro | serving since 29 March 2022; 1 earlier period(s) from 15 October 2009 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [Paula Santos](paula-santos-4197.md) | PCP | Assembleia da República | Setúbal | serving since 12 March 2013; 1 earlier period(s) from 15 October 2009 | 74 | 3 |  | 6 area(s) (1 auto) |
-| [Paulo Cavaleiro](paulo-cavaleiro-2641.md) | PSD | Assembleia da República | Aveiro | serving since 26 March 2024; 1 earlier period(s) from 15 October 2009 | 73 | 2 |  | 6 area(s) (1 auto) |
-| [Paulo Edson Cunha](paulo-edson-cunha-7504.md) | PSD | Assembleia da República | Setúbal | serving since 6 June 2025; 1 earlier period(s) from 5 April 2024 | 73 | 1 |  | 6 area(s) (1 auto) |
+| [Paula Baptista](paula-baptista-4430.md) | PCP | Assembleia da República | Porto | last period ended 31 August 2014 | 21 | 3 |  |  |
+| [Paula Barros](paula-barros-2169.md) | PS | Assembleia da República | Vila Real | last period ended 19 June 2011 | 39 |  |  |  |
+| [Paula Cardoso](paula-cardoso-3918.md) | PSD | Assembleia da República | Aveiro | serving since 29 March 2022; 1 earlier period(s) from 15 October 2009 | 473 | 6 |  | 6 area(s) (1 auto) |
+| [Paula Gonçalves](paula-goncalves-4399.md) | PSD | Assembleia da República | Porto | last period ended 22 October 2015 | 101 | 1 |  |  |
+| [Paula Margarido](paula-margarido-8710.md) | PSD | Assembleia da República | Madeira | last period ended 14 April 2025 | 69 | 1 |  |  |
+| [Paula Medeiros](paula-medeiros-8718.md) | PSD | Assembleia da República | Fora da Europa | last period ended 31 December 2024 | 13 |  |  |  |
+| [Paula Reis](paula-reis-7866.md) | PS | Assembleia da República | Castelo Branco | last period ended 25 March 2024 | 118 | 3 |  |  |
+| [Paula Santos](paula-santos-4197.md) | PCP | Assembleia da República | Setúbal | serving since 12 March 2013; 1 earlier period(s) from 15 October 2009 | 680 | 43 |  | 6 area(s) (1 auto) |
+| [Paula Teixeira da Cruz](paula-teixeira-da-cruz-4434.md) | PSD | Assembleia da República | Lisboa | last period ended 24 October 2019 | 158 |  |  |  |
+| [Paulino Ascenção](paulino-ascencao-6165.md) | BE | Assembleia da República | Madeira | last period ended 15 April 2018 | 50 | 5 |  |  |
+| [Paulo Almeida](paulo-almeida-4317.md) | CDS-PP | Assembleia da República | Coimbra | last period ended 22 October 2015 | 103 | 3 |  |  |
+| [Paulo Barradas](paulo-barradas-2183.md) | PS | Assembleia da República | Viseu | last period ended 19 June 2011 | 39 |  |  |  |
+| [Paulo Batista Santos](paulo-batista-santos-1384.md) | PSD | Assembleia da República | Leiria | last period ended 13 October 2013 | 110 | 2 |  |  |
+| [Paulo Cavaleiro](paulo-cavaleiro-2641.md) | PSD | Assembleia da República | Aveiro | serving since 26 March 2024; 1 earlier period(s) from 15 October 2009 | 354 | 8 |  | 6 area(s) (1 auto) |
+| [Paulo Correia](paulo-correia-6789.md) | PS | Assembleia da República | Porto | last period ended 1 April 2024 | 118 | 2 |  |  |
+| [Paulo Duarte Marques](paulo-duarte-marques-5836.md) | PS | Assembleia da República | Lisboa | last period ended 13 November 2023 | 118 | 2 |  |  |
+| [Paulo Edson Cunha](paulo-edson-cunha-7504.md) | PSD | Assembleia da República | Setúbal | serving since 6 June 2025; 1 earlier period(s) from 5 April 2024 | 142 | 1 |  | 6 area(s) (1 auto) |
+| [Paulo Leitão](paulo-leitao-6881.md) | PSD | Assembleia da República | Coimbra | last period ended 28 March 2022 | 70 |  |  |  |
 | [Paulo Lopes Marcelo](paulo-lopes-marcelo-9357.md) | PSD | Assembleia da República | Lisboa | serving since 6 June 2025 | 73 | 2 |  | 6 area(s) (1 auto) |
 | [Paulo Lopes Silva](paulo-lopes-silva-9097.md) | PS | Assembleia da República | Braga | serving since 3 June 2025 | 74 |  |  | 7 area(s) (2 auto) |
-| [Paulo Moniz](paulo-moniz-6537.md) | PSD | Assembleia da República | Açores | serving since 25 October 2019 | 73 | 2 |  | 6 area(s) (1 auto) |
-| [Paulo Muacho](paulo-muacho-6932.md) | L | Assembleia da República | Setúbal | serving since 26 March 2024 | 74 | 9 |  | 6 area(s) (1 auto) |
-| [Paulo Neves](paulo-neves-6178.md) | PSD | Assembleia da República | Madeira | serving since 26 March 2024; 1 earlier period(s) from 23 October 2015 | 73 |  |  | 6 area(s) (1 auto) |
-| [Paulo Núncio](paulo-nuncio-8723.md) | CDS-PP | Assembleia da República | Lisboa | serving since 26 March 2024 | 74 | 7 |  | 6 area(s) (2 auto) |
-| [Paulo Raimundo](paulo-raimundo-8719.md) | PCP | Assembleia da República | Lisboa | serving since 8 November 2024; 3 earlier period(s) from 26 March 2024 | 74 | 3 |  | 6 area(s) (1 auto) |
+| [Paulo Moniz](paulo-moniz-6537.md) | PSD | Assembleia da República | Açores | serving since 25 October 2019 | 329 | 2 |  | 6 area(s) (1 auto) |
+| [Paulo Mota Pinto](paulo-mota-pinto-3989.md) | PSD | Assembleia da República | Coimbra | last period ended 25 March 2024 | 297 |  |  |  |
+| [Paulo Muacho](paulo-muacho-6932.md) | L | Assembleia da República | Setúbal | serving since 26 March 2024 | 143 | 21 |  | 6 area(s) (1 auto) |
+| [Paulo Neves](paulo-neves-6178.md) | PSD | Assembleia da República | Madeira | serving since 26 March 2024; 1 earlier period(s) from 23 October 2015 | 369 |  |  | 6 area(s) (1 auto) |
+| [Paulo Núncio](paulo-nuncio-8723.md) | CDS-PP | Assembleia da República | Lisboa | serving since 26 March 2024 | 143 | 14 |  | 6 area(s) (2 auto) |
+| [Paulo Pisco](paulo-pisco-1741.md) | PS | Assembleia da República | Europa | last period ended 2 June 2025 | 626 | 2 |  |  |
+| [Paulo Portas](paulo-portas-1352.md) | CDS-PP | Assembleia da República | Aveiro | last period ended 8 June 2016 | 39 | 7 |  |  |
+| [Paulo Porto](paulo-porto-7286.md) | PS | Assembleia da República | Fora da Europa | last period ended 28 March 2022 | 70 | 3 |  |  |
+| [Paulo Raimundo](paulo-raimundo-8719.md) | PCP | Assembleia da República | Lisboa | serving since 8 November 2024; 3 earlier period(s) from 26 March 2024 | 135 | 11 |  | 6 area(s) (1 auto) |
+| [Paulo Ramalho](paulo-ramalho-7302.md) | PSD | Assembleia da República | Porto | last period ended 25 March 2024 | 117 |  |  |  |
+| [Paulo Ribeiro de Campos](paulo-ribeiro-de-campos-4368.md) | PS | Assembleia da República | Guarda | last period ended 22 October 2015 | 173 | 1 |  |  |
+| [Paulo Rios de Oliveira](paulo-rios-de-oliveira-4392.md) | PSD | Assembleia da República | Porto | last period ended 25 March 2024 | 513 | 1 |  |  |
+| [Paulo Sá](paulo-sa-4471.md) | PCP | Assembleia da República | Faro | last period ended 24 October 2019 | 334 | 18 |  |  |
 | [Paulo Seco](paulo-seco-8730.md) | CH | Assembleia da República | Coimbra | serving since 3 June 2025 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Pedro Alves](pedro-alves-1738.md) | PSD | Assembleia da República | Viseu | serving since 26 March 2024; 3 earlier period(s) from 7 January 2002 | 73 |  |  | 6 area(s) (1 auto) |
-| [Pedro Coelho](pedro-coelho-8879.md) | PSD | Assembleia da República | Madeira | serving since 26 March 2024 | 73 | 2 |  | 6 area(s) (1 auto) |
-| [Pedro Coimbra](pedro-coimbra-1893.md) | PS | Assembleia da República | Coimbra | serving since 23 October 2015 | 74 |  |  | 7 area(s) (2 auto) |
-| [Pedro Correia](pedro-correia-7346.md) | CH | Assembleia da República | Santarém | serving since 26 March 2024 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Pedro Delgado Alves](pedro-delgado-alves-4453.md) | PS | Assembleia da República | Coimbra | serving since 2 July 2019; 4 earlier period(s) from 20 June 2011 | 74 | 4 |  | 7 area(s) (2 auto) |
-| [Pedro do Carmo](pedro-do-carmo-416.md) | PS | Assembleia da República | Beja | serving since 3 June 2025; 1 earlier period(s) from 23 October 2015 | 74 | 1 |  | 7 area(s) (2 auto) |
-| [Pedro dos Santos Frazão](pedro-dos-santos-frazao-7345.md) | CH | Assembleia da República | Aveiro | serving since 13 January 2026; 1 earlier period(s) from 29 March 2022 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Pedro Nuno Santos](pedro-nuno-santos-2051.md) | PS | Assembleia da República | Aveiro | serving since 22 April 2026; 4 earlier period(s) from 10 March 2005 | 50 |  |  | 5 area(s) (2 auto) |
-| [Pedro Pessanha](pedro-pessanha-7391.md) | CH | Assembleia da República | Lisboa | serving since 29 March 2022 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Pedro Pinto](pedro-pinto-7336.md) | CH | Assembleia da República | Faro | serving since 29 March 2022 | 74 | 22 |  | 7 area(s) (2 auto) |
-| [Pedro Roque](pedro-roque-1992.md) | PSD | Assembleia da República | Setúbal | serving since 25 July 2013; 2 earlier period(s) from 5 April 2002 | 73 | 1 |  | 6 area(s) (1 auto) |
+| [Paulo Simões Ribeiro](paulo-simoes-ribeiro-4381.md) | PSD | Assembleia da República | Setúbal | last period ended 5 June 2025 | 173 | 2 |  |  |
+| [Paulo Trigo Pereira](paulo-trigo-pereira-6045.md) | Ninsc | Assembleia da República | Setúbal | last period ended 24 October 2019 | 149 | 5 |  |  |
+| [Pedro Alves](pedro-alves-1738.md) | PSD | Assembleia da República | Viseu | serving since 26 March 2024; 3 earlier period(s) from 7 January 2002 | 542 | 2 |  | 6 area(s) (1 auto) |
+| [Pedro Anastácio](pedro-anastacio-7757.md) | PS | Assembleia da República | Lisboa | last period ended 25 March 2024 | 118 | 3 |  |  |
+| [Pedro Brandão Rodrigues](pedro-brandao-rodrigues-1922.md) | CDS-PP | Assembleia da República | Lisboa | last period ended 19 June 2011 | 39 | 7 |  |  |
+| [Pedro Cegonho](pedro-cegonho-6637.md) | PS | Assembleia da República | Lisboa | last period ended 25 March 2024 | 188 | 1 |  |  |
+| [Pedro Coelho](pedro-coelho-8879.md) | PSD | Assembleia da República | Madeira | serving since 26 March 2024 | 142 | 2 |  | 6 area(s) (1 auto) |
+| [Pedro Coimbra](pedro-coimbra-1893.md) | PS | Assembleia da República | Coimbra | serving since 23 October 2015 | 489 | 1 |  | 7 area(s) (2 auto) |
+| [Pedro Correia](pedro-correia-7346.md) | CH | Assembleia da República | Santarém | serving since 26 March 2024 | 143 | 18 |  | 7 area(s) (2 auto) |
+| [Pedro Delgado Alves](pedro-delgado-alves-4453.md) | PS | Assembleia da República | Coimbra | serving since 2 July 2019; 4 earlier period(s) from 20 June 2011 | 662 | 45 |  | 7 area(s) (2 auto) |
+| [Pedro do Carmo](pedro-do-carmo-416.md) | PS | Assembleia da República | Beja | serving since 3 June 2025; 1 earlier period(s) from 23 October 2015 | 420 | 2 |  | 7 area(s) (2 auto) |
+| [Pedro do Ó Ramos](pedro-do-o-ramos-1993.md) | PSD | Assembleia da República | Setúbal | last period ended 24 October 2019 | 330 |  |  |  |
+| [Pedro dos Santos Frazão](pedro-dos-santos-frazao-7345.md) | CH | Assembleia da República | Aveiro | serving since 13 January 2026; 1 earlier period(s) from 29 March 2022 | 259 | 38 |  | 7 area(s) (2 auto) |
+| [Pedro Duarte](pedro-duarte-1686.md) | PSD | Assembleia da República | Porto | last period ended 19 June 2011 | 39 | 1 |  |  |
+| [Pedro Farmhouse](pedro-farmhouse-2264.md) | PS | Assembleia da República | Lisboa | last period ended 22 October 2015 | 212 |  |  |  |
+| [Pedro Filipe Soares](pedro-filipe-soares-3926.md) | BE | Assembleia da República | Aveiro | last period ended 25 March 2024 | 551 | 66 |  |  |
+| [Pedro Jesus Marques](pedro-jesus-marques-4187.md) | PS | Assembleia da República | Setúbal | last period ended 5 October 2014 | 89 | 1 |  |  |
+| [Pedro Lynce](pedro-lynce-4085.md) | PSD | Assembleia da República | Lisboa | last period ended 22 October 2015 | 212 | 2 |  |  |
+| [Pedro Melo Lopes](pedro-melo-lopes-7441.md) | PSD | Assembleia da República | Porto | last period ended 25 March 2024 | 117 |  |  |  |
+| [Pedro Morais Soares](pedro-morais-soares-4429.md) | CDS-PP | Assembleia da República | Lisboa | last period ended 28 March 2022 | 168 | 4 |  |  |
+| [Pedro Mota Soares](pedro-mota-soares-1102.md) | CDS-PP | Assembleia da República | Lisboa | last period ended 24 October 2019 | 197 | 27 |  |  |
+| [Pedro Murcela](pedro-murcela-5895.md) | PS | Assembleia da República | Portalegre | last period ended 14 May 2019 | 45 |  |  |  |
+| [Pedro Neves de Sousa](pedro-neves-de-sousa-8895.md) | PSD | Assembleia da República | Porto | last period ended 2 June 2025 | 69 | 1 |  |  |
+| [Pedro Nuno Santos](pedro-nuno-santos-2051.md) | PS | Assembleia da República | Aveiro | serving since 22 April 2026; 4 earlier period(s) from 10 March 2005 | 321 | 5 |  | 5 area(s) (2 auto) |
+| [Pedro Passos Coelho](pedro-passos-coelho-129.md) | PSD | Assembleia da República | Vila Real | last period ended 28 February 2018 | 33 |  |  |  |
+| [Pedro Pessanha](pedro-pessanha-7391.md) | CH | Assembleia da República | Lisboa | serving since 29 March 2022 | 259 | 37 |  | 7 area(s) (2 auto) |
+| [Pedro Pimpão](pedro-pimpao-4052.md) | PSD | Assembleia da República | Leiria | last period ended 24 October 2019 | 330 | 3 |  |  |
+| [Pedro Pinto](pedro-pinto-629.md) | PSD | Assembleia da República | Lisboa | last period ended 28 March 2022 | 401 | 1 |  |  |
+| [Pedro Pinto](pedro-pinto-7336.md) | CH | Assembleia da República | Faro | serving since 29 March 2022 | 259 | 55 |  |  |
+| [Pedro Rodrigues](pedro-rodrigues-3945.md) | PSD | Assembleia da República | Braga | last period ended 28 March 2022 | 109 |  |  |  |
+| [Pedro Roque](pedro-roque-1992.md) | PSD | Assembleia da República | Setúbal | serving since 25 July 2013; 2 earlier period(s) from 5 April 2002 | 638 | 1 |  | 6 area(s) (1 auto) |
+| [Pedro Saraiva](pedro-saraiva-3990.md) | PSD | Assembleia da República | Coimbra | last period ended 22 October 2015 | 152 |  |  |  |
+| [Pedro Silva Pereira](pedro-silva-pereira-2011.md) | PS | Assembleia da República | Vila Real | last period ended 30 June 2014 | 91 |  |  |  |
+| [Pedro Soares](pedro-soares-839.md) | BE | Assembleia da República | Braga | last period ended 24 October 2019 | 197 | 20 |  |  |
 | [Pedro Soares Pimenta](pedro-soares-pimenta-9358.md) | PSD | Assembleia da República | Lisboa | serving since 1 January 2026 | 62 | 2 |  | 5 area(s) (1 auto) |
-| [Pedro Sousa](pedro-sousa-9006.md) | PS | Assembleia da República | Braga | last period ended 12 January 2026 | 11 |  |  | 3 area(s) |
+| [Pedro Sousa](pedro-sousa-7273.md) | PS | Assembleia da República | Porto | last period ended 28 March 2022 | 70 | 1 |  |  |
+| [Pedro Sousa](pedro-sousa-9006.md) | PS | Assembleia da República | Braga | last period ended 12 January 2026 | 80 |  |  |  |
 | [Pedro Tavares](pedro-tavares-8898.md) | CH | Assembleia da República | Aveiro | serving since 3 June 2025 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Pedro Vaz](pedro-vaz-8888.md) | PS | Assembleia da República | Lisboa | serving since 26 March 2024 | 74 | 1 |  | 7 area(s) (2 auto) |
-| [Porfírio Silva](porfirio-silva-469.md) | PS | Assembleia da República | Porto | serving since 3 June 2025; 1 earlier period(s) from 23 October 2015 | 74 | 1 |  | 7 area(s) (2 auto) |
-| [Raul Melo](raul-melo-9007.md) | CH | Assembleia da República | Porto | serving since 26 March 2024 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Regina Bastos](regina-bastos-2106.md) | PSD | Assembleia da República | Lisboa | serving since 2 April 2024; 2 earlier period(s) from 12 March 2005 | 73 | 2 |  | 6 area(s) (1 auto) |
+| [Pedro Vaz](pedro-vaz-8888.md) | PS | Assembleia da República | Lisboa | serving since 26 March 2024 | 143 | 4 |  | 7 area(s) (2 auto) |
+| [Pompeu Martins](pompeu-martins-7161.md) | PS | Assembleia da República | Braga | last period ended 25 March 2024 | 118 | 3 |  |  |
+| [Porfírio Silva](porfirio-silva-469.md) | PS | Assembleia da República | Porto | serving since 3 June 2025; 1 earlier period(s) from 23 October 2015 | 420 | 5 |  | 7 area(s) (2 auto) |
+| [Ramos Preto](ramos-preto-1943.md) | PS | Assembleia da República | Lisboa | last period ended 22 October 2015 | 212 |  |  |  |
+| [Raquel Coelho](raquel-coelho-4143.md) | PSD | Assembleia da República | Porto | last period ended 19 June 2011 | 39 |  |  |  |
+| [Raquel Ferreira](raquel-ferreira-7034.md) | PS | Assembleia da República | Coimbra | last period ended 2 June 2025 | 257 | 2 |  |  |
+| [Raúl de Almeida](raul-de-almeida-1801.md) | CDS-PP | Assembleia da República | Aveiro | last period ended 22 October 2015 | 213 | 11 |  |  |
+| [Raul Melo](raul-melo-9007.md) | CH | Assembleia da República | Porto | serving since 26 March 2024 | 143 | 18 |  |  |
+| [Raul Miguel Castro](raul-miguel-castro-6534.md) | PS | Assembleia da República | Leiria | last period ended 15 October 2021 | 54 |  |  |  |
+| [Regina Bastos](regina-bastos-2106.md) | PSD | Assembleia da República | Lisboa | serving since 2 April 2024; 2 earlier period(s) from 12 March 2005 | 300 | 2 |  | 6 area(s) (1 auto) |
+| [Renato Sampaio](renato-sampaio-1679.md) | PS | Assembleia da República | Porto | last period ended 24 October 2019 | 372 |  |  |  |
 | [Ricardo Aires](ricardo-aires-8921.md) | PSD | Assembleia da República | Castelo Branco | serving since 3 June 2025 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [Ricardo Araújo](ricardo-araujo-8924.md) | PSD | Assembleia da República | Braga | last period ended 24 October 2025 | 10 |  |  | 3 area(s) |
+| [Ricardo Araújo](ricardo-araujo-8924.md) | PSD | Assembleia da República | Braga | last period ended 24 October 2025 | 79 |  |  | 3 area(s) |
+| [Ricardo Baptista Leite](ricardo-baptista-leite-4441.md) | PSD | Assembleia da República | Lisboa | last period ended 16 May 2023 | 478 | 6 |  |  |
 | [Ricardo Barroso](ricardo-barroso-9108.md) | PSD | Assembleia da República | Braga | serving since 3 June 2025 | 73 | 2 |  | 6 area(s) (1 auto) |
+| [Ricardo Bexiga](ricardo-bexiga-1974.md) | PS | Assembleia da República | Porto | last period ended 24 October 2019 | 158 | 2 |  |  |
 | [Ricardo Carlos](ricardo-carlos-7586.md) | PSD | Assembleia da República | Santarém | serving since 6 June 2025; 1 earlier period(s) from 3 June 2025 | 73 | 2 |  | 6 area(s) (1 auto) |
-| [Ricardo Carvalho](ricardo-carvalho-8916.md) | PSD | Assembleia da República | Leiria | serving since 26 March 2024 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [Ricardo Dias Pinto](ricardo-dias-pinto-8918.md) | CH | Assembleia da República | Lisboa | serving since 26 March 2024 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Ricardo Lima](ricardo-lima-7731.md) | PS | Assembleia da República | Lisboa | serving since 29 March 2022 | 74 | 3 |  | 7 area(s) (2 auto) |
+| [Ricardo Carvalho](ricardo-carvalho-8916.md) | PSD | Assembleia da República | Leiria | serving since 26 March 2024 | 142 | 1 |  | 6 area(s) (1 auto) |
+| [Ricardo Costa](ricardo-costa-8920.md) | PS | Assembleia da República | Braga | last period ended 2 June 2025 | 69 |  |  |  |
+| [Ricardo Dias Pinto](ricardo-dias-pinto-8918.md) | CH | Assembleia da República | Lisboa | serving since 26 March 2024 | 143 | 18 |  | 7 area(s) (2 auto) |
+| [Ricardo Gonçalves](ricardo-goncalves-1570.md) | PS | Assembleia da República | Braga | last period ended 19 June 2011 | 39 |  |  |  |
+| [Ricardo Leão](ricardo-leao-5835.md) | PS | Assembleia da República | Lisboa | last period ended 13 October 2021 | 124 |  |  |  |
+| [Ricardo Lima](ricardo-lima-7731.md) | PS | Assembleia da República | Lisboa | serving since 29 March 2022 | 261 | 5 |  |  |
+| [Ricardo Lino](ricardo-lino-7935.md) | PS | Assembleia da República | Coimbra | last period ended 2 June 2025 | 187 |  |  |  |
 | [Ricardo Lopes Reis](ricardo-lopes-reis-9543.md) | CH | Assembleia da República | Setúbal | serving since 3 June 2025 | 74 | 18 |  | 7 area(s) (2 auto) |
 | [Ricardo Moreira](ricardo-moreira-7883.md) | CH | Assembleia da República | Faro | serving since 3 June 2025 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Ricardo Oliveira](ricardo-oliveira-7205.md) | PSD | Assembleia da República | Santarém | serving since 1 August 2024 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [Rita Matias](rita-matias-7390.md) | CH | Assembleia da República | Setúbal | serving since 29 March 2022 | 74 | 20 |  | 7 area(s) (2 auto) |
-| [Rodrigo Alves Taxa](rodrigo-alves-taxa-7363.md) | CH | Assembleia da República | Braga | serving since 26 March 2024; 1 earlier period(s) from 3 November 2023 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Rodrigo Saraiva](rodrigo-saraiva-6945.md) | IL | Assembleia da República | Lisboa | serving since 29 March 2022 | 74 | 11 |  | 6 area(s) (1 auto) |
-| [Rosa Isabel Cruz](rosa-isabel-cruz-5610.md) | PS | Assembleia da República | Coimbra | serving since 3 June 2025; 2 earlier period(s) from 10 December 2018 | 74 | 3 |  | 7 area(s) (2 auto) |
-| [Rui Afonso](rui-afonso-7344.md) | CH | Assembleia da República | Porto | serving since 29 March 2022 | 74 | 18 |  | 7 area(s) (2 auto) |
+| [Ricardo Oliveira](ricardo-oliveira-7205.md) | PSD | Assembleia da República | Santarém | serving since 1 August 2024 | 138 | 1 |  | 6 area(s) (1 auto) |
+| [Ricardo Pinheiro](ricardo-pinheiro-6552.md) | PS | Assembleia da República | Portalegre | last period ended 2 June 2025 | 191 | 1 |  |  |
+| [Ricardo Rodrigues](ricardo-rodrigues-2195.md) | PS | Assembleia da República | Açores | last period ended 3 November 2013 | 111 | 1 |  |  |
+| [Ricardo Santos](ricardo-santos-4488.md) | PSD | Assembleia da República | Porto | last period ended 22 October 2015 | 78 |  |  |  |
+| [Ricardo Sousa](ricardo-sousa-7366.md) | PSD | Assembleia da República | Aveiro | last period ended 25 March 2024 | 97 |  |  |  |
+| [Ricardo Vicente](ricardo-vicente-6533.md) | BE | Assembleia da República | Leiria | last period ended 28 March 2022 | 70 | 8 |  |  |
+| [Rita Borges Madeira](rita-borges-madeira-2273.md) | PS | Assembleia da República | Lisboa | last period ended 1 April 2024 | 188 | 5 |  |  |
+| [Rita Calvário](rita-calvario-2839.md) | BE | Assembleia da República | Lisboa | last period ended 31 August 2011 | 39 | 12 |  |  |
+| [Rita Matias](rita-matias-7390.md) | CH | Assembleia da República | Setúbal | serving since 29 March 2022 | 259 | 44 |  | 7 area(s) (2 auto) |
+| [Rita Miguel](rita-miguel-2257.md) | PS | Assembleia da República | Guarda | last period ended 19 June 2011 | 28 |  |  |  |
+| [Rita Rato](rita-rato-4104.md) | PCP | Assembleia da República | Lisboa | last period ended 24 October 2019 | 373 | 25 |  |  |
+| [Rodrigo Alves Taxa](rodrigo-alves-taxa-7363.md) | CH | Assembleia da República | Braga | serving since 26 March 2024; 1 earlier period(s) from 3 November 2023 | 143 | 20 |  | 7 area(s) (2 auto) |
+| [Rodrigo Saraiva](rodrigo-saraiva-6945.md) | IL | Assembleia da República | Lisboa | serving since 29 March 2022 | 256 | 21 |  | 6 area(s) (1 auto) |
+| [Romualda Fernandes](romualda-fernandes-6682.md) | PS | Assembleia da República | Lisboa | last period ended 25 March 2024 | 188 | 4 |  |  |
+| [Rosa Arezes](rosa-arezes-4329.md) | PSD | Assembleia da República | Viana do Castelo | last period ended 22 October 2015 | 173 | 2 |  |  |
+| [Rosa Isabel Cruz](rosa-isabel-cruz-5610.md) | PS | Assembleia da República | Coimbra | serving since 3 June 2025; 2 earlier period(s) from 10 December 2018 | 99 | 3 |  | 7 area(s) (2 auto) |
+| [Rosa Maria Albernaz](rosa-maria-albernaz-204.md) | PS | Assembleia da República | Aveiro | last period ended 18 December 2018 | 294 | 3 |  |  |
+| [Rosa Venâncio](rosa-venancio-7194.md) | PS | Assembleia da República | Aveiro | last period ended 3 July 2023 | 89 | 1 |  |  |
+| [Rosalina Martins](rosalina-martins-728.md) | PS | Assembleia da República | Viana do Castelo | last period ended 19 June 2011 | 39 |  |  |  |
+| [Rosário Águas](rosario-aguas-1960.md) | PSD | Assembleia da República | Coimbra | last period ended 19 June 2011 | 39 |  |  |  |
+| [Rosário Gambôa](rosario-gamboa-6867.md) | PS | Assembleia da República | Porto | last period ended 2 June 2025 | 257 | 4 |  |  |
+| [Rosina Ribeiro Pereira](rosina-ribeiro-pereira-8016.md) | PSD | Assembleia da República | Porto | last period ended 25 March 2024 | 58 |  |  |  |
+| [Rubina Berardo](rubina-berardo-6177.md) | PSD | Assembleia da República | Madeira | last period ended 24 October 2019 | 158 | 2 |  |  |
+| [Rui Afonso](rui-afonso-7344.md) | CH | Assembleia da República | Porto | serving since 29 March 2022 | 259 | 37 |  | 7 area(s) (2 auto) |
+| [Rui Barreto](rui-barreto-4374.md) | CDS-PP | Assembleia da República | Madeira | last period ended 22 October 2015 | 144 | 2 |  |  |
+| [Rui Caetano](rui-caetano-4372.md) | PS | Assembleia da República | Madeira | last period ended 8 November 2011 | 11 |  |  |  |
 | [Rui Cardoso](rui-cardoso-8951.md) | CH | Assembleia da República | Lisboa | serving since 3 June 2025 | 74 | 19 |  | 7 area(s) (2 auto) |
-| [Rui Cristina](rui-cristina-5693.md) | CH | Assembleia da República | Beja | last period ended 2 November 2025 | 10 | 5 |  | 3 area(s) |
+| [Rui Cristina](rui-cristina-5693.md) | CH | Assembleia da República | Beja | last period ended 2 November 2025 | 266 | 13 |  | 3 area(s) |
+| [Rui Cruz](rui-cruz-5492.md) | PSD | Assembleia da República | Aveiro | last period ended 25 March 2024 | 254 |  |  |  |
 | [Rui Fernandes](rui-fernandes-8946.md) | CH | Assembleia da República | Leiria | serving since 22 September 2025 | 66 | 15 |  | 6 area(s) (2 auto) |
-| [Rui Jorge Santos](rui-jorge-santos-1517.md) | PS | Assembleia da República | Vila Real | serving since 3 June 2025; 1 earlier period(s) from 20 June 2011 | 74 |  |  | 7 area(s) (2 auto) |
-| [Rui Paulo Sousa](rui-paulo-sousa-7342.md) | CH | Assembleia da República | Lisboa | serving since 4 November 2023; 1 earlier period(s) from 29 March 2022 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Rui Rocha](rui-rocha-7331.md) | IL | Assembleia da República | Braga | serving since 29 March 2022 | 74 | 11 |  | 6 area(s) (1 auto) |
+| [Rui Jorge Caetano](rui-jorge-caetano-4487.md) | CDS-PP | Assembleia da República | Lisboa | last period ended 22 October 2015 | 48 |  |  |  |
+| [Rui Jorge Santos](rui-jorge-santos-1517.md) | PS | Assembleia da República | Vila Real | serving since 3 June 2025; 1 earlier period(s) from 20 June 2011 | 146 | 2 |  | 7 area(s) (2 auto) |
+| [Rui Lage](rui-lage-7573.md) | PS | Assembleia da República | Porto | last period ended 25 March 2024 | 118 | 1 |  |  |
+| [Rui Paulo Figueiredo](rui-paulo-figueiredo-2569.md) | PS | Assembleia da República | Lisboa | last period ended 22 October 2015 | 173 | 4 |  |  |
+| [Rui Paulo Sousa](rui-paulo-sousa-7342.md) | CH | Assembleia da República | Lisboa | serving since 4 November 2023; 1 earlier period(s) from 29 March 2022 | 259 | 37 |  | 7 area(s) (2 auto) |
+| [Rui Pedro Duarte](rui-pedro-duarte-4321.md) | PS | Assembleia da República | Coimbra | last period ended 22 October 2015 | 162 | 6 |  |  |
+| [Rui Pereira](rui-pereira-1170.md) | PS | Assembleia da República | Lisboa | last period ended 19 June 2011 | 39 |  |  |  |
+| [Rui Prudêncio](rui-prudencio-4067.md) | PS | Assembleia da República | Lisboa | last period ended 19 June 2011 | 39 |  |  |  |
+| [Rui Rio](rui-rio-132.md) | PSD | Assembleia da República | Porto | last period ended 13 September 2022 | 88 |  |  |  |
+| [Rui Riso](rui-riso-5833.md) | PS | Assembleia da República | Lisboa | last period ended 24 October 2019 | 158 | 1 |  |  |
+| [Rui Rocha](rui-rocha-7331.md) | IL | Assembleia da República | Braga | serving since 29 March 2022 | 256 | 21 |  | 6 area(s) (1 auto) |
 | [Rui Rocha Pereira](rui-rocha-pereira-9505.md) | PSD | Assembleia da República | Porto | serving since 3 June 2025 | 73 | 2 |  | 6 area(s) (1 auto) |
-| [Rui Tavares](rui-tavares-7337.md) | L | Assembleia da República | Lisboa | serving since 29 March 2022 | 74 | 9 |  | 6 area(s) (1 auto) |
+| [Rui Silva](rui-silva-5581.md) | PSD | Assembleia da República | Braga | last period ended 28 March 2022 | 223 | 3 |  |  |
+| [Rui Tavares](rui-tavares-7337.md) | L | Assembleia da República | Lisboa | serving since 29 March 2022 | 259 | 30 |  | 6 area(s) (1 auto) |
+| [Rui Vilar](rui-vilar-7945.md) | PSD | Assembleia da República | Aveiro | last period ended 25 March 2024 | 110 |  |  |  |
+| [Salvador Formiga](salvador-formiga-7886.md) | PS | Assembleia da República | Leiria | last period ended 25 March 2024 | 118 | 2 |  |  |
+| [Salvador Malheiro](salvador-malheiro-4308.md) | PSD | Assembleia da República | Aveiro | last period ended 5 June 2025 | 69 |  |  |  |
+| [Sandra Cardoso](sandra-cardoso-4562.md) | PS | Assembleia da República | Portalegre | last period ended 22 October 2015 | 84 |  |  |  |
+| [Sandra Cunha](sandra-cunha-4196.md) | BE | Assembleia da República | Setúbal | last period ended 13 April 2021 | 166 | 13 |  |  |
 | [Sandra Lopes](sandra-lopes-8962.md) | PS | Assembleia da República | Braga | serving since 3 June 2025 | 74 | 1 |  | 7 area(s) (2 auto) |
-| [Sandra Pereira](sandra-pereira-5749.md) | PSD | Assembleia da República | Lisboa | serving since 26 March 2024; 1 earlier period(s) from 23 October 2015 | 73 | 2 |  | 6 area(s) (1 auto) |
-| [Sandra Ribeiro](sandra-ribeiro-7373.md) | CH | Assembleia da República | Faro | serving since 26 March 2024 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Sofia Andrade](sofia-andrade-6710.md) | PS | Assembleia da República | Porto | serving since 9 August 2021 | 74 | 3 |  | 7 area(s) (2 auto) |
-| [Sofia Canha](sofia-canha-8986.md) | PS | Assembleia da República | Madeira | last period ended 1 November 2025 | 10 |  |  | 3 area(s) |
-| [Sofia Carreira](sofia-carreira-7425.md) | PSD | Assembleia da República | Leiria | last period ended 1 March 2026 | 28 |  |  | 4 area(s) (1 auto) |
+| [Sandra Pereira](sandra-pereira-5749.md) | PSD | Assembleia da República | Lisboa | serving since 26 March 2024; 1 earlier period(s) from 23 October 2015 | 370 | 8 |  | 6 area(s) (1 auto) |
+| [Sandra Pontedeira](sandra-pontedeira-4338.md) | PS | Assembleia da República | Viana do Castelo | last period ended 24 October 2019 | 259 | 5 |  |  |
+| [Sandra Ribeiro](sandra-ribeiro-7373.md) | CH | Assembleia da República | Faro | serving since 26 March 2024 | 143 | 25 |  | 7 area(s) (2 auto) |
+| [Santinho Pacheco](santinho-pacheco-1611.md) | PS | Assembleia da República | Guarda | last period ended 28 March 2022 | 228 |  |  |  |
+| [Sara Madruga da Costa](sara-madruga-da-costa-6176.md) | PSD | Assembleia da República | Madeira | last period ended 25 March 2024 | 345 |  |  |  |
+| [Sara Velez](sara-velez-6956.md) | PS | Assembleia da República | Leiria | last period ended 25 March 2024 | 188 | 4 |  |  |
+| [Sérgio Ávila](sergio-avila-1468.md) | PS | Assembleia da República | Açores | last period ended 2 June 2025 | 187 | 2 |  |  |
+| [Sérgio Azevedo](sergio-azevedo-4095.md) | PSD | Assembleia da República | Lisboa | last period ended 24 October 2019 | 332 | 2 |  |  |
+| [Sérgio Humberto](sergio-humberto-4398.md) | PSD | Assembleia da República | Porto | last period ended 20 October 2013 | 2 |  |  |  |
+| [Sérgio Marques](sergio-marques-6866.md) | PSD | Assembleia da República | Madeira | last period ended 17 January 2023 | 112 |  |  |  |
+| [Sérgio Monte](sergio-monte-7297.md) | PS | Assembleia da República | Lisboa | last period ended 25 March 2024 | 118 | 1 |  |  |
+| [Sérgio Paiva](sergio-paiva-4069.md) | PS | Assembleia da República | Lisboa | last period ended 19 June 2011 | 10 |  |  |  |
+| [Sérgio Sousa Pinto](sergio-sousa-pinto-1264.md) | PS | Assembleia da República | Aveiro | last period ended 2 June 2025 | 627 | 1 |  |  |
+| [Sérgio Vieira](sergio-vieira-1238.md) | PSD | Assembleia da República | Porto | last period ended 19 June 2011 | 39 |  |  |  |
+| [Silvério Regalado](silverio-regalado-8978.md) | PSD | Assembleia da República | Aveiro | last period ended 5 June 2025 | 55 |  |  |  |
+| [Sílvia Cunha](silvia-cunha-7719.md) | PSD | Assembleia da República | Braga | last period ended 2 June 2025 | 3 |  |  |  |
+| [Sílvia Torres](silvia-torres-6977.md) | PS | Assembleia da República | Viana do Castelo | last period ended 28 March 2022 | 70 | 3 |  |  |
+| [Sobrinho Teixeira](sobrinho-teixeira-7333.md) | PS | Assembleia da República | Bragança | last period ended 25 March 2024 | 122 |  |  |  |
+| [Sofia Andrade](sofia-andrade-6710.md) | PS | Assembleia da República | Porto | serving since 9 August 2021 | 284 | 3 |  | 7 area(s) (2 auto) |
+| [Sofia Araújo](sofia-araujo-6049.md) | PS | Assembleia da República | Setúbal | last period ended 28 March 2022 | 228 | 3 |  |  |
+| [Sofia Cabral](sofia-cabral-4188.md) | PS | Assembleia da República | Setúbal | last period ended 19 June 2011 | 39 |  |  |  |
+| [Sofia Canha](sofia-canha-8986.md) | PS | Assembleia da República | Madeira | last period ended 1 November 2025 | 79 |  |  | 3 area(s) |
+| [Sofia Carreira](sofia-carreira-7425.md) | PSD | Assembleia da República | Leiria | last period ended 1 March 2026 | 97 | 2 |  | 4 area(s) (1 auto) |
 | [Sofia Machado Fernandes](sofia-machado-fernandes-9107.md) | PSD | Assembleia da República | Braga | serving since 3 June 2025 | 73 | 2 |  | 6 area(s) (1 auto) |
+| [Sofia Matos](sofia-matos-7128.md) | PSD | Assembleia da República | Porto | last period ended 25 March 2024 | 191 |  |  |  |
 | [Sofia Pereira](sofia-pereira-8982.md) | PS | Assembleia da República | Porto | serving since 3 June 2025 | 74 |  |  | 7 area(s) (2 auto) |
-| [Sonia dos Reis](sonia-dos-reis-6081.md) | PSD | Assembleia da República | Setúbal | serving since 26 March 2024; 1 earlier period(s) from 30 October 2015 | 73 | 1 |  | 6 area(s) (1 auto) |
+| [Sonia dos Reis](sonia-dos-reis-6081.md) | PSD | Assembleia da República | Setúbal | serving since 26 March 2024; 1 earlier period(s) from 30 October 2015 | 142 | 1 |  | 6 area(s) (1 auto) |
+| [Sónia Fertuzinhos](sonia-fertuzinhos-1028.md) | PS | Assembleia da República | Braga | last period ended 28 March 2022 | 440 | 12 |  |  |
 | [Sónia Margarida Fernandes](sonia-margarida-fernandes-9109.md) | PSD | Assembleia da República | Braga | serving since 6 June 2025; 1 earlier period(s) from 3 June 2025 | 73 | 2 |  | 6 area(s) (1 auto) |
-| [Sónia Monteiro](sonia-monteiro-8091.md) | CH | Assembleia da República | Porto | serving since 26 March 2024 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Susana Correia](susana-correia-6962.md) | PS | Assembleia da República | Aveiro | serving since 25 October 2019 | 74 | 5 |  | 7 area(s) (2 auto) |
-| [Teresa Morais](teresa-morais-1897.md) | PSD | Assembleia da República | Setúbal | serving since 26 March 2024; 3 earlier period(s) from 5 April 2002 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [Tiago Barbosa Ribeiro](tiago-barbosa-ribeiro-2445.md) | PS | Assembleia da República | Porto | serving since 23 October 2015 | 74 | 1 |  | 7 area(s) (2 auto) |
+| [Sónia Monteiro](sonia-monteiro-8091.md) | CH | Assembleia da República | Porto | serving since 26 March 2024 | 143 | 19 |  | 7 area(s) (2 auto) |
+| [Sónia Oliveira](sonia-oliveira-7804.md) | PSD | Assembleia da República | Lisboa | last period ended 2 June 2025 | 6 |  |  |  |
+| [Sónia Ramos](sonia-ramos-7335.md) | PSD | Assembleia da República | Évora | last period ended 2 June 2025 | 186 | 1 |  |  |
+| [Susana Amador](susana-amador-1944.md) | PS | Assembleia da República | Lisboa | last period ended 25 March 2024 | 346 | 11 |  |  |
+| [Susana Barroso](susana-barroso-7404.md) | PS | Assembleia da República | Vila Real | last period ended 25 March 2024 | 63 | 1 |  |  |
+| [Susana Correia](susana-correia-6962.md) | PS | Assembleia da República | Aveiro | serving since 25 October 2019 | 331 | 11 |  | 7 area(s) (2 auto) |
+| [Susana Lamas](susana-lamas-5491.md) | PSD | Assembleia da República | Aveiro | last period ended 24 October 2019 | 158 | 1 |  |  |
+| [Tânia Costa](tania-costa-9001.md) | PCP | Assembleia da República | Lisboa | last period ended 7 November 2024 | 8 |  |  |  |
+| [Telma Guerreiro](telma-guerreiro-6861.md) | PS | Assembleia da República | Beja | last period ended 28 March 2022 | 70 | 3 |  |  |
+| [Telmo Antunes](telmo-antunes-1737.md) | PSD | Assembleia da República | Viseu | last period ended 28 March 2022 | 18 |  |  |  |
+| [Telmo Correia](telmo-correia-1655.md) | CDS-PP | Assembleia da República | Lisboa | last period ended 28 March 2022 | 441 | 42 |  |  |
+| [Telmo Faria](telmo-faria-1533.md) | PSD | Assembleia da República | Leiria | last period ended 2 June 2025 | 69 |  |  |  |
+| [Teresa Anjinho](teresa-anjinho-4289.md) | CDS-PP | Assembleia da República | Aveiro | last period ended 22 October 2015 | 174 | 8 |  |  |
+| [Teresa Caeiro](teresa-caeiro-1923.md) | CDS-PP | Assembleia da República | Lisboa | last period ended 24 October 2019 | 371 | 35 |  |  |
+| [Teresa Damásio](teresa-damasio-4068.md) | PS | Assembleia da República | Lisboa | last period ended 19 June 2011 | 39 |  |  |  |
+| [Teresa Fernandes](teresa-fernandes-3944.md) | PSD | Assembleia da República | Braga | last period ended 19 June 2011 | 39 |  |  |  |
+| [Teresa Leal Coelho](teresa-leal-coelho-4389.md) | PSD | Assembleia da República | Porto | last period ended 24 October 2019 | 333 | 3 |  |  |
+| [Teresa Morais](teresa-morais-1897.md) | PSD | Assembleia da República | Setúbal | serving since 26 March 2024; 3 earlier period(s) from 5 April 2002 | 339 | 6 |  | 6 area(s) (1 auto) |
+| [Teresa Santos](teresa-santos-4213.md) | PSD | Assembleia da República | Viseu | last period ended 22 October 2015 | 212 | 1 |  |  |
+| [Teresa Venda](teresa-venda-1553.md) | PS | Assembleia da República | Braga | last period ended 19 June 2011 | 39 |  |  |  |
+| [Tiago Barbosa Ribeiro](tiago-barbosa-ribeiro-2445.md) | PS | Assembleia da República | Porto | serving since 23 October 2015 | 489 | 10 |  | 7 area(s) (2 auto) |
+| [Tiago Brandão Rodrigues](tiago-brandao-rodrigues-6112.md) | PS | Assembleia da República | Viana do Castelo | last period ended 25 March 2024 | 118 | 2 |  |  |
+| [Tiago Estevão Martins](tiago-estevao-martins-6949.md) | PS | Assembleia da República | Coimbra | last period ended 25 March 2024 | 188 | 2 |  |  |
+| [Tiago Moreira de Sá](tiago-moreira-de-sa-7969.md) | PSD | Assembleia da República | Lisboa | last period ended 25 March 2024 | 117 |  |  |  |
+| [Tiago Soares Monteiro](tiago-soares-monteiro-7878.md) | PS | Assembleia da República | Castelo Branco | last period ended 1 April 2024 | 118 | 5 |  |  |
 | [Tomás Pereira](tomas-pereira-7012.md) | L | Assembleia da República | Lisboa | last period ended 10 April 2026 | 6 | 1 |  | 2 area(s) |
-| [Vanessa Barata](vanessa-barata-7369.md) | CH | Assembleia da República | Braga | serving since 26 March 2024 | 74 | 19 |  | 7 area(s) (2 auto) |
-| [Vânia Jesus](vania-jesus-4221.md) | PSD | Assembleia da República | Madeira | serving since 3 June 2025; 1 earlier period(s) from 15 October 2009 | 73 |  |  | 6 area(s) (1 auto) |
+| [Ulisses Pereira](ulisses-pereira-1743.md) | PSD | Assembleia da República | Aveiro | last period ended 24 October 2019 | 369 |  |  |  |
+| [Valter Loios](valter-loios-5641.md) | PCP | Assembleia da República | Évora | last period ended 31 December 2018 | 9 | 1 |  |  |
+| [Valter Ribeiro](valter-ribeiro-4351.md) | PSD | Assembleia da República | Leiria | last period ended 22 October 2015 | 165 |  |  |  |
+| [Vanessa Barata](vanessa-barata-7369.md) | CH | Assembleia da República | Braga | serving since 26 March 2024 | 143 | 25 |  | 7 area(s) (2 auto) |
+| [Vânia Barros](vania-barros-4402.md) | CDS-PP | Assembleia da República | Porto | last period ended 24 October 2019 | 158 | 19 |  |  |
+| [Vânia Jesus](vania-jesus-4221.md) | PSD | Assembleia da República | Madeira | serving since 3 June 2025; 1 earlier period(s) from 15 October 2009 | 112 |  |  | 6 area(s) (1 auto) |
+| [Vasco Cunha](vasco-cunha-1410.md) | PSD | Assembleia da República | Santarém | last period ended 22 October 2015 | 214 | 5 |  |  |
+| [Vera Rodrigues](vera-rodrigues-4403.md) | CDS-PP | Assembleia da República | Porto | last period ended 22 October 2015 | 141 | 1 |  |  |
+| [Vera Santos](vera-santos-6834.md) | PS | Assembleia da República | Lisboa | last period ended 25 March 2024 | 188 | 3 |  |  |
+| [Vieira da Silva](vieira-da-silva-1867.md) | PS | Assembleia da República | Setúbal | last period ended 26 November 2015 | 173 |  |  |  |
+| [Vitalino Canas](vitalino-canas-1700.md) | PS | Assembleia da República | Lisboa | last period ended 24 October 2019 | 370 |  |  |  |
+| [Vítor Baptista](vitor-baptista-1592.md) | PS | Assembleia da República | Coimbra | last period ended 19 June 2011 | 39 |  |  |  |
+| [Vítor Fontes](vitor-fontes-3914.md) | PS | Assembleia da República | Aveiro | last period ended 19 June 2011 | 39 |  |  |  |
 | [Vítor Guerreiro](vitor-guerreiro-9174.md) | PS | Assembleia da República | Faro | serving since 2 March 2026 | 46 | 1 |  | 6 area(s) (2 auto) |
+| [Walter Chicharro](walter-chicharro-4347.md) | PS | Assembleia da República | Leiria | last period ended 2 June 2025 | 69 |  |  |  |
+| [Wanda Guimarães](wanda-guimaraes-466.md) | PS | Assembleia da República | Lisboa | last period ended 24 October 2019 | 158 | 1 |  |  |
+| [Mário Ruivo](mario-ruivo-name-mario-ruivo.md) |  |  |  |  | 3 |  |  |  |
+| [Ricardo Sousa](ricardo-sousa-name-ricardo-sousa.md) |  |  |  |  | 20 |  |  |  |
+
+## Votes against their party's majority on our ground
+
+DERIVED from each roll call, as the UK's whip lists are read: a party's line is the side most of its members who voted Yes or No took (parties of three or more, ties left out, members with no group line never counted). A free vote or an allowed split looks the same, so this is a record to read, never a verdict.
+
+| Member | Party | Against | Of votes with a line | Latest |
+|---|---|---|---|---|
+| [André Coelho Lima](andre-coelho-lima-6539.md) | PSD | 19 | 20 | 31 Mar 2023: Votação novo decreto: Votação do novo Decreto com as alterações introduzidas |
+| [Catarina Rocha Ferreira](catarina-rocha-ferreira-6901.md) | PSD | 19 | 23 | 31 Mar 2023: Votação novo decreto: Votação do novo Decreto com as alterações introduzidas |
+| [Sofia Matos](sofia-matos-7128.md) | PSD | 19 | 24 | 31 Mar 2023: Votação novo decreto: Votação do novo Decreto com as alterações introduzidas |
+| [Isabel Meireles](isabel-meireles-6935.md) | PSD | 16 | 24 | 31 Mar 2023: Votação novo decreto: Votação do novo Decreto com as alterações introduzidas |
+| [Mónica Quintela](monica-quintela-6531.md) | PSD | 15 | 20 | 31 Mar 2023: Votação novo decreto: Votação do novo Decreto com as alterações introduzidas |
+| [Rosina Ribeiro Pereira](rosina-ribeiro-pereira-8016.md) | PSD | 12 | 16 | 31 Mar 2023: Votação novo decreto: Votação do novo Decreto com as alterações introduzidas |
+| [Hugo Martins de Carvalho](hugo-martins-de-carvalho-6542.md) | PSD | 7 | 12 | 9 Dec 2022: Votação final global: Texto Final apresentado pela Comissão de Assuntos Constit… |
+| [Adão Silva](adao-silva-3.md) | PSD | 6 | 10 | 9 Dec 2022: Votação final global: Texto Final apresentado pela Comissão de Assuntos Constit… |
+| [Teresa Leal Coelho](teresa-leal-coelho-4389.md) | PSD | 5 | 18 | 6 Dec 2018: Votação na generalidade |
+| [Ascenso Simões](ascenso-simoes-2010.md) | PS | 4 | 6 | 29 May 2018: Votação na generalidade |
+| [Miranda Calha](miranda-calha-193.md) | PS | 4 | 4 | 29 May 2018: Votação na generalidade |
+| [Paula Teixeira da Cruz](paula-teixeira-da-cruz-4434.md) | PSD | 4 | 7 | 29 May 2018: Votação na generalidade |
+| [Carlos Santos Silva](carlos-santos-silva-4437.md) | PSD | 3 | 8 | 6 Dec 2018: Votação na generalidade |
+| [Maurício Marques](mauricio-marques-4328.md) | PSD | 3 | 8 | 6 Dec 2018: Votação na generalidade |
+| [Miguel Coelho](miguel-coelho-1164.md) | PS | 3 | 6 | 29 May 2018: Votação na generalidade |
+| [Miguel Morgado](miguel-morgado-5986.md) | PSD | 3 | 8 | 6 Dec 2018: Votação na generalidade |
+| [Duarte Filipe Marques](duarte-filipe-marques-4170.md) | PSD | 2 | 4 | 29 May 2018: Votação na generalidade |
+| [Ângela Guerra](angela-guerra-4031.md) | PSD | 1 | 12 | 6 Dec 2018: Votação na generalidade |
+| [António Braga](antonio-braga-152.md) | PS | 1 | 5 | 24 Feb 2012: Votação na generalidade |
+| [António Lima Costa](antonio-lima-costa-6137.md) | PSD | 1 | 10 | 6 Dec 2018: Votação na generalidade |
+| [Basílio Horta](basilio-horta-1740.md) | PS | 1 | 1 | 24 Feb 2012: Votação na generalidade |
+| [Cristóvão Norte](cristovao-norte-2297.md) | PSD | 1 | 6 | 29 May 2018: Votação na generalidade |
+| [Emília Cerqueira](emilia-cerqueira-6119.md) | PSD | 1 | 26 | 6 Dec 2018: Votação na generalidade |
+| [Fernando Jesus](fernando-jesus-487.md) | PS | 1 | 4 | 24 Feb 2012: Votação na generalidade |
+| [Isabel Oneto](isabel-oneto-4133.md) | PS | 1 | 2 | 24 Feb 2012: Votação na generalidade |
+| [José Lello](jose-lello-187.md) | PS | 1 | 1 | 24 Feb 2012: Votação na generalidade |
+| [Margarida Balseiro Lopes](margarida-balseiro-lopes-6207.md) | PSD | 1 | 7 | 29 May 2018: Votação na generalidade |
+| [Maria de Belém Roseira](maria-de-belem-roseira-1671.md) | PS | 1 | 1 | 24 Feb 2012: Votação na generalidade |
+| [Miguel Laranjeiro](miguel-laranjeiro-2212.md) | PS | 1 | 3 | 24 Feb 2012: Votação na generalidade |
+| [Nuno Sá](nuno-sa-2215.md) | PS | 1 | 5 | 24 Feb 2012: Votação na generalidade |
+| [Pedro Silva Pereira](pedro-silva-pereira-2011.md) | PS | 1 | 3 | 24 Feb 2012: Votação na generalidade |
+| [Ramos Preto](ramos-preto-1943.md) | PS | 1 | 2 | 24 Feb 2012: Votação na generalidade |
+| [Renato Sampaio](renato-sampaio-1679.md) | PS | 1 | 4 | 24 Feb 2012: Votação na generalidade |
+| [Rubina Berardo](rubina-berardo-6177.md) | PSD | 1 | 10 | 6 Dec 2018: Votação na generalidade |
+| [Vitalino Canas](vitalino-canas-1700.md) | PS | 1 | 5 | 24 Feb 2012: Votação na generalidade |
 
 ## Notes
 
 - On our ground means what the Portugal edition shows: the collector's classification (taxonomy and watchlist), the edition's noise rules and mutes, and the session judge's score where it has read the vote. Titles are the source's own, verbatim.
 - Party: Portugal votes by group: a deputy is named only when they broke from it. Named positions are recorded facts; every other position is DERIVED from the group's vote (X5), by the deputy's latest group, sitting deputies only. Since 11 October 2026, where the parliament dates a member's seats and group (src/member_service.py), a DERIVED position is given only for a day the member sat, by the group they were in that day; otherwise by the latest group, as labelled.
 - In the vote table, the party's basis: 'at the vote' (the record names it), 'as listed, not at the vote' (X6: the record names none), 'group's vote, X5' (the position is DERIVED from the group's vote, never recorded per member), or the party-history source that covers the day.
-- No verdicts: which way a vote cut for our side is a signed judgement (5CA) or an automatic verdict from our settled positions, and no vote here has either yet.
+- Verdicts: a recorded Yes or No is marked with us or against us only where the vote has a verdict: a signed reading (5CA), or an AUTOMATIC verdict from our settled positions (src/vote_verdicts.py), which every line marks as automatic and not signed off. A DERIVED (X5) position is never marked.
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-pt.yaml (which wins); it is what the vote did, never whose side it was on.
 - 5CA placement: the country's 5CA sheets (data/5ca/pt-5ca-*.csv, src/country5ca.py), from votes a named person signed off; where none places the member, from SPEECH READINGS, the free session judge's reading of their own speeches and questions (src/stance_pass.py), and then from AUTOMATIC verdicts, neither signed off.
-- Length of service: the parliament's own record of each member's periods (src/member_service.py; pt-informacaobase read 17 October 2026: every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase)). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
-- DERIVED positions follow the record of who sat: where the parliament dates a member's seats and group, a member is given a group's vote only for a day they sat, and by the group they were in that day ('group's vote on the day'); 339 position(s) the store's derivation by today's group would have given were left out on that ground. A member without dated rows is derived by their latest group, as labelled.
-- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; pt-amizade read 2026-11-07 (310 row(s)); pt-ofertas read 2026-11-07 (87 row(s)); pt-orgaos read 2026-11-07 (1156 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml).
-- Attendance: sittings from the parliament's own open data (src/attendance.py; pt-plenario read 2026-11-07 (XVII legislature, 128 of 128 listed sittings stored)). Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
+- Party line: no whip line is published here, so it is DERIVED from each roll call (src/party_line.py): the side most of the party's members who voted Yes or No took, for parties of three or more on that vote, ties left out, members with no group line never counted; only where the party is the party at the vote. 'Against their party's majority' marks a recorded Yes or No the other way; a free vote or an allowed split looks the same.
+- Length of service: the parliament's own record of each member's periods (src/member_service.py; pt-informacaobase read 14 November 2026: every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase)). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
+- DERIVED positions follow the record of who sat: where the parliament dates a member's seats and group, a member is given a group's vote only for a day they sat, and by the group they were in that day ('group's vote on the day'); 318416 position(s) the store's derivation by today's group would have given were left out on that ground. A member without dated rows is derived by their latest group, as labelled.
+- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; pt-amizade read 2026-11-14 (310 row(s)); pt-ofertas read 2026-11-14 (91 row(s)); pt-orgaos read 2026-11-14 (1142 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml).
+- Attendance: sittings from the parliament's own open data (src/attendance.py; pt-plenario read 2026-11-14 (XVII legislature, 128 of 128 listed sittings stored)). Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

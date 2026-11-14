@@ -12,7 +12,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Serving since:** 15 October 2009 (Assembleia da República; legislature XI, XII, XIII, XIV, XV, XVI, XVII; PS; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PS (15 October 2009 to 16 October 2026).
+Group spells, as the source dates them: PS (15 October 2009 to 13 November 2026).
 
 ## 5CA placement
 
@@ -25,10 +25,12 @@ Group spells, as the source dates them: PS (15 October 2009 to 16 October 2026).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (74)
+## Votes on our ground (701)
 
-DERIVED positions (74, from the group's vote, X5; not recorded per member): “A Favor” 34, “Abstenção” 23, “Contra” 17.
-By area (every vote): abortion: “Contra” 2; assisted dying: “Abstenção” 8, “A Favor” 5; gender medicine and children: “Contra” 1; sex-based rights: “A Favor” 3, “Contra” 2; parental rights and education: “A Favor” 6, “Abstenção” 4; free speech and civil liberties: “Contra” 5, “A Favor” 3, “Abstenção” 2; religious freedom: “A Favor” 5, “Contra” 2, “Abstenção” 1; marriage and family: “Abstenção” 7, “Contra” 5, “A Favor” 4; surrogacy and embryology: “A Favor” 2, “Abstenção” 1; prostitution and trafficking: “A Favor” 7.
+Recorded positions (8): “A Favor” 4, “Abstenção” 4.
+DERIVED positions (693, from the group's vote, X5; not recorded per member): “A Favor” 423, “Contra” 174, “Abstenção” 96.
+By area (every vote): abortion: “A Favor” 49, “Contra” 21, “Abstenção” 10; assisted dying: “A Favor” 52, “Contra” 23, “Abstenção” 21; gender medicine and children: “Contra” 1; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 82, “Contra” 13, “Abstenção” 6; parental rights and education: “A Favor” 64, “Contra” 43, “Abstenção” 13; free speech and civil liberties: “A Favor” 16, “Contra” 13, “Abstenção” 6; religious freedom: “A Favor” 15, “Contra” 4, “Abstenção” 3; marriage and family: “A Favor” 74, “Contra” 34, “Abstenção” 25; surrogacy and embryology: “A Favor” 60, “Abstenção” 15, “Contra” 6; prostitution and trafficking: “A Favor” 40, “Contra” 23, “Abstenção” 1; organ donation: “A Favor” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
 
 The latest 20:
 
@@ -55,9 +57,9 @@ The latest 20:
 | 25 Jun 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o desenvolvimento de uma Estratégia Nacional para a Natalidade nas áreas da fiscalidade e…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356927) · bill's areas | marriage and family |
 | 19 Jun 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Aumenta para 1,5% a consignação de IRS às entidades de utilidade pública, ambientais e religiosas](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356907) · bill's areas | religious freedom |
 
-54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+681 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (4)
+## Bills and items on our ground they authored or introduced (16)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -65,6 +67,18 @@ The latest 20:
 | 13 Feb 2026 | [Reforço da Rede Nacional de Cuidados Paliativos, assegurando uma resposta integrada ao longo do ciclo de vida](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356166) | XVII/R/601 | author | assisted dying |
 | 13 Feb 2026 | [Recomenda ao Governo a valorização dos Cuidados Paliativos Comunitários](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356165) | XVII/R/600 | author | assisted dying |
 | 11 Dec 2025 | [Recomenda a criação de um Projeto-Piloto de Literacia em Fertilidade e Parentalidade](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315860) | XVII/R/422 | author | marriage and family, surrogacy and embryology |
+| 28 Feb 2025 | [Recomenda ao Governo a implementação de um Mecanismo de Monitorização e de um Plano Nacional de Planeamento Familiar para Pessoas com Defic…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314920) | XVI/R/770 | author | abortion |
+| 28 Feb 2025 | [Esclarece a criminalização da esterilização forçada, nomeadamente das pessoas com deficiência, e regula o recurso a meios de controlo de fe…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314924) | XVI/J/584 | author | surrogacy and embryology |
+| 27 Sep 2024 | [Pela garantia e promoção dos direitos sexuais e reprodutivos ao longo da vida, incluindo na menopausa](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=294142) | XVI/R/330 | author | abortion |
+| 17 Sep 2024 | [Procede à 3.ª Alteração à Lei n.º 16/2007, de 17 de abril alterando alguns dos requisitos para a realização da interrupção voluntária da gr…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284083) | XVI/J/264 | author | abortion, religious freedom, **watched** |
+| 28 Sep 2022 | [Estabelece o quadro para a emissão das medidas administrativas que as escolas devem adotar para efeitos da implementação da Lei n.º 38/2018…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=151969) | XV/J/332 | author | sex-based rights, parental rights and education, **watched** |
+| 17 Jun 2022 | [Simplifica o regime de proteção contra a desinformação, assegurando a sua articulação com o Plano Europeu de Ação Contra a Desinformação, p…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=131655) | XV/J/180 | author | free speech and civil liberties |
+| 17 May 2022 | [Regula as condições em que a morte medicamente assistida não é punível, e altera o Código Penal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121467) | XV/J/74 | author | assisted dying, **watched** |
+| 22 Jun 2021 | [Desenvolve o regime do artigo 6.º da Carta Portuguesa de Direitos Humanos na Era Digital, assegurando o apoio às entidades privadas que exe…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=120947) | XIV/J/884 | author | free speech and civil liberties |
+| 8 Mar 2019 | [Reforçando a proteção de advogados em matéria de parentalidade ou doença grave, alterando o Código do Processo Civil e o Código do Processo…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43526) | XIII/J/1158 | author | marriage and family |
+| 8 Mar 2019 | [Reformula os crimes de violação, coação sexual e abuso sexual de pessoa inconsciente ou incapaz no Código Penal, ao abrigo do disposto na C…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43523) | XIII/J/1155 | author | sex-based rights |
+| 11 May 2018 | [Regime de proteção na pré conceção, na procriação medicamente assistida, na gravidez, no parto, no nascimento e no puerpério](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=42609) | XIII/J/872 | author | surrogacy and embryology |
+| 6 Feb 2015 | [Procede à […] alteração do Código Penal, cumprindo o disposto na Convenção do Conselho da Europa para a proteção das crianças contra a expl…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39011) | XII/J/772 | author | prostitution and trafficking |
 
 ## Committees and groups (7)
 

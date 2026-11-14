@@ -12,7 +12,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Serving since:** 3 June 2025 (Assembleia da República; legislature XVII; CH; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: CH (3 June 2025 to 16 October 2026).
+Group spells, as the source dates them: CH (3 June 2025 to 13 November 2026).
 
 ## 5CA placement
 
@@ -80,10 +80,11 @@ The latest 20:
 | 19 Sep 2025 | [Recomenda ao Governo o apoio urgente e estável ao financiamento dos Estabelecimentos de Ensino Particular e Cooperativo de ensino especial](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315622) | XVII/R/304 | author | parental rights and education |
 | 4 Sep 2025 | [Recomenda ao Governo que se oponha, no seio da União Europeia, à aprovação da “Chat Control Law”](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315517) | XVII/R/260 | author | free speech and civil liberties, **watched** |
 
-## Committees and groups (4)
+## Committees and groups (5)
 
 - **Committees:** Comissão de Saúde (Efetivo, since 7 May 2026); Comissão de Trabalho, Segurança Social e Inclusão (Suplente, since 7 May 2026).
 - **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Alemanha (Membro, since 17 July 2025); Grupo Parlamentar de Amizade Portugal - México (Membro, since 19 December 2025).
+- **Other bodies:** Grupo de Trabalho - Pagamento dos retroativos aos enfermeiros (Coordenador, since 21 October 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

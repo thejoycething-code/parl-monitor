@@ -35,13 +35,13 @@ Life
 
 What: Pela garantia do acesso efetivo e atempado à interrupção voluntária da gravidez no Serviço Nacional de Saúde. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assembleia da República. Where it stands: Anúncio (last recorded event: 2026-08-18). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 58 with us, 160 against, 14 undecided or with no record (Assembleia da República). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 130 with us, 127 against, 454 undecided or with no record (Assembleia da República). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Pela garantia do acesso efetivo e atempado à interrupção voluntária da gravidez no Serviço Nacional de Saúde (XVII/R/1202)
 - Who: [CAMPAIGNER: who brought it]; Assembleia da República
 - Stage: Anúncio (2026-08-18)
 - Next date: none published
-- 5CA summary: 58 with us, 160 against, 14 undecided or with no record (Assembleia da República).
+- 5CA summary: 130 with us, 127 against, 454 undecided or with no record (Assembleia da República).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Assembleia da República (deputados).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 14; allies (++): 58; firm opponents (--): 160, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 645; allies (++): 0; firm opponents (--): 66, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 14; all
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 58 with us, 160 against, 14 undecided or with no record (Assembleia da República).
+1. **Vote arithmetic:** 130 with us, 127 against, 454 undecided or with no record (Assembleia da República).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Assembleia da República): ++ x58  + x0  0 x14  - x0  -- x160. Targets (Y): 14. The sheet is beside this file: pt-pela-garantia-do-acesso-efetivo-e-atempado-a-int-xvii-r-1202-5ca.csv.
+Five Column Analysis (Assembleia da República): ++ x0  + x130  0 x454  - x61  -- x66. Targets (Y): 645. The sheet is beside this file: pt-pela-garantia-do-acesso-efetivo-e-atempado-a-int-xvii-r-1202-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -168,7 +168,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: bill direction `XVII/R/1202` = against is a DRAFT (BE resolution on effective and timely access to abortion (IVG) in the SNS.). Confirm with `python3 tools/country_5ca.py --cc pt --confirm-direction XVII/R/1202 --by NAME`; the ask, the storytelling line and the campaign name wait for it.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: ar abortion, from CONFIRMED readings only. Readings for area 1: 1 signed, 0 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
+- 5CA: ar abortion, from CONFIRMED readings only. Readings for area 1: 1 signed, 9 unsigned; 9 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Portuguese (Portugal).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -178,3 +178,4 @@ Changelog:
 - 2026-10-10 tools/country_briefs.py drafted every cell
 - 2026-10-21 tools/country_briefs.py refreshed by the builder
 - 2026-10-31 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

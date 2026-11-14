@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Earlier periods:** 20 June 2011 to 24 October 2019 (legislature XII, XIII; PSD)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PSD (20 June 2011 to 24 October 2019); PSD (26 March 2024 to 16 October 2026).
+Group spells, as the source dates them: PSD (20 June 2011 to 24 October 2019); PSD (26 March 2024 to 13 November 2026).
 
 ## 5CA placement
 
@@ -25,10 +25,12 @@ Group spells, as the source dates them: PSD (20 June 2011 to 24 October 2019); P
 - sex-based rights (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (73)
+## Votes on our ground (472)
 
-DERIVED positions (73, from the group's vote, X5; not recorded per member): “Contra” 34, “Abstenção” 20, “A Favor” 19.
-By area (every vote): abortion: “Contra” 2; assisted dying: “Abstenção” 10, “Contra” 2, “A Favor” 1; gender medicine and children: “A Favor” 1; sex-based rights: “Contra” 3, “A Favor” 2; parental rights and education: “Abstenção” 6, “Contra” 4; free speech and civil liberties: “Contra” 6, “A Favor” 4; religious freedom: “A Favor” 4, “Contra” 3, “Abstenção” 1; marriage and family: “Contra” 12, “A Favor” 3, “Abstenção” 1; surrogacy and embryology: “A Favor” 1, “Contra” 1; prostitution and trafficking: “A Favor” 3, “Abstenção” 2, “Contra” 2.
+Recorded positions (8): “Contra” 8.
+DERIVED positions (464, from the group's vote, X5; not recorded per member): “A Favor” 239, “Contra” 164, “Abstenção” 61.
+By area (every vote): abortion: “Contra” 36, “A Favor” 31, “Abstenção” 4; assisted dying: “A Favor” 22, “Abstenção” 17, “Contra” 12; gender medicine and children: “A Favor” 1; sex-based rights: “A Favor” 31, “Contra” 17, “Abstenção” 3; parental rights and education: “Contra” 34, “A Favor” 20, “Abstenção” 15; free speech and civil liberties: “Contra” 9, “A Favor” 4, “Abstenção” 1; religious freedom: “A Favor” 12, “Contra” 7, “Abstenção” 1; marriage and family: “A Favor” 66, “Contra” 34, “Abstenção” 8; surrogacy and embryology: “A Favor” 40, “Contra” 19, “Abstenção” 6; prostitution and trafficking: “A Favor” 27, “Contra” 10, “Abstenção” 6; organ donation: “A Favor” 3, “Contra” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 5, against it 3.
 
 The latest 20:
 
@@ -55,7 +57,15 @@ The latest 20:
 | 19 Jun 2026 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Aumenta para 1,5% a consignação de IRS às entidades de utilidade pública, ambientais e religiosas](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356907) · bill's areas | religious freedom |
 | 19 Jun 2026 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Procede à alteração do Código do Trabalho com incidência na parentalidade, na transparência salarial, na flexi…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356915) · bill's areas | marriage and family |
 
-53 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+452 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 3 Dec 2018 | [Primeira alteração ao Decreto-Lei n.º 156/2015 de 10 de agosto para atribuição de um subsídio para o arrendamento para famílias numerosas e…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43193) | XIII/J/1044 | author | marriage and family |
+| 4 May 2018 | [Recomenda ao Governo que crie um subsídio para o arrendamento para famílias numerosas e monoparentais](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=42584) | XIII/R/1589 | author | marriage and family |
+| 21 Feb 2013 | [Recomenda ao Governo que valorize o Turismo Religioso como um produto estratégico no âmbito da revisão do Plano Estratégico Nacional do Tur…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=37535) | XII/R/620 | author | religious freedom |
 
 ## Committees and groups (5)
 

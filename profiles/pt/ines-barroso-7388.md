@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Earlier periods:** 29 March 2022 to 25 March 2024 (legislature XV; PSD)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PSD (29 March 2022 to 16 October 2026).
+Group spells, as the source dates them: PSD (29 March 2022 to 13 November 2026).
 
 ## 5CA placement
 
@@ -25,10 +25,13 @@ Group spells, as the source dates them: PSD (29 March 2022 to 16 October 2026).
 - sex-based rights (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (73)
+## Votes on our ground (259)
 
-DERIVED positions (73, from the group's vote, X5; not recorded per member): “Contra” 34, “Abstenção” 20, “A Favor” 19.
-By area (every vote): abortion: “Contra” 2; assisted dying: “Abstenção” 10, “Contra” 2, “A Favor” 1; gender medicine and children: “A Favor” 1; sex-based rights: “Contra” 3, “A Favor” 2; parental rights and education: “Abstenção” 6, “Contra” 4; free speech and civil liberties: “Contra” 6, “A Favor” 4; religious freedom: “A Favor” 4, “Contra” 3, “Abstenção” 1; marriage and family: “Contra” 12, “A Favor” 3, “Abstenção” 1; surrogacy and embryology: “A Favor” 1, “Contra” 1; prostitution and trafficking: “A Favor” 3, “Abstenção” 2, “Contra” 2.
+Recorded positions (20): “Contra” 20.
+DERIVED positions (239, from the group's vote, X5; not recorded per member): “Contra” 103, “A Favor” 78, “Abstenção” 58.
+By area (every vote): abortion: “Contra” 18, “A Favor” 3, “Abstenção” 2; assisted dying: “Contra” 31, “Abstenção” 21, “A Favor” 11; gender medicine and children: “A Favor” 1; conversion practices: “A Favor” 2, “Contra” 2; sex-based rights: “A Favor” 17, “Contra” 14, “Abstenção” 4; parental rights and education: “Contra” 12, “Abstenção” 10, “A Favor” 8; free speech and civil liberties: “A Favor” 13, “Contra” 10, “Abstenção” 4; religious freedom: “Contra” 7, “A Favor” 4, “Abstenção” 1; marriage and family: “Contra” 28, “A Favor” 9, “Abstenção” 5; surrogacy and embryology: “A Favor” 7, “Contra” 4, “Abstenção” 3; prostitution and trafficking: “Contra” 11, “A Favor” 10, “Abstenção” 9.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 20 vote(s): with their party's majority 20, against it 0.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,13 +58,14 @@ The latest 20:
 | 19 Jun 2026 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Aumenta para 1,5% a consignação de IRS às entidades de utilidade pública, ambientais e religiosas](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356907) · bill's areas | religious freedom |
 | 19 Jun 2026 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Procede à alteração do Código do Trabalho com incidência na parentalidade, na transparência salarial, na flexi…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356915) · bill's areas | marriage and family |
 
-53 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+239 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 6 Oct 2026 | [Reforça a proteção dos advogados em matéria de parentalidade, doença grave e gravidez de risco](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377345) | XVII/J/804 | author | marriage and family |
+| 18 Nov 2022 | [Extensão da medida de disponibilização gratuita dos manuais escolares a todos os alunos na escolaridade obrigatória que frequentem o ensino…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=152084) | XV/J/373 | author | parental rights and education |
 
 ## Committees and groups (5)
 

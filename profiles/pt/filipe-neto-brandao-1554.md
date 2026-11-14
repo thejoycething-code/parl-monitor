@@ -12,7 +12,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Serving since:** 15 October 2009 (Assembleia da República; legislature XI, XII, XIII, XIV, XV, XVI, XVII; PS; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PS (25 October 1999 to 4 April 2002); PS (15 October 2009 to 16 October 2026).
+Group spells, as the source dates them: PS (25 October 1999 to 4 April 2002); PS (15 October 2009 to 13 November 2026).
 
 ## 5CA placement
 
@@ -25,10 +25,12 @@ Group spells, as the source dates them: PS (25 October 1999 to 4 April 2002); PS
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (74)
+## Votes on our ground (701)
 
-DERIVED positions (74, from the group's vote, X5; not recorded per member): “A Favor” 34, “Abstenção” 23, “Contra” 17.
-By area (every vote): abortion: “Contra” 2; assisted dying: “Abstenção” 8, “A Favor” 5; gender medicine and children: “Contra” 1; sex-based rights: “A Favor” 3, “Contra” 2; parental rights and education: “A Favor” 6, “Abstenção” 4; free speech and civil liberties: “Contra” 5, “A Favor” 3, “Abstenção” 2; religious freedom: “A Favor” 5, “Contra” 2, “Abstenção” 1; marriage and family: “Abstenção” 7, “Contra” 5, “A Favor” 4; surrogacy and embryology: “A Favor” 2, “Abstenção” 1; prostitution and trafficking: “A Favor” 7.
+Recorded positions (25): “Abstenção” 20, “A Favor” 4, “Contra” 1.
+DERIVED positions (676, from the group's vote, X5; not recorded per member): “A Favor” 407, “Contra” 174, “Abstenção” 95.
+By area (every vote): abortion: “A Favor” 49, “Contra” 21, “Abstenção” 10; assisted dying: “A Favor” 52, “Contra” 23, “Abstenção” 21; gender medicine and children: “Contra” 1; conversion practices: “A Favor” 2, “Abstenção” 2; sex-based rights: “A Favor” 70, “Abstenção” 18, “Contra” 13; parental rights and education: “A Favor” 64, “Contra” 43, “Abstenção” 13; free speech and civil liberties: “A Favor” 16, “Contra” 13, “Abstenção” 6; religious freedom: “A Favor” 15, “Contra” 4, “Abstenção” 3; marriage and family: “A Favor” 74, “Contra” 34, “Abstenção” 25; surrogacy and embryology: “A Favor” 56, “Abstenção” 19, “Contra” 6; prostitution and trafficking: “A Favor” 40, “Contra” 24; organ donation: “A Favor” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
 
 The latest 20:
 
@@ -55,13 +57,20 @@ The latest 20:
 | 25 Jun 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o desenvolvimento de uma Estratégia Nacional para a Natalidade nas áreas da fiscalidade e…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356927) · bill's areas | marriage and family |
 | 19 Jun 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Aumenta para 1,5% a consignação de IRS às entidades de utilidade pública, ambientais e religiosas](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356907) · bill's areas | religious freedom |
 
-54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+681 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (8)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 11 Dec 2025 | [Recomenda a criação de um Projeto-Piloto de Literacia em Fertilidade e Parentalidade](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315860) | XVII/R/422 | author | marriage and family, surrogacy and embryology |
+| 25 Jun 2019 | [Procede ao reforço do quadro sancionatório e processual em matéria de crimes contra a liberdade e autodeterminação sexual de menores, cumpr…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43878) | XIII/J/1239 | author | free speech and civil liberties, prostitution and trafficking |
+| 5 Apr 2019 | [Altera o Código Civil, estabelecendo o princípio da residência alternada do filho em caso de divórcio, separação judicial de pessoas e bens…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43655) | XIII/J/1190 | author | marriage and family |
+| 8 Mar 2019 | [Reforçando a proteção de advogados em matéria de parentalidade ou doença grave, alterando o Código do Processo Civil e o Código do Processo…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43526) | XIII/J/1158 | author | marriage and family |
+| 8 Mar 2019 | [Reformula os crimes de violação, coação sexual e abuso sexual de pessoa inconsciente ou incapaz no Código Penal, ao abrigo do disposto na C…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43523) | XIII/J/1155 | author | sex-based rights |
+| 10 Nov 2016 | [Promove a regulação urgente das responsabilidades parentais e a atribuição de alimentos em situações de violência doméstica e de aplicação…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40775) | XIII/J/345 | author | parental rights and education |
+| 4 Mar 2015 | [Recomenda a valorização da Educação para a Cidadania em todos os ciclos do ensino básico e secundário](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39101) | XII/R/1290 | author | parental rights and education |
+| 7 Jul 2014 | [Procede à 21.ª alteração ao Código de Processo Penal, promovendo a proteção de vítimas de violência doméstica instituindo procedimento para…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=38587) | XII/J/633 | author | parental rights and education |
 
 ## Committees and groups (5)
 

@@ -12,7 +12,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Serving since:** 3 June 2025 (Assembleia da República; legislature XVII; IL; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: IL (26 March 2024 to 16 October 2026).
+Group spells, as the source dates them: IL (26 March 2024 to 13 November 2026).
 
 ## 5CA placement
 
@@ -72,11 +72,11 @@ The latest 20:
 | 16 Sep 2025 | [Revisão anual dos valores de apoio aos contratos de associação, patrocínio e cooperação, bem como às escolas profissionais privadas](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315603) | XVII/J/217 | author | parental rights and education |
 | 1 Sep 2025 | [Recomenda ao Governo que rejeite o Regulamento COM/2022/209, conhecido como ‘‘Chat Control’’](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315507) | XVII/R/255 | author | free speech and civil liberties, **watched** |
 
-## Committees and groups (11)
+## Committees and groups (10)
 
 - **Committees:** Comissão de Cultura, Comunicação, Juventude e Desporto (Suplente, since 26 June 2025); Comissão de Educação e Ciência (CGP, since 26 June 2025); Comissão de Infraestruturas, Mobilidade e Habitação (CGP, since 26 June 2025); Comissão Eventual para a Resiliência Nacional, Prevenção de Catástrofes Naturais e Acompanhamento do Portugal Transformação, Recuperação e Resiliência (PTRR) (Suplente, since 27 May 2026); Subcomissão para a Igualdade e Não Discriminação (Efetivo, since 26 September 2025).
 - **Inquiries:** Comissão Parlamentar de Inquérito relativa às decisões, contratações e responsabilidades na conceção e execução da classificação digital dos exames nacionais de 2025 e 2026 (CGP, since 14 October 2026).
-- **Other bodies:** Grupo de Trabalho - Júri do Prémio Barbosa de Melo 2026 (Efetivo, since 28 January 2026); Grupo de Trabalho - Parlamento dos Jovens (Efetivo, since 16 July 2025); Grupo de Trabalho - Revisão do Estatuto da Carreira Docente (Efetivo, since 16 July 2025); Grupo de Trabalho de Acompanhamento Parlamentar do processo de reprivatização parcial do capital social da TAP (Suplente, since 22 October 2025); Grupo de Trabalho para a análise e acompanhamento das iniciativas no âmbito do Código do Direito de Autor e Direitos Conexos que incidem na reprodução de partituras musicais (Suplente, since 13 January 2026).
+- **Other bodies:** Grupo de Trabalho - Parlamento dos Jovens (Efetivo, since 16 July 2025); Grupo de Trabalho - Revisão do Estatuto da Carreira Docente (Efetivo, since 16 July 2025); Grupo de Trabalho de Acompanhamento Parlamentar do processo de reprivatização parcial do capital social da TAP (Suplente, since 22 October 2025); Grupo de Trabalho para a análise e acompanhamento das iniciativas no âmbito do Código do Direito de Autor e Direitos Conexos que incidem na reprodução de partituras musicais (Suplente, since 13 January 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

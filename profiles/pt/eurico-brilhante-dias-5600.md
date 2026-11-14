@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Earlier periods:** 26 October 2019 to 26 October 2019 (legislature XIV; PS); 23 October 2015 to 13 July 2017 (legislature XIII; PS)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PS (23 October 2015 to 16 October 2026).
+Group spells, as the source dates them: PS (23 October 2015 to 13 November 2026).
 
 ## 5CA placement
 
@@ -26,10 +26,10 @@ Group spells, as the source dates them: PS (23 October 2015 to 16 October 2026).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (74)
+## Votes on our ground (284)
 
-DERIVED positions (74, from the group's vote, X5; not recorded per member): “A Favor” 34, “Abstenção” 23, “Contra” 17.
-By area (every vote): abortion: “Contra” 2; assisted dying: “Abstenção” 8, “A Favor” 5; gender medicine and children: “Contra” 1; sex-based rights: “A Favor” 3, “Contra” 2; parental rights and education: “A Favor” 6, “Abstenção” 4; free speech and civil liberties: “Contra” 5, “A Favor” 3, “Abstenção” 2; religious freedom: “A Favor” 5, “Contra” 2, “Abstenção” 1; marriage and family: “Abstenção” 7, “Contra” 5, “A Favor” 4; surrogacy and embryology: “A Favor” 2, “Abstenção” 1; prostitution and trafficking: “A Favor” 7.
+DERIVED positions (284, from the group's vote, X5; not recorded per member): “A Favor” 147, “Contra” 86, “Abstenção” 51.
+By area (every vote): abortion: “A Favor” 18, “Contra” 7, “Abstenção” 4; assisted dying: “A Favor” 30, “Contra” 18, “Abstenção” 17; gender medicine and children: “Contra” 1; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 28, “Contra” 5, “Abstenção” 2; parental rights and education: “A Favor” 18, “Contra” 15, “Abstenção” 5; free speech and civil liberties: “A Favor” 11, “Contra” 11, “Abstenção” 5; religious freedom: “A Favor” 8, “Abstenção” 3, “Contra” 3; marriage and family: “A Favor” 19, “Contra” 14, “Abstenção” 13; surrogacy and embryology: “A Favor” 14, “Abstenção” 2, “Contra” 2; prostitution and trafficking: “A Favor” 15, “Contra” 15.
 
 The latest 20:
 
@@ -56,14 +56,18 @@ The latest 20:
 | 25 Jun 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o desenvolvimento de uma Estratégia Nacional para a Natalidade nas áreas da fiscalidade e…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356927) · bill's areas | marriage and family |
 | 19 Jun 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Aumenta para 1,5% a consignação de IRS às entidades de utilidade pública, ambientais e religiosas](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356907) · bill's areas | religious freedom |
 
-54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+264 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (2)
+## Bills and items on our ground they authored or introduced (6)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 18 Sep 2026 | [Recomenda ao Governo que reforce a indução profissional e o trabalho em equipas pedagógicas, no ensino público e no ensino particular e coo…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377256) | XVII/R/1265 | author | parental rights and education |
 | 4 Dec 2025 | [Esclarece a criminalização da esterilização forçada, nomeadamente das pessoas com deficiência, e implementa medidas de garantia dos direito…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315823) | XVII/J/313 | author | abortion |
+| 30 Jun 2023 | [Altera o Decreto-Lei n.º 91/2009, de 9 de abril, e o Decreto-Lei n.º 89/2009, de 9 de abril, criando o subsídio para acompanhamento no âmbi…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=173154) | XV/J/852 | author | abortion |
+| 28 Sep 2022 | [Estabelece o quadro para a emissão das medidas administrativas que as escolas devem adotar para efeitos da implementação da Lei n.º 38/2018…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=151969) | XV/J/332 | author | sex-based rights, parental rights and education, **watched** |
+| 17 May 2022 | [Regula as condições em que a morte medicamente assistida não é punível, e altera o Código Penal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121467) | XV/J/74 | author | assisted dying, **watched** |
+| 31 Mar 2017 | [Recomenda ao Governo que elimina as discriminações existentes em sede de IRS referentes ao exercício das responsabilidades parentais](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41225) | XIII/R/784 | author | parental rights and education |
 
 ## Committees and groups (2)
 

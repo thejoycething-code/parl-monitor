@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Earlier periods:** 25 October 2019 to 1 December 2022 (legislature XIV, XV; PS)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PS (25 October 2019 to 16 October 2026).
+Group spells, as the source dates them: PS (25 October 2019 to 13 November 2026).
 
 ## 5CA placement
 
@@ -26,10 +26,11 @@ Group spells, as the source dates them: PS (25 October 2019 to 16 October 2026).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (74)
+## Votes on our ground (233)
 
-DERIVED positions (74, from the group's vote, X5; not recorded per member): “A Favor” 34, “Abstenção” 23, “Contra” 17.
-By area (every vote): abortion: “Contra” 2; assisted dying: “Abstenção” 8, “A Favor” 5; gender medicine and children: “Contra” 1; sex-based rights: “A Favor” 3, “Contra” 2; parental rights and education: “A Favor” 6, “Abstenção” 4; free speech and civil liberties: “Contra” 5, “A Favor” 3, “Abstenção” 2; religious freedom: “A Favor” 5, “Contra” 2, “Abstenção” 1; marriage and family: “Abstenção” 7, “Contra” 5, “A Favor” 4; surrogacy and embryology: “A Favor” 2, “Abstenção” 1; prostitution and trafficking: “A Favor” 7.
+Recorded positions (4): “Abstenção” 4.
+DERIVED positions (229, from the group's vote, X5; not recorded per member): “A Favor” 114, “Contra” 59, “Abstenção” 56.
+By area (every vote): abortion: “A Favor” 12, “Contra” 6, “Abstenção” 4; assisted dying: “Abstenção” 18, “A Favor” 9, “Contra” 3; gender medicine and children: “Contra” 1; sex-based rights: “A Favor” 15, “Contra” 8, “Abstenção” 3; parental rights and education: “A Favor” 26, “Contra” 14, “Abstenção” 5; free speech and civil liberties: “A Favor” 9, “Contra” 9, “Abstenção” 4; religious freedom: “A Favor” 8, “Contra” 4, “Abstenção” 2; marriage and family: “A Favor” 14, “Abstenção” 13, “Contra” 9; surrogacy and embryology: “A Favor” 15, “Abstenção” 10, “Contra” 1; prostitution and trafficking: “A Favor” 14, “Contra” 7, “Abstenção” 1.
 
 The latest 20:
 
@@ -56,7 +57,14 @@ The latest 20:
 | 25 Jun 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o desenvolvimento de uma Estratégia Nacional para a Natalidade nas áreas da fiscalidade e…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356927) · bill's areas | marriage and family |
 | 19 Jun 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Aumenta para 1,5% a consignação de IRS às entidades de utilidade pública, ambientais e religiosas](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356907) · bill's areas | religious freedom |
 
-54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+213 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 17 Jun 2022 | [Simplifica o regime de proteção contra a desinformação, assegurando a sua articulação com o Plano Europeu de Ação Contra a Desinformação, p…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=131655) | XV/J/180 | author | free speech and civil liberties |
+| 7 Apr 2021 | [Proíbe a discriminação em razão da identidade de género ou orientação sexual na elegibilidade para dar sangue](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110638) | XIV/J/780 | author | sex-based rights |
 
 ## Committees and groups (6)
 

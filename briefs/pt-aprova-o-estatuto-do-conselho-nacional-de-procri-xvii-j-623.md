@@ -35,13 +35,13 @@ Life
 
 What: Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.º 32/2006, de 26 de julho. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assembleia da República. Where it stands: Baixa comissão especialidade (last recorded event: 2026-10-16). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 2 with us, 120 against, 110 undecided or with no record (Assembleia da República). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 75 with us, 110 against, 526 undecided or with no record (Assembleia da República). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.º 32/2006, de 26 de julho (XVII/J/623)
 - Who: [CAMPAIGNER: who brought it]; Assembleia da República
 - Stage: Baixa comissão especialidade (2026-10-16)
 - Next date: none published
-- 5CA summary: 2 with us, 120 against, 110 undecided or with no record (Assembleia da República).
+- 5CA summary: 75 with us, 110 against, 526 undecided or with no record (Assembleia da República).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Assembleia da República (deputados).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 232; allies (++): 0; firm opponents (--): 0, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 711; allies (++): 0; firm opponents (--): 0, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 232; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 2 with us, 120 against, 110 undecided or with no record (Assembleia da República).
+1. **Vote arithmetic:** 75 with us, 110 against, 526 undecided or with no record (Assembleia da República).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Assembleia da República): ++ x0  + x2  0 x110  - x120  -- x0. Targets (Y): 232. The sheet is beside this file: pt-aprova-o-estatuto-do-conselho-nacional-de-procri-xvii-j-623-5ca.csv.
+Five Column Analysis (Assembleia da República): ++ x0  + x75  0 x526  - x110  -- x0. Targets (Y): 711. The sheet is beside this file: pt-aprova-o-estatuto-do-conselho-nacional-de-procri-xvii-j-623-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -171,7 +171,7 @@ Left blank at build time (rulebook cell 35).
 - Readings of this bill's watched or tier-1 votes: 1 on file, 0 confirmed, 1 waiting.
   - `XVII/193131` 2026-10-16 Votação na generalidade:: needs reading
 - Confirm in docs/5ca-pt-readings.md (tick, then `python3 tools/country_5ca.py --cc pt --sign-from-doc --by NAME`).
-- 5CA: ar surrogacy and embryology, from CONFIRMED readings only. NO SIGNED READINGS for area 10: 2 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 1 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: ar surrogacy and embryology, from CONFIRMED readings only. NO SIGNED READINGS for area 10: 3 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 2 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Recorded votes on the bill (1), newest last:
   - 2026-10-16 ar 'Votação na generalidade:'  Aprovado
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Portuguese (Portugal).
@@ -182,3 +182,4 @@ Changelog:
 
 - 2026-10-21 tools/country_briefs.py drafted every cell
 - 2026-10-24 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

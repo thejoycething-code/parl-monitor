@@ -12,7 +12,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Serving since:** 6 June 2025 (Assembleia da República; legislature XVII; PSD; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PSD (3 June 2025 to 16 October 2026).
+Group spells, as the source dates them: PSD (3 June 2025 to 13 November 2026).
 
 ## 5CA placement
 
@@ -63,10 +63,9 @@ The latest 20:
 | 6 Oct 2026 | [Reforça a proteção dos advogados em matéria de parentalidade, doença grave e gravidez de risco](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377345) | XVII/J/804 | author | marriage and family |
 | 6 Mar 2026 | [Altera o regime jurídico de mudança de sexo e de nome próprio no registo civil](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356298) | XVII/J/486 | author | sex-based rights, **watched** |
 
-## Committees and groups (3)
+## Committees and groups (2)
 
 - **Committees:** Comissão de Ambiente e Energia (Suplente, since 26 June 2025); Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias (Efetivo, since 26 June 2025).
-- **Other bodies:** Grupo de Trabalho - Júri do Prémio Barbosa de Melo 2026 (Efetivo, since 28 January 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

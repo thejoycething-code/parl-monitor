@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Earlier periods:** 5 April 2002 to 11 March 2005 (legislature IX, X; PSD)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PSD (27 October 1995 to 24 October 1999); PSD (5 April 2002 to 14 October 2009); PSD (26 March 2024 to 16 October 2026).
+Group spells, as the source dates them: PSD (27 October 1995 to 24 October 1999); PSD (5 April 2002 to 14 October 2009); PSD (26 March 2024 to 13 November 2026).
 
 ## 5CA placement
 

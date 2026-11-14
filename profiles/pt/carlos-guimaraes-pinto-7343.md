@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Earlier periods:** 6 February 2025 to 20 January 2026 (legislature XVI, XVII; IL); 29 March 2022 to 6 January 2025 (legislature XV, XVI; IL)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: IL (29 March 2022 to 16 October 2026).
+Group spells, as the source dates them: IL (29 March 2022 to 13 November 2026).
 
 ## 5CA placement
 
@@ -25,10 +25,10 @@ Group spells, as the source dates them: IL (29 March 2022 to 16 October 2026).
 - sex-based rights (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (69)
+## Votes on our ground (233)
 
-DERIVED positions (69, from the group's vote, X5; not recorded per member): “A Favor” 40, “Contra” 17, “Abstenção” 12.
-By area (every vote): abortion: “Contra” 2; assisted dying: “A Favor” 8, “Abstenção” 5; gender medicine and children: “Contra” 1; sex-based rights: “Contra” 4, “Abstenção” 1; parental rights and education: “A Favor” 4, “Contra” 2; free speech and civil liberties: “A Favor” 6, “Contra” 3, “Abstenção” 1; religious freedom: “A Favor” 6, “Abstenção” 1, “Contra” 1; marriage and family: “A Favor” 9, “Abstenção” 3, “Contra” 3; surrogacy and embryology: “A Favor” 2, “Abstenção” 1; prostitution and trafficking: “A Favor” 5, “Contra” 2.
+DERIVED positions (233, from the group's vote, X5; not recorded per member): “A Favor” 143, “Contra” 51, “Abstenção” 39.
+By area (every vote): abortion: “A Favor” 7, “Abstenção” 2, “Contra” 2; assisted dying: “A Favor” 41, “Contra” 14, “Abstenção” 9; gender medicine and children: “Contra” 1; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 23, “Contra” 9, “Abstenção” 3; parental rights and education: “A Favor” 13, “Contra” 6, “Abstenção” 5; free speech and civil liberties: “A Favor” 11, “Contra” 10, “Abstenção” 6; religious freedom: “A Favor” 6, “Abstenção” 1, “Contra” 1; marriage and family: “A Favor” 20, “Abstenção” 11, “Contra” 6; surrogacy and embryology: “A Favor” 10, “Abstenção” 1; prostitution and trafficking: “A Favor” 18, “Contra” 6, “Abstenção” 4.
 
 The latest 20:
 
@@ -55,9 +55,9 @@ The latest 20:
 | 25 Jun 2026 | A Favor (DERIVED) | IL (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o desenvolvimento de uma Estratégia Nacional para a Natalidade nas áreas da fiscalidade e…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356927) · bill's areas | marriage and family |
 | 19 Jun 2026 | A Favor (DERIVED) | IL (group's vote on the day, X5) | [Votação na generalidade; on: Aumenta para 1,5% a consignação de IRS às entidades de utilidade pública, ambientais e religiosas](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356907) · bill's areas | religious freedom |
 
-49 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+213 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (9)
+## Bills and items on our ground they authored or introduced (18)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -70,6 +70,15 @@ The latest 20:
 | 7 Oct 2025 | [Revisão anual dos valores de apoio aos contratos de associação, patrocínio e cooperação, bem como às escolas profissionais privadas](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315665) | XVII/J/248 | author | parental rights and education |
 | 16 Sep 2025 | [Revisão anual dos valores de apoio aos contratos de associação, patrocínio e cooperação, bem como às escolas profissionais privadas](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315603) | XVII/J/217 | author | parental rights and education |
 | 1 Sep 2025 | [Recomenda ao Governo que rejeite o Regulamento COM/2022/209, conhecido como ‘‘Chat Control’’](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315507) | XVII/R/255 | author | free speech and civil liberties, **watched** |
+| 15 Nov 2024 | [Recomenda ao Governo que defenda as Liberdades Política e Religiosa e os Direitos Humanos no Tibete, rejeitando a interferência da Repúblic…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=304328) | XVI/R/444 | author | religious freedom |
+| 22 May 2023 | [Recomenda a realização de um inquérito nacional sobre o abuso sexual de menores na sociedade portuguesa](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=172960) | XV/R/710 | author | prostitution and trafficking |
+| 16 Feb 2023 | [Recomenda ao Governo que conceda ao ensino particular e cooperativo maior autonomia para a contratação de docentes](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=152509) | XV/R/493 | author | parental rights and education |
+| 7 Dec 2022 | [Elimina a obrigação de afixação de informação sobre a legislação referente ao direito de parentalidade, alterando o Código do Trabalho](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=152134) | XV/J/402 | author | marriage and family |
+| 16 Nov 2022 | [Pela igualdade na disponibilização dos manuais escolares](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=152066) | XV/J/368 | author | parental rights and education |
+| 17 Jun 2022 | [Protege a Liberdade de Expressão online](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=131654) | XV/J/179 | author | free speech and civil liberties |
+| 9 Jun 2022 | [Investimento na Rede Nacional de Cuidados Paliativos](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121595) | XV/R/99 | author | assisted dying |
+| 2 Jun 2022 | [Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121545) | XV/J/111 | author | assisted dying, **watched** |
+| 20 May 2022 | [Dispensa da Tentativa de Conciliação nos processos de divórcio sem consentimento do outro cônjuge nos casos de condenação por crime de viol…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121496) | XV/J/96 | author | marriage and family |
 
 ## Committees and groups (10)
 

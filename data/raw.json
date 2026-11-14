@@ -3643,7 +3643,7 @@
       "sha256": "31dd2ce3bc4e08a79daf0e5298cd1eee221dd40e1d5b04d251ad9e95b6ceb82c"
     },
     "2026-11-14": {
-      "bytes": 253242933,
+      "bytes": 270894424,
       "feeds": [
         "at-agenda",
         "at-chamber",
@@ -3714,13 +3714,21 @@
         "nl-rollcalls",
         "pl-rollcalls",
         "prov-pe",
+        "pt-agenda",
+        "pt-courts",
+        "pt-dar",
+        "pt-govdocs",
+        "pt-ministers",
+        "pt-petitions",
+        "pt-pq-answers",
+        "pt-regional-agenda",
         "pt-rollcalls"
       ],
-      "files": 10317,
-      "parts": 9,
+      "files": 10449,
+      "parts": 10,
       "published_by": "local",
-      "published_utc": "2026-11-14T15:00:30Z",
-      "sha256": "83f40193516af404c8ca0fee3dddd49c4f2eca441cfd88f95b6c6b01e826b4bc"
+      "published_utc": "2026-11-14T15:19:35Z",
+      "sha256": "c391c51c13c2ade9d240f6e2eb2dc86ecb67ffae8291e89246ed8f1e191eafd2"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

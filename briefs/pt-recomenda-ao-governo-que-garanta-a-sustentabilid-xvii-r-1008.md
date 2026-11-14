@@ -41,7 +41,7 @@ Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nob
 - Who: [CAMPAIGNER: who brought it]; Assembleia da República
 - Stage: Resolução da AR (Publicação DR) (2026-07-17)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Assembleia da República: PSD 90, CH 60, PS 58, IL 9, L 6, PCP 3, CDS-PP 3, PAN 1, BE 1, JPP 1.
+- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Assembleia da República: PSD 278, PS 257, CH 64, CDS-PP 37, BE 28, PCP 20, IL 12, L 6, PAN 4, Ninsc 3, PEV 1, JPP 1.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -90,7 +90,7 @@ All members of the Assembleia da República (deputados).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Assembleia da República: PSD 90, CH 60, PS 58, IL 9, L 6, PCP 3, CDS-PP 3, PAN 1, BE 1, JPP 1.
+1. **Vote arithmetic:** seats in the Assembleia da República: PSD 278, PS 257, CH 64, CDS-PP 37, BE 28, PCP 20, IL 12, L 6, PAN 4, Ninsc 3, PEV 1, JPP 1.
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -176,3 +176,4 @@ Changelog:
 
 - 2026-10-10 tools/country_briefs.py drafted every cell
 - 2026-10-31 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Earlier periods:** 26 March 2024 to 11 March 2026 (legislature XVI, XVII; L)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: L (29 March 2022 to 16 October 2026).
+Group spells, as the source dates them: L (29 March 2022 to 13 November 2026).
 
 ## 5CA placement
 
@@ -23,10 +23,10 @@ Group spells, as the source dates them: L (29 March 2022 to 16 October 2026).
 - religious freedom (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-17; derived (group vote, confirmed reading; not the member's own record)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (68)
+## Votes on our ground (137)
 
-DERIVED positions (68, from the group's vote, X5; not recorded per member): “A Favor” 39, “Abstenção” 18, “Contra” 11.
-By area (every vote): abortion: “Contra” 2; assisted dying: “A Favor” 11, “Abstenção” 1; sex-based rights: “A Favor” 1; parental rights and education: “A Favor” 5, “Abstenção” 4, “Contra” 1; free speech and civil liberties: “A Favor” 5, “Abstenção” 4, “Contra” 1; religious freedom: “A Favor” 6, “Contra” 2; marriage and family: “Abstenção” 6, “A Favor” 5, “Contra” 5; surrogacy and embryology: “Abstenção” 2, “A Favor” 1; prostitution and trafficking: “A Favor” 6, “Abstenção” 1.
+DERIVED positions (137, from the group's vote, X5; not recorded per member): “A Favor” 90, “Abstenção” 27, “Contra” 20.
+By area (every vote): abortion: “A Favor” 13, “Contra” 4, “Abstenção” 2; assisted dying: “A Favor” 18, “Abstenção” 5, “Contra” 1; sex-based rights: “A Favor” 2, “Contra” 1; parental rights and education: “A Favor” 9, “Contra” 5, “Abstenção” 4; free speech and civil liberties: “A Favor” 5, “Abstenção” 4, “Contra” 2; religious freedom: “A Favor” 9, “Contra” 3; marriage and family: “A Favor” 20, “Abstenção” 7, “Contra” 5; surrogacy and embryology: “A Favor” 10, “Abstenção” 4; prostitution and trafficking: “A Favor” 12, “Abstenção” 1.
 
 The latest 20:
 
@@ -53,9 +53,9 @@ The latest 20:
 | 25 Jun 2026 | Abstenção (DERIVED) | L (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o desenvolvimento de uma Estratégia Nacional para a Natalidade nas áreas da fiscalidade e…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356927) · bill's areas | marriage and family |
 | 19 Jun 2026 | A Favor (DERIVED) | L (group's vote on the day, X5) | [Votação na generalidade; on: Aumenta para 1,5% a consignação de IRS às entidades de utilidade pública, ambientais e religiosas](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356907) · bill's areas | religious freedom |
 
-48 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+117 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (8)
+## Bills and items on our ground they authored or introduced (20)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -67,6 +67,18 @@ The latest 20:
 | 13 Feb 2026 | [Recomenda ao Governo o reforço da formação em cuidados paliativos dos profissionais de saúde](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356154) | XVII/R/591 | author | assisted dying |
 | 13 Feb 2026 | [Garante que são remuneradas as faltas justificadas para assistência a familiares em cuidados paliativos](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356148) | XVII/J/431 | author | assisted dying |
 | 12 Sep 2025 | [Recomenda a rejeição da Proposta de Regulamento Chat Control](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315563) | XVII/R/282 | author | free speech and civil liberties, **watched** |
+| 10 Feb 2025 | [Recomenda a adoção de medidas com vista à erradicação do casamento infantil em Portugal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314803) | XVI/R/703 | author | marriage and family, prostitution and trafficking |
+| 24 Jan 2025 | [Recomenda que sejam implementadas as orientações da Organização para a Cooperação e Segurança na Europa relativas a crimes de ódio](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314639) | XVI/R/606 | author | free speech and civil liberties |
+| 3 Jan 2025 | [Recomenda a contratação de médicos e demais profissionais de saúde, não objetores, necessários para garantir o direito de acesso à interrup…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314473) | XVI/R/514 | author | abortion, **watched** |
+| 3 Jan 2025 | [Pelo alargamento do prazo da interrupção voluntária da gravidez e aprofundamento da Lei n.º 16/2007, de 17 de abril](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314476) | XVI/J/410 | author | abortion, **watched** |
+| 4 Oct 2024 | [Recomenda ao Governo medidas para os profissionais de saúde da área de Cuidados Paliativos](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=304200) | XVI/R/368 | author | assisted dying |
+| 4 Oct 2024 | [Garante que são remuneradas as faltas justificadas para assistência a familiares em cuidados paliativos](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=304198) | XVI/J/315 | author | assisted dying |
+| 27 Sep 2024 | [Alarga o âmbito da consulta de planeamento familiar, que passa a abranger a saúde sexual e reprodutiva, da puberdade à menopausa e andropau…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=294139) | XVI/J/287 | author | abortion |
+| 13 Sep 2024 | [Recomenda ao Governo a criação de um Plano Nacional de Apoio à Fertilidade](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284048) | XVI/R/277 | author | surrogacy and embryology |
+| 13 Sep 2024 | [Alarga os períodos de gozo da licença parental e revê a majoração das remunerações de referência para atribuição do subsídio parental inici…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284047) | XVI/J/249 | author | marriage and family |
+| 13 Sep 2024 | [Alarga os períodos de gozo da licença parental inicial, da licença parental exclusiva do pai, da licença parental em caso de deficiência da…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284046) | XVI/J/248 | author | marriage and family |
+| 22 Aug 2024 | [Recomenda ao Governo que condene a aprovação de legislação anti-LGBTI+ na Bulgária e que desenvolva esforços junto da Comissão Europeia e C…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=283999) | XVI/R/254 | author | sex-based rights |
+| 17 May 2024 | [Recomenda ao Governo que condene a aprovação de legislação anti-LGBTI+ no Gana e que inclua informação sobre questões LGBTI+ no Portal Dipl…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=263752) | XVI/R/112 | author | sex-based rights |
 
 ## Committees and groups (13)
 

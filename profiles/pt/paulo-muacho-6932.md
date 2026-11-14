@@ -12,7 +12,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Serving since:** 26 March 2024 (Assembleia da República; legislature XVI, XVII; L; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: L (25 October 2019 to 28 March 2022); L (26 March 2024 to 16 October 2026).
+Group spells, as the source dates them: L (25 October 2019 to 28 March 2022); L (26 March 2024 to 13 November 2026).
 
 ## 5CA placement
 
@@ -24,10 +24,10 @@ Group spells, as the source dates them: L (25 October 2019 to 28 March 2022); L 
 - sex-based rights (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (74)
+## Votes on our ground (143)
 
-DERIVED positions (74, from the group's vote, X5; not recorded per member): “A Favor” 42, “Abstenção” 18, “Contra” 14.
-By area (every vote): abortion: “Contra” 2; assisted dying: “A Favor” 12, “Abstenção” 1; gender medicine and children: “Contra” 1; sex-based rights: “A Favor” 3, “Contra” 2; parental rights and education: “A Favor” 5, “Abstenção” 4, “Contra” 1; free speech and civil liberties: “A Favor” 5, “Abstenção” 4, “Contra” 1; religious freedom: “A Favor” 6, “Contra” 2; marriage and family: “Abstenção” 6, “A Favor” 5, “Contra” 5; surrogacy and embryology: “Abstenção” 2, “A Favor” 1; prostitution and trafficking: “A Favor” 6, “Abstenção” 1.
+DERIVED positions (143, from the group's vote, X5; not recorded per member): “A Favor” 93, “Abstenção” 27, “Contra” 23.
+By area (every vote): abortion: “A Favor” 13, “Contra” 4, “Abstenção” 2; assisted dying: “A Favor” 19, “Abstenção” 5, “Contra” 1; gender medicine and children: “Contra” 1; sex-based rights: “A Favor” 4, “Contra” 3; parental rights and education: “A Favor” 9, “Contra” 5, “Abstenção” 4; free speech and civil liberties: “A Favor” 5, “Abstenção” 4, “Contra” 2; religious freedom: “A Favor” 9, “Contra” 3; marriage and family: “A Favor” 20, “Abstenção” 7, “Contra” 5; surrogacy and embryology: “A Favor” 10, “Abstenção” 4; prostitution and trafficking: “A Favor” 12, “Abstenção” 1.
 
 The latest 20:
 
@@ -54,9 +54,9 @@ The latest 20:
 | 25 Jun 2026 | Abstenção (DERIVED) | L (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o desenvolvimento de uma Estratégia Nacional para a Natalidade nas áreas da fiscalidade e…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356927) · bill's areas | marriage and family |
 | 19 Jun 2026 | A Favor (DERIVED) | L (group's vote on the day, X5) | [Votação na generalidade; on: Aumenta para 1,5% a consignação de IRS às entidades de utilidade pública, ambientais e religiosas](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356907) · bill's areas | religious freedom |
 
-54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+123 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (9)
+## Bills and items on our ground they authored or introduced (21)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -69,13 +69,26 @@ The latest 20:
 | 13 Feb 2026 | [Recomenda ao Governo o reforço da formação em cuidados paliativos dos profissionais de saúde](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356154) | XVII/R/591 | author | assisted dying |
 | 13 Feb 2026 | [Garante que são remuneradas as faltas justificadas para assistência a familiares em cuidados paliativos](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356148) | XVII/J/431 | author | assisted dying |
 | 12 Sep 2025 | [Recomenda a rejeição da Proposta de Regulamento Chat Control](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315563) | XVII/R/282 | author | free speech and civil liberties, **watched** |
+| 10 Feb 2025 | [Recomenda a adoção de medidas com vista à erradicação do casamento infantil em Portugal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314803) | XVI/R/703 | author | marriage and family, prostitution and trafficking |
+| 24 Jan 2025 | [Recomenda que sejam implementadas as orientações da Organização para a Cooperação e Segurança na Europa relativas a crimes de ódio](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314639) | XVI/R/606 | author | free speech and civil liberties |
+| 3 Jan 2025 | [Recomenda a contratação de médicos e demais profissionais de saúde, não objetores, necessários para garantir o direito de acesso à interrup…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314473) | XVI/R/514 | author | abortion, **watched** |
+| 3 Jan 2025 | [Pelo alargamento do prazo da interrupção voluntária da gravidez e aprofundamento da Lei n.º 16/2007, de 17 de abril](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314476) | XVI/J/410 | author | abortion, **watched** |
+| 4 Oct 2024 | [Recomenda ao Governo medidas para os profissionais de saúde da área de Cuidados Paliativos](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=304200) | XVI/R/368 | author | assisted dying |
+| 4 Oct 2024 | [Garante que são remuneradas as faltas justificadas para assistência a familiares em cuidados paliativos](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=304198) | XVI/J/315 | author | assisted dying |
+| 27 Sep 2024 | [Alarga o âmbito da consulta de planeamento familiar, que passa a abranger a saúde sexual e reprodutiva, da puberdade à menopausa e andropau…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=294139) | XVI/J/287 | author | abortion |
+| 13 Sep 2024 | [Recomenda ao Governo a criação de um Plano Nacional de Apoio à Fertilidade](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284048) | XVI/R/277 | author | surrogacy and embryology |
+| 13 Sep 2024 | [Alarga os períodos de gozo da licença parental e revê a majoração das remunerações de referência para atribuição do subsídio parental inici…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284047) | XVI/J/249 | author | marriage and family |
+| 13 Sep 2024 | [Alarga os períodos de gozo da licença parental inicial, da licença parental exclusiva do pai, da licença parental em caso de deficiência da…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284046) | XVI/J/248 | author | marriage and family |
+| 22 Aug 2024 | [Recomenda ao Governo que condene a aprovação de legislação anti-LGBTI+ na Bulgária e que desenvolva esforços junto da Comissão Europeia e C…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=283999) | XVI/R/254 | author | sex-based rights |
 
-## Committees and groups (20)
+1 earlier item(s) are in the store.
+
+## Committees and groups (19)
 
 - **Committees:** Comissão da Reforma do Estado e Poder Local (Suplente, since 26 June 2025); Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias (CGP, since 26 June 2025); Comissão de Assuntos Europeus (Suplente, since 26 June 2025); Comissão de Infraestruturas, Mobilidade e Habitação (Suplente, since 26 June 2025); Comissão de Saúde (CGP, since 13 April 2026); Comissão de Transparência e Estatuto dos Deputados (CGP, since 26 June 2025); Subcomissão para a Igualdade e Não Discriminação (Efetivo, since 26 September 2025); Subcomissão para a Reinserção Social e Assuntos Prisionais (Efetivo, since 26 September 2025).
 - **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Moçambique (Membro, since 19 December 2025).
 - **Inquiries:** Comissão Parlamentar de Inquérito ao Instituto Nacional de Emergência Médica, I.P. (CGP, since 18 September 2025); Comissão Parlamentar de Inquérito para avaliação da intervenção de Luís Neves enquanto diretor da Polícia Judiciária durante todos os seus mandatos (2018-2026) e eventual responsabilidade de membros do Governo que o nomearam e tutelaram (CGP, since 14 October 2026).
-- **Other bodies:** Grupo de Trabalho - Audição de Peticionários e Audiências (Efetivo, since 9 July 2025); Grupo de Trabalho - Audiências (Efetivo, since 2 July 2025); Grupo de Trabalho - Criação da Carreira de Medicina Dentária no SNS (Efetivo, since 29 April 2026); Grupo de Trabalho - Júri do Prémio Mário Soares 2026 (Efetivo, since 18 March 2026); Grupo de Trabalho - Registo de Interesses (Efetivo, since 8 July 2025); Grupo de Trabalho - Saúde Sexual e Reprodutiva (Efetivo, since 17 September 2025); Grupo de Trabalho para a análise e acompanhamento das iniciativas no âmbito do Código do Direito de Autor e Direitos Conexos que incidem na reprodução de partituras musicais (Suplente, since 13 January 2026); Grupo de Trabalho para a Implementação da Lei n.º 5-A 2026, de 28 de janeiro - Representação de Interesses (Efetivo, since 12 March 2026); GT - Júri do Prémio Direitos Humanos 2026 (Efetivo, since 9 June 2026).
+- **Other bodies:** Grupo de Trabalho - Audição de Peticionários e Audiências (Efetivo, since 9 July 2025); Grupo de Trabalho - Audiências (Efetivo, since 2 July 2025); Grupo de Trabalho - Criação da Carreira de Medicina Dentária no SNS (Efetivo, since 29 April 2026); Grupo de Trabalho - Pagamento dos retroativos aos enfermeiros (Efetivo, since 21 October 2026); Grupo de Trabalho - Registo de Interesses (Efetivo, since 8 July 2025); Grupo de Trabalho - Saúde Sexual e Reprodutiva (Efetivo, since 17 September 2025); Grupo de Trabalho para a análise e acompanhamento das iniciativas no âmbito do Código do Direito de Autor e Direitos Conexos que incidem na reprodução de partituras musicais (Suplente, since 13 January 2026); Grupo de Trabalho para a Implementação da Lei n.º 5-A 2026, de 28 de janeiro - Representação de Interesses (Efetivo, since 12 March 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

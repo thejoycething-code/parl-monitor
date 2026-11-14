@@ -9,10 +9,11 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 
 ## Length of service
 
-- **Periods:** 25 October 2025 to ? (Assembleia da República; legislature XVII; PSD)
+- **Last period ended:** 25 October 2026
+- **Periods:** 25 October 2025 to 25 October 2026 (Assembleia da República; legislature XVII; PSD)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PSD (3 June 2025 to 16 October 2026).
+Group spells, as the source dates them: PSD (3 June 2025 to 13 November 2026).
 
 ## 5CA placement
 

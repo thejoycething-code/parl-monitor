@@ -12,7 +12,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Serving since:** 3 June 2025 (Assembleia da República; legislature XVII; CH; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: CH (26 March 2024 to 16 October 2026).
+Group spells, as the source dates them: CH (26 March 2024 to 13 November 2026).
 
 ## 5CA placement
 
@@ -82,12 +82,12 @@ The latest 20:
 | 4 Jul 2025 | [Pela garantia de proteção à mulher grávida e ao nascituro em todas as fases e circunstâncias e o reforço de redes de apoio e cuidados](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315264) | XVII/J/88 | author | abortion, **watched** |
 | 4 Jul 2025 | [Procede à criação de Centros de Nascimento para reforçar o direito das mulheres grávidas à escolha do local de nascimento](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315263) | XVII/J/87 | author | abortion |
 
-## Committees and groups (7)
+## Committees and groups (8)
 
 - **Committees:** Comissão de Saúde (Efetivo, since 26 June 2025); Comissão de Trabalho, Segurança Social e Inclusão (Suplente, since 26 June 2025).
 - **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Japão (Membro, since 19 December 2025).
 - **Inquiries:** Comissão Parlamentar de Inquérito ao Instituto Nacional de Emergência Médica, I.P. (Efetivo, since 18 September 2025).
-- **Other bodies:** Grupo de Trabalho - Audiências (Efetivo, since 2 July 2025); Grupo de Trabalho - Inclusão e Direitos das Pessoas com Deficiência (Efetivo, since 13 May 2026); Grupo de Trabalho - Saúde Sexual e Reprodutiva (Coordenador, since 17 September 2025).
+- **Other bodies:** Grupo de Trabalho - Audiências (Efetivo, since 2 July 2025); Grupo de Trabalho - Inclusão e Direitos das Pessoas com Deficiência (Efetivo, since 13 May 2026); Grupo de Trabalho - Pagamento dos retroativos aos enfermeiros (Efetivo, since 21 October 2026); Grupo de Trabalho - Saúde Sexual e Reprodutiva (Coordenador, since 17 September 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Earlier periods:** 26 October 2019 to 26 October 2019 (legislature XIV; PS)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PS (25 October 2019 to 16 October 2026).
+Group spells, as the source dates them: PS (25 October 2019 to 13 November 2026).
 
 ## 5CA placement
 
@@ -26,10 +26,10 @@ Group spells, as the source dates them: PS (25 October 2019 to 16 October 2026).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (74)
+## Votes on our ground (143)
 
-DERIVED positions (74, from the group's vote, X5; not recorded per member): “A Favor” 34, “Abstenção” 23, “Contra” 17.
-By area (every vote): abortion: “Contra” 2; assisted dying: “Abstenção” 8, “A Favor” 5; gender medicine and children: “Contra” 1; sex-based rights: “A Favor” 3, “Contra” 2; parental rights and education: “A Favor” 6, “Abstenção” 4; free speech and civil liberties: “Contra” 5, “A Favor” 3, “Abstenção” 2; religious freedom: “A Favor” 5, “Contra” 2, “Abstenção” 1; marriage and family: “Abstenção” 7, “Contra” 5, “A Favor” 4; surrogacy and embryology: “A Favor” 2, “Abstenção” 1; prostitution and trafficking: “A Favor” 7.
+DERIVED positions (143, from the group's vote, X5; not recorded per member): “A Favor” 71, “Abstenção” 42, “Contra” 30.
+By area (every vote): abortion: “A Favor” 10, “Contra” 5, “Abstenção” 4; assisted dying: “Abstenção” 14, “A Favor” 9, “Contra” 2; gender medicine and children: “Contra” 1; sex-based rights: “A Favor” 4, “Contra” 3; parental rights and education: “A Favor” 9, “Abstenção” 5, “Contra” 4; free speech and civil liberties: “Contra” 6, “A Favor” 3, “Abstenção” 2; religious freedom: “A Favor” 7, “Contra” 3, “Abstenção” 2; marriage and family: “A Favor” 13, “Abstenção” 13, “Contra” 6; surrogacy and embryology: “A Favor” 11, “Abstenção” 2, “Contra” 1; prostitution and trafficking: “A Favor” 13.
 
 The latest 20:
 
@@ -56,22 +56,25 @@ The latest 20:
 | 25 Jun 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o desenvolvimento de uma Estratégia Nacional para a Natalidade nas áreas da fiscalidade e…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356927) · bill's areas | marriage and family |
 | 19 Jun 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Aumenta para 1,5% a consignação de IRS às entidades de utilidade pública, ambientais e religiosas](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356907) · bill's areas | religious freedom |
 
-54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+123 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (6)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 13 Feb 2026 | [Reforço da Rede Nacional de Cuidados Paliativos, assegurando uma resposta integrada ao longo do ciclo de vida](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356166) | XVII/R/601 | author | assisted dying |
 | 13 Feb 2026 | [Recomenda ao Governo a valorização dos Cuidados Paliativos Comunitários](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356165) | XVII/R/600 | author | assisted dying |
 | 11 Dec 2025 | [Recomenda a criação de um Projeto-Piloto de Literacia em Fertilidade e Parentalidade](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315860) | XVII/R/422 | author | marriage and family, surrogacy and embryology |
+| 27 Sep 2024 | [Pela garantia e promoção dos direitos sexuais e reprodutivos ao longo da vida, incluindo na menopausa](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=294142) | XVI/R/330 | author | abortion |
+| 17 Sep 2024 | [Procede à 3.ª Alteração à Lei n.º 16/2007, de 17 de abril alterando alguns dos requisitos para a realização da interrupção voluntária da gr…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284083) | XVI/J/264 | author | abortion, religious freedom, **watched** |
+| 13 Sep 2024 | [Recomenda ao Governo que proceda à conclusão do processo de regulamentação das disposições legais que permitem o acesso à gestação de subst…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284072) | XVI/R/290 | author | assisted dying, surrogacy and embryology, **watched** |
 
-## Committees and groups (8)
+## Committees and groups (9)
 
 - **Committees:** Comissão de Defesa Nacional (Suplente, since 26 June 2025); Comissão de Educação e Ciência (Suplente, since 26 June 2025); Comissão de Saúde (Efetivo, since 26 June 2025).
 - **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Índia (Presidente, since 19 December 2025).
 - **Inquiries:** Comissão Parlamentar de Inquérito ao Instituto Nacional de Emergência Médica, I.P. (Suplente, since 18 September 2025).
-- **Other bodies:** Grupo de Trabalho - Criação da Carreira de Medicina Dentária no SNS (Efetivo, since 29 April 2026); Grupo de Trabalho - Saúde Sexual e Reprodutiva (Suplente, since 17 September 2025); Grupo de Trabalho para Acompanhamento dos Antigos Combatentes e Deficientes das Forças Armadas (Efetivo, since 16 July 2025).
+- **Other bodies:** Grupo de Trabalho - Criação da Carreira de Medicina Dentária no SNS (Efetivo, since 29 April 2026); Grupo de Trabalho - Pagamento dos retroativos aos enfermeiros (Efetivo, since 21 October 2026); Grupo de Trabalho - Saúde Sexual e Reprodutiva (Suplente, since 17 September 2025); Grupo de Trabalho para Acompanhamento dos Antigos Combatentes e Deficientes das Forças Armadas (Efetivo, since 16 July 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

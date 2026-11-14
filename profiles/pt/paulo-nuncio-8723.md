@@ -12,7 +12,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Serving since:** 26 March 2024 (Assembleia da República; legislature XVI, XVII; CDS-PP; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: CDS-PP (26 March 2024 to 16 October 2026).
+Group spells, as the source dates them: CDS-PP (26 March 2024 to 13 November 2026).
 
 ## 5CA placement
 
@@ -24,10 +24,10 @@ Group spells, as the source dates them: CDS-PP (26 March 2024 to 16 October 2026
 - surrogacy and embryology (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (74)
+## Votes on our ground (143)
 
-DERIVED positions (74, from the group's vote, X5; not recorded per member): “A Favor” 34, “Abstenção” 20, “Contra” 20.
-By area (every vote): abortion: “A Favor” 1, “Abstenção” 1; assisted dying: “A Favor” 8, “Abstenção” 4, “Contra” 1; gender medicine and children: “A Favor” 1; sex-based rights: “Contra” 3, “A Favor” 2; parental rights and education: “A Favor” 6, “Contra” 3, “Abstenção” 1; free speech and civil liberties: “Abstenção” 5, “A Favor” 4, “Contra” 1; religious freedom: “A Favor” 3, “Abstenção” 3, “Contra” 2; marriage and family: “Contra” 8, “A Favor” 5, “Abstenção” 3; surrogacy and embryology: “Contra” 2, “A Favor” 1; prostitution and trafficking: “A Favor” 3, “Abstenção” 3, “Contra” 1.
+DERIVED positions (143, from the group's vote, X5; not recorded per member): “Contra” 55, “A Favor” 54, “Abstenção” 34.
+By area (every vote): abortion: “Contra” 13, “A Favor” 5, “Abstenção” 1; assisted dying: “A Favor” 11, “Abstenção” 10, “Contra” 4; gender medicine and children: “A Favor” 1; sex-based rights: “A Favor” 3, “Contra” 3, “Abstenção” 1; parental rights and education: “A Favor” 11, “Contra” 6, “Abstenção” 1; free speech and civil liberties: “Abstenção” 5, “A Favor” 4, “Contra” 2; religious freedom: “A Favor” 4, “Abstenção” 4, “Contra” 4; marriage and family: “Contra” 20, “A Favor” 8, “Abstenção” 4; surrogacy and embryology: “A Favor” 6, “Contra” 5, “Abstenção” 3; prostitution and trafficking: “Abstenção” 5, “A Favor” 4, “Contra” 4.
 
 The latest 20:
 
@@ -54,9 +54,9 @@ The latest 20:
 | 25 Jun 2026 | A Favor (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o desenvolvimento de uma Estratégia Nacional para a Natalidade nas áreas da fiscalidade e…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356927) · bill's areas | marriage and family |
 | 19 Jun 2026 | Abstenção (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Aumenta para 1,5% a consignação de IRS às entidades de utilidade pública, ambientais e religiosas](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356907) · bill's areas | religious freedom |
 
-54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+123 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (7)
+## Bills and items on our ground they authored or introduced (14)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -67,6 +67,13 @@ The latest 20:
 | 2 Feb 2026 | [Recomenda o reforço da rede de cuidados paliativos pediátricos](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356064) | XVII/R/539 | author | assisted dying |
 | 16 Jun 2025 | [Recomenda ao Governo a revisão do conteúdo da disciplina de Cidadania e Desenvolvimento, libertando-a de amarras e agendas ideológicas, e a…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315094) | XVII/R/35 | author | parental rights and education, **watched** |
 | 12 Jun 2025 | [Recomenda ao Governo a atualização do valor de apoio financeiro por turma e por ano para os contratos de associação, cooperação e patrocíni…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315083) | XVII/R/26 | author | parental rights and education |
+| 10 Mar 2025 | [Recomenda ao Governo o reforço das medidas fiscais e de segurança social que incentivem a natalidade, através de vantagens para famílias nu…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314994) | XVI/R/817 | author | marriage and family |
+| 10 Mar 2025 | [Recomenda ao Governo o desenvolvimento de uma Estratégia Nacional para a Natalidade](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314987) | XVI/R/810 | author | marriage and family |
+| 7 Mar 2025 | [Recomenda ao Governo a atualização do valor de apoio financeiro por turma e por ano para os contratos de associação, cooperação e patrocínio](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314971) | XVI/R/799 | author | parental rights and education |
+| 24 Jan 2025 | [Recomenda ao Governo que reveja o conteúdo da disciplina de Cidadania e Desenvolvimento e retire o seu conteúdo ideológico](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314646) | XVI/R/611 | author | parental rights and education, **watched** |
+| 3 Jan 2025 | [Altera a Lei 16/2007, de 17 de abril, densificando o acesso à informação relevante das grávidas para a formação de uma decisão livre, consc…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314472) | XVI/J/408 | author | abortion, religious freedom, **watched** |
+| 4 Oct 2024 | [Recomenda ao Governo que estenda as medidas de Ação Social Escolar aos alunos carenciados que frequentam o Ensino Particular e Cooperativo](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=304196) | XVI/R/367 | author | parental rights and education |
+| 18 Sep 2024 | [Recomenda o reforço da oferta de cuidados paliativos](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284088) | XVI/R/298 | author | assisted dying |
 
 ## Committees and groups (24)
 

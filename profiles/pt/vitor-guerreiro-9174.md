@@ -12,7 +12,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Serving since:** 2 March 2026 (Assembleia da República; legislature XVII; PS; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PS (3 June 2025 to 16 October 2026).
+Group spells, as the source dates them: PS (3 June 2025 to 13 November 2026).
 
 ## 5CA placement
 
@@ -62,11 +62,11 @@ The latest 20:
 |---|---|---|---|---|
 | 18 Sep 2026 | [Recomenda ao Governo que reforce a indução profissional e o trabalho em equipas pedagógicas, no ensino público e no ensino particular e coo…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377256) | XVII/R/1265 | author | parental rights and education |
 
-## Committees and groups (6)
+## Committees and groups (7)
 
 - **Committees:** Comissão da Reforma do Estado e Poder Local (Efetivo, since 4 March 2026); Comissão de Economia e Coesão Territorial (Suplente, since 4 March 2026); Comissão de Educação e Ciência (Efetivo, since 16 July 2026); Comissão de Saúde (Suplente, since 4 March 2026).
 - **Inquiries:** Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais (Efetivo, since 29 May 2026).
-- **Other bodies:** Grupo de Trabalho - Criação, modificação e extinção de Freguesias (Efetivo, since 24 March 2026).
+- **Other bodies:** Grupo de Trabalho - Criação, modificação e extinção de Freguesias (Efetivo, since 24 March 2026); Grupo de Trabalho - Pagamento dos retroativos aos enfermeiros (Efetivo, since 21 October 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

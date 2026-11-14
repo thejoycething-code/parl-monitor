@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Earlier periods:** 1 July 2014 to 22 October 2015 (legislature XII; PSD)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PSD (20 June 2011 to 22 October 2015); CH (26 March 2024 to 16 October 2026).
+Group spells, as the source dates them: PSD (20 June 2011 to 22 October 2015); CH (26 March 2024 to 13 November 2026).
 
 ## 5CA placement
 
@@ -26,10 +26,10 @@ Group spells, as the source dates them: PSD (20 June 2011 to 22 October 2015); C
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (74)
+## Votes on our ground (225)
 
-DERIVED positions (74, from the group's vote, X5; not recorded per member): “A Favor” 49, “Abstenção” 16, “Contra” 9.
-By area (every vote): abortion: “A Favor” 2; assisted dying: “A Favor” 13; gender medicine and children: “A Favor” 1; sex-based rights: “Contra” 3, “A Favor” 2; parental rights and education: “A Favor” 7, “Abstenção” 3; free speech and civil liberties: “A Favor” 6, “Contra” 4; religious freedom: “A Favor” 5, “Contra” 2, “Abstenção” 1; marriage and family: “A Favor” 9, “Abstenção” 6, “Contra” 1; surrogacy and embryology: “A Favor” 2, “Abstenção” 1; prostitution and trafficking: “Abstenção” 5, “A Favor” 2.
+DERIVED positions (225, from the group's vote, X5; not recorded per member): “A Favor” 147, “Contra” 44, “Abstenção” 34.
+By area (every vote): abortion: “A Favor” 18, “Contra” 12, “Abstenção” 2; assisted dying: “A Favor” 21, “Abstenção” 3, “Contra” 1; gender medicine and children: “A Favor” 1; sex-based rights: “A Favor” 9, “Contra” 5, “Abstenção” 1; parental rights and education: “A Favor” 21, “Contra” 10, “Abstenção” 4; free speech and civil liberties: “A Favor” 7, “Contra” 4; religious freedom: “A Favor” 7, “Contra” 4, “Abstenção” 1; marriage and family: “A Favor” 34, “Abstenção” 13, “Contra” 5; surrogacy and embryology: “A Favor” 15, “Contra” 6, “Abstenção” 2; prostitution and trafficking: “A Favor” 18, “Abstenção” 9, “Contra” 1.
 
 The latest 20:
 
@@ -56,7 +56,7 @@ The latest 20:
 | 25 Jun 2026 | A Favor (DERIVED) | CH (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o desenvolvimento de uma Estratégia Nacional para a Natalidade nas áreas da fiscalidade e…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356927) · bill's areas | marriage and family |
 | 19 Jun 2026 | A Favor (DERIVED) | CH (group's vote on the day, X5) | [Votação na generalidade; on: Aumenta para 1,5% a consignação de IRS às entidades de utilidade pública, ambientais e religiosas](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356907) · bill's areas | religious freedom |
 
-54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+205 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (18)
 

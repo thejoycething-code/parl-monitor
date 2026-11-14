@@ -12,7 +12,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Serving since:** 3 November 2025 (Assembleia da República; legislature XVII; PSD; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PSD (29 March 2022 to 16 October 2026).
+Group spells, as the source dates them: PSD (29 March 2022 to 13 November 2026).
 
 ## 5CA placement
 
