@@ -243,7 +243,10 @@ class WrapperPhaseTests(unittest.TestCase):
             h.write(script)
         e = {k: v for k, v in os.environ.items() if k not in ("JUDGE_PHASE", "JUDGE_STAGE")}
         e.update(env)
-        return subprocess.run(["bash", "-c", open(path).read().replace('bash "$0"', 'bash ' + self.child)],
+        # The block's own "$0" is the wrapper's path (WRAPPER, else a file
+        # outside any clone); its score-phase run goes to the stand-in.
+        src = open(path).read().replace('bash "$0"', 'bash ' + self.child)
+        return subprocess.run(["bash", "-c", src, env.get("WRAPPER", path)],
                               capture_output=True, text=True, env=e, timeout=30).stdout
 
     def test_a_marked_job_scores_first_then_saves_under_a_short_clock(self):
@@ -269,6 +272,20 @@ class WrapperPhaseTests(unittest.TestCase):
         out = self.run_block("judge", HOLD_LOCK="1")
         self.assertNotIn("CHILD", out)
         self.assertIn("AFTER phase= timeout=5400", out)
+
+    def test_the_mark_is_read_from_the_wrappers_own_clone_too(self):
+        # the writers' clone is stale (no mark); the wrapper runs from a newer clone
+        with open(os.path.join(self.clone, "jobs", "judge.sh"), "w") as h:
+            h.write("#!/bin/bash\n")
+        newer = os.path.join(self.runner, "judge")
+        os.makedirs(os.path.join(newer, "jobs"))
+        os.makedirs(os.path.join(newer, "tools"))
+        with open(os.path.join(newer, "jobs", "judge.sh"), "w") as h:
+            h.write("#!/bin/bash\n" + WiringTests.MARK + "\n")
+        out = self.run_block("judge")
+        self.assertNotIn("CHILD", out)                       # $0 is not in the newer clone
+        out = self.run_block("judge", WRAPPER=os.path.join(newer, "tools", "mini_run.sh"))
+        self.assertIn("CHILD judge phase=score", out)
 
     def test_an_unmarked_job_or_the_switch_off_runs_as_before(self):
         for job, env in (("weekly", {}), ("judge", {"MINI_JUDGE_SPLIT": "0"})):

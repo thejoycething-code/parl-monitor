@@ -100,12 +100,17 @@ fi
 # queues stay staged, the next score phase replays them onto its copy so
 # they are not scored twice, and the next save applies them.
 # MINI_JUDGE_SPLIT=0 runs the job the old way, all under the writers' lock.
+# The mark is read from the writers' clone OR from the clone this wrapper was
+# started from: the writers' clone only moves when a job takes the lock, so a
+# judge started from an up-to-date ~/runner/judge splits at once even while a
+# long backfill holds the lock (14 November 2026).
 # A run that ALREADY holds the writers' lock (an older wrapper took it and
 # step 2 re-ran this one) does not split: scoring now would hold the lock for
 # hours, so it runs the old way, one pass, and the next run splits.
 if [ -z "${LOCK_SUFFIX:-}" ] && [ "${MINI_JUDGE_SPLIT:-1}" != 0 ] &&
    [ "$(cat "$LOCK/pid" 2>/dev/null)" != "$$" ] &&
-   grep -q '^# mini_run: score-outside-lock' "$CLONE/jobs/$JOB.sh" 2>/dev/null; then
+   grep -qs '^# mini_run: score-outside-lock' "$CLONE/jobs/$JOB.sh" \
+     "$(cd "$(dirname "$0")/.." 2>/dev/null && pwd)/jobs/$JOB.sh"; then
   export JUDGE_STAGE="$RUNNER/judge-stage/$JOB"
   mkdir -p "$JUDGE_STAGE"
   case "${JUDGE_PHASE:-}" in
