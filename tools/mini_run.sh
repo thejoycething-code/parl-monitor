@@ -415,6 +415,23 @@ if [ "${COLLECT_PHASE:-}" = collect ] && [ -n "${WRITERS_CLONE:-}" ]; then
       && echo "  data/$d starts as a clone of the writers' copy" \
       || { rm -rf "$CLONE/data/$d"; echo "  data/$d: no APFS clone here; the pull fetches it"; }
   done
+  # The store too, as a copy-on-write clone (second trial, 14 November 2026:
+  # a lane's own 2.7 GB store took free disk to the 15 GB floor while two
+  # lanes collected). A clone costs only the pages the job changes. The pull
+  # (db_state --pull, below) keeps it only if its bytes hash to the
+  # published store, so a clone taken while a writer had the store half
+  # changed, or changed and not yet published, is replaced as before.
+  rm -f "$CLONE/data/parl-monitor.db" "$CLONE/data/parl-monitor.db-wal" "$CLONE/data/parl-monitor.db-shm"
+  if [ -f "$WRITERS_CLONE/data/parl-monitor.db" ] && [ ! -e "$WRITERS_CLONE/data/parl-monitor.db-wal" ] && [ ! -e "$WRITERS_CLONE/data/parl-monitor.db-journal" ]; then
+    if cp -c "$WRITERS_CLONE/data/parl-monitor.db" "$CLONE/data/parl-monitor.db" 2>/dev/null; then
+      for f in .store-pulled .store-local.json; do
+        [ -f "$WRITERS_CLONE/data/$f" ] && cp "$WRITERS_CLONE/data/$f" "$CLONE/data/$f"
+      done
+      echo "  store starts as a clone of the writers' copy (kept only if it is the published one)"
+    else
+      rm -f "$CLONE/data/parl-monitor.db"
+    fi
+  fi
 fi
 cd "$CLONE" || fail "no runner clone at $CLONE"
 git rebase --abort >/dev/null 2>&1

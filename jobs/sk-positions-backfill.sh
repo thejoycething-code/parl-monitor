@@ -37,6 +37,10 @@
 # (tools/sk_positions_mirror.py). Off unless set: the mirror declares no
 # licence, and running it is Chris's call. One run fills the 2,283 the mirror
 # has in about a minute; the 22 block votes it lacks stay one gap.
+# Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c, 14 November
+# 2026): in a lane of its own, on a copy of the store; the lock only to merge
+# and publish (tools/collect_save.sh). MINI_COLLECT=0 runs it the old way.
+# mini_run: collect-outside-lock
 set -eo pipefail
 cd "$(dirname "$0")/.."
 # Its own heartbeat, never the weekly's (tools/coverage.py ON_DEMAND).

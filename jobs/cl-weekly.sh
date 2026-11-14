@@ -18,6 +18,10 @@
 # it. Any other failure publishes NOTHING and exits non-zero: the next run
 # re-reads whatever this one missed (the Cámara pull resumes from the store).
 # mini_run: commit profiles briefs
+# Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c, 14 November
+# 2026): in a lane of its own, on a copy of the store; the lock only to merge
+# and publish (tools/collect_save.sh). MINI_COLLECT=0 runs it the old way.
+# mini_run: collect-outside-lock
 set -eo pipefail
 cd "$(dirname "$0")/.."
 # The heartbeat (source_runs, stamped when the store is published) is keyed on the
