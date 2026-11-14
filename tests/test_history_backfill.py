@@ -185,6 +185,28 @@ class RunTests(unittest.TestCase):
         self.assertEqual(r2.calls, [])
         self.assertIn("done back to its earliest period", self.out[-1])
 
+    def test_a_waiting_scheduled_job_stops_the_run_between_periods(self):
+        # 14 November 2026: Brazil 2019 ended and the run went on to 2015
+        # while the edition publish waited. The run asks before each period.
+        import tempfile as _tf
+        from unittest import mock
+        from src import drain
+        qdir = _tf.mkdtemp()
+        self.addCleanup(__import__("shutil").rmtree, qdir, True)
+        flag = os.path.join(qdir, "flag")
+        sleeper = __import__("subprocess").Popen(["sleep", "30"])
+        self.addCleanup(sleeper.wait)
+        self.addCleanup(sleeper.kill)
+        with open(os.path.join(qdir, "%017d-%d" % (1, sleeper.pid)), "w") as h:
+            h.write("edition-publish\n")
+        env = {"MINI_YIELD_QUEUE": qdir, "MINI_YIELD_FLAG": flag, "MINI_YIELD_AFTER": "0"}
+        r = Runner([(0, "8 sittings read\n")] * 4)
+        with mock.patch.dict(os.environ, env), mock.patch.dict(drain._yield, {"at": None, "who": None}):
+            self.assertEqual(self.run_(r), hb.EXIT_OK)
+        self.assertEqual(len(r.calls), 1)
+        self.assertTrue(any("stopped before t8: yielded the lock" in line for line in self.out))
+        self.assertEqual(open(flag).read().strip(), "edition-publish")
+
     def test_a_collector_stopped_by_its_budget_is_partial_and_ends_the_run(self):
         r = Runner([(0, "  time budget (900s) reached after 40 votes; the rest drains on later "
                         "runs -- disclosed, not silent\n")])
