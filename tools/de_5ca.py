@@ -454,6 +454,9 @@ def build_rows(sitting, ev, today):
                                          kinds=("speech", "question"))
         champ = champ or stance.opponent_tag(col, [e for e in items if not e["earlier"]],
                                              kinds=("speech", "question"))
+        shift = stance.shift_note(stance._votes_of(items))
+        if shift:
+            champ = shift + (" | " + champ if champ else "")
         if champ:
             note = champ + (" | " + note if note else "")
         party = (r["party"] or "").replace("\xad", "")

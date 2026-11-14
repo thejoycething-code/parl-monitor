@@ -264,6 +264,9 @@ def build_rows(conn, area, entries, motion_entries=None, automatic=None):
                                "sides -- read the acts, not the column")
         if champ:
             comments.insert(0, champ)
+        shift = stance.shift_note(stance._votes_of(rec["scored"]))
+        if shift:
+            comments.insert(0, shift)
         if decided:
             based = stance.based_on(
                 {"vote": "vote", "motion": "edm",

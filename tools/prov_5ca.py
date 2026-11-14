@@ -284,6 +284,9 @@ def build_rows(conn, prov, area, entries, bill_entries, amendments=None, party_c
         champ = champ or stance.opponent_tag(column, r["scored"])
         if champ:
             comments.insert(0, champ)
+        shift = stance.shift_note(stance._votes_of(r["scored"]))
+        if shift:
+            comments.insert(0, shift)
         if column == "++" and latest is not None:
             got = votes[latest["division_key"]].get(key, (None,))[0]
             if got not in DIRECTIONAL and resolver.term_for(key, latest["date"], latest["legislature"]):

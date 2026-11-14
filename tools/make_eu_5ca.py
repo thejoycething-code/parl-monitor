@@ -199,6 +199,9 @@ def placements(conn, divisions, automatic=(), reads=None):
         # three speech readings of their own with us, besides the votes.
         col, champ = stance.champion_cap(col, (reads or {}).get(pid) or [])
         champ = champ or stance.opponent_tag(col, (reads or {}).get(pid) or [])
+        shift = stance.shift_note(stance._votes_of(scored))
+        if shift:
+            notes.insert(0, shift)
         if champ:
             notes.insert(0, champ)
         if col == "++":

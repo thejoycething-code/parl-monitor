@@ -915,6 +915,44 @@ def mixed_note(n_with, n_against, column):
                 n_with, "" if n_with == 1 else "s", n_against, how))
 
 
+def shift_note(votes):
+    """SHIFTING flag, or None (Chris, 14 November 2026: "flag if someone is
+    showing signs of changing position but keep the weighting"). `votes`:
+    [(value, date, ...)] directional votes only. Raised when the member's most
+    recent vote went the other way from most of their earlier votes. A flag
+    only: the column still follows the majority."""
+    real = [v for v in votes if v[0]]
+    if len(real) < 2:
+        return None
+    real.sort(key=lambda v: v[1] or "")
+    latest, earlier = real[-1], real[:-1]
+    n_with = sum(1 for v in earlier if v[0] > 0)
+    n_against = len(earlier) - n_with
+    side = 1 if latest[0] > 0 else -1
+    if (side > 0 and n_against > n_with) or (side < 0 and n_with > n_against):
+        return ("SHIFTING? their most recent vote ({0}) went {1} us, after {2} of {3} earlier "
+                "vote{4} {5}; the column still follows the whole record".format(
+                    (latest[1] or "")[:10], "with" if side > 0 else "against",
+                    n_against if side > 0 else n_with, len(earlier),
+                    "" if len(earlier) == 1 else "s", "against" if side > 0 else "with"))
+    return None
+
+
+def _votes_of(items, kinds=MIXED_VOTE_KINDS):
+    """[(value, date)] of the votes among tuples, dicts or sqlite rows."""
+    out = []
+    for s in items or ():
+        if hasattr(s, "keys"):
+            keys = s.keys()
+            value = s["value"] if "value" in keys else s["stance"] if "stance" in keys else None
+            kind, date = (s["kind"] if "kind" in keys else None), (s["date"] if "date" in keys else "")
+        else:
+            value, date, kind = s[0], s[1], (s[3] if len(s) > 3 else "vote")
+        if kind in kinds and value:
+            out.append((value, date))
+    return out
+
+
 def place_mixed(column, best, scored, kinds=MIXED_VOTE_KINDS):
     """Apply the mixed-record rule to a (column, deciding item) placement over
     [(value, date, line, kind)] items -> (column, deciding item, note or None).
@@ -1125,6 +1163,56 @@ def wavering(column, evs, majority, today=None):
     return (flag, "; ".join(why))
 
 
+# ABSENCE FLAG (Chris, 14 November 2026: "An absence should add a flag").
+# Commons sheets: a sitting MP who held their seat on the date of one of the
+# area's ABSENCE_KEY_VOTES most recent directional KEY divisions this Parliament
+# and cast no vote on it gets an ABSENT note. The column never changes.
+ABSENCE_KEY_VOTES = 2
+ABSENCE_SINCE = "2024-07-04"     # the July 2024 general election
+ABSENCE_MIN_TURNOUT = 400         # of 650: a division most of the House turned out for
+
+
+def absence_notes(conn, area_events, members, since=ABSENCE_SINCE, n=ABSENCE_KEY_VOTES,
+                  min_turnout=None):
+    """{member_id: "ABSENT ..."} over the Commons divisions in `area_events`
+    ({member_id: [rows]}: every member's events on the area)."""
+    if min_turnout is None:
+        min_turnout = ABSENCE_MIN_TURNOUT
+    divs, voters = {}, {}
+    for mid, evs in area_events.items():
+        for r in evs:
+            if r["kind"] != "vote" or not (r["ref"] or "").startswith("div:c"):
+                continue
+            base = r["ref"].rsplit(":", 1)[0]
+            voters.setdefault(base, set()).add(mid)
+            if r["stance"] and (r["date"] or "") >= since:
+                line = re.sub(r"^Voted (Aye|No): ", "", r["line"] or "")
+                divs[base] = (r["date"], line)
+    # KEY votes: the big ones, where at least ABSENCE_MIN_TURNOUT members
+    # voted (a late-night amendment with 150 voters says little about one
+    # member's absence).
+    divs = {b: v for b, v in divs.items() if len(voters.get(b, ())) >= min_turnout}
+    key = sorted(divs.items(), key=lambda kv: kv[1][0], reverse=True)[:n]
+    if not key:
+        return {}
+    served = {}
+    try:
+        for mid, started, ended in conn.execute(
+                "SELECT member_id, started, ended FROM member_service"):
+            served.setdefault(mid, []).append((started or "", ended or "9999"))
+    except sqlite3.Error:
+        return {}
+    out = {}
+    for mid in members:
+        missed = [(d, line) for base, (d, line) in key
+                  if mid not in voters.get(base, ())
+                  and any(s <= d <= e for s, e in served.get(mid, ()))]
+        if missed:
+            out[mid] = "ABSENT: cast no vote on {0}".format("; ".join(
+                "{0} ({1})".format(line[:70], d[:10]) for d, line in missed))
+    return out
+
+
 def suggest_rows(conn, area, full_roster=False, overrides_cfg=None,
                  house="Commons", as_at=None):
     """5CA Plan rows for `area`, strongest evidence first.
@@ -1177,7 +1265,11 @@ def suggest_rows(conn, area, full_roster=False, overrides_cfg=None,
         flag = "current_peer" if house == "Lords" else "current_mp"
         roster = {r["id"]: r for r in conn.execute(
             "SELECT id, name, party, seat FROM members WHERE {0} = 1".format(flag))}
+        all_events = per_member
         per_member = {mid: evs for mid, evs in per_member.items() if mid in roster}
+        absent = absence_notes(conn, all_events, roster) if house == "Commons" else {}
+    else:
+        absent = {}
 
     out = []
     targets = campaign_targets(conn)
@@ -1208,6 +1300,9 @@ def suggest_rows(conn, area, full_roster=False, overrides_cfg=None,
             best = best if mixed[0] == "0" else next(r for r in evs if r["kind"] == "vote" and r["stance"] == mixed[1][0]
                         and r["date"] == mixed[1][1])
             cap_notes = [mixed_note(mixed[2], mixed[3], mixed[0])] + cap_notes
+            shift = shift_note([(r["stance"], r["date"]) for r in evs if r["kind"] == "vote"])
+            if shift:
+                cap_notes = [shift] + cap_notes
         elif champions is not None:
             stance, champ_note = champion_test(stance, evs, area, offices.get(mid),
                                                int(champions.get("min_acts", CHAMPION_MIN_ACTS)))
@@ -1223,6 +1318,8 @@ def suggest_rows(conn, area, full_roster=False, overrides_cfg=None,
                 best = floor[2]
             stance = floor[0]
             cap_notes = [floor[1]] if floor[1] else []
+        if absent.get(mid):
+            cap_notes = cap_notes + [absent[mid]]
         if champions is not None:
             opp = opponent_tag(stance_to_column(stance), evs, CHAMPION_ACT_KINDS,
                                int(champions.get("min_acts", CHAMPION_MIN_ACTS)),
@@ -1300,7 +1397,8 @@ def suggest_rows(conn, area, full_roster=False, overrides_cfg=None,
             "n_events": 0,
             "confidence": None,
             "confidence_why": None,
-            "comments": "No recorded activity on this area (ledger from 2026-02-03)",
+            "comments": " | ".join(([absent[mid]] if absent.get(mid) else []) +
+                                   ["No recorded activity on this area (ledger from 2026-02-03)"]),
             "decided_kind": None, "decided_date": None, "decided_ref": None,
         })
 

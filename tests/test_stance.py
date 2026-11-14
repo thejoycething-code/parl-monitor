@@ -981,3 +981,41 @@ class RowItemTests(unittest.TestCase):
             self.assertIsNotNone(stance.opponent_tag("--", rows, stance.CHAMPION_ACT_KINDS))
         finally:
             stance.CHAMPIONS_ON = was
+
+
+class ShiftTests(unittest.TestCase):
+    """Chris, 14 November 2026: flag signs of changing position, keep the weighting."""
+
+    def test_latest_against_the_record_is_flagged(self):
+        note = stance.shift_note([(-2, "2020-01-01"), (-2, "2022-01-01"), (2, "2026-01-01")])
+        self.assertTrue(note.startswith("SHIFTING? their most recent vote (2026-01-01) went with us"))
+        self.assertIn("2 of 2 earlier votes against", note)
+        self.assertIn("against us", stance.shift_note([(2, "2020"), (2, "2021"), (-2, "2026")]))
+
+    def test_no_flag_when_latest_agrees_or_record_is_even(self):
+        self.assertIsNone(stance.shift_note([(2, "2020"), (-2, "2021"), (2, "2026")]))
+        self.assertIsNone(stance.shift_note([(2, "2026")]))
+
+    def test_votes_of_reads_every_shape(self):
+        items = [(2, "2020", "a", "vote"), (1, "2021", "b", "speech"), {"value": -1, "date": "2022", "kind": "automatic"}]
+        self.assertEqual(stance._votes_of(items), [(2, "2020"), (-1, "2022")])
+
+
+class AbsenceTests(unittest.TestCase):
+    """Chris, 14 November 2026: an absence adds a flag, the column stays."""
+
+    def test_flags_a_serving_member_with_no_vote(self):
+        import sqlite3
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE member_service (member_id, started, ended, seat)")
+        conn.executemany("INSERT INTO member_service VALUES (?,?,?,?)",
+                         [(1, "2024-07-04", None, "A"), (2, "2024-07-04", None, "B"),
+                          (3, "2026-01-01", None, "C")])
+        ev = lambda ref, stance_, date: {"kind": "vote", "ref": ref, "stance": stance_, "date": date,
+                                         "line": "Voted Aye: Bill X: Third Reading"}
+        events = {1: [ev("div:c9:aye", 2, "2025-06-20")], 2: []}
+        notes = stance.absence_notes(conn, events, [1, 2, 3], min_turnout=1)
+        self.assertEqual(stance.absence_notes(conn, events, [1, 2, 3], min_turnout=2), {})
+        self.assertNotIn(1, notes)
+        self.assertEqual(notes[2], "ABSENT: cast no vote on Bill X: Third Reading (2025-06-20)")
+        self.assertNotIn(3, notes)      # not yet an MP on the day
