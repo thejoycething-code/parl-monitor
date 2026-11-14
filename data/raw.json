@@ -3643,7 +3643,7 @@
       "sha256": "31dd2ce3bc4e08a79daf0e5298cd1eee221dd40e1d5b04d251ad9e95b6ceb82c"
     },
     "2026-11-14": {
-      "bytes": 296174772,
+      "bytes": 310416797,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -3750,11 +3750,11 @@
         "pt-regional-agenda",
         "pt-rollcalls"
       ],
-      "files": 12874,
-      "parts": 2,
+      "files": 13500,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-11-14T19:08:57Z",
-      "sha256": "f3b85a7f61e741b2961151a56b7ab3e17c0ee4110a923393833abecd6c335174"
+      "published_utc": "2026-11-14T19:26:14Z",
+      "sha256": "65231a9a0afb85bf3c55a8e546f1af166a70bf00e589bcbf10e8771a048989b3"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
