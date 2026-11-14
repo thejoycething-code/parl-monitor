@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- The SSD watch (tools/ssd_watch.py, 14 November 2026): every ten minutes,
+     from the INTERNAL disk, a DM when ~/runner (on the external SSD) is not
+     reachable. Not a mini_run job: it must work when the SSD is gone, so its
+     script, token and log live in ~/Library/Application Support/parl-monitor
+     (tools/move_runner_to_ssd.sh copies them there).
+     Install: cp to ~/Library/LaunchAgents, then
+     launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.ssd-watch.plist -->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>net.citizengo.parlmonitor.ssd-watch</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/bin/python3</string>
+    <string>/Users/christopherjoyce/Library/Application Support/parl-monitor/ssd_watch.py</string>
+  </array>
+  <key>StartInterval</key>
+  <integer>600</integer>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>StandardOutPath</key>
+  <string>/Users/christopherjoyce/Library/Application Support/parl-monitor/ssd-watch.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/christopherjoyce/Library/Application Support/parl-monitor/ssd-watch.log</string>
+</dict>
+</plist>
