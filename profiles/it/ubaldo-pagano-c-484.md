@@ -16,23 +16,23 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO (27 March 2018 to 12
 ## 5CA placement
 
 - abortion (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- assisted dying (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 21 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 22 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- religious freedom (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- religious freedom (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PD-IDP (first 23 November 2022, last 29 January 2026).
+- Recorded at votes in the store: PD-IDP (first 10 November 2022, last 29 January 2026).
 
-## Votes on our ground (361)
+## Votes on our ground (380)
 
-Recorded positions (361): “aye” 231, “absent” 112, “no” 12, “abstain” 5, “mission” 1.
-By area (every vote): abortion: “aye” 12, “absent” 3; assisted dying: “aye” 10, “absent” 1; sex-based rights: “aye” 69, “absent” 59, “abstain” 1, “no” 1; parental rights and education: “aye” 61, “absent” 13, “no” 4, “abstain” 1, “mission” 1; free speech and civil liberties: “aye” 17, “absent” 1, “no” 1; religious freedom: “aye” 7; marriage and family: “absent” 39, “aye” 19, “abstain” 4, “no” 3; surrogacy and embryology: “aye” 40, “no” 3, “absent” 1; prostitution and trafficking: “aye” 9, “absent” 7, “abstain” 1, “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 243 vote(s): with their party's majority 243, against it 0.
+Recorded positions (380): “aye” 245, “absent” 116, “no” 12, “abstain” 6, “mission” 1.
+By area (every vote): abortion: “aye” 12, “absent” 3; assisted dying: “aye” 15, “absent” 2, “abstain” 1; gender medicine and children: “aye” 1; sex-based rights: “aye” 69, “absent” 59, “abstain” 1, “no” 1; parental rights and education: “aye” 65, “absent” 17, “no” 4, “abstain” 1, “mission” 1; free speech and civil liberties: “aye” 19, “absent” 1, “no” 1; religious freedom: “aye” 7; marriage and family: “absent” 40, “aye” 26, “abstain” 4, “no” 3; surrogacy and embryology: “aye” 40, “no” 3, “absent” 1; prostitution and trafficking: “aye” 11, “absent” 7, “abstain” 1, “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 257 vote(s): with their party's majority 257, against it 0.
 With us or against us, on the 101 recorded vote(s) with a verdict: with us 12, against us 89 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,13 +60,13 @@ The latest 20:
 | 2 Dec 2025 | aye | PD-IDP (at the vote) | [ODG 9/2423-A E ABB/18 - Votazione Ordine del giorno 9/2423-A E ABB/18; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 2 Dec 2025 | aye | PD-IDP (at the vote) | [ODG 9/2423-A E ABB/17 - Votazione Ordine del giorno 9/2423-A E ABB/17; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 
-341 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+360 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 976 of 1431 recorded vote(s) (455 absent), 2025-11-05 to 2026-01-29.
+- **Plenary votes** (derived): cast a vote in 976 of 1394 recorded vote(s) (418 absent), 2025-11-12 to 2026-01-29.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-05. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -41,7 +41,7 @@ Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nob
 - Who: Sen. Aloisio Vincenza ed altri; Senato della Repubblica
 - Stage: esame in comm. (2024-12-27)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Senato della Repubblica: FdI 64, PD-IDP 37, LSP-PSd'Az 29, M5S 26, FI-BP-PPE 22, Misto 11, Aut (SVP-PATT, Cb) 8, IV-CR 8, Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP 7.
+- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Senato della Repubblica: PD-IDP 241, FI-BP-PPE 197, ? 154, LSP-PSd'Az 101, M5S 98, Misto 78, FdI 71, Aut (SVP-PATT, Cb) 26, IV-CR 8, Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP 7.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -90,7 +90,7 @@ All members of the Senato della Repubblica (parlamentari).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Senato della Repubblica: FdI 64, PD-IDP 37, LSP-PSd'Az 29, M5S 26, FI-BP-PPE 22, Misto 11, Aut (SVP-PATT, Cb) 8, IV-CR 8, Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP 7.
+1. **Vote arithmetic:** seats in the Senato della Repubblica: PD-IDP 241, FI-BP-PPE 197, ? 154, LSP-PSd'Az 101, M5S 98, Misto 78, FdI 71, Aut (SVP-PATT, Cb) 26, IV-CR 8, Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP 7.
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -176,3 +176,4 @@ Changelog:
 - 2026-10-19 tools/country_briefs.py refreshed by the builder
 - 2026-10-24 tools/country_briefs.py refreshed by the builder
 - 2026-10-31 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

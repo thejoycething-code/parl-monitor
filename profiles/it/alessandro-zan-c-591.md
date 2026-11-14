@@ -24,13 +24,13 @@ Group spells, as the source dates them: SINISTRA ECOLOGIA LIBERTA' (19 March 201
 
 ## Party history
 
-- Recorded at votes in the store: PD-IDP (first 23 November 2022, last 3 July 2024).
+- Recorded at votes in the store: PD-IDP (first 10 November 2022, last 3 July 2024).
 
-## Votes on our ground (168)
+## Votes on our ground (170)
 
-Recorded positions (168): “aye” 136, “absent” 25, “abstain” 4, “no” 3.
-By area (every vote): abortion: “aye” 8, “absent” 2; assisted dying: “aye” 3, “absent” 1; sex-based rights: “aye” 69, “absent” 12, “abstain” 1; parental rights and education: “aye” 11, “abstain” 1; free speech and civil liberties: “absent” 3, “aye” 2; religious freedom: “absent” 1; marriage and family: “aye” 11, “absent” 3, “abstain” 3, “no” 1; surrogacy and embryology: “aye” 39, “absent” 2, “no” 2; prostitution and trafficking: “aye” 4, “absent” 3, “abstain” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 139 vote(s): with their party's majority 139, against it 0.
+Recorded positions (170): “aye” 137, “absent” 26, “abstain” 4, “no” 3.
+By area (every vote): abortion: “aye” 8, “absent” 2; assisted dying: “aye” 3, “absent” 2; sex-based rights: “aye” 69, “absent” 12, “abstain” 1; parental rights and education: “aye” 14, “abstain” 1; free speech and civil liberties: “absent” 3, “aye” 2; religious freedom: “absent” 1; marriage and family: “aye” 15, “absent” 3, “abstain” 3, “no” 1; surrogacy and embryology: “aye” 39, “absent” 2, “no” 2; prostitution and trafficking: “aye” 5, “absent” 3, “abstain” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 140 vote(s): with their party's majority 140, against it 0.
 With us or against us, on the 50 recorded vote(s) with a verdict: with us 1, against us 49.
 
 The latest 20:
@@ -50,15 +50,15 @@ The latest 20:
 | 17 Jan 2024 | aye | PD-IDP (at the vote) | Risoluzione n. 6-00086, ad eccezione dei capoversi sesto, nono, undicesimo, dodicesimo, quattordicesimo, ventitreesimo, ventiquattresimo e… · bill's areas | assisted dying, parental rights and education, free speech and civil liberties, tier 1 |
 | 28 Dec 2023 | aye | PD-IDP (at the vote) | [Emendamento 1.61 SCARPA RACHELE (PD-IDP) - Votazione Emendamento 1.61 DDL n. 1627; on: Bilancio di previsione dello Stato per l'anno finanz…](https://www.camera.it/leg19/126?leg=19&idDocumento=1627) · bill's areas · their vote meant: to adopt amendment 1.61 to the text “Bilancio di previsione dello Stato per l'anno finanziario 2024 e bilancio pluriennale per…” (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 28 Dec 2023 | aye | PD-IDP (at the vote) | [Emendamento 1.17 ASCARI STEFANIA (M5S) - Votazione Emendamento 1.17 DDL n. 1627; on: Bilancio di previsione dello Stato per l'anno finanzia…](https://www.camera.it/leg19/126?leg=19&idDocumento=1627) · bill's areas · their vote meant: to adopt amendment 1.17 to the text “Bilancio di previsione dello Stato per l'anno finanziario 2024 e bilancio pluriennale per…” (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, tier 1 |
+| 19 Dec 2023 | absent | PD-IDP (at the vote) | [Articolo aggiuntivo 6.01 COSTA SERGIO (M5S) - Votazione Emendamento 6.01 DDL n. 1555; on: Legge annuale per il mercato e la concorrenza 2022](https://www.camera.it/leg19/126?leg=19&idDocumento=1555) · bill's areas | assisted dying, tier 1 |
 | 7 Nov 2023 | aye | PD-IDP (at the vote) | [Ordine del giorno n. 9/1517/11 FURFARO MARCO (PD-IDP) - Votazione Ordine del giorno 9/1517/11 DDL n. 1517; on: Conversione in legge, con mo…](https://www.camera.it/leg19/126?leg=19&idDocumento=1517) · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 15 settembre 2023, n. 123…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 26 Oct 2023 | aye | PD-IDP (at the vote) | [Norme per il contrasto della violenza di genere; on: Disposizioni per il contrasto della violenza sulle donne e della violenza domestica](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) | sex-based rights, tier 2 |
 | 26 Oct 2023 | aye | PD-IDP (at the vote) | [Ordine del giorno n. 9/1294 E ABB/27, come riformulato, DI BIASE MICHELA (PD-IDP) - Votazione Ordine del giorno 9/1294 E ABB/27, DDL n. 129…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
 | 26 Oct 2023 | aye | PD-IDP (at the vote) | [Ordine del giorno n. 9/1294 E ABB/18, nel testo riformulato, GIRELLI GIAN ANTONIO (PD-IDP) - Votazione Ordine del giorno 9/1294 E ABB/18, D…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
 | 26 Oct 2023 | aye | PD-IDP (at the vote) | [Ordine del giorno n. 9/1294 E ABB/17 ROGGIANI SILVIA (PD-IDP) - Votazione Ordine del giorno 9/1294 E ABB/17 DDL n. 1294; on: Disposizioni p…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
 | 26 Oct 2023 | aye | PD-IDP (at the vote) | [Ordine del giorno n. 9/129 E ABB/15, nel testo riformulato, GHIRRA FRANCESCA (AVS) - Votazione Ordine del giorno 9/129 E ABB/15, DDL n. 129…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | aye | PD-IDP (at the vote) | [Ordine del giorno n. 9/1294 E ABB/14 BORRELLI FRANCESCO EMILIO (AVS) - Votazione Ordine del giorno 9/1294 E ABB/14 DDL n. 1294; on: Disposi…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
 
-148 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+150 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

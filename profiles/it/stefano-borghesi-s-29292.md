@@ -7,7 +7,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Length of service
 
-- Not in the service source read (it-camera, 12 October 2026: every Camera dei deputati mandate of the Republic (legislatures 1 to 19); the Senate is not read (its SPARQL refuses us)): nothing is said about this member's service.
+- Not in the service source read (it-camera, 14 November 2026: every Camera dei deputati mandate of the Republic (legislatures 1 to 19); the Senate is not read (its SPARQL refuses us)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -20,7 +20,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 - LSP-PSd'Az: 18 October 2022 to 24 February 2025 (the Senate's group spells)
 - LSP-PSd'Az: 25 February 2025 to now (the Senate's group spells)
-- Recorded at votes in the store: LSP-PSd'Az (first 1 February 2023, last 4 November 2026).
+- Recorded at votes in the store: LSP-PSd'Az (first 1 February 2023, last 11 November 2026).
 
 ## Votes on our ground (69)
 
@@ -58,9 +58,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 541 of 618 recorded vote(s) (43 excused or on leave, 34 present, not voting), 2025-11-26 to 2026-11-04.
+- **Plenary votes** (derived): cast a vote in 582 of 659 recorded vote(s) (43 excused or on leave, 34 present, not voting), 2025-11-26 to 2026-11-11.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-05. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

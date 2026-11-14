@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Camera dei deputati (parlamentari).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 83; allies (++): 171; firm opponents (--): 161, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 212; allies (++): 44; firm opponents (--): 159, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Camera dei deputati): ++ x171  + x65  0 x18  - x0  -- x161. Targets (Y): 83. The sheet is beside this file: it-introduzione-dell-educazione-sentimentale-sessua-19-s-943-5ca.csv.
+Five Column Analysis (Camera dei deputati): ++ x44  + x192  0 x18  - x2  -- x159. Targets (Y): 212. The sheet is beside this file: it-introduzione-dell-educazione-sentimentale-sessua-19-s-943-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -178,3 +178,4 @@ Changelog:
 - 2026-10-19 tools/country_briefs.py refreshed by the builder
 - 2026-10-24 tools/country_briefs.py refreshed by the builder
 - 2026-10-31 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

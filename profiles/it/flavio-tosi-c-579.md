@@ -19,19 +19,19 @@ Group spells, as the source dates them: FORZA ITALIA - BERLUSCONI PRESIDENTE - P
 - free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - parental rights and education (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- religious freedom (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- religious freedom (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: FI-PPE (first 23 November 2022, last 3 July 2024).
+- Recorded at votes in the store: FI-PPE (first 10 November 2022, last 3 July 2024).
 
-## Votes on our ground (168)
+## Votes on our ground (170)
 
-Recorded positions (168): “absent” 78, “no” 61, “aye” 28, “abstain” 1.
-By area (every vote): abortion: “aye” 4, “absent” 3, “no” 3; assisted dying: “absent” 2, “no” 2; sex-based rights: “absent” 71, “aye” 9, “no” 2; parental rights and education: “no” 8, “absent” 3, “abstain” 1; free speech and civil liberties: “aye” 3, “no” 2; religious freedom: “no” 1; marriage and family: “no” 9, “aye” 7, “absent” 1, “abstain” 1; surrogacy and embryology: “no” 37, “aye” 6; prostitution and trafficking: “aye” 3, “no” 3, “absent” 1, “abstain” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 89 vote(s): with their party's majority 88, against it 1.
+Recorded positions (170): “absent” 79, “no” 62, “aye” 28, “abstain” 1.
+By area (every vote): abortion: “aye” 4, “absent” 3, “no” 3; assisted dying: “no” 3, “absent” 2; sex-based rights: “absent” 71, “aye” 9, “no” 2; parental rights and education: “no” 8, “absent” 6, “abstain” 1; free speech and civil liberties: “aye” 3, “no” 2; religious freedom: “no” 1; marriage and family: “no” 9, “aye” 7, “absent” 5, “abstain” 1; surrogacy and embryology: “no” 37, “aye” 6; prostitution and trafficking: “aye” 3, “no” 3, “absent” 2, “abstain” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 90 vote(s): with their party's majority 89, against it 1.
 With us or against us, on the 51 recorded vote(s) with a verdict: with us 47, against us 4.
 
 The latest 20:
@@ -51,15 +51,15 @@ The latest 20:
 | 17 Jan 2024 | no | FI-PPE (at the vote) | Risoluzione n. 6-00086, ad eccezione dei capoversi sesto, nono, undicesimo, dodicesimo, quattordicesimo, ventitreesimo, ventiquattresimo e… · bill's areas | assisted dying, parental rights and education, free speech and civil liberties, tier 1 |
 | 28 Dec 2023 | absent | FI-PPE (at the vote) | [Emendamento 1.61 SCARPA RACHELE (PD-IDP) - Votazione Emendamento 1.61 DDL n. 1627; on: Bilancio di previsione dello Stato per l'anno finanz…](https://www.camera.it/leg19/126?leg=19&idDocumento=1627) · bill's areas | assisted dying, tier 1 |
 | 28 Dec 2023 | no | FI-PPE (at the vote) | [Emendamento 1.17 ASCARI STEFANIA (M5S) - Votazione Emendamento 1.17 DDL n. 1627; on: Bilancio di previsione dello Stato per l'anno finanzia…](https://www.camera.it/leg19/126?leg=19&idDocumento=1627) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, tier 1 |
+| 19 Dec 2023 | no | FI-PPE (at the vote) | [Articolo aggiuntivo 6.01 COSTA SERGIO (M5S) - Votazione Emendamento 6.01 DDL n. 1555; on: Legge annuale per il mercato e la concorrenza 2022](https://www.camera.it/leg19/126?leg=19&idDocumento=1555) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 7 Nov 2023 | no | FI-PPE (at the vote) | [Ordine del giorno n. 9/1517/11 FURFARO MARCO (PD-IDP) - Votazione Ordine del giorno 9/1517/11 DDL n. 1517; on: Conversione in legge, con mo…](https://www.camera.it/leg19/126?leg=19&idDocumento=1517) · bill's areas · **with us** (confirmed reading) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 26 Oct 2023 | absent | FI-PPE (at the vote) | [Norme per il contrasto della violenza di genere; on: Disposizioni per il contrasto della violenza sulle donne e della violenza domestica](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) | sex-based rights, tier 2 |
 | 26 Oct 2023 | absent | FI-PPE (at the vote) | [Ordine del giorno n. 9/1294 E ABB/27, come riformulato, DI BIASE MICHELA (PD-IDP) - Votazione Ordine del giorno 9/1294 E ABB/27, DDL n. 129…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
 | 26 Oct 2023 | absent | FI-PPE (at the vote) | [Ordine del giorno n. 9/1294 E ABB/18, nel testo riformulato, GIRELLI GIAN ANTONIO (PD-IDP) - Votazione Ordine del giorno 9/1294 E ABB/18, D…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
 | 26 Oct 2023 | absent | FI-PPE (at the vote) | [Ordine del giorno n. 9/1294 E ABB/17 ROGGIANI SILVIA (PD-IDP) - Votazione Ordine del giorno 9/1294 E ABB/17 DDL n. 1294; on: Disposizioni p…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
 | 26 Oct 2023 | absent | FI-PPE (at the vote) | [Ordine del giorno n. 9/129 E ABB/15, nel testo riformulato, GHIRRA FRANCESCA (AVS) - Votazione Ordine del giorno 9/129 E ABB/15, DDL n. 129…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | FI-PPE (at the vote) | [Ordine del giorno n. 9/1294 E ABB/14 BORRELLI FRANCESCO EMILIO (AVS) - Votazione Ordine del giorno 9/1294 E ABB/14 DDL n. 1294; on: Disposi…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
 
-148 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+150 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -35,13 +35,13 @@ Family & Education
 
 What: Modifiche alla legge 4 maggio 1983, n. 184, in materia di adozione dei minori da parte delle persone dello stesso sesso unite in unione civile, delle persone conviventi di fatto e delle persone singole. Who: Dep. Del Barba Mauro. The decision lies with the Camera dei deputati. Where it stands: assegnato (no esame) (last recorded event: 2026-10-07). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 188 with us, 130 against, 97 undecided or with no record (Camera dei deputati). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 187 with us, 129 against, 99 undecided or with no record (Camera dei deputati). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Modifiche alla legge 4 maggio 1983, n. 184, in materia di adozione dei minori da parte delle persone dello stesso sesso unite in unione civile, delle persone conviventi di fatto e delle persone singole (19/C.3003)
 - Who: Dep. Del Barba Mauro; Camera dei deputati
 - Stage: assegnato (no esame) (2026-10-07)
 - Next date: none published
-- 5CA summary: 188 with us, 130 against, 97 undecided or with no record (Camera dei deputati).
+- 5CA summary: 187 with us, 129 against, 99 undecided or with no record (Camera dei deputati).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 415; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 188 with us, 130 against, 97 undecided or with no record (Camera dei deputati).
+1. **Vote arithmetic:** 187 with us, 129 against, 99 undecided or with no record (Camera dei deputati).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Camera dei deputati): ++ x0  + x188  0 x97  - x130  -- x0. Targets (Y): 415. The sheet is beside this file: it-modifiche-alla-legge-4-maggio-1983-n-184-in-mate-19-c-3003-5ca.csv.
+Five Column Analysis (Camera dei deputati): ++ x0  + x187  0 x99  - x129  -- x0. Targets (Y): 415. The sheet is beside this file: it-modifiche-alla-legge-4-maggio-1983-n-184-in-mate-19-c-3003-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -181,3 +181,4 @@ Changelog:
 - 2026-10-24 tools/country_briefs.py refreshed by the builder
 - 2026-10-31 tools/country_briefs.py refreshed by the builder
 - 2026-11-07 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

@@ -7,7 +7,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Length of service
 
-- Not in the service source read (it-camera, 12 October 2026: every Camera dei deputati mandate of the Republic (legislatures 1 to 19); the Senate is not read (its SPARQL refuses us)): nothing is said about this member's service.
+- Not in the service source read (it-camera, 14 November 2026: every Camera dei deputati mandate of the Republic (legislatures 1 to 19); the Senate is not read (its SPARQL refuses us)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -21,7 +21,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 - PD-IDP: 18 October 2022 to 24 October 2022 (the Senate's group spells)
 - PD-IDP: 25 October 2022 to 5 June 2023 (the Senate's group spells)
 - PD-IDP: 6 June 2023 to now (the Senate's group spells)
-- Recorded at votes in the store: PD-IDP (first 24 November 2022, last 4 November 2026).
+- Recorded at votes in the store: PD-IDP (first 24 November 2022, last 11 November 2026).
 
 ## Votes on our ground (77)
 
@@ -59,9 +59,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 511 of 634 recorded vote(s) (52 excused or on leave, 71 present, not voting), 2025-11-26 to 2026-11-04.
+- **Plenary votes** (derived): cast a vote in 538 of 661 recorded vote(s) (52 excused or on leave, 71 present, not voting), 2025-11-26 to 2026-11-11.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-05. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

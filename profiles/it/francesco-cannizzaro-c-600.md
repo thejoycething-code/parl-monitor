@@ -25,13 +25,13 @@ Group spells, as the source dates them: FORZA ITALIA - BERLUSCONI PRESIDENTE (27
 
 ## Party history
 
-- Recorded at votes in the store: FI-PPE (first 23 November 2022, last 21 July 2026).
+- Recorded at votes in the store: FI-PPE (first 10 November 2022, last 21 July 2026).
 
-## Votes on our ground (403)
+## Votes on our ground (422)
 
-Recorded positions (403): “absent” 223, “no” 129, “aye” 50, “abstain” 1.
-By area (every vote): abortion: “absent” 11, “aye” 3, “no” 2; assisted dying: “no” 6, “absent” 4, “aye” 1; sex-based rights: “absent” 59, “no” 43, “aye” 30; parental rights and education: “absent” 47, “no” 38, “abstain” 1, “aye” 1; free speech and civil liberties: “absent” 15, “aye” 5, “no” 5; religious freedom: “absent” 26; marriage and family: “absent” 62, “no” 9, “aye” 4, “abstain” 1; surrogacy and embryology: “no” 34, “aye” 6, “absent” 5; prostitution and trafficking: “absent” 9, “aye” 5, “no” 5, “abstain” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 179 vote(s): with their party's majority 171, against it 8.
+Recorded positions (422): “absent” 230, “no” 140, “aye” 51, “abstain” 1.
+By area (every vote): abortion: “absent” 11, “aye” 3, “no” 2; assisted dying: “no” 11, “absent” 5, “aye” 2; gender medicine and children: “no” 1; sex-based rights: “absent” 59, “no” 43, “aye” 30; parental rights and education: “absent” 52, “no” 40, “aye” 2, “abstain” 1; free speech and civil liberties: “absent” 16, “no” 6, “aye” 5; religious freedom: “absent” 26; marriage and family: “absent” 64, “no” 14, “aye” 5, “abstain” 1; surrogacy and embryology: “no” 34, “aye” 6, “absent” 5; prostitution and trafficking: “absent” 9, “no” 7, “aye” 5, “abstain” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 191 vote(s): with their party's majority 183, against it 8.
 With us or against us, on the 67 recorded vote(s) with a verdict: with us 62, against us 5.
 
 The latest 20:
@@ -59,13 +59,13 @@ The latest 20:
 | 29 Apr 2026 | absent | FI-PPE (at the vote) | [ARTICOLO 4 - Votazione Articolo 4; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
 | 29 Apr 2026 | absent | FI-PPE (at the vote) | [ARTICOLO 3 - Votazione Articolo 3; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
 
-383 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+402 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1312 of 3817 recorded vote(s) (2505 absent), 2025-11-05 to 2026-07-23.
+- **Plenary votes** (derived): cast a vote in 1296 of 3780 recorded vote(s) (2484 absent), 2025-11-12 to 2026-07-23.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-05. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

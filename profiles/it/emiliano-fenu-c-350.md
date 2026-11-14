@@ -7,32 +7,21 @@ Italy, Camera dei deputati. From the parliamentary monitor's store; positions ar
 
 ## Length of service
 
-- **Last period ended:** 22 July 2025
-- **Periods:** 8 October 2022 to 22 July 2025 (Camera dei deputati; legislature 19)
-- **What the source covers:** every Camera dei deputati mandate of the Republic (legislatures 1 to 19); the Senate is not read (its SPARQL refuses us). Service outside it is not in it, and nothing here says whether this is a first term.
-
-Group spells, as the source dates them: MOVIMENTO 5 STELLE (18 October 2022 to 22 July 2025).
+- Not in the service source read (it-camera, 14 November 2026: every Camera dei deputati mandate of the Republic (legislatures 1 to 19); the Senate is not read (its SPARQL refuses us)): nothing is said about this member's service.
 
 ## 5CA placement
 
-- abortion (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
-- assisted dying (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 21 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 22 months ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- religious freedom (Camera): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/it-5ca-*.csv).
+Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: M5S (first 23 November 2022, last 17 July 2025).
+- Recorded at votes in the store: M5S (first 10 November 2022, last 17 July 2025).
 
-## Votes on our ground (216)
+## Votes on our ground (232)
 
-Recorded positions (216): “absent” 112, “aye” 91, “no” 8, “abstain” 4, “mission” 1.
-By area (every vote): abortion: “aye” 8, “absent” 4, “abstain” 1; assisted dying: “absent” 5, “aye” 5; sex-based rights: “absent” 72, “aye” 13; parental rights and education: “aye” 12, “absent” 9, “mission” 1, “no” 1; free speech and civil liberties: “absent” 11, “aye” 4; religious freedom: “absent” 6, “aye” 1; marriage and family: “aye” 13, “absent” 6, “no” 4, “abstain” 2; surrogacy and embryology: “aye” 36, “absent” 4, “no” 3, “abstain” 1; prostitution and trafficking: “aye” 6, “absent” 3, “abstain” 1, “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 99 vote(s): with their party's majority 99, against it 0.
+Recorded positions (232): “absent” 116, “aye” 102, “no” 8, “abstain” 5, “mission” 1.
+By area (every vote): abortion: “aye” 8, “absent” 4, “abstain” 1; assisted dying: “aye” 10, “absent” 6, “abstain” 1; gender medicine and children: “aye” 1; sex-based rights: “absent” 72, “aye” 13; parental rights and education: “aye” 13, “absent” 12, “mission” 1, “no” 1; free speech and civil liberties: “absent” 12, “aye” 5; religious freedom: “absent” 6, “aye” 1; marriage and family: “aye” 15, “absent” 11, “no” 4, “abstain” 2; surrogacy and embryology: “aye” 36, “absent” 4, “no” 3, “abstain” 1; prostitution and trafficking: “aye” 7, “absent” 4, “abstain” 1, “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 110 vote(s): with their party's majority 110, against it 0.
 With us or against us, on the 50 recorded vote(s) with a verdict: with us 5, against us 45.
 
 The latest 20:
@@ -40,6 +29,7 @@ The latest 20:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 24 Jun 2025 | absent | M5S (at the vote) | [SUBEM 0.19.200.4 - Votazione; on: Disposizioni e deleghe al Governo in materia di intelligenza artificiale](https://www.camera.it/leg19/126?leg=19&idDocumento=2316) · bill's areas | marriage and family, tier 1 |
+| 24 Jun 2025 | absent | M5S (at the vote) | [ART AGG 25.02 - Votazione; on: Disposizioni e deleghe al Governo in materia di intelligenza artificiale](https://www.camera.it/leg19/126?leg=19&idDocumento=2316) · bill's areas | free speech and civil liberties, tier 1 |
 | 24 Jun 2025 | absent | M5S (at the vote) | [EM 7.2 - Votazione; on: Disposizioni e deleghe al Governo in materia di intelligenza artificiale](https://www.camera.it/leg19/126?leg=19&idDocumento=2316) · bill's areas | assisted dying, tier 1 |
 | 24 Jun 2025 | absent | M5S (at the vote) | [EM 1.2 - Votazione; on: Disposizioni e deleghe al Governo in materia di intelligenza artificiale](https://www.camera.it/leg19/126?leg=19&idDocumento=2316) · bill's areas | free speech and civil liberties, tier 1 |
 | 17 Jun 2025 | absent | M5S (at the vote) | MOZ 1-457 - Votazione · bill's areas | free speech and civil liberties, tier 1 |
@@ -58,9 +48,8 @@ The latest 20:
 | 6 May 2025 | absent | M5S (at the vote) | [Articolo 1 - Votazione Articolo 1 DDL n. 2307; on: Ratifica ed esecuzione dello Scambio di lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg19/126?leg=19&idDocumento=2307) · bill's areas | religious freedom |
 | 6 May 2025 | absent | M5S (at the vote) | Mozione n. 1-00403 (Nuova formulazione) BONAFE' SIMONA (PD-IDP) ed altri - Votazione Mozione 1\_00403 · bill's areas | assisted dying, tier 1 |
 | 20 Mar 2025 | absent | M5S (at the vote) | Mozione n. 1-00407, ad eccezione del capoverso quattordicesimo della parte dispositiva, D'ORSO VALENTINA (M5S) ed altri - Votazione Mozione… · bill's areas | marriage and family, tier 1 |
-| 19 Mar 2025 | absent | M5S (at the vote) | [Ordine del giorno n. 9/2084/20 DI BIASE MICHELA (PD-IDP) - Votazione Ordine del giorno 9/2084/20 PDL n. 2084; on: Modifiche alla disciplina…](https://www.camera.it/leg19/126?leg=19&idDocumento=2084) · bill's areas | prostitution and trafficking, tier 1 |
 
-196 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+212 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 
