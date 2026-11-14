@@ -20,6 +20,7 @@ import datetime
 import json
 import re
 import os
+import sqlite3
 from dataclasses import dataclass, field
 
 STANCE_MODEL = "claude-sonnet-5"
@@ -927,6 +928,102 @@ def place_mixed(column, best, scored, kinds=MIXED_VOTE_KINDS):
     return col, (best if col == "0" else decider), mixed_note(n_with, n_against, col)
 
 
+# CHAMPIONS (Chris, 14 November 2026: "++ is a champion on an issue, they
+# speak out, they're on committees etc. Let's rework logic to determine
+# this"). Every vote with us is not enough for ++: the member must
+# also lead on the issue, with at least CHAMPION_MIN_ACTS acts of their own
+# on that side (a speech, a written question, an EDM they tabled; signing
+# someone else's EDM is not leading) or office in an APPG that campaigns on
+# that side. Otherwise the placement is +. -- is unchanged (Chris chose
+# "champion rule for ++ only"). On the store of 13 November
+# this took Commons abortion ++ from 76 to about 45 and assisted dying ++ from
+# 273 to about 55. A floor (config/stance_overrides.yaml) still applies after
+# this test, so a decriminalisation voter stays at --.
+CHAMPION_MIN_ACTS = 3
+CHAMPION_ACT_KINDS = ("debate", "pq", "edm")
+# APPG slug -> (area, side the group campaigns for). Groups with no side on
+# one issue (hospice care, humanist, Christians in Parliament) are left out.
+CHAMPION_APPGS = {
+    "pro-life": (1, 1),
+    "dying-well": (2, 1),
+    "choice-at-the-end-of-life": (2, -1),
+}
+
+
+def appg_offices(conn):
+    """member_id -> {(area, side)} from the latest register of APPG officers."""
+    out = {}
+    try:
+        latest = conn.execute("SELECT MAX(edition) FROM appg_officers").fetchone()[0]
+        rows = conn.execute("SELECT slug, member_id FROM appg_officers WHERE edition = ? "
+                            "AND member_id IS NOT NULL", (latest,)).fetchall()
+    except sqlite3.Error:
+        return out
+    for slug, mid in rows:
+        if slug in CHAMPION_APPGS:
+            out.setdefault(mid, set()).add(CHAMPION_APPGS[slug])
+    return out
+
+
+def champion_test(stance, evs, area, offices=(), min_acts=CHAMPION_MIN_ACTS):
+    """(stance, note or None): ++ kept only for a member who leads on the
+    issue (min_acts acts of their own with us, or APPG office on our side);
+    otherwise +. -- is never touched. `evs`: rows with "kind" and "stance"."""
+    # ++ only (Chris, 14 November 2026, "No, champion rule for ++ only"): --
+    # stays for every member whose votes all went against us.
+    if (stance or 0) < 2:
+        return stance, None
+    side = 1
+    acts = sum(1 for r in evs if r["kind"] in CHAMPION_ACT_KINDS and (r["stance"] or 0) * side > 0)
+    if acts >= min_acts or (area, side) in set(offices or ()):
+        return stance, None
+    word = "champion"
+    return side, ("NOT A {0}: every vote went {1} us, but only {2} speech, question or "
+                  "tabled EDM of their own on that side ({3} needed) and no APPG office, "
+                  "so {4}".format(word.upper(), "with" if side > 0 else "against", acts,
+                                  min_acts, "+" if side > 0 else "-"))
+
+
+# THE SAME TEST ON EVERY SHEET (Chris, 14 November 2026: "apply 5ca logic for
+# all countries, apply everywhere"). The other placers hold their evidence as
+# (value, date, line, kind) tuples, or dicts with "value"/"stance" and
+# "kind". A member's OWN acts: a speech, a question, a motion or EDM they
+# tabled, a bill they sponsored (never a vote, an automatic verdict, a
+# signature on someone else's motion, a co-sponsorship or a group's bill).
+OWN_ACT_KINDS = ("debate", "pq", "edm", "speech", "question", "motion", "sponsored", "bill")
+
+
+def champion_note(acts, min_acts=CHAMPION_MIN_ACTS, appg=False):
+    return ("NOT A CHAMPION: ++ needs {0} speeches, questions or motions/bills of their own "
+            "on our side{1}; this member has {2}, so +".format(
+                min_acts, " (or office in an APPG on our side)" if appg else "", acts))
+
+
+# CHAMPIONS_ON: the switch for the country placers (the UK's is the champions:
+# block in config/stance_overrides.yaml). tests/__init__.py turns it off so
+# the older placement tests keep testing what they were written for;
+# ChampionTests and CountryChampionTests turn it on.
+CHAMPIONS_ON = True
+
+
+def champion_cap(column, items, kinds=OWN_ACT_KINDS, min_acts=CHAMPION_MIN_ACTS, office=False):
+    """(column, note or None): ++ stays only with min_acts own acts on our
+    side (or `office`); else +. Any other column is returned unchanged."""
+    if column != "++" or not CHAMPIONS_ON:
+        return column, None
+    acts = 0
+    for s in items or ():
+        if isinstance(s, dict):
+            value, kind = s.get("value", s.get("stance")), s.get("kind")
+        else:
+            value, kind = s[0], (s[3] if len(s) > 3 else "vote")
+        if kind in kinds and (value or 0) > 0:
+            acts += 1
+    if acts >= min_acts or office:
+        return column, None
+    return "+", champion_note(acts, min_acts)
+
+
 WAVER_MAJORITY = 5000
 WAVER_MIN_GOOD_VOTES = 2
 _TARGET_RE = re.compile(r"^(?:Tell|Urge|Ask)\s+(?:Sir\s+|Dame\s+|Dr\s+)?([A-Z][a-z'\-]+(?:\s+[A-Z][A-Za-z'\-]+){0,2}?)(?::|\s+to\b|\s+is\b|\s+knows\b|\s+No\b|\s*[-–—])")
@@ -1053,6 +1150,10 @@ def suggest_rows(conn, area, full_roster=False, overrides_cfg=None,
     out = []
     targets = campaign_targets(conn)
     maj = majorities(conn)
+    # The champion test runs only where the config asks for it (champions:
+    # in config/stance_overrides.yaml), like the caps and floors.
+    champions = (overrides_cfg or {}).get("champions")
+    offices = appg_offices(conn) if champions is not None else {}
     for mid, evs in per_member.items():
         # A free vote is the member's own conviction; at equal strength and
         # kind it outranks whipped or unknown-whip evidence.
@@ -1075,6 +1176,11 @@ def suggest_rows(conn, area, full_roster=False, overrides_cfg=None,
             best = best if mixed[0] == "0" else next(r for r in evs if r["kind"] == "vote" and r["stance"] == mixed[1][0]
                         and r["date"] == mixed[1][1])
             cap_notes = [mixed_note(mixed[2], mixed[3], mixed[0])] + cap_notes
+        elif champions is not None:
+            stance, champ_note = champion_test(stance, evs, area, offices.get(mid),
+                                               int(champions.get("min_acts", CHAMPION_MIN_ACTS)))
+            if champ_note:
+                cap_notes = [champ_note] + cap_notes
         floor = applicable_floor(evs, (overrides_cfg or {}).get("floors"), area)
         if floor is not None:
             # When the floor changes the placement, the floor vote is what

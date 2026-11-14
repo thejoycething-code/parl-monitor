@@ -256,6 +256,8 @@ def build_rows(conn, area, entries, motion_entries=None, automatic=None):
         rec = per[pid]
         column, conflict, decided = place(rec["scored"])
         comments = list(reversed(sorted(rec["lines"])))
+        # ++ is a champion (Chris, 14 November 2026; stance.champion_cap).
+        column, champ = stance.champion_cap(column, rec["scored"])
         # Conflict is information, not anomaly (Christopher, 2026-08-21):
         # whipped members WILL show mixed records, and a CHOSEN act (tabling
         # or signing a motion) against the voting record is the persuadable
@@ -273,6 +275,8 @@ def build_rows(conn, area, entries, motion_entries=None, automatic=None):
         elif conflict:
             comments.insert(0, "MIXED RECORD: directional evidence on both "
                                "sides -- read the acts, not the column")
+        if champ:
+            comments.insert(0, champ)
         if decided:
             kind = decided[3]
             based = stance.based_on(

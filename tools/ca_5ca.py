@@ -511,6 +511,10 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
         column, conflict, decided = place(r["scored"], r["read"])
         comments = sorted(r["lines"], key=_line_date, reverse=True)   # newest first
         capped = False
+        # ++ is a champion (Chris, 14 November 2026; stance.champion_cap).
+        column, champ = stance.champion_cap(column, list(r["scored"]) + list(r["read"]))
+        if champ:
+            comments.insert(0, champ)
         if column == "++" and latest is not None:
             got = votes[latest["division_key"]].get(pid, (None,))[0]
             if got not in DIRECTIONAL and (latest["parliament"], latest["session"]) in served.get(pid, ()):

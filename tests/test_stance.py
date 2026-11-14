@@ -855,3 +855,83 @@ class MixedRecordTests(unittest.TestCase):
         self.assertEqual(row["column"], "+")
         self.assertIn("MIXED RECORD: 2 votes with us, 1 against", row["comments"])
         self.assertEqual(row["decided_ref"], "div:c3:no")
+
+
+class ChampionTests(unittest.TestCase):
+    """Chris, 14 November 2026: ++ is a champion (speaks out, holds office);
+    every vote with us alone is +. -- is unchanged."""
+
+    def ev(self, kind, value):
+        return {"kind": kind, "stance": value}
+
+    def test_votes_only_is_plus(self):
+        evs = [self.ev("vote", 2), self.ev("vote", 2), self.ev("edm-signed", 2)]
+        col, note = stance.champion_test(2, evs, 2)
+        self.assertEqual(col, 1)
+        self.assertIn("NOT A CHAMPION", note)
+        # -- is never touched (Chris: "champion rule for ++ only")
+        self.assertEqual(stance.champion_test(-2, [self.ev("vote", -2)], 1), (-2, None))
+
+    def test_three_own_acts_keep_plus_plus(self):
+        evs = [self.ev("vote", 2), self.ev("debate", 2), self.ev("pq", 1), self.ev("edm", 2)]
+        self.assertEqual(stance.champion_test(2, evs, 2), (2, None))
+        # acts on the other side do not count
+        evs[1] = self.ev("debate", -1)
+        self.assertEqual(stance.champion_test(2, evs, 2)[0], 1)
+
+    def test_appg_office_on_that_side_keeps_plus_plus(self):
+        evs = [self.ev("vote", 2)]
+        self.assertEqual(stance.champion_test(2, evs, 2, {(2, 1)}), (2, None))
+        self.assertEqual(stance.champion_test(2, evs, 2, {(2, -1)})[0], 1)
+
+    def test_single_plus_untouched(self):
+        self.assertEqual(stance.champion_test(1, [], 1), (1, None))
+        self.assertEqual(stance.champion_test(0, [], 1), (0, None))
+
+    def test_appg_offices_reads_latest_register(self):
+        import sqlite3
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE appg_officers (edition, slug, member_id)")
+        conn.executemany("INSERT INTO appg_officers VALUES (?,?,?)", [
+            ("2026-01-01", "pro-life", 7), ("2026-06-29", "dying-well", 8),
+            ("2026-06-29", "humanist", 9), ("2026-06-29", "choice-at-the-end-of-life", 10)])
+        self.assertEqual(stance.appg_offices(conn), {8: {(2, 1)}, 10: {(2, -1)}})
+
+
+class CountryChampionTests(unittest.TestCase):
+    """The same test on every country sheet (Chris, 14 November 2026: "apply
+    5ca logic for all countries, apply everywhere")."""
+
+    def setUp(self):
+        self._was = stance.CHAMPIONS_ON
+        stance.CHAMPIONS_ON = True
+
+    def tearDown(self):
+        stance.CHAMPIONS_ON = self._was
+
+    def test_tuples_and_dicts(self):
+        votes = [(2, "2026-01-01", "a", "vote"), (2, "2026-02-01", "b", "automatic")]
+        col, note = stance.champion_cap("++", votes)
+        self.assertEqual(col, "+")
+        self.assertIn("NOT A CHAMPION", note)
+        own = votes + [(1, "d", "s", "speech"), (2, "d", "q", "question"), (1, "d", "b", "sponsored")]
+        self.assertEqual(stance.champion_cap("++", own), ("++", None))
+        dicts = [{"value": 2, "kind": "speech"}] * 3
+        self.assertEqual(stance.champion_cap("++", dicts, kinds=("speech",)), ("++", None))
+        self.assertEqual(stance.champion_cap("++", dicts, kinds=("question",))[0], "+")
+
+    def test_other_columns_untouched(self):
+        for col in ("+", "0", "-", "--"):
+            self.assertEqual(stance.champion_cap(col, []), (col, None))
+
+    def test_signatures_and_against_acts_do_not_count(self):
+        items = [(2, "d", "x", "motion-signed"), (2, "d", "x", "edm-signed"),
+                 (-2, "d", "x", "speech"), (2, "d", "x", "cosponsored")] * 2
+        self.assertEqual(stance.champion_cap("++", items)[0], "+")
+
+    def test_country_rows_pass_through_the_test(self):
+        from src import stance_pass as sp
+        row = {"column": "++", "comments": []}
+        out = sp._champion(row, [(2, "2026-01-01", "v", "vote")], [])
+        self.assertEqual(out["column"], "+")
+        self.assertTrue(out["comments"][0].startswith("NOT A CHAMPION"))
