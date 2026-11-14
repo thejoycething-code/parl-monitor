@@ -103,8 +103,17 @@ done
 # readings are AUTOMATIC and place a member only where no signed reading
 # does, labelled [SPEECH READING], from each country's next weekly sheets.
 # STANCE_SB=0 turns this phase off; STANCE_SB_CHUNK sets its chunk.
+# STANCE_SB_MAX=N (14 November 2026; Chris, "Start running half the backlog
+# now"): stop once N items have been read in this run (a one-off pass over
+# part of the backlog). Unset: no cap but the time budget. The count goes on
+# across the yield chain's re-queues (STANCE_SB_DONE carries it, as
+# mini_run.sh re-queues a yielded backfill with the same environment).
 SP_CHUNK="${STANCE_SB_CHUNK:-240}"
 [ "${STANCE_SB:-1}" = 0 ] && SP_CHUNK=0
+SP_MAX="${STANCE_SB_MAX:-0}"
+SP_DONE_FILE="${STANCE_SB_DONE:-}"
+sp_done=0
+[ -n "$SP_DONE_FILE" ] && [ -f "$SP_DONE_FILE" ] && sp_done="$(cat "$SP_DONE_FILE" 2>/dev/null || echo 0)"
 sp_left() { python3 tools/stance_pass.py --pending | sed -n 's/^ *total queueable: \([0-9]*\).*/\1/p'; }
 while [ "$rc" -eq 0 ] && [ "$SP_CHUNK" -gt 0 ]; do
   left="$(bash tools/collector_budget.sh 100000 "$SECONDS")"
@@ -116,17 +125,27 @@ while [ "$rc" -eq 0 ] && [ "$SP_CHUNK" -gt 0 ]; do
     echo "  stance-pass: another job is waiting; the next run goes on"
     break
   fi
+  this_chunk="$SP_CHUNK"
+  if [ "$SP_MAX" -gt 0 ]; then
+    if [ "$sp_done" -ge "$SP_MAX" ]; then
+      echo "  stance-pass: STANCE_SB_MAX ($SP_MAX) read; stopping"
+      break
+    fi
+    [ $((SP_MAX - sp_done)) -lt "$this_chunk" ] && this_chunk=$((SP_MAX - sp_done))
+  fi
   before="$(sp_left)"
   [ "${before:-0}" -eq 0 ] && { echo "  stance-pass: nothing left to read"; break; }
   SESSION_JUDGE_PROMPT="$PROMPT" \
-    bash tools/session_judge.sh tools/stance_pass.py "$SP_CHUNK" 20 || { rc=1; break; }
+    bash tools/session_judge.sh tools/stance_pass.py "$this_chunk" 20 || { rc=1; break; }
   after="$(sp_left)"
   if [ "${after:-0}" -ge "${before:-0}" ]; then
     echo "  [gap] stance-pass: a chunk read nothing (is claude signed in?); stopping"
     rc=1
     break
   fi
-  echo "  stance-pass: $((before - after)) read this chunk, $after left"
+  sp_done=$((sp_done + before - after))
+  [ -n "$SP_DONE_FILE" ] && echo "$sp_done" > "$SP_DONE_FILE"
+  echo "  stance-pass: $((before - after)) read this chunk, $after left${SP_MAX:+ ($sp_done of ${SP_MAX} this pass)}"
 done
 
 python3 tools/ca_5ca.py --all || { echo "  [gap] the 5CA sheets failed; last week's stand"; rc=1; }

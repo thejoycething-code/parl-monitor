@@ -70,15 +70,41 @@ class WaitingJobTests(unittest.TestCase):
     def test_no_yield_in_the_first_ten_minutes(self):
         # 14 November 2026: Brazil's backfill yielded at its first check on
         # every one of its nine turns and read nothing.
-        old = {k: os.environ.get(k) for k in ("MINI_YIELD_QUEUE", "MINI_YIELD_AFTER")}
+        old = {k: os.environ.get(k) for k in ("MINI_YIELD_QUEUE", "MINI_YIELD_AFTER", "MINI_JOB_STARTED")}
         os.environ["MINI_YIELD_QUEUE"] = self.queue
         os.environ.pop("MINI_YIELD_AFTER", None)
+        os.environ.pop("MINI_JOB_STARTED", None)
         try:
             self.ticket("br-weekly", self.sleeper.pid)
             self.assertFalse(drain.yield_now(clock=lambda: drain._STARTED + 599))
             drain._yield["at"] = None
             self.assertTrue(drain.yield_now(clock=lambda: drain._STARTED + 601))
         finally:
+            for k, v in old.items():
+                if v is None:
+                    os.environ.pop(k, None)
+                else:
+                    os.environ[k] = v
+
+    def test_ten_minutes_count_from_the_job_not_the_process(self):
+        # 14 November 2026: a shell loop asks tools/mini_yield.py, a fresh
+        # process at every check, so the job's start (MINI_JOB_STARTED, set
+        # by mini_run.sh) is what counts; else ca-stance-backfill never yields.
+        import time as _t
+        keys = ("MINI_YIELD_QUEUE", "MINI_YIELD_AFTER", "MINI_JOB_STARTED")
+        old = {k: os.environ.get(k) for k in keys}
+        os.environ["MINI_YIELD_QUEUE"] = self.queue
+        os.environ.pop("MINI_YIELD_AFTER", None)
+        try:
+            self.ticket("br-weekly", self.sleeper.pid)
+            os.environ["MINI_JOB_STARTED"] = str(_t.time() - 700)
+            drain._yield.update(at=None, who=None)
+            self.assertTrue(drain.yield_now(clock=lambda: drain._STARTED + 1))
+            os.environ["MINI_JOB_STARTED"] = str(_t.time() - 60)
+            drain._yield.update(at=None, who=None)
+            self.assertFalse(drain.yield_now(clock=lambda: drain._STARTED + 9999))
+        finally:
+            drain._yield.update(at=None, who=None)
             for k, v in old.items():
                 if v is None:
                     os.environ.pop(k, None)

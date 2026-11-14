@@ -269,6 +269,10 @@ case "$JOB" in
       export MINI_YIELD_QUEUE="$QUEUE"
       YIELD_FLAG="$RUNNER/locks/yielded-$JOB-$$"
       export MINI_YIELD_FLAG="$YIELD_FLAG"
+      # When the job's own work began (14 November 2026): a shell loop asks
+      # tools/mini_yield.py, a NEW process each time, so "ten minutes of
+      # work first" must count from here, not from that process's start.
+      export MINI_JOB_STARTED="$(date +%s)"
       rm -f "$YIELD_FLAG"
       echo "  backfill: yields the lock to any other job that queues (MINI_YIELD=0 to hold it)"
     fi ;;
