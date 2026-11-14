@@ -25,6 +25,10 @@
   <dict>
     <key>JOB_TIMEOUT</key>
     <string>5400</string>
+    <!-- 14 November 2026: the scoring runs outside the writers' lock (tools/mini_run.sh step 0b),
+         so it can take three hours without holding anyone up; the save keeps JUDGE_SAVE_TIMEOUT. -->
+    <key>JUDGE_SCORE_TIMEOUT</key>
+    <string>10800</string>
   </dict>
   <key>StartCalendarInterval</key>
   <dict><key>Hour</key><integer>23</integer><key>Minute</key><integer>5</integer></dict>

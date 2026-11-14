@@ -234,7 +234,8 @@ class WrapperPhaseTests(unittest.TestCase):
 
     def run_block(self, job, **env):
         script = ('set -u\nset -- {job}\nRUNNER={runner}\nCLONE="$RUNNER/parl-monitor"\n'
-                  'LOCK="$RUNNER/locks/state"\nJOB={job}\nJOB_TIMEOUT=5400\nLOCK_SUFFIX=\n{block}\n'
+                  'LOCK="$RUNNER/locks/state"\nJOB={job}\nJOB_TIMEOUT=5400\nLOCK_SUFFIX=\n'
+                  '[ -n "${{HOLD_LOCK:-}}" ] && echo $$ > "$LOCK/pid"\n{block}\n'
                   'echo "AFTER phase=${{JUDGE_PHASE:-}} timeout=$JOB_TIMEOUT clone=$CLONE lock=$LOCK"\n'
                   ).format(job=job, runner=self.runner, block=phase_block())
         path = os.path.join(self.tmp, "run.sh")
@@ -261,6 +262,13 @@ class WrapperPhaseTests(unittest.TestCase):
         out = self.run_block("judge", JUDGE_PHASE="score")
         self.assertNotIn("CHILD", out)
         self.assertIn("clone={0}/judge lock={0}/locks/state-judge".format(self.runner), out)
+
+    def test_a_run_already_holding_the_writers_lock_does_not_split(self):
+        lock = os.path.join(self.runner, "locks", "state")
+        os.makedirs(lock)
+        out = self.run_block("judge", HOLD_LOCK="1")
+        self.assertNotIn("CHILD", out)
+        self.assertIn("AFTER phase= timeout=5400", out)
 
     def test_an_unmarked_job_or_the_switch_off_runs_as_before(self):
         for job, env in (("weekly", {}), ("judge", {"MINI_JUDGE_SPLIT": "0"})):
