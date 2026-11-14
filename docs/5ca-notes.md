@@ -713,3 +713,20 @@ position but keep the weighting".
 - ABSENT (Commons sheets, `stance.absence_notes`): a sitting MP who held the
   seat on the day of one of the area's 2 latest key divisions this Parliament
   (400 or more MPs voting) and cast no vote.
+
+## Party line (UK, 14 November 2026)
+
+Chris: "Yes + or - when whipped", only where "it has to be obvious they do and
+repeatedly so", and no party estimates on conscience issues. A Commons member
+with no votes of their own on an issue takes + or - from their party when, this
+Parliament, the party voted as one (95% or more of at least 10 of its MPs in one
+lobby) on at least 3 divisions on the issue, all the same way, and split on no
+more than a tenth of them. Free-vote titles never count, and abortion, assisted
+dying and surrogacy/embryology are excluded (`party_line:` in
+config/stance_overrides.yaml). Never ++ or --. A member's own vote always wins,
+so the floors still make decriminalisation and assisted-suicide voters --, and a
+member at 0 on a mixed record or placed on their own words keeps that.
+
+First run (14 Nov store): only free speech qualifies (Labour against us,
+Conservative with us; 5 MPs moved off 0). Gender medicine has two such
+divisions; at 2 it would move 49 MPs (Labour -, Conservative +).
