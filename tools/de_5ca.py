@@ -447,6 +447,13 @@ def build_rows(sitting, ev, today):
             if e.get("core"):
                 cv.hit(hits, e["core"], e["line"])
         col, note = cv.apply(col, hits)
+        # ++ is a champion (Chris, 14 November 2026; stance.champion_cap). In
+        # the Bundestag a bill or motion is the whole group's, so only the
+        # member's own speeches and questions count.
+        col, champ = stance.champion_cap(col, [e for e in items if not e["earlier"]],
+                                         kinds=("speech", "question"))
+        if champ:
+            note = champ + (" | " + note if note else "")
         party = (r["party"] or "").replace("\xad", "")
         seat = seat_of(r)
         auto = best is not None and best["kind"] == r5.AUTO_KIND

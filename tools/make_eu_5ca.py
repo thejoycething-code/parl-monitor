@@ -73,6 +73,7 @@ sys.path.insert(0, ROOT)
 
 from src import db, eureadings
 from src import readings5ca as r5
+from src import stance
 from src import stance_pass as sp
 
 OUT = os.path.join(ROOT, "briefs", "eu-5ca.csv")
@@ -194,6 +195,11 @@ def placements(conn, divisions, automatic=(), reads=None):
         col, conflict, decided = r5.place(scored, WEIGHTS)
         if conflict:
             col = {"++": "+", "--": "-"}.get(col, col)
+        # ++ is a champion (Chris, 14 November 2026; stance.champion_cap):
+        # three speech readings of their own with us, besides the votes.
+        col, champ = stance.champion_cap(col, (reads or {}).get(pid) or [])
+        if champ:
+            notes.insert(0, champ)
         if col == "++":
             got = (votes.get(pid) or {}).get(latest["vote_id"]) if latest else None
             if pid in present and got in (None, "abstention"):

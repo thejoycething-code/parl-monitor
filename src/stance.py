@@ -984,6 +984,46 @@ def champion_test(stance, evs, area, offices=(), min_acts=CHAMPION_MIN_ACTS):
                                   min_acts, "+" if side > 0 else "-"))
 
 
+# THE SAME TEST ON EVERY SHEET (Chris, 14 November 2026: "apply 5ca logic for
+# all countries, apply everywhere"). The other placers hold their evidence as
+# (value, date, line, kind) tuples, or dicts with "value"/"stance" and
+# "kind". A member's OWN acts: a speech, a question, a motion or EDM they
+# tabled, a bill they sponsored (never a vote, an automatic verdict, a
+# signature on someone else's motion, a co-sponsorship or a group's bill).
+OWN_ACT_KINDS = ("debate", "pq", "edm", "speech", "question", "motion", "sponsored", "bill")
+
+
+def champion_note(acts, min_acts=CHAMPION_MIN_ACTS, appg=False):
+    return ("NOT A CHAMPION: ++ needs {0} speeches, questions or motions/bills of their own "
+            "on our side{1}; this member has {2}, so +".format(
+                min_acts, " (or office in an APPG on our side)" if appg else "", acts))
+
+
+# CHAMPIONS_ON: the switch for the country placers (the UK's is the champions:
+# block in config/stance_overrides.yaml). tests/__init__.py turns it off so
+# the older placement tests keep testing what they were written for;
+# ChampionTests and CountryChampionTests turn it on.
+CHAMPIONS_ON = True
+
+
+def champion_cap(column, items, kinds=OWN_ACT_KINDS, min_acts=CHAMPION_MIN_ACTS, office=False):
+    """(column, note or None): ++ stays only with min_acts own acts on our
+    side (or `office`); else +. Any other column is returned unchanged."""
+    if column != "++" or not CHAMPIONS_ON:
+        return column, None
+    acts = 0
+    for s in items or ():
+        if isinstance(s, dict):
+            value, kind = s.get("value", s.get("stance")), s.get("kind")
+        else:
+            value, kind = s[0], (s[3] if len(s) > 3 else "vote")
+        if kind in kinds and (value or 0) > 0:
+            acts += 1
+    if acts >= min_acts or office:
+        return column, None
+    return "+", champion_note(acts, min_acts)
+
+
 WAVER_MAJORITY = 5000
 WAVER_MIN_GOOD_VOTES = 2
 _TARGET_RE = re.compile(r"^(?:Tell|Urge|Ask)\s+(?:Sir\s+|Dame\s+|Dr\s+)?([A-Z][a-z'\-]+(?:\s+[A-Z][A-Za-z'\-]+){0,2}?)(?::|\s+to\b|\s+is\b|\s+knows\b|\s+No\b|\s*[-–—])")

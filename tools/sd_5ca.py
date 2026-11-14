@@ -232,9 +232,13 @@ def build_rows(conn, area, entries, automatic=None):
         rec = per[key]
         column, conflict, decided = place(rec["scored"])
         comments = list(reversed(sorted(rec["lines"])))
+        # ++ is a champion (Chris, 14 November 2026; stance.champion_cap).
+        column, champ = stance.champion_cap(column, rec["scored"])
         if conflict:
             comments.insert(0, "MIXED RECORD: directional evidence on both "
                                "sides -- read the acts, not the column")
+        if champ:
+            comments.insert(0, champ)
         if decided:
             based = stance.based_on("vote", decided[1] or today)
             confidence = "strong (recorded vote, human-confirmed meaning line)"

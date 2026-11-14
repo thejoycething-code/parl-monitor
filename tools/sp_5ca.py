@@ -240,6 +240,8 @@ def build_rows(conn, area, entries, motion_entries=None, automatic=None):
         rec = per[pid]
         column, conflict, decided = place(rec["scored"])
         comments = list(reversed(sorted(rec["lines"])))
+        # ++ is a champion (Chris, 14 November 2026; stance.champion_cap).
+        column, champ = stance.champion_cap(column, rec["scored"])
         # A conflict is information, not an anomaly: members under a whip
         # WILL show mixed records, and the interesting split is a CHOSEN act
         # (proposing or signing a motion, nobody makes you) against the
@@ -259,6 +261,8 @@ def build_rows(conn, area, entries, motion_entries=None, automatic=None):
         elif conflict:
             comments.insert(0, "MIXED RECORD: directional evidence on both "
                                "sides -- read the acts, not the column")
+        if champ:
+            comments.insert(0, champ)
         if decided:
             based = stance.based_on(
                 {"vote": "vote", "motion": "edm",

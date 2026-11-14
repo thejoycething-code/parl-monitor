@@ -540,7 +540,7 @@ def finish_row(pid, lines, scored, weights, name, party, where, sitting, cap_not
             row["comments"].insert(0, "MIXED RECORD: directional evidence on both sides -- read "
                                       "the acts, not the column")
         row["speech_reading"] = False
-        return row
+        return _champion(row, scored, read)
     row = r5.finish_row(pid, lines, [], weights, name, party, where, sitting, today=today)
     row["column"] = column
     if column == "++" and cap_note:
@@ -555,6 +555,16 @@ def finish_row(pid, lines, scored, weights, name, party, where, sitting, cap_not
     row["confidence"] = conf
     row["decision_maker"] += READ_TAG
     row["speech_reading"] = True
+    return _champion(row, scored, read)
+
+
+def _champion(row, scored, read):
+    """++ is a champion (Chris, 14 November 2026; stance.champion_cap): every
+    act with us AND at least three speeches, questions or bills of their own."""
+    column, note = stance.champion_cap(row["column"], list(scored) + list(read))
+    if note:
+        row["column"] = column
+        row["comments"].insert(0, note)
     return row
 
 

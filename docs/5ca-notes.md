@@ -688,3 +688,13 @@ for ++ only").
 Store of 13 November, Commons ++ before -> after: abortion 76 -> 17, assisted
 dying 273 -> 42, gender 137 -> 21, single-sex spaces 129 -> 20, parental
 rights 51 -> 1, free speech 96 -> 47, marriage 30 -> 6.
+
+Every country sheet too (Chris, 14 November 2026: "apply 5ca logic for all
+countries, apply everywhere"): `stance.champion_cap` runs in
+`stance_pass.finish_row` (Australia, Ireland, the US and every country sheet),
+Canada federal, the provinces, NI, Senedd, Holyrood, the Bundestag and the EU.
+Own acts there: speeches, questions, motions tabled and bills sponsored (never
+a vote, an automatic verdict, a signature or a co-sponsorship). In the
+Bundestag only speeches and questions count, because bills and motions belong
+to the group; in the European Parliament, speech readings. Threshold 3 "for
+now" (Chris).
