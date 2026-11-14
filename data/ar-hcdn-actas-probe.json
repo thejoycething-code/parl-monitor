@@ -3,6 +3,18 @@
  "history": [
   {
    "actas_listed": 0,
+   "date": "2026-11-14",
+   "divisions_stored": 0,
+   "formats": {},
+   "listing_status": null,
+   "member_by_member": null,
+   "newest_date": null,
+   "requests": 0,
+   "run_at": "2026-11-14T18:43Z",
+   "verdict": "blocked"
+  },
+  {
+   "actas_listed": 0,
    "date": "2026-11-07",
    "divisions_stored": 0,
    "formats": {},
@@ -65,58 +77,47 @@
  "latest": {
   "actas_listed": 0,
   "agenda": {
-   "ahead": 1,
-   "details_read": 1,
-   "meetings": 1,
-   "status": "ok",
+   "ahead": 0,
+   "details_read": 0,
+   "meetings": 0,
+   "status": "robots.txt refuses",
    "url": "https://www.hcdn.gob.ar/comisiones/agenda/",
-   "with_subject": 1
+   "with_subject": 0
   },
   "candidates": [],
-  "date": "2026-11-07",
+  "date": "2026-11-14",
   "divisions_stored": 0,
   "doc_hosts": {},
   "documents": [],
   "formats": {},
-  "gaps": [],
-  "home_status": "ok",
+  "gaps": [
+   "committee agenda: robots.txt refuses us; not asked"
+  ],
+  "home_status": null,
   "host": "www.hcdn.gob.ar",
   "listing_source": null,
-  "listing_status": "no listing link",
+  "listing_status": null,
   "listing_url": null,
   "member_by_member": null,
   "newest_date": null,
   "positions_stored": 0,
   "reader": "built blind on 21 October 2026 from hand-written fixtures; unmeasured until a run stores an acta",
-  "requests": 3,
+  "requests": 0,
   "robots": {
    "www.hcdn.gob.ar": {
     "asked": [
      {
-      "allowed": true,
+      "allowed": false,
       "url": "https://www.hcdn.gob.ar/comisiones/agenda/"
-     },
-     {
-      "allowed": true,
-      "url": "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1393&prosecretaria=comisiones"
-     },
-     {
-      "allowed": true,
-      "url": "https://www.hcdn.gob.ar/"
      }
     ],
     "crawl_delay": null,
     "disallows_for_us": [
-     "/*frames.jsp*",
-     "/.content*/",
-     "/PEC/",
-     "/pec/",
-     "/sandbox/",
-     "/system/modules/"
+     "unreachable: robots.txt for www.hcdn.gob.ar unreachable (<urlopen error _ssl.c:1064: The handshake operation timed out>); host skipped until it answers"
     ]
    }
   },
-  "run_at": "2026-11-07T18:32Z",
-  "verdict": "not-found"
+  "run_at": "2026-11-14T18:43Z",
+  "verdict": "blocked"
  }
 }

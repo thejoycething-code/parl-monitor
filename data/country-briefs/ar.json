@@ -14,25 +14,27 @@
  "ar-codigo-penal-de-la-nacion-modificaciones-sobre-t-dip-3943-d-2026": {
   "changelog": [
    "2026-10-29 tools/country_briefs.py drafted every cell",
-   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "947746841c1d82970dd3078b51a1f87b4d8c11d26576c4c4eea863a0d7560e04",
+  "content": "68c265990b946dd927cf87ef1f0480ebb13baed14f404543567f27b5e3c81592",
   "generated": "2026-10-29",
   "key": "dip/3943-D-2026",
   "ready": false,
-  "sha": "f63111d38bac2c1ddec28f8dfe354f182677b7de632037cfc43a83133ba59216",
+  "sha": "09a5214cd903545e73158c1bbfe24c60fb489916d52b96f9b446bc660f1b7ab1",
   "title": "CODIGO PENAL DE LA NACION. MODIFICACIONES SOBRE TIPIFICACION DE LA COMPRAVENTA DE NIÑAS Y NIÑOS COMO DELITO AUTONOMO Y COMO MODALIDAD DEL DELITO DE TRATA DE PERSONAS. MODIFICACION DE LA LEY 27146, DE ORGANIZACION Y COMPETENCIA DE LA JUSTICIA FEDERAL Y NACIONAL PENAL."
  },
  "ar-establecese-un-marco-normativo-nacional-que-proh-dip-4948-d-2026": {
   "changelog": [
    "2026-10-29 tools/country_briefs.py drafted every cell",
-   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "a15c8805f718146748a2522c44321211cf1e813d2f206fd1fd2e7aaa17626fa7",
+  "content": "78e175d2acaebe79b5b9fdd9d4a548dae416c2f65f87beda1589dd5254a48a44",
   "generated": "2026-10-29",
   "key": "dip/4948-D-2026",
   "ready": false,
-  "sha": "6c4f01472c522e68fe9e50d927fff8c55edbc25878a5ba2151d186057d0b73d3",
+  "sha": "dcc4bbb49a775a1f2492b87bc07601d9ccf25e1540f6481275548af2359ddff9",
   "title": "ESTABLECESE UN MARCO NORMATIVO NACIONAL QUE PROHIBA EN JURISDICCION FEDERAL LOS ESTABLECIMIENTOS DE EXPLOTACION SEXUAL EN TODAS SUS MODALIDADES."
  },
  "ar-expresar-beneplacito-por-el-20-aniversario-de-la-dip-5270-d-2026": {

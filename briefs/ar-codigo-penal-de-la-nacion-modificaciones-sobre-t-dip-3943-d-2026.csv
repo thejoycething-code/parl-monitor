@@ -30,7 +30,7 @@ PROMPTS FOR AI - PLAN PHASE
 What is the language for this petition?,"Spanish (Latin American, Argentina). diputados y senadores, la Cámara, el Senado, la sesión, el dictamen, el expediente"
 Who will sign the emails for this petition?,Christopher Joyce
 Who is the petition addressed to?,"All members of the Senado de la Nación (legisladores).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 25; allies (++): 47; firm opponents (--): 0, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 72; allies (++): 0; firm opponents (--): 0, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]"
 What are we asking for in the petition?,"[CAMPAIGNER: the ask, once CitizenGO's position on this bill is confirmed]"
 Why would they listen to us?,"[CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
@@ -65,7 +65,7 @@ RF#4/1,What's the gain for freedom and our values if we win?,,See the good outco
 RF#4/2,What's the cost to freedom and our values if we lose?,,See the bad outcome. No backlash risk identified: expect 0.,,,
 TOTAL IF WE WIN,,0,,0,0,
 TOTAL IF WE LOSE,,0,,0,0,
-FIVE COLUMNS ANALYSIS,Five Column Analysis (Senado de la Nación): ++ x47  + x3  0 x22  - x0  -- x0. Targets (Y): 25. The sheet is beside this file: ar-codigo-penal-de-la-nacion-modificaciones-sobre-t-dip-3943-d-2026-5ca.csv.
+FIVE COLUMNS ANALYSIS,Five Column Analysis (Senado de la Nación): ++ x0  + x50  0 x22  - x0  -- x0. Targets (Y): 72. The sheet is beside this file: ar-codigo-penal-de-la-nacion-modificaciones-sobre-t-dip-3943-d-2026-5ca.csv.
 EVALUATE DASHBOARD
 Emails Bluebook link related to this campaign,
 Number of total emails sent for this campaign,
@@ -112,3 +112,4 @@ No watched or tier-1 vote on this bill in the store yet.
 Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
 Changelog: 2026-10-29 tools/country_briefs.py drafted every cell
 Changelog: 2026-10-31 tools/country_briefs.py refreshed by the builder
+Changelog: 2026-11-14 tools/country_briefs.py refreshed by the builder

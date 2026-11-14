@@ -1,0 +1,26 @@
+{
+ "about": "The Jefe de Gabinete's Informes read from the Camara de Diputados' copies by the scheduled Argentina weekly on the Mac Mini (tools/ar_jgm_informes.py; AR4). Built blind on 13 November 2026.",
+ "history": [
+  {
+   "date": "2026-11-14",
+   "index_status": null,
+   "links": 0,
+   "newest": null,
+   "requests": 0
+  }
+ ],
+ "latest": {
+  "date": "2026-11-14",
+  "gaps": [
+   "the informes index: robots.txt refuses https://www.hcdn.gob.ar/secparl/dgral_info_parlamentaria/informes/index.html; the step stops for this run"
+  ],
+  "index_status": null,
+  "index_url": "https://www.hcdn.gob.ar/secparl/dgral_info_parlamentaria/informes/index.html",
+  "links": 0,
+  "newest": null,
+  "read": [],
+  "reader": "jgm-1",
+  "requests": 0
+ },
+ "read": {}
+}

@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Senado de la Nación (legisladores).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 25; allies (++): 47; firm opponents (--): 0, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 72; allies (++): 0; firm opponents (--): 0, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Senado de la Nación): ++ x47  + x3  0 x22  - x0  -- x0. Targets (Y): 25. The sheet is beside this file: ar-establecese-un-marco-normativo-nacional-que-proh-dip-4948-d-2026-5ca.csv.
+Five Column Analysis (Senado de la Nación): ++ x0  + x50  0 x22  - x0  -- x0. Targets (Y): 72. The sheet is beside this file: ar-establecese-un-marco-normativo-nacional-que-proh-dip-4948-d-2026-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -177,3 +177,4 @@ Changelog:
 
 - 2026-10-29 tools/country_briefs.py drafted every cell
 - 2026-10-31 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

@@ -12,7 +12,7 @@
  "https://votaciones.hcdn.gob.ar": {
   "first": "2026-11-14",
   "last": "2026-11-14",
-  "reason": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
+  "reason": "<urlopen error _ssl.c:1064: The handshake operation timed out>"
  },
  "https://www.consiglio.regione.lazio.it": {
   "first": "2026-11-14",
@@ -23,5 +23,10 @@
   "first": "2026-11-14",
   "last": "2026-11-14",
   "reason": "<urlopen error timed out>"
+ },
+ "https://www.hcdn.gob.ar": {
+  "first": "2026-11-14",
+  "last": "2026-11-14",
+  "reason": "<urlopen error _ssl.c:1064: The handshake operation timed out>"
  }
 }

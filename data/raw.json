@@ -3643,9 +3643,16 @@
       "sha256": "31dd2ce3bc4e08a79daf0e5298cd1eee221dd40e1d5b04d251ad9e95b6ceb82c"
     },
     "2026-11-14": {
-      "bytes": 292884468,
+      "bytes": 296174772,
       "feeds": [
+        "ar-agenda",
+        "ar-amendment-text",
+        "ar-courts",
         "ar-govdocs",
+        "ar-petitions",
+        "ar-regional-agenda",
+        "ar-regions",
+        "ar-rollcalls",
         "at-agenda",
         "at-chamber",
         "at-courts",
@@ -3743,10 +3750,11 @@
         "pt-regional-agenda",
         "pt-rollcalls"
       ],
-      "files": 12771,
-      "published_by": "run 43626437904",
-      "published_utc": "2026-11-14T18:33:05Z",
-      "sha256": "ee2687be303cc4b245c1db9a89e498fc8383688aa2ee147402deb9a98f27e05c"
+      "files": 12874,
+      "parts": 2,
+      "published_by": "local",
+      "published_utc": "2026-11-14T19:08:57Z",
+      "sha256": "f3b85a7f61e741b2961151a56b7ab3e17c0ee4110a923393833abecd6c335174"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
