@@ -50,16 +50,21 @@ def _fix(name):
 class OpenDataClient:
     """data.lachambre.be as read on 13 November 2026 (tests/fixtures/be/qrva_od_*)."""
 
-    def __init__(self, fail=()):
-        self.asked, self.fail = [], set(fail)
+    def __init__(self, fail=(), xml=True):
+        self.asked, self.fail, self.xml = [], set(fail), xml
 
-    def get_bytes(self, url, feed, slug, archive=True):
+    def get_bytes(self, url, feed, slug, archive=True, headers=None):
         self.asked.append(url)
         if "www.lachambre.be" in url:
             raise AssertionError("the main site was asked: " + url)
         for f in self.fail:
             if f in url:
                 raise be_chamber.FetchError(url, feed, slug, 403, "refused")
+        # The service answers in the first type the Accept names (14 November
+        # 2026: our client's default put JSON first, and every reply was JSON).
+        accept = (headers or {}).get("Accept", "application/json, text/xml")
+        if not self.xml or not accept.split(",")[0].strip().endswith("/xml"):
+            return b'{"start":0,"total":25336,"items":[{"SDOCNAME":"55--12-2338-2023202422771"}]}'
         if "/v0/qrva?leg=55&start=0" in url:
             return _fix("qrva_od_list_55.xml")
         if url.endswith("/v0/qrva/55-B101-6-1861-2022202318054"):
@@ -119,6 +124,15 @@ class OpenDataQuestionTests(unittest.TestCase):
         be_chamber.questions(run)
         # The first page is asked for the total; the stored question's record is not.
         self.assertEqual(again.asked, ["https://data.lachambre.be/v0/qrva?leg=55&start=0"])
+
+    def test_a_json_reply_is_a_gap_not_an_empty_list(self):
+        client = OpenDataClient(xml=False)
+        conn, run = self._run(client)
+        be_chamber.questions(run)
+        self.assertEqual(client.asked, ["https://data.lachambre.be/v0/qrva?leg=55&start=0"])
+        self.assertIsNone(conn.execute("SELECT 1 FROM be_record_reads WHERE doc_id="
+                                       "'qrva-od:55:0'").fetchone())
+        self.assertGreater(run.gaps, 0)
 
     def test_a_refused_record_leaves_the_page_unread_for_the_next_run(self):
         client = OpenDataClient(fail=("/v0/qrva/55-B101",))

@@ -170,11 +170,21 @@ def answer_from(page, key, url, lang):
 
 OD_HOST = "data.lachambre.be"
 OD_DOC = "https://data.lachambre.be/v0/qrva/{0}"
+# 14 November 2026: the open data answers in the first type the request's
+# Accept names, and our client's default puts JSON first; every reader here
+# parses XML (Content-Type application/xml when asked for it, probed from the
+# Mini). Every open-data request sends this.
+OD_ACCEPT = {"Accept": "application/xml, text/xml;q=0.9"}
 OD_THROTTLE_S = 5.0          # no robots.txt (404); the main site's crawl delay, kept
 # The open-data id kept among an answer's refs, marked so it is never taken
 # for the main site's dossier id (which the www reader keeps there too).
 OD_REF = re.compile(r"^od:(\d{2}-(?:B\d{3})?-\d+-\d+-\d{10,})$")
 OD_PUBLICA = re.compile(r"(B\d{3})?[^/]*?(\d{2}/\d{2}/\d{4})")
+
+
+def is_json(raw):
+    """True for a JSON reply (the open data's answer to a JSON-first Accept)."""
+    return _decode(raw or b"").lstrip()[:1] in ("{", "[")
 
 
 def od_fields(raw):
@@ -299,7 +309,7 @@ class BelgiumReader(pq_answers.Reader):
         key = str(row["key"])
         try:
             raw = self.client.get_bytes(OD_DOC.format(od_id), FEED, "qrva-od-{0}".format(key),
-                                        archive=False)
+                                        archive=False, headers=OD_ACCEPT)
         except Exception as exc:                        # noqa: BLE001 - fail loud
             return pq_answers.unreadable("open-data record of question {0}: {1}".format(
                 key, str(exc)[:140]), [key, od_id])

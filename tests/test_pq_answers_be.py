@@ -174,7 +174,7 @@ class FakeClient:
     def __init__(self, pages):
         self.pages, self.asked = pages, []
 
-    def get_bytes(self, url, feed, slug, archive=True):
+    def get_bytes(self, url, feed, slug, archive=True, headers=None):
         self.asked.append(url)
         return self.pages["nl" if "language=nl" in url else "fr"]
 

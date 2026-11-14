@@ -721,7 +721,10 @@ QUESTIONS = [
          # "accepted" status, and the Chamber's firewall refused us); "-od":
          # every earlier legislature now from the open data (tools/be_chamber.py
          # questions_od), a fresh start for each.
-         periods=tuple(Period("leg-{0}-od".format(leg), s0, e0,
+         # 14 November 2026: "leg-55-od" failed three times on a JSON reply (the
+         # client's Accept put JSON first; the reader parses XML); "-od2" starts
+         # it afresh with the XML asked for.
+         periods=tuple(Period("leg-{0}-od{1}".format(leg, "2" if leg == 55 else ""), s0, e0,
                               ("tools/be_chamber.py", "--only", "questions", "--term", str(leg),
                                "--since", s0, "--until", e0, "--budget-seconds", B), 2600)
                        for leg, s0, e0 in ((55, "2019-06-20", "2024-06-09"), (54, "2014-06-19", "2019-05-26"),

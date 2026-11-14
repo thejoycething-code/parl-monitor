@@ -422,10 +422,16 @@ def questions_od(run, leg):
             break
         try:
             raw = run.client.get_bytes(OD_LIST.format(leg, start), FEED,
-                                       "qrva-od-{0}-{1:05d}".format(leg, start))
+                                       "qrva-od-{0}-{1:05d}".format(leg, start),
+                                       headers=pqa.OD_ACCEPT)
         except FetchError as exc:
             run.gap("written questions of legislature {0} (open data, from {1}) unreadable: "
                     "{2}".format(leg, start, str(exc)[:100]))
+            break
+        if pqa.is_json(raw):
+            # 14 November 2026: a JSON-first Accept got JSON and read as "no total".
+            run.gap("written questions of legislature {0} (open data, from {1}): the reply is "
+                    "JSON, not the XML asked for".format(leg, start))
             break
         got = OD_TOTAL.search(pqa._decode(raw or b""))
         if not got:
@@ -456,7 +462,8 @@ def questions_od(run, leg):
                 break
             try:
                 doc = pqa.od_fields(run.client.get_bytes(pqa.OD_DOC.format(od_id), FEED,
-                                                         "qrva-od-doc-{0}".format(od_id)) or b"")
+                                                         "qrva-od-doc-{0}".format(od_id),
+                                                         headers=pqa.OD_ACCEPT) or b"")
             except FetchError as exc:
                 run.gap("open-data record {0} unreadable: {1}".format(od_id, str(exc)[:100]))
                 complete = False
