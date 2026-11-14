@@ -191,7 +191,7 @@ def main():
     banked = sheet.bank(ROOT, ref.replace(":", "-"), rec, md)
     fl = rec["flags"]; mv, mx = rec["moved_from_theirs"], rec["missing_from_theirs"]
     print("\n  THE FLAGS (members / our way / against / abstained / did not vote):")
-    for f in ("wavering", "conflict", "targeted", "none"):
+    for f in sheet.FLAGS + ("none",):
         v = fl[f]
         print("   {0:<10} {1:>4} {2:>4} {3:>4} {4:>4} {5:>4}".format(f.upper() if f != "none" else "no flag", v["n"], v["ours"], v["against"], v["abstained"], v["silent"]))
     print("  Placed against us and flagged WAVERING/CONFLICT: moved or abstained {0}/{1}; counting stay-aways {2}/{3}. Unflagged: {4}/{5}; {6}/{7}."
