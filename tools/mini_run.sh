@@ -76,6 +76,28 @@ if grep -q '^# mini_run: read-only' "$CLONE/jobs/$JOB.sh" 2>/dev/null; then
   LOCK="$RUNNER/locks/state$LOCK_SUFFIX"
   echo "  read-only job: own clone ($CLONE) and lock; writers are not waited for"
 fi
+# 0a. A LANE OF ITS OWN (14 November 2026; Chris: "build both"). A job whose
+# script says "# mini_run: own-lane NAME" never PUBLISHES the store (it may
+# read it, build pages, deploy, push the raw archive, whose sidecar merges
+# per folder): the deploy tracker, which held the writers' lock for 10 to 50
+# minutes every weekday morning while it built and shipped the site. It runs
+# in ~/runner/lane-NAME under locks/state-NAME, like the read-only jobs, and
+# commits what it writes with the same pull-rebase-push, except that a
+# conflict on a file a writer committed meanwhile goes to the writer's copy
+# (-X ours: the upstream side of a rebase), since a writer's page is built
+# from a store at least as new. Its first run starts its raw archive as an
+# APFS clone of the writers' (no extra disk) and pulls only what differs.
+# MINI_OWN_LANE=0 runs it in the writers' lane as before.
+PULL_X=()
+LANE=$(sed -n 's/^# mini_run: own-lane \([a-z][a-z0-9-]*\)$/\1/p' "$CLONE/jobs/$JOB.sh" 2>/dev/null | head -n 1)
+if [ -z "$LOCK_SUFFIX" ] && [ -n "$LANE" ] && [ "${MINI_OWN_LANE:-1}" != 0 ]; then
+  WRITERS_CLONE="$CLONE"
+  CLONE="$RUNNER/lane-$LANE"
+  LOCK_SUFFIX="-$LANE"
+  LOCK="$RUNNER/locks/state$LOCK_SUFFIX"
+  PULL_X=(-X ours)
+  echo "  own lane ($LANE): own clone ($CLONE) and lock; writers are not waited for"
+fi
 
 # 0b. A JUDGE SCORES OUTSIDE THE LOCK (14 November 2026; Chris: "restructure
 # the judge to score outside the lock and then take the lock briefly to save
@@ -248,6 +270,12 @@ if [ -n "${LOCK_SUFFIX:-}" ] && [ ! -d "$CLONE/.git" ]; then
   echo "  first run in $CLONE: cloning it"
   git clone -q "$(git -C "$RUNNER/parl-monitor" remote get-url origin)" "$CLONE" \
     || fail "git clone into $CLONE"
+  if [ -n "${WRITERS_CLONE:-}" ] && [ -d "$WRITERS_CLONE/data/raw" ]; then
+    mkdir -p "$CLONE/data"
+    cp -cR "$WRITERS_CLONE/data/raw" "$CLONE/data/" 2>/dev/null \
+      && echo "  raw archive started as a clone of the writers' copy" \
+      || { rm -rf "$CLONE/data/raw"; echo "  raw archive: no APFS clone here; the pull fetches it"; }
+  fi
 fi
 cd "$CLONE" || fail "no runner clone at $CLONE"
 git rebase --abort >/dev/null 2>&1
@@ -460,7 +488,7 @@ if ! git diff --cached --quiet; then
   git commit -q -m "$JOB (Mini): $(date -u +%Y-%m-%dT%H:%M)Z${store_unpublished:+ (raw archive and sent briefs only; store not published)}${build_failed:+ (sidecars only; build failed)}"
   STAGE=push
   for attempt in 1 2 3 4 5 6; do
-    if git pull -q --rebase --autostash origin "$REF"; then
+    if git pull -q --rebase --autostash "${PULL_X[@]+"${PULL_X[@]}"}" origin "$REF"; then
       git push -q origin "HEAD:$REF" && { pushed=1; break; }
     else
       git rebase --abort >/dev/null 2>&1   # never leave the tree mid-rebase
