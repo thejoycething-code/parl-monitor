@@ -7,8 +7,9 @@ name: Guatemala history
 # so the Mini's nightly history drain cannot read Guatemala.
 #
 # No schedule. The Mini dispatches it (tools/mini_run.sh gt-history-backfill ->
-# jobs/gt-history-backfill.sh) through tools/github_half.sh. Up to about an
-# hour of Actions minutes a run: only when Chris asks.
+# jobs/gt-history-backfill.sh, Thursdays 14:00 London) through
+# tools/github_half.sh. Up to about an hour of Actions minutes a run: once a
+# week (Chris, "Once a week", 15 November 2026).
 on:
   workflow_dispatch:
     inputs:
