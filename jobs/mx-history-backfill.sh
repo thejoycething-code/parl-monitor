@@ -16,6 +16,16 @@
 #
 #     MX_HISTORY_SECONDS  the GitHub run's clock (default 2700)
 #     MX_HISTORY_LEGS     legislatures, in order (default "65 64")
+#     MX_HISTORY_SHARD    K/N: this run's share of the votes (default all)
+#
+# SIDE BY SIDE (15 November 2026: Chris, "Can we run these side by side"):
+# N runs, each with MX_HISTORY_SHARD=K/N, MINI_BACKFILL_LANES>=N, started a
+# few minutes apart (github_half finds its run by start time):
+#     for k in 0 1 2; do MX_HISTORY_SHARD=$k/3 MINI_BACKFILL_LANES=3 \
+#       JOB_TIMEOUT=6000 nohup tools/mini_run.sh mx-history-backfill \
+#       > ~/runner/logs/mx-history-shard-$k.log 2>&1 & sleep 180; done
+# Each collects in its own lane (GitHub's stage_only runs are in groups of
+# their own) and saves under the lock in turn.
 set -eo pipefail
 cd "$(dirname "$0")/.."
 # SAVE-ONLY LOCKING (15 November 2026: Chris, "Switch both to save-only
@@ -26,7 +36,7 @@ cd "$(dirname "$0")/.."
 source tools/github_half.sh
 rc=0
 github_half mx-history.yml -f seconds="${MX_HISTORY_SECONDS:-2700}" \
-  -f legislatures="${MX_HISTORY_LEGS:-65 64}" || rc=$?
+  -f legislatures="${MX_HISTORY_LEGS:-65 64}" -f shard="${MX_HISTORY_SHARD:-}" || rc=$?
 if [ "$rc" -ne 0 ]; then
   echo "mx-history: GitHub's run did not collect (tools/github_half.sh exit $rc)" >&2
   exit 1

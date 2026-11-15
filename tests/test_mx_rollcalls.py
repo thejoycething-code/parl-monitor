@@ -376,6 +376,38 @@ class LxivPeriods(unittest.TestCase):
         self.assertTrue(got[0][1].startswith("Primer Per"))
 
 
+class Shards(unittest.TestCase):
+    """Side by side (15 November 2026): shard K/N reads only the votes whose
+    number is K mod N; every shard indexes them all."""
+
+    def test_a_shard_reads_only_its_share(self):
+        for shard, want in (((1, 2), 0), ((0, 2), 1)):
+            conn = store()
+            new, read, _ours, _gaps = mxr.pull_votes(conn, FakeClient(vote_routes()),
+                                                     "2026-10-10", gaceta={},
+                                                     log=lambda *a: None, shard=shard)
+            self.assertEqual((new, read), (1, want), shard)
+
+    def test_parse_shard(self):
+        self.assertEqual(mxr.parse_shard("1/3"), (1, 3))
+        self.assertIsNone(mxr.parse_shard(""))
+        for bad in ("3/3", "x", "1/0"):
+            with self.assertRaises(Exception):
+                mxr.parse_shard(bad)
+
+    def test_wired_from_the_mini_to_the_runner(self):
+        def read(*parts):
+            with open(os.path.join(ROOT, *parts), encoding="utf-8") as fh:
+                return fh.read()
+        self.assertIn('-f shard="${MX_HISTORY_SHARD:-}"', read("jobs", "mx-history-backfill.sh"))
+        flow = read(".github", "workflows", "mx-history.yml")
+        self.assertIn("MX_HISTORY_SHARD: ${{ inputs.shard }}", flow)
+        # Only a stage_only run leaves the writers' group.
+        self.assertIn("inputs.stage_only == true && format('mx-history-stage-{0}', inputs.shard)"
+                      " || 'parl-monitor-state'", flow)
+        self.assertIn('--shard "$MX_HISTORY_SHARD"', read("jobs", "mx-history-collect.sh"))
+
+
 class Jobs(unittest.TestCase):
     def test_the_mini_job_is_a_clock_that_needs_no_store(self):
         with open(os.path.join(ROOT, "jobs", "mx-weekly.sh"), encoding="utf-8") as fh:
