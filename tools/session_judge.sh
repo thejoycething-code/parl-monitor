@@ -71,7 +71,14 @@ fi
 # the Canada backfill sat silent until its 5400s JOB_TIMEOUT killed it, with
 # nothing scored and nothing said. Now it fails in a minute and says why.
 CHECK_S="${CLAUDE_CHECK_TIMEOUT:-60}"
-AUTH=$(perl "$TIMELIMIT" "$CHECK_S" claude auth status --json 2>/dev/null </dev/null | python3 -c '
+# From the internal disk (15 November 2026): the job's own folder is on the
+# Mini's external SSD, and the first time claude touched that volume macOS
+# held it on a "removable volume" permission prompt on the Mini's screen.
+# Started there, `claude auth status` waited out its time limit and the
+# judge reported "not signed in", scoring nothing. The sessions themselves
+# already run in folders under TMPDIR, on the internal disk.
+CLAUDE_CWD="${TMPDIR:-/tmp}"
+AUTH=$(cd "$CLAUDE_CWD" && perl "$TIMELIMIT" "$CHECK_S" claude auth status --json 2>/dev/null </dev/null | python3 -c '
 import json, sys
 try:
     d = json.load(sys.stdin)
@@ -87,7 +94,7 @@ if [ "$AUTH" != "ok" ]; then
 fi
 
 # Flags this claude knows (older builds lack some); the confinement ones are required.
-HELP=$(perl "$TIMELIMIT" "$CHECK_S" claude --help 2>&1 </dev/null)
+HELP=$(cd "$CLAUDE_CWD" && perl "$TIMELIMIT" "$CHECK_S" claude --help 2>&1 </dev/null)
 FLAGS=(-p --model "$MODEL" --tools Read,Edit --allowedTools Read,Edit --permission-mode acceptEdits
        --strict-mcp-config --no-session-persistence)
 for f in --restricted --permission-prompts; do
