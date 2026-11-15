@@ -75,7 +75,9 @@ class GitIntegrationTests(unittest.TestCase):
         os.makedirs(os.path.join(d, "data"))
         open(os.path.join(d, ".gitattributes"), "w").write("data/parl-monitor.db.json merge=db-sidecar\n")
         git("config", "merge.db-sidecar.driver",
-            "python3 {0} %O %A %B".format(os.path.join(ROOT, "tools", "merge_sidecar.py")))
+            # Quoted: on the Mini the clone sits under "/Volumes/M6 Mini SSD"
+            # (15 November 2026), and an unquoted path split at the spaces.
+            "python3 '{0}' %O %A %B".format(os.path.join(ROOT, "tools", "merge_sidecar.py")))
         def write(side):
             with open(os.path.join(d, "data", "parl-monitor.db.json"), "w") as fh:
                 json.dump(side, fh, indent=2, sort_keys=True); fh.write("\n")
