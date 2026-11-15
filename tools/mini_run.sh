@@ -600,13 +600,24 @@ export GH_TOKEN
 # published store (already_current); anything else is pulled as before.
 KEPT="$RUNNER/cache/store-kept"
 STORE_FILES="parl-monitor.db .store-pulled .store-local.json"
-if grep -q '^# mini_run: no-store' "jobs/$JOB.sh" && [ "${COLLECT_PHASE:-}" = collect ]; then
+# A no-store job's SAVE still needs the store when a stage it is saving
+# holds store changes (15 November 2026: the Mexico history shards' GitHub
+# runs staged rows, and all three saves stopped at "there is no store here").
+NO_STORE=
+if grep -q '^# mini_run: no-store' "jobs/$JOB.sh"; then
+  NO_STORE=1
+  if [ "${COLLECT_PHASE:-}" = save ] && python3 tools/collect_stage.py wants-store; then
+    echo "  a no-store job, but its staged change holds store rows: fetching the store to save it"
+    NO_STORE=
+  fi
+fi
+if [ -n "$NO_STORE" ] && [ "${COLLECT_PHASE:-}" = collect ]; then
   # A no-store job in a collect lane (the overnight watch, 14 November
   # 2026): the lane's copy goes; the writers' set-aside is not the lane's.
   echo "  no store needed"
   rm -f data/parl-monitor.db data/parl-monitor.db-wal data/parl-monitor.db-shm \
     data/.store-pulled data/.store-local.json
-elif grep -q '^# mini_run: no-store' "jobs/$JOB.sh"; then
+elif [ -n "$NO_STORE" ]; then
   echo "  no store needed"
   if [ -f data/parl-monitor.db ]; then
     rm -rf "$KEPT" && mkdir -p "$KEPT"

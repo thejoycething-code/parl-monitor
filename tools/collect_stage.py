@@ -415,7 +415,8 @@ def done(folder=None, log=print):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("command", choices=["begin", "stage", "save", "done", "count"])
+    ap.add_argument("command", choices=["begin", "stage", "save", "done", "count",
+                                            "wants-store"])
     ap.add_argument("--job", default=os.environ.get("MINI_JOB", ""))
     ap.add_argument("--rc", type=int, default=0)
     ap.add_argument("--stage", default=None)
@@ -430,6 +431,11 @@ def main(argv=None):
         return save(args.stage)
     if args.command == "done":
         return done(args.stage)
+    if args.command == "wants-store":
+        # A no-store job whose stage carries store changes all the same (a
+        # GitHub half staged with stage_only: jobs/mx-history-backfill.sh,
+        # 15 November 2026) needs the store for its save: 0 when one does.
+        return 0 if any(r.get("db") for r in pending(stage_dir(args.stage))) else EXIT_NOTHING
     n = len(pending(stage_dir(args.stage)))
     print(n)
     return 0 if n else EXIT_NOTHING
