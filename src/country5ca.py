@@ -1726,13 +1726,13 @@ def automatic_verdicts(conn, cc, config_dir=None):
         return {}
 
 
-def _core_hit(r, cc, area, key, e, s, label):
+def _core_hit(r, cc, area, key, e, s, label, date=None):
     """Note a member's vote that Chris's disqualifying-vote rules cover
     (src/core_votes.py): their own vote, in the lobby scored against us."""
-    if s is not None and s < 0:
+    if s is not None and s != 0:
         rule = cv.match(cv.load(), cc, area, key=key, entry=e)
-        if rule:
-            cv.hit(r.setdefault("core", {}), rule, label)
+        if rule and (s < 0 or cv.wants_both_sides(rule)):
+            cv.hit(r.setdefault("core", {}), rule, label, date=date, against=s < 0)
 
 
 def build_rows(conn, cc, chamber, area, entries, today=None, automatic=None):
@@ -1798,14 +1798,14 @@ def build_rows(conn, cc, chamber, area, entries, today=None, automatic=None):
                 r["scored"].append((s, e.get("dated") or "", label, kind))
                 r["lines"].append("{0} [{1:+d}: {2}]".format(label, s, r5.clip(why, 160)))
                 if not p["derived"]:
-                    _core_hit(r, cc, area, key, e, s, label)
+                    _core_hit(r, cc, area, key, e, s, label, date=e.get("dated"))
                 continue
             if s is not None:
                 kind = "derived" if p["derived"] else "vote"
                 r["derived"] = r["derived"] or p["derived"]
                 r["scored"].append((s, e.get("dated") or "", label, kind))
                 if not p["derived"]:
-                    _core_hit(r, cc, area, key, e, s, label)
+                    _core_hit(r, cc, area, key, e, s, label, date=e.get("dated"))
                 r["lines"].append("{0} [{1:+d}: {2}]".format(label, s, r5.clip(why, 120)))
             else:
                 st = r5.status(e)

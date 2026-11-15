@@ -253,8 +253,11 @@ def gather(conn, area, sitting, stance_cfg, land_cfg, preview, automatic=None):
                     div["date"], where or "Bundestag", side.capitalize(),
                     (div["label"] or "").strip(), tag), earlier=earlier,
                 free=bool(dd.get("free_vote"))))
-            if value is not None and value < 0:
-                ev[pid][-1]["core"] = cv.match(cv.load(), "de", area, key=key)
+            if value:
+                rule = cv.match(cv.load(), "de", area, key=key)
+                if rule and (value < 0 or cv.wants_both_sides(rule)):
+                    ev[pid][-1]["core"] = rule
+                    ev[pid][-1]["core_against"] = value < 0
             counts["votes"] += 1
 
     # Speeches: model-scored, as at Westminster.
@@ -445,7 +448,8 @@ def build_rows(sitting, ev, today):
         hits = {}
         for e in items:
             if e.get("core"):
-                cv.hit(hits, e["core"], e["line"])
+                cv.hit(hits, e["core"], e["line"], date=e.get("date"),
+                       against=e.get("core_against", True))
         col, note = cv.apply(col, hits)
         # ++ is a champion (Chris, 14 November 2026; stance.champion_cap). In
         # the Bundestag a bill or motion is the whole group's, so only the

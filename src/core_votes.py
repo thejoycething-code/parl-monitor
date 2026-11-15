@@ -14,7 +14,8 @@ the summer (config/stance_overrides.yaml):
   * abortion-decriminalisation, area 1: a member who voted to decriminalise
     abortion is FIXED at --, whatever else is on the record (a floor);
   * assisted-suicide, area 2: a member who voted in favour of assisted
-    suicide is never ++ (a cap at +).
+    suicide is - at best (a cap at -, Chris 15 November 2026; it was + from
+    12 September); one who voted for it and later against it is 0.
 
 A rule names the votes it covers, by division key or by bill (the bill's
 whole-text, final, reject and inverted votes). The builders pass each scored
@@ -84,28 +85,54 @@ def match(rules, cc, area, key=None, entry=None):
     return None
 
 
-def hit(hits, rule, label):
-    """Record that a member's vote (`label`, the sheet's evidence line) hits."""
-    hits.setdefault(rule["id"], (rule, []))[1].append(label)
+def hit(hits, rule, label, date=None, against=True):
+    """Record a member's vote (`label`, the sheet's evidence line) on a vote a
+    rule covers. against=True: the lobby scored against us (the hit). A rule
+    with `switch_column` also takes the member's votes on OUR side of the same
+    votes (against=False), with dates, so a later change of heart is seen."""
+    entry = hits.setdefault(rule["id"], (rule, [], []))
+    if against:
+        entry[1].append(label)
+    entry[2].append((str(date or ""), bool(against)))
+
+
+def wants_both_sides(rule):
+    """Whether a builder should also report the member's votes on our side."""
+    return bool(rule and rule.get("switch_column"))
 
 
 def apply(column, hits):
     """(column, note or None) after the rules: a floor fixes the column; a cap
-    lowers a column above it. The floor comes first."""
+    lowers a column above it. The floor comes first.
+
+    A cap rule with `switch_column` (assisted suicide, Chris, 15 November
+    2026): a member whose LATEST covered vote went our way after an earlier
+    one against is fixed at switch_column ("a mixed vote ... despite the
+    change of heart"); otherwise the cap applies.
+    """
     if not hits:
         return column, None
-    floors = [h for h in hits.values() if h[0].get("effect") == "floor"]
-    caps = [h for h in hits.values() if h[0].get("effect") == "cap"]
-    for rule, labels in floors:
+    hits = {k: (v + ([],))[:3] for k, v in hits.items()}
+    floors = [h for h in hits.values() if h[0].get("effect") == "floor" and h[1]]
+    caps = [h for h in hits.values() if h[0].get("effect") == "cap" and h[1]]
+    for rule, labels, _votes in floors:
         if column != rule["column"]:
             return rule["column"], _note(rule, labels)
         return column, None
-    for rule, labels in caps:
+    for rule, labels, votes in caps:
+        switch = rule.get("switch_column")
+        if switch and votes:
+            latest = max(votes)
+            if not latest[1] and any(v[1] for v in votes):
+                if column != switch:
+                    return switch, _note(rule, labels, switched=True)
+                return column, None
         if column in ORDER and ORDER.index(column) < ORDER.index(rule["column"]):
             return rule["column"], _note(rule, labels)
     return column, None
 
 
-def _note(rule, labels):
+def _note(rule, labels, switched=False):
     return "{0} ({1}). Rule: \"{2}\" ({3}).".format(
-        rule["note"], "; ".join(str(x)[:90] for x in labels[:2]), rule["quote"], rule["source"])
+        rule["switch_note"] if switched else rule["note"],
+        "; ".join(str(x)[:90] for x in labels[:2]), rule["quote"], rule["source"])

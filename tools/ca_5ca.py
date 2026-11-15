@@ -407,9 +407,9 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
             if s is not None:
                 r["scored"].append((s, d["date"] or "", label, kind))
                 r["lines"].append("{0} [{1:+d}: {2}]".format(label, s, " ".join((why or "").split())[:120]))
-                rule = cv.match(cv.load(), "ca", area, key=d["division_key"]) if s < 0 else None
-                if rule:
-                    cv.hit(r.setdefault("core", {}), rule, label)
+                rule = cv.match(cv.load(), "ca", area, key=d["division_key"]) if s else None
+                if rule and (s < 0 or cv.wants_both_sides(rule)):
+                    cv.hit(r.setdefault("core", {}), rule, label, date=d["date"], against=s < 0)
             else:
                 r["lines"].append("{0} [{1}]".format(label, not_placed(entry)))
         # A Commons division lists only those who voted or paired, so a member
