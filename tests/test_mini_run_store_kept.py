@@ -38,8 +38,9 @@ class StoreKeptTests(unittest.TestCase):
         with open(os.path.join(self.clone, "data", name), "w") as h:
             h.write(body)
 
-    def run_job(self, job):
-        script = "set -u\nRUNNER={0}\nJOB={1}\n{2}".format(self.runner, job, store_block())
+    def run_job(self, job, prefix=""):
+        script = "set -u\n{3}RUNNER={0}\nJOB={1}\n{2}".format(self.runner, job, store_block(),
+                                                             prefix)
         out = subprocess.run(["bash", "-c", script], cwd=self.clone, capture_output=True,
                              text=True, check=True)
         return out.stdout
@@ -83,3 +84,27 @@ class StoreKeptTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+    def _stage(self, record):
+        import json
+        stage = os.path.join(self.tmp, "stage")
+        os.makedirs(stage, exist_ok=True)
+        with open(os.path.join(stage, "s1.json"), "w") as h:
+            json.dump(record, h)
+        for d in ("tools", "src"):
+            link = os.path.join(self.clone, d)
+            if not os.path.exists(link):
+                os.symlink(os.path.join(ROOT, d), link)
+        return "export COLLECT_STAGE={0} COLLECT_PHASE=save\n".format(stage)
+
+    def test_no_store_save_fetches_the_store_when_its_stage_holds_rows(self):
+        """15 November 2026: the Mexico history shards' GitHub runs staged
+        store rows for a no-store job; its save found no store and stopped."""
+        out = self.run_job("briefs", self._stage({"id": "s1", "db": "s1.db"}))
+        self.assertIn("fetching the store to save it", out)
+        self.assertIn("PULL", out)
+
+    def test_no_store_save_without_store_rows_stays_storeless(self):
+        out = self.run_job("briefs", self._stage({"id": "s1"}))
+        self.assertIn("no store needed", out)
+        self.assertNotIn("PULL", out)
