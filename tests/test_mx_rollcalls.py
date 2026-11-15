@@ -364,6 +364,18 @@ class Votes(unittest.TestCase):
                                     .fetchone()[0]), [1])
 
 
+class LxivPeriods(unittest.TestCase):
+    def test_links_with_a_class_after_the_href(self):
+        # The LXIV's page of periods (raw archive, 15 November 2026).
+        page = ('<TD valign="bottom"><a href="votacionesxperiodonplxiv.php?pert=1" '
+                'class="linkVerde">Primer Per\u00edodo de Sesiones Ordinarias del Primer A\u00f1o</a> </TD>'
+                '<TD><a href="votacionesxperiodonplxiv.php?pert=3" class="linkVerde">'
+                'Periodo Extraordinario del Primer Receso del Primer A\u00f1o</a></TD>')
+        got = mxr.parse_periods(page)
+        self.assertEqual([p for p, _ in got], [1, 3])
+        self.assertTrue(got[0][1].startswith("Primer Per"))
+
+
 class Jobs(unittest.TestCase):
     def test_the_mini_job_is_a_clock_that_needs_no_store(self):
         with open(os.path.join(ROOT, "jobs", "mx-weekly.sh"), encoding="utf-8") as fh:

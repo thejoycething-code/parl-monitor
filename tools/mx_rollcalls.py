@@ -190,7 +190,9 @@ def parse_members(page):
 def parse_periods(page):
     """[(pert, label)] from SITL's list of periods with votes."""
     seen, out = set(), []
-    for pert, label in re.findall(r'pert=(\d+)"\s*>\s*([^<]+)<', page):
+    # The LXIV's links carry a class after the href (15 November 2026:
+    # 'pert=1" class="linkVerde">'), so anything may sit before the '>'.
+    for pert, label in re.findall(r'pert=(\d+)"[^>]*>\s*([^<]+)<', page):
         if int(pert) not in seen:
             seen.add(int(pert))
             out.append((int(pert), clean(label)))
