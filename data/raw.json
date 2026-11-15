@@ -3757,11 +3757,12 @@
       "sha256": "982b97f14e514ac79f35bc4b473a4bac557d58a496f05efb1ce895bdd0a47a0c"
     },
     "2026-11-15": {
-      "bytes": 44666557,
+      "bytes": 53870489,
       "feeds": [
         "bills",
         "bo-questions",
         "bo-rollcalls",
+        "br-chamber",
         "ch-rollcalls",
         "committee",
         "committees",
@@ -3808,11 +3809,11 @@
         "whatson",
         "wms"
       ],
-      "files": 4361,
-      "parts": 6,
+      "files": 5119,
+      "parts": 7,
       "published_by": "local",
-      "published_utc": "2026-11-15T12:49:48Z",
-      "sha256": "d06871b30d4e46064042073b6f3ace810524842bc74fb47cbb7fcd224c45dc0e"
+      "published_utc": "2026-11-15T12:58:49Z",
+      "sha256": "cb7b278bba66ecd555eb267cb471ea1cc465e4fb82e447497fcbc5bbe8c40bc3"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
