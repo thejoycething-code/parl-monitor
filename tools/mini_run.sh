@@ -449,6 +449,15 @@ if [ -n "${LOCK_SUFFIX:-}" ] && [ ! -d "$CLONE/.git" ]; then
       || { rm -rf "$CLONE/data/raw"; echo "  raw archive: no APFS clone here; the pull fetches it"; }
   fi
 fi
+# 2b. THE SECRETS, IN EVERY CLONE (15 November 2026). config/secrets.yaml is
+# gitignored, so a new lane's clone had none: the deploy lane's failure DM
+# that day had no Slack token and went nowhere. A clone without the file
+# links to the writers' copy.
+if [ -n "${LOCK_SUFFIX:-}" ] && [ ! -e "$CLONE/config/secrets.yaml" ] \
+   && [ -f "$RUNNER/parl-monitor/config/secrets.yaml" ]; then
+  mkdir -p "$CLONE/config" && ln -s "$RUNNER/parl-monitor/config/secrets.yaml" "$CLONE/config/secrets.yaml" \
+    && echo "  linked config/secrets.yaml from the writers' clone"
+fi
 # 2a. ONE GIT OBJECT STORE (14 November 2026). Every other clone (lanes,
 # judge, read-only, deploy) borrows the writers' clone's git objects
 # (objects/info/alternates) and keeps only the ones it fetched since: each

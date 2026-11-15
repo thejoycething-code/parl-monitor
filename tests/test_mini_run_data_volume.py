@@ -46,5 +46,22 @@ class DataVolumeTests(unittest.TestCase):
         self.assertFalse(os.path.exists(clone))
 
 
+    def test_a_lane_clone_gets_the_writers_secrets(self):
+        src = open(os.path.join(ROOT, "tools", "mini_run.sh")).read()
+        m = re.search(r'\n# 2b\. THE SECRETS.*?\nfi\n', src, re.S)
+        self.assertTrue(m)
+        runner = tempfile.mkdtemp()
+        os.makedirs(os.path.join(runner, "parl-monitor", "config"))
+        with open(os.path.join(runner, "parl-monitor", "config", "secrets.yaml"), "w") as h:
+            h.write("slack_bot_token: x\n")
+        clone = os.path.join(runner, "lane-deploy")
+        os.makedirs(clone)
+        env = dict(os.environ, RUNNER=runner, CLONE=clone, LOCK_SUFFIX="-deploy")
+        r = subprocess.run(["bash", "-c", 'RUNNER="$RUNNER"; CLONE="$CLONE"; LOCK_SUFFIX="$LOCK_SUFFIX"\n' + m.group(0)],
+                           env=env, capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertEqual(open(os.path.join(clone, "config", "secrets.yaml")).read(), "slack_bot_token: x\n")
+
+
 if __name__ == "__main__":
     unittest.main()
