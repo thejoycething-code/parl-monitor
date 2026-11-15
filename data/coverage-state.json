@@ -24,14 +24,24 @@
     "reported": "2026-11-12",
     "reported_age": 19
   },
-  "feed:pa_bills": {
-    "first": "2026-10-23",
-    "reported": "2026-11-13",
-    "reported_age": 33
+  "lost:Argentina weekly:ar_bills": {
+    "first": "2026-11-15",
+    "reported": "2026-11-15",
+    "reported_age": 15
   },
-  "lost:Panama weekly:pa_bills": {
-    "first": "2026-10-22",
-    "reported": "2026-11-13",
-    "reported_age": 33
+  "lost:Hungary weekly:hu_members": {
+    "first": "2026-11-15",
+    "reported": "2026-11-15",
+    "reported_age": 22
+  },
+  "lost:Hungary weekly:hu_papers": {
+    "first": "2026-11-15",
+    "reported": "2026-11-15",
+    "reported_age": 22
+  },
+  "lost:Hungary weekly:hu_sittings": {
+    "first": "2026-11-15",
+    "reported": "2026-11-15",
+    "reported_age": 22
   }
 }
