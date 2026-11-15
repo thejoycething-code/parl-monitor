@@ -467,3 +467,121 @@ class FelicitasRecord(Felicitas):
                                 "member-{0}-{1}".format(name, member_id))
                for name, q in MEMBER_QUERIES.items()}
         return parse_member(got["details"], got["groups"], got["mandates"])
+
+
+# --- committees (15 November 2026) -------------------------------------------------
+#
+# Mapped from the Mini on 15 November 2026 (fixtures in tests/fixtures/hu/
+# felicitas/2026-11-15/, branch claude/hu-felicitas-fixtures-3). The site has
+# no page listing the committees: the list is the domain of the meeting
+# invitations search's committee filter (768 bodies since 1990; the ones with
+# UUID ids are the current term's, 40 on 15 November). Per committee:
+#
+#   bizottsag-mini-adatlap-query  type, the W-API's code ('43-002E' in
+#                                 honlapUrl), active, main or sub-committee,
+#                                 founding and end dates
+#   bizottsag-tagjai-query        the seats: p_azon, name, office, group
+#                                 (a sub-committee's list came back empty)
+#   bizottsag-ulesei              the meetings held, newest first: date, number,
+#                                 public or closed, length, the minutes' PDF
+#
+# The invitations search (meghivo-szurt-for-www) gives only invitation ids,
+# and the invitation's text did not answer on 15 November: not read yet.
+
+COMMITTEES_URL = ("https://www.parlament.hu/felicitas/api/query/execute/DOMAINS/"
+                  "bizottsagadatok-bizottsag-meghivo/meghivo-szurt-query-for-www/"
+                  "domain-query-p-bizottsag")
+COMMITTEE_BASE = "bizottsagadatok-bizottsag-registry/bizottsag-query-provider/"
+COMMITTEE_QUERY = COMMITTEE_BASE + "bizottsag-mini-adatlap-query"
+COMMITTEE_MEMBERS_QUERY = COMMITTEE_BASE + "bizottsag-tagjai-query"
+COMMITTEE_MEETINGS_QUERY = COMMITTEE_BASE + "bizottsag-ulesei"
+UUID = re.compile(r"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$")
+
+
+def parse_committee_list(reply):
+    """The domain reply -> [(uuid, name)]: the current term's bodies only
+    (earlier terms' committees carry numeric ids)."""
+    out = []
+    for r in (reply or {}).get("rows") or [] if isinstance(reply, dict) else []:
+        if isinstance(r, list) and len(r) >= 2 and UUID.match(_t(r[0])):
+            out.append((_t(r[0]), _t(r[1])))
+    return out
+
+
+def wapi_committee_id(honlap):
+    """'43-002E' -> '002E' (the W-API's id); None when it is not one."""
+    m = re.match(r"^\d+-([0-9A-Za-z]+)$", _t(honlap))
+    return m.group(1) if m else None
+
+
+def parse_committee(reply):
+    """bizottsag-mini-adatlap-query -> {uuid, wapi_id, name, kind, main,
+    active, code, created, ended}, or None."""
+    got = rows(reply)
+    if not got or not _t(got[0].get("bizottsagNev")):
+        return None
+    d = got[0]
+    return {"uuid": _t(d.get("bizottsagId")) or None,
+            "wapi_id": wapi_committee_id(d.get("honlapUrl")),
+            "name": _t(d.get("bizottsagNev")), "kind": _t(d.get("bizottsagTipus")) or None,
+            "main": d.get("nemAlbizottsag") is not False, "active": d.get("aktivBizottsag"),
+            "code": _t(d.get("bizottsagAllandoKod")) or None,
+            "created": _date_of(d.get("letrahozasDatuma")),
+            "ended": _date_of(d.get("megszuntetesDatuma"))}
+
+
+def parse_committee_members(reply):
+    """bizottsag-tagjai-query -> [{member_id, name, faction, role}], the office
+    verbatim ('elnök', 'alelnök', 'tag'). The site marks some names with a
+    trailing '*' (a footnote); it is dropped from the name."""
+    seats = []
+    for d in rows(reply):
+        for m in d.get("bizottsagiTagok") or []:
+            name = _t(m.get("kepviseloNev")).rstrip("*").strip()
+            mid = _t(m.get("kepviseloId")) or None
+            if mid or name:
+                seats.append({"member_id": mid, "name": name or None,
+                              "faction": _t(m.get("frakcioNeve")) or None,
+                              "role": _t(m.get("tisztsegNeve")) or None})
+    return seats
+
+
+def parse_committee_meetings(reply):
+    """bizottsag-ulesei -> [{date, time, number, kind, url}] in Budapest time,
+    the minutes' PDF as the url when there is one."""
+    out = []
+    for d in rows(reply):
+        ts = local_ts(_utc(d.get("ulesDatuma")))
+        if not ts:
+            continue
+        path = _t(d.get("jegyzokonyvPath"))
+        out.append({"date": "{0}-{1}-{2}".format(ts[0:4], ts[5:7], ts[8:10]),
+                    "time": ts[11:16], "number": _t(d.get("evenBeluliSorszam")) or None,
+                    "kind": _t(d.get("ulesTipusa")) or None,
+                    "url": (SITE + path) if path.startswith("/") else None})
+    return out
+
+
+class FelicitasCommittees(FelicitasRecord):
+    """The committees' queries, over the same client."""
+
+    def committees(self):
+        self.requests += 1
+        return parse_committee_list(self.client.post_json(
+            COMMITTEES_URL, json.dumps({"states": {}}), FEED, "committees"))
+
+    def _one(self, query, uuid, slug, params="page=0&size=-1"):
+        return self._post(query, params, {"pId": uuid, "pEgyBizottsag": uuid,
+                                          "pInputBizottsag": uuid},
+                          "{0}-{1}".format(slug, uuid))
+
+    def committee(self, uuid):
+        return parse_committee(self._one(COMMITTEE_QUERY, uuid, "committee"))
+
+    def committee_members(self, uuid):
+        return parse_committee_members(self._one(COMMITTEE_MEMBERS_QUERY, uuid, "committee-members"))
+
+    def committee_meetings(self, uuid):
+        return parse_committee_meetings(self._one(
+            COMMITTEE_MEETINGS_QUERY, uuid, "committee-meetings",
+            params="page=0&size=20&order=-ulesDatuma"))

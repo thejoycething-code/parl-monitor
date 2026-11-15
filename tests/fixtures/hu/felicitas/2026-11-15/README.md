@@ -34,3 +34,16 @@ member `0032` (the W-API p_azon); Legislative Committee `f80042de-578f-4b7c-8a73
 | `sitting-speeches.json` | POST | `https://www.parlament.hu/felicitas/api/query/select/plenarisulesadatok-plenarisules-registry/plenaris-ules-adatok-query-provider/ulesnap-adatlap-aktusolatlan-query?page=0&size=20` | `{"pUlesnapId":"8d0a5a02-e5dc-4d30-80c4-c276bf74f594"}` |
 | `speech-text.json` | POST | `https://www.parlament.hu/felicitas/api/query/select/plenarisulesadatok-plenarisules-registry/plenaris-ules-adatok-query-provider/felszolalas-adatlap-query?page=0&size=20` | `{"pId":"f0a518b7-3a81-4804-9a70-e1598517af39"}` |
 | `speeches-by-date.json` | POST | `https://www.parlament.hu/felicitas/api/query/select/plenarisulesadatok-plenarisules-registry/plenaris-ules-adatok-query-provider/egy-kepviselo-felszolalasai-query?page=0&size=20` | `{"pMultiCiklus":[43],"pMultiIdoszakEleje":"2026-11-02","pMultiIdoszakVege":"2026-11-03"}` |
+
+Added the same day (committees). The committee list is the domain of the invitations query's
+`pBizottsag` filter: 768 committees since 1990, of which the 40 with UUID ids are term 43's.
+Subcommittee `5068e26c-...` (Agriculture's Ellenőrző Albizottság) lists no members.
+
+| File | Method | URL | Body |
+|---|---|---|---|
+| `committee-invitations.json` | POST | `https://www.parlament.hu/felicitas/api/query/select/bizottsagadatok-bizottsag-meghivo/meghivo-queries/meghivo-szurt-for-www?page=0&size=20` | `{"pCiklus":43,"pIdoszakEleje":"2026-11-01","pIdoszakVege":"2026-12-31","pBizottsag":["f80042de-578f-4b7c-8a73-a92574a47414"]}` |
+| `committees-list.json` | POST | `https://www.parlament.hu/felicitas/api/query/execute/DOMAINS/bizottsagadatok-bizottsag-meghivo/meghivo-szurt-query-for-www/domain-query-p-bizottsag` | `{"states":{}}` |
+| `param-info-committee-mini.json` | GET | `https://www.parlament.hu/felicitas/api/query-info/parameter-info/bizottsagadatok-bizottsag-bizottsagminiadatlap/bizottsag-mini-adatlap-query` |  |
+| `param-info-invitations.json` | GET | `https://www.parlament.hu/felicitas/api/query-info/parameter-info/bizottsagadatok-bizottsag-meghivo/meghivo-szurt-query-for-www` |  |
+| `subcommittee-members-5068.json` | POST | `https://www.parlament.hu/felicitas/api/query/select/bizottsagadatok-bizottsag-registry/bizottsag-query-provider/bizottsag-tagjai-query?page=0&size=20` | `{"pId":"5068e26c-f3d2-4a20-be6a-76853af372d3","pEgyBizottsag":"5068e26c-f3d2-4a20-be6a-76853af372d3","pInputBizottsag":"5068e26c-f3d2-4a20-be6a-76853af372d3"}` |
+| `subcommittees-AG.json` | POST | `https://www.parlament.hu/felicitas/api/query/select/bizottsagadatok-bizottsag-registry/bizottsag-query-provider/albizottsagok-query?page=0&size=20` | `{"pId":"43f0864a-5543-433a-86cf-a2b105756379","pEgyBizottsag":"43f0864a-5543-433a-86cf-a2b105756379","pInputBizottsag":"43f0864a-5543-433a-86cf-a2b105756379"}` |
