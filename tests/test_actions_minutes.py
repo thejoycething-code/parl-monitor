@@ -107,11 +107,18 @@ class AlertTests(unittest.TestCase):
         self.assertIn("tools/alert_failure.py", senate["steps"][-1]["run"])
         # The runs the Mini dispatches and waits for fail their Mini job (and
         # mini_run.sh DMs it) when GitHub's pull job does not pass.
-        for job in ("mx-weekly", "gt-weekly", "us-senate-catchup"):
+        for job in ("gt-weekly", "us-senate-catchup"):
             with open(os.path.join(ROOT, "jobs", job + ".sh"), encoding="utf-8") as fh:
                 src = fh.read()
             self.assertIn('select(.name == "pull")', src, job)
             self.assertIn("exit 1", src.split('select(.name == "pull")', 1)[1], job)
+        # Mexico's two (15 November 2026, save-only locking) ask through
+        # tools/github_half.sh, which judges the pull job, and fail on its 1.
+        for job, wf in (("mx-weekly", "mx-weekly.yml"), ("mx-history-backfill", "mx-history.yml")):
+            with open(os.path.join(ROOT, "jobs", job + ".sh"), encoding="utf-8") as fh:
+                src = fh.read()
+            self.assertIn("github_half " + wf, src, job)
+            self.assertIn("exit 1", src.split("github_half " + wf, 1)[1], job)
         with open(os.path.join(ROOT, "tools", "github_half.sh"), encoding="utf-8") as fh:
             half = fh.read()
         self.assertIn("return 1", half)
