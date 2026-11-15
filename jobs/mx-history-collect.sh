@@ -15,6 +15,10 @@
 #
 #     MX_HISTORY_SECONDS  the run's clock for all legislatures (default 2700)
 #     MX_HISTORY_LEGS     which legislatures, in order (default "65 64")
+#     MX_HISTORY_SHARD    K/N: read only the votes whose number is K mod N, so
+#                         N runs go side by side (15 November 2026: Chris,
+#                         "Can we run these side by side"). Shard 0 also reads
+#                         the deputies and iniciativas; the others leave them.
 #
 # Exit 0 when it stored what it could (gaps are [gap] lines and rows in the
 # gaps table); non-zero only when a legislature's reader failed outright.
@@ -23,6 +27,12 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Mexico history}"
 BUDGET="${MX_HISTORY_SECONDS:-2700}"
 LEGS="${MX_HISTORY_LEGS:-65 64}"
+extra=()
+if [ -n "${MX_HISTORY_SHARD:-}" ]; then
+  extra=(--shard "$MX_HISTORY_SHARD")
+  case "$MX_HISTORY_SHARD" in 0/*) ;; *) extra+=(--no-members --no-iniciativas) ;; esac
+  echo "mx-history: shard $MX_HISTORY_SHARD"
+fi
 failed=0
 for leg in $LEGS; do
   left=$(( BUDGET - SECONDS ))
@@ -32,7 +42,7 @@ for leg in $LEGS; do
   fi
   echo "mx-history: legislature $leg, ${left}s left"
   rc=0
-  python3 tools/mx_rollcalls.py --legislature "$leg" --budget-seconds "$left" || rc=$?
+  python3 tools/mx_rollcalls.py --legislature "$leg" --budget-seconds "$left" "${extra[@]}" || rc=$?
   if [ "$rc" -eq 3 ]; then
     echo "  [gap] mx-history: legislature $leg recorded gaps; kept what it stored"
   elif [ "$rc" -ne 0 ]; then
@@ -41,6 +51,10 @@ for leg in $LEGS; do
   fi
 done
 # Length of service now that older legislatures are in the store (no fetch).
-python3 tools/member_service.py mx \
-  || echo "  [gap] member-service: mx not fully read; last run's rows kept"
+# Shard 0 only when side by side: the same rows from every shard would only
+# be merged over each other.
+case "${MX_HISTORY_SHARD:-0/1}" in
+  0/*) python3 tools/member_service.py mx \
+         || echo "  [gap] member-service: mx not fully read; last run's rows kept" ;;
+esac
 exit "$failed"

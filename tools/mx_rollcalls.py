@@ -162,6 +162,16 @@ def _gap(conn, today, detail):
                  (today, FEED, detail))
 
 
+def parse_shard(text):
+    """'1/3' -> (1, 3); '' -> None."""
+    if not text:
+        return None
+    m = re.match(r"^(\d+)/(\d+)$", text.strip())
+    if not m or int(m.group(2)) < 1 or int(m.group(1)) >= int(m.group(2)):
+        raise argparse.ArgumentTypeError("shard must be K/N with 0 <= K < N")
+    return int(m.group(1)), int(m.group(2))
+
+
 def on_our_ground(areas):
     return any(a not in HIDDEN_AREAS for a in (areas or []))
 
@@ -619,7 +629,7 @@ def pull_gaceta_votes(conn, client, today, legislature=LEGISLATURE, log=print):
 
 
 def pull_votes(conn, client, today, legislature=LEGISLATURE, tax=None, gaceta=None,
-               log=print, budget=None, limit=None, watch_path=None):
+               log=print, budget=None, limit=None, watch_path=None, shard=None):
     """Index every period's votes, then read totals and positions for each
     vote that has none yet, oldest first. A vote whose lists fail keeps
     positions NULL and is retried next run. Returns (new, read, ours, gaps)."""
@@ -656,6 +666,12 @@ def pull_votes(conn, client, today, legislature=LEGISLATURE, tax=None, gaceta=No
     todo = conn.execute("SELECT division_key, votaciont, title FROM mx_divisions WHERE "
                         "legislature=? AND positions IS NULL ORDER BY votaciont",
                         (legislature,)).fetchall()
+    if shard:
+        # Side by side (15 November 2026: Chris, "Can we run these side by
+        # side"): shard (k, n) reads only the votes whose number is k mod n,
+        # so n runs share a legislature without reading a vote twice.
+        k, n = shard
+        todo = [t for t in todo if int(t[1]) % n == k]
     for key, vt, title in todo:
         if limit is not None and read >= limit:
             break
@@ -785,6 +801,8 @@ def main(argv=None):
     ap.add_argument("--reclassify", action="store_true",
                     help="re-derive areas for stored iniciativas and votes, offline")
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
+    ap.add_argument("--shard", type=parse_shard, metavar="K/N",
+                    help="read only the votes whose number is K mod N (runs side by side)")
     ap.add_argument("--limit", type=int, help="read positions for at most this many votes")
     ap.add_argument("--dry-run", action="store_true",
                     help="read the periods and the first vote's totals, store nothing")
@@ -833,7 +851,7 @@ def main(argv=None):
     if not args.no_votes:
         gaceta = pull_gaceta_votes(conn, client, today, args.legislature)
         new, read, ours, g = pull_votes(conn, client, today, args.legislature, tax, gaceta,
-                                        budget=budget, limit=args.limit)
+                                        budget=budget, limit=args.limit, shard=args.shard)
         gaps += g
         print("mx-rollcalls: {0} new vote(s) indexed, {1} read with positions, {2} on our "
               "ground, {3} gap(s); {4} Gaceta table(s) known, {5} older vote(s) newly linked"
