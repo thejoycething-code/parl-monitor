@@ -292,10 +292,12 @@ VOTES = [
          "15 November 2026: the backfill reads the Cámara only (--no-senate). www.senado.cl "
          "answers the Mini 403 on every run, and that refusal, the run's last line, made the "
          "drain leave the whole plan out although the Cámara half was never refused. The "
-         "Senate's per-bill votes on our ground stay with the weekly.",
+         "Senate's per-bill votes on our ground stay with the weekly. --no-members too: the "
+         "roster step asks www.senado.cl for the senators (403 again) and the weekly reads "
+         "both rosters anyway.",
          periods=once("since-2010-camara", "2010-01-01",
                       ["tools/cl_rollcalls.py", "--since", "2010-01-01", "--no-senate",
-                       "--budget-seconds", B], 8000),
+                       "--no-members", "--budget-seconds", B], 8000),
          hosts=("opendata.camara.cl", "tramitacion.senado.cl")),
     Plan("ec", "votes", "ready", "Asamblea Nacional ecurul open data by legislative period",
          "2009-07-31",
@@ -308,7 +310,9 @@ VOTES = [
     Plan("gt", "votes", "ready", "Congreso de Guatemala: sessions and roll calls from a date",
          "2009-03-12",
          "Positions from 2011 (electronic voting); members: the current roster only. Behind "
-         "an Incapsula challenge: paced at 5 s, closed at the first refusal.",
+         "an Incapsula challenge to the Mini: paced at 5 s, closed at the first refusal. "
+         "The route that works is GitHub's runner: jobs/gt-history-backfill.sh -> "
+         "gt-history.yml (15 November 2026), each run resuming from the store.",
          periods=once("since-2010", "2010-01-01", ["tools/gt_rollcalls.py", "--since", "2010-01-01",
                                                    "--budget-seconds", B], 6000),
          hosts=("www.congreso.gob.gt",), refusals_to_close=1),
@@ -456,15 +460,21 @@ VOTES = [
                                          (8, "2015-12-28", "2016-10-13"), (7, "2011-12-22", "2015-12-27"),
                                          (6, "2008-01-11", "2011-12-21"))),
          hosts=("www.sabor.hr",), slow_hosts={"www.sabor.hr": 5.0}),
-    Plan("hu", "votes", "ready", "Országgyűlés W-API (token HU_WAPI_TOKEN): a term's sitting days and votes",
-         "1990",
-         "hu_rollcalls --term N reads the term's sitting days (ulesnap) and each day's votes, "
-         "then positions as the budget allows (ours first). The token is read from ~/runner/env "
-         "and never printed.",
-         periods=terms("hu_rollcalls.py", "--term",
-                       [(42, "2022-05-02", "2026-05-08", 6000), (41, "2018-05-08", "2022-05-01", 6000),
-                        (40, "2014-05-06", "2018-05-07", 6000), (39, "2010-05-14", "2014-05-05", 6000),
-                        (38, "2006-05-16", "2010-05-13", 6000)]),
+    Plan("hu", "votes", "ready", "Országgyűlés public votes pages (felicitas), a term at a time",
+         "2006",
+         "hu_felicitas --term N lists the term's votes from the site's own votes page and reads "
+         "every member's position, one request a vote, resuming from the last fully read day. "
+         "Until 15 November 2026 this plan read the W-API (hu_rollcalls --term N), which has "
+         "refused our access code with 401 since 4 November; its 'term-N' rows are left as "
+         "they were, and the W-API takes a row back when it answers again.",
+         periods=tuple(
+             Period("public-term-{0}".format(t), start, end,
+                    ("tools/hu_felicitas.py", "--term", str(t), "--budget-seconds", B), 6000)
+             for t, start, end in ((42, "2022-05-02", "2026-05-08"),
+                                   (41, "2018-05-08", "2022-05-01"),
+                                   (40, "2014-05-06", "2018-05-07"),
+                                   (39, "2010-05-14", "2014-05-05"),
+                                   (38, "2006-05-16", "2010-05-13"))),
          hosts=("www.parlament.hu",)),
     Plan("mx", "votes", "na", "SITL / Gaceta (the hosts do not answer the UK)", "2009",
          "The Chamber's hosts answer GitHub's runners only, so its weekly runs on GitHub; a "
