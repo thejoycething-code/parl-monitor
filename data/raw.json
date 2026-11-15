@@ -3757,7 +3757,7 @@
       "sha256": "65231a9a0afb85bf3c55a8e546f1af166a70bf00e589bcbf10e8771a048989b3"
     },
     "2026-11-15": {
-      "bytes": 12178667,
+      "bytes": 12709834,
       "feeds": [
         "bills",
         "committee",
@@ -3766,6 +3766,10 @@
         "division",
         "edm",
         "hansard",
+        "hu-felicitas",
+        "hu-gazette",
+        "hu-govdocs",
+        "hu-ministers",
         "latam-ministers",
         "legislation-gov-uk",
         "member-intel",
@@ -3784,11 +3788,11 @@
         "whatson",
         "wms"
       ],
-      "files": 1590,
-      "parts": 3,
+      "files": 1617,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-11-15T09:42:26Z",
-      "sha256": "3497724e147714798ba824a1910581aa42ebd8730e958f31699cf9e1640de333"
+      "published_utc": "2026-11-15T09:44:11Z",
+      "sha256": "bf55c4c5e9e1c72aff0d52bc4a2dd78e3ca1d978ef6418735783dfe4ae3672a1"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
