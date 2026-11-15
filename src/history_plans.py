@@ -288,9 +288,14 @@ VOTES = [
     Plan("cl", "votes", "ready",
          "Cámara opendata (votes by year); Senate votes per bill on our ground",
          "2002",
-         "The Cámara's roster is the current period's only (retornarDiputadosPeriodoActual).",
-         periods=once("since-2010", "2010-01-01", ["tools/cl_rollcalls.py", "--since", "2010-01-01",
-                                                   "--budget-seconds", B], 8000),
+         "The Cámara's roster is the current period's only (retornarDiputadosPeriodoActual). "
+         "15 November 2026: the backfill reads the Cámara only (--no-senate). www.senado.cl "
+         "answers the Mini 403 on every run, and that refusal, the run's last line, made the "
+         "drain leave the whole plan out although the Cámara half was never refused. The "
+         "Senate's per-bill votes on our ground stay with the weekly.",
+         periods=once("since-2010-camara", "2010-01-01",
+                      ["tools/cl_rollcalls.py", "--since", "2010-01-01", "--no-senate",
+                       "--budget-seconds", B], 8000),
          hosts=("opendata.camara.cl", "tramitacion.senado.cl")),
     Plan("ec", "votes", "ready", "Asamblea Nacional ecurul open data by legislative period",
          "2009-07-31",
