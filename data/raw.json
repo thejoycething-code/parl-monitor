@@ -3757,7 +3757,7 @@
       "sha256": "982b97f14e514ac79f35bc4b473a4bac557d58a496f05efb1ce895bdd0a47a0c"
     },
     "2026-11-15": {
-      "bytes": 32194704,
+      "bytes": 34374226,
       "feeds": [
         "bills",
         "ch-rollcalls",
@@ -3765,6 +3765,11 @@
         "committees",
         "consultation",
         "division",
+        "do-agenda",
+        "do-amendment-text",
+        "do-chamber",
+        "do-govdocs",
+        "do-rollcalls",
         "edm",
         "hansard",
         "hu-felicitas",
@@ -3791,11 +3796,11 @@
         "whatson",
         "wms"
       ],
-      "files": 1641,
-      "parts": 6,
+      "files": 3192,
+      "parts": 7,
       "published_by": "local",
-      "published_utc": "2026-11-15T09:51:08Z",
-      "sha256": "9de8b769820fc2f3354c1d5269afed913458368108a02f66eba9a1965f942a2d"
+      "published_utc": "2026-11-15T09:54:25Z",
+      "sha256": "a42b51aa78c9ad02e6c5a34eda0d3598c6a2d9c6c9fd2595d14b6a3ab356748c"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
