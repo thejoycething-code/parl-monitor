@@ -3757,7 +3757,7 @@
       "sha256": "982b97f14e514ac79f35bc4b473a4bac557d58a496f05efb1ce895bdd0a47a0c"
     },
     "2026-11-15": {
-      "bytes": 12726628,
+      "bytes": 32194704,
       "feeds": [
         "bills",
         "ch-rollcalls",
@@ -3784,16 +3784,18 @@
         "pl-regions",
         "pl-rollcalls",
         "pq",
+        "prov-nt",
+        "prov-nu",
         "uy-rollcalls",
         "uy-secleg",
         "whatson",
         "wms"
       ],
-      "files": 1619,
-      "parts": 5,
+      "files": 1641,
+      "parts": 6,
       "published_by": "local",
-      "published_utc": "2026-11-15T09:47:19Z",
-      "sha256": "c64e2bd6a424e9f2ed5f33a1e37c8cc415631ab087c85963a59a87f1d22e3378"
+      "published_utc": "2026-11-15T09:51:08Z",
+      "sha256": "9de8b769820fc2f3354c1d5269afed913458368108a02f66eba9a1965f942a2d"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
