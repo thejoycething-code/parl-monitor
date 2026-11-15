@@ -1,0 +1,391 @@
+{
+    "success": true,
+    "total": 1,
+    "time": 75,
+    "request": {
+        "search": {
+            "handle": [
+                "https://hdl.handle.net/10070/1047080"
+            ],
+            "group": [
+                "0"
+            ]
+        }
+    },
+    "results": [
+        {
+            "id": "tse2392cfd-803a-44e2-a492-9ec1099ce789",
+            "resume": [
+                2.4776547,
+                1784764800000
+            ],
+            "bitstreamname": "finalised - minutes of proceedings for meeting 60 on thursday 23 july 2026.pdf",
+            "bitstreamuuid": "e2392cfd-803a-44e2-a492-9ec1099ce789",
+            "collection_list": [
+                "parliamentnt",
+                "parliamentary record",
+                "15th assembly 2024 -",
+                "minutes of proceedings for 15th assembly 2024 -"
+            ],
+            "date_available": "2026-07-12T22:30:11.000Z",
+            "date_type": 1,
+            "dc_relation_incollection": "['Minutes of Proceedings for 15th Assembly 2024 -']",
+            "dc_relation_incommunity": "['Parliamentary Record', 'ParliamentNT', '15th Assembly 2024 -']",
+            "dc_rights": "['Attribution International 4.0 (CC BY 4.0)']",
+            "dc_rights_code": "['CC BY 4.0']",
+            "dc_rights_holder": "['Legislative Assembly of the Northern Territory']",
+            "dc_title": "Minutes of Proceedings for Meeting 60 on Thursday 23 July 2026",
+            "download": "ts/789/e2392cfd-803a-44e2-a492-9ec1099ce789/finalised - minutes of proceedings for meeting 60 on thursday 23 july 2026.pdf",
+            "end_date": "2026-07-23T00:00:00.000Z",
+            "format": "application/pdf",
+            "handle": "https://hdl.handle.net/10070/1047080",
+            "hasaudio": false,
+            "hasepubdocument": false,
+            "hasjpegimage": false,
+            "haspdfdocument": true,
+            "hasthumbnail": true,
+            "hastiffimage": false,
+            "hasunknownfiletype": false,
+            "hasvideo": false,
+            "height": 595,
+            "identifier": "https://hdl.handle.net/10070/1042191",
+            "isparentrecord": false,
+            "jpegpath": "",
+            "language": "english",
+            "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/789/e2392cfd-803a-44e2-a492-9ec1099ce789/0.pdf",
+            "linktype": "pdf",
+            "metadata": "{\"Title\": [\"Minutes of Proceedings for Meeting 60 on Thursday 23 July 2026\"], \"Other title\": [\"Parliamentary Record\"], \"Collection\": [\"Minutes of Proceedings for 15th Assembly 2024 -\", \"Parliamentary Record\", \"ParliamentNT\", \"15th Assembly 2024 -\"], \"Date\": [\"2026-07-23\"], \"Notes\": [\"Made available by the Legislative Assembly of the Northern Territory\"], \"Language\": [\"English\"], \"Subject\": [\"Minutes of Proceedings\"], \"Publisher name\": [\"Legislative Assembly of the Northern Territory\"], \"Place of publication\": [\"Darwin\"], \"File type\": [\"application/pdf\"], \"Use\": [\"Attribution International 4.0 (CC BY 4.0)\"], \"Copyright owner\": [\"Legislative Assembly of the Northern Territory\"], \"Parent handle\": [\"https://hdl.handle.net/10070/1042191\"]}",
+            "modified": "2026-11-03T08:36:52.000Z",
+            "name": "finalised - minutes of proceedings for meeting 60 on thursday 23 july 2026",
+            "notes": "Made available by the Legislative Assembly of the Northern Territory",
+            "ntdl_type": "debate",
+            "oral_hist_file_no": 0.0,
+            "order": 0,
+            "parent_handle": "https://hdl.handle.net/10070/1042191",
+            "parent_id": "f5705ade-d76d-4e50-9a90-7bfca105fda9",
+            "pdfpath": "ts/789/e2392cfd-803a-44e2-a492-9ec1099ce789/finalised - minutes of proceedings for meeting 60 on thursday 23 july 2026.pdf",
+            "pdfsize": "(3.06MB)",
+            "rights": "['Legislative Assembly of the Northern Territory', 'Attribution International 4.0 (CC BY 4.0)']",
+            "search_title": "Minutes of Proceedings for Meeting 60 on Thursday 23 July 2026",
+            "source": {
+                "name": "parliament nt",
+                "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                "id": 5
+            },
+            "start_date": "2026-07-23T00:00:00.000Z",
+            "subjects": [
+                "minutes of proceedings"
+            ],
+            "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/789/e2392cfd-803a-44e2-a492-9ec1099ce789/0.jpg",
+            "thumbnailname": "Finalised - Minutes of Proceedings for Meeting 60 on Thursday 23 July 2026.pdf.jpg",
+            "tiffpath": "",
+            "title": "Minutes of Proceedings for Meeting 60 on Thursday 23 July 2026",
+            "upload": "2026-11-03T18:20:23",
+            "viewer": 1,
+            "width": 841,
+            "pages": [
+                {
+                    "id": "tse2392cfd-803a-44e2-a492-9ec1099ce789_0",
+                    "order": 0,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/789/e2392cfd-803a-44e2-a492-9ec1099ce789/0.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/789/e2392cfd-803a-44e2-a492-9ec1099ce789/0.jpg"
+                },
+                {
+                    "id": "tse2392cfd-803a-44e2-a492-9ec1099ce789_1",
+                    "order": 1,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/789/e2392cfd-803a-44e2-a492-9ec1099ce789/1.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/789/e2392cfd-803a-44e2-a492-9ec1099ce789/1.jpg"
+                },
+                {
+                    "id": "tse2392cfd-803a-44e2-a492-9ec1099ce789_2",
+                    "order": 2,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/789/e2392cfd-803a-44e2-a492-9ec1099ce789/2.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/789/e2392cfd-803a-44e2-a492-9ec1099ce789/2.jpg"
+                },
+                {
+                    "id": "tse2392cfd-803a-44e2-a492-9ec1099ce789_3",
+                    "order": 3,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/789/e2392cfd-803a-44e2-a492-9ec1099ce789/3.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/789/e2392cfd-803a-44e2-a492-9ec1099ce789/3.jpg"
+                },
+                {
+                    "id": "tse2392cfd-803a-44e2-a492-9ec1099ce789_4",
+                    "order": 4,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/789/e2392cfd-803a-44e2-a492-9ec1099ce789/4.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/789/e2392cfd-803a-44e2-a492-9ec1099ce789/4.jpg"
+                }
+            ],
+            "related": [
+                {
+                    "id": "ts3d4d3eda-06f2-4964-ad1e-e126be9a6950",
+                    "resume": [
+                        0.72173434,
+                        1255996800000
+                    ],
+                    "collection_list": [
+                        "parliamentnt",
+                        "parliamentary record",
+                        "minutes of proceedings for 11th assembly 2008 - 2012",
+                        "11th assembly 2008 - 2012"
+                    ],
+                    "end_date": "2009-10-20T00:00:00.000Z",
+                    "handle": "https://hdl.handle.net/10070/423476",
+                    "hasaudio": false,
+                    "hasepubdocument": false,
+                    "hasjpegimage": false,
+                    "haspdfdocument": true,
+                    "hastiffimage": false,
+                    "hasvideo": false,
+                    "isparentrecord": false,
+                    "language": "english",
+                    "ntdl_type": "debate",
+                    "source": {
+                        "name": "parliament nt",
+                        "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                        "id": 5
+                    },
+                    "start_date": "2009-10-20T00:00:00.000Z",
+                    "subjects": [
+                        "minutes of proceedings"
+                    ],
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/950/3d4d3eda-06f2-4964-ad1e-e126be9a6950/0.jpg",
+                    "title": "Minutes of Proceedings Day 2 - Tuesday 20 October 2009"
+                },
+                {
+                    "id": "ts0161bc90-37cc-4b53-96f1-cb15c6f789d5",
+                    "resume": [
+                        0.7217285,
+                        1354060800000
+                    ],
+                    "collection_list": [
+                        "parliamentnt",
+                        "parliamentary record",
+                        "12th assembly 2012 - 2016",
+                        "minutes of proceedings for 12th assembly 2012 - 2016"
+                    ],
+                    "end_date": "2012-11-28T00:00:00.000Z",
+                    "handle": "https://hdl.handle.net/10070/438301",
+                    "hasaudio": false,
+                    "hasepubdocument": false,
+                    "hasjpegimage": false,
+                    "haspdfdocument": true,
+                    "hastiffimage": false,
+                    "hasvideo": false,
+                    "isparentrecord": false,
+                    "language": "english",
+                    "ntdl_type": "debate",
+                    "oral_hist_file_no": 0.0,
+                    "source": {
+                        "name": "parliament nt",
+                        "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                        "id": 5
+                    },
+                    "start_date": "2012-11-28T00:00:00.000Z",
+                    "subjects": [
+                        "minutes of proceedings"
+                    ],
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/9d5/0161bc90-37cc-4b53-96f1-cb15c6f789d5/0.jpg",
+                    "title": "Minutes of Proceedings Day 2 - Wednesday 28 November 2012"
+                },
+                {
+                    "id": "ts98a311a4-094d-4549-9a50-ee4a6fe4a9ba",
+                    "resume": [
+                        0.7217275,
+                        682128000000
+                    ],
+                    "collection_list": [
+                        "parliamentnt",
+                        "parliamentary record",
+                        "6th assembly 1990 - 1994",
+                        "minutes of proceedings for 6th assembly 1990 - 1994"
+                    ],
+                    "end_date": "1991-08-14T00:00:00.000Z",
+                    "handle": "https://hdl.handle.net/10070/418529",
+                    "hasaudio": false,
+                    "hasepubdocument": false,
+                    "hasjpegimage": false,
+                    "haspdfdocument": true,
+                    "hastiffimage": false,
+                    "hasvideo": false,
+                    "isparentrecord": false,
+                    "language": "english",
+                    "ntdl_type": "debate",
+                    "source": {
+                        "name": "parliament nt",
+                        "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                        "id": 5
+                    },
+                    "start_date": "1991-08-14T00:00:00.000Z",
+                    "subjects": [
+                        "minutes of proceedings"
+                    ],
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/9ba/98a311a4-094d-4549-9a50-ee4a6fe4a9ba/0.jpg",
+                    "title": "Minutes of Proceedings Day 2 - Wednesday 14 August 1991"
+                },
+                {
+                    "id": "ts88d04747-3e34-4618-9c0e-2caf3cfd072d",
+                    "resume": [
+                        0.72172743,
+                        1710806400000
+                    ],
+                    "collection_list": [
+                        "parliamentary record",
+                        "14th assembly 2020 - 2024",
+                        "minutes of proceedings for 14th assembly 2020 - 2024",
+                        "14th assembly 2020 -14th assembly 2020 - 2024"
+                    ],
+                    "end_date": "2024-03-19T00:00:00.000Z",
+                    "handle": "https://hdl.handle.net/10070/941052",
+                    "hasaudio": false,
+                    "hasepubdocument": false,
+                    "hasjpegimage": false,
+                    "haspdfdocument": true,
+                    "hastiffimage": false,
+                    "hasvideo": false,
+                    "isparentrecord": false,
+                    "language": "english",
+                    "ntdl_type": "debate",
+                    "oral_hist_file_no": 0.0,
+                    "source": {
+                        "name": "parliament nt",
+                        "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                        "id": 5
+                    },
+                    "start_date": "2024-03-19T00:00:00.000Z",
+                    "subjects": [
+                        "minutes of proceedings"
+                    ],
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/72d/88d04747-3e34-4618-9c0e-2caf3cfd072d/0.jpg",
+                    "title": "Minutes of Proceedings for Meeting 104 on Tuesday 19 March 2024"
+                },
+                {
+                    "id": "tsbd3b20db-ffe6-4b2a-86f2-587c804aa9d1",
+                    "resume": [
+                        0.72171986,
+                        1781740800000
+                    ],
+                    "collection_list": [
+                        "parliamentnt",
+                        "parliamentary record",
+                        "15th assembly 2024 -",
+                        "minutes of proceedings for 15th assembly 2024 -"
+                    ],
+                    "end_date": "2026-06-18T00:00:00.000Z",
+                    "handle": "https://hdl.handle.net/10070/1047077",
+                    "hasaudio": false,
+                    "hasepubdocument": false,
+                    "hasjpegimage": false,
+                    "haspdfdocument": true,
+                    "hastiffimage": false,
+                    "hasvideo": false,
+                    "isparentrecord": false,
+                    "language": "english",
+                    "ntdl_type": "debate",
+                    "oral_hist_file_no": 0.0,
+                    "source": {
+                        "name": "parliament nt",
+                        "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                        "id": 5
+                    },
+                    "start_date": "2026-06-18T00:00:00.000Z",
+                    "subjects": [
+                        "minutes of proceedings"
+                    ],
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/9d1/bd3b20db-ffe6-4b2a-86f2-587c804aa9d1/0.jpg",
+                    "title": "Minutes of Proceedings for Meeting 57 on Thursday 18 June 2026"
+                },
+                {
+                    "id": "tsfafaf112-9642-42fc-a123-11f20e424bff",
+                    "resume": [
+                        0.72171676,
+                        1077148800000
+                    ],
+                    "collection_list": [
+                        "parliamentnt",
+                        "parliamentary record",
+                        "9th assembly 2001 - 2005",
+                        "minutes of proceedings for 9th assembly 2001 - 2005"
+                    ],
+                    "end_date": "2004-02-19T00:00:00.000Z",
+                    "handle": "https://hdl.handle.net/10070/420186",
+                    "hasaudio": false,
+                    "hasepubdocument": false,
+                    "hasjpegimage": false,
+                    "haspdfdocument": true,
+                    "hastiffimage": false,
+                    "hasvideo": false,
+                    "isparentrecord": false,
+                    "language": "english",
+                    "ntdl_type": "debate",
+                    "source": {
+                        "name": "parliament nt",
+                        "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                        "id": 5
+                    },
+                    "start_date": "2004-02-19T00:00:00.000Z",
+                    "subjects": [
+                        "minutes of proceedings"
+                    ],
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/bff/fafaf112-9642-42fc-a123-11f20e424bff/0.jpg",
+                    "title": "Minutes of Proceedings Day 3 - Thursday 19 February 2004"
+                }
+            ],
+            "all": [
+                {
+                    "id": "tse2392cfd-803a-44e2-a492-9ec1099ce789_0",
+                    "order": 0,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/789/e2392cfd-803a-44e2-a492-9ec1099ce789/0.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/789/e2392cfd-803a-44e2-a492-9ec1099ce789/0.jpg"
+                },
+                {
+                    "id": "tse2392cfd-803a-44e2-a492-9ec1099ce789_1",
+                    "order": 1,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/789/e2392cfd-803a-44e2-a492-9ec1099ce789/1.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/789/e2392cfd-803a-44e2-a492-9ec1099ce789/1.jpg"
+                },
+                {
+                    "id": "tse2392cfd-803a-44e2-a492-9ec1099ce789_2",
+                    "order": 2,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/789/e2392cfd-803a-44e2-a492-9ec1099ce789/2.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/789/e2392cfd-803a-44e2-a492-9ec1099ce789/2.jpg"
+                },
+                {
+                    "id": "tse2392cfd-803a-44e2-a492-9ec1099ce789_3",
+                    "order": 3,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/789/e2392cfd-803a-44e2-a492-9ec1099ce789/3.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/789/e2392cfd-803a-44e2-a492-9ec1099ce789/3.jpg"
+                },
+                {
+                    "id": "tse2392cfd-803a-44e2-a492-9ec1099ce789_4",
+                    "order": 4,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/789/e2392cfd-803a-44e2-a492-9ec1099ce789/4.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/789/e2392cfd-803a-44e2-a492-9ec1099ce789/4.jpg"
+                }
+            ]
+        }
+    ],
+    "facets": {
+        "date": {
+            "2000-2026": 1
+        },
+        "source": {
+            "parliament nt": 1
+        },
+        "subject": {
+            "minutes of proceedings": 1
+        },
+        "language": {
+            "english": 1
+        },
+        "ntdl_type": {
+            "debate": 1
+        },
+        "collection": {
+            "15th assembly 2024 -": 1,
+            "minutes of proceedings for 15th assembly 2024 -": 1,
+            "parliamentary record": 1,
+            "parliamentnt": 1
+        }
+    },
+    "related_items": null
+}
