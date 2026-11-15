@@ -62,6 +62,27 @@ class DataVolumeTests(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stderr)
         self.assertEqual(open(os.path.join(clone, "config", "secrets.yaml")).read(), "slack_bot_token: x\n")
 
+    def test_a_failure_before_the_secrets_link_alerts_from_the_writers_clone(self):
+        # The deploy lane's failure DM had no Slack token (15 November 2026):
+        # fail() ran the alerter in a clone with no config/secrets.yaml.
+        src = open(os.path.join(ROOT, "tools", "mini_run.sh")).read()
+        m = re.search(r'\nfail\(\) \{.*?\n\}\n', src, re.S)
+        self.assertTrue(m)
+        runner = tempfile.mkdtemp()
+        for name, has_secrets in (("parl-monitor", True), ("lane-deploy", False)):
+            os.makedirs(os.path.join(runner, name, "tools"))
+            os.makedirs(os.path.join(runner, name, "config"))
+            with open(os.path.join(runner, name, "tools", "alert_failure.py"), "w") as h:
+                h.write("import os; print('alerted from', os.path.basename(os.getcwd()))\n")
+            if has_secrets:
+                open(os.path.join(runner, name, "config", "secrets.yaml"), "w").write("slack_bot_token: x\n")
+        script = ('RUNNER="$R"; CLONE="$R/lane-deploy"; JOB=deploy-tracker; STAGE=test; TICKET=; '
+                  'LOCK="$R/nolock"; UPPER=DEPLOY_TRACKER\n' + m.group(0) + 'fail boom\n')
+        r = subprocess.run(["bash", "-c", script], env=dict(os.environ, R=runner),
+                           capture_output=True, text=True)
+        self.assertEqual(r.returncode, 1, r.stderr)
+        self.assertIn("alerted from parl-monitor", r.stdout)
+
 
 if __name__ == "__main__":
     unittest.main()
