@@ -730,3 +730,26 @@ member at 0 on a mixed record or placed on their own words keeps that.
 First run (14 Nov store): only free speech qualifies (Labour against us,
 Conservative with us; 5 MPs moved off 0). Gender medicine has two such
 divisions; at 2 it would move 49 MPs (Labour -, Conservative +).
+
+## Assisted suicide readings and the NI regulations (UK, 15 November 2026)
+
+Two rules from Chris replace the old caps at + (config/stance_overrides.yaml,
+`floors:`):
+
+- **Assisted suicide readings.** An Aye at a reading of an assisted suicide
+  Bill (TIA 2024 and 2026 Second Readings, 2025 Third Reading; Assisted Dying
+  (No. 2) Bill 2015) is - at best, whatever the amendment votes add up to;
+  members already at -- stay there. Aye at a reading, then No at a later one,
+  is fixed at 0: "a mixed vote, despite the change of heart". The `readings:`
+  rule reads the member's reading votes in date order.
+- **Northern Ireland abortion regulations.** "A - or mixed": a vote for them
+  (Commons approvals 2020-2022, the 2020 Lords approval, or No on a Lords
+  motion to block them) puts the member at most at 0. A member whose votes
+  already count to - stays -. `at_most: true` marks a floor that never lifts.
+
+Found on the way: the Lords motions to block or regret the NI regulations
+carry the instrument's title, so the title-only override scored peers who
+voted to BLOCK them as voting for them (Lord Alton, Baroness O'Loan, the DUP
+peers). Override rules can now name their `divisions:`; the approval votes
+score Aye -1, the blocking motions Aye +2 / No -2, the 2022 regret motion
+Aye +1 / No -1.

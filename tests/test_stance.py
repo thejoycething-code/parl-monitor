@@ -454,12 +454,55 @@ class AssistedSuicideCapTests(unittest.TestCase):
         root = _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
         cfg = stance.load_overrides(_os.path.join(root, "config", "stance_overrides.yaml"))
         row = stance.suggest_rows(conn, 2, full_roster=True, overrides_cfg=cfg, house="Commons")[0]
-        # 13 November 2026 (Chris: "mixed (0) is also a score"): one vote each
-        # way is an even split, 0, below the cap's +.
+        # 15 November 2026 (Chris: "If they switched at Third Reading then
+        # that's a mixed vote and we should put them at 0 despite the change
+        # of heart"): Aye at a reading, No at a later one is fixed at 0.
         self.assertEqual(row["column"], "0")
-        self.assertIn("MIXED RECORD: 1 vote with us, 1 against; split evenly, so 0", row["comments"])
-        self.assertIn("CAPPED at + : voted for the assisted suicide Bill", row["comments"])
+        self.assertIn("FIXED at 0 : voted for an assisted suicide Bill at a reading, then against it", row["comments"])
         self.assertTrue(row["conflict"])
+
+    def _one(self, votes):
+        import sqlite3, os as _os
+        from src import db, members, stance
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        conn.row_factory = sqlite3.Row
+        members.cache_put(conn, members.Member(id=1, name="MP", party="Labour", seat="Seat", house="Commons", since="2024-07-04"))
+        conn.execute("UPDATE members SET current_mp = 1")
+        stance.ensure_table(conn)
+        for ref, date, line, sc in votes:
+            conn.execute("INSERT INTO mp_events (member_id, date, kind, ref, line, areas) VALUES (1, ?, 'vote', ?, ?, '[2]')", (date, ref, line))
+            conn.execute("INSERT INTO stance (ref, stance, why, model, scored_at) VALUES (?, ?, 'w', 'm', '2026-09-12')", (ref, sc))
+        conn.commit()
+        root = _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
+        cfg = stance.load_overrides(_os.path.join(root, "config", "stance_overrides.yaml"))
+        return stance.suggest_rows(conn, 2, full_roster=True, overrides_cfg=cfg, house="Commons")[0]
+
+    def test_an_aye_at_every_reading_outweighs_safeguard_amendments(self):
+        """Julia Buckley (15 Nov 2026): Aye at all three readings, Aye on four
+        safeguard amendments, was + by the count. Chris: a vote for assisted
+        suicide puts them at -."""
+        row = self._one([
+            ("div:c1877:aye", "2024-11-29", "Voted Aye: Terminally Ill Adults (End of Life) Bill: Second Reading", -2),
+            ("div:c2060:aye", "2025-06-13", "Voted Aye: Terminally Ill Adults (End of Life) Bill: New Clause 1", 2),
+            ("div:c2061:aye", "2025-06-13", "Voted Aye: Terminally Ill Adults (End of Life) Bill: New Clause 2", 2),
+            ("div:c2066:aye", "2025-06-20", "Voted Aye: Terminally Ill Adults (End of Life) Bill: New Clause 16", 2),
+            ("div:c2067:aye", "2025-06-20", "Voted Aye: Terminally Ill Adults (End of Life) Bill: Amendment 24", 2),
+            ("div:c2071:aye", "2025-06-20", "Voted Aye: Terminally Ill Adults (End of Life) Bill: Third Reading", -2),
+            ("div:c2428:aye", "2026-09-11", "Voted Aye: Terminally Ill Adults (End of Life) Bill: Second Reading", -2)])
+        self.assertEqual(row["column"], "-")
+        self.assertIn("AT MOST - : voted for an assisted suicide Bill at a reading", row["comments"])
+
+    def test_against_in_2015_for_in_2024_is_negative(self):
+        row = self._one([
+            ("div:h1591:no", "2015-09-11", "Voted No: Assisted Dying (No. 2) Bill: That the Bill be now read a Second time.", 2),
+            ("div:c1877:aye", "2024-11-29", "Voted Aye: Terminally Ill Adults (End of Life) Bill: Second Reading", -2)])
+        self.assertEqual(row["column"], "-")
+
+    def test_a_member_already_at_minus_two_stays_there(self):
+        row = self._one([
+            ("div:c1877:aye", "2024-11-29", "Voted Aye: Terminally Ill Adults (End of Life) Bill: Second Reading", -2),
+            ("div:c2071:aye", "2025-06-20", "Voted Aye: Terminally Ill Adults (End of Life) Bill: Third Reading", -2)])
+        self.assertEqual(row["column"], "--")
 
     def test_an_aye_on_a_report_stage_amendment_is_not_a_vote_for_the_bill(self):
         """Kruger voted Aye on New Clause 16 (excluding 'burden' motivations), a vote for
@@ -548,6 +591,57 @@ class DecriminalisationFloorTests(unittest.TestCase):
         # Off its area the floor never fires (the votes there are a mixed
         # record, so the stance.mixed_record rule places them instead).
         self.assertNotEqual(self._row((self.NC1_NO, self.NI_2021_AYE), area=2)["column"], "--")
+
+    # Chris, 15 Nov 2026: a vote for the NI regulations is "a - or mixed":
+    # at most 0, and a member already counting to - stays -.
+    GOOD = (("div:c9101:no", "2023-01-01", "Voted No: Something on abortion", 2),
+            ("div:c9102:no", "2023-02-01", "Voted No: Something else on abortion", 2),
+            ("div:c9103:no", "2023-03-01", "Voted No: A third abortion vote", 2))
+
+    def test_ni_regulations_aye_brings_a_good_record_down_to_zero(self):
+        row = self._row(self.GOOD + (("div:c1324:aye", "2022-06-15",
+                                      "Voted Aye: Abortion (Northern Ireland) Regulations 2022", -1),))
+        self.assertEqual(row["column"], "0")
+        self.assertIn("AT MOST 0 : voted for the Northern Ireland abortion regulations", row["comments"])
+
+    def test_ni_regulations_aye_never_lifts_a_minus(self):
+        bad = (("div:c9104:aye", "2023-01-01", "Voted Aye: A bad abortion vote", -2),
+               ("div:c9105:aye", "2023-02-01", "Voted Aye: Another bad abortion vote", -2))
+        row = self._row(bad + self.GOOD[:1] + (("div:c798:aye", "2020-06-17",
+                                                "Voted Aye: Abortion (Northern Ireland) (No. 2) Regulations 2020", -1),))
+        self.assertEqual(row["column"], "-")
+
+    def test_lords_vote_against_blocking_counts_like_an_aye(self):
+        row = self._row(self.GOOD + (("div:l2517:no", "2021-06-09",
+                                      "Voted No: Abortion (Northern Ireland) Regulations 2021", -1),))
+        self.assertEqual(row["column"], "0")
+
+
+class OverrideScopeTests(unittest.TestCase):
+    """15 Nov 2026: Lords motions to block the NI abortion regulations carry
+    the instrument's own title; their Aye is OUR side, not a vote for it."""
+
+    def _cfg(self):
+        return stance.load_overrides(os.path.join(
+            os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+            "config", "stance_overrides.yaml"))
+
+    def _scored(self, ref, title):
+        for rule in self._cfg()["overrides"]:
+            d = ref.rsplit(":", 1)[1]
+            if d in rule and stance._rule_matches(rule, title, ref):
+                return rule[d]
+        return None
+
+    def test_commons_approval_aye_is_negative(self):
+        self.assertEqual(self._scored("div:c1022:aye", "Abortion (Northern Ireland) Regulations 2021"), -1)
+
+    def test_lords_blocking_motion_aye_is_our_side(self):
+        self.assertEqual(self._scored("div:l2517:aye", "Abortion (Northern Ireland) Regulations 2021"), 2)
+        self.assertEqual(self._scored("div:l2517:no", "Abortion (Northern Ireland) Regulations 2021"), -2)
+
+    def test_an_unlisted_division_with_the_title_is_left_to_the_classifier(self):
+        self.assertIsNone(self._scored("div:c9999:aye", "Abortion (Northern Ireland) Regulations 2030"))
 
 
 class ExcludedAreaTests(unittest.TestCase):
