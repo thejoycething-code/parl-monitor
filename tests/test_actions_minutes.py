@@ -114,7 +114,8 @@ class AlertTests(unittest.TestCase):
             self.assertIn("exit 1", src.split('select(.name == "pull")', 1)[1], job)
         # Mexico's two (15 November 2026, save-only locking) ask through
         # tools/github_half.sh, which judges the pull job, and fail on its 1.
-        for job, wf in (("mx-weekly", "mx-weekly.yml"), ("mx-history-backfill", "mx-history.yml")):
+        for job, wf in (("mx-weekly", "mx-weekly.yml"), ("mx-history-backfill", "mx-history.yml"),
+                        ("gt-history-backfill", "gt-history.yml")):
             with open(os.path.join(ROOT, "jobs", job + ".sh"), encoding="utf-8") as fh:
                 src = fh.read()
             self.assertIn("github_half " + wf, src, job)

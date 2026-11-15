@@ -1471,6 +1471,11 @@ ON_DEMAND = {
                       "the Chamber of Deputies' LXV and LXIV, on GitHub because "
                       "diputados.gob.mx refuses UK addresses; runs only when "
                       "Chris asks, so no cadence is expected.",
+    "Guatemala history": "dispatched by the Mac Mini by hand (jobs/gt-history-backfill.sh "
+                         "-> .github/workflows/gt-history.yml, 15 November 2026): "
+                         "the Congreso's sessions and roll calls back to 2010, on "
+                         "GitHub because congreso.gob.gt challenges the Mini; runs "
+                         "only when Chris asks, so no cadence is expected.",
     "Historic backfill": "workflow_dispatch only: a sweep run by hand "
                          "when the taxonomy or the cutoff changes.",
     "Score stance": "workflow_dispatch only: scores outstanding refs "
