@@ -42,6 +42,14 @@ lines are left out, as tools/sk_chamber.py leaves out "Vstup
 predsedajúceho". person_id is the nrsr_mp_id when it is a stored member;
 the club is the member's latest (sk_members.club).
 
+HISTORY (15 November 2026, Chris: "more work to cover Slovakia gaps"). Our
+9th-term speeches ran to 2024 (SloPal) and then from September 2026 (the
+debate record). Until the term has been read once from its first day
+(TERM_START), a run without --since reads from where the last history run
+stopped (sk_record_reads doc_id HISTORY: date = the last day read whole,
+status 'partial'; 'done' when a run reached the list's end), so the weekly
+fills the term over one or a few Tuesdays with no machine but the Mini.
+
 Exit 0 when everything in the window was read, 3 when it stored what it
 could and recorded gaps (the collector convention), 1 when nothing was read.
 """
@@ -74,6 +82,9 @@ MAX_PAGES = 40
 PACE_S = 2.0
 LOOKBACK_DAYS = 21
 TERM = 9
+TERM_START = "2023-10-25"
+HISTORY = "parlamentsr/history"
+HISTORY_PAGES = 400
 CREDIT = "Parlament SR / Civis Actum, automatický prepis"
 CHAIR_TYPES = ("vstup predsedajúceho", "vstup predsedajuceho")
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}")
@@ -139,9 +150,10 @@ def record(row, roster, title_areas):
             "url": row["url"], "title_areas": title_areas}
 
 
-def run_window(run, since, max_pages=MAX_PAGES):
+def run_window(run, since, max_pages=MAX_PAGES, history=False):
     """Read every speech dated since `since`, page by page. Returns
-    (pages, listed, with text, pending, at_end)."""
+    (pages, listed, with text, pending, at_end). history=True records the
+    last day read whole after each page (HISTORY), so a cut run resumes."""
     roster = members(run.conn)
     title = cs.classify_title(run.taxes, "")
     cursor, pages, listed, read, pending, at_end = None, 0, 0, 0, 0, False
@@ -172,11 +184,21 @@ def run_window(run, since, max_pages=MAX_PAGES):
             if not m or ours_already(run.conn, row):
                 continue
             run.speech(record(row, roster, title.areas), m)
+        if history and not run.dry_run:
+            last = rows[-1]["date"] if rows else None
+            if cursor and last:
+                # The last day may continue on the next page: resume from it.
+                cs.mark_read(run.conn, CC, HISTORY, "parlamentsr", last, None, 0, 0, 0,
+                             run.today, status="partial")
         if not run.dry_run:
             run.conn.commit()
         if not cursor:
             at_end = True
             break
+    if history and at_end and not failed and not run.dry_run:
+        cs.mark_read(run.conn, CC, HISTORY, "parlamentsr", run.today, None, 0, 0, 0,
+                     run.today, status="done")
+        run.conn.commit()
     if not at_end and not run.stopped and not failed:
         run.gap("Parlament SR speeches since {0}: stopped after {1} pages; the rest next "
                 "run".format(since, pages))
@@ -186,6 +208,21 @@ def run_window(run, since, max_pages=MAX_PAGES):
 def default_since(today):
     return (datetime.date.fromisoformat(today)
             - datetime.timedelta(days=LOOKBACK_DAYS)).isoformat()
+
+
+def history_since(conn):
+    """Where the term's one-off history read goes on from, or None once done."""
+    date, status = None, None
+    try:
+        row = conn.execute("SELECT date, status FROM sk_record_reads WHERE doc_id = ?",
+                           (HISTORY,)).fetchone()
+        if row:
+            date, status = row
+    except Exception:                               # noqa: BLE001 - no table yet
+        pass
+    if status == "done":
+        return None
+    return date or TERM_START
 
 
 def main(argv=None):
@@ -202,14 +239,16 @@ def main(argv=None):
     ap.add_argument("--dry-run", action="store_true", help="fetch and count; store nothing")
     args = ap.parse_args(argv)
     today = datetime.date.today().isoformat()
-    since = args.since or default_since(today)
     conn = db.init_db(db.connect(args.db))
     cs.ensure_schema(conn, (CC,))
+    history = None if args.since else history_since(conn)
+    since = args.since or history or default_since(today)
     client = guard(HttpClient(raw_dir=args.raw_dir), FEED)
     client.set_host_throttle(HOST, PACE_S)
     run = cs.Run(CC, conn, client, today, since, drain.Budget(args.budget_seconds),
                  cs.load_taxonomies(CC), dry_run=args.dry_run)
-    pages, listed, read, pending, at_end = run_window(run, since)
+    pages, listed, read, pending, at_end = run_window(
+        run, since, HISTORY_PAGES if history else MAX_PAGES, history=bool(history))
     if not args.dry_run:
         conn.commit()
     print("sk-parlamentsr: {0} page(s), {1} speech(es) since {2}, {3} with text, {4} waiting "

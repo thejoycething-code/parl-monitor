@@ -135,5 +135,32 @@ class RunTests(unittest.TestCase):
         self.assertEqual(len(self.stored()), 1)
 
 
+class HistoryTests(RunTests):
+    def test_first_run_starts_at_the_term(self):
+        self.assertEqual(ps.history_since(self.conn), ps.TERM_START)
+
+    def test_a_cut_run_resumes_from_the_last_day_and_a_whole_run_is_done(self):
+        first = {"items": [item(400001, ON_GROUND, day="2025-03-04")], "next_cursor": "c1",
+                 "has_more": True}
+        client = mock.Mock()
+        client.get_json.side_effect = [first]
+        run = cs.Run("sk", self.conn, client, "2026-11-15", ps.TERM_START,
+                     mock.Mock(exhausted=lambda: False), self.taxes, log=lambda *a: None)
+        ps.run_window(run, ps.TERM_START, max_pages=1, history=True)
+        self.assertEqual(ps.history_since(self.conn), "2025-03-04")
+        client.get_json.side_effect = [{"items": [item(400002, ON_GROUND)], "has_more": False}]
+        ps.run_window(run, "2025-03-04", history=True)
+        self.assertIsNone(ps.history_since(self.conn))
+
+    def test_a_failed_history_page_is_not_done(self):
+        from src.http import FetchError
+        client = mock.Mock()
+        client.get_json.side_effect = [FetchError("u", "f", "s", 1, "timed out")]
+        run = cs.Run("sk", self.conn, client, "2026-11-15", ps.TERM_START,
+                     mock.Mock(exhausted=lambda: False), self.taxes, log=lambda *a: None)
+        ps.run_window(run, ps.TERM_START, history=True)
+        self.assertEqual(ps.history_since(self.conn), ps.TERM_START)
+
+
 if __name__ == "__main__":
     unittest.main()
