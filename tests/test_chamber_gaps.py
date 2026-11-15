@@ -507,3 +507,41 @@ class BrazilTests(unittest.TestCase):
         client.fetched.clear()
         self.br.speeches(run_for("br", conn, client, "2026-08-01"))
         self.assertNotIn("TextoHTML.asp", client.fetched)   # remembered, not fetched again
+
+    def test_an_empty_text_is_not_read_and_asked_again_by_a_new_reader(self):
+        # 15 November 2026: 3,175 Câmara texts before 2022 came back with no
+        # words and were marked read, so never asked again.
+        client = FakeClient({"ListarDiscursosPlenario": self.xml,
+                             "TextoHTML.asp": "<html><p>Sessão sem rótulo</p></html>",
+                             "plenario/lista/discursos": {"DiscursosSessao": {}}})
+        conn = store()
+        run = run_for("br", conn, client, "2026-08-01")
+        self.br.speeches(run)
+        self.assertEqual(client.fetched.count("TextoHTML.asp"), 1)
+        self.assertEqual([tuple(r) for r in conn.execute(
+                             "SELECT status, version, chars FROM br_record_reads "
+                             "WHERE feed = 'speech-file'")],
+                         [("empty", self.br.EMPTY_READER, 0)])
+        self.assertTrue(conn.execute("SELECT 1 FROM gaps WHERE detail LIKE "
+                                     "'%came back with no words (Câmara)%'").fetchone())
+        self.assertTrue(run.only_permanent_gaps())
+        client.fetched.clear()
+        self.br.speeches(run_for("br", conn, client, "2026-08-01"))
+        self.assertNotIn("TextoHTML.asp", client.fetched)   # same reader: not again
+        # A row marked read with no words by the old code, or empty under an
+        # older reader, is asked again.
+        conn.execute("UPDATE br_record_reads SET status='read', version=NULL "
+                     "WHERE feed='speech-file'")
+        client.routes["TextoHTML.asp"] = self.page
+        self.br.speeches(run_for("br", conn, client, "2026-08-01"))
+        self.assertEqual(client.fetched.count("TextoHTML.asp"), 1)
+        self.assertEqual(conn.execute("SELECT status FROM br_record_reads WHERE "
+                                      "feed = 'speech-file'").fetchone()[0], "read")
+
+    def test_senate_lists_stay_inside_a_month(self):
+        # 15 November 2026: 25 February to 27 March failed in every year.
+        import datetime
+        for start, end in self.br.windows("2010-01-01", "2026-12-31",
+                                          self.br.SENADO_WINDOW_DAYS):
+            a, b = datetime.date.fromisoformat(start), datetime.date.fromisoformat(end)
+            self.assertLess((b - a).days, 28)

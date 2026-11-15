@@ -113,6 +113,18 @@ def author(run, pid):
 # slices of at most WINDOW_DAYS, newest first.
 WINDOW_DAYS = 90
 SPEECH_WINDOW_DAYS = 31
+# The Senate's list in four-week windows (15 November 2026): every 31-day
+# window from 25 February to 27 March failed, in every year 2010 to 2026,
+# while every other 31-day window answered. That is the one window longer
+# than a calendar month, so the Senate appears to cap a list at a month;
+# 28 days is always inside it.
+SENADO_WINDOW_DAYS = 28
+# A speech whose words came back empty is not "read" (15 November 2026):
+# every Câmara text before 2022 (3,175 of them on 14 November) came back
+# without an "O SR." label and was marked read, so it would never be asked
+# again. Now it is stamped status 'empty' with this reader version and asked
+# again when the version changes (raise it with a fix to speech_words).
+EMPTY_READER = "2"
 
 
 def windows(since, until, days=WINDOW_DAYS):
@@ -280,6 +292,39 @@ def deputies(conn):
     return out
 
 
+def already_read(conn, sid):
+    """True when a speech file needs no new request: read with words, or
+    found empty by this reader version."""
+    try:
+        row = conn.execute("SELECT status, chars, version FROM {0}_record_reads "
+                           "WHERE doc_id=?".format(CC), (sid,)).fetchone()
+    except Exception:                               # noqa: BLE001
+        return False
+    if not row:
+        return False
+    status, chars, version = row
+    return (status == "read" and (chars or 0) > 0) or (status == "empty"
+                                                       and version == EMPTY_READER)
+
+
+def mark_speech(run, sid, date, hit, words):
+    if run.dry_run:
+        return
+    if words:
+        cs.mark_read(run.conn, CC, sid, "speech-file", date, None, 1, hit, len(words), run.today)
+    else:
+        cs.mark_read(run.conn, CC, sid, "speech-file", date, EMPTY_READER, 1, 0, 0, run.today,
+                     status="empty")
+    run.conn.commit()
+
+
+def note_empty(run, who, empty):
+    """One gap line for the speeches whose text held no words."""
+    if empty:
+        run.gap("{0} speech text(s) came back with no words ({1}), first {2}".format(
+            len(empty), who, empty[0]), permanent=True)
+
+
 def speeches(run):
     """The Câmara's plenary speeches, then the Senate's (13 November 2026)."""
     camara_speeches(run)
@@ -321,7 +366,7 @@ def camara_speeches(run):
     for sp in listed:
         sessions.setdefault((sp["sessao"], sp["data"]), {"n": 0, "pre": 0, "matched": 0,
                                                          "chars": 0, "done": 0})["n"] += 1
-    fetched = 0
+    fetched, empty = 0, []
     for sp in listed:
         sess = sessions[(sp["sessao"], sp["data"])]
         pre = cs.classify_question(run.taxes, sp["sumario"], sp["indexacao"])
@@ -330,7 +375,7 @@ def camara_speeches(run):
             continue
         sess["pre"] += 1
         sid = "{0}#{1}-{2}".format(sp["sessao"], sp["quarto"], sp["insercao"])
-        if cs.read_state(run.conn, CC, sid)[1] == "read":
+        if already_read(run.conn, sid):
             sess["done"] += 1
             continue
         if run.out_of_time("speeches", fetched):
@@ -371,10 +416,10 @@ def camara_speeches(run):
                         "party": sp["partido"], "role": "member" if key else
                         "not a deputy on the roster", "person_id": key, "text": words,
                         "url": url, "title_areas": title.areas}, m)
-        if not run.dry_run:
-            cs.mark_read(run.conn, CC, sid, "speech-file", sp["data"], None, 1, hit, len(words),
-                         run.today)
-            run.conn.commit()
+        if not words:
+            empty.append(url)
+        mark_speech(run, sid, sp["data"], hit, words)
+    note_empty(run, "Câmara", empty)
     for (sessao, data), s in sorted(sessions.items(), key=lambda x: (x[0][1] or "", x[0][0])):
         run.read("sessao-{0}".format(sessao), "speeches", data,
                  "{0} pre-filtered on the summary".format(s["pre"]), s["n"], s["matched"],
@@ -444,7 +489,7 @@ def senado_speeches(run):
     listed, failed = [], 0
     if run.out_of_time("Senate speech lists", 0):
         return
-    for start, end in windows(run.since, until, SPEECH_WINDOW_DAYS):
+    for start, end in windows(run.since, until, SENADO_WINDOW_DAYS):
         if run.out_of_time("Senate speech lists", len(listed)):
             break
         try:
@@ -469,7 +514,7 @@ def senado_speeches(run):
     for sp in listed:
         sessions.setdefault((sp["sessao"], sp["data"]), {"n": 0, "pre": 0, "matched": 0,
                                                          "chars": 0, "done": 0})["n"] += 1
-    fetched = 0
+    fetched, empty = 0, []
     for sp in listed:
         sess = sessions[(sp["sessao"], sp["data"])]
         if not cs.classify_question(run.taxes, sp["sumario"], sp["indexacao"]):
@@ -477,7 +522,7 @@ def senado_speeches(run):
             continue
         sess["pre"] += 1
         sid = "sf-{0}".format(sp["id"])
-        if cs.read_state(run.conn, CC, sid)[1] == "read":
+        if already_read(run.conn, sid):
             sess["done"] += 1
             continue
         if run.out_of_time("Senate speeches", fetched):
@@ -511,10 +556,10 @@ def senado_speeches(run):
                         "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/"
                                "pronunciamento/{0}".format(sp["id"]),
                         "title_areas": title.areas}, m)
-        if not run.dry_run:
-            cs.mark_read(run.conn, CC, sid, "speech-file", sp["data"], None, 1, hit, len(words),
-                         run.today)
-            run.conn.commit()
+        if not words:
+            empty.append(url)
+        mark_speech(run, sid, sp["data"], hit, words)
+    note_empty(run, "Senate", empty)
     for (sessao, data), s in sorted(sessions.items(), key=lambda x: (x[0][1] or "", x[0][0])):
         run.read("senado-sessao-{0}".format(sessao), "speeches", data,
                  "{0} pre-filtered on the summary".format(s["pre"]), s["n"], s["matched"],
