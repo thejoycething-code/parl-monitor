@@ -3757,7 +3757,7 @@
       "sha256": "982b97f14e514ac79f35bc4b473a4bac557d58a496f05efb1ce895bdd0a47a0c"
     },
     "2026-11-15": {
-      "bytes": 43210116,
+      "bytes": 44666557,
       "feeds": [
         "bills",
         "bo-questions",
@@ -3796,17 +3796,23 @@
         "prov-nt",
         "prov-nu",
         "prov-yt",
+        "sk-agenda",
+        "sk-govdocs",
+        "sk-parlamentsr",
+        "sk-petitions",
+        "sk-rollcalls",
+        "sk-slovlex",
         "sv-rollcalls",
         "uy-rollcalls",
         "uy-secleg",
         "whatson",
         "wms"
       ],
-      "files": 4156,
-      "parts": 5,
+      "files": 4361,
+      "parts": 6,
       "published_by": "local",
-      "published_utc": "2026-11-15T12:38:35Z",
-      "sha256": "5e31bb2152254a96241acba4c738850a20e33f8af54d697019f7395062632d73"
+      "published_utc": "2026-11-15T12:49:48Z",
+      "sha256": "d06871b30d4e46064042073b6f3ace810524842bc74fb47cbb7fcd224c45dc0e"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
