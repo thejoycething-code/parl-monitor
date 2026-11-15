@@ -1,0 +1,1228 @@
+division ns-65-1-2025-02-26-3
+date 2025-02-26
+source https://nslegislature.ca/legislative-business/hansard-debates/assembly-65-session-1/house_25feb26
+from archive data/raw/2026-11-12/prov-ns_hansard-ns-ns-65-1-2025-02-26.json.gz
+stored: yeas 40 nays 12 abst None
+tally_note Yea: 38 name(s) read, 40 printed
+question Is the House ready for the question?
+
+----- lines 431-551
+ B. McGowan
+&raquo;
+577
+ K. Coombes
+&laquo;
+&raquo;
+578
+C. Chender
+587
+ S. Hansen
+&laquo;
+&raquo;
+590
+ P. Wozney
+&laquo;
+&raquo;
+595
+Vote - Affirmative
+601
+ADJOURNMENT, House rose to meet again on Thurs., Feb. 27th at 1:00 p.m
+601
+&nbsp;
+HALIFAX, WEDNESDAY, FEBRUARY 26, 2025
+[
+Page 478
+]
+Sixty-fifth General Assembly
+First Session
+1:00 P.M.
+SPEAKER
+Hon. Danielle Barkhouse
+DEPUTY SPEAKERS
+John White, Marco MacLeod, Tom Taggart
+THE SPEAKER
+&raquo;
+ : Order. We will begin the daily routine.
+PRESENTING AND READING PETITIONS
+ PRESENTING REPORTS OF COMMITTEES
+ TABLING REPORTS, REGULATIONS AND OTHER PAPERS
+ STATEMENTS BY MINISTERS
+ GOVERNMENT NOTICES OF MOTION
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable Government House Leader.
+RESOLUTION NO. 16
+ HON. BRENDAN MAGUIRE: Speaker, I hereby give notice that on a future day I shall move the adoption of the following resolution:
+Whereas school support workers, including teacher assistants, inclusive education staff, early childhood educators, school bus drivers, custodians, trades, maintenance, library administrative staff, and more play a vital role in ensuring the success and well-being of students across Nova Scotia; and
+Whereas these dedicated professionals provide essential support in classrooms, keep our schools safe and clean, transport students safely, and ensure that schools operate smoothly every day; and
+Whereas their hard work and commitment contribute immeasurably to creating positive, inclusive, and supportive learning environments for all students;
+[
+Page 479
+]
+Therefore be it resolved that all members of the House of Assembly recognize and celebrate the invaluable contributions of Nova Scotia's school support workers and express our sincere gratitude for their dedication to students, families, and school communities across the province.
+ Speaker, I request waiver of notice and passage without debate.
+THE SPEAKER
+&laquo;
+&raquo;
+ : There has been a request for waiver.
+ Is it agreed? It is agreed.
+ All those in favour? Contrary minded? Thank you.
+ The motion is carried.
+INTRODUCTION OF BILLS
+ Bill No. 43 - An Act to Amend Chapter 3 of the Acts of 2019, the Coastal Protection Act. (Claudia Chender)
+Bill No. 44 - An Act to Expand Home Efficiency Programs to Small Landlords. (Hon. Derek Mombourquette)
+Bill No. 45 - An Act to Support Local Action on Climate Change. (Kendra Coombes)
+Bill No. 46 - An Act to Amend Chapter 41 of the Acts of 2010, the Personal Health Information Act. (Elizabeth Smith-McCrossin)
+Bill No. 47 - An Act to Amend Chapter 13 of the Acts of 2012, the Patient Safety Act. (Elizabeth Smith-McCrossin)
+THE SPEAKER
+&laquo;
+&raquo;
+ : Ordered that these bills be read a second time on a future day.
+NOTICES OF MOTION
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Cumberland North.
+RESOLUTION NO. 17
+ ELIZABETH SMITH-MCCROSSIN
+&laquo;
+&raquo;
+ : Speaker, I hereby give notice that on a future day I shall move the adoption of the following resolution:
+[
+Page 480
+]
+Be it resolved that the Rules and Forms of Procedure of the House of Assembly are amended by adding immediately after paragraph 5C of Rule 60 the following paragraph:
+5C(a) Notwithstanding anything contained in these Rules where a member of a Standing, Select or Special Committee, including the Committee on Assembly Matters, is not able to attend a meeting of the Committee, an independent member may be substituted for that committee member by the independent member attending the meeting as a substitute with the written permission of the House Leader of the committee member's party and the permission being filed with the Committee.
+I request waiver of notice and passage without debate.
+THE SPEAKER
+&laquo;
+&raquo;
+ : There has been a request for waiver.
+Is it agreed? I hear several Noes.
+The notice is tabled.
+STATEMENTS BY MEMBERS
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Kings South.
+ JULIE VANEXAN
+&laquo;
+&raquo;
+ : I beg leave to make an introduction before reading my statement.
+THE SPEAKER
+&laquo;
+&raquo;
+ : Please do.
+ JULIE VANEXAN
+&laquo;
+&raquo;
+ : In the gallery, I'm so pleased to introduce two wonderful leaders from Benjamin Bridge, Nova Scotia's sparkling wine house. Joining us today are Keltie MacNeill, the director of sustainability, and Brittany Parker, the director of hospitality. Brittany and Keltie, I would ask that you please rise and accept a very gracious welcome from the members of this Legislature. (Applause)
+THE SPEAKER
+&laquo;
+&raquo;
+ : Welcome to the House. We hope you enjoy your time here.
+The honourable member for Kings South.
+BENJAMIN BRIDGE: BUS. AWD. RECIP. - CONGRATS.
+ JULIE VANEXAN
+&laquo;
+&raquo;
+ : Speaker, I rise today to congratulate Benjamin Bridge for being named the Innovator of the Year at the Annapolis Valley Chamber of Commerce 2024 Business Awards. The recipient of the Innovator of the Year award showcases a forward-thinking vision in pioneering new and enhanced technologies, products, services, and processes. Benjamin Bridge displays a willingness to take calculated risks and shows a strong commitment to our community. They continually add value by tapping into new markets through enhancing productivity and by focusing on employee well-being. I ask the members of this Legislature to please join me today to congratulate Benjamin Bridge, the 2024 Innovator of the Year.
+----- lines 886-1006
+&raquo;
+ : The honourable member for Dartmouth East.
+DAUGHTER, ELLA: ACCOMPLISHMENTS - RECOG.
+HON. TIMOTHY HALMAN
+&laquo;
+&raquo;
+ : Speaker, I rise today to speak about my beautiful daughter, Ella Halman, who continues to inspire me every day. Ella selflessly dedicated her time volunteering at our local Square Roots program each month, and was also an incredible help to me on the campaign trail, offering her advice with enthusiasm. Ella passionately pursues gymnastics, a sport that has become a cornerstone of her life. Ella competed in the PEI Classic Invitational this past January, where she placed first in Atlantic Canada, a remarkable achievement that showcases her dedication, discipline and talent.
+ Ella is so much more than a skilled gymnast. She is strong, smart, beautiful, kind and caring - a truly remarkable young woman. I am beyond proud of the person she is becoming, and I am constantly in awe of her maturity and generosity at such a young age. Her mom would be very proud. Ella is truly an inspiration. I am so fortunate to be her dad.
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Hants West.
+ARNOLD, CHRIS: HOCKEY EQUIPMENT MGR. - RECOG.
+ MELISSA SHEEHY-RICHARD
+&laquo;
+&raquo;
+ : On any given weekend at the West Hants Sports Complex, you will likely see Windsor's number one hockey fan, Chris "Sticks" Arnold, rushing around the rink. He is also a familiar face at Sobeys in Windsor, having worked there for more than 20 years. He always arrives with a big smile on his face and wearing his personalized jersey for the Valley Maple Leafs Junior B team or the Avalanche School Team. He never misses a community event or tournament. He is often the first there and the last to leave. Sticks stays busy as equipment manager, helping to fill water bottles, sharpen skates, and is always the first in line to give fist bumps. It also isn't uncommon for Sticks to make some road trips because he is more than just a hockey fan - he is part of the team.
+[
+Page 492
+]
+ Speaker, every community needs someone like Sticks, and I would like to recognize him for his dedication to our local hockey teams, even if he is a Leafs fan.
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Victoria-The Lakes.
+CABOT SNOWMOBILE CLUB: WARMING SHELTER - RECOG.
+DIANNE TIMMINS: Speaker, I rise today to recognize the incredible efforts of the Cabot Snowmobile Club, Jenny and Stanley Symes, and the many dedicated volunteers who made the grand opening of the new Pig &amp; Whistle warming shelter on January 25, 2025, a reality. Located in the heart of the highlands, for more than 60 years, the Pig &amp; Whistle has been a gathering place for snowmobilers exploring the breathtaking Cape Breton Highlands. It has already proven its worth when it was used to rescue a snowmobiler who became lost in a blizzard. 
+This re-opening is not just about a shelter; it's about strengthening Winter tourism, boosting the local economy, and ensuring that more people can experience the Winter magic of the Cape Breton Highlands. Congratulations to everyone who helped bring this project to life.
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Lunenburg West.
+OICKLE-CONRAD, DEANNE: VOLLEYBALL COACH - THANKS
+HON. BECKY DRUHAN
+&laquo;
+&raquo;
+ : Speaker, I rise to recognize Deanne Oickle-Conrad, an extraordinary coach who leads with warmth and positivity. 
+Deanne has a passion for volleyball that is infectious. Her coaching journey began as an assistant in 2016. In 2019, she became an NCCP Level 1 Community Sport volleyball coach and honed her skills with the South Shore Smash Volleyball Club. That same year, she took on the role of head coach of the Bridgewater Junior High Tier 2 Girls. Under her guidance, the team triumphed at Districts and earned silver at Regionals. Deanne also coached the school's development team, giving all the girls a chance to learn and enjoy the sport she loves. Her guidance has led to numerous successes for both the Vikings and Smash teams, including her 13U Smash winning silver at the 2023 Tier 1 Provincial Championship.
+Deanne's impact doesn't stop at volleyball. She teaches Bridgewater Recreation mini-volleyball and runs VolleyGirls. On top of that, she works full-time with the Nova Scotia Apprenticeship Agency and even leads fitness programs. I ask the House to join me in thanking Deanne for her amazing leadership and the positive energy she brings to our community.
+[
+Page 493
+]
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Digby-Annapolis.
+WEYMOUTH FALLS COM. LAND TRUST: WORK - RECOG.
+HON. JILL BALSER
+&laquo;
+&raquo;
+ : Speaker, I rise today to recognize the incredible Weymouth Falls Community Land Trust and the excellent work that this non-profit organization is doing for the community of Weymouth Falls. Weymouth Falls is one of over 50 land-based African Nova Scotian communities in our province. It is a rural village that has historically been home to Black settlers, Acadian settlers, and Mi'kmaq peoples. The organization is diligently working to preserve, protect, and steward the ancestral lands for the community use and to prevent the erasure of community culture. The Weymouth Falls Community Land Trust has been established for residents and descendants of Weymouth Falls who have the desire to return home. 
+I'd ask that all members in this House join me in recognizing the Weymouth Falls Community Land Trust and acknowledge the important work that they are doing to preserve the memories, stories, and contributions made by the beautiful community of Weymouth Falls.
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Richmond.
+ORGANIZERS: MACNEIL HOCKEY TOURNAMENT - RECOG.
+HON. TREVOR BOUDREAU: Speaker, I would like to recognize the efforts of the organizers of the Freddie MacNeil Memorial Royals Hockey Tournament, which is held in April in Richmond County annually. The tournament marked its 46
+th
+ successful year in 2024. Organizers Joan Burke, Leon Burt, and Natasha Mury are proud of its enduring success, and continue to dedicate their time and talents to ensure its longevity.
+The Royal Gents Hockey Tournament - renamed to honour former organizer Freddy MacNeil following his passing 11 years ago - now includes a women's division named after Aimee Burns, a local female hockey player whose competitive spirit and love for the game endured despite her tragic passing. In the past 12 years alone, the tournament has raised more than $55,000 for Strait Richmond Minor Hockey and provides all local high schools with bursaries for graduating players. 
+Please join me in honoring Joan Burke, Leon Burt, and Natasha Mury for their outstanding efforts.
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Cape Breton East.
+THE RED FARM: NEW BUSINESS - BEST WISHES
+HON. BRIAN COMER: Speaker, today I would like to congratulate an exciting new business that opened last year in the community of Howie Centre. The Red Farm is an ambitious development on a property formerly run as a farm by the Tobin family. CEO Christoph Mertinitz and property owners Johann and Brigitte Luxbauer are investing several million dollars into converting several buildings on the property into venues for weddings, concerts, and other large community events. There's a newly built 12-room hotel that's almost complete, and the plan is to build a beer garden, restaurant, and other amenities coming in the near future. Already the venue has proven a hit, hosting numerous weddings, receptions, and corporate events. Many nights throughout the Winter, the Red Farm has played host to some great local musicians, bringing community members together in song and dance. I look forward to visiting the Red Farm soon and wish them all the best.
+[
+Page 494
+]
+[1:45 p.m.]
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Argyle.
+KIDZACT: DANCING WITH THE STARS FUNDRAISER - CONGRATS.
+HON. COLTON LEBLANC
+&laquo;
+&raquo;
+ : Speaker, I rise today to congratulate Kidzact, a non-profit dance group for youth in our region, on its 4
+th
+ annual fundraiser: its own version of 
+Dancing with the Stars
+. The popular sold-out event was held over four nights, with the audience enjoying highly energetic hip hop performances by Kidzact dancers and their stars. Amazingly, each dance was choreographed by the Kidzact dancer. Some of the stars included moms, dads, brothers, teachers, or friends. Many of the stars had no previous dance experience, and although out of their comfort zone, they embraced the experience with much enthusiasm. Judges were on hand and - new this year - a golden buzzer.
+Speaker, I ask all members of this House to join me in applauding every team on their hard work, dedication, and fabulous performances. You are all winners.
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Pictou Centre.
+MACLEAN, SCOTTY: S. MACLEAN TRUCKING SERVS. - RECOG.
+ DANNY MACGILLIVRAY: Speaker, for more than five decades the name Scotty MacLean Trucking Services brings to mind the saying "No job too small or too large that can't be done." The only thing more dependable than Scotty showing up when he says he will is his signature smile and work ethic.
+A long-time resident in New Glasgow, along with his lovely wife Gloria and their children, grandchildren, and now great-grandchildren, he is a pillar of our community and beyond. Scotty is always supporting those in need. He is also a loyal member of the Second United Baptist church in New Glasgow and can always be found in the corner of anyone who is most in need. A lifelong member of the Progressive Conservative Party, he is always the first name on the list when it comes to volunteers to knock on doors with our candidates over the years. At the age of 80 years young, Scotty is on the road with his trusty truck six days a week regardless of the weather. 
+I would ask that all members of this House join me in acknowledging the value of small business operator Scotty MacLean.
+[
+Page 495
+]
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Pictou West.
+STARTING BLOCKS DAY CARE: 30
+TH
+ ANNIV. - RECOG.
+ MARCO MACLEOD
+&laquo;
+&raquo;
+ : Speaker, I rise today to recognize a successful business story in Pictou West. Starting Blocks Day Care &amp; Preschool began in a church building in 1994. Thirty years later, the daycare now owns a two-storey building in the Town of Pictou and has the capacity to look after up to 87 children.
+Sherri Kilburn is the owner and operator of Starting Blocks Day Care and shares its success with 12 qualified staff members. Sherri values her staff as they are each valuable contributors to a supportive and skilled team who provide quality care to children in Pictou County. Starting Blocks focuses on early childhood development and offers age-appropriate activities and educational opportunities to support each child's individual needs.
+I ask all members to join me in celebrating Starting Blocks Day Care &amp; Preschool owner Sherri Kilburn and the incredible staff as they celebrate 30 years of providing a nurturing and safe environment for children to learn and grow.
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Inverness.
+L'ACABIE: TRANSPORTATION SERVICES - RECOG.
+ KYLE MACQUARRIE
+&laquo;
+&raquo;
+ : I would like to commend the Chéticamp transport co-operative, commonly known as L'Acabie, for their dedication to the residents of Chéticamp as well as the health care system in this province. This community-focused, charitable not-for-profit co-operative was established in 2010 and began operations in 2012. L'Acabie offers transportation services to residents of northern Inverness County and neighbouring areas whenever needed. This service continues to support seniors and individuals with disabilities and special needs, as well as anyone requiring reliable and affordable transportation to the hospital.
+Speaker, I cannot thank L'Acabie enough for providing cost-effective support to those who need it. I ask members of this Legislature to join me in applauding everyone involved with this co-operative for their dedication to our community.
+THE SPEAKER
+----- lines 1219-1339
+&raquo;
+ : I could not be prouder of the leadership of this Premier. For weeks now, he's been taking this issue top of mind. He's been travelling to meet with his federal, provincial, and territorial counterparts. He's travelled to Washington on two occasions. He's met with business leaders. I've joined him on those meetings. We are leading the country in breaking down internal trade barriers. We want Nova Scotians and Nova Scotian businesses to know that we are taking action. We were the first province to come out with retaliatory actions and will have more to say.
+[2:15 p.m.]
+ CLAUDIA CHENDER: That's just it: Nova Scotians don't know. I'm glad that everyone is proud of the Premier for his travel, but Nova Scotians don't know what is going to happen. They're working hard to afford their rent and their mortgages. They're making sacrifices so that they can buy groceries, and they are worried about the economic impact. Again, with less than a week before the deadline, when can Nova Scotians expect a plan from this government on how it will impact their families, and what help will be there for them?
+[
+Page 504
+]
+ COLTON LEBLANC
+&laquo;
+&raquo;
+ : Breaking down internal trade barriers is exactly what we've heard from Nova Scotians. They want to make it easier to do business, not only in Nova Scotia, but across this country. I'll remind the honourable member that this is making national news. The Premier is taking the bull by the horns, taking this file seriously, breaking down these barriers, supporting Nova Scotia businesses, and will continue to do just that.
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Halifax Citadel-Sable Island.
+FTB: NO ADDITIONAL APPROPRIATIONS - COMMIT
+ LISA LACHANCE
+&laquo;
+&raquo;
+ : Last week, the Governor of the Bank of Canada cautioned that this time, if tariffs are long-lasting and broad-based, there won't be a bounce-back. We may eventually regain our current rate of growth, but the level of output would be permanently lower. It's more than a shock; it's a structural change. Is the Minister of Finance and Treasury Board confident that this government's habit of spending without accountability and transparency will not worsen the impact of tariffs on our province?
+HON. JOHN LOHR
+&laquo;
+&raquo;
+ : I am happy to talk about the budget that we brought in, which was a historic budget, which will be a stimulus - a $500 million tax break to ordinary Nova Scotians to help them with the affordability issues that the NDP raises, and investments in infrastructure. It's not just me. I will quote and table: "In the case of Nova Scotia it forecasts that U.S. tariffs are largely expected to be offset by stimulus provided by the province's capital spending and tax reduction." - Moody's. Morningstar DBRS: "The province's ample fiscal flexibility, relatively strong balance sheet and resilient economy which provides a reasonable buffer . . ." (Interruptions)
+THE SPEAKER
+&laquo;
+&raquo;
+ : Order. 
+ The honourable member for Halifax Citadel-Sable Island.
+ LISA LACHANCE
+&laquo;
+&raquo;
+ : Nova Scotia does not have a requirement for the Legislature to review, vote or approve out-of-budget spending or additional appropriations. The members across have been abusing this by spending more and more outside of the budget process. In the last decade, there has been a total of $7 billion in additional appropriations, and nearly $4 billion of this, over half, has come in the span of the last three fiscal years. Will the minister to do the responsible thing and commit to no additional appropriations outside the legislative process in this coming fiscal year, in a time of economic and financial uncertainty?
+ JOHN LOHR
+&laquo;
+&raquo;
+ : I want to assure Nova Scotians that we have received as a province 24 clean bills of health from the Auditor General. The additional appropriations process requires documentation with the House of Assembly, four fiscal updates each year. We are following that process. Which of the extra spendings did the member not want us to do? That would be my question. I want to assure Nova Scotians that we had projected four deficit budgets in a row. We delivered four surplus budgets in a row. The extra revenue was used to take a deficit budget and turn it into a surplus budget. We spent what we spent on Nova Scotians' needs.
+[
+Page 505
+]
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Timberlea-Prospect.
+HCR: QEII REDEVELOPMENT DELAY - EXPLAIN
+HON. IAIN RANKIN
+&laquo;
+&raquo;
+ : My question is to the minister responsible for Build Nova Scotia. Last week, it was announced that the department is still finalizing the contract for the delayed QEII Halifax Infirmary, but the numbers are becoming more clear. Nova Scotians are getting half the hospital for three times the price, and it's taking three times as long. My question is: With the later, more expensive QEII redevelopment plan and with patients waiting longer, is the minister concerned that a tariff war might continue to present cost pressures and future delays in this already-delayed project?
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable Minister responsible for Healthcare Redevelopment.
+HON. MICHELLE THOMPSON
+&laquo;
+&raquo;
+ : I want to point out that there actually was no plan when we formed government, unless maybe the one that was on the back of a piece of paper towel with a Class "G" estimate, if we were lucky. This new project is going to revolutionize care in Halifax. (Applause) So far with the early works, construction has met all milestones. The fact that we have reached financial close means that the amount of money that we pay for this project is not going to change. The teams have done an incredible job. We have 216 more beds in the system. We have 16 more operating rooms in the system. We have a double-sized emergency department, all just on the peninsula.
+ IAIN RANKIN
+&laquo;
+&raquo;
+ : What an insult to civil servants who are still working on the file in the Department of Health and Wellness. The governing party, when they were in Opposition, was actually opposed to the only bill that took place because it was already under construction when they took power - the Bayers Lake Outpatient Centre. They opposed that project. They came out against the rest of the VG build that was recommended by those same experts in the field whom the minister just insulted, and that caused delays because they wanted to put their own stamp on the project.
+ The fact is that we could have some new infrastructure built now at the VG site. Instead, it won't be ready until at least 2031. We all know how urgent this is. My question to the minister is: Because the main strength of the P3 project is to defer those risks to the contractor, can the government ensure that the contractor will absorb all those risks on the project?
+ MICHELLE THOMPSON
+&laquo;
+&raquo;
+ : What I would say respectfully is that people knew that original plan was not achievable. There was no workforce that was going to be able to deliver this mammoth project that had not been thoroughly thought through. There was no plan to build from. There were thoughts, there were hopes, and there were wishes. Now we have looked. We have done more, faster. That building - that new facility - the cost is set. The teams have worked incredibly hard. Early Works has moved this project forward exponentially. Nova Scotians should be very proud of the civil service that finally had the opportunity to deliver a manageable and appropriate project in this province.
+[
+Page 506
+]
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Halifax Needham.
+RTA: RENT REAL CONTROL - IMPLEMENT
+ SUZY HANSEN
+&laquo;
+&raquo;
+ : This government keeps saying that the solution to the housing crisis is more housing and that their plan to increase supply is working, yet newly constructed units in downtown Halifax are sitting vacant because Nova Scotians simply cannot afford to rent them. My question is: Can the minister responsible for housing tell us who this government's housing plan is working for?
+HON. COLTON LEBLANC
+&laquo;
+&raquo;
+ : We know, as the member herself pointed out, that the solution to the housing situation in our province is more supply. That's why we put actions into words and words are now into action in building a plan: $1.7 billion over five years to create the conditions to build more supply. We're 125 per cent of that 2028 target. We know that we need supply across the spectrum. That's why we're investing in more public housing - the largest investment in 30 years. I couldn't be prouder of that investment.
+ SUZY HANSEN
+&laquo;
+&raquo;
+ : I pointed out what the minister had said. I would suggest that the minister read the report that I table. This government is also failing to maintain affordability for existing units. Because of the loopholes in this government's rent cap, new tenants on average saw rent increases of 28 per cent last year. I don't know about the minister, but I know folks in my riding are struggling to stay housed with these soaring prices. My question is: When will this government admit that their housing plan is not working and implement real rent control?
+ COLTON LEBLANC
+&laquo;
+&raquo;
+ : I fundamentally disagree with the member opposite that rent control is going to fix our housing market. We need more supply. That is the truth. As I noted last week, Statistics Canada noted that from January of last year to January of this year, housing starts across the province have increased 38 per cent. Our housing plan is working. The CMHC released a report indicating some of the highlights that increasing housing starts - as I noted - higher vacancy rates, and lower home prices. We've made a number of program changes to our rent supplement program and to public housing to ensure that the most vulnerable Nova Scotians who need it can have access to it. I'll table that report.
+THE SPEAKER
+&laquo;
+&raquo;
+ : Did the member for Halifax Needham table the report?
+ SUZY HANSEN
+&laquo;
+&raquo;
+ : I did.
+THE SPEAKER
+&laquo;
+&raquo;
+ : Thank you so much. 
+The honourable member for Dartmouth North.
+[
+Page 507
+]
+OSD: GENDER-BASED VIOLENCE PROGS. - FUND
+ SUSAN LEBLANC
+&laquo;
+&raquo;
+ : New Leaf is a program that addresses the root causes of gender-based violence. It provides group counselling and support for abusive men who want to stop hurting their loved ones. When we talk about gender-based violence prevention, these are the programs we need, but New Leaf is struggling to keep up with demand, and they need more funding to provide this vital service - and I can table an article about that. When will this government commit to providing stable core funding for groups like New Leaf to prevent gender-based violence?
+HON. SCOTT ARMSTRONG: We know that any incident of intimate partner violence is one too many, and across government we are investing and making great strides in supporting groups across this province to intervene before incidents happen. New Leaf is a great example of that. Our department supports New Leaf. Over several years, our funding has been increased. They have a proposal in. We're reviewing that proposal, and there will be more to say on this later.
+ SUSAN LEBLANC
+&laquo;
+&raquo;
+ : I am glad to hear that a proposal is under way, but what is needed is what was recommended by the Mass Casualty Commission - stable core funding for organizations that address and prevent gender-based violence. This type of funding would mean that groups like New Leaf don't have to keep putting proposals in. They don't have to keep wondering if they will be able to continue next year or the year after. Supporting groups like New Leaf - which focus on interventions for men - will help address the root causes of gender-based violence. My question is: Why won't this government commit to a funding model that will ensure important programs like New Leaf can continue year after year after year?
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable Minister of Justice.
+HON. BECKY DRUHAN
+----- lines 1623-1743
+ It was the one example the Auditor General gave when she was asked if there was any bone of contention with the current government when she had the threat of being let go without cause. I think she was loath to give examples, but that certainly has been a recommendation. The Minister of Finance and Treasury Board has said over and over that they complied and agreed with over 200 recommendations from the Auditor General's Office, but they regularly disagree that they should have to go back to the Legislature and simply be here to answer questions.
+ This bill proposes an Estimates kind of forum where the ministers who are asking for additional appropriations simply have to answer questions. I could see why they may not want to answer questions on some of these allegations. There are a number of departments that the Auditor General has scrutinized in terms of grants given out. It would be helpful if members knew where some of these grants were going - which constituencies that some of this public funding is ending up in.
+[
+Page 519
+]
+ The House Leader tried to keep every department out of this Chamber - except for the Department of Health and Wellness - in terms of asking questions to ministers during our budget session this time as well.
+ My colleague who introduced the bill mentioned New Brunswick. It was also P.E.I.; both provinces that are next door were able to reduce their debt to GDP with the windfall revenues the province has been taking in. That is one way we can be better prepared for what's before us today in terms of the looming tariff situation.
+ We could have better fiscal health, despite everything that the Minister of Finance and Treasury Board is pointing to. We could have positioned ourselves to be able to respond to these threats that are before us economically. We had choices to make. The extra funding that was available was simply spent. The population growth that was unprecedented, the transfer payments that were unprecedented - this is slowing down. In fact, federal transfers could be reduced, whether that's their federal cousin in Ottawa - if he ends up being elected - or that's recessions.
+ Other governments had to make tough decisions when they were in power, because of dried-up funds. This government likes to spend the gravy train that's now 38 per cent of total aggregate revenue - 38 per cent of it comes from the very federal government they used as the bogeyman. They're searching for new bogeymen. They were happily spending this money, happily forecasting tripling the public debt of our province, and happily forecasting going to 40 per cent debt-to-GDP when the Ivany report goals were very clear on the ways that we could bring it down to 30 per cent so that we had a better economic foundation for attracting venture capital, for attracting larger businesses, and ensuring that we actually are open for business.
+ One way that we can make sure that we have prudent spending overall is ensuring that we don't have this additional appropriation problem. I think some future government someday will make this change. It's just standing out in Canada why it's there. People will talk about the good old days when, you know what? In Nova Scotia they used to just be able to sign something across the street and just get a quorum of four ministers, I think it is to simply agree with the Premier and how much more that we can spend. I don't want to pretend that this was a practice that was invented by this government. In fairness, the mechanism to spend outside of the budget was there before this government.
+If you look at the Auditor General's report, she actually presents graphs. I won't show it because you are not allowed to use props, but the graph will show you just how rare and small disbursements were made previous to this government. Then in 2021-22, that number just shot up every year. We're now talking about billions of dollars at the end of the year that is used as a March Madness - as it's called in many media circles - where we know at the end of the year if there is extra revenue to be spent then it ends up being rushed out the door, whether that's in Progressive Conservative constituencies or other priorities that the government has. Fair enough. If you want to spend in those areas, what's the problem with getting scrutiny amongst the elected members who represent all Nova Scotians?
+[
+Page 520
+]
+There was a pandemic that the previous government had to endure and make changes. I will pre-empt what the next speaker is probably going to point to, that the Liberal government was spending money when the whole province was locked down and businesses needed support. I don't apologize for authorizing some of that funding that needed to go to people who needed it the most. Now they are spending more than that - overspending more than when the economy was shut down - on their priorities. 
+It's pretty easy to see why that is problematic. It's pretty easy to see why $3.6 billion in extra spending over the last three years is problematic. It's pretty easy to see when public debt is tripling under the two terms of this government and why that is problematic. This bill isn't even about spending less, which I am obviously pretty passionate about, and I believe our government is too big in this province. This bill is about ensuring that there is that same check and balance that every other province has. We simply need to go back to the House and ask the Legislature, of which you have two-thirds of the votes anyway. 
+We know whatever the members want to spend at year end is obviously going to be achievable. This bill prevents quick, unscrutinized spending from the 7
+th
+ Floor across the street. That's simply what it does. That's why I would support this bill. I think it is virtually the same as the bill that we've introduced as well. We are going to continue to introduce it, and I do believe the Auditor General is going to continue to sound the alarms. I don't expect the government is going to support it, so I won't speak too much longer. I will say that a future government will make this change. I can guarantee it. 
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Clare.
+ RYAN ROBICHEAU
+&laquo;
+&raquo;
+ : Regarding the additional appropriations that were previously mentioned, spending authority is established under the Finance Act. Through this legislation passed in 2010, the Legislature has authorized the Governor in Council to grant additional appropriations when departments have identified unexpected or unbudgeted costs.
+We have an obligation to report to Nova Scotia how their taxpayer dollars are being spent in a transparent and accountable way, and I am sure the minister agrees that we've been meeting those obligations. The Finance Act allows the government to direct more funds throughout the year to respond to emergencies and areas that matter most to Nova Scotians. The Province continues to manage our finances closely, following the Finance Act, to assure accountability and transparency and will continue to use this approach.
+This process is transparent and accountable, and it has been in place since 2010. Every government since then has followed it, and that includes the Liberals and the NDP. Additional appropriations are shared openly with media and the public four times throughout the year so that Nova Scotians know how the government is spending their taxpayer dollars.
+[
+Page 521
+]
+[3:15 p.m.]
+ We continue to look for further opportunities to enhance communication regarding the nature of, and need for, additional appropriations. The province's entire fiscal reporting cycle - from budget estimates to public forecast updates and public accounts - provide a high standard of public financial reporting. 
+Government requires that flexibility to react to the changing needs of Nova Scotians throughout the year. Examples include health care, extreme weather conditions, housing, cost of living measures, as well as uncertainty due to external threats, like tariffs. We are accountable to Nova Scotians for our decisions and release public updates and post information online, and will continue to do so, as I said previously. We'll continue to monitor the province's finances and update the public four times a year.
+This process has a high degree of accountability built into it already. Once approved by the Treasury and Policy Board, the additional appropriations are tabled in the House, or with the Clerk if the House is not sitting. The context in which the province operates is important. Nova Scotia requires forecast updates multiple times a year with legislated dates for the forecast. While there is a requirement for additional appropriations to be reviewed by the Legislature in some other provinces, this is after the spending has already occurred. There are no legislated dates for forecast updates. 
+To conclude my remarks, we know that we are accountable to Nova Scotians for our decisions and will continue to work tirelessly to manage the province's finances effectively and efficiently.
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Halifax Chebucto.
+ KRISTA GALLAGHER
+&laquo;
+&raquo;
+ : It's my pleasure today to rise to discuss Bill No. 25, an Act to Amend Chapter 2 of the Finance Act. These changes would increase transparency and accountability in government spending at a time when we need to strengthen our province's economy to make every dollar count. Another member mentioned that we should always be striving for fiscal responsibility - that we can always do that. I feel like that is something we should always be striving for. 
+This bill will amend the Finance Act by introducing reporting and approval processes for additional appropriations. That means that the Legislature will have to vote to approve any out-of-budget spending except for, of course, in highly specific cases. The Auditor General has repeatedly flagged this government's unbudgeted spending. 
+In her most recent report, the Auditor General found that $7 billion had been spent outside the budget process in the last decade. That's a lot of money. Of that, almost $4 billion from this government alone. That means that this government has spent more outside the budget process in the last three years than McNeil's government did in seven, including at the height of COVID.
+[
+Page 522
+]
+Budgets are created and democratically voted for for a reason. As MLAs sitting on the government side, you may have the power to make these decisions, but it's the people of Nova Scotia who gave us this power. They deserve a government that is transparent with how they spend their money, and where their money is going. By consistently spending so much outside of this legislative process, this government is not serving the best interests of Nova Scotians who want to know where their dollars are going, and where they're being put to use. I believe they deserve to know that. 
+We understand that sometimes there are reasons to spend outside the budget process - things like public health emergencies, environmental disasters, which are happening more and more frequently, and the unexpected events that require some additional appropriations. I fully support emergency measures. The government should be here to help when Nova Scotia needs it. Our legislation is written to account for that.
+That's not what we're seeing here in the last three years. Instead, we're seeing unbudgeted spending on programs that could have been budgeted for - hundreds of millions of dollars of untendered contracts, and lack of accountability. We know about this spending only because of the Auditor General's very hard work bringing these numbers to light.
+Before rightfully backtracking earlier this week, this government had said they wanted a change in the laws to limit the Auditor General's work, and that the government was doing so to align with other jurisdictions. If you're so interested in bringing Nova Scotia in line with other provinces, you should follow her advice to amend the Finance Act. Nova Scotia is the only province that doesn't require extra spending to be vetted by the MLAs who were elected to represent voices of all Nova Scotians, not just the ones who might agree with the government.
+ This is the third year the Auditor General has recommended that the Finance Act be amended to improve accountability, transparency, and over-budget spending. If this Premier truly respects the work of the Auditor General, as he has claimed earlier this week, and if this government respects Nova Scotians who want to ensure that their money is being spent responsibly, then we urge you to amend the Finance Act. Bring Nova Scotia in step with all other provinces and increase transparency around the government spend so that Nova Scotians know how and why we're spending their money.
+ With that, Speaker, I move to adjourn debate. 
+THE SPEAKER
+&laquo;
+&raquo;
+ : The motion is to adjourn debate.
+ All those in favour? Contrary minded? Thank you.
+ The motion is carried.
+ The honourable member for Halifax Citadel-Sable Island.
+[
+Page 523
+]
+ LISA LACHANCE
+&laquo;
+&raquo;
+ : Speaker, would you please call Bill No. 22
+.
+Bill No. 22 - House of Assembly Act (amended).
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Sackville-Cobequid.
+ PAUL WOZNEY
+&laquo;
+&raquo;
+ : I move that Bill No. 22 be now read a second time.
+ I am proud to rise today to discuss this bill. Bill No. 22 seeks to enhance public trust in the legislative process by setting out clear, consistent rules about when the House must sit. I listened with interest as colleagues, members for Colchester-Musquodoboit Valley and Clayton Park West, spoke loudly in the House last night about their desire to modernize the procedures of this House to bring it in line with legislatures that operate differently and better than ours currently does.
+ I heard words like "modernization," "predictability," "efficiency," and "effectiveness." I'm glad to know that an appetite for this kind of change exists in the government caucus. Bill No. 22 seeks to achieve these priorities. It will ensure that committees can continue their work even when the government decides to prorogue the House.
+ At its core, Bill No. 22 aims to protect our democracy and ensure that Nova Scotians can get the information they need about how their government and this Legislature works. It seems reasonable to provide the people of this province with clarity about when their elected representatives will be here in Province House doing the work they elected them to do. 
+ For too long in Nova Scotia, in the absence of a legislative calendar, Nova Scotians have seen key decisions made behind closed doors, debate cut short, and accountability pushed aside. Unless anyone in the House thinks that's a partisan slap, the Opposition agrees that these are tactics that can be ascribed to parties that have formed government at various times.
+ Speaker, I draw to the attention of the House that we are the only province in Canada without a legislative calendar. The member for Colchester-Musquodoboit Valley identified a number of legislatures across the country in his remarks pointing to a need for change. I'm happy to do the same. Prince Edward Island, British Columbia, Ontario, and Newfoundland and Labrador are all legislatures that have regular calendar dates for when they sit.
+ This simple step will allow Nova Scotians to know when the business of the House is under way, when we will be here, when we will be debating issues that will affect their lives, and - as the member for Clayton Park West identified and rightly pointed out - making decisions that impact the lives of the people we represent. Nova Scotians deserve to know when these issues are up for debate in the House so that they can make sure their voices are heard.
+[
+Page 524
+]
+Sadly, this House sits fewer and fewer days over time. Around 2010, this House sat, on average, for more than 60 days a year. Several years later, that number declined to 42. In the last two years, that number has shrunk again to 30 days. These increasingly shorter sittings mean that important decisions are often made with a lack of second thought or meaningful consultation. They also mean that the opportunity for Nova Scotians to engage with decision-makers, and the decision-making and legislative process is truncated and limited.
+Speaker, our bill is about more than just dates and schedules. It's about the fundamental responsibility of this House to serve the people of Nova Scotia - something that a number of my government colleagues have made clear is a priority for them in their remarks at various times in debate over the past few days. I take them at face value in those remarks.
+This bill aims to create a legislative calendar and enhance the system so that it works better for the people of Nova Scotia, not merely the people who sit in this House. All we have to do is look south of the border to see what happens when governments suppress information from their citizens and try to dodge accountability. This bill pushes back against that type of governance by ensuring the rules of democratic engagement remain clear and consistent. This bill is a step toward normalizing stronger and more accountable democracy for Nova Scotians regardless of the party that happens to form government.
+ To sum up: Nova Scotians need to know what work is being done on their behalf and when. Governments of various stripes have resisted that call, such that we remain at the mercy of whatever party happens to form government to determine when committees start, when the Legislature is called back, and when and if any legislative activity takes place. This legislation aims to address the matter of a declining number of sitting days over time, which limits legislative activity, and - as expressed by government speakers to various motions and resolutions - the concern about addressing public trust in the legislative process and faith in the government's decisions, and the work that all of us do together here on behalf of Nova Scotians.
+ Some may recall that we previously introduced this bill in 2021, when this was a matter of concern. We are reintroducing it here today for debate because clearly, this topic remains front of mind for Nova Scotians and for members who represent all parties in this House.
+[3:30 p.m.]
+ Speaker, I thank you for the opportunity to speak in support of this bill. I would invite members from the other caucuses to support it as well.
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Sydney-Membertou.
+[
+Page 525
+]
+HON. DEREK MOMBOURQUETTE
+&laquo;
+&raquo;
+ : I'm happy to rise in my place to offer a few comments on Bill No. 22. It is a bill we endorse ourselves as a caucus. As my colleague from the NDP said, there has been a lot of conversation over the last number of days around modernizing the Legislature and some passionate discussion from government members about . . . 
+THE SPEAKER
+&laquo;
+&raquo;
+ : Order. Someone has their phone on. I ask them to turn it off. I heard it from this side.
+ The honourable member for Sydney-Membertou.
+ DEREK MOMBOURQUETTE
+&laquo;
+&raquo;
+ : There has been a lot of passionate conversation around modernizing the Legislature. This bill is part of that. I have had the opportunity to be here for many years on both sides of the floor. There's something to be said about having some predictability around when the House is going to sit. Why not do that? If you want to set certain hours, if the government wants to set the time for debate, this would just be one of the next logical steps in that process, seeing that we're the only province without a legislative calendar.
+ As I said and as members on all sides passionately talked last night about modernizing this House, why not do this as well? Really, for us, this is something that we have supported in the past as well when this has come forward. This wasn't the first time this conversation has come up in the Legislature.
+ My colleague referenced the sitting days of this House in the last number of years, and there has been a steep decrease in the number of days the government has sat. We could debate that all day long back and forth about who sat more in government and governments being shut down, but there is a trend where there's less time we're spending in here. 
+A calendar would give predictability to MLAs and their staff. It would give predictability to the staff in the Legislature, who help us run the Legislature while we're here. It would give predictability to the media, knowing that having a legislative calendar would allow for the media to know when we're here and set a schedule as well when it comes to telling the story to Nova Scotians about what happens here and the decisions that government makes and the debates that happen in here. Ultimately, it would support Nova Scotians in the sense that Nova Scotians would know when the government is sitting. It may . . . 
+THE SPEAKER
+&laquo;
+----- lines 1989-2109
+[
+Page 542
+]
+HON. IAIN RANKIN
+&laquo;
+&raquo;
+ : I guess I'll pick up on that last point that my colleague makes around lack of consultation in the context of how a lot of the changes that are being brought forward in this sitting came to be. I think that's really, overall, what probably bothers me the most.
+As I listen and I'm surprised by the first session when Resolution No. 5 was called, and then some of the changes that the Premier walked in and made and left the building - it's very clear that the government does not want support from the Opposition. They actually - maybe they get pleasure out of it, but they certainly want to make changes without . . . 
+THE SPEAKER
+&laquo;
+&raquo;
+ : Order. I'd ask that you rephrase that. You're not allowed to state when a member comes or goes.
+ The honourable member for Timberlea-Prospect.
+ IAIN RANKIN
+&laquo;
+&raquo;
+ : I'll rephrase: when the Premier had tabled amendments to the bill that the Opposition was unaware of.
+If they want support from Opposition members, you would think that we would get some kind of heads-up at least the day of. In practice, you actually get briefings on bills and things like that before the day that they're presented in the House.
+I guess it's odd to me that the attitude of this government is that they have this supermajority, and they can do what they want and they don't need the support or votes of the Opposition members. I think this sitting - if there is a theme ever since February 18
+th
+, when some of these changes were being brought down, the theme is that this government is looking at worst practices. The term "best practices" has been brought up quite often, and looking at some of the changes that they've made, but the list is getting pretty long on some of these changes that they're asking for and the resolution that we are debating is to bring back some of the impartial bits of information that the Opposition, the media, and the general public at large have access to.
+ They brought down some of these changes after a jurisdictional scan. I mean, that's what the Premier said, is that his understanding was there was a scan and they were trying to level up to bring auditors general up to a certain code. Somebody - even though that was the Premier's own bill and so that was his understanding, but he was the one who brought the bill forward to make the changes to the Auditor General.
+ Out of the long list of changes that are being proposed here, the only ones that I believe are being stepped back from are the Auditor General and the Freedom of Information is potentially being stepped back, but we still have areas where they want to limit the Opposition. That means changes that are based on a scan that looked across the province and the country to see who limits the Opposition the most. Well, the House of Commons: The members just talked about how the House of Commons is not a good practice in how things don't get done there, and yet they want to look at the House of Commons to try to limit debate with closure notices of motion.
+[
+Page 543
+]
+ They are limiting Opposition by not allowing deputy chairs to be appointed. Only government members can be deputy speakers, which isn't the normal practice. They are limiting committees - another way for Opposition members to not have their say during the House sitting. They must have had a jurisdictional scan looking at access to media. What province doesn't allow scrums within the House? They must have had another scan to say, What about that Law Amendments Committee? We're probably the only province that has a Law Amendments Committee. Geez, that's a pesky committee. Let's change the name and let's not allow anyone to say what changes should be made to bills.
+ I know there are a lot of new members in the House, but I could think of examples where there was valuable feedback being brought forward by the public. I think most members know that there is an intention to make our province accessible by 2030. I can tell you that that Law Amendments Committee experience brought forward significant changes to that bill. So much so that we actually changed the bill from a Department of Community Services bill to a Department of Justice bill. The bill was frozen at that - I was at that committee and made the motion myself, despite the Minister of Community Services even being aware of it. We didn't have to check with the Premier's office or the minister of the department. We were members on the committee - government members - who actually liked some of the amendments being brought forward by community. "Nothing for us without us" was the term that was being used. That was a functioning committee that made laws better.
+ They must have looked at how they could speed bills through the Legislature faster. Actually the House Leader, who just spoke, tried to prevent every single department from coming in the main Chamber, with the exception of Health, with a clarification they found in the rule book and was forced to apologize to the House. They must have looked at how to prevent non-partisan communications from coming out of the government by eliminating Communications Nova Scotia.
+ The FOIPOP stuff - which I won't speak to because I think they are over across the street trying to figure out how to get out of that one. They must have looked at how to control and make sure that their public servants get in line and are cheerleaders for whatever government proposes in policies and legislation that they bring forward. More emails going out to civil servants with a bill before the Legislature that hovers above them that they better get in line or they can lose their job without cause.
+ That's a list of about 10 things. Obviously, they looked across, and this isn't about best practices. This is a race to the bottom. Most times they can come up with one, two, maybe three other provinces. In what world is that levelling up our institutions? This is the oldest Legislature, and I believe that it is not a stretch to say that there is a cloak of darkness that is falling and descending over top of this House.
+[4:45 p.m.]
+[
+Page 544
+]
+ Rule changes: I was going to speak to this later, but I think it's important to note that the House Leader brought it forward, we were completely unaware, and they know they have the majority. I remember the last time when we made significant rule changes, all three House Leaders worked on them together. That member was one of the few who were here. The Premier was here. The member for Kings North was here. I think it was Frank Corbett, Chris D'Entremont and Michel Samson who did some work on when the hours were set for the week, when Question Periods were held, and how long Question Periods were - and there was an agreement. 
+We used to read resolutions - all of us - in the morning, and then that changed to member statements. The government gave up their time during Question Period so government members could ask questions, just like the House of Commons you see today. That was true collaboration. It can happen again. We're all for modernizing the way this House runs. I just want the members to think about how this is institutional change. A lot of what we're debating has nothing to do with policy. It's about how our institutions function and protect the democracy. 
+These are the institutions that, by the way, have failed marginalized populations for generations. If you go back far enough, they've failed Catholics, Acadians - literally everyone who is not a white man who owned a certain amount of land and was able to vote. That is modern history. I'm not sensationalizing that they're trying to take us back to those times by any stretch of imagination. It is about protection of the institution and allowing the checks and balances, accountability, independence, and non-partisan ways that our officers run their business - free and independent media, freedom of information, and the Auditor General. 
+It's about protecting future PC Opposition members. They're making big changes here - not only about their government. Just think forward. They're not going to be in government forever, despite if they'd like to be, but governments change, and they're making big changes here. 
+I think we do sit less than any other province in the country. I don't know if that's still the case as it was before, and it gets me thinking. We are already the low bar in that area, and I wonder if other Progressive Conservative provinces are looking to us to try to bring themselves down to that level. There were some areas that we were, I think, best practice, and that's the danger of what we're seeing today as the place that started responsible government in 1848. 
+That was a fight. That took a majority with Joseph Howe in 1836, when the Liberals came in and challenged those vested interests that had the ability to protect the merchants in Halifax and the special interests - the Council of Twelve that was appointing magistrates in Halifax. Just imagine if Joseph Howe was looking at worst practices then. Nova Scotia was a pioneer, leading the way in reform. Imagine if he looked across the country to see: Oh, I wonder what Lower Canada is doing. I wonder what Upper Canada is doing. We would never get to responsible government. 
+[
+Page 545
+]
+We led the way for the country, and we're doing the exact opposite here. That's something this legislature has never seen, certainly in the time that I've been here, but in generations we've never seen. It's not policy. This is institutional change that's taking place, whether that's the rules, Communications Nova Scotia, the AG, Freedom of Information, and the list goes on. I want to tell the members that they have a responsibility to the future . . .
+THE SPEAKER
+&laquo;
+&raquo;
+ : Order. Order. There are no pictures to be taken from the gallery. I ask that anyone in the gallery please put their phones away and not be used.
+The honourable member for Timberlea Prospect.
+ IAIN RANKIN
+&laquo;
+&raquo;
+ : I know my time is running out here, but I think it was the Minister of Agriculture who quoted JFK the other day. I thought of a JFK quote that I think the member should think about. It speaks to the importance of all parties having different ideas, besides the supermajority and the Premier's Office. He said: "Let us not seek the Republican answer or the Democratic answer, but the right answer. Let us not seek to fix the blame for the past. Let us accept our own responsibility for the future."
+ The government members have a responsibility to the future. I just ask that they think about that and the members who will be serving all Nova Scotians in the House in the future.
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Hants East.
+ JOHN A. MACDONALD: I'm confused. I guess when I got elected, they first said you don't follow Robert's Rules, and I see that because we've just gone through two speakers, and we haven't even talked about the resolution.
+ I just want to get to a couple of points before I go on to this. There have been some comments about how ringing the bells was for allowing people to realize what's being said. I would like to remind that in the last sitting with Bill No. 322 - which everybody unanimously wound up voting in favour of - the bells were run seven times for an hour. That was a bill that was affecting others, and we needed to get that bill passed. That was not for the betterment of Nova Scotians; it was to drag the bill along.
+ To get back to the resolution, one thing the resolution talks about is the emergency departments - the accountability report is gone. The accountability report is always old. It's all on the website. It's all in real time. The report from the last time I remember is nine months old. So it comes out - it was nine months ago. Right now, if you look at some of the data points that we actually have - Action for Health Care progress update dashboard, all the quarterly trends over four years - provides the care numbers Nova Scotians need and deserve; the per cent of ED visits by patients without access to a primary health care provider.
+[
+Page 546
+]
+ Solution No. 5 is: Be responsive and resilient. The per cent of ambulance response time within benchmarks; the per cent of ED wait times within benchmarks; the per cent of ambulance off-load within 30 minutes. This is in real time. This isn't nine months old. We're able to look at it now and see what it is to make adjustments. The Minister of Health and Wellness is doing a great job of when she needs to pivot and deal with it. She can now see it. It's not always after the fact.
+ For the Action for Health and daily dashboards, you can actually filter it by site: daily ED visits by site; two-week trend of ED visits; triage levels - it's a two-week trend; EHS response, number response in a six-month trend; average EHS response time in minutes; weekly EHS off-load by site; average ED off-load interval by minutes, by site, or all - six-month trend. This is the information we're giving to Nova Scotians so they can see it in real time.
+ I would be amazed if everybody in this Chamber has not once looked to ask what the wait time is at a hospital and make a decision. That information is now in the hands of Nova Scotians.
+ The Nova Scotia Health Authority website has a quick link for service interruptions, daily notice for posting of closures, and includes a site map. You're able to look and go, oh my gosh, this one is going to be closed.
+ Emergency department wait times, which I just talked about - I know, for example, that when a member in here hurt themself, we looked for the best wait time. That's what decisions are made of.
+ For public engagement, to believe that this is all being done without it - there's public engagement. The Health Authorities Act continues to include responsibility of Nova Scotia Health Authority and IWK Health Centre to complete public engagement activities to support their business planning process. If needed, Section 40(6): 
+ A health-services business plan must contain a public engagement plan that (a) describes the scope and purpose of the health authority's planned public engagement activities; (b) explains how the health authority's engagement activities will allow it to become informed about the views, opinions, and experiences of the members of the public whom the health authority serves; c) specifies the way in which health authorities will advise the public of the outcome of issues on which the public is consulted; d) includes all other requirements prescribed by the minister. 
+ We're removing a report that staff have to spend their time doing, and by the time it comes out, all the data is already old. That is not being progressive; that is going and saying, We've always had this report; let's always keep this report. If you look at some of the stuff that goes on here, at one point we used horses, then it went to cars, and now in some cases, everybody's in electric cars. We advance. Staying in the past is not going to work. 
+[
+Page 547
+]
+ I just wanted to give some updates on, for example, some of the things the government has done. In 2021, the first urgent treatment centres opened in Cape Breton. The Parrsboro Urgent Treatment Centre opened. In 2022, Annapolis Urgent Treatment Centre opened, and more funding for medical first responder training. Medical first responders are the first ones on scene in most cases, and we need to support them. 
+ In 2023: the Emergency Care Improvement Plan; introduction of flow and off-load teams; assigning physician assistants and nurse practitioners to emergency departments - that has been a game-changer where they're there; making virtual care available for less urgent needs. I'd be amazed if not everybody in here knows somebody who's able to use that instead of being in an emergency room or trying to wait to get in to see a doctor. 
+ YourHealthNS was launched and introduced wait-time viewing options. We've introduced waiting room care providers, patient attendants, patient advocates. Emergency department physician hourly rates are increased per the master agreement. Emergency department physicians qualify for enhanced travel benefits under the locum program. This is all helping to enhance what's there. 
+ In 2024, Six Rapid Assessment Zones were introduced. In 2025: 101 waiting room care providers; patient attendants in 12 sites across Nova Scotia; 142 licensed practical nurses are at 24 sites across Nova Scotia; eight physician assistants are at four sites; 17 nurse practitioners are at 10 sites; patient advocates are at 13 sites. 
+ Let's talk about the emergency department redevelopment expansions. We know there are millions of people watching, wanting to know what the government's doing. Cape Breton Regional, 2024 to 2028. IWK, 2025. South Shore Regional, Stage 1 is 2025, Stage 2 is 2027. Yarmouth Regional is 2027 to 2028. The HPA is to be announced. We also have Glace Bay and Cumberland Regional. We also have Northside General, opened in 2021. South Cumberland Community Care Centre, 2021. Victoria County Memorial was temporary, 2022. Annapolis Community Health Centre, 2022. Lillian Fraser Memorial, Eastern Shore Memorial, and Musquodoboit Valley Memorial, 2023. Yarmouth Regional, 2024. 
+[5:00 p.m.]
+ Some key data that you can get on the website, but I'll give it for everybody anyway: At Nova Scotia Health, off-loads are down 40 minutes. It was 64 minutes in December 2024 compared to 104 in December 2023. IWK off-loads are at about 21 minutes below the 30-minute benchmark. The total patient wait for a bed in an emergency department is down 2.6 hours - 30.2 hours in 2024 compared to 32 hours in 2023.
+[
+Page 548
+]
+ Let's look at some of the things we've done to help out Emergency Health Services. In 2021, we expanded the patient transfer units. In 2022, a new licence allows paramedics to work sooner; a restricted temporary licence allows new grads to work alongside a paramedic with two years' experience; 65 new power loaders, 78 new power stretchers - directed triage was implemented. It allows paramedics to deliver low-risk patients to triage staff to eliminate waiting in the EDs with patients. 
+Hired 100 transfer operators to handle routine patient transfers - at least 146 new ambulances. Nurses were added to the Medical Communications Centre. The first province to have nurses, physicians and paramedics. EMCI employee advisory council was formed.
+Now 2023: EHS LifeFlight air medical transfer service. That program provides more efficient long-distance transfer for non-emergency patients from Yarmouth and Sydney to Halifax. I know for a fact that the member for Sydney-Membertou was extremely happy when that was done, because it was great for everybody in Cape Breton and in Yarmouth.
+September of 2023: The OAG reported on ground ambulances. The Department of Health and Wellness and EHS kept expanding training locations for paramedics to Yarmouth, Stellarton, and Sydney. A pilot program for free tuition for PCPs in exchange for a three-year return of service. New contract for paramedics signed. Negotiated 8.5 per cent increase, 16.5 per cent classification adjustment, and a $5,000 retainment bonus.
+2024: As a result of the positive pilot changes, the tuition program expanded to the ACPs and the PCPs and EMRs, in exchange for multiple-year return of service agreements. Introduced EMRs. Created pathways to recruit paramedics from Australia. I would have never expected that we were getting people from Australia wanting to come to Nova Scotia to be a paramedic but it's great.
+2025: A new recruitment path for international recruitment of paramedics from the U.K., South Africa, and New Zealand. So just a little bit of the key data, which is 39 EMRs have joined the workforce since summer of 2024. Hired 11 ACPs from Australia in 2024. We're expecting 49 new recruits from Australia in 2025; 267 paramedics have been hired since 2021. That's a net new of 64. 
+Ambulance response times in 2023 were 29 minutes, down to 25 in 2024. Since January 2023, SRUs have responded to an average of 1,300 calls per month, and 53 per cent did not need to go to the hospital. Only 15 per cent of EHS transfers are currently completed by ambulance, down from 62 per cent in 2021. Can you imagine what 2025, 2026, and 2027 are going to be?
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Cumberland North.
+ ELIZABETH SMITH-MCCROSSIN
+&laquo;
+&raquo;
+ : I stand in support of Resolution No. 15. I stand before you today as not just a representative of the people of Cumberland North, but as a voice for democracy - a democracy that I believe is under threat here in Nova Scotia.
+[
+Page 549
+]
+The actions of this government, under the leadership of the Premier, have set a dangerous precedent, one that erodes the very foundation of transparency, accountability and the democratic principles we hold dear here in Nova Scotia. The Premier's actions are a threat to democracy. The decision to silence impartial voices of the Auditor General, Communications Nova Scotia, and the 
+Annual Accountability Report on Emergency Departments
+ is nothing short of an attack on the people's right to know.
+These institutions exist to ensure that government actions are scrutinized, that tax dollars are spent wisely, and that our citizens are informed of the policies that shape their daily lives. Yet this government has chosen to dismantle these pillars of accountability. We ask the question, Why? What is the reason behind proposing these changes? Because transparency is inconvenient. Because accountability challenges power. Because when people are deprived of truth and unbiased information, it becomes easier to rule without question.
+ This not governance, Speaker; this is an abuse of power. Silence is complicity. We must remember the words of Deitrich Bonhoeffer, a man who resisted tyranny at great personal cost, "Silence in the face of evil is itself evil: God will not hold us guiltless. Not to speak is to speak. Not to act is to act." Today I direct those words not only at those in power but to every Nova Scotian who chooses to remain silent.
+ We have seen quite an outrage across the province, really more than I've seen in quite a while. We have seen the government backtrack on one of these threats to democracy but what about the rest? Democracy is not merely the act of casting a ballot every three or four years. It's a living, breathing institution that requires vigilance of its people. We cannot stand idly by as this government strips away oversight and transparency.
+ Resolution No. 15 highlights these. It calls us to reconsider these disastrous decisions and demand the restoration of impartial information sources for Nova Scotians. We cannot allow this government to dictate what the public has a right to know. We must act now before it is too late.
+ To those who sit in this House today: Will you be complicit in this erosion of democracy or will you stand on the right side of history? To the citizens of Nova Scotia: Will you allow this government to take away your right or truth or will you demand better? Will you speak up or will you remain silent, knowing that silence itself is an action with consequences?
+ Democracy does not die in a moment. It dies in a slow, steady silence of those who refuse to act and notice. Earlier today, I spoke to another bill. When I was gone from the Chamber I was attacked by another member and criticized for the words that I shared here in this House. I was simply speaking for the nurses and for the teachers of this province.
+[
+Page 550
+]
+ Speaker, each one of us should be able to stand and speak in this Legislature and speak the truth that we know for our constituents without being harassed, without being criticized by fellow members, without being diminished and demeaned. It's not right. When we do that to each other we're harming democracy. We should be able to debate and share the truth of the people we represent without having to worry about others demeaning us here in this House. 
+Let us not be those people. Let us fight for the principles that make this province strong, fair, and just. Stand up for transparency, stand up for accountability, stand up for democracy, and restore what the Premier is trying to take away from this province.
+THE SPEAKER
+&laquo;
+&raquo;
+----- lines 2155-2275
+Page 554
+]
+ I want to also point out I received a number of emails. I'm not going to read the emails, but I received a number of emails from one end of the province to the next. I got one from Pictou East, which is really interesting to hear. I got one from Preston, I got one from Victoria-The Lakes, Cole Harbour-Dartmouth, Cape Breton East, Lunenburg West, Cumberland South, Eastern Shore, I got a few from Clare, and Bedford South. I received a number of emails, and I know each and every one of you received them as well, because you are also on the email line.
+ I would be curious to know: What would be the messaging that you would be telling Nova Scotians? Some of the words were, over the last two weeks - and this is me saying this - we have been flooded with messages from Nova Scotians who are deeply concerned about what they've been seeing from this government. Nova Scotians didn't vote for less accountability from this government, they didn't vote for policies to be pulled out of thin air, and what we've been seeing is just that from this government. We want more accountability. We want transparency. 
+Coming from a government that started off - when I got there, I was like: This is great. We're going to work together and we're going to have conversations. We may not always agree, but you know what? That's life. Let us work and do the best work for all Nova Scotians. And yet, I have yet to see anything that has to do with helping Nova Scotians with their cost of living. We have yet to see anything that has to do with affordable housing. We talk about housing being built all the time, but affordable housing and housing that is built right now where people can live in it. We don't talk about how we can make health care better for everyone. 
+I know that the member for Hants East mentioned about the app and all that wonderful stuff, but let me tell you, working in community, I know there are multiple ways we have to give information. It's called a good way of communicating. Multiple ways is not just one way. Multiple ways is something like a written letter or - I've seen a brochure in the mail by this government. Why aren't we giving out that information with the data that's crucial for folks, and phone numbers and everything else that folks can access in their hands. 
+I have a number of seniors in my constituency who are consistently calling me about, How do I do this? They have a flip phone. Apps do not exist on a flip phone. When we talk about apps, that is not accessible. Absolutely not. Data to scroll down? Not accessible. Let's make it better for Nova Scotians.
+ If people think that reports are outdated and things are just not great, let me tell you - I have a lot of smart people in Halifax Needham, like a lot of you folks in here have a lot of smart people in your constituencies - people look for those reports. They read them. That's why we get inundated and flooded with emails about the things that have been happening in eight days. Eight days, yet we haven't seen anything moved to Law Amendments Committee. We haven't seen anything moved forward. Why? Because accountability and transparency are important, but I don't think that's what we're seeing from this government, which is why it's so important for Resolution No. 15 to be presented in a way that every one of us can do this work together.
+[
+Page 555
+]
+ It's not complicated. You're not losing anything. There's no ringing of the bells. There's no extra debate. There are literally two words: accountability and transparency. That's all we're asking for.
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Hants West.
+ MELISSA SHEEHY-RICHARD
+&laquo;
+&raquo;
+ : It is a privilege to rise today to speak a bit to Resolution No. 15 and put some facts on the record. First and foremost, when you look at the first "whereas" clause in the notice of motion, it talks about the Auditor General and helps Nova Scotians to understand.
+ I get that. I sat on the Public Accounts Committee with her and understand and appreciate the important work she does. That was never challenged. To consider reversing these decisions - the Premier did reverse that decision. Unfortunately, the members opposite did not actually support that. Hence why we're standing here tonight putting it in a debate to debate whether we're going to debate it. That issue has already been addressed by way of that amendment. 
+The second "whereas" speaks about Communications Nova Scotia and reversing that decision. I do want to touch a bit on that, to specify that communications is a critical and fundamental part of a functioning government, ensuring that citizens do understand what our government programs and our services are. 
+The structural change in no way is taking away any of that. In fact, the structural change that's being made through Communications Nova Scotia is similar to the exact change that is made in many other jurisdictions in this country. It's obsolete in some of the ways it was functioning. It's modernizing it. It reinforces a commitment to communicating with Nova Scotia using a variety of different channels and means.
+ There was some discussion on whether all these civil servants were going to be out of work and lose their jobs when many of the CNS staff have already been reassigned to the Executive Council Office. Others have been reassigned, for example, to different government departments, and vacant positions that were sitting there vacant because of non-necessity have been eliminated, creating more government efficiency, not less, and saving Nova Scotians money not spending more when we're trying to table a budget that puts the interests of Nova Scotians first. The total compliment has been reduced by approximately 10 per cent because of those changes. That's an effective change.
+[
+Page 556
+]
+ Changes to CNS are not about centralizing or controlling communications or the media. There are all kinds of media in and around this Chamber, but there's also media in other parts of our province. I have a reporter with my local paper - and yes, I'm lucky to have post-media production still at home - who can now participate and ask questions to the minister or ask questions to the Premier and speak about things that matter.
+ We have the
+ Laker News
+, which I believe is in Cape Breton. Fall River . . .
+THE SPEAKER
+&laquo;
+&raquo;
+ : Order. The time allotted for Opposition Members' Business has expired. Pursuant to Rule 21(2), the debate is deemed to be adjourned.
+[5:30 p.m.]
+ We have now reached the moment of interruption. The notice of the topic for the adjournment debate was submitted by the honourable member for Sydney-Membertou and reads as follows:
+ Whereas there has been no focus and limited investment given to growing Nova Scotia's economy during the past three years; and
+ Whereas public debt and debt to GDP continues to rise at the expense of our economic interests, resulting in a 1.8 per cent GDP growth estimate, continuing the trend of spending outpacing our economic growth; and
+ Whereas Nova Scotia's PC government's economic performance during this era of unprecedented overspending is either last or second last in almost all categories;
+ Therefore be it resolved that the government consult with all parties, business leaders, workers, and public sector organizations to create a real economic plan for all parts of Nova Scotia's economy.
+ ADJOURNMENT
+ MOTION UNDER RULE 5(5)
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Sydney-Membertou.
+GOV'T. (N.S.): REAL ECONOMIC PLAN - CREATE
+HON. DEREK MOMBOURQUETTE
+&laquo;
+&raquo;
+ : I'll take the next few minutes to talk about something that's very important for the future of this province. I'm honoured to put this forward as the late debate. I'm sure we'll hear from all sides of the House on this topic. I suspect the government will come back with a rebuttal regarding all the work they're doing, and that they have a new economic plan, and they're breaking down trade barriers, which we all support. That hasn't happened yet.
+[
+Page 557
+]
+ I do think this is important. We have had this conversation before in this House. I've said this before. I said you have a government that had historic federal transfers coming in. You had a government that had historic revenues that were generated through population growth, and a strong economy coming out of COVID. I want to recognize the many people who were involved during that pandemic, who were on staff and supported the economy. We came out very strong - one of the strongest economies coming out of the pandemic.
+ As a result of that, the government has had the flexibility and capacity to spend. What we have seen is the government overspend - historically overspend - to the point now where we're looking at a budget with a deficit. When you include the potential money that is needed for a tariff response, you're looking at a deficit of $700 million. The government over the years has tabled deficit budgets only for them to become surpluses, and that is not the result of anything that the government has done. That is the direct result of population growth, and that is the direct result of a federal government that has given this government historic transfer payments - period. That's it. It has nothing to do with great investments in the economic engine of the province. 
+It has been budget after budget after budget of growth - growth that started during the pandemic because we came out of it strong. By the way, they pounded and pounded away at the federal government to win another election. Congratulations on the supermajority. That was their whole campaign against a government that gave them more money than any other government gave a provincial government in the history of this province. That's how they won, and that's how there's 43 seats here. It has nothing to do with a strong economic performance.
+ I'll say this and put it on the record, Speaker: This province has the second-lowest productivity. We are the lowest in international exports. We have the lowest household consumption. We're second-last for research and development. That statistic is one that says the government has not invested in the economy and has not tried to diversify in the face of what we potentially will see.
+ The government is talking about resource development. That's part of their economic plan, which we support as a caucus - resource development - but we know that is years away. It is years away. I say this back and forth, and the government is going to have to make some interesting decisions around mineral deposits and critical minerals in this province that are going to impact communities. They say they're going to have those tough conversations.
+ It will be interesting to see. I know some of those projects myself and I know there are members on that side who are already opposed to those projects. Now they're not going to have to be opposed to those projects. They're going to have to support those projects, which will be very interesting when the time comes. As I said, the province has a deficit of $700 million. 
+[
+Page 558
+]
+We know that there could potentially be a change in transfer payments with a new government. God help us if Pierre Poilievre wins, because his mandates - their federal cousins. Their federal brothers and sisters, Conservatives. They want to slash the budget. They do. They want to slash the budget. They have indicated that. Goodbye to $10 a day child care. All these things, the government is going to have to pick up if they want to continue to have these services available to families across the province. There are many examples I could provide.
+ We're in a situation right now where - and I use statistics - Nova Scotia's economic growth rate sits at about 1.8 per cent, which is far behind what is needed to keep up with the inflation, rising costs, and the investment required. We are overspending way more than we're actually growing. We hear the conversations about investments that the government has made. Every government makes investments, and every government is different in a sense.
+ I come from a government where we had six balanced budgets. We were Liberals balancing budgets. I've talked to Progressive Conservatives across Nova Scotia who questioned a lot of the decisions that the government has made around the Auditor General. I ultimately think it was Progressive Conservative supporters who were telling the Premier this, and that's why he reversed it. Now you're looking at the Privacy Commissioner and FOIPOPs. I'm talking to Progressive Conservatives across the province who are not very happy right now with their government on some of this stuff. 
+ They're also not happy - and this is coming from Progressive Conservatives - when they see a $700 million deficit. That is a monstrous number for a traditional Progressive Conservative party to put forward. Every government will make investments. Investments were made around the pandemic to support Nova Scotians - because you have to make those decisions. This government has made the decision to put a $200 million contingency fund in, just in the event of tariffs, which we're hearing now are another month away, apparently.
+ When you look at the trajectory that they're on for spending, and how the economy is not growing, and they haven't invested anything in the economy to date or even talked about it, for that matter. For the new members who are here, the conversation about the economy was non-existent for this government's first mandate. It was non-existent. There were no big stories about: We're going to invest in research and Nova Scotia is going to be a leader in A, B or C.
+It was: We're going to fix health care. We're projecting hundreds of millions of dollars in deficit budgets. Then the federal government would provide more money for transfers. The economy and the population grew substantially, which helped spur big revenues. The government ultimately - that's how they spent, and they continue to overspend. They've been corrected by the fact that the economy itself - not by any doing of the government; they were propped up by federal transfers and they were propped up by population growth, which ultimately was bringing in more revenue.
+[
+Page 559
+]
+That is now changing. That is changing and the relationship with the federal government is going to change, especially if their Conservative brothers and sisters win in Ottawa. If the Conservatives win, their team, their family, is going to slash the budget. This is the largest projected deficit that this government, I believe, has put forward since they've become the government - $700 million. That is a significant number for a population of just over one million people to put forward, and you are now just going to start talking about the economy.
+ Conservatives. Three and a half years it took for them to actually have a conversation about the economy because now we are under threat. We are under threat of potential tariffs, but it shouldn't have taken a threat for the government to actually start having the conversation. I don't think I have ever heard the word "entrepreneur" used in here. I very seldom heard the words "small business support" used in here. I don't think the word "economy" has been used itself very much in here. I know that because I have listened to a lot of the debates. 
+There was a lot of blaming the federal government for the despair that Nova Scotians need to face, and we need to fight the carbon tax, and fight the federal government that is giving us historic transfers for child care and everything else. We're gonna fight those guys. It's their fault. Now the polls are changing federally, and I find the government trying to distance themselves even from their brothers and sisters and Conservative family in Ottawa. They don't want to talk to them either.
+In my last 23 seconds I will say this: I appreciate the opportunity to talk on this topic. The economy is so necessary for us to succeed as a province, and this government is coming really late to the game to start talking about it. Thank you, Speaker.
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Halifax Chebucto.
+ KRISTA GALLAGHER
+&laquo;
+&raquo;
+ : Speaker, I am honoured to stand again today but this time to speak to the resolution introduced by my colleague the member for Sydney-Membertou. 
+New Democrats have been concerned about the lack of planning and investment to grow our local and rural economies. Economic development was something that we only heard from this government after the threat of Trump tariffs that have become real. It's not something that was discussed on the PC campaign trail, and it was never a focus during their previous mandate. 
+We believe that opening the door to interprovincial trade is a great first step. We believe, but we have yet to hear about any details of how this would be implemented and the impact it would have. Of course, I want to make sure that all the right people are consulting and at the table. The rest of this government's plan seems to rely mostly entirely on overturning long-held bans on natural resource exploitation.
+[
+Page 560
+]
+These decisions are being made without consultation and vague business cases. I think we need to look at the complete picture here. We need full accounting of the resources that we have available to us in this wonderful province, and how those resources can help us both diversify our existing industries and nurture new ones. I think we need forward-thinking solutions here that will not only expand upon what we already have, but ensure that our land, our water, and our bountiful resources will be here for Nova Scotians to enjoy in the future.
+Nova Scotia's economy is built upon its natural industries. From farmers and fishers who produce the food we eat, to the loggers and miners who provide us with the resources we need to build homes and infrastructures, they all deserve to be a part of the plan to grow our province's economy. I've mentioned before that these are the experts. They must be included in the conversation.
+[5:45 p.m.]
+As the potential threats of tariffs loom, we've been calling on the government to create a task force to bring together key stakeholders who can help us develop a great plan - stakeholders like industrial and business leaders, labour unions, and Indigenous representatives. These people and industries will be most impacted by economic upheaval, yet we have yet to hear about how this government is including them directly in this work.
+We understand that the Premier has had conversations, but we don't know what came of those conversations and what specific advice or recommendations he has achieved 
+or acted on. A task force would bring all the necessary players together to develop a comprehensive plan that would benefit our economy as a whole. More brains at the table sounds like a great idea. 
+It's been almost a month since the tariffs were initially delayed, and we've learned earlier today that they may now be delayed as long as April, but I know that there are Nova Scotians in our province who are losing sleep at night. They're up trying to figure out what our government is going to do to support them and they're worried if we can be relied on. The Premier has had a month to assemble such a task force, yet he has not taken this opportunity. Now we have more time to plan for potential tariffs or more time to think about it for small business owners. This could uproot the lives of thousands of Nova Scotians. 
+So far, the only plan the government has communicated to the public is a single piece of legislation on interprovincial trade and the lifting of natural resources bans that may or may not have some kind of impact in the near future. There are so many opportunities to develop our economy here in Nova Scotia. Why isn't this government talking about developing and expanding sustainable fisheries and aquaculture? Why aren't we talking about the future of ocean sciences, clean energies, technologies, and agriculture, tourism, e-commerce? Why isn't it talking about local businesses, and why aren't we talking about local businesses here that are looking for support in uncertain times? I can name a few who are worried and who are feeling alone, and being a small business owner is already lonely enough. 
+[
+Page 561
+]
+To answer: Our economic future does not just need to lie in one single idea. We need a whole host of solutions that can provide solutions to Nova Scotians in a variety of sectors across the province. We have so many options to pick from, and we must explore, and these should be a part of ongoing discussions with our business leaders and our labour organizations. 
+As a small business owner and an entrepreneur myself, I can understand the uncertainty our small business owners are feeling right now, and I'm so proud to stand here today and bring them a voice in this House. Small business owners - and business owners in general - work hard to provide the best goods and services possible to our fellow Nova Scotians, and for years, we've heard nothing from this government. 
+I will end by saying that New Democrats are glad that an economic future of our province is finally on the government's radar. Nova Scotians deserve a government that plans for a future with clear, thoughtful, and inclusive approach for economic development. We need a government that listens to industry, collaborates with stakeholders, and invests in long-term sustainable solutions. There's no shortage of opportunities to grow our economy, but it requires leadership and action. 
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Waverley-Fall River-Beaver Bank.
+HON. BRIAN WONG
+&laquo;
+&raquo;
+ : I just want to start off by saying I am very proud to be part of the most diverse government this province has ever seen. I just want to correct a few statements made by the members opposite. One of them is really about investment into research and investment into our economy. I don't know if the members would remember, but in 2022, Nova Scotia government made a $50 million investment into Research Nova Scotia - $25 million each two years in a row. 
+In 2022, we also made a $13 million investment into Mitacs, which created 3,500 internships with Ph.D.s and Master students. When we invest money into research, from that research, we start incubators. We start small businesses which grow into large businesses. That's a huge investment into research and into our economy, so I just wanted to correct that.
+ The $700 million debt that we've accumulated in Nova Scotia - $700 million is a lot of debt to some people, but the measurement of how healthy an economy is the debt-to-GDP ratio. To put that in perspective, if I were going to the bank for a loan, the bank looks at my debt and then looks at the income I have and needs to make sure that I have the income to cover the debt.
+ Nova Scotia is in a very healthy place when it comes to our GDP ratio. There are two factors when we look at that ratio. It's a really simple math formula. It's the amount of debt that we have as a province over the amount of economic activity, GDP, underneath. There are two ways to improve it or there are two ways to make it bad. 
+[
+Page 562
+]
+If I want to improve my GDP - because GDP measures the amount of productivity we have in our province - I can either decrease the amount of debt I have or I can increase the amount of economic activity. By that I mean creating good jobs, creating more businesses, investing in businesses, making sure that people have good jobs so that they can go out and make more money and spend in Nova Scotia - spend it on Nova Scotia Loyal products, spend it on products, spend it on housing, spending it on vehicles, buying their groceries. The more money we have, the more GDP we'll have.
+ When we take that formula in perspective, we're doing exactly that. Not only are we keeping up with our campaign promises to improve health care, build more homes, and have more money in the pockets of Nova Scotians, but we are also doing the other things. We are improving that bottom line, that GDP. That's our economic development plan.
+ In 2013, the Ivany report said that a healthy Nova Scotia economy would function around a 30 per cent GDP. A 30 per cent GDP in 2013 was probably commissioned by the NDP government at the time. Then for the next two terms it was the Liberal government that was performing that.
+----- lines 2302-2422
+ HON. BRENDAN MAGUIRE: Speaker, pursuant to Rule 5C, I move that the hours for February 27
+th
+ be not 1:00 p.m. until 6:00 p.m., but instead be 1:00 p.m. until 10:00 p.m.
+THE SPEAKER
+&laquo;
+&raquo;
+ : Pursuant to Rule 5C, the motion is for the hours for Thursday, February 27
+th
+ be 1:00 p.m. to 10:00 p.m. 
+All those in favour? Contrary minded? Thank you.
+ The motion is carried.
+GOVERNMENT BUSINESS
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable Government House Leader.
+ BRENDAN MAGUIRE: Speaker, would you please call the order of business Government Motions. 
+GOVERNMENT MOTIONS
+ BRENDAN MAGUIRE: Speaker, would you please call Resolution No. 5.
+[
+Page 565
+]
+Res. 5, House of Assembly Rules: Amend - Recog. (Hon. B. Maguire) - notice
+given on Feb. 18, 2025.
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Halifax Citadel-Sable Island. 
+ LISA LACHANCE
+&laquo;
+&raquo;
+ : I think I have a little bit of time left from yesterday's debate and I won't speak long. I just want to run through and summarize some of the key themes. I think it is really important to think about the standards that we want to uphold in this House. We built from the Westminster model, which was the creation of an executive branch that holds decision-making power but is accountable, in fact, to all of the legislators, all of us in the legislative branch, and that recognizes the role of the diverse parties within that institution, including an Official Opposition. I think that was a really important step in balancing out the power of one person or a small group of people with the views and perspectives from across a state or unit - in our case, our province. 
+Then government changed again. After 1950, as I said last night, government really took on an increased role in terms of having many departments and offering programs and services. This led to the development of what's called new public management. This is where this ethos around accountability and transparency comes from - a focus on results. These are actually words that have depth. They have decades of depth in many different democracies in terms of what they mean. 
+I did a Master's of Public Administration, so I spent a lot of time understanding these words, looking at examples of these words. I also worked in government a lot, where we took the words very seriously in terms of what this means, how we're accountable, how we're transparent, what our results are every year, what are the expected outputs and outcomes every year. If you don't have a plan when spending the public's purse, you don't know if you get to where you wanted to be. You actually don't know if you're making a difference. 
+Part of that, too, was the development of standards and models around values, ethics, and public procurement, which I have spoken about several times in this House. Public procurement and public accounting are different from managing your own budget. I appreciated the member for Waverley-Fall River-Beaver Bank walking through how they personally manage their financial life. It's actually completely different when you're working with the public purse. There are actual standards around public accounting that we have to adhere to.
+We do that for a number of reasons. We do that so that we know we're getting value for money, so we know that - we've got our plans, we've got an idea of what we want to do this year, and we know how much money we have, and then we figure out who can best do that work. How are we going to make sure that we build buildings that are safe and bridges that are safe? How are we going to make sure that we have gotten a number of proposals from different proponents? How are we going to make sure that one person - one organization, one business - doesn't get all of the public money? There's an inherent part of public procurement that's about fairness and including as wide a range of provincial organizations and businesses as possible.
+[
+Page 566
+]
+ So that was new public management. Now we are definitely, most definitely, and sadly, in the era - in this province, at least - that has been termed the new political management, and not as a compliment. This is about consolidated power in the executive branch or in a small number of people in a politicized Premier's office - or the Prime Minister's office - a decreased reliance and respect for the professional public service, and measures to lessen the role of legislatures.
+ As I said before, I approach this work with a great deal of humility. I approach this work with a great deal of curiosity. I want to learn and hear from all of you. I want to learn together and consider together how to make things better for Nova Scotians. I want to hear from stakeholders. I want to hear from every special interest, actually, and I will let you know that there is - I have in my own constituency work - I will meet with anybody. I will meet with folks who maybe don't think I should be married or be able to adopt children. I will meet with those folks and will have a conversation because I want to understand. I am curious about what the concerns are and I'm curious - well, what have we missed? If that's a concern someone has, what else should we be thinking about? I just really want to put it out there.
+ If this proposal was in the context of a Legislature that did meet the least amount of time, if this proposal was in the context of a Legislature that had a set calendar so that - for me, it's not about my personal life. It's about stakeholders. If we knew that we were having sittings from September to December, stakeholders who are really interested could be ready to go. They'd know. They'd have an expectation that the House would be here and that members would be meeting.
+ Unfortunately, based on the track record of this government - the short sittings, no calendar, a bit of a hate-on for anybody who doesn't agree or even dares to question the direction of the government - stakeholders, media, independent offices - this exact proposal to change the rules is completely alarming. There can be a reasonable process to managing legislative business, but we will not support this change.
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Antigonish.
+HON. MICHELLE THOMPSON
+&laquo;
+&raquo;
+ : I would like to rise and speak to Resolution No. 5 about time allocation and just the necessity for us to be able to move the House along. I've heard stories about the blueberry monologues. I've also witnessed a number of monologues from some of my colleagues over the years.
+Actually, in these epic debates, I think if we spoke to our predecessors on all sides of the House, there would be some epic monologues through debate that bring levity and joy to the House sometimes. I think of Alfie MacLeod, as an example, who undoubtedly held court here and entertained at the same time as he filibustered - one example.
+I also think that long debate, and sometimes filibustering, actually provides us opportunity to respect those of us who are orators. Not all of us come to this House as orators, but some of us do. It's quite enjoyable to watch someone who can speak off the top of their head like that. They can speak for a long time. They can read the . . . (interruption). 
+[
+Page 567
+]
+Indeed, I don't know if I would use "enjoyable," but it is something to see when my colleague does filibuster. I haven't experienced it all that much in my three and a half years here. 
+The tools of debate are rarely about policy. In fact, they generally are used to tear down not just the government but the character of the MLAs in the government. Rather than debate policy, we debate our intentions. It doesn't always reflect what's in the best interests of Nova Scotians. I agree with my esteemed colleague for Clayton Park West that we should be modernizing and looking forward, and we should always be trying to provide the best experience for Nova Scotians as we make laws as part of our roles as MLAs, but the past can also help us inform our decisions. 
+I'd like to take us back, if I could, to October 2023 - the Fall sitting of October 2023. I introduced amendments to Bill No. 322, which was the Opioid Damages and Health-care Costs Recovery Act. The House went into Committee of the Whole - unfortunately, none of this is in Hansard, but I'm able to direct people to the video - to discuss nine clauses. This - for folks who weren't here - was a bill to tighten legislation to ensure we had jurisdictional alignment as we entered a national class action suit for the harms knowingly caused by opioid companies. Harms - as we are all aware when we're talking about opioids - mean loss of life, loss of function, and families and people destroyed - a bill that would help government advocate for and hold to account people who didn't care about the effects of these drugs. 
+As a government - I believe it was started under the former Liberal government - we were amending this legislation to stand up for the most marginalized people in our society. By all accounts, these were housekeeping - really changes just from a procedural perspective. What was happening - and this is my opinion - in the backdrop of this Legislature was that we called, as government, long hours, which was deemed unacceptable by the Opposition. There was conflict over deputy speaker appointments, if memory serves. Of course, this is purely my opinion, but when you looked at the legislation itself, how could anyone argue the validity of the intention of this bill? 
+There were a couple of amendments that were tabled by the NDP in Committee of the Whole House, but I'd like to recap what happened. The bill was filibustered, and there was no discussion on the content of the bill. Again, that can go back to the video. Clause 1: no debate. The bells rang for an hour, and the clause passed with a vote of 40 for, zero against. Clause 2: The bells rang for an hour. The vote was 39 for, zero against. Clause 3, gratefully, carried. Clause 4: The bells rang for one hour. The vote was 38 for, zero against. Clause 5: The bells rang for an hour. The vote was 30 to zero in favour of the clause. 
+[6:15 p.m.]
+[
+Page 568
+]
+As occasionally happens in here, at that point I got up, and I was mad - appreciating that I have just a scooch of a temper - but we were four hours into bell-ringing with no debate at this point. Clause 6: 35 minutes. The vote: 23 to zero. What you'll note is that, as the hours went on, the number of voters dwindled. To the member's point earlier, this was really about keeping government in the House. It wasn't about this bill. It wasn't about the harms. It wasn't about the intention. It was about teaching government a lesson because we don't have the same values as the folks across the aisle from us.
+ The remaining clauses, the title and the preamble, carried. The bill carried after 25 minutes of bell-ringing with a vote of 22 to zero. I can pretty much guarantee you, without naming names, there were likely three people on the other side. Again, video would show exactly who was and wasn't here.
+ I certainly was frustrated. It was disrespectful and it was not in the best interests of Nova Scotians - but it was self-serving. It was in the best interests of the Opposition parties. The contents on the purpose of that meaningful bill, in my opinion, were on that day irrelevant.
+ I want efficient, effective debate. I continue to learn how to do that in this House. Time allocation will cause all of us to choose our words wisely. We will be more effective communicators. Why shouldn't we expect that of each other and why shouldn't Nova Scotians expect that of us?
+ Just beyond the boundaries of places like Dartmouth North, Fairview-Clayton Park, Halifax Armdale, Halifax Chebucto, Halifax Citadel-Sable Island, Halifax Needham, Sackville-Cobequid, there's this beautiful, magical place. It's actually where the member for Cape Breton Centre-Whitney Pier disappears to when she leaves here. When she comes back, it's where she comes from. It's called rural Nova Scotia.
+ The legislative work we do here is monumentally important, but so is the work that happens in each of our constituencies. An effective legislative sitting gives us an opportunity to come here as legislators and work together, and to work hard. When we are efficient and effective in our Legislature, it puts each of us with more time in our constituency, meeting with constituents, advocating for constituents, attending events, being present in our communities, and helping wherever we can.
+ When I am here, my ability to do that is strained. I am in an incredibly privileged position to be a minister, but when I am here, I am trying to manage my constituency. I am trying to support my family. I am trying to support a department and a staff who work there and be a minister they can be proud of when I stand here and represent the work they do in every department.
+ Long hours are worth it for me. They can be mentally gruelling at times, but I do believe the time allocation will actually limit the time that we waste in here and force all of us to do the work this House was intended to do.
+[
+Page 569
+]
+ Long sessions keep me from my community. When we talk about feminism, I am an important person in my family. I am a mother of three - granted, they are adults, but a mother is always a mother. I live across the road from my mother and beside my mother-in-law. I work really hard to stay connected in their lives. They are well and I'm grateful for that.
+ My sister and her husband and four young children live across the road. Actually, my mother is in the fortunate position to live with them. Those children are so important to me. As part of one of the women in their lives, I work very hard to be involved, to value them, to be present for them. So it actually is a feminist issue for me as well, Speaker, to be able to be here and be efficient and go home and be fully present for my family. The longer I am here, the more difficult it is for me to be here. 
+ I appreciate my privilege. I have an apartment here and I have a bed here, but it's not my bed. It is a bed. I'm grateful I don't have to travel. For those folks who are just outside, I know it's gruelling. There are a lot of hours travelling, but a more efficient and a more effective legislative sitting will allow me to be present in my role as wife and mother and aunt and friend and MLA in my community. 
+ The discussion around the rule change actually has not come out of the blue. Here in the House, we've been talking about it for a little while. In fact - and I'll table this - on November 9, 2023, Premier Houston was quoted as saying: "There's no question, I think every member has been frustrated at times with how things are proceeding or not proceeding. So that I think it's time to sit down and look for ways to make it (the Legislature) more effective."
+THE SPEAKER
+&laquo;
+&raquo;
+ : Order. I just want to remind the MLA you mentioned Premier Houston. You're not to do that by name, it's by position.
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Antigonish.
+ MICHELLE THOMPSON
+&laquo;
+&raquo;
+ : This is another quote. Again, I'll table it: "'Ringing the bells for an hour and then supporting the (bill's) clause, that didn't seem to serve Nova Scotians well,' said Houston, who added that any changes should be done by considering how other provincial legislatures operate."
+But the NDP leader was quoted as saying: "We need to do what every other province in the country does, we need to know when we're required at work" - which she's talked about - "and have some reasonable expectation that when we're at work, we'll get things done."
+ Ringing bells for five hours with no debate on an opioid bill to support marginalized Nova Scotians certainly doesn't feel to me like that was being upheld. 
+We are here as change-makers - to create change for Nova Scotians. Our Premier and our caucus are a hard-working, focused government. Hours of debate off topic is not action. Debate should be focused and concise.
+[
+Page 570
+]
+I do want to share my experience in this House because we all have a voice, and I believe that mine is equal to everyone else's here. I want to acknowledge, in fact, the former and current Liberal caucus, if you can believe it. We surely don't always agree, and I'm not always sure they like me. I am not here to be liked, but I will tell you that without exception, I almost always feel respected by my colleagues and the colleagues in the Liberal caucus.
+I will say that I rarely feel respected by my colleagues in the NDP caucus. They cast aspersions on me and my colleagues. They deliberately use the wrong party name so that they can cast some sort of doubt on my character. They disrespect me. I'm not a member of the Conservative Party. I have been a member of the Progressive Conservative Party since I was a child. 
+Should I dare make a slip of the tongue, it's a five-alarm fire. I am human. I do my best to be respectful. I know I have a temper, but I certainly do my best to be a respectful colleague. What I would say is that if respect is demanded, it should be reciprocated. Debate should not be used as a moral high ground to push down any other member in this Chamber.
+Debates, I felt, are often used to look down from a self-proclaimed moral high ground. We have proven ourselves to be a compassionate and action-oriented government. We may not always agree on the path forward, but we have invested an incredible amount of money and effort into addressing the things that Nova Scotians feel are the most important. 
+I appreciate that we talk about our majority government, but we have to admit that what we do, and how we do it, resonates with a number of Nova Scotians. We are committed to being a government for all Nova Scotians, not just for the people who voted for us. 
+ I don't believe that seeking an efficient use of time in the Legislature is a moral impediment. In fact, it is an attempt to modernize the Legislature so we can best serve Nova Scotians, pass meaningful legislation, work in our communities, and ensure government departments are effectively rolling out mandates of government. I do wish we could work together. I certainly do. 
+I'll just give you a little anecdote. In December - I think it was 2023, but I stand corrected, because I'm going from memory - I was asked to meet with the NDP about health care. I had to cancel the original appointment. I can't remember what came up, but I reached out to the two members I was expected to meet with, and I apologized profusely. Something had come up and I had to change the appointment.
+ I wanted to be a good colleague, and I wanted to show them that I had integrity, and I scheduled that appointment as quickly as I could in order to meet that commitment. I think we had about an hour, but I stayed a little longer than that. There were a couple of staff there with me, and we talked about health care. I thought, in good faith, maybe that was a productive meeting - maybe we can work on some things that are meaningful to both parties. Those two individuals walked out of my office after a discussion that I took at face value and walked right into a media scrum that had been prearranged. It was not about health care; it was, again, around self-promotion and an opportunity to tear down government. 
+[
+Page 571
+]
+ Perhaps that's how government works, but if we want a collaborative and supportive environment here, it has to start with each of us. I learned an important lesson that day. I won't do that again. Why would I? Why would I meet someone in good faith, try to be collaborative, try to hear, try to understand, try to explain, only to be torn apart in the media without being told and working very hard to try to be respectful. Lesson learned. That's what happens when you're green around here. Sometimes you get taken advantage of.
+ Time is a finite resource. We all have a limited amount of time in these roles. I believe we should all feel the urgency to use our time on behalf of Nova Scotians to its best and highest use in the People's House. (Standing ovation)
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Halifax Armdale.
+ ROD WILSON
+&laquo;
+&raquo;
+ : I finally am able to speak. I apologize for the hacking and coughing the last two weeks. Although not one to blame and shame, I did seem to start to cough on February 10
+th
+ after I shook hands with the member for Bedford South, who was coughing at that time. I'm sure it's just a coincidence. 
+----- lines 2444-2564
+That was a big learning curve for most of us as physicians, that we thought we knew best, and we thought we could speak for the community, but we didn't ask: What do you think?
+That changed our culture there quite a bit. Again, I am all for efficiency. The last couple evenings have been way past my bedtime, but I want to suggest that, when we narrow any debate, someone is left out - probably not intentionally - but there is an unintended impact that the opportunities may diminish. We must recognize the courage it takes for people to come to a committee, so I ask us to think about that. 
+We have a lot of privilege here. I have a lot of privilege as a physician, but I've also been reminded by my mentors that privilege comes with fiduciary responsibilities. If we don't use them, we could lose them. Now maybe that's hard in the legislature. I guess you could lose your seat. Overall, I feel that I've been given so much privilege in the work I do, but I also have a fiduciary responsibility to make sure I listen.
+I, too, am reminded of a quote by Winston Churchill. We heard a quote earlier this week - let me pull it up. I think the quote goes - my phone is dying: "Never give in, never give in, never, never, never, never . . . never give in except to convictions of honour and good sense." I am open to persuasion on anything and open to persuasion on good sense. To me, good sense is always listening to more than less.
+[
+Page 574
+]
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Cape Breton Centre-Whitney Pier.
+ KENDRA COOMBES
+&laquo;
+&raquo;
+ : Let my colleague go.
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Cole Harbour-Dartmouth.
+ BRAD MCGOWAN
+&laquo;
+&raquo;
+ : I had not originally intended to speak this evening, so I haven't prepared a flowery, long statement and I won't speak long. However, I do feel compelled to speak to and share my thoughts regarding our discussions on Resolution No. 5.
+ Speaker, like many in this House, I am new to this position and I am honoured to represent the good people of Cole Harbour-Dartmouth. What I know is that my constituents sent me here to get things done.
+ A couple of nights ago a member shared a mini-lesson on Shakespeare. While he was delivering it I remember thinking that he must have spent a long time preparing that lesson and ultimately it seemed to me to be much ado about nothing. However, as I was driving home, it became clear how appropriate the member's comments were. I would even suggest they are central to our discussions regarding closure and time allocation.
+ What the people of Nova Scotia expect from me and each member of this House is action and public engagement. Far too often what I and the people of Nova Scotia see from the Official Opposition is political theatre - some of it well done and requiring a great deal of effort and preparation but I would suggest that the people of Nova Scotia would prefer that that effort be placed on improving their lives.
+ This government is working every day to improve the lives of Nova Scotians and I believe Nova Scotians celebrate those efforts. Nova Scotia has a Premier and a government that is laser-focused on providing more doctors and nurses, lowering taxes, providing higher wages, building more houses and modernizing and expanding our economy. Our Premier is now working on responding to very real tariff concerns and is a national leader as he works to eliminate interprovincial trade barriers. I would like to personally thank him for his leadership on these important issues.
+ What I would like to share with the House, as a new MLA, as someone who is focused on getting things done for my constituents, there is no attempt to eliminate debate on Resolution No. 5. To the contrary, Resolution No. 5 is an attempt to focus debate in an attempt to get things done for Nova Scotians.
+ I suggest that Resolution No. 5 should only concern those who prioritize political theatre over public engagement and it would see this House become a place filled with sound and fury, signifying nothing.
+[
+Page 575
+]
+ Our government believes that Nova Scotians deserve more from us than political theatre. They deserve action and that is exactly what this government will provide.
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Cape Breton Centre-Whitney Pier.
+ KENDRA COOMBES
+&laquo;
+&raquo;
+ : The minister brought up the opioid debate. I remember those days. It was the Nova Scotia NDP that made a point not to engage in that debate, in that filibuster, because we felt there were other bills that deserved our attention because they were problematic. It was the Liberals filibustering, including the member for Halifax Atlantic leading the charge.
+ Our caucus has a mantra: Say what you need to say or want to say on any bill before the House and then take your seat. We have continued to follow that mantra. We save the longer speeches for the bills that call for it. We do not waste our time talking out bills that are essentially housekeeping. We want to talk about the bills that are important, and that Nova Scotians are talking about. The time we have taken to debate the dangers of Resolution No. 5 provided Nova Scotians the time to send emails, make phone calls, and write letters to editors expressing concerns over such things as Bill No. 1 and Bill No. 6. 
+The Premier admitted he was wrong to attack the independence of the Auditor General and his attempt to undermine that office. However, this may not have occurred if on Tuesday, February 18
+th
+, the resolution read by the member for Halifax Atlantic and government House Leader had passed without debate. Had Resolution No. 5 passed on February 18
+th
+, the debate of Bill No. 1 could have started on Wednesday and gone to Public Bills Committee by Monday, because that's what it would be. It wouldn't be Law Amendments Committee. It would be Public Bills Committee. If we had hours on Monday, the bill would have been reported back to the House on Monday evening and possibly by Tuesday or Wednesday that bill would have been in Committee of the Whole and then . . . so, let's just say it was on Tuesday it was in Committee of the Whole, and then it would have passed third reading. 
+[6:45 p.m.]
+Now, hopefully, I got my times straight. I may have miscalculated, but if things went the way they were supposed to go, that is kind of how it happened. Imagine if before anyone had a chance to bring forward discussions, to bring forward their concerns, the government's side would have the ability to limit the debate and quickly pass bills through this House. There is a chance - a good chance - the bill could have passed. 
+Bill No. 1 could have passed with the ability to fire the independent Auditor General. Let that sink in. Had Resolution No. 5 been passed on Tuesday, February 18
+th
+, this government could have passed a bill with the ability to fire the independent Auditor General, because once Resolution No. 5 was passed, it could have been immediately implemented. In fact, it would immediately come into force. Bill No. 1 still includes dismissing non-union employees without cause, the removal of the PCs' own law - which they had passed - actually, I believe it was their first piece of legislation they passed as government on fixed election dates - and still includes more barriers to FOIPOPs. Bill No. 6 lifts a ban on fracking, allows petroleum exploration, allows for uranium exploration. 
+[
+Page 576
+]
+The issues laid out in Bill No. 1 and Bill No. 6 deserve the full attention of the House. Nova Scotians deserve to have their voices heard. The only way to ensure this is to allow for time to debate them thoroughly. 
+ Again, if the government were allowed to limit the hours of debate on bills before the House, it would strike at the heart of our democracy, accountability, and transparency. In a February 21
+st
+ article from CBC entitled "'Control-mania': N.S. premier accused of executive overreach with new bill," Professor Tom Urbaniak from CBU stated that:
+Attempts by governments to reduce public scrutiny and stifle criticism are becoming increasingly common, said Tom Urbaniak, a political science professor at Cape Breton University. 
+"This populist movement that we're seeing across the democratic world weakens institutions that can provide objective information in favour of spin and propaganda," he said in an interview. Urbaniak said there's no doubt . . .
+He goes on to talk about the Auditor General, that:
+the auditor general has annoyed the government by repeatedly drawing attention to lax spending rules, and he agreed with the argument that the province's access to information law is being undermined. 
+"We're seeing a significant scaling back of the access to information regime in Nova Scotia," he said. "It will make it much easier for the executive, the cabinet, to decide whether a request is too broad or frivolous or vexatious."
+He's also noticed the lack of debate in the legislature:
+"It seems the government will only keep the legislature going as long as it takes to pass these bills," Urbaniak said. "Our House of Assembly seldom meets, if you compare it to most of the rest of the democratic world. We have a real case in Nova Scotia of an ailing democracy."
+ I will table that.
+ "An ailing democracy," Speaker. Dr. Tom Urbaniak was a professor of mine. He cares very deeply about the democratic process. I share his love and passion for it. He is correct when he says we have an ailing democracy. He is correct to say that we meet the least number of times, for the least number of days. I keep track of our days - 10 days, 17 days. That's not how proper legislation should take place. That is not how a proper legislature should function, and it does curtail debate in this House. The fact that we have political science professors saying that in reality, debate is not occurring in this House - we have a problem. Curtailing debate in this House further ails our already ailing and weakened democracy.
+[
+Page 577
+]
+ This government has become well known for removing parts of bills or removing bills altogether. It has become a common practice. Every bill the government has amended or pulled back has been because of the debates in this House, because of the Opposition's ability to debate and bring the voices of Nova Scotians into the House. Having that time to debate bills at every step of a "how a bill becomes a law" process allows Nova Scotians the time to understand the meaning a particular bill will have for them. It allows the media the ability to report on bills and to provide a non-partisan and independent report to Nova Scotians.
+ I want to take this time to provide some examples of such bills because I think it's important for members - especially new members, and maybe for some of us to be reminded. The Antigonish bill, which I'm going to table - I'll table all of these - from an article from CBC on October 3, 2024, entitled "Tense public meeting on Antigonish consolidation fails to change premier's mind": "The PC government recently proposed Bill 407, which would dissolve the Town of Antigonish and join it to the Municipality of the County of Antigonish, after both local councils voted in favour of the consolidation - twice."
+ Then again on April 4
+th
+, CBC article: "Province shuts down plan for Antigonish amalgamation." In the article, it says: 
+In the face of mounting criticism and following a tense public meeting with the premier earlier this week, the Nova Scotia government has shelved a piece of legislation that would have led to municipal consolidation in Antigonish County. . . . 
+In response to those concerns, Municipal Affairs Minister . . . introduced an amendment to the legislation&nbsp;last week that would have required an analysis by the Utility and Review Board before the merger could proceed. . . . 
+The minister 
+said his government respects the vote by the two councils, but they could not ignore mounting opposition from the communities and evidence that there wasn't clear &quot;broad-based&quot; support for the merger.
+I will table those. Those debates happened in the Legislature but also occurred in Law Amendments Committee. That was the importance of allowing the time for Nova Scotians to come before Law Amendments Committee and for debate. I believe that legislation was pulled during Committee of the Whole. 
+[
+Page 578
+]
+ On April 5, 2024, CBC reported that the government removed a section on career firefighters within the FMA. CBC said: "It did, however, remove a section related to career firefighters being able to work in a volunteer capacity after concerns were raised about its compatibility with collective agreements." Again, these types of bills, once introduced, caught the attention of the public and concerns began to be raised.
+ On April 19, 2024, CBC reported on a controversial wine program that the government had introduced. The article was entitled (PC government) "puts a cork in controversial wine program." This change came out of Nova Scotians' voices being brought to the Legislature. I daresay stakeholders - but I believe the government would call them special interest groups - came to the Legislature. They voiced their concerns, and they were heard that day. "Premier . . . announced the reversal at an impromptu gathering of wine-industry workers, who packed the foyer of Province House on Tuesday." I'll table those.
+ On May 5, 2022, a CBC article entitled: "N.S. scraps non-resident property tax; deed transfer tax to remain." This change occurred after lengthy debate. There was a lot of debate. There were a lot of people at Law Amendments Committee who came before us. I'm sure some of the members would remember that time. Although it was long, how great was it to have those voices to bring forward the other side of things with regards to the non-resident property tax? I know in Committee of the Whole, our caucus put forward amendments that we thought would - that if they were to keep the non-resident property tax, we could actually use it for housing. We put forward our own, but then, from the CBC article, the Nova Scotia government has scrapped the plan to increase taxes for non-residents.
+[7:00 p.m.]
+ The member for Pictou East said that "the 'tweaks' he announced Tuesday were to make the policy more fair, but as time went on, he understood that there was a broader risk. 'I believe the risk of reputational damage to Nova Scotia is becoming more and more real, and it is something that I'm not willing to accept. So we'll find another way to address the housing issue.'"
+ Again, this was a change for the government - a change that came out of a lot of debate in the House. I think that's important. I think it's important that we understand. Those are just a few examples. Those are just few examples that I pulled, rather than keep everybody here with every single bill the government changed. I pulled just a sample of them. I wanted the members to see that when real debate is happening and people are getting up to speak, just because people get up to speak and they're speaking long, does not mean they are making a filibuster. Just because people get up to speak and they're speaking for a long time on an issue, does not mean that we're filibustering, and we're trying to undermine the government. It has nothing to do with the government members.
+[
+Page 579
+]
+When we, as the Nova Scotia NDP - I will not speak for the Liberals, because the Liberals have used interesting tactics in the past. It seems that we are trying to be lumped with them, but I dare say that that's not true. I spoke a lot about the MOU agreement with the municipalities, because I was passionate about it - because it was going to harm my community and my residents. I spoke at length about it because it was too important to me not to - because I felt I had to. I felt that if I got up to speak, just maybe I could change the minds of my fellow CBRM MLAs. That was my hope. My other hope was that by getting up to speak, I was explaining to the residents of the CBRM what was happening in the Legislature - what was occurring.
+That time for those debates is so important. Just because people speak at length on bills or resolutions does not mean they are filibustering or delaying for delay's sake. I think the government has forgotten that part. I think the government needs to be reminded of that because someday - there's going to come a day - when the now-governing side becomes the Opposition, and they too are going to want to have the time to debate on bills. They're going to want to have the time to bring forward the voices of their community in those debates.
+If this resolution passes as it is, and this amendment is not taken, the members, when they find themselves in Opposition someday, may not be able to speak in the amount of time that they would need to speak. Do unto others as you'd have them do unto you. I was reminded of that at Mass on Sunday. I sat there and I heard that at Mass. It was part of the homily: Do unto others as you would have them do unto you. It's a great scripture. There are a bunch of things about the Pharisees in there. I think we can all learn about the Pharisees. The Pharisees aren't well-liked in the Bible. It's a windy road.
+ Speaker, I digress again, and I'm coming back to this. I know members here were elected to represent their communities, so let's represent our communities. If we are really here to represent our communities, if we are really here for the people of Nova Scotia, then vote for this amendment. If we are really here to do the work and do it properly, let's vote for this amendment because someday, some of these members are going to find themselves over here, and they may have their voices silenced, and they are not going to like how it feels. Their communities are not going to like how it feels.
+ Debate is important, but it should not be rushed. Bills before this House should never be rushed. They are going to become legislation, and that deserves to be discussed. These bills deserve to be discussed. They're too important. They are affecting people's lives.
+ I heard a member talking in a previous debate - something about the real work happens in the constituency office. Do you want to know what constituency offices deal with every day? It's pieces of legislation from this House. The legislation, the policies, and the regulations that come from government are what affect our constituents every day. There's not much of anything in our constituency that we couldn't do the actual work here - housing, health care, education, public works, you name it - grants, affordability. It's all done in this House.
+[
+Page 580
+]
+ We are trying to help our constituents navigate government policies, government legislation, and government regulations every day. That work begins here. That's why rigorous debate is needed to understand the unintended consequences and the implications of bills in this House.
+ As I said, from just the few examples I provided, it is clear that when we allow for robust debate and discussion, sober second thought comes into play. Based on debate and hearing from our constituents, we can make better bills, better legislation.
+ The issue is that often when we are debating that legislation, and when the Opposition puts forward solutions to issues on those bills, they get rejected based on principle and based on the government not wanting to amend their bills based on an NDP or a Liberal or an Independent amendment. That's a problem here. The member for Pictou East constantly asks for solutions, and when the Opposition provides those solutions in debates, it is the government side that tries to shut them down - good interventions, good solutions.
+ I want to turn my thoughts now to what is done in Parliament and in other legislatures across Canada and within the Commonwealth. It's often joked about in my caucus about me: Don't send Kendra home because she's just going to watch the Legislature here or she's going to turn on some legislature or some House of Parliament in some other country. I'm guilty. I am guilty as charged. I do that because I like to know what others are doing and how they work now.
+ The House of Commons in the U.K. is quite chaotic, but what's interesting about the U.K. is that the Speaker of the House really has the run of the show for a bit of it. They are elected by the whole House, and they actually have to get support of the whole House in a formula. That's an interesting thing for you, Speaker. I don't know if you are aware. It's quite an interesting thing. They have ways of doing things that we don't.
+ Here's the thing that most of them have: They have legislative calendars. Some might have time allocations, but they have a legislative calendar. That legislative calendar tells them they will sit on this day to this day, how long they will sit, and the times they will sit for. The House Leaders come together, and they develop a guidepost of how those days are going to go.
+ It's kind of similar to what used to happen just a few years ago with House Leaders. You hear the stories of them going for breakfast, and they would map it out. Here are the bills that we're going to introduce. You're probably not going to like this one. How long does your caucus need to debate this bill? How long do you think we're going to be here for? I think they're going to want to talk about it for a couple of days. Okay. They go through it so they know what they're going to face coming in. They know the time for the debate. They know how long that debate is probably going to last. They stay in constant contact.
+[
+Page 581
+]
+ I remember coming into the House and hearing about a time when the House Leaders or the deputy House leaders would get together and say: I have this many people to speak. How many do you have? Then you sketch out a time. How long does your person want to speak? You would do that work.
+ That work has fallen to the wayside. That work is not done anymore - not for lack of trying, I assure you. It's not done anymore, though. A calendar would provide us with that opportunity to have all of those things sorted and created.
+ Let's talk about the committees. I'm going to get to the point. There is a point here, Speaker, I assure you. If our committees actually worked the way they do in Parliament, in other countries, in other legislatures - the work that those committees do actually goes to influence the bills. Instead of how we do it where we have people come before us, we ask questions, we might send a letter or we may not, the committees actually discuss potential legislation and do a lot of work on bills together. When it comes time to go back to the House that has a legislative calendar, a lot of the debate has occurred in the committees. A lot of the debate has been done, and people have worked their way through. Opposition may not be happy with where the government has landed on a bill, but there has been work done. Debate has been done on it, and we get it done. There is no need for extensive debates because it's been done.
+[7:15 p.m.]
+ I will also lead with this because time is getting long, and that is, again, to the members. If we are speaking for our constituents - if we are really here for them - we will vote for this amendment. If we are really here for them - if this resolution is not amended, don't vote for the resolution itself or stay out of the Chamber. 
+With that, I end debate on Amendment 4.
+THE SPEAKER
+&laquo;
+&raquo;
+----- lines 2658-2778
+ I think I've said this before, but just as a brief reminder - and I won't be long in my comments - in other jurisdictions, as I think the member for Cumberland North mentioned earlier, legislation will be provided to the other parties, to experts, to the public sometimes, in advance of their introduction. That's one way to do it. That doesn't really happen here. Or they go to a number of subject committees. If our committees were formulated differently, an energy bill would go to the Natural Resources and Economic Development Committee, and at that point, we could call experts who could talk about that bill and offer feedback, and maybe even the public could do it. 
+Law Amendments Committee is the only committee of its kind, but there are lots of other legislative bodies that have other ways of getting feedback from the public and experts, but this is the only way we have, so it's really crucial. This could be compensated for in other ways, but unless we give not just the public but often at Law Amendments Committee, we hear from experts. Some of those experts, I know, are currently in the special interest box, but that box has shifting parameters. Sometimes they're in, sometimes they're out. 
+Nonetheless, we hear from experts. We hear from regulatory bodies. We hear from environmental NGOs. We hear from law associations. We hear from municipalities. Those are the folks who have the capacity to bring amendments to consider. In almost every case, when they do that, they have not been asked ahead of time if they have suggestions for the legislation. I bet if they were, they'd offer those amendments at the front end and they wouldn't have to come there. 
+[
+Page 585
+]
+Law Amendments Committee is not the only path. I don't even think it's the best path, but it's the only one we have right now. As Opposition parties - now we've got nine. Before, we had six. 
+For the new government members, our staff is not like your staff. We have limited resources, we have limited capacity, and we have limited time. We're going to have less time after this passes. To understand where the public is on a piece of legislation, where the community impact is on a piece of legislation, we rely on Law Amendments Committee. That's how we know. We hear from them. Often people will call around and say, Please come to Law Amendments Committee and make your opinion heard. Half the time, we don't know what that opinion is, but we want to hear it because that's the best way to gather it. 
+I did ask the Legislative Library to tell me how many bills since 2000 had been amended at Law Amendments Committee: 295 bills have been amended at Law Amendments Committee - interestingly, very few of those under this government. There might be lots of reasons why, but I guess I'm saying I have some sympathy for this government saying, Well, it's not really a thing, bills don't really get amended there. But they did in pretty large volumes, and now there is no opportunity for those amendments to come forward other than in the Committee of the Whole House on Bills. The Committee of the Whole House on Bills is a really important committee. Please don't do away with that one. We'd like to keep it. 
+Again, we are all here - as we've heard from the government members, as we've heard from Opposition members - we are here to represent our constituents. We're here to do what's best for them. I really believe that's why we're all here. To the extent that ministers have Cabinet portfolios or those of us on this side might have shadow cabinet portfolios, we also want to do our best by those areas and sectors and people impacted, so we need to know what they're thinking. I often say my job is to amplify the hard work and brilliance of advocates in so many fields. 
+So much of what I stand on in this House and argue for and advocate for doesn't come from me. It doesn't even come from our caucus. It comes from people doing the work who don't have the microphone, who don't have the opportunity to bring those opinions, those ideas, those solutions into this House. Law Amendments Committee is the place where they can bring those solutions. Law Amendments Committee is the only place in our legislative structure, so I just really would love - you know what? If you have to ring the bells and take a recess, no problem. We won't hold it against you.
+ There are lots of things I'd love to address that came up from the government. I get it. I'm sure it sounds like we're being preachy, but every word we've said in here has been on the substance of this resolution and has stayed on the substance of this resolution and why we think it's important. On this in particular, we're open for another way forward. We're open for another opportunity for the public and for experts to see and understand the legislation that comes before this House, but we don't have it right now.
+[
+Page 586
+]
+ With this amendment, we are asking the government to just pause on this. It's not going to make that big a difference. The committee still exists. The change that is being proposed is that people can't bring amendments. This government doesn't have a track record of accepting those amendments anyway, for better or for worse. It's five minutes of time in a committee that meets a handful of times a year. It's meaningful to the people who come forward, do the work, and bring those amendments. I don't think it costs the government anything to leave this as it is, to show a spirit of compromise and collaboration, and to let the public have their say and offer their expertise, whether that's lived experience, legal experience, or organizational experience, on the legislation that moves through this House.
+ With that, I'd like to move an amendment to Resolution No. 5, which can be found on change sheet NDP-2. Have those sheets been distributed? Can I ask the Pages to distribute those? 
+ While the Pages are distributing them, I'll read it. Essentially what it does is change Public Bills back to Law Amendments Committee: 
+Sections 3, 7, and 9,
+subsections 10(1), (2), (4), and (5)
+ - delete.
+Section 13, Clause 14(a) -
+ delete. 
+Sections 10 and 14 -
+ renumber accordingly.
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Halifax Needham.
+ SUZY HANSEN
+&laquo;
+&raquo;
+ : Speaking to the resolution, I'm going to give folks a little understanding of what Law Amendments Committee is: "After Public Bills have received second reading in the House, the Standing Committee on Law Amendments gives them clause-by-clause consideration and hears representations from any interested persons or organizations."
+ Law Amendments Committee is an opportunity to do our due diligence, listen to the concerns of the people or the pleasure of the bill, and it is also an opportunity to have second or third opinions on what this bill might do for all Nova Scotians. Sometimes it's clarifying information for folks in community in a way that they understand. 
+ In my few years here, I have sat on the Law Amendments Committee. I mentioned that the last time I spoke. I have learned so much from being a part of the Law Amendments Committee. We have heard from multiple stakeholders from different backgrounds and for many different reasons, all because of the bill that was being presented at that time. Folks will travel from across the province - from Yarmouth, from Cape Breton, from Digby, and from everywhere in between - to make sure that their voices were heard. It was an opportunity for folks to really speak their piece for 10 to 15 minutes - sometimes five, depending on how many folks we'd have - to be able to say how they feel about the bill being put forward and the legislation that's being put forward by government.
+[
+Page 587
+]
+ It was another level of accountability and transparency - I spoke about that earlier, about transparency and accountability and how important that is in the work we do - that will help Nova Scotians understand the process of how bills go through legislation and how they go through here in the Legislature.
+[7:45 p.m.]
+ Law Amendments Committee is an opportunity for folks to speak to a bill that has been debated on in this House, give feedback on and recommendations on how to make the bill better - bring it to another level, give suggestions, and maybe any type of oversight, if there might be something that's missing. We have had that, which is why there have been amendments made. Consultation with stakeholders who wouldn't have seen or known about the bill coming forward. Which is why it's so important that Law Amendments Committee was there for those folks, to be able to see the bill in real time and actually put some information forward that we might not know, or we might have missed. Sometimes it's to ask to have more information before passing of the bill.
+ Law Amendments - and this is where my feelings come in - is also an opportunity to hear from communities whose voices have been lost, as a representation of themselves is not always reflected in these halls. I say that because I feel that every day when I'm in here. I'm super-proud to be here, because I know I was elected by the people. But I understand what those lost voices are. I was one of those lost voices at some point.
+ It's a time for folks to come together and have a conversation about their own communities and their own people when we have Law Amendments - marginalized communities who have reached out to their MLAs with no response, trying to navigate the system and not being heard. That is what we see sometimes when we have folks come to Law Amendments. They haven't actually been seen or heard, so they come to express their concern about the legislation that's being put forward.
+ African Nova Scotian communities, who most times when legislation is going through this House, haven't even been consulted, or even given the respect to be heard, with a "we know what's best for you" response. Because we hear it and we're MLAs as well. We know what's best. Indigenous communities who have consistently been left out of this conversation. 
+All in all, the opportunity to have their voices heard here in this House, where the representatives are going to be diminished even more if we continue to change the rules of this House through this resolution. Our amendment is to make sure that their voices continue to be heard, in community and in Law Amendments.
+While people in this province face considerable uncertainty, whether it be housing, cost of living, health care and so much more, it is so disappointing that this government's legislative focus has been on consolidating power and silencing scrutiny, instead of meeting the needs of Nova Scotians. I mentioned that before. I think it's really important for us to understand what our role is here. 
+[
+Page 588
+]
+Instead of putting the government bills that are on the table right now to go through Law Amendments, where folks could show up and speak out for the bills put forward by this government - which by the way, could happen - we've been here and I know that folks have mentioned, it's delaying, it's a delay tactic. Absolutely not - it is not a delay tactic. 
+The government could have pushed their bills straight forward to Law Amendments, because they've already gone through the reading that was necessary. And if they couldn't have, they could have still done that, because it's their choice. The government makes the decisions, so they could have made that decision, and we didn't have to be having these conversations on this resolution in this manner. I want to say that it could have been done at any time - just saying.
+Instead of hearing from Nova Scotians across the province on the bills, having stakeholders and communities speak out about the bill, making recommendations to any of the bills that are already on the table, we are here discussing this resolution and how important it is to continue to have voices in the House that represent all Nova Scotians. 
+ Law Amendments Committee was one of the first times - and some folks are still here - was one of the first times I was able to speak in this House. I was quite nervous when I went forward in Law Amendments, because I was speaking on education. At the time - because I have young children in the education system, and I am so very passionate about it - but at the time I was very upset with the decisions that were being made by that government on the education factor.
+ I'd been in this House multiple times before, all thanks to the Sergeant-at-Arms, whom we see out front here, Mr. Delmore "Buddy" Daye. As a child I sang, and I continue to sing, but as a child I was invited here to perform multiple times. And so, it was always so refreshing to see a strong black man being in this House to give us hope that there is a place for us here.
+ I don't know about you, but if I hadn't seen that, who knows, I may not be in this seat, but I'm pretty sure I probably would be, because I have a number of really good support people. But I will say it's always important to see representation in places and spaces where typically there is none.
+Law Amendments Committee was my first time as a concerned citizen. I was able to speak to the elected officials who would be deciding on a piece of legislation that would affect my children's education. As it was said before, amendments typically aren't passed and the bill goes through. When you think about a majority government, you have the say - we have seen it through the votes just recently. 
+It's not like it's not going to pass. It's not like things aren't going to go through this House, but there are processes in place for a reason. For every single person in this House to be able to say something or speak about or have an opportunity to do that is really important.
+[
+Page 589
+]
+ Rewind back to my advocacy work to talk with MLAs before I went to Law Amendments Committee. The legislation that came forward - I was privileged to know about the bill beforehand because I had been a part of the school board. I had known the bill was coming, and I was able to prepare. I actually spoke to some MLAs, one of them here who I'm grateful gave me the time. Also one of the reasons why I'm sitting in this seat is because they gave me that opportunity to speak about something that was really important to me, and they listened. They actually voted in favour - in the way that I would want it to be voted at the time. Unfortunately, the bill passed because the government was the government at the time, but I respected that because they were speaking for their communities, speaking for the people who actually had concern for that.
+ I want to say I encouraged everybody and mobilized everybody to come together and come to Law Amendments Committee to come and speak. Like I said, fast-forward, went to Law Amendments Committee, had a good experience, was able to speak my piece - super-nervous. It was my time to be able to speak for people in my community who wouldn't have made it into Law Amendments Committee because they don't really trust government, or they don't believe that things are going to - that my voice matters. I felt like at that time that that was what I needed to do, and so I did that.
+ We in this House need to know that there are unintended consequences to limiting debate, to limiting Law Amendments Committee, and to silencing voices of Nova Scotians. Some folks in this room's experience is different from mine. I spoke about that a little while ago. I have come up in this world without the privilege that most of you have, that most of you have been born with. I still don't have that privilege. I wish I did.
+ I also want people to have an understanding of where I come from, because I have an understanding of being seen and not heard - not because adults were in the room but because of the colour of my skin, for my own safety.
+ When I hear that rules are being changed and folks are being limited to express their concerns, express themselves, and present to this government what our people expect of us, I can't help but to be skeptical about the intentions. I asked questions earlier about: Why now? What is the purpose? What is the reasoning? It doesn't have to be done.
+ In my experience trust with government was not something I had. Democracy was definitely not something I had a whole lot of faith in. Some of my experiences are with the relocation of Africville through my mom and my family. It didn't give me hope in the process that I could believe in the government to do the right thing because we have seen and even now we see in our Black communities that we're still being left out of these conversations.
+ Watching communities that are Indigenous and Black being left out of those conversations consistently was not very hopeful to my trust and belief in government, period.
+[
+Page 590
+]
+ Fast-forward to now. Still, we see no promises or commitment to my communities and Indigenous folks; no legislation to help the African Nova Scotian community to become economically prosperous; no legislation on clean water in our communities; no legislation on access to water in our communities; no legislation on land access to our African Nova Scotian Black communities. I could go on and on about the lack of belief in this process.
+ I put forward solutions. Many members have said: Give us a solution, we'll take a look at it. Why don't you come up with a solution? All of these things I believe we could be working collaboratively on. We have talked about it multiple times. We have put forward solutions, suggestions, recommendations, and amendments.
+ I want to say, before it gets said - I have to keep a room - I want to say that, yes, the government passed my amendment on the Environmental Racism Panel - and I want to say for the record, I have requested an update and received huge walls of barriers by all departments on getting the report back for the Environmental Racism Panel. I want to say this: The reason why it was passed is because I spoke loudly to the minister and to the Premier. 
+ Folks in here who aren't very aware of the process and how things go, I want you to understand that the reason it happened was because I literally walked across the floor to have a conversation with them and to point out the injustices and the inequities of why the amendment needed to be passed. I want folks to understand that, because it will be brought up, but I need you to understand the take on it. Yes, I'm truly appreciative that this happened. Yes, we need environmental racism panels. We need to have the report done so we can actually have a better grasp of what's happening across the province. The change was made, and it was more of a compromise. I would say that for many reasons I'm thankful yet not moved by that action. 
+ I want to be clear - and I'm not going to keep us here for too long - I want to be clear that Law Amendments is a moment. It's our moment to do our due diligence. It's our moment to listen to the people. It's our moment to literally hear from stakeholders, smart people who know more than we do on what we're putting forward. There are lots of times that mistakes have been made. We have discussed a number of pieces of legislation that have been pulled back or amended because of the mistakes that were made. That doesn't mean we can't continue to do that. It means that we need to listen and do the right thing and continue these conversations with community and stakeholders.
+ We need to also face the people we serve and stand by our decisions. If what we put forward as legislation is great and amazing and perfect, then we should stand by our decisions as government on the pieces of legislation that are put forward and face the people who you're going to affect the most: Nova Scotians. If the legislation is good, then you have nothing to worry about. You should feel good about it, but to not let folks have a say on the legislation is just plain wrong. 
+[
+Page 591
+]
+ I want to leave folks with a few things. I'll tell you this is how I do my work. I govern with purpose. I work for the people who have elected me to be in this seat. I understand that it is not an easy job. Some folks are here for the first time, and it will be a rough road, but know that if you truly care about your community and the people you serve, this will not be something that will be taxing on you. You will be doing the right thing at all times because it feels right. 
+ Decisions that impact the lives of the people we serve are done right here in this House. When we put forward legislation, these are decisions that will impact Nova Scotians. If the legislation that you feel is great and perfect for Nova Scotians - then Law Amendments Committee should just be a walk in the park. It should be a time where you hear from folks about the amazing things or things that could be done differently. The things that we do here should be meaningful for the people. The public has its say, so let the people speak. 
+ We in the Nova Scotia NDP have made our points regarding our opposition to this Resolution No. 5 and are providing amendments. Our arguments have been thoughtful and substantive. We are not going to belabour the points. We want you to understand that this is what our constituents expect of us. 
+THE SPEAKER
+&laquo;
+&raquo;
+ : The honourable member for Sackville-Cobequid.
+ PAUL WOZNEY
+&laquo;
+&raquo;
+ : I'm speaking in favour of this amendment and I want to talk a little bit about why. I got interested in the question of where Law Amendments first arose in our history. How long is this practice? It's worth asking questions. Is this an idea whose time has come? Has this always been a feature? Do we just do this because we've always done it the same way? I talked to the good folks at the Legislative Library. The first reference that they can find in Hansard is from 1881. I'll read from that. It says: 
+ The Committee on Law Amendments had before them when it was under consideration representatives not only of the miners but also of the mine owners, and after the most careful attention had recommended to the House, and the House had adopted certain amendments to the present Mining Act, which embodied all that had been agreed to between the respective representatives.
+[8:00 p.m.]
+ Lots of R words there. This is the first time that we have a reference to this committee, and the broader context of this is that legislation was being changed. It wasn't a new law. It was an existing law concerning mining in Nova Scotia, and this committee turned its attention to input not only from mine owners but also from the miners who were doing the work. Ultimately, the House stood behind the changes recommended as a result of hearing fulsome perspective. This was new. It was novel. 
+[
+Page 592
+]
+I have it from the Legislative Library that prior to this, the Law Amendments Committee was not comprised of people giving public input. It was largely made up of members of the House who were legal practitioners, and they would huddle up together and go over the legislation with a fine-tooth comb and decide whether or not the wording was in order. 
+We have this committee, and the spirit of the committee is to empower Nova Scotians who have valuable perspectives to offer about how legislation can be better. 
+Earlier in the day, we heard individuals on the government side remark how they're open to suggestions. If productive suggestions can be made about how things can be better, they're open to listen. Ultimately, that's what this committee is about, and I want to look at three examples of where this committee has had that impact. Has this committee become stale? Is it failing to yield the kind of feedback that helps governments deliver better, more effective, good-for-Nova Scotia legislation? 
+I have three examples I want to share. First is from October 2023. Bill No. 329 was put forward by the last iteration of the current government. Just a bit of background here. This law was being debated at a time when wildfires across Nova Scotia - but particularly in the communities of Lucasville, Upper Hammonds Plains, and Tantallon - had devastated the area. Close to 900 homes had burned to the ground. A number of businesses had burned to the ground. 
+As a matter of fact, one of the businesses was owned by an individual who was here and recognized with a member statement the other day. The government - I don't think, with any intent of malice - was moving ahead with this legislation. Unbeknownst to it, had the legislation as written passed, it would have further devastated businesses like the Moulding Warehouse that was here the other day. There were a couple other businesses that were in the same boat financially. The legislation would have further disadvantaged already devastated business owners and made it very difficult for them to recover under this new law. 
+Law Amendments gave opportunity for those first voices to come into the People's House. They didn't have rocks to throw at the government based on the colour of the lawn sign. They were concerned with the law, and they were concerned about the impact that the law would have for them and for others like them in the future if the government didn't turn its mind to a change that would benefit them. To its credit, the government of the day heard that input, the specific amendments suggested by this input were adopted in the legislation, and that concern was remedied, and people who were looking at already very serious harm were not further disadvantaged. That was a good thing. 
+Another example I want to look at in the not-too-distant past comes from the dark days when a very tall, angry man was Premier. There were lots of pieces of legislation in this House about education. One of those pieces of legislation was Bill No. 72. Bill No. 72 is the bill - for a reference for those who maybe don't remember that bill - that terminated anglophone schoolboards. That was the bill that de-unionized principals and redefined them as managers in law and a number of other items.
+[
+Page 593
+]
+ During Law Amendments Committee, Dr. Cynthia Bruce, a noted activist within the disability community and faculty member at Acadia University, came to speak at the Law Amendments Committee with great haste. She actually arrived - the time to speak was supressed by the government of the day - and she wasn't able to procure an opportunity to speak. 
+ I happened to be registered to speak on that day and I ceded my time to Dr. Cynthia Bruce to deliver testimony to Bill No. 72. On that day, Dr. Bruce's expert, first-voice testimony as a member of the disability community changed the mind of the government, to be able to preserve representation for the disability community under the proposed legislation. The government of the day relented and heard that. That was a good thing.
+ I have a couple of other examples that I could turn to, but suffice it to say that the Law Amendments Committee isn't just good for the Opposition. The Law Amendments Committee is good for governments. It's good for governments that are New Democratic, it's good for governments that are Progressive Conservative, it's good for governments that are Liberal. It arms them with insight and input that they need to make sure that laws don't hurt - that laws actually help.
+ These concrete examples remind us of the value of the work of this committee. So again, our amendment is not about filibustering. We've heard the government say, Give us some good ideas and some food for thought and we'll entertain it.
+ This amendment would preserve the law amendments process as currently constituted. Speaker, if I may, just before I close, this amendment in no way precludes this House from having further conversation about how the Law Amendments Committee works. The previous speaker from the Opposition indicated that this is all we have. There are better ways that we don't currently have but it's what we have and to lose it would be a shame.
+ By supporting this amendment, it doesn't thwart the government's overall purpose or objective in terms of the original resolution. It preserves the first-voice opportunity of Nova Scotians to speak to legislation, and it affords us all a wide-open horizon, as members of this House, to have more fulsome conversation and collaboration about how the Law Amendments Committee might be an even more meaningful process, for both the people of Nova Scotia but also for government.
+ With that, Speaker, I thank you for this time and I say again that I will vote in favour of this amendment to preserve the Law Amendments Committee.
+THE SPEAKER
+&laquo;
+&raquo;
+ : Seeing no more speakers, is the House ready for the question?
+ There has been a request for a recorded vote.
+[
+Page 594
+]
+----- lines 2797-2917
+Hon. Derek Mombourquette
+Hon. John Lohr
+Hon. Iain Rankin
+Hon. Brendan Maguire
+Elizabeth Smith-McCrossin
+Hon. Barbara Adams
+Paul Wozney
+Hon. Michelle Thompson
+Suzy Hansen
+Hon. Fred Tilley
+Kendra Coombes
+Hon. Dave Ritcey
+Krista Gallagher
+Hon. Twila Grosse
+Rod Wilson
+Tom Taggart
+Lina Hamid
+Hon. Brad Johns
+Adegoke Fadare
+Hon. Susan Corkum-Greek
+Hon. Leah Martin
+Chris Palmer
+Melissa Sheehy-Richard
+Hon. Brian Wong
+John A. MacDonald
+John White
+Brad McGowan
+Kyle MacQuarrie
+Tim Outhit
+Rick Burns
+Julie Vanexan
+Dianne Timmins
+David Bowlby
+Nick Hilton
+Hon. Becky Druhan
+Hon. Timothy Halman
+Hon. Jill Balser
+Hon. Colton LeBlanc
+Hon. Kent Smith
+Hon. Tory Rushton
+Hon. Trevor Boudreau
+Hon. Greg Morrow
+Ryan Robicheau
+Damian Stoilov
+Danny MacGillivray
+[
+Page 595
+]
+[8:15 p.m.]
+THE CLERK
+&laquo;
+&raquo;
+ : For, 12. Against, 40. 
+THE SPEAKER
+&laquo;
+&raquo;
+ : The amendment is defeated.
+We will now revert to debate on the main motion. 
+I'm seeing no speakers. 
+Is the House ready for the question? 
+There has been a request for a recorded vote.
+Ring the bells. Call in the members.
+[8:16 p.m.]
+[The Division bells were rung.]
+THE SPEAKER
+&laquo;
+&raquo;
+ : The Clerk will conduct a recorded vote.
+[The Clerk called the roll.]
+[8:17 p.m.]
+&nbsp; 
+YEAS
+NAYS
+Hon. Brian Comer
+Claudia Chender
+Hon. Nolan Young
+Susan Leblanc
+Hon. Kim Masland
+Lisa Lachance
+Hon. John Lohr
+Hon. Derek Mombourquette
+Hon. Brendan Maguire
+Hon. Iain Rankin
+Hon. Barbara Adams
+Elizabeth Smith-McCrossin
+Hon. Michelle Thompson
+Paul Wozney
+Hon. Fred Tilley
+Suzie Hansen
+Hon. Dave Ritcey
+Kendra Coombes
+Hon. Twila Grosse
+Krista Gallagher
+Tom Taggart
+Rod Wilson
+Hon. Brad Johns
+Lina Hamid
+Marco MacLeod
+Adegoke Fadare
+Hon. Susan Corkum-Greek
+Hon. Leah Martin
+Chris Palmer
+Melissa Sheehy-Richard
+Hon. Brian Wong
+John A. MacDonald
+John White
+Brad McGowan
+Kyle MacQuarrie
+Tim Outhit
+Rick Burns
+Julie Vanexan
+Diane Timmins
+David Bowlby
+Nick Hilton
+Hon. Becky Druhan
+Hon. Timothy Halman
+Hon. Jill Balser
+Hon. Colton LeBlanc
+Hon. Kent Smith
+Hon. Tory Rushton
+Hon. Trevor Boudreau

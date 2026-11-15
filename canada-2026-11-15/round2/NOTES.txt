@@ -1,0 +1,17 @@
+1 hn170921.pdf: status 200, 674049 bytes, from archive data/raw/2026-11-11/prov-nt_hansard-nt-2017-09-21.json.gz, text 155285 chars
+1 hn230330.pdf: status 200, 844634 bytes, from archive data/raw/2026-11-11/prov-nt_hansard-nt-2023-03-30.json.gz, text 251227 chars
+1 hn160623.pdf: status 200, 1044300 bytes, from archive data/raw/2026-11-11/prov-nt_hansard-nt-2016-06-23.json.gz, text 361378 chars
+1 hn141017.pdf: no exception but 0 bytes returned (empty body), from live https://www.ntlegislativeassembly.ca/sites/default/files/legacy/hn141017.pdf, text 0 chars
+2 32-1-252.pdf (2010-11-08): 322098 bytes from archive data/raw/2026-11-10/prov-yt-speeches_hansard-yt-yt-32-1-2010-11-08.json.gz, text 175634 chars
+2 33-1-085.pdf (2013-04-18): 630478 bytes from archive data/raw/2026-11-10/prov-yt-speeches_hansard-yt-yt-33-1-2013-04-18.json.gz, text 585331 chars
+2 34-2-091.pdf (2018-10-01): 779006 bytes from archive data/raw/2026-11-10/prov-yt-speeches_hansard-yt-yt-34-2-2018-10-01.json.gz, text 216198 chars
+3 ns house_11nov01: status 200, 403164 bytes, from archive data/raw/2026-11-12/prov-ns_hansard-ns-ns-61-3-2011-11-01.json.gz
+4 nu 2025-02-28: 696917 bytes from archive data/raw/2026-11-11/prov-nu_hansard-nu-2025-02-28.json.gz, text 121050 chars
+4 nu 2026-03-05: 315368 bytes from archive data/raw/2026-11-11/prov-nu_hansard-nu-2026-03-05.json.gz, text 4950 chars
+5 nt-19-1-2019-12-12-1: source https://www.ntlegislativeassembly.ca/sites/default/files/legacy/hn191212.pdf; from archive data/raw/2026-11-12/prov-nt_hansard-nt-2019-12-12.json.gz; 0 division block(s)
+5 nt-19-2-2022-03-28-1: source https://www.ntlegislativeassembly.ca/sites/default/files/legacy/hn220328.pdf; from archive data/raw/2026-11-12/prov-nt_hansard-nt-2022-03-28.json.gz; 0 division block(s)
+5 nt-19-2-2022-10-18-1: source https://www.ntlegislativeassembly.ca/sites/default/files/legacy/hn221018.pdf; from archive data/raw/2026-11-12/prov-nt_hansard-nt-2022-10-18.json.gz; 0 division block(s)
+5 nt-20-1-2024-02-28-4: source https://www.ntlegislativeassembly.ca/sites/default/files/legacy/hn240228.pdf; from archive data/raw/2026-11-12/prov-nt_vp-nt-2024-02-28.json.gz; 0 division block(s)
+5 sk-29-4-2024-03-28-1: source https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/29L4S/240328Minutes.pdf; from live https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/29L4S/240328Minutes.pdf; 1 division block(s)
+5 ns-65-1-2025-02-26-3: source https://nslegislature.ca/legislative-business/hansard-debates/assembly-65-session-1/house_25feb26; from archive data/raw/2026-11-12/prov-ns_hansard-ns-ns-65-1-2025-02-26.json.gz; 0 division block(s)
+5 block counts: nt-19-1-2019-12-12-1 1, nt-19-2-2022-03-28-1 9, nt-19-2-2022-10-18-1 20, nt-20-1-2024-02-28-4 redone from the Hansard (the V&P archive for that day has no text layer), sk-29-4-2024-03-28-1 1 (Minutes PDF, live), ns-65-1-2025-02-26-3 10

@@ -1,0 +1,1106 @@
+division nt-19-2-2022-03-28-1
+date 2022-03-28
+source https://www.ntlegislativeassembly.ca/sites/default/files/legacy/hn220328.pdf
+from archive data/raw/2026-11-12/prov-nt_hansard-nt-2022-03-28.json.gz
+stored: yeas 14 nays 1 abst 0
+tally_note Yea: 11 name(s) read, 14 printed
+question BILL 49: SUPPLEMENTARY APPROPRIATION ACT (INFRASTRUCTURE EXPENDITURES), NO. 3, 2021-2022
+
+----- lines 212-332
+ 
+THIRD READING OF BILLS ............................................................................................................................ 4104 
+ 
+Bill 37 – An Act to Amend the Access to Information and Protection of Privacy Act .................................... 4104 
+=====PAGE
+ 
+ 
+ii 
+Bill 38 – Miscellaneous Statute Law Amendment Act, 2021 ........................................................................ 4105 
+ 
+Bill 49 – Supplementary Appropriation Act (Infrastructure Expenditures), No. 3, 2021-2022 ...................... 4106 
+ 
+Bill 50 – Supplementary Appropriation Act (Operations Expenditures), No. 3, 2021-2022 .......................... 4107 
+ 
+ORDERS OF THE DAY .................................................................................................................................... 4108 
+ 
+ 
+=====PAGE
+ 
+March 28, 2022 NORTHWEST TERRITORIES HANSARD Page 4061 
+ 
+YELLOWKNIFE, NORTHWEST TERRITORIES 
+Monday, March 28, 2022 
+Members Present 
+Hon. Diane Archie, Hon. Frederick Blake Jr., Hon. Paulie Chinna, Ms. Cleveland  (remote), Hon. Caroline 
+Cochrane, Mr. Edjericon, Hon. Julie Green, Mr. Johnson, Ms. Martselos, Ms. Nokleby, Mr. O'Reilly, Ms. Semmler 
+(remote), Hon. R.J. Simpson, Mr. Rocky Simpson, Hon. Shane Thompson, Hon. Caroline Wawzonek (remote).  
+ 
+ The House met at 1:32 p.m.  
+Prayer 
+---Prayer 
+SPEAKER (Hon. Frederick Blake Jr.):  Good 
+afternoon, Members, and welcome back to the 
+Assembly. I hope that it was a productive March 
+Break - speaking with constituents, spending time 
+with family and friends, and getting out on the land 
+to start of spring in the North.  
+Members will note some  changes in the legislative 
+Chamber. Today, the Legislative Assembly will host 
+its first hybrid sitting, with Members participating 
+remotely.  
+Pursuant to Rule 10.1(2)(b) I have, at their request, 
+allowed the following Members to participate in part 
+of this sitting remotely:  
+- Member for Inuvik Twin Lakes. 
+- Member for Kam Lake. 
+- Honourable Member for Yellowknife South. 
+Pursuant to Rule 10.2, these Members will be 
+counted for the purpose of determining quorum, are 
+considered to be in attendance, and may vote on any 
+matter in which they are entitled to vote as though 
+they were participating in person.  
+For those Members attending in person and visitors 
+in the gallery, you will be required to use a headset 
+on channel 2 to hear Members who are participating 
+remotely. Without a headset, you will not be able to 
+hear these Members.  
+Also for Members in attendance, pursuant to Rule 
+10.3(2), all votes on readings of bills and any other 
+motion that requires notice will be conducted as 
+recorded votes.  
+Members, our first h ybrid sitting will be a challenge 
+but I know you're up to it. Members have a busy and 
+full week of work ahead of them with important 
+matters before you. This work must be done.  
+I ask that today, and every day, Members exercise 
+patience as well as resolve any technical issues that 
+arise. Also, it is more important than ever that we talk 
+slowly and wait for your microphone to turn on. And 
+if you do not, the interpreters or those ap pearing 
+remotely will not hear you.  
+As always, I expect the respect and courtesy shown 
+to each other will continue throughout this hybrid 
+sitting. Thank you, Members.  
+Ministers' statements. Honourable Premier. 
+Ministers’ Statements 
+MINISTER’S STATEMENT 232-19(2): 
+ARCTIC SOVEREIGNTY  
+HON. CAROLINE COCHRANE: Mr. Speaker, the 
+current invasion of Ukraine by Russia is a stark 
+reminder of the importance of Arctic sovereignty. We 
+share a unique border with Russia - the Arctic 
+Ocean. As the Arctic takes a more predominant role 
+on the international stage, we want to ensure that the 
+needs of Northerners remain a priority for Canada. It 
+also means that the aspirations of Northerners be 
+given appropriate attention and that we eliminate the 
+gaps between northern and southern Canadians. 
+Mr. Speaker, Russia has broad interests in the 
+Arctic, including advancing a claim under the United 
+Nations Convention on the Law of the Sea that 
+comes to the edge of Canada's 370 -kilometer 
+exclusive coastal economic zone off the coast of  
+Northwest Territories, Yukon and Nunavut. Canada 
+has also submitted a claim.  
+Territorial Premiers recently wrote to Prime Minister 
+Justin Trudeau and the Council of Federation Chair, 
+BC Premier John Horgan, to convene urgent 
+discussions on Arctic soverei gnty and security. We 
+believe that this issue needs to be a priority for all 
+Canadians moving forward. I will be tabling both of 
+those letters later today. 
+Earlier this month, I attended a confidential briefing 
+with officials at the highest level of milita ry, security, 
+and intelligence branches of the federal government. 
+I've also met with Anita Anand, the Minister of 
+National Defence, and Dan Vandal, the Minister of 
+Northern Affairs, to discuss Arctic sovereignty and 
+security and how we can work closer tog ether 
+moving forward. 
+=====PAGE
+ 
+ 
+Page 4062 NORTHWEST TERRITORIES HANSARD  March 28, 2022 
+ 
+The strategic importance of the Arctic has been 
+increasing due to climate change and the opening of 
+Arctic waters, as well as the wealth of resources that 
+the Arctic holds, Mr. Speaker. This heightened 
+interest is not only from Russia  but other world 
+powers, like China, the United States, and other 
+----- lines 2388-2508
+Bill 39: An Act to Amend the Post -Secondary 
+Education Act.  
+Bill 39 received second reading in the Legislative 
+Assembly on November 25th, 20 21, and was 
+referred to the Standing Committee on Social 
+Development for review. On March 24th, 2022, the 
+standing committee held a public hearing with the 
+Minister of Education, Culture and Employment, and 
+completed its clause-by-clause review of the bill.  
+Mr. Speaker, the committee reports that Bill 39: An 
+Act to Amend the Post -Secondary Education Act is 
+ready for consideration in Committee of the Whole 
+as amended and reprinted. Thank you, Mr. Speaker.  
+MR. SPEAKER: Thank you, Member for Kam Lake. 
+Reports of committees on the review of bills. 
+Member for Kam Lake.  
+BILL 40: 
+AN ACT TO AMEND THE MEDICAL 
+PROFESSIONS ACT 
+MS. CLEVELAND:  Thank you very much, Mr. 
+Speaker. Your committee would like to report on its 
+consideration of Bill 40: An Act to Amend the Medical 
+Profession Act.  
+Bill 40 received second reading in the Legislative 
+Assembly on November 26th, 2021, and was 
+referred to the Standing Committee on Social 
+Development for review. Near the end of the 
+Committee's review period, the Government of the 
+Northwest Territories' Department of Health and 
+Social Services identified issues with the bill that 
+could require substantial amendments. The 
+committee is willing to work collaboratively with the 
+Minister of Health and Social Services to try to make 
+improvements to the bill.  
+Therefore, Mr. Speaker, in accordance with Rule 
+8.3(2) of the Rules of the Legislative Assembly of the 
+Northwest Territories, I move, seconded by the 
+honourable Member for Great Slave, that the review 
+period for Bill 40: An Act to Amend the Medical 
+Profession Act, be extended to May 27, 2022. Thank 
+you, Mr. Speaker.  
+MR. SPEAKER: Thank you, Member for Kam Lake. 
+The motion is in order. To the motion? Oh, Member 
+for Frame Lake.  
+MR. O'REILLY: Merci, Monsieur le President. I want 
+to put it on the record that I support this extension. I 
+believe that, as I understand it, the department 
+requested this extension and it will also give the 
+department more time to go back and work with the 
+professional associations representing some of the 
+medical professions that have expressed a number 
+of concerns as there's work to be done with the 
+committee, but the department also has a lot of work 
+to do, I believe, with medical professionals, and I look 
+forward to the results of those consultations. Mahsi, 
+Mr. Speaker.  
+MR. SPEAKER:  Thank you, Member for Frame 
+Lake. The motion is in order. To the motion?  
+SOME HON. MEMBERS: Question. 
+MR. SPEAKER: Question has been called. All those 
+in favour? All those opposed? Any abstentions? The 
+motion is carried.  
+---Carried  
+=====PAGE
+ 
+March 28, 2022 NORTHWEST TERRITORIES HANSARD Page 4081 
+ 
+The Standing Committee on Social Development's 
+review of Bill 40: An Act to Amend the Medical 
+Professions Act is extended to May 27th, 2022.  
+Report of committees on the review of bills. Member 
+for Kam Lake  
+BILL 41: 
+JUSTICE ADMINISTRATION STATUTES 
+AMENDMENT ACT 
+MS. CLEVELAND:  Thank you, Mr. Speaker. Mr. 
+Speaker, your committee would like to report on its 
+consideration of Bill 41: Justice Administration 
+Statutes Amendment Act.  
+Bill 41 received second reading in the L egislative 
+Assembly on December 7th, 2021, and was referred 
+to the Standing Committee on Social Development. 
+On March 24th, 2022, the standing committee held a 
+public hearing with the Minister of Justice and 
+completed its clause-by-clause review of the bill. 
+Mr. Speaker, the committee reports that Bill 41: 
+Justice Administration Statutes Amendment Act is 
+ready for consideration in Committee of the Whole. 
+Thank you, Mr. Speaker.  
+MR. SPEAKER: Thank you, Member for Kam Lake. 
+Reports of committees on the review of the bills. 
+Reports of the standing and special committees. 
+Tabling of documents. Honourable Premier.  
+Tabling of Documents 
+TABLED DOCUMENT 598-19(2): 
+LETTER TO PRIME MINISTER FROM NORTHER 
+PREMIERS DATED MARCH 2, 2022 REGARDING 
+ARCTIC SECURITY 
+TABLED DOCUMENT 599-19(2): 
+LETTER TO CHAIR, COUNCIL OF THE 
+FEDERATION FROM NORTHERN PREMIERS 
+DATED MARCH 3, 2022 REGARDING ARCTIC 
+SECURITY 
+HON. CAROLINE COCHRANE: Mr. Speaker, I wish 
+to table the following two documents:  
+The letter to Prime Minister from Northern Premiers 
+dated March 2nd, 2022, regarding Arctic Security; 
+and the letter to Chair of the Council of the 
+Federation from the Northern Premiers dated March 
+3rd, 2022 regarding Arctic Securi ty. Thank you, Mr. 
+Speaker.  
+MR. SPEAKER:  Thank you, Honourable Premier. 
+Tabling of documents. Minister responsible for 
+Education, Culture and Employment.  
+TABLED DOCUMENT 600-19(2): 
+PLAIN LANGUARGE SUMMARY FOR BILL 47: AN 
+ACT TO AMEND THE EMPLOYMENT 
+STANDARDS ACT, NO. 2 
+TABLED DOCUMENT 601-19(2): 
+FOLLOW-UP LETTER FOR ORAL QUESTION 
+974-19(2):POLICING 
+----- lines 2638-2758
+honourable Member for Range Lake, that Bill 49: 
+Supplementary Appropriation Act (Infrastructure 
+Expenditures), No. 3, 2021 -2022 be read for the 
+second time.  
+This bill makes supplementary appropriations for the 
+infrastructure expenditures of the Government of the 
+Northwest Territories for the 2021 -2022 fiscal year. 
+Thank you, Mr. Speaker.  
+MR. SPEAKER: Sorry, Minister. Please, we're doing 
+the first reading of bills. I believe you had another 
+=====PAGE
+ 
+March 28, 2022 NORTHWEST TERRITORIES HANSARD Page 4083 
+ 
+first reading of bills. I know it's Monday, but... oh,  
+you're on mute.  
+BILL 50: 
+SUPPLEMENTARY APPROPRIATION ACT 
+(OPERATIONS EXPENDITURES), NO. 3, 2021-
+2022 
+HON. CAROLINE WAWZONEK: I'm not on mute on 
+my end, Mr. Speaker, but I do apologize. It does 
+seem that I have a number of things in front of me 
+and people are buzzing me actively to tell me that 
+I've done this incorrectly.  
+So Mr. Speaker, I do have another first reading of 
+bills here. It is the Bill 50 , Supplementary 
+Appropriation Act (Operations Expenditures), No. 3, 
+2021-2022 that would also be read for the first time. 
+Thank you, Mr. Speaker.  
+MR. SPEAKER:  Thank you, Minister. Pursuant to 
+Rule 8.2(3), Bill 50 , Supplementary Appropriation 
+Act (Operations Expenditures), No. 3, 2021 -2022 
+has been presented, deemed read for th e first time, 
+and is ready for second reading.  
+First reading of bills. Second reading of bills. One 
+second. Minister responsible for Finance.  
+Second Reading of Bills 
+BILL 49: 
+SUPPLEMENTARY APPROPRIATION ACT 
+(INFRASTRUCTURE EXPENDITURES), NO. 3, 
+2021-2022, 
+CARRIED 
+HON. CAROLINE WAWZONEK:  Thank you, Mr. 
+Speaker. Mr. Speaker, I'm hoping very much that I 
+have the right bill in front of me.  
+I am seeking to move, seconded by the honourable 
+Member from Range Lake, that Bill 49, 
+Supplementary Appropriation Act ( Infrastructure 
+Expenditures), No. 3, 2021 -2022 be read for the 
+second time.  
+This bill would make supplementary appropriations 
+for the infrastructure expenditures for the 
+Government of the Northwest Territories for 
+2021-2022 fiscal year. Thank you, Mr. Speaker.  
+MR. SPEAKER:  The motion is in order. To the 
+motion? No, that is bill -- to the principle of the bill? 
+Sorry, to the principle of the bill?  
+SOME HON. MEMBERS: Question. 
+MR. SPEAKER: Question has been called. All those 
+in favour?  
+Sorry about that, colleagues. All our votes have got 
+to be recorded -- oh, when the clerk calls on you, 
+please state whether you are against or abstain or in 
+favour of the motion. The motion is in order. All those 
+in favour? 
+RECORDED VOTE  
+CLERK OF THE HOUSE (Mr. Tim Mercer): The 
+Member for Yellowknife South, please indicate how 
+you wish to vote.  
+The Member has indicated in favour of second 
+reading of the bill. The Member for Inuvik Twin 
+Lakes.  
+MS. SEMMLER: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member has indicated she votes in favour of the 
+bill -- second reading of the bill.  
+The Member for Kam Lake. She wishes to vote in 
+favour of the bill -- of second reading of the bill.  
+The Honourable M ember for Range Lake. The 
+Member has indicated she votes in favour of second 
+reading of the bill.  
+The honourable Member for Yellowknife Centre.  
+HON. JULIE GREEN: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  
+Member has indicated she votes in favour of second 
+reading of the bill. The Member for Great Slave.  
+MS. NOKLEBY: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member has indicated she votes in favour of second 
+reading of the bill. The Member for Hay River South.  
+MR. ROCKY SIMPSON: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member has indicated he votes in favour of the bill. 
+The Member for Yellowknife North.  
+MR. JOHNSON: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member indicates he votes in favour of second 
+reading of the bill. The Member for Tu 
+Nedhe-Wiilideh.  
+MR. EDJERICON: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member has indicated he votes in favour of second 
+reading of the bill. The Member for Nahendeh.  
+HON. SHANE THOMPSON: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member's indicated he votes in favour of second 
+reading of the bill. The Member for Sahtu.  
+=====PAGE
+ 
+ 
+Page 4084 NORTHWEST TERRITORIES HANSARD  March 28, 2022 
+ 
+HON. PAULIE CHINNA: In favour. Thank you.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member has indicated she votes in favour of second 
+reading of the bill. The honourable Member for Inuvik 
+Boot Lake.  
+HON. DIANE ARCHIE: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member has voted she indicates that she votes in 
+----- lines 2759-2879
+favour of second reading of the bill. The honourable 
+Member for Hay River North.  
+HON. R.J. SIMPSON: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member has indicated he votes in favour of second 
+reading of the bill. The honourable Member for 
+Thebacha.  
+MS. MARTSELOS: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer): The 
+Member has indicated she votes in favour of second 
+reading of the bill. The Member for Frame Lake.  
+MR. O'REILLY: Against.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member has indicated he votes against the 
+bill -- second reading of the bill.  
+MR. SPEAKER: The results of the recorded vote, 14 
+in favour, one opposed, zero abstentions. The 
+motion is carried.  
+---Carried 
+Okay. Second reading of bills. Minister responsible 
+for Education, Culture and Employment  
+BILL 47: 
+AN ACT TO AMEND THE EMPLOYMENT 
+STANDARDS ACT, NO. 2, 
+CARRIED 
+HON. R.J. SIMPSON:  Mr. Speaker, I move, 
+seconded by the honourable Member for Inuvik Boot 
+Lake, that Bill 47, An Act to Amend the Employment 
+Standards Act, No. 2, be read for the second time.  
+This bill amends the Employmen t Standards Act to 
+create a new statutory holiday which will fall on 
+September 30th each year to be known as the 
+National Day for Truth and Reconciliation. This bill 
+also includes consequential amendments to the 
+Interpretation Act and the public service ho lidays 
+order made under the Public Service Act. Thank you, 
+Mr. Speaker.  
+MR. SPEAKER: Thank you, Minister. The motion is 
+in order. To the principle of the bill?  
+SOME HON. MEMBERS: Question. 
+MR. SPEAKER:  Question has been called. 
+Remember, pursuant to Rule  10.3(1), a recorded 
+vote is required. The clerk shall call on each Member 
+by riding name to cast their vote, starting with the 
+mover; those participating remotely and those 
+participating in a Chamber in order of their seats. 
+When the clerk calls on you, p lease state whether 
+you are against or abstain or in favour for second 
+reading.  
+RECORDED VOTE 
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+honourable Member for Hay River North.  
+HON. R.J. SIMPSON: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Kam Lake.  
+MS. CLEVELAND: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member's indicated she votes in favour of second 
+reading of the bill. The Member for Inuvik Twin 
+Lakes.  
+MS. SEMMLER: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member has indicated she votes in favour of second 
+reading of the bill. The Member for Yellowknife 
+South.  
+HON. CAROLINE WAWZONEK: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member's indicated she votes in favour of second 
+reading of the bil l. The Member for Hay River -- my 
+apologies, the Member for Thebacha.  
+MS. MARTSELOS: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member indicates she votes in favour of second 
+reading of the bill. The Member for Frame Lake.  
+MR. O'REILLY: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member indicates he votes in favour of second 
+reading of the bill. The Member for Range Lake.  
+HON. CAROLINE COCHRANE: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member vote -- indicates she votes in favour of 
+second reading of the bill. The honourable Member 
+for Yellowknife Centre.  
+HON. JULIE GREEN: In favour.  
+=====PAGE
+ 
+March 28, 2022 NORTHWEST TERRITORIES HANSARD Page 4085 
+ 
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member indicates she votes in favour of second 
+reading of the bill. The Member for Great Slave.  
+MS. NOKLEBY: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Hay River South.  
+MR. ROCKY SIMPSON: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Yellowknife North.  
+MR. JOHNSON: In favour.  
+CLERK OF THE  HOUSE (Mr. Tim Mercer):  The 
+Member for Tu Nedhe-Wiilideh.  
+MR. EDJERICON: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Nahendeh.  
+HON. SHANE THOMPSON: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Sahtu.  
+HON. PAULIE CHINNA: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Inuvik Boot Lake.  
+HON. DIANE ARCHIE: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  
+MR. SPEAKER: Results of the recorded vote: 15 in 
+favour, zero opposed, zero abstentions. The moti on 
+is carried.  
+---Carried  
+Minister responsible for Finance  
+BILL 50: 
+SUPPLEMENTARY APPROPRIATION ACT 
+(OPERATIONS EXPENDITURES), NO. 3, 2021-
+2022, 
+CARRIED 
+----- lines 2891-3011
+in order. To the principle of the bill. Oh, Member for 
+Thebacha.  
+MS. MARTSELOS: Thank you, Mr. Speaker. I will 
+be voting against this Supplementary Estimate 
+(Operations Expenditures), No. 3, 2021-2022.  
+Mr. Speaker, for our government to not continue 
+supporting small airlines during an extremely volatile 
+financial situation is not okay. D uring the pandemic, 
+we provided financial aid to businesses to help them 
+stay afloat and not go out of business. But for many 
+of these businesses, they are not out of the woods 
+yet. Many of them are still struggling to get back on 
+their feet to try and level out again. Most businesses 
+have gone further and further into debt during this 
+pandemic so it will be a while before they are in the 
+black in again with their financials. Our government 
+must continue helping businesses until they are 
+financially fit to continue doing so on their own.  
+Mr. Speaker, Fort Smith, like many communities in 
+the Northwest Territories, only has one airline 
+operating full time in our regions. My community 
+depends heavily on the existence of our airline for 
+many reasons. The busine ss I am talking about is 
+locally-owned where the owners are actually living in 
+the community. In addition, this airline has to pay for 
+several financial commitments that are mandated by 
+Transport Canada be done on their planes. Those 
+costs all add up to in excess of $500,000 US.  
+For airline businesses, the level of business they get 
+is different every month and every season. Some 
+months are good. Some months are bad. So to say 
+that overall they make too much money to qualify for 
+financial aid is not all right. Our government is no t 
+looking at the big picture when it comes to financial 
+aid for businesses.  
+To only look at one small financial snapshot during a 
+particular timeframe is not the right way to be 
+approaching this. No business has made too much 
+money during this pandemic so  to state that is 
+patently false.  
+Mr. Speaker, for these reasons, I cannot support the 
+supplementary appropriation. Thank you, Mr. 
+Speaker.  
+MR. SPEAKER: Thank you, Member for Thebacha. 
+To the principle of the bill?  
+SOME HON. MEMBERS: Question. 
+MR. SPEAK ER: Question has been called. 
+Members, pursuant to Rule 10.3(1), a recorded vote 
+is required. The clerk shall call on each Member by 
+riding name to cast their vote, starting with the 
+mover; those participating remotely and those 
+participating in the Chambe r in the order of their 
+seats. When the clerk calls on you, please state 
+=====PAGE
+ 
+ 
+Page 4086 NORTHWEST TERRITORIES HANSARD  March 28, 2022 
+ 
+whether you are for, against, or abstaining for the 
+second reading.  
+RECORDED VOTE 
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+honourable Member for Yellowknife South. 
+HON. CAROLINE WAWZONEK: In favour  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member has voted in favour. The Member for Inuvik 
+Twin Lakes. 
+MS. SEMMLER: In favour. 
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member has voted in favour. The Member for Kam 
+Lake. 
+MS. CLEVELAND: In favour. 
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member has voted in favour. The Member for Range 
+Lake.  
+HON. CAROLINE COCHRANE: In favour. 
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+honourable Member has voted in favour. The 
+honourable Member for Yellowknife Centre.  
+HON. JULIE GREEN: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+honourable Member has voted in favour. The 
+Member for Great Slave.  
+MS. NOKLEBY: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Hay River South.  
+MR. ROCKY SIMPSON: Opposed.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Yellowknife North.  
+MR. JOHNSON: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Tu Nedhe-Wiilideh.  
+MR. EDJERICON: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Nahendeh.  
+HON. SHANE THOMPSON: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Sahtu.  
+HON. PAULIE CHINNA: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Inuvik Boot Lake.  
+HON. DIANE ARCHIE: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Hay River North.  
+HON. R.J. SIMPSON: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+honourable Member for Thebacha.  
+MS. MARTSELOS: Against.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member has voted opposed to second reading of the 
+bill. The Member for Frame Lake.  
+MR. O'REILLY: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member has voted in favour of second reading of the 
+bill.  
+MR. SPEAKER: The results of the recorded vote: 13 
+in favour; two opposed; zero abstentions. The 
+motion is carried.  
+---Carried  
+Bill 50 has had second reading. Second reading of 
+bills. Consideration in Committee of the Whole of 
+----- lines 4931-5051
+agreements here in the territories. That's very 
+concerning. And I'm sorry I have to disagree with the 
+direction but, you know, with the -- just knowing the 
+knowledge at the table and how -- how awful it could 
+get at -- at trilateral meeting -- and Martin knows that. 
+I mean, you know, and -- and, you know, it's very 
+serious that this is -- this is going forward, and I'm 
+sorry that I can't agree to something like that. And I 
+just -- it's -- it's very concerning that our government 
+will take that approach without -- without -- I think it's 
+a -- it's something that affects all 19 people in 
+this -- in this room and making a big decision like that 
+that affects all the Indigenous groups and all the 
+non-Indigenous participants and people of the 
+Northwest Territories, and I just -- I'm very concerned 
+about that. Thank you, Mr. Chair.  
+CHAIRPERSON: Thank you. Premier.  
+HON. CAROLINE COCHRANE:  I stated it was 
+either we're at the table or we weren't at the table. 
+It's always better to b e at the table; at least you get 
+some kind of food.  
+This is -- and I have faith in the -- I trust in the 
+Indigenous governments when they -- part of the 
+consultation process that they would brought not 
+only the concerns bought by the Member but even 
+more so because they had time to process it; we only 
+get a few minutes. But this is not always the case. 
+This one might be contentious but there is another 
+cross-boundary one that's happening right now as 
+well. I think it's called Aninhan Dun -- that's the 
+pronounciation? Which is actually with the Gwich’in 
+people from the Yukon, and that is one is going really 
+well. The Gwich'in people aren't fighting it. They see 
+themself as families. So the -- we're working on that 
+one. That one's close to being done too, and that one 
+will take some of our -- the west coastline as well, 
+and that one doesn't have the contention that we 
+have with the southeast corner. So there's 
+always -- what I've learned from that process is that 
+it all -- every negotiation table is different. Some will 
+be contentious. They don't see themself as family, 
+and others ones, they seem themself as family and 
+there will be less contention with that.  
+But what I really want to stress to the Member is that 
+I have emphasized to the Indigenous governments  
+that if it's good for them, then we need to put our 
+claims in as well, that Indigenous governments from 
+the North have to put their claims in for the 
+jurisdictions outside of the NWT as well to be fair. 
+Thank you, Mr. Chair.  
+CHAIRPERSON: Thank you. Mr. O'Reilly.  
+MR. O'REILLY: Thanks, Mr. Chair. I move that the 
+chair rise and report progress.  
+CHAIRPERSON: Thank you. There is a motion on 
+the floor to report progress. The motion in order and 
+=====PAGE
+ 
+ 
+Page 4104 NORTHWEST TERRITORIES HANSARD  March 28, 2022 
+ 
+non-debatable. All those in favour? Opposed? 
+Motion is carried. I will now rise and report progress.  
+---Carried  
+Sergeant-At-Arms, please escort the witnesses out 
+of the chamber.  
+MR. SPEAKER:  May I please have the report of 
+Committee of the Whole, Member for Hay River 
+South.  
+Report of Committee of the Whole 
+MR. ROCKY  SIMPSON: Mr. Speaker, your 
+committee has been considering Bill 23; Bill 29, 
+Minister's Statement 202 -19(2); Tabled Document 
+561-19(2) and Tabled Document 567 -19(2) and 
+would like to report progress. And Mr. Speaker, I 
+move that the report of the Committee  of the Whole 
+be concurred with.  
+MR. SPEAKER: Thank you, Member for Hay River 
+South. Do we have a seconder? Member for 
+Yellowknife North. All the those in favour. All those 
+opposed? Any abstentions? We have a tie -- no, just 
+kidding. Motion is carried.  
+---Carried.  
+Third reading of the bills. Minister responsible for 
+Justice.  
+Third Reading of Bills 
+BILL 37: 
+AN ACT TO AMEND THE ACCESS TO 
+INFORMATION AND PROTECTION OF PRIVACY 
+ACT, 
+CARRIED 
+HON. R.J. SIMPSON:  Mr. Speaker, I move, 
+seconded by the honourable Member for Inuvik Boot 
+Lake, that Bill 37 , An Act to Amend the Access to 
+Information and Protection of Privacy Act be read for 
+the third time. Thank you, Mr. Speaker.  
+MR. SPEAKER: Thank you, Minister. A motion is in 
+order. To the motion.  
+SOME HON. MEMBERS: Question. 
+MR. SPEAKER:  Question has been called. 
+Members, pursuant to Rule 10.3(1), a recorded vote 
+is required. The clerk shall call on each Member by 
+riding name to cast their vote, starting with the 
+mover; those participating remotely and those 
+participating in the Chamber in the order of their 
+seats. When the clerk calls on you, please state 
+whether you are for, against, or abstaining from third 
+reading.  
+RECORDED VOTE 
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+honourable Member for Hay River North.  
+HON. R.J. SIMPSON: For.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for -- the Member for Kam Lake.  
+MS. CLEVELAND: For.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member has indicated she is in favour in of third 
+reading of the bill. The honourable Memb er for 
+Yellowknife South.  
+HON. CAROLINE WAWZONEK: For.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member has indicated she is for third reading of the 
+----- lines 5059-5179
+Member has indicated she is for third reading of the 
+bill.  
+The Member for Frame Lake.  
+MR. O'REILLY: For.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member's indicated he is for third reading of the bill.  
+The Member for Range Lake.  
+HON. CAROLINE COCHRANE: For.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+honourable Member has indicated she for third 
+reading of the bill.  
+The honourable Member for Yellowknife Centre.  
+HON. JULIE GREEN: For.  
+CLERK OF THE HOU SE (Mr. Tim Mercer):  The 
+honourable Member has indicated she is for third 
+reading of the bill.  
+The Member for Great Slave.  
+MS. NOKLEBY: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Hay River South.  
+MR. ROCKY SIMPSON: For.  
+=====PAGE
+ 
+March 28, 2022 NORTHWEST TERRITORIES HANSARD Page 4105 
+ 
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Yellowknife North.  
+MR. JOHNSON: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Tu Nedhe-Wiilideh.  
+MR. EDJERICON: For.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Nahendeh.  
+HON. SHANE THOMPSON: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Sahtu.  
+HON. PAULIE CHINNA: For.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Inuvik Boot Lake.  
+HON. DIANE ARCHIE: In favour.  
+MR. SPEAKER: The results of the reported vote: 15 
+in favour, zero opposed; zero abstentions. The 
+motion is carried.  
+---Carried  
+Bill 37 has had third reading.  
+Third reading of bills. Minister responsible for 
+Justice. 
+BILL 38: 
+MISCELLANEOUS STATUTE LAW AMENDMENT 
+ACT, 2021, 
+CARRIED 
+HON. R.J. SIMPSON:  Mr. Speaker, I move, 
+seconded by the honourable Member for Inuvik Boot 
+Lake, that Bill 38 , Miscellaneous Statute Law 
+Amendment Act, 2021, be read for the third time. 
+Thank you, Mr. Speaker.  
+MR. SPEAKER: Thank you, Minister. The motion is 
+in order. To the motion.  
+SOME HON. MEMBERS: Question. 
+MR. SPEAKER:  Question has been called. 
+Members, pursuant to Rule 10.3 (1), a recorded vote 
+is required. The clerk shall call on each Member by 
+riding name to cast their vote starting with the mover; 
+those participating remotely and those participating 
+in the Chamber in the order of their seats. When the 
+clerk calls on you, please state whether you are for, 
+against, or abstaining from third reading. Thank you.  
+RECORDED VOTE 
+CLERK OF THE  HOUSE (Mr. Tim Mercer):  The 
+honourable Member for Hay River North.  
+HON. R.J. SIMPSON: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Kam Lake.  
+MS. CLEVELAND: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member has indicated she is in favour of third 
+reading of the bill.  
+The member for Yellowknife South.  
+HON. CAROLINE WAWZONEK: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member has indicated she is in favour of third 
+reading of the bill. The Member for Inuvik Twin 
+Lakes.  
+MS. SEMMLER: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member has indicated that she is in favour of third 
+reading of the bill.  
+The Member for Thebacha.  
+MS. MARTSELOS: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member has indicate d that she is in favour of third 
+reading of the bill.  
+The Member for Frame Lake.  
+MR. O'REILLY: For.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member's indicated that he is for third reading of the 
+bill.  
+The honourable Member for Range Lake.  
+HON. CAROLINE COCHRANE: For.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+honourable Member has indicated that she is for 
+third reading of the bill.  
+The honourable Member for Yellowknife Centre.  
+HON. JULIE GREEN: For.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+honourable Member has indicated that she is in 
+favour of third reading of the bill.  
+The Member for Great Slave.  
+MS. NOKLEBY: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Hay River South.  
+MR. ROCKY SIMPSON: For.  
+=====PAGE
+ 
+ 
+Page 4106 NORTHWEST TERRITORIES HANSARD  March 28, 2022 
+ 
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Yellowknife North.  
+MR. JOHNSON: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+----- lines 5180-5300
+Member for Tu Nedhe-Wiilideh.  
+MR. EDJERICON: For.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Nahendeh.  
+HON. SHANE THOMPSON: For.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Sahtu.  
+HON. PAULIE CHINNA: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  For 
+Inuvik Boot Lake.  
+HON. DIANE ARCHIE: For.  
+MR. SPEAKER: The results of the recorded vote: 15 
+in favour, zero opposed; zero abstentions. The 
+motion is carried.  
+---Carried.  
+Bill 38 has had third reading. Third reading of bills. 
+Minister responsible for Finance  
+BILL 49: 
+SUPPLEMENTARY APPROPRIATION ACT 
+(INFRASTRUCTURE EXPENDITURES), NO. 3, 
+2021-2022, 
+CARRIED  
+HON. CAROLINE WAWZONEK:  Mr. Speaker, I 
+move, seconded by the honourable Member for 
+Range Lake, that Bill 49 , Supplementary 
+Appropriation Act (Infrastructure Expenditures), No. 
+3, 2021-2022, be read for the third time. Thank you, 
+Mr. Speaker.  
+MR. SPEAKER: Thank you, Minister. The motion is 
+in order. To the motion? Member for Frame Lake.  
+MR. O'REILLY: Merci, Monsieur le President. This 
+is the infrastructure supplementary appropriation, 
+and I voted against this at second reading but there's 
+a couple of items that really cause me a lot of 
+concern in here, is the use of fish habitat 
+compensation funds for a bridge replacement in a 
+completely different ecosystem. I just don't believe 
+that that's appropriate, and I don't want to be seen 
+as supporting use of fish habitat compensation funds 
+in this manner  
+And secondly, the $2.75 million regarding the 
+dispute around the letter of credit replacement fund 
+for the Deh Cho Bridge, I believe that there needs to 
+be a better and more transparent explanation to the 
+public about what that is all about. I've heard 
+complaints from a number of constituents about that 
+as well so I will not be supporting this bill. Thanks, 
+Mr. Speaker.  
+MR. SPEAKER:  Thank you, Member for Frame 
+Lake. The motion is in order. To the motion?  
+SOME HON. MEMBERS: Question.  
+MR. SPEAKER: Question has been called.  
+Members, pursuant to Rule 10.3(1), a recorded vote 
+is required. The clerk shall call on each Member by 
+riding name to cast their vote, starting with the 
+mover; those participating remotely and those 
+participating in the Chamber in the order of their 
+seats. When the clerk calls on you, please state 
+whether you are for, against, or abstaining from the 
+third reading. Thank you.  
+RECORDED VOTE 
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Honourable Member for Yellowknife South.  
+The Member for Inuvik Twin Lakes.  
+MS. SEMMLER: I'm for.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member's indicated that she is for third reading of the 
+bill.  
+The Member for Kam Lake.  
+MS. CLEVELAND: For.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member's indicated that she is for third reading of the 
+bill.  
+The honourable Member for Range Lake.  
+HON. CAROLINE COCHRANE: For.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member's indicated that she is for third reading of the 
+bill.  
+The Honourable Member for Yellowknife Centre.  
+HON. JULIE GREEN: For.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Honourable Member has indicated that she is for 
+third reading of the bill.  
+Member for Great Slave.  
+MS. NOKLEBY: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Hay River South.  
+=====PAGE
+ 
+March 28, 2022 NORTHWEST TERRITORIES HANSARD Page 4107 
+ 
+The Member has indicated that he is for third reading 
+of the bill.  
+The Member for Yellowknife North.  
+MR. JOHNSON: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Tu Nedhe-Wiilideh.  
+MR. EDJERICON: For.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Nahendeh.  
+HON. SHANE THOMPSON: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  
+Member for Sahtu.  
+HON. PAULIE CHINNA: For.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  For 
+Inuvik Boot Lake.  
+HON. DIANE ARCHIE: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer): 
+Member for Hay River North.  
+HON. R.J. SIMPSON: For.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  
+Member for Thebacha.  
+MS. MARTSELOS: For.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member has indicated that she is for third reading of 
+the bill. The Member for Frame Lake.  
+MR. O'REILLY: Against.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Frame Lake has indicated that he is 
+against third reading of the bill.  
+MR. SPEAKER: The results of the recorded vote: 14 
+----- lines 5303-5423
+---Carried  
+Bill 49 has had third reading.  
+Third reading of bills. Minister responsible for 
+Finance  
+BILL 50: 
+SUPPLEMENTARY APPROPRIATION ACT 
+(OPERATIONS EXPENDITURES), NO. 3, 2021-
+2022, 
+CARRIED 
+HON. CAROLINE WAWZONEK:  Thank yo u, Mr. 
+Speaker. Mr. Speaker, I move, seconded by the 
+honourable Member for Range Lake, that Bill 50 , 
+Supplementary Appropriation Act (Operations 
+Expenditures), No. 3, 2021-2022 be read for the third 
+time. Thank you, Mr. Speaker.  
+MR. SPEAKER: Thank you, Minister. The motion is 
+in order. To the motion?  
+SOME HON. MEMBERS: Question. 
+MR. SPEAKER: Question has been called.  
+Members, pursuant to Rule 10.3(1), a recorded vote 
+is required. The clerk shall call on each Member by 
+riding name to cast their votes star ting with the 
+mover; those participating remotely and those 
+participating in the Chamber in the order of their 
+seats. When the clerk calls on you, please state 
+whether you are for, against, or abstaining from third 
+reading. Thank you.  
+RECORDED VOTE 
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Honourable Member for Yellowknife South.  
+HON. CAROLINE WAWZONEK: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+honourable Member's indicated that she is in favour 
+of third reading of the bill.  
+The Member for Inuvik Twin Lakes.  
+MS. SEMMLER: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member's indicated that she is in favour of third 
+reading of the bill.  
+The Member for Kam Lake.  
+MS. CLEVELAND: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member has indicated that she is in favour of third 
+reading of the bill.  
+The honourable Member for Range Lake.  
+HON. CAROLINE COCHRANE: For.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member's indicated that she is for third reading of the 
+bill.  
+The Honourable Member for Yellowknife Centre.  
+HON. JULIE GREEN: For.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Honourable Member has indicated that she is in 
+favour for third reading of the bill.  
+The Member for Great Slave.  
+=====PAGE
+ 
+ 
+Page 4108 NORTHWEST TERRITORIES HANSARD  March 28, 2022 
+ 
+MS. NOKLEBY: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  
+Member for Hay River South.  
+MR. ROCKY SIMPSON: Opposed.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Yellowknife North.  
+MR. JOHNSON: In favour.  
+CLERK OF THE HOUSE (Mr. Tim  Mercer): The 
+Member for Tu Nedhe-Wiilideh.  
+MR. EDJERICON: For.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  
+Nahendeh.  
+HON. SHANE THOMPSON: For.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  
+Member for Sahtu.  
+HON. PAULIE CHINNA: Favour.  
+CLERK OF THE HOUSE (Mr. Tim Me rcer): The 
+Member for Inuvik Boot Lake.  
+HON. DIANE ARCHIE: In favour.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+honourable Member for Hay River North.  
+HON. R.J. SIMPSON: For.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member for Thebacha.  
+MS. MARTSELOS: Opposed.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member has indicated that she is opposed to third 
+reading of the bill.  
+The Member for Frame Lake.  
+MR. O'REILLY: For.  
+CLERK OF THE HOUSE (Mr. Tim Mercer):  The 
+Member has indicated that he is for third reading of 
+the bill.  
+MR. SPEAKER: The results of the recorded vote: 13 
+in favour; two opposed; zero abstentions. The 
+motion is carried.  
+---Carried  
+Bill 50 has had third reading.  
+Third readings of bills. Mr. Clerk, orders of the day. 
+Orders of the Day 
+CLERK OF THE HOUSE (Mr. Tim Mercer): Orders 
+of the day for Tuesday, March 29th, 2022, 1:30 p.m.  
+1. Prayer 
+2. Ministers’ Statements 
+3. Members’ Statements 
+4. Recognition of Visitors in the Gallery  
+5. Reports of Committees on the Review of Bills 
+6. Reports of Standing and Special Committees 
+7. Acknowledgements 
+8. Oral Questions 
+9. Written Questions 
+10. Returns to Written Questions 
+11. Replies to Commissioner’s Address 
+12. Petitions 
+13. Tabling of Documents 
+14. Notices of Motions  
+15. Motions  
+16. Notices of Motions for First Reading of Bills  
+17. First Reading of Bills 
+-  Bill 48,  Arbitration Act 
+18. Second Reading of Bills  
