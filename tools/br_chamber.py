@@ -124,7 +124,7 @@ SENADO_WINDOW_DAYS = 28
 # without an "O SR." label and was marked read, so it would never be asked
 # again. Now it is stamped status 'empty' with this reader version and asked
 # again when the version changes (raise it with a fix to speech_words).
-EMPTY_READER = "2"
+EMPTY_READER = "3"   # 3: labels split across source lines (15 November 2026)
 
 
 def windows(since, until, days=WINDOW_DAYS):
@@ -251,6 +251,12 @@ def speech_words(page):
     that first speaker (an interruption by the chair or a colleague is cut),
     without the stage notes."""
     t = re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", page or "")
+    # In an HTML page a line break in the source is a space (15 November
+    # 2026): pages before 2022 break the label inside its bold tag
+    # ("<b>O\nSR. EROS BIONDINI </b>"), so the label never matched and every
+    # one of them read as empty. The Senate's plain text keeps its lines.
+    if re.search(r"(?i)<\s*(p|br|div|b|html|body)\b", t):
+        t = re.sub(r"\s*\r?\n\s*", " ", t)
     t = re.sub(r"(?i)<\s*(br|/p|/div)\b[^>]*>", "\n", t)
     import html as htmlmod
     t = htmlmod.unescape(re.sub(r"<[^>]+>", " ", t))
