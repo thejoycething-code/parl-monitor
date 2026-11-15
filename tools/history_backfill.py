@@ -59,13 +59,12 @@ AUTO_LIMIT = 12
 AUTO_MAX_RUNS = 3
 
 
-def _stopped_for_time(note):
-    """True when a period's last line says it ran out of time or yielded the
-    Mini's lock, and not that a host refused it."""
-    note = note or ""
-    if hb.REFUSED.search(note):
-        return False
-    return bool(hb.UNFINISHED.search(note) or hb.YIELDED in note)
+def _refused(row):
+    """True when a period's last run failed, or its last line says a host
+    refused it (the breaker or a closed host)."""
+    if row.get("status") == "failed":
+        return True
+    return bool(hb.REFUSED.search(row.get("note") or ""))
 
 
 def auto_keys(conn, plans, since, limit=AUTO_LIMIT, max_runs=AUTO_MAX_RUNS, now=None,
@@ -85,11 +84,14 @@ def auto_keys(conn, plans, since, limit=AUTO_LIMIT, max_runs=AUTO_MAX_RUNS, now=
             continue
         owed = [rows.get((cc, kind, p.label)) or {} for p in left]
         tries = [r.get("runs") or 0 for r in owed]
-        # A period whose last run only ran out of time or yielded the lock
-        # (14 November 2026: the first night's runs yielded at once, again
-        # and again) is not evidence of a refusal or a broken reader.
-        timed_out = any(_stopped_for_time(r.get("note")) for r in owed)
-        if min(tries) >= max_runs and not timed_out:
+        # Left out only on evidence: a period whose last run FAILED or was
+        # refused. One that ran out of time, yielded the lock, or stopped
+        # partial for any other reason is not a refusal or a broken reader
+        # (15 November 2026: the first nights' runs yielded at once, again and
+        # again, with last lines no pattern names, and br cl do ec it votes
+        # were still left out after #680).
+        refused = any(_refused(r) for r in owed)
+        if min(tries) >= max_runs and refused:
             stuck.append("{0}:{1}".format(cc, kind))
             continue
         out.append((cc, kind))
