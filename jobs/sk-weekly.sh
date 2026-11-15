@@ -75,7 +75,8 @@ bash tools/chamber_step.sh sk "$SECONDS"
 # three weeks, a few requests, never fatal, skipped on GitHub like the chamber step.
 if [ "${GITHUB_ACTIONS:-}" != "true" ]; then
   r=0
-  python3 tools/sk_parlamentsr.py --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" || r=$?
+  # SK_PARLAMENTSR_SINCE=YYYY-MM-DD reads further back than three weeks (a catch-up run).
+  python3 tools/sk_parlamentsr.py ${SK_PARLAMENTSR_SINCE:+--since "$SK_PARLAMENTSR_SINCE"} --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" || r=$?
   if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
     echo "  [gap] the Parlament SR speeches step failed (exit $r)"
   fi
