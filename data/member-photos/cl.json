@@ -1,21 +1,5 @@
 {
  "members": {
-  "D-1171": {
-   "name": "Emilia Schneider Videla",
-   "route": "camara-de-diputadas-y-diputados-wikimedia-commons",
-   "file": "f5a5c660c67a9852.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Emilia_Schneider_Videla.jpg/250px-Emilia_Schneider_Videla.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Emilia_Schneider_Videla.jpg",
-   "fetched": "2026-10-23",
-   "bytes": 3471,
-   "sitting": true,
-   "credit": "Biblioteca del Congreso Nacional de Chile, CC BY-SA 3.0 cl, via Wikimedia Commons",
-   "licence": "CC BY-SA 3.0 cl",
-   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/cl/deed.en",
-   "author": "Biblioteca del Congreso Nacional de Chile",
-   "source_file": "Emilia Schneider Videla.jpg",
-   "wikidata": "Q80878638"
-  },
   "S-1334": {
    "name": "Alejandro Kusanovic Glusevic",
    "route": "senado-wikimedia-commons",
@@ -422,6 +406,12 @@
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
     "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1171": {
+   "why": "no freely licensed photo listed now",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-15"
    }
   },
   "D-1172": {

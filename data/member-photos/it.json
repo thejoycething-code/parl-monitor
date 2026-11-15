@@ -328,7 +328,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307749",
    "fetched": "2026-10-22",
    "bytes": 5088,
-   "sitting": false
+   "sitting": true
   },
   "C:225": {
    "name": "Roberto Bagnasco",
@@ -568,7 +568,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=302824",
    "fetched": "2026-10-22",
    "bytes": 7594,
-   "sitting": false
+   "sitting": true
   },
   "C:249": {
    "name": "Gianangelo Bof",
@@ -668,7 +668,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=32460",
    "fetched": "2026-10-22",
    "bytes": 5008,
-   "sitting": false
+   "sitting": true
   },
   "C:259": {
    "name": "Chiara Braga",
@@ -888,7 +888,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308763",
    "fetched": "2026-10-22",
    "bytes": 5374,
-   "sitting": false
+   "sitting": true
   },
   "C:281": {
    "name": "Ida Carmina",
@@ -1588,7 +1588,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307804",
    "fetched": "2026-10-22",
    "bytes": 7781,
-   "sitting": false
+   "sitting": true
   },
   "C:351": {
    "name": "Tullio Ferrante",
@@ -1638,7 +1638,7 @@
    "page_url": "https://commons.wikimedia.org/wiki/File:Raffaele_Fitto_2024_(cropped).jpg",
    "fetched": "2026-10-23",
    "bytes": 5739,
-   "sitting": false,
+   "sitting": true,
    "credit": "European Commission Audiovisual Service, CC BY 4.0, via Wikimedia Commons",
    "licence": "CC BY 4.0",
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
@@ -2200,7 +2200,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308883",
    "fetched": "2026-10-22",
    "bytes": 5029,
-   "sitting": false
+   "sitting": true
   },
   "C:411": {
    "name": "Giandonato La Salandra",
@@ -2260,7 +2260,7 @@
    "page_url": "https://commons.wikimedia.org/wiki/File:Former_Prime_Minister_of_Italy_Enrico_Letta_in_2024_(cropped).jpg",
    "fetched": "2026-10-23",
    "bytes": 5144,
-   "sitting": false,
+   "sitting": true,
    "credit": "FinnishGovernment, CC BY 2.0, via Wikimedia Commons",
    "licence": "CC BY 2.0",
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
@@ -2936,7 +2936,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307304",
    "fetched": "2026-10-22",
    "bytes": 5177,
-   "sitting": false
+   "sitting": true
   },
   "C:485": {
    "name": "Alessandro Palombi",
@@ -3616,7 +3616,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307722",
    "fetched": "2026-10-22",
    "bytes": 7911,
-   "sitting": false
+   "sitting": true
   },
   "C:553": {
    "name": "Martina Semenzato",
@@ -3756,7 +3756,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307571",
    "fetched": "2026-10-22",
    "bytes": 5768,
-   "sitting": false
+   "sitting": true
   },
   "C:567": {
    "name": "Dieter Steger",
@@ -3866,7 +3866,7 @@
    "page_url": "https://commons.wikimedia.org/wiki/File:Alessandra_Todde_daticamera.jpg",
    "fetched": "2026-10-23",
    "bytes": 6008,
-   "sitting": false,
+   "sitting": true,
    "credit": "Camera dei deputati, CC BY-SA 4.0, via Wikimedia Commons",
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -3892,7 +3892,7 @@
    "page_url": "https://commons.wikimedia.org/wiki/File:1720689518169_20240711_TOSI_Flavio_IT_013.jpg",
    "fetched": "2026-10-23",
    "bytes": 4198,
-   "sitting": false,
+   "sitting": true,
    "credit": "European Union 2024 - Source : EP, European Parliament, via Wikimedia Commons",
    "licence": "European Parliament",
    "licence_url": "https://www.europarl.europa.eu/legal-notice/",
@@ -4018,7 +4018,7 @@
    "page_url": "https://commons.wikimedia.org/wiki/File:MEP_Alessandro_Zan.jpg",
    "fetched": "2026-10-23",
    "bytes": 4586,
-   "sitting": false,
+   "sitting": true,
    "credit": "European Union, European Parliament, via Wikimedia Commons",
    "licence": "European Parliament",
    "licence_url": "https://www.europarl.europa.eu/legal-notice/",
@@ -4064,7 +4064,7 @@
    "page_url": "https://commons.wikimedia.org/wiki/File:MEP_Nicola_Zingaretti.jpg",
    "fetched": "2026-10-23",
    "bytes": 4588,
-   "sitting": false,
+   "sitting": true,
    "credit": "European Union, European Parliament, via Wikimedia Commons",
    "licence": "European Parliament",
    "licence_url": "https://www.europarl.europa.eu/legal-notice/",
@@ -4120,7 +4120,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307568",
    "fetched": "2026-10-22",
    "bytes": 7719,
-   "sitting": false
+   "sitting": true
   },
   "C:601": {
    "name": "Piero De Luca",
@@ -4310,6 +4310,22 @@
    "source_file": "Alberto Balboni datisenato 2018.jpg",
    "wikidata": "Q1122768"
   },
+  "S:17715": {
+   "name": "Simonetta Licastro Scardino",
+   "route": "senato-della-repubblica-wikimedia-commons",
+   "file": "1908e8716602731f.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Simonetta_Licastro_Scardino_daticamera.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Simonetta_Licastro_Scardino_daticamera.jpg",
+   "fetched": "2026-11-15",
+   "bytes": 3378,
+   "sitting": true,
+   "credit": "Camera dei Deputati, CC BY-SA 4.0, via Wikimedia Commons",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Camera dei Deputati",
+   "source_file": "Simonetta Licastro Scardino daticamera.jpg",
+   "wikidata": "Q3961296"
+  },
   "S:17811": {
    "name": "Pierantonio Zanettin",
    "route": "senato-della-repubblica-wikimedia-commons",
@@ -4389,6 +4405,22 @@
    "author": "Senate of the Republic",
    "source_file": "Daisy Pirovano datisenato 2018.jpg",
    "wikidata": "Q52420079"
+  },
+  "S:2207": {
+   "name": "Gian Piero Scanu",
+   "route": "senato-della-repubblica-wikimedia-commons",
+   "file": "b264aaecea6a801e.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Gian_Piero_Scanu.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Gian_Piero_Scanu.jpg",
+   "fetched": "2026-11-15",
+   "bytes": 3961,
+   "sitting": true,
+   "credit": "Original uploader was Armina at it.wikipedia, CC BY 2.5 it, via Wikimedia Commons",
+   "licence": "CC BY 2.5 it",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/it/deed.en",
+   "author": "Original uploader was Armina at it.wikipedia",
+   "source_file": "Gian Piero Scanu.jpg",
+   "wikidata": "Q3762746"
   },
   "S:22263": {
    "name": "Francesco Paolo Sisto",
@@ -4566,6 +4598,22 @@
    "source_file": "Antonio Misiani 2024 03 (cropped).jpg",
    "wikidata": "Q3619905"
   },
+  "S:23266": {
+   "name": "Cristina De Luca",
+   "route": "senato-della-repubblica-wikimedia-commons",
+   "file": "09ce7c7d8013123d.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristina_De_Luca_XVI.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Cristina_De_Luca_XVI.jpg",
+   "fetched": "2026-11-15",
+   "bytes": 4625,
+   "sitting": true,
+   "credit": "Senato italiano, CC BY 3.0 it, via Wikimedia Commons",
+   "licence": "CC BY 3.0 it",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/it/deed.en",
+   "author": "Senato italiano",
+   "source_file": "Cristina De Luca XVI.jpg",
+   "wikidata": "Q3697524"
+  },
   "S:24016": {
    "name": "Sandra Zampa",
    "route": "senato-della-repubblica-wikimedia-commons",
@@ -4597,6 +4645,22 @@
    "author": "Xavier Lejeune",
    "source_file": "Visit of Adolfo Urso, Italian Minister for Enterprises and Made in Italy, to the European Commission (02) (cropped).jpg",
    "wikidata": "Q2824733"
+  },
+  "S:25195": {
+   "name": "Cristano De Eccher",
+   "route": "senato-della-repubblica-wikimedia-commons",
+   "file": "d0e956fed3e0e534.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Cristano_De_Eccher_150.jpg/250px-Cristano_De_Eccher_150.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Cristano_De_Eccher_150.jpg",
+   "fetched": "2026-11-15",
+   "bytes": 5602,
+   "sitting": true,
+   "credit": "Niccolò Caranti, CC BY-SA 3.0, via Wikimedia Commons",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Niccolò Caranti",
+   "source_file": "Cristano De Eccher 150.jpg",
+   "wikidata": "Q3697356"
   },
   "S:25377": {
    "name": "Walter Verini",
@@ -4806,6 +4870,38 @@
    "source_file": "Francesco Verducci.jpg",
    "wikidata": "Q16039391"
   },
+  "S:29034": {
+   "name": "Alberto Airola",
+   "route": "senato-della-repubblica-wikimedia-commons",
+   "file": "45d69771b28fedfd.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Alberto_Airola_datisenato_2018.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Alberto_Airola_datisenato_2018.jpg",
+   "fetched": "2026-11-15",
+   "bytes": 7824,
+   "sitting": true,
+   "credit": "Senato della Repubblica, CC BY 3.0 it, via Wikimedia Commons",
+   "licence": "CC BY 3.0 it",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/it/deed.en",
+   "author": "Senato della Repubblica",
+   "source_file": "Alberto Airola datisenato 2018.jpg",
+   "wikidata": "Q14636378"
+  },
+  "S:29039": {
+   "name": "Paolo Arrigoni",
+   "route": "senato-della-repubblica-wikimedia-commons",
+   "file": "9128ed4526d267e5.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Paolo_Arrigoni_datisenato_2018.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Paolo_Arrigoni_datisenato_2018.jpg",
+   "fetched": "2026-11-15",
+   "bytes": 7958,
+   "sitting": true,
+   "credit": "Senato Italiano, CC BY 3.0 it, via Wikimedia Commons",
+   "licence": "CC BY 3.0 it",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/it/deed.en",
+   "author": "Senato Italiano",
+   "source_file": "Paolo Arrigoni datisenato 2018.jpg",
+   "wikidata": "Q16039151"
+  },
   "S:29040": {
    "name": "Bruno Astorre",
    "route": "senato-della-repubblica-wikimedia-commons",
@@ -4821,6 +4917,22 @@
    "author": "Senate of the Republic",
    "source_file": "Bruno Astorre datisenato 2018.jpg",
    "wikidata": "Q16039154"
+  },
+  "S:29053": {
+   "name": "Laura Bottici",
+   "route": "senato-della-repubblica-wikimedia-commons",
+   "file": "cb106f07d6256c1a.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Laura_Bottici_datisenato_2018.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Laura_Bottici_datisenato_2018.jpg",
+   "fetched": "2026-11-15",
+   "bytes": 8056,
+   "sitting": true,
+   "credit": "Senate of the Republic, CC BY 3.0 it, via Wikimedia Commons",
+   "licence": "CC BY 3.0 it",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/it/deed.en",
+   "author": "Senate of the Republic",
+   "source_file": "Laura Bottici datisenato 2018.jpg",
+   "wikidata": "Q7913532"
   },
   "S:29067": {
    "name": "Gian Marco Centinaio",
@@ -4901,6 +5013,22 @@
    "author": "Senato",
    "source_file": "Erika Stefani.jpg",
    "wikidata": "Q16039372"
+  },
+  "S:29194": {
+   "name": "Vito Vattuone",
+   "route": "senato-della-repubblica-wikimedia-commons",
+   "file": "d27f2ae0d762860f.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Vito_Vattuone_datisenato_2018.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Vito_Vattuone_datisenato_2018.jpg",
+   "fetched": "2026-11-15",
+   "bytes": 7959,
+   "sitting": true,
+   "credit": "Senato della Repubblica Italiana, CC BY 3.0 it, via Wikimedia Commons",
+   "licence": "CC BY 3.0 it",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/it/deed.en",
+   "author": "Senato della Repubblica Italiana",
+   "source_file": "Vito Vattuone datisenato 2018.jpg",
+   "wikidata": "Q15711780"
   },
   "S:29270": {
    "name": "Lorenzo Basso",
@@ -5190,6 +5318,22 @@
    "source_file": "Bartolomeo Amidei senato 2022.jpg",
    "wikidata": "Q18630672"
   },
+  "S:31391": {
+   "name": "Michele Boccardi",
+   "route": "senato-della-repubblica-wikimedia-commons",
+   "file": "c67a5035c34fb9a0.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Michele_Boccardi_datisenato_2015.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Michele_Boccardi_datisenato_2015.jpg",
+   "fetched": "2026-11-15",
+   "bytes": 4535,
+   "sitting": true,
+   "credit": "Senato della Repubblica Italiana, CC BY 3.0 it, via Wikimedia Commons",
+   "licence": "CC BY 3.0 it",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/it/deed.en",
+   "author": "Senato della Repubblica Italiana",
+   "source_file": "Michele Boccardi datisenato 2015.jpg",
+   "wikidata": "Q21076770"
+  },
   "S:31725": {
    "name": "Annamaria Furlan",
    "route": "senato-della-repubblica-wikimedia-commons",
@@ -5253,6 +5397,22 @@
    "author": "Senato Italiano",
    "source_file": "Alberto Barachini datisenato 2018.jpg",
    "wikidata": "Q3608131"
+  },
+  "S:32585": {
+   "name": "Roberto Berardi",
+   "route": "senato-della-repubblica-wikimedia-commons",
+   "file": "58ef0d02e5338494.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Roberto_Berardi_datisenato_2018.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Roberto_Berardi_datisenato_2018.jpg",
+   "fetched": "2026-11-15",
+   "bytes": 7802,
+   "sitting": true,
+   "credit": "Senate of the Republic, CC BY 3.0 it, via Wikimedia Commons",
+   "licence": "CC BY 3.0 it",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/it/deed.en",
+   "author": "Senate of the Republic",
+   "source_file": "Roberto Berardi datisenato 2018.jpg",
+   "wikidata": "Q51880308"
   },
   "S:32586": {
    "name": "Giorgio Maria Bergesio",
@@ -5797,6 +5957,22 @@
    "author": "Senato della Repubblica Italiana",
    "source_file": "Dario Damiani datisenato 2018.jpg",
    "wikidata": "Q52420293"
+  },
+  "S:32765": {
+   "name": "Anna Carmela Minuto",
+   "route": "senato-della-repubblica-wikimedia-commons",
+   "file": "aa80ece8ce310917.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Anna_Carmela_Minuto.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Anna_Carmela_Minuto.jpg",
+   "fetched": "2026-11-15",
+   "bytes": 8592,
+   "sitting": true,
+   "credit": "Unknown author Unknown author, CC BY 3.0 it, via Wikimedia Commons",
+   "licence": "CC BY 3.0 it",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/it/deed.en",
+   "author": "Unknown author Unknown author",
+   "source_file": "Anna Carmela Minuto.jpg",
+   "wikidata": "Q65012997"
   },
   "S:32779": {
    "name": "Roberto Rosso",
@@ -7286,6 +7462,22 @@
    "source_file": "RobertoCalderoli.jpg",
    "wikidata": "Q530825"
   },
+  "S:4414": {
+   "name": "Aniello Di Nardo",
+   "route": "senato-della-repubblica-wikimedia-commons",
+   "file": "dbecddb3c1d00e6b.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Aniello_Di_Nardo_XVI.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Aniello_Di_Nardo_XVI.jpg",
+   "fetched": "2026-11-15",
+   "bytes": 4940,
+   "sitting": true,
+   "credit": "Senato italiano, CC BY 3.0 it, via Wikimedia Commons",
+   "licence": "CC BY 3.0 it",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/it/deed.en",
+   "author": "Senato italiano",
+   "source_file": "Aniello Di Nardo XVI.jpg",
+   "wikidata": "Q3617467"
+  },
   "S:4512": {
    "name": "Adriano Paroli",
    "route": "senato-della-repubblica-wikimedia-commons",
@@ -7344,12 +7536,1176 @@
     "camera-dei-deputati-wikimedia-commons": "2026-10-23"
    }
   },
+  "S:1027": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:10369": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:1091": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:1121": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:11320": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:1148": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:1181": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:1200": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:12378": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:12379": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:12424": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:12480": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:12613": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:12836": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:12932": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:1321": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:1376": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:139": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:14224": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:1426": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:1445": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:1458": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:1471": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:1486": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:1511": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:1526": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:1538": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:1641": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:1662": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:16639": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:16658": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:1666": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
   "S:1672": {
    "checked": "2026-10-24",
    "image_url": "https://www.senato.it/leg/19/Immagini/Senatori/00001672.jpg",
    "why": "not an image",
    "checked_by": {
     "senato-della-repubblica-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S:1685": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:1686": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:1692": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:16923": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:16924": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17211": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17541": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17545": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17552": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17554": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17557": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17558": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17559": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17561": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17562": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17564": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17570": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17573": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17578": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17580": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17586": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17588": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17597": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17606": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17611": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17613": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17614": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17616": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17624": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17632": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17633": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17635": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17639": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17641": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17651": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17656": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17660": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17663": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17685": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17695": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17698": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17704": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17710": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17739": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17750": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17767": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17769": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17771": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17777": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17787": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17789": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17796": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17801": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17803": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17805": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17806": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17810": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17823": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17834": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17841": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17846": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17849": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17853": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17857": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17873": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17879": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17880": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17886": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17887": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17911": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17914": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17921": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:17941": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:18431": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:18499": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:18715": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:18740": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:188": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:1895": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:19020": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:1919": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:19244": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:1932": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:19777": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:1987": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:20001": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:2064": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:20658": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:213": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:2130": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:2132": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:21507": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:21516": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:21593": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:2194": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:21978": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:2200": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:2213": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:2214": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22167": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22337": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22414": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:2247": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22551": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22558": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22701": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22704": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22706": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22710": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22711": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22712": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22717": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22718": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22720": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22722": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22725": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22726": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22728": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22729": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22730": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22731": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22735": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22740": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22742": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22750": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22754": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22755": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22759": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22761": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22762": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22763": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22765": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22767": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22769": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22770": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22771": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22772": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22774": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22779": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22784": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22790": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22792": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22794": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22795": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22801": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22803": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22804": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22805": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22807": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22860": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22863": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22864": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22865": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22874": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22899": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22909": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22915": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22917": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22922": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22945": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22951": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
    }
   },
   "S:22966": {
@@ -7360,12 +8716,978 @@
     "senato-della-repubblica-wikimedia-commons": "2026-10-23"
    }
   },
+  "S:22970": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22980": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:22988": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:23000": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:23004": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:23007": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:23008": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:23015": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:23020": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:23026": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:23035": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:23037": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:23048": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:23054": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:23060": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:23072": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:23080": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:2313": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:23135": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:23254": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:23259": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:23264": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:23267": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:23422": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:237": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:23840": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:2389": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:2393": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:23946": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:24095": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:2419": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:2420": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:2430": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:24989": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:251": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:2518": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25194": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25196": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25197": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25198": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25199": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25200": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25201": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25202": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25203": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25204": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25205": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25206": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25207": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25208": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25209": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25210": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25211": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25212": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25213": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25214": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25215": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25216": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25217": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25218": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25219": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25220": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25221": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25222": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25223": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25224": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25225": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25226": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25227": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25228": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25229": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25230": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25231": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25232": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25233": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25234": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25235": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25236": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25237": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25238": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25239": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25240": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25241": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25242": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25243": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25244": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25245": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25246": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25247": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25248": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25249": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25250": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25251": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25256": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25257": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25258": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25260": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25261": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25262": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25263": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25264": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25265": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25266": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25267": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25268": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25269": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25270": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25271": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25272": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25273": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25274": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25275": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25280": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25281": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25282": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25294": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25295": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25296": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25297": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25298": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25300": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25301": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25309": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25359": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25386": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25398": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
   "S:25407": {
    "checked": "2026-11-10",
    "image_url": "https://www.senato.it/leg/19/Immagini/Senatori/00025407.jpg",
    "why": "not an image",
    "checked_by": {
     "senato-della-repubblica-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S:25412": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25415": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25416": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25421": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25424": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25449": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25458": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25464": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25466": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25468": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:2547": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25477": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25491": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25492": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25495": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25498": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25511": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25517": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25528": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:2553": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25531": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25539": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25556": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25565": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:25568": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:26041": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:26176": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:262": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:26539": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:26900": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:27223": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:27476": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:27647": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:27874": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:28068": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
    }
   },
   "S:28543": {
@@ -7376,10 +9698,1156 @@
     "senato-della-repubblica-wikimedia-commons": "2026-10-23"
    }
   },
+  "S:28580": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:28627": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:28836": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:28845": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:28899": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:28932": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29005": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29033": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29035": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29036": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29037": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29038": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29041": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29042": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29043": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29044": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29045": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29046": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29047": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29048": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29049": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29050": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29051": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29052": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29054": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29055": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29056": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29057": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29058": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29059": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29060": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29061": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29062": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29063": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29064": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29065": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29066": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29068": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29069": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29070": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29071": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29072": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29073": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29074": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29075": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29076": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29077": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29078": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29079": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29080": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29081": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29082": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29083": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29084": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29085": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29087": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29088": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29089": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29090": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29091": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29092": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29093": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29094": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29095": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29096": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29097": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29098": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29099": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29100": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29101": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29102": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29103": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29104": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29106": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29107": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29108": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29109": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29110": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29111": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29112": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29113": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29114": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29115": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29116": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29117": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29118": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29119": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29120": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29121": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29122": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29123": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29124": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29125": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29126": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29127": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29128": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29129": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29130": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29131": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29133": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29134": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29135": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29137": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29139": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29140": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29141": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29142": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29143": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29144": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29145": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29146": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29147": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29148": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29149": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29150": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29151": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29152": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29153": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29154": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29155": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29156": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29157": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29158": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29159": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29160": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29161": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29162": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29163": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29164": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29165": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29166": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29167": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29168": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29169": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29170": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29171": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29172": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29173": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29174": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29175": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29176": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29177": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29178": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29179": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29180": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29181": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29182": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29183": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29184": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29186": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29187": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29188": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29189": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29191": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29192": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29193": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29195": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29196": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29197": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29199": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29200": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29203": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29204": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29205": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29206": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29207": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29208": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29209": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29210": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29211": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29212": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29248": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29282": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29288": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29329": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29358": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29395": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29398": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29443": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29450": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29464": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29470": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29524": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29527": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29552": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29555": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29591": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:29599": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
   "S:30110": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
     "senato-della-repubblica-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S:30259": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:30396": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:30509": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
    }
   },
   "S:30510": {
@@ -7397,9 +10865,59 @@
    }
   },
   "S:30512": {
-   "why": "no freely licensed Wikimedia Commons photo",
+   "checked": "2026-11-15",
+   "image_url": "https://www.senato.it/leg/19/Immagini/Senatori/00030512.jpg",
+   "why": "not an image",
    "checked_by": {
     "senato-della-repubblica-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S:30913": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:30914": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:31009": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:31042": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:31143": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:31157": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:31373": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:31572": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
    }
   },
   "S:32": {
@@ -7410,10 +10928,880 @@
     "senato-della-repubblica-wikimedia-commons": "2026-10-23"
    }
   },
+  "S:321": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32307": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32423": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
   "S:32435": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
     "senato-della-repubblica-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S:32576": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32577": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32579": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32580": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32581": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32582": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32584": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32587": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32588": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32589": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32591": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32592": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32593": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32594": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32595": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32596": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32597": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32599": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32602": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32604": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32605": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32606": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32607": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32609": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32610": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32611": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32612": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32613": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32614": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32615": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32616": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32617": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32618": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32620": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32621": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32622": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32623": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32625": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32626": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32627": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32629": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32630": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32631": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32632": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32633": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32635": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32636": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32638": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32639": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32641": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32642": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32643": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32646": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32647": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32648": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32649": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32651": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32652": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32654": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32656": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32657": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32659": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32661": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32662": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32663": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32664": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32665": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32666": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32667": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32668": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32669": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32670": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32671": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32672": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32674": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32675": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32676": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32678": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32679": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32680": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32682": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32683": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32684": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32685": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32686": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32687": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32688": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32689": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32690": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32692": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32694": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32695": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32696": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32698": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32700": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32701": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32702": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32704": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32705": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32708": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32709": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32710": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32711": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32712": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32713": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32714": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32715": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32716": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32717": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32718": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32719": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32720": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32722": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32723": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32725": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32728": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32729": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32730": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32731": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32733": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32741": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32742": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32743": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32744": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32745": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32746": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32748": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32749": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32750": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32751": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32752": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:32753": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:34617": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:34630": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:34675": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:34676": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:34677": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:35106": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:35119": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:35388": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:356": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:36179": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
    }
   },
   "S:36384": {
@@ -7444,6 +11832,354 @@
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
     "senato-della-repubblica-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S:3847": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:3855": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:3873": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:3883": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:3886": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:3894": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:3901": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:3913": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:3917": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:3923": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:3939": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:3941": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:3946": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:3949": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:4347": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:4351": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:4352": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:437": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:4373": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:4387": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:4393": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:4406": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:4427": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:4454": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:4493": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:4498": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:4509": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:4522": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:4526": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:4562": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:4569": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:4583": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:4584": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:4639": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:4696": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:4741": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:476": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:500": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:5126": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:532": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:580": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:594": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:63": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:638": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:645": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:6472": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:651": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:656": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:698": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:703": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:739": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:74": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:752": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:829": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:884": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:8988": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:961": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "S:991": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senato-della-repubblica-wikimedia-commons": "2026-11-15"
    }
   }
  },

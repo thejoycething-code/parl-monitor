@@ -3886,7 +3886,7 @@
       "sha256": "d1a5d1c5d775d2cea9141516c60db2aa3dd6f76738be63a157becc66b7af012a"
     },
     "member-photos": {
-      "bytes": 44029871,
+      "bytes": 44780202,
       "feeds": [
         "ar/",
         "at/",
@@ -3921,10 +3921,11 @@
         "us/",
         "uy/"
       ],
-      "files": 7425,
+      "files": 7587,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-08T22:02:42Z",
-      "sha256": "89796530936fee0d4b395976983e2ac586e5b13db33b32301a80a5767987b0cd"
+      "published_utc": "2026-11-15T14:17:29Z",
+      "sha256": "dea6dae5c138a35de19d98b75394499b1354a993e169a1892c948f426c3cb42d"
     },
     "zenodo": {
       "bytes": 212384839,
