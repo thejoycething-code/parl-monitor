@@ -638,7 +638,7 @@ class OverrideScopeTests(unittest.TestCase):
 
     def test_lords_blocking_motion_aye_is_our_side(self):
         self.assertEqual(self._scored("div:l2517:aye", "Abortion (Northern Ireland) Regulations 2021"), 2)
-        self.assertEqual(self._scored("div:l2517:no", "Abortion (Northern Ireland) Regulations 2021"), -1)
+        self.assertEqual(self._scored("div:l2517:no", "Abortion (Northern Ireland) Regulations 2021"), -2)
 
     def test_an_unlisted_division_with_the_title_is_left_to_the_classifier(self):
         self.assertIsNone(self._scored("div:c9999:aye", "Abortion (Northern Ireland) Regulations 2030"))

@@ -96,8 +96,10 @@ overrides:
 caps: []
   # (The 5 Aug 2026 cap at + for an Aye on the Northern Ireland abortion
   # regulations is replaced by the AT MOST 0 rule under floors, 15 Nov 2026.)
-  # (The 12 Sept 2026 cap at + for an Aye on the Terminally Ill Adults Bill is
-  # replaced by the stricter assisted suicide rule under floors, 15 Nov 2026.)
+  # Christopher, 12 Sept 2026: "no one who previously voted in favour of assisted
+  # suicide can be a ++". In the UK that cap at + is replaced by the stricter
+  # assisted suicide rule under floors (15 Nov 2026); config/core_votes.yaml
+  # still carries the 12 Sept rule to the other parliaments.
 
 # Floors: one vote that fixes a member's placement, whatever else is on the
 # record. Stricter than a cap: it pins the column rather than limiting it.
