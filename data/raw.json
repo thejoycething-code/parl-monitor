@@ -3757,7 +3757,7 @@
       "sha256": "982b97f14e514ac79f35bc4b473a4bac557d58a496f05efb1ce895bdd0a47a0c"
     },
     "2026-11-15": {
-      "bytes": 178040070,
+      "bytes": 178900764,
       "feeds": [
         "au-agenda",
         "au-committees",
@@ -3776,6 +3776,7 @@
         "br-chamber",
         "br-rollcalls",
         "ch-rollcalls",
+        "cl-rollcalls",
         "committee",
         "committees",
         "consultation",
@@ -3825,11 +3826,11 @@
         "whatson",
         "wms"
       ],
-      "files": 25824,
-      "parts": 3,
+      "files": 25979,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-11-15T13:30:58Z",
-      "sha256": "2c6256b3619c8b4e49984b4d55276a0a1313e724828384e735d47251ce1b8a2d"
+      "published_utc": "2026-11-15T13:54:33Z",
+      "sha256": "af4b54dd6b5a469ff0c76e317890383a7b0c34d177ebad134278d45b26a91366"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
