@@ -34,11 +34,20 @@ The invitation's agenda (napirend) is on that page, behind the CAPTCHA, and
 is not read: a point has no refs and is on our ground only through the
 committee's own name, never guessed from what it might discuss. On 21
 October 2026, 3 of 28 bodies had an invitation out (22, 21 and 27 October).
+
+INVITATIONS FROM THE PUBLIC PAGES (15 November 2026, tools/hu_felicitas.py
+invitations_step, while the W-API refuses us). The invitation's own page
+gives the agenda, so a point from it carries the agenda items as its detail
+and as the text it is classified on, the papers the items name ('T/961',
+joined to hu_papers by key) as refs, and the room. A withdrawn invitation (no
+longer listed) is not a point.
 """
 
 from __future__ import annotations
 
 import datetime
+import json
+import re
 
 from src import agenda
 
@@ -46,6 +55,7 @@ CC = "hu"
 SOURCE = ("the Országgyűlés's W-API (sitting days, papers' events and committees' meeting "
           "invitations), read by tools/hu_rollcalls.py")
 BILLS = ("hu_papers", "paper_key", "title", "tier")
+PAPER_KEY = re.compile(r"\b([A-Z]{1,2}/\d+)\b")
 SKIP_EVENTS = ("ülésvezetés", "felszólalás", "kétperces felszólalás", "vezérszónoki felszólalás",
                "Előadói válasz", "felkért szószóló")
 
@@ -72,15 +82,32 @@ def read_store(conn, today, days, log=print):
                                    refs=refs, url="https://www.parlament.hu/"))
     try:
         meetings = conn.execute(
-            "SELECT m.committee_id, m.date, m.time, COALESCE(c.name, m.name), m.url, c.kind "
-            "FROM hu_committee_meetings m LEFT JOIN hu_committees c USING (committee_id) "
-            "WHERE m.date >= ? AND m.date <= ? ORDER BY m.date, m.time", (today, until)).fetchall()
-    except Exception:                               # noqa: BLE001 - an older store: no committees yet
-        meetings = []
-    for cid, date, time_, name, url, kind in meetings:
+            "SELECT m.committee_id, m.date, m.time, COALESCE(c.name, m.name), m.url, c.kind, "
+            "m.place, m.agenda FROM hu_committee_meetings m LEFT JOIN hu_committees c "
+            "USING (committee_id) WHERE m.date >= ? AND m.date <= ? AND m.withdrawn IS NULL "
+            "ORDER BY m.date, m.time", (today, until)).fetchall()
+    except Exception:                               # noqa: BLE001 - an older store
+        try:
+            meetings = [r + (None, None) for r in conn.execute(
+                "SELECT m.committee_id, m.date, m.time, COALESCE(c.name, m.name), m.url, c.kind "
+                "FROM hu_committee_meetings m LEFT JOIN hu_committees c USING (committee_id) "
+                "WHERE m.date >= ? AND m.date <= ? ORDER BY m.date, m.time", (today, until))]
+        except Exception:                           # noqa: BLE001 - no committees yet
+            meetings = []
+    for cid, date, time_, name, url, kind, place, raw in meetings:
+        try:
+            items = [str(x) for x in json.loads(raw)] if raw else []
+        except (TypeError, ValueError):
+            items = []
+        text = " ".join(items) or None
+        refs = []
+        for key in sorted(set(PAPER_KEY.findall(text or ""))):
+            if conn.execute("SELECT 1 FROM hu_papers WHERE paper_key = ?", (key,)).fetchone():
+                refs.append(key)
+        detail = "; ".join(x for x in ([place] if place else []) + items) or kind
         points.append(agenda.point("hu-bizottsag-{0}-{1}{2}".format(cid, date, (
             "-" + time_.replace(":", "")) if time_ else ""), date, "Bizottsági ülés", body=name,
-            kind="committee", time=time_ or None, detail=kind, url=url))
+            kind="committee", time=time_ or None, detail=detail, url=url, refs=refs, text=text))
     if no_days:
         # The committees' invitations stand on their own (the sitting days come
         # from the same collector's ulesnap step, which may not have run yet).

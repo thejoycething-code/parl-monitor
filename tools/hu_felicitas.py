@@ -161,7 +161,7 @@ def run(conn, site, today, budget, tax, wl, since=None, until=None, log=print):
     s = {"listed": 0, "new": 0, "kept": 0, "positions_read": 0, "positions": 0, "gaps": 0,
          "unplaced": set(), "offsets": {}, "mismatch": 0, "left": 0,
          "papers": 0, "papers_read": 0, "members": 0, "committees": 0, "committee_seats": 0,
-         "committee_meetings": 0}
+         "committee_meetings": 0, "invitations": 0}
     from src.http import FetchError
 
     def gap(detail):
@@ -233,6 +233,8 @@ def run(conn, site, today, budget, tax, wl, since=None, until=None, log=print):
         members_step(conn, site, today, budget, gap, s)
     if hasattr(site, "committees"):
         committees_step(conn, site, today, budget, gap, s)
+    if hasattr(site, "invitations"):
+        invitations_step(conn, site, today, budget, gap, s)
     hu_rollcalls.link_divisions(conn, tax, wl)
     if s["unplaced"]:
         gap("felicitas: {0} name(s) join no member: {1}".format(
@@ -470,6 +472,88 @@ def committees_step(conn, site, today, budget, gap, s):
     conn.commit()
 
 
+INVITATIONS_AHEAD_DAYS = 60
+
+
+def _article(name):
+    """A committee's name without its leading article ('A ', 'Az '), for matching."""
+    return re.sub(r"^az? ", "", _norm(name))
+
+
+def invitation_committee(conn, name):
+    """The stored committee an invitation names (only by its text): the body
+    of that name, or a sub-committee named with its parent's name first."""
+    want = _article(name)
+    for cid, cname, pname in conn.execute(
+            "SELECT c.committee_id, c.name, p.name FROM hu_committees c LEFT JOIN hu_committees p "
+            "ON p.committee_id = c.parent_id ORDER BY c.committee_id"):
+        if _article(cname) == want or (pname and _article(pname + " " + cname) == want):
+            return cid
+    return None
+
+
+def invitations_step(conn, site, today, budget, gap, s):
+    """Every invitation out from today to INVITATIONS_AHEAD_DAYS on, each run
+    (a handful): its committee (matched by name), date, time, room and agenda
+    into hu_committee_meetings, the invitation's page as the link. An
+    invitation listed before and no longer listed is marked withdrawn (kept).
+    """
+    from src.http import FetchError
+    until = (datetime.date.fromisoformat(today)
+             + datetime.timedelta(days=INVITATIONS_AHEAD_DAYS)).isoformat()
+    try:
+        ids = site.invitations(today, until)
+    except (FetchError, ValueError, OSError) as exc:
+        gap("felicitas invitations {0} to {1} failed: {2}".format(today, until, exc))
+        return
+    read_all = True
+    for iid in ids:
+        if budget.exhausted():
+            s["left"] += 1
+            read_all = False
+            break
+        try:
+            inv = site.invitation(iid)
+        except (FetchError, ValueError, OSError) as exc:
+            gap("felicitas invitation {0} failed: {1}".format(iid, exc))
+            read_all = False
+            continue
+        if not inv:
+            gap("felicitas invitation {0}: the page holds no invitation".format(iid))
+            read_all = False
+            continue
+        cid = invitation_committee(conn, inv["committee"])
+        if cid is None:
+            gap("felicitas invitation {0}: committee '{1}' not in the store".format(
+                iid, inv["committee"]))
+            cid = "name:" + inv["committee"]
+        time_ = inv["time"] or ""
+        # a rescheduled invitation moves: its old date's row goes
+        conn.execute("DELETE FROM hu_committee_meetings WHERE invitation_id = ? AND NOT "
+                     "(committee_id = ? AND date = ? AND time = ?)", (iid, cid, inv["date"], time_))
+        conn.execute(
+            "INSERT INTO hu_committee_meetings (committee_id, date, time, name, url, source, "
+            "first_seen, last_seen, invitation_id, place, agenda, note, withdrawn) "
+            "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,NULL) ON CONFLICT(committee_id, date, time) DO UPDATE "
+            "SET name=excluded.name, url=excluded.url, source=excluded.source, "
+            "last_seen=excluded.last_seen, invitation_id=excluded.invitation_id, "
+            "place=excluded.place, agenda=excluded.agenda, note=excluded.note, withdrawn=NULL",
+            (cid, inv["date"], time_, inv["committee"], hu_felicitas.INVITATION_URL.format(iid),
+             SOURCE, today, today, iid, inv["place"], json.dumps(inv["agenda"], ensure_ascii=False),
+             inv["note"]))
+        s["invitations"] += 1
+    if read_all:
+        listed = set(ids)
+        for iid, in conn.execute(
+                "SELECT invitation_id FROM hu_committee_meetings WHERE source = ? AND "
+                "invitation_id IS NOT NULL AND withdrawn IS NULL AND date >= ? AND date <= ?",
+                (SOURCE, today, until)).fetchall():
+            if iid not in listed:
+                conn.execute("UPDATE hu_committee_meetings SET withdrawn = ? WHERE invitation_id = ?",
+                             (today, iid))
+    conn.commit()
+
+
 def record_source(conn, today):
     """The site's hu_sources row (one, updated each run), as the W-API keeps its own."""
     one = lambda sql: conn.execute(sql, (SOURCE,)).fetchone()[0]  # noqa: E731
@@ -503,7 +587,7 @@ def main(argv=None):
     from src.http import HttpClient
     from src.robots_guard import guard
     client = guard(HttpClient(raw_dir=args.raw_dir, throttle=hu_felicitas.THROTTLE_S), FEED)
-    site = hu_felicitas.FelicitasCommittees(client)
+    site = hu_felicitas.FelicitasInvitations(client)
     started = time.monotonic()
     s = run(conn, site, today, drain.Budget(args.budget_seconds), tax, wl,
             since=args.since, until=args.until)
@@ -512,7 +596,7 @@ def main(argv=None):
           "of {positions_read} vote(s) ({positions} positions); {mismatch} list(s) not matching "
           "their tally; matched stored votes by clock offset: {offs}; {papers} paper(s) listed, "
           "{papers_read} paper record(s) read; {members} member record(s) read; {committees} committee(s) with {committee_seats} seat(s) and "
-          "{committee_meetings} meeting(s); {gaps} gap(s); {req} "
+          "{committee_meetings} meeting(s); {invitations} invitation(s) ahead; {gaps} gap(s); {req} "
           "request(s) in {secs:.0f}s".format(offs=offs, req=site.requests,
                                             secs=time.monotonic() - started, **s))
     conn.close()
