@@ -1576,11 +1576,43 @@ Tests: `tests/test_store_shards.py` (save exports), `tests/test_collect_stage.py
 Chris added a 1 TB SSD ("M6 Mini SSD", APFS, on a Satechi dock; about 1 GB/s
 writes) and chose to move all of `~/runner` to it: the internal disk had 15
 GB free, and APFS clones (lanes, the store copy, raw) only stay free within
-one volume, so the runner moves whole. `~/runner` stays as a symlink to
-`/Volumes/M6 Mini SSD/runner`, so no plist, `~/runner/env` line or venv path
-changes.
+one volume, so the runner's data moves whole.
 
-The move, by hand or over ssh, in a quiet slot (nothing in a lane):
+**The layout (15 November 2026).** `~/runner` is a real folder on the
+internal disk. `~/runner/logs` is a real internal folder; every other entry
+(`parl-monitor`, `judge`, `locks`, `venv`, `env`, `cache`, `collect-stage`,
+the lanes, ...) is a symlink into `/Volumes/M6 Mini SSD/runner`, and the
+SSD's `logs` links back to the internal one. No plist, `~/runner/env` line or
+venv path changes. Two macOS privacy rules decide this shape, both learnt on
+15 November, when the move first made `~/runner` one link to the SSD:
+
+- **launchd opens each job's log itself, before bash starts, and macOS
+  refuses launchd an external volume.** With the logs on the SSD every slot
+  failed at once with `last exit code = 78: EX_CONFIG` ("Unable to open
+  stdout path ... Operation not permitted" in the system log) and wrote no
+  log line of its own. Hence logs stay internal.
+- **bash started by launchd needs Full Disk Access** to read the SSD. Without
+  it, its `ls`/`cat` of the lock queue come back empty (the errors go to
+  /dev/null), so every job waits in silence for its lock until LOCK_WAIT.
+  Granted once, at the Mini: System Settings > Privacy & Security > Full Disk
+  Access, +, Cmd-Shift-G: `/bin/bash`, `/bin/zsh`, `/usr/bin/perl`,
+  `/Library/Frameworks/Python.framework/Versions/3.14/bin/python3.14`. A
+  TCC refusal shows in `log show --last 30m --predicate 'subsystem ==
+  "com.apple.TCC"'` as `kTCCServiceSystemPolicyRemovableVolumes`.
+- A new top-level folder that `mini_run.sh` makes in `~/runner` lands on the
+  internal disk. The lane folders are therefore made on the SSD and linked
+  before the switch; a new kind of lane needs the same (`mkdir` on the SSD,
+  `ln -s` into `~/runner`), or its store clone becomes a full copy on the
+  internal disk.
+- The lanes' disk floor (`MINI_COLLECT_MIN_FREE_GB`) and `tools/disk_check.py`
+  measure the volume of `~/runner/parl-monitor` (the SSD), not of `~/runner`.
+
+**Run the whole sequence as one script on the Mini** (`nohup`, log on the
+internal disk, `resume` in a trap), never step by step from another machine:
+on 14 November the pause took the last lock at 23:28, the Air driving it had
+slept, and every job failed at the lock until 07:33.
+
+The move, in a quiet slot (nothing in a lane), after Full Disk Access:
 
     cd ~ && git -C ~/runner/parl-monitor fetch -q origin main
     for f in mini_pause.sh move_runner_to_ssd.sh; do
@@ -1598,10 +1630,13 @@ The move, by hand or over ssh, in a quiet slot (nothing in a lane):
   `resume`; one that waits longer than its LOCK_WAIT (2 h) gives up with its
   usual DM.
 - `move_runner_to_ssd.sh go` copies with `ditto`, leaving out the lanes and
-  the judge and read-only clones (they rebuild on their next run, borrowing
-  the writers' git objects), checks entry counts and the store's sha, then
-  renames `~/runner` to `~/runner.internal` (nothing is deleted) and links.
-  `back` switches to the internal copy again.
+  the read-only clone (they rebuild on their next run, borrowing the
+  writers' git objects; the judge clone is copied, since two plists run its
+  own `mini_run.sh`), checks entry counts and the store's sha, makes the
+  lane folders on the SSD, renames `~/runner` to `~/runner.internal`
+  (nothing is deleted) and builds the internal `~/runner` of links above.
+  `back` switches to the internal copy again (the split folder is kept as
+  `~/runner.split-<time>`).
 - **The SSD watch** (`tools/ssd_watch.py`, plist `ssd-watch`): every ten
   minutes, from `~/Library/Application Support/parl-monitor` on the internal
   disk with its own copy of the DM token, it DMs when `~/runner` is not
