@@ -416,6 +416,40 @@ class LxivTotals(unittest.TestCase):
         self.assertEqual(conn.execute("SELECT count(*) FROM mx_votes").fetchone()[0], 7)
 
 
+class LxivLists(unittest.TestCase):
+    # mx-rollcalls_sitl-64-list-162-1 (raw archive, 15 November 2026).
+    PAGE = ('<td width="20" valign="top" class="textoNegro"><span class="textoNegro"><b>1</B>'
+            '</span> </td>\n<td width="400" valign="top" align="left" class="textoNegro">'
+            '<span class="textoNegro"><a href="votaciones_por_pernplxiv.php?iddipt=476&pert=4" '
+            'class="linkVerde" >Acosta Pe\u00f1a Brasil Alberto</a></span></td>\n'
+            '<td width="280" valign="top" class="textoNegro"><span class="textoNegro"> Ausente'
+            '</span></td>\n'
+            '<td width="20" class="textoNegro"><span class="textoNegro"><b>2</B></span> </td>\n'
+            '<td class="textoNegro"><span class="textoNegro"><a href="votaciones_por_pernplxiv.php'
+            '?iddipt=477&pert=4" class="linkVerde" >Otra Persona</a></span></td>\n'
+            '<td class="textoNegro"><span class="textoNegro">A favor</span></td>')
+
+    def test_lxiv_list(self):
+        self.assertEqual(mxr.parse_listado(self.PAGE),
+                         [(476, "Acosta Pe\u00f1a Brasil Alberto", "Ausente"),
+                          (477, "Otra Persona", "A favor")])
+
+    def test_lxvi_list_still_reads(self):
+        rows = mxr.parse_listado(raw("sitl_list_2_14.html").decode("utf-8", "replace"))
+        self.assertTrue(rows)
+        self.assertEqual(rows[0][0], 274)
+        self.assertEqual(rows[0][2], "Ausente")
+
+    def test_lists_without_deputies_are_a_gap(self):
+        conn = store()
+        routes = [(k, (b"<html></html>" if "listados" in k or "partidot" in k else v))
+                  for k, v in vote_routes()]
+        _new, read, _ours, gaps = mxr.pull_votes(conn, FakeClient(routes), "2026-10-10",
+                                                 gaceta={}, log=lambda *a: None)
+        self.assertEqual((read, gaps), (0, 1))
+        self.assertIsNone(conn.execute("SELECT positions FROM mx_divisions").fetchone()[0])
+
+
 class Shards(unittest.TestCase):
     """Side by side (15 November 2026): shard K/N reads only the votes whose
     number is K mod N; every shard indexes them all."""
