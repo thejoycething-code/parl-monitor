@@ -93,7 +93,7 @@ SCHEMA = (
         areas        TEXT,               -- JSON: own + every linked bill's
         matched_terms TEXT,
         tier         INTEGER,
-        positions_fetched INTEGER,       -- 1 once every position is stored; 2 a symbolic committee vote (no roll call)
+        positions_fetched INTEGER,       -- 1 once every position is stored; 2 a symbolic committee vote (no roll call); 3 a hole in the source (no positions on 3 days)
         first_seen   TEXT,
         last_seen    TEXT
     )""",

@@ -230,6 +230,35 @@ class GapTests(unittest.TestCase):
         self.assertEqual(conn.execute("SELECT positions_fetched FROM br_divisions WHERE "
                                       "division_key='camara-2611313-31'").fetchone()[0], 1)
 
+    def test_a_vote_with_no_positions_on_three_days_is_a_hole_not_asked_again(self):
+        # 15 November 2026: one 2021 committee vote with no positions kept
+        # the history backfill's since-2010 period partial on every run.
+        pages = camara_pages()
+        url = "{0}/votacoes/2611313-31/votos".format(brr.CAMARA_API)
+        pages[url] = {"dados": []}
+        conn = store()
+        client = FakeClient(pages)
+        days = ["2026-12-01", "2026-12-02", "2026-12-03"]
+        results = [brr.run(conn, client, d, [2026], log=quiet, members=False, senado=False)
+                   for d in days]
+        self.assertEqual(results, [1, 1, 0])
+        self.assertEqual(conn.execute("SELECT positions_fetched FROM br_divisions WHERE "
+                                      "division_key='camara-2611313-31'").fetchone()[0], 3)
+        before = len(client.asked)
+        self.assertEqual(brr.run(conn, client, "2026-12-04", [2026], log=quiet, members=False,
+                                 senado=False), 0)
+        self.assertFalse(any("2611313-31" in u for u in client.asked[before:]))
+
+    def test_a_recent_vote_without_positions_stays_a_gap(self):
+        pages = camara_pages()
+        url = "{0}/votacoes/2611313-31/votos".format(brr.CAMARA_API)
+        pages[url] = {"dados": []}
+        conn = store()
+        client = FakeClient(pages)
+        for d in ("2026-09-10", "2026-09-11", "2026-09-12"):
+            self.assertEqual(brr.run(conn, client, d, [2026], log=quiet, members=False,
+                                     senado=False), 1)
+
     def test_the_budget_stops_the_position_drain_and_says_so(self):
         class Spent:
             def exhausted(self):
