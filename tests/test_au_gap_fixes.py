@@ -31,7 +31,7 @@ class PlanTests(unittest.TestCase):
     def test_nsw_years_reach_2010(self):
         labels = [p.label for p in au_votes().periods if p.label.startswith("nsw-")]
         self.assertIn("nsw-2010", labels)
-        self.assertEqual(labels[-1], "nsw-2010-r2")
+        self.assertEqual(labels[-1], "nsw-2010-r3")
 
     def test_2010_to_2015_are_read_again_with_the_fixed_parser(self):
         r2 = [p for p in au_votes().periods if p.label.startswith("nsw-") and p.label.endswith("-r2")]
@@ -39,6 +39,12 @@ class PlanTests(unittest.TestCase):
         for p in r2:
             self.assertIn("--reread-before", p.argv)
         self.assertIn("api.parliament.nsw.gov.au", au_votes().hosts)
+
+    def test_2010_to_2015_are_read_a_third_time_for_the_resolver(self):
+        r3 = [p for p in au_votes().periods if p.label.startswith("nsw-") and p.label.endswith("-r3")]
+        self.assertEqual([p.label for p in r3], ["nsw-{0}-r3".format(y) for y in range(2015, 2009, -1)])
+        for p in r3:
+            self.assertIn("2026-11-16", p.argv)
 
 
 class NswHistoryTests(unittest.TestCase):
@@ -139,6 +145,29 @@ class OldNswFormatTests(unittest.TestCase):
         self.assertEqual(resolve("name:Mr Andrew Fraser"), "9")
         self.assertEqual(resolve("118"), "118")
 
+    def test_initials_honorifics_chamber_and_dates_pick_the_member(self):
+        import sqlite3
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE aus_members (member_key TEXT, state TEXT, name TEXT, chamber TEXT, "
+                     "first_seen TEXT, last_seen TEXT)")
+        conn.executemany("INSERT INTO aus_members VALUES (?, 'nsw', ?, ?, ?, ?)", [
+            ("nsw:1", "Mr Ray Williams", "Legislative Assembly", "2007-03-01", "2019-03-01"),
+            ("nsw:2", "Mr John Williams", "Legislative Assembly", "2007-03-01", "2019-03-01"),
+            ("nsw:3", "Revd Fred Nile", "Legislative Council", "2005-01-01", "2023-03-01"),
+            ("nsw:4", "Mr Ian Evans", "Legislative Council", "1990-01-01", "1999-01-01"),
+            ("nsw:5", "Mr Greg Evans", "Legislative Council", "2009-01-01", "2016-01-01"),
+            ("nsw:6", "Ms Sue Smith", "Legislative Assembly", "2010-01-01", "2016-01-01"),
+        ])
+        la = au_states.nsw_name_resolver(conn, {}, "Legislative Assembly", "2012-05-01")
+        lc = au_states.nsw_name_resolver(conn, {}, "Legislative Council", "2012-05-01")
+        self.assertEqual(la("name:Mr R. C. Williams"), "1")   # initials pick Ray
+        self.assertEqual(la("name:Mr J. D. Williams"), "2")
+        self.assertEqual(la("name:Mr Williams"), "name:Mr Williams")   # two sat: left named
+        self.assertEqual(lc("name:Reverend Nile"), "3")       # Reverend matches Revd
+        self.assertEqual(lc("name:Mr Evans"), "5")            # only Greg sat in 2012
+        self.assertEqual(lc("name:Ms Smith"), "6")            # other House, the only one
+        self.assertEqual(la("name:Mr Smith"), "name:Mr Smith")   # Mr never matches Ms
+
     def test_the_archived_2015_and_2010_days_give_their_divisions(self):
         # Sitting days from the Mini's 13 November 2026 archive (the first pass
         # stored no division from either).
@@ -155,6 +184,18 @@ class OldNswFormatTests(unittest.TestCase):
         ethics = [t for t in fixture("nsw_toc_la_2010-11-30.xml")["topics"] if t["divisions"]][-1]
         self.assertEqual(ethics["heading"], "Education Amendment (Ethics) Bill 2010")
         self.assertEqual(ethics["divisions"][0]["stage"], "Agreement in Principle")
+
+
+class AustraliaPhotoTests(unittest.TestCase):
+    def test_openaustralia_is_the_last_fallback(self):
+        from src import member_photos as mph
+        routes = mph.ROUTES["au"]
+        oa = routes[-1]
+        self.assertTrue(oa.fallback and oa.usable)
+        self.assertIn("Wikimedia Commons", routes[-2].chamber)   # Commons is asked first
+        self.assertEqual(oa.photo("11063", "David Farley", "house", {})[0],
+                         "https://www.openaustralia.org.au/images/mpsL/11063.jpg")
+        self.assertEqual(oa.photo("uk.org/x", "X", None, {}), (None, None))
 
 
 def _members_conn(rows):

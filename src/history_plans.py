@@ -358,6 +358,16 @@ VOTES = [
              Period("nsw-{0}-r2".format(y), "{0}-01-01".format(y), "{0}-12-31".format(y),
                     ("tools/au_nsw_history.py", "--year", str(y), "--reread-before", "2026-11-14",
                      "--budget-seconds", B), 400)
+             for y in range(2015, 2009, -1)
+         ) + tuple(
+             # 15 November 2026: the r2 reads left 3,380 votes under names
+             # ('Reverend Nile', 'Mr R. C. Williams') because the resolver knew
+             # only members seen that day and first_seen never moved back. The
+             # r3 periods read 2015-2010 again so member spans rebuild and the
+             # wider resolver (initials, honorifics, chamber) names them.
+             Period("nsw-{0}-r3".format(y), "{0}-01-01".format(y), "{0}-12-31".format(y),
+                    ("tools/au_nsw_history.py", "--year", str(y), "--reread-before", "2026-11-16",
+                     "--budget-seconds", B), 400)
              for y in range(2015, 2009, -1)),
          hosts=("data.openaustralia.org.au", "api.parliament.nsw.gov.au")),
     Plan("eu", "votes", "ready", "EP open data API (documented): a year's sittings and their roll calls",

@@ -565,9 +565,17 @@ def store_nsw_day(conn, tax, toc, today, toc_id):
     for mid, (name, electorate) in toc["talkers"].items():
         conn.execute(
             "INSERT INTO aus_members (member_key, state, name, electorate, chamber, first_seen, last_seen) "
-            "VALUES (?,?,?,?,?,?,?) ON CONFLICT(member_key) DO UPDATE SET name=excluded.name, "
+            "VALUES (?,?,?,?,?,?,?) ON CONFLICT(member_key) DO UPDATE SET "
+            # The backfill reads newest first: an older day widens the span the
+            # member is known to have sat (the name resolver leans on it) but
+            # never overwrites the latest name or House.
+            "name=CASE WHEN excluded.last_seen >= aus_members.last_seen THEN excluded.name "
+            "ELSE aus_members.name END, "
             "electorate=COALESCE(excluded.electorate, aus_members.electorate), "
-            "chamber=excluded.chamber, last_seen=MAX(aus_members.last_seen, excluded.last_seen)",
+            "chamber=CASE WHEN excluded.last_seen >= aus_members.last_seen THEN excluded.chamber "
+            "ELSE aus_members.chamber END, "
+            "first_seen=MIN(aus_members.first_seen, excluded.first_seen), "
+            "last_seen=MAX(aus_members.last_seen, excluded.last_seen)",
             ("nsw:" + mid, "nsw", name, electorate, chamber, date, date))
     touched, ndiv, ours = set(), 0, 0
     resolve = nsw_name_resolver(conn, toc["talkers"], chamber, date)
@@ -626,12 +634,13 @@ def store_nsw_day(conn, tax, toc, today, toc_id):
     return len(touched), ndiv, ours
 
 
-HONORIFICS = {"the", "hon", "mr", "mrs", "ms", "miss", "dr", "prof", "sir", "dame", "rev"}
+HONORIFICS = {"the", "hon", "mr", "mrs", "ms", "miss", "dr", "prof", "sir", "dame", "rev",
+              "reverend", "revd"}
 FEMININE = {"mrs", "ms", "miss", "dame"}
 
 
 def _name_parts(name):
-    """(honorific set, surname-first tokens) of 'The Hon. TROY GRANT', 'Mr Grant'."""
+    """(honorific set, tokens) of 'The Hon. TROY GRANT', 'Mr Grant', 'Mr R. C. Williams'."""
     toks = [t for t in re.split(r"[\s.]+", fold(name or "").lower()) if t]
     hons = {t for t in toks if t in HONORIFICS}
     return hons, [t for t in toks if t not in HONORIFICS]
@@ -641,23 +650,46 @@ def _sex(hons):
     return "f" if hons & FEMININE else "m" if "mr" in hons else None
 
 
+def _names_match(want, toks):
+    """'Mr Williams', 'Mr Ray Williams' and 'Mr R. C. Williams' (initials
+    before the surname, 15 November 2026: 1,187 votes named that way) all
+    fit the member 'Mr Ray Williams': the surname must end the member's name,
+    and each initial must begin the member's given names in order, as far as
+    the member's name gives them."""
+    if not want or not toks:
+        return False
+    sur = [w for w in want if len(w) > 1]
+    lead = [w for w in want if len(w) == 1]
+    if want[-len(sur):] != sur or toks[-len(sur):] != sur:
+        return False
+    if not lead:
+        return True
+    given = toks[:-len(sur)]
+    if not given:
+        return False
+    return all(g.startswith(i) for i, g in zip(lead, given))
+
+
 def nsw_name_resolver(conn, talkers, chamber, date):
     """member id for a voter the file names but does not number (before 2016:
-    '<aye><id>0</id><name>Mr Anderson</name>'). The day's speakers first, then
-    the members already met in that House; a name matches when its words end
-    the member's name, and a woman's honorific never matches 'Mr' or the
-    reverse. A name that matches no one, or more than one member who sat on
-    the day, stays 'name:<name>' (resolve_nsw_named_votes tries again once
-    more of the year is read)."""
+    '<aye><id>0</id><name>Mr Anderson</name>'). Asked in order, the first that
+    gives exactly one member wins and the first that gives several stops:
+    the day's speakers; that House's members known to have sat on the day
+    (first_seen..last_seen); that House's members; any NSW member who sat on
+    the day (a member who changed House); any NSW member. A name matches when
+    its words end the member's name (initials checked against the given
+    names), and a woman's honorific never matches 'Mr' or the reverse. A name
+    left unmatched or ambiguous stays 'name:<name>' (resolve_nsw_named_votes
+    tries again once more days are read)."""
     pool = {}
     for mid, (name, _e) in talkers.items():
-        pool[mid] = (name, None, None, True)
-    for mid, name, first, last in conn.execute(
-            "SELECT member_key, name, first_seen, last_seen FROM aus_members "
-            "WHERE state='nsw' AND chamber=?", (chamber,)).fetchall():
+        pool[mid] = (name, None, None, True, True)
+    for mid, name, first, last, ch in conn.execute(
+            "SELECT member_key, name, first_seen, last_seen, chamber FROM aus_members "
+            "WHERE state='nsw'").fetchall():
         mid = mid.split(":", 1)[1]
         if mid not in pool and not mid.startswith("name:"):
-            pool[mid] = (name, first, last, False)
+            pool[mid] = (name, first, last, False, ch == chamber)
 
     def resolve(voter):
         if not voter.startswith("name:"):
@@ -667,18 +699,20 @@ def nsw_name_resolver(conn, talkers, chamber, date):
             return voter
         sex = _sex(hons)
         found = []
-        for mid, (name, first, last, today_) in pool.items():
+        for mid, (name, first, last, today_, same) in pool.items():
             h, toks = _name_parts(name)
-            if toks[-len(want):] != want:
+            if not _names_match(want, toks):
                 continue
             if sex and _sex(h) and _sex(h) != sex:
                 continue
-            found.append((mid, today_, (first or "") <= date <= (last or "9999")))
-        for pick in (lambda f: f[1], lambda f: f[2], lambda f: True):
-            hit = [f[0] for f in found if pick(f)]
-            if len(set(hit)) == 1:
-                return hit[0]
-            if len(set(hit)) > 1:
+            sat = bool(first) and first <= date <= (last or "9999")
+            found.append((mid, today_, sat, same))
+        for pick in (lambda f: f[1], lambda f: f[3] and f[2], lambda f: f[3],
+                     lambda f: f[2], lambda f: True):
+            hit = {f[0] for f in found if pick(f)}
+            if len(hit) == 1:
+                return hit.pop()
+            if len(hit) > 1:
                 return voter
         return voter
     return resolve

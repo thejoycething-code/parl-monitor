@@ -1399,6 +1399,21 @@ def commons_route(cc, chamber, legislature, sql, cfg):
 for _row in COMMONS_CHAMBERS:
     ROUTES[_row[0]].append(commons_route(*_row))
 
+# Australia's last resort (15 November 2026 audit: 63 of 226 sitting members
+# had no photo; aph.gov.au answers 403 and Commons has none for them).
+# OpenAustralia shows the Parliament's own portraits under the member's
+# OpenAustralia person ID, which is au_members.person_id. Same licence class
+# as the held official route (Chris's 12 October 2026 decision on APH photos),
+# and only for the members Commons left without one.
+ROUTES["au"].append(Route(
+    "au", "Parliament of Australia (via OpenAustralia)", "48th Parliament", "unclear_used",
+    "licence unclear (12 Oct 2026 decision); the Parliament's portraits as OpenAustralia shows them",
+    "https://www.openaustralia.org.au/", UNCLEAR.format("Parliament of Australia"),
+    "SELECT person_id, name, house FROM au_members WHERE current = 1",
+    photo=_id_photo("https://www.openaustralia.org.au/images/mpsL/{k}.jpg",
+                    "https://www.openaustralia.org.au/mp/?p={k}"),
+    fallback=True))
+
 
 def countries():
     return sorted(ROUTES)
