@@ -271,6 +271,25 @@ class Collecting(unittest.TestCase):
         self.assertGreater(s["left"], 0)
         self.assertEqual(len(client.posts), 1)
 
+    def test_an_earlier_term_asks_for_that_term_from_its_first_day(self):
+        # The history drain (15 November 2026): --term N, votes only.
+        client = FakeClient()
+        site = hu_felicitas.Felicitas(client)
+        lines = []
+        tool.run(self.conn, site, "2026-11-13", drain.Budget(0), self.tax, self.wl,
+                 log=lines.append, term=42)
+        url, body = client.posts[0]
+        self.assertEqual(body["pCiklus"], 42)
+        self.assertEqual(body["hCiklusElejeLimit"], "2022-05-02")
+        self.assertEqual(body["pIdoszakEleje"], "2022-05-02")
+        self.assertEqual(body["pIdoszakVege"], "2026-05-08")
+        self.assertTrue(any("left for later" in l for l in lines))
+        # inside the term, resume from 14 days before its last fully read day
+        self.conn.execute("INSERT INTO hu_divisions (vote_ts, date, time, source, positions_read, "
+                          "secret, kind) VALUES ('2023.03.07.12:00:00', '2023-03-07', '12:00:00', "
+                          "'felicitas', 1, 0, 'dontes')")
+        self.assertEqual(tool.start_date(self.conn, None, "2022-05-02", "2026-05-08"), "2023-02-21")
+
 
 if __name__ == "__main__":
     unittest.main()

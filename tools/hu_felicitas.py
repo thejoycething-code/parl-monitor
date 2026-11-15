@@ -65,17 +65,20 @@ def _gap(conn, today, detail):
     db.record_gap(conn, FEED, detail, today)
 
 
-def start_date(conn, since=None):
+def start_date(conn, since=None, term_start=None, term_end=None):
     """The first day to read: `since`, else RECHECK_DAYS before the last day
-    whose votes all carry positions, else the term's first day."""
+    (inside the term) whose votes all carry positions, else the term's first
+    day. The term is the current one unless given (--term)."""
     if since:
         return since
+    term_start = term_start or hu_felicitas.TERM_START
     row = conn.execute("SELECT MAX(date) FROM hu_divisions WHERE COALESCE(positions_read, 0) = 1 "
-                       "AND date >= ?", (hu_felicitas.TERM_START,)).fetchone()
+                       "AND date >= ? AND date <= ?",
+                       (term_start, term_end or "9999-12-31")).fetchone()
     if not row or not row[0]:
-        return hu_felicitas.TERM_START
+        return term_start
     d = datetime.date.fromisoformat(row[0]) - datetime.timedelta(days=RECHECK_DAYS)
-    return max(d.isoformat(), hu_felicitas.TERM_START)
+    return max(d.isoformat(), term_start)
 
 
 def stored_key(conn, v):
@@ -157,7 +160,9 @@ def needs_positions(conn, ts):
     return bool(row) and not row[0] and not row[1] and row[2] == "dontes"
 
 
-def run(conn, site, today, budget, tax, wl, since=None, until=None, log=print):
+def run(conn, site, today, budget, tax, wl, since=None, until=None, log=print, term=None):
+    """The weekly step, or with `term` an earlier term's votes only (the
+    history drain, 15 November 2026: the W-API refuses our access code)."""
     s = {"listed": 0, "new": 0, "kept": 0, "positions_read": 0, "positions": 0, "gaps": 0,
          "unplaced": set(), "offsets": {}, "mismatch": 0, "left": 0,
          "papers": 0, "papers_read": 0, "members": 0, "committees": 0, "committee_seats": 0,
@@ -168,13 +173,25 @@ def run(conn, site, today, budget, tax, wl, since=None, until=None, log=print):
         s["gaps"] += 1
         _gap(conn, today, detail)
 
-    first = start_date(conn, since)
-    last = until or today
+    if term is not None:
+        term_start, term_end = hu_felicitas.TERMS[term]
+        first = start_date(conn, since, term_start, term_end)
+        last = until or term_end
+    else:
+        first = start_date(conn, since)
+        last = until or today
     try:
-        listed = site.votes(first, last, today)
+        if term is not None:
+            listed = site.votes(first, last, today, term=term, term_start=term_start)
+        else:
+            listed = site.votes(first, last, today)
     except (FetchError, ValueError, OSError) as exc:
         gap("felicitas vote list {0} to {1} failed: {2}".format(first, last, exc))
         listed = []
+    total = getattr(site, "listed_total", None)
+    if total is not None and total > len(listed):
+        log("  {0} of {1} vote(s) listed from {2}; the rest drains next run".format(
+            len(listed), total, first))
     votes = [v for v in (hu_felicitas.parse_vote(d) for d in listed) if v]
     s["listed"] = len(votes)
     izon = izon_map(conn, votes)
@@ -228,19 +245,19 @@ def run(conn, site, today, budget, tax, wl, since=None, until=None, log=print):
         s["positions"] += n
         s["unplaced"].update(unplaced)
         conn.commit()
-    if hasattr(site, "papers"):
+    if term is None and hasattr(site, "papers"):
         papers_step(conn, site, first, last, today, budget, tax, wl, gap, s, log=log)
         members_step(conn, site, today, budget, gap, s)
-    if hasattr(site, "committees"):
+    if term is None and hasattr(site, "committees"):
         committees_step(conn, site, today, budget, gap, s)
-    if hasattr(site, "invitations"):
+    if term is None and hasattr(site, "invitations"):
         invitations_step(conn, site, today, budget, gap, s)
     hu_rollcalls.link_divisions(conn, tax, wl)
     if s["unplaced"]:
         gap("felicitas: {0} name(s) join no member: {1}".format(
             len(s["unplaced"]), ", ".join(sorted(s["unplaced"])[:10])))
     if s["left"]:
-        log("  {0} vote(s)' positions left for the next run (budget)".format(s["left"]))
+        log("  {0} vote(s)' positions left for later (budget)".format(s["left"]))
     record_source(conn, today)
     conn.commit()
     return s
@@ -579,6 +596,8 @@ def main(argv=None):
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
     ap.add_argument("--since", help="read votes from this ISO date")
     ap.add_argument("--until", help="read votes up to this ISO date (default today)")
+    ap.add_argument("--term", type=int, choices=sorted(hu_felicitas.TERMS),
+                    help="an earlier term's votes and positions only (the history drain)")
     args = ap.parse_args(argv)
     conn = db.connect(args.db)
     hu_store.ensure_schema(conn)
@@ -587,10 +606,11 @@ def main(argv=None):
     from src.http import HttpClient
     from src.robots_guard import guard
     client = guard(HttpClient(raw_dir=args.raw_dir, throttle=hu_felicitas.THROTTLE_S), FEED)
-    site = hu_felicitas.FelicitasInvitations(client)
+    site = (hu_felicitas.Felicitas(client) if args.term
+            else hu_felicitas.FelicitasInvitations(client))
     started = time.monotonic()
     s = run(conn, site, today, drain.Budget(args.budget_seconds), tax, wl,
-            since=args.since, until=args.until)
+            since=args.since, until=args.until, term=args.term)
     offs = ", ".join("{0:+d} h: {1}".format(k, v) for k, v in sorted(s["offsets"].items())) or "none"
     print("hu-felicitas: {listed} vote(s) listed, {new} new, {kept} kept from the W-API; positions "
           "of {positions_read} vote(s) ({positions} positions); {mismatch} list(s) not matching "
