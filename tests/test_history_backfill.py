@@ -528,6 +528,10 @@ class AutoDrainTests(unittest.TestCase):
         keys = tool.auto_keys(conn, plans, "2010-01-01")
         self.assertIn(("fr", "votes"), keys)
         self.assertIn(("it", "votes"), keys)
+        # A partial run with any other last line is not evidence either.
+        for _ in range(3):
+            hb.record(conn, it, it.periods[0], "partial", 3, 1, "it-rollcalls: 0 division(s) [gap]")
+        self.assertIn(("it", "votes"), tool.auto_keys(conn, plans, "2010-01-01"))
         # A refusal still counts.
         hb.record(conn, it, it.periods[0], "partial", 3, 1, "[breaker] host closed for this run")
         self.assertNotIn(("it", "votes"), tool.auto_keys(conn, plans, "2010-01-01"))
