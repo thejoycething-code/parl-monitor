@@ -449,10 +449,11 @@ COMMITTEE_SOURCE = "hu-bizottsagok"     # mi_groups.source
 def committee_kind(kind):
     """mi_groups.kind for the record's tipus: an inquiry committee
     (vizsgálóbizottság) is 'inquiry', every other body a 'committee'."""
-    return "inquiry" if (kind or "").lower() in hu_wapi.INQUIRY_KINDS else "committee"
+    k = (kind or "").lower()
+    return "inquiry" if any(k.startswith(i) for i in hu_wapi.INQUIRY_KINDS) else "committee"
 
 
-def store_committees(conn, bodies, today, complete=True):
+def store_committees(conn, bodies, today, complete=True, source=SOURCE):
     """Each committee read (hu_wapi.parse_committee dicts) into hu_committees
     and its invitation into hu_committee_meetings; the seats into mi_groups
     (source COMMITTEE_SOURCE), replaced only when `complete` (every listed
@@ -475,14 +476,14 @@ def store_committees(conn, bodies, today, complete=True):
             "parent_id=excluded.parent_id, created=excluded.created, seats=excluded.seats, "
             "next_meeting=excluded.next_meeting, source=excluded.source, last_seen=excluded.last_seen",
             (b["committee_id"], b["name"], b["kind"], b["parent_id"], b["created"], len(b["seats"]),
-             b["meeting_date"], SOURCE, today, today))
+             b["meeting_date"], source, today, today))
         if b["meeting_date"]:
             conn.execute(
                 "INSERT INTO hu_committee_meetings (committee_id, date, time, name, url, source, "
                 "first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?) ON CONFLICT(committee_id, date, time) "
                 "DO UPDATE SET name=excluded.name, url=excluded.url, last_seen=excluded.last_seen",
                 (b["committee_id"], b["meeting_date"], b["meeting_time"] or "", b["name"],
-                 b["invitation_url"], SOURCE, today, today))
+                 b["invitation_url"], source, today, today))
             meetings += 1
         for seat in b["seats"]:
             groups.append(mi.group(member_key=seat["member_id"] if seat["member_id"] in known

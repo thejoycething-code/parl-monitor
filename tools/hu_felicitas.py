@@ -37,6 +37,7 @@ import argparse
 import datetime
 import json
 import os
+import re
 import sys
 import time
 
@@ -159,7 +160,8 @@ def needs_positions(conn, ts):
 def run(conn, site, today, budget, tax, wl, since=None, until=None, log=print):
     s = {"listed": 0, "new": 0, "kept": 0, "positions_read": 0, "positions": 0, "gaps": 0,
          "unplaced": set(), "offsets": {}, "mismatch": 0, "left": 0,
-         "papers": 0, "papers_read": 0, "members": 0}
+         "papers": 0, "papers_read": 0, "members": 0, "committees": 0, "committee_seats": 0,
+         "committee_meetings": 0}
     from src.http import FetchError
 
     def gap(detail):
@@ -229,6 +231,8 @@ def run(conn, site, today, budget, tax, wl, since=None, until=None, log=print):
     if hasattr(site, "papers"):
         papers_step(conn, site, first, last, today, budget, tax, wl, gap, s, log=log)
         members_step(conn, site, today, budget, gap, s)
+    if hasattr(site, "committees"):
+        committees_step(conn, site, today, budget, gap, s)
     hu_rollcalls.link_divisions(conn, tax, wl)
     if s["unplaced"]:
         gap("felicitas: {0} name(s) join no member: {1}".format(
@@ -336,6 +340,136 @@ def members_step(conn, site, today, budget, gap, s):
         conn.commit()
 
 
+# --- committees (15 November 2026) ------------------------------------------------
+
+COMMITTEES_EVERY_DAYS = 6   # the committees are read about once a week (~120 requests)
+
+
+def _norm(name, parent=None):
+    """A committee's name for matching: lower case, single spaces, a
+    sub-committee's parent prefix and the possessive '-a' ending dropped
+    ('Agrár- ... Bizottság Ellenőrző Albizottsága' -> 'ellenőrző albizottság')."""
+    n = " ".join((name or "").lower().split())
+    p = " ".join((parent or "").lower().split())
+    if p and n.startswith(p + " "):
+        n = n[len(p) + 1:]
+    return re.sub(r"albizottsága$", "albizottság", n)
+
+
+def committees_due(conn, today):
+    last = conn.execute("SELECT MAX(last_seen) FROM hu_committees WHERE source = ?",
+                        (SOURCE,)).fetchone()[0]
+    if not last:
+        return True
+    return (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(last)).days \
+        >= COMMITTEES_EVERY_DAYS
+
+
+def committee_id(conn, rec, parent_id, parent_name, list_name):
+    """The store's key: the W-API's id from the record's code, else the stored
+    body of the same name (and parent, for a sub-committee), else the UUID."""
+    if rec["wapi_id"]:
+        return rec["wapi_id"]
+    want = {_norm(rec["name"], parent_name), _norm(list_name, parent_name)}
+    for cid, name in conn.execute(
+            "SELECT committee_id, name FROM hu_committees WHERE parent_id IS ? ORDER BY committee_id",
+            (parent_id,)):
+        if _norm(name, parent_name) in want:
+            return cid
+    return rec["uuid"]
+
+
+def stored_seats(conn, cid):
+    """The seats the store holds for a committee (mi_groups), as mi.group dicts."""
+    from src import member_intel as mi
+    mi.ensure(conn)
+    return [mi.group(member_key=r[0], member_ref=r[1], name=r[2], kind=r[3], group_type=r[4],
+                     group_key=r[5], group_name=r[6], role=r[7])
+            for r in conn.execute(
+                "SELECT member_key, member_ref, name, kind, group_type, group_key, group_name, "
+                "role FROM mi_groups WHERE cc = 'hu' AND source = ? AND group_key = ?",
+                (hu_rollcalls.COMMITTEE_SOURCE, cid))]
+
+
+def store_meetings(conn, cid, name, meetings, today):
+    for m in meetings:
+        conn.execute(
+            "INSERT INTO hu_committee_meetings (committee_id, date, time, name, url, source, "
+            "first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?) ON CONFLICT(committee_id, date, time) "
+            "DO UPDATE SET name=excluded.name, url=COALESCE(excluded.url, hu_committee_meetings.url), "
+            "last_seen=excluded.last_seen",
+            (cid, m["date"], m["time"] or "", name, m["url"], SOURCE, today, today))
+    return len(meetings)
+
+
+def committees_step(conn, site, today, budget, gap, s):
+    """The term's committees and sub-committees, about once a week: each
+    body's record, seats and last 20 meetings. Keyed on the W-API's id (the
+    record's code, or the stored body of the same name and parent), so the
+    W-API's rows and the profiles' committee lines carry on. A body whose
+    seat list comes back empty (the site lists none for sub-committees)
+    keeps the seats the store holds; the seats are replaced whole only when
+    every listed body was read."""
+    from src.http import FetchError
+    if not committees_due(conn, today):
+        return
+    try:
+        listed = site.committees()
+    except (FetchError, ValueError, OSError) as exc:
+        gap("felicitas committee list failed: {0}".format(exc))
+        return
+    if not listed:
+        gap("felicitas committee list: no current committees listed")
+        return
+    read, complete = [], True
+    for uuid, list_name in listed:
+        if budget.exhausted():
+            s["left"] += 1
+            complete = False
+            break
+        try:
+            rec = site.committee(uuid)
+            seats = site.committee_members(uuid) if rec else []
+            meetings = site.committee_meetings(uuid) if rec else []
+        except (FetchError, ValueError, OSError) as exc:
+            gap("felicitas committee {0} ({1}) failed: {2}".format(uuid, list_name, exc))
+            complete = False
+            continue
+        if not rec:
+            gap("felicitas committee {0} ({1}): the reply holds no committee".format(uuid, list_name))
+            complete = False
+            continue
+        read.append((uuid, list_name, rec, seats, meetings))
+    # Main committees first, so a sub-committee finds its parent: the main
+    # body whose listed name is the longest start of the sub-committee's.
+    mains = {}
+    bodies = []
+    for uuid, list_name, rec, seats, meetings in sorted(read, key=lambda x: not x[2]["main"]):
+        parent_id = parent_name = None
+        if not rec["main"]:
+            best = max((m for m in mains.values() if list_name.startswith(m[1] + " ")),
+                       key=lambda m: len(m[1]), default=None)
+            if best is None:
+                gap("felicitas committee {0} ({1}): no parent committee found".format(uuid, list_name))
+            else:
+                parent_id, parent_name = best[0], best[2]
+        cid = committee_id(conn, rec, parent_id, parent_name, list_name)
+        if rec["main"]:
+            mains[uuid] = (cid, list_name, rec["name"])
+        if not seats:
+            seats = [{"member_id": g["member_ref"], "name": g["name"], "faction": None,
+                      "role": g["role"]} for g in stored_seats(conn, cid)]
+        bodies.append({"committee_id": cid, "name": rec["name"], "kind": rec["kind"],
+                       "parent_id": parent_id, "created": rec["created"], "seats": seats,
+                       "meeting_date": None, "meeting_time": None, "invitation_url": None})
+        s["committee_meetings"] += store_meetings(conn, cid, rec["name"], meetings, today)
+    n, seats, _ = hu_rollcalls.store_committees(conn, bodies, today, complete=complete, source=SOURCE)
+    s["committees"], s["committee_seats"] = n, seats
+    if not complete:
+        gap("felicitas committees: {0} of {1} read; last run's seats kept".format(n, len(listed)))
+    conn.commit()
+
+
 def record_source(conn, today):
     """The site's hu_sources row (one, updated each run), as the W-API keeps its own."""
     one = lambda sql: conn.execute(sql, (SOURCE,)).fetchone()[0]  # noqa: E731
@@ -369,7 +503,7 @@ def main(argv=None):
     from src.http import HttpClient
     from src.robots_guard import guard
     client = guard(HttpClient(raw_dir=args.raw_dir, throttle=hu_felicitas.THROTTLE_S), FEED)
-    site = hu_felicitas.FelicitasRecord(client)
+    site = hu_felicitas.FelicitasCommittees(client)
     started = time.monotonic()
     s = run(conn, site, today, drain.Budget(args.budget_seconds), tax, wl,
             since=args.since, until=args.until)
@@ -377,7 +511,8 @@ def main(argv=None):
     print("hu-felicitas: {listed} vote(s) listed, {new} new, {kept} kept from the W-API; positions "
           "of {positions_read} vote(s) ({positions} positions); {mismatch} list(s) not matching "
           "their tally; matched stored votes by clock offset: {offs}; {papers} paper(s) listed, "
-          "{papers_read} paper record(s) read; {members} member record(s) read; {gaps} gap(s); {req} "
+          "{papers_read} paper record(s) read; {members} member record(s) read; {committees} committee(s) with {committee_seats} seat(s) and "
+          "{committee_meetings} meeting(s); {gaps} gap(s); {req} "
           "request(s) in {secs:.0f}s".format(offs=offs, req=site.requests,
                                             secs=time.monotonic() - started, **s))
     conn.close()
