@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 2903773184,
+  "bytes": 2903785472,
   "form": "shards",
   "gz_bytes": 63439548,
-  "gz_total_bytes": 645733564,
-  "manifest_sha256": "3e9d8ced963bc791f620b3787371e65f05ab8e466a55f655e4d846e0874edcfd",
+  "gz_total_bytes": 645735678,
+  "manifest_sha256": "f387ada90ddf26cba320dfe95573039947c79eeee6a1f8e9468d127da5e203a7",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-11-15T16:49:00Z",
-  "sha256": "b4c46a2bda8fad68d64801139d672aef383380e4a3cf27c581afff751c6d844f",
+  "published_utc": "2026-11-15T16:50:35Z",
+  "sha256": "2a65c58aa15489a42f0d4340fe4c1fcebe5663598000d68d8be0368d19537414",
   "shards": {
     "ar": {
       "asset": "store-ar-e33e3caad647764d.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "231b9b5478561e39a0bd12e823f7750d5a9d366e886091cca563f519e1b39d53"
     },
     "core": {
-      "asset": "store-core-5db720979da2ea7d.db.gz",
-      "bytes": 159387648,
-      "gz_bytes": 28923840,
-      "gz_sha256": "5db720979da2ea7d4437a7afb76be93c532a82b97eda443b916b4aba4488b3c3",
-      "sha256": "03553d81463519065388bc97dcad5272c08f9349bdf10a446a1eebc81661c19a"
+      "asset": "store-core-5e6b49ed7a53f0da.db.gz",
+      "bytes": 159391744,
+      "gz_bytes": 28923835,
+      "gz_sha256": "5e6b49ed7a53f0dacc2950a2423a7a3ae40c1083ab96dc8ce04e4c447aa19942",
+      "sha256": "ade10abb755d02cd8d872d006211402e4c605d22660cce982265efa82f95e9d4"
     },
     "de": {
       "asset": "store-de-6114d7d44e61222b.db.gz",
@@ -194,11 +194,11 @@
       "sha256": "1ecfeda693bb56225dee7b79d88611356f15a797505f2558d3769daec133f1a2"
     },
     "hu": {
-      "asset": "store-hu-59ecbc9cf03c6f52.db.gz",
-      "bytes": 13262848,
-      "gz_bytes": 1791152,
-      "gz_sha256": "59ecbc9cf03c6f5231ff1a1228d954d44c7de235fa845a14e72e71d6f78d72dc",
-      "sha256": "27a144109c033786a12d041f24a8fac85e1e7a9a6fc3613e62d78393a941ed87"
+      "asset": "store-hu-1333cfe7f147a178.db.gz",
+      "bytes": 13271040,
+      "gz_bytes": 1793234,
+      "gz_sha256": "1333cfe7f147a178071f1d8c073b35a05b75a53e47baa8a19a89032bb6f34099",
+      "sha256": "f13dfcd41fa59944c54af9efbae827a32752861db93daa2e4d3f23486337a550"
     },
     "ie": {
       "asset": "store-ie-cd064d35c994b680.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "7e542afa0c5ae04389e8194401f2e43c22daa733db7d61b42315f4f3971df5d3"
     },
     "runs": {
-      "asset": "store-runs-59bafb043dcbd6b7.db.gz",
+      "asset": "store-runs-c79ee1a8311e7ca1.db.gz",
       "bytes": 28672,
-      "gz_bytes": 4796,
-      "gz_sha256": "59bafb043dcbd6b7f76aa5898447fcad24c8d195d7bbbfb07107814f6e7e7be2",
-      "sha256": "716b289e9d19f01702d4a6f6fe01274f0fe76d482ffe3b3c17e86623f364bf04"
+      "gz_bytes": 4833,
+      "gz_sha256": "c79ee1a8311e7ca1c3ca0af39018d0c451912078db07398b51b3949f23583445",
+      "sha256": "d62045bebbe2c9a03d3b4cdc6271ae6ee9b0f0c9a4fe9c4766ed427afa291483"
     },
     "sk": {
       "asset": "store-sk-deabe473b107e319.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "ca8f99289072c7c36cf754d3e8c115017f63f875e8a1db6a13d6fdb2d7ac2212"
     }
   },
-  "store_sha": "81bcce75aee62f4ddb3582beaf73ee2de613e6ab0b30e7c06eb0ff84c409b92d",
+  "store_sha": "bef85e5d929b44b8ea5e700600e3ce95aef5a8df36fe9cf22640acb0ba2ff99d",
   "tables": {
-    "_delta_applied": 22,
+    "_delta_applied": 23,
     "amendment_text": 62594,
     "api_spend": 5416,
     "appg_officers": 24,
@@ -659,7 +659,7 @@
     "fr_votes": 2892883,
     "fr_votes_n": 2892883,
     "fundraising_series": 15,
-    "gaps": 25620,
+    "gaps": 25626,
     "gov_departments": 27,
     "gov_doc_runs": 486,
     "gov_doc_text_reads": 3082,
@@ -695,15 +695,15 @@
     "hr_speeches": 123,
     "hr_transcripts": 1042,
     "hr_votes": 101966,
-    "hu_committee_meetings": 2,
-    "hu_committees": 37,
+    "hu_committee_meetings": 44,
+    "hu_committees": 38,
     "hu_divisions": 468,
     "hu_gazette_entries": 893,
     "hu_gazette_issues": 128,
     "hu_group_spells": 376,
     "hu_mandates": 371,
     "hu_members": 203,
-    "hu_paper_events": 5832,
+    "hu_paper_events": 5835,
     "hu_papers": 1092,
     "hu_record_reads": 550,
     "hu_rulings": 101,
