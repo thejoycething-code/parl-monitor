@@ -18,6 +18,8 @@
 #     CA_GAZETTE_FORGET="p1-2011-*" Gazette issues to drop and re-read (globs)
 #     CA_FEDERAL_BACKFILL="senate committees courts"  (one part a run, as on GitHub)
 #     CA_REFRESH_MEMBERS=true   repair names/parties/ridings from the rosters
+#     CA_SENATE_JOURNALS="40-3 41-1 41-2"  Senate recorded votes before 2016 from the
+#                               Journals of the Senate (tools/ca_senate_journals.py)
 #     CA_RETAG=true             retag stored rows under the current taxonomy, then
 #                               re-gate the cached amendment text (offline)
 # Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c, 14 November
@@ -30,10 +32,10 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Canada backfill}"
 export PYTHONUNBUFFERED=1
 on() { [ "${1:-}" = "true" ] || [ "${1:-}" = "1" ]; }
-if ! on "${CA_BACKFILL:-}" && [ -z "${CA_ROLLCALL_SESSIONS:-}${CA_OLDER_SESSIONS:-}${CA_GAZETTE_SINCE:-}${CA_FEDERAL_BACKFILL:-}" ] \
+if ! on "${CA_BACKFILL:-}" && [ -z "${CA_ROLLCALL_SESSIONS:-}${CA_OLDER_SESSIONS:-}${CA_GAZETTE_SINCE:-}${CA_FEDERAL_BACKFILL:-}${CA_SENATE_JOURNALS:-}" ] \
    && ! on "${CA_REFRESH_MEMBERS:-}" && ! on "${CA_RETAG:-}"; then
   echo "nothing asked for: set CA_BACKFILL, CA_OLDER_SESSIONS, CA_ROLLCALL_SESSIONS, CA_GAZETTE_SINCE,"
-  echo "CA_FEDERAL_BACKFILL, CA_REFRESH_MEMBERS or CA_RETAG (see the head of this script)"
+  echo "CA_FEDERAL_BACKFILL, CA_SENATE_JOURNALS, CA_REFRESH_MEMBERS or CA_RETAG (see the head of this script)"
   exit 2
 fi
 python3 tools/raw_state.py --pull || exit 1
@@ -52,6 +54,9 @@ done
 for s in ${CA_OLDER_SESSIONS:-}; do
   python3 tools/ca_rollcalls.py --session "$s" || rc=1
   python3 tools/ca_senate.py --session "$s" || rc=1
+done
+for s in ${CA_SENATE_JOURNALS:-}; do
+  python3 tools/ca_senate_journals.py --session "$s" --budget-seconds 3000 || rc=1
 done
 for s in ${CA_OLDER_SESSIONS:-}; do
   python3 tools/ca_hansard.py --session "$s" --limit 400 --budget-seconds 1800 || rc=1

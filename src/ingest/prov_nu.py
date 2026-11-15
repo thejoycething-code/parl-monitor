@@ -111,6 +111,20 @@ def session_of(text):
     return (int(m.group(1)), int(m.group(2))) if m else (None, None)
 
 
+def session_between(conn, date):
+    """(legislature, session) of the stored sittings either side of `date`
+    when both agree, else (None, None). A Blues that prints neither the
+    session on its cover nor an item number (28 February 2025: Committee of
+    the Whole all day) sits inside the session around it."""
+    q = ("SELECT legislature, session FROM prov_speech_sittings WHERE prov='nu' "
+         "AND legislature IS NOT NULL AND date {0} ? ORDER BY date {1} LIMIT 1")
+    before = conn.execute(q.format("<", "DESC"), (date,)).fetchone()
+    after = conn.execute(q.format(">", "ASC"), (date,)).fetchone()
+    if before and after and tuple(before) == tuple(after):
+        return int(before[0]), int(before[1])
+    return None, None
+
+
 def parse_cover(text):
     """{'speaker': member or None, 'members': [member]} from the members page."""
     t = text or ""
@@ -308,6 +322,8 @@ def fetch_day(ctx, day):
     if not house_rose(text):
         raise Unreadable("the Hansard PDF ends before the House adjourned")
     leg, sess = session_of(text)
+    if leg is None:
+        leg, sess = session_between(ctx.conn, day["date"])
     if leg is None:
         raise Unreadable("no Assembly and session read (cover or item numbers)")
     cover = parse_cover(text)

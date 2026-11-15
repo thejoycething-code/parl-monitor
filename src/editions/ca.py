@@ -61,6 +61,7 @@ import re
 
 from src import agenda
 from src import ca_store
+from src.amendtext_ca import senate_journal_url
 from src import country_edition as ce
 
 CHAMBER = {"commons": "House of Commons", "senate": "Senate"}
@@ -83,6 +84,9 @@ def bill_url(parliament, session, number):
 
 
 def division_url(r):
+    journal = senate_journal_url(dict(r)) if r["chamber"] == "senate" else None
+    if journal:
+        return journal
     if r["chamber"] == "senate":
         return "https://sencanada.ca/en/in-the-chamber/votes/details/{0}/{1}-{2}".format(
             r["number"], r["parliament"], r["session"])

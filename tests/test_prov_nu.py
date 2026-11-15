@@ -37,6 +37,17 @@ def text_2026():
     return fxz("nu_blues_20261105.txt.gz")
 
 
+class SessionBetween(unittest.TestCase):
+    def test_the_session_around_a_day_that_prints_none(self):
+        conn = db.init_db(db.connect(":memory:"))
+        for key, d, leg, sess in (("nu-6-2-2025-02-27", "2025-02-27", 6, 2), ("nu-6-2-2025-03-03", "2025-03-03", 6, 2),
+                                  ("nu-7-1-2025-12-01", "2025-12-01", 7, 1)):
+            conn.execute("INSERT INTO prov_speech_sittings (sitting_key, prov, legislature, session, date) "
+                         "VALUES (?,?,?,?,?)", (key, "nu", leg, sess, d))
+        self.assertEqual(nu.session_between(conn, "2025-02-28"), (6, 2))
+        self.assertEqual(nu.session_between(conn, "2025-06-01"), (None, None))   # between two sessions
+
+
 class HouseRose(unittest.TestCase):
     def test_closing_lines(self):
         self.assertTrue(nu.house_rose(">> House concludes at 15:54"))

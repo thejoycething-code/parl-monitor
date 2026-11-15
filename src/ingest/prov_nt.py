@@ -698,13 +698,24 @@ def store_cover(ctx, cover, legislature, current):
     return len(people)
 
 
+def house_rose(text):
+    """True when the PDF reaches the end of the day: "The House adjourned at
+    ..." in the Hansard, and in the record of a Territorial Leadership
+    Committee or a caucus round table (tlc231130, rt231127, which have no
+    House to adjourn) the closing heading "---ADJOURNMENT" in the last pages."""
+    text = text or ""
+    if re.search(r"The House (?:adjourned|prorogued) at\b", text):
+        return True
+    return bool(re.search(r"-{2,}\s*ADJOURNMENT\b", text[-6000:]))
+
+
 def fetch_day(ctx, day):
     """(text, cover, legislature, session) or raises Unreadable; None if not fetched."""
     raw = ctx.bytes(day["url"], "hansard-nt-{0}".format(day["date"]), archive=True)
     if raw is None:
         return None
     text = pdf_text(raw)
-    if not re.search(r"The House (?:adjourned|prorogued) at\b", text):
+    if not house_rose(text):
         raise Unreadable("the Hansard PDF ends before the House adjourned")
     leg, sess = session_of(text)
     if leg is None:

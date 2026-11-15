@@ -70,6 +70,10 @@ def parse_day(html):
     m = _BODY.search(html or "") or _OLD_BODY.search(html or "")
     body = (html or "")[m.end():] if m else ""
     body = re.sub(r"(?i)<(/?)strong\b[^>]*>", r"<\1b>", body)
+    if len(re.findall(r"(?i)</p>", body)) * 2 < len(re.findall(r"(?i)<p\b", body)):
+        # The pages of 2011 (61-3, e.g. house_11nov01) never close a <p>:
+        # each paragraph ends where the next one, or the body, begins.
+        body = re.sub(r"(?i)(?=<p\b)|(?=</div>)", "</p>", body)
     blocks, slugs = [], {}
     started = False                                # past the masthead (centred, before any turn)
     for blk in _BLOCK.finditer(body):
