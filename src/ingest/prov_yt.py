@@ -414,6 +414,23 @@ _BILL = re.compile(r"\bBill No\.\s*(\d+)\b")
 _CAPS_HEAD = re.compile(r"^(?:[A-Z][A-Z'’]+(?:\s+[A-Z][A-Z'’]+)+|PAIR(?:ED|S))\s*:?\s*$")
 
 
+def _rejoin_split_surname(names, line, tokens):
+    """A surname broken over two lines ("Mitchell Fairclo" / "ugh Cardiff",
+    Journals, 6 October 2010): when the line opens with a lower-case piece that
+    completes the last name read into a known surname, glue it back and return
+    the rest of the line. Otherwise the line comes back unchanged."""
+    head, _sep, tail = line.partition(" ")
+    if not head[:1].islower():
+        return line
+    last = names[-1].rsplit(" ", 1)[-1]
+    if pn.fold(last + head) not in tokens:
+        return line
+    if tail.strip() and not pn.is_name_line(tail.strip(), tokens):
+        return line
+    names[-1] = names[-1] + head
+    return tail.strip()
+
+
 def _take_list(lines, i, tokens):
     """(name lines, printed total or None, next index) after a YEA/NAY head.
     A total may stand on its own line or lead or trail a name line."""
@@ -437,11 +454,14 @@ def _take_list(lines, i, tokens):
         rest = s
         if m:
             rest = (s[:m.start()] + " " + s[m.end():]).strip()
-        if not pn.is_name_line(rest, tokens):
+        if names and not pn.is_name_line(rest, tokens):
+            rest = _rejoin_split_surname(names, rest, tokens)
+        if rest and not pn.is_name_line(rest, tokens):
             break
         if m:
             total = int(m.group(1) or m.group(2) or m.group(3)) if total is None else total
-        names.append(rest)
+        if rest:
+            names.append(rest)
         i += 1
     return names, total, i
 

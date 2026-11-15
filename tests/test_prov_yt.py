@@ -130,6 +130,16 @@ class ThirtyFifthLists(unittest.TestCase):
         names, total, _i = yt._take_list(lines, 0, tokens)
         self.assertEqual((names, total), (["Dixon Cathers"], 7))
 
+    def test_a_surname_split_over_two_lines(self):
+        # Journals, 6 October 2010: "Mitchell Fairclo" / "ugh Cardiff". The
+        # 32nd Legislature's surnames.
+        tokens = {"mitchell", "fairclough", "cardiff", "mcrobb", "inverarity", "cathers", "elias"}
+        lines = ["Mitchell Fairclo", "ugh Cardiff  ", "McRobb Inverarity Cathers 7 ", "Elias", " ",
+                 " A debate arising on the motion as amended"]
+        names, total, _i = yt._take_list(lines, 0, tokens)
+        self.assertEqual((names, total),
+                         (["Mitchell Fairclough", "Cardiff", "McRobb Inverarity Cathers", "Elias"], 7))
+
     def test_a_nay_of_zero_is_an_empty_list(self):
         # Journals, 26 March 2014: "NAY / 0 / Document Filed" read as two names.
         tokens = pn.vocab_tokens(self.res.surname_vocab())
