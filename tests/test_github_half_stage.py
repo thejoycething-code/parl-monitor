@@ -14,7 +14,14 @@ case "$1 $2" in
   "workflow run") exit 0 ;;
   "run list") echo 4242 ;;
   "run watch") exit 0 ;;
-  "run view") echo success ;;
+  "run view")
+    case "$*" in
+      *"--json status"*)
+        n=$(cat "$GH_LOG.views" 2>/dev/null || echo 0); echo $((n + 1)) > "$GH_LOG.views"
+        if [ "$n" -lt "${GH_FAIL_VIEWS:-0}" ]; then echo "HTTP 403: API rate limit exceeded" >&2; exit 1; fi
+        echo completed ;;
+      *) echo success ;;
+    esac ;;
   "run download")
     while [ $# -gt 0 ]; do [ "$1" = -D ] && d=$2; shift; done
     mkdir -p "$d/20261114T010000Z-ab12.raw"
@@ -62,6 +69,16 @@ class HalfStageTests(unittest.TestCase):
         self.assertEqual(sorted(os.listdir(self.stage)),
                          ["20261114T010000Z-ab12.db", "20261114T010000Z-ab12.json",
                           "20261114T010000Z-ab12.raw"])
+
+    def test_it_polls_without_gh_run_watch_and_rides_out_api_errors(self):
+        """15 November 2026: three halves each running `gh run watch` (a call
+        every 3 s) spent the account's API allowance; on the first 403 each
+        read "staged nothing" while its run was still working."""
+        r, calls = self.half(COLLECT_PHASE="collect", COLLECT_STAGE=self.stage, GH_FAIL_VIEWS="3")
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertNotIn("run watch", calls)
+        self.assertIn("staged its change for this job's save", r.stdout)
+        self.assertIn("20261114T010000Z-ab12.json", os.listdir(self.stage))
 
     def test_under_the_lock_it_publishes_and_pulls_as_before(self):
         r, calls = self.half()

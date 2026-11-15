@@ -70,14 +70,40 @@ github_half() {
   # fetch the branch and the store again before going on: a store the run
   # did not publish is already current and costs one check.
   if [ -n "$run_id" ]; then
-    gh run watch "$run_id" -R "$repo" >/dev/null 2>&1 || true
-    local pulled
-    pulled=$(gh run view "$run_id" -R "$repo" --json jobs \
-             --jq '[.jobs[] | select(.name == "pull")][0].conclusion // "missing"')
+    # Poll once a minute, and ride out API errors (15 November 2026: three
+    # Mexico history shards side by side, each `gh run watch` asking every
+    # 3 s, spent the account's 5,000 API calls an hour; all three halves
+    # read "staged nothing" while their runs were still working).
+    local status= polls=0
+    while :; do
+      status=$(gh run view "$run_id" -R "$repo" --json status --jq .status 2>/dev/null) || status=
+      [ "$status" = completed ] && break
+      polls=$((polls + 1))
+      if [ "$polls" -ge "${GITHUB_HALF_MAX_POLLS:-240}" ]; then
+        echo "  github-half: run $run_id still '${status:-unknown}' after $polls look(s); giving up the wait"
+        break
+      fi
+      sleep "${GITHUB_HALF_POLL:-60}"
+    done
+    local pulled= tries
+    for tries in 1 2 3 4 5 6 7 8 9 10; do
+      pulled=$(gh run view "$run_id" -R "$repo" --json jobs \
+               --jq '[.jobs[] | select(.name == "pull")][0].conclusion // "missing"' 2>/dev/null) \
+        && [ -n "$pulled" ] && break
+      sleep "${GITHUB_HALF_POLL:-60}"
+    done
     if [ -n "$stage_mode" ]; then
       local got="$COLLECT_STAGE/.half-$run_id" f
       rm -rf "$got"
-      if gh run download "$run_id" -R "$repo" -n half-stage -D "$got" >/dev/null 2>&1; then
+      local fetched=
+      for tries in 1 2 3 4 5; do
+        rm -rf "$got"
+        gh run download "$run_id" -R "$repo" -n half-stage -D "$got" >/dev/null 2>&1 \
+          && { fetched=1; break; }
+        [ "$pulled" = missing ] && break   # no pull job: nothing was staged
+        sleep "${GITHUB_HALF_POLL:-60}"
+      done
+      if [ -n "$fetched" ]; then
         # Data first, each stage's .json last: a stage without its .json is
         # never applied (tools/collect_stage.py pending).
         for f in "$got"/* "$got"/.[!.]*; do
