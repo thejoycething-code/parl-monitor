@@ -376,6 +376,46 @@ class LxivPeriods(unittest.TestCase):
         self.assertTrue(got[0][1].startswith("Primer Per"))
 
 
+class LxivTotals(unittest.TestCase):
+    PAGE = ('<td colspan=7 class="Estilo51">DECRETO ... <br> 2-Abril-2019</td></tr><tr>'
+            '<td width="100" class="Estilo51">Grupo Parlamentario</td>'
+            '<td>A FAVOR</td><td>EN CONTRA</td><td>ABSTENCI\u00d3N</td><td>SOLO ASISTENCIA</td>'
+            '<td>AUSENTE</td><td>TOTAL</td></tr>'
+            '<tr bgcolor="#E3DAC1"><td width="100" class="textoNegro" align="center">'
+            '<a href="listados_votacionesnplxiv.php?partidot=14&amp;votaciont=102" '
+            'class="linkNegro">MORENA</a></td><td>228</td><td>2</td><td>1</td><td>1</td>'
+            '<td>26</td><td>258</td></tr>'
+            '<tr><td>TOTAL</td><td>228</td><td>2</td><td>1</td><td>1</td><td>26</td>'
+            '<td>258</td></tr>')
+
+    def test_mixed_case_header(self):
+        # The LXIV's totals page (raw archive, 15 November 2026): "Grupo
+        # Parlamentario", so every LXIV vote parsed to no lists.
+        est = mxr.parse_estadistico(self.PAGE)
+        self.assertEqual(est["lists"], [(14, "MORENA")])
+        self.assertEqual(est["total"], [228, 2, 1, 1, 26, 258])
+
+    def test_a_page_without_lists_is_a_gap_not_a_read(self):
+        conn = store()
+        routes = [(k, v) for k, v in vote_routes() if "estadistico" not in k]
+        routes.append(("estadistico_votacionnplxvi.php?votaciont=2", b"<html>no table</html>"))
+        new, read, _ours, gaps = mxr.pull_votes(conn, FakeClient(routes), "2026-10-10",
+                                                gaceta={}, log=lambda *a: None)
+        self.assertEqual((new, read, gaps), (1, 0, 1))
+        self.assertIsNone(conn.execute("SELECT positions FROM mx_divisions").fetchone()[0])
+
+    def test_a_vote_stored_with_zero_positions_is_read_again(self):
+        conn = store()
+        mxr.pull_votes(conn, FakeClient(vote_routes()), "2026-10-10", gaceta={},
+                       log=lambda *a: None)
+        conn.execute("DELETE FROM mx_votes")
+        conn.execute("UPDATE mx_divisions SET positions=0")
+        _new, read, _ours, _gaps = mxr.pull_votes(conn, FakeClient(vote_routes()), "2026-10-17",
+                                                  gaceta={}, log=lambda *a: None)
+        self.assertEqual(read, 1)
+        self.assertEqual(conn.execute("SELECT count(*) FROM mx_votes").fetchone()[0], 7)
+
+
 class Shards(unittest.TestCase):
     """Side by side (15 November 2026): shard K/N reads only the votes whose
     number is K mod N; every shard indexes them all."""
@@ -386,7 +426,11 @@ class Shards(unittest.TestCase):
             new, read, _ours, _gaps = mxr.pull_votes(conn, FakeClient(vote_routes()),
                                                      "2026-10-10", gaceta={},
                                                      log=lambda *a: None, shard=shard)
-            self.assertEqual((new, read), (1, want), shard)
+            self.assertEqual((new, read), (want, want), shard)
+            # Another shard's vote is not even indexed: its row would be
+            # merged over the shard that read it.
+            self.assertEqual(conn.execute("SELECT count(*) FROM mx_divisions").fetchone()[0],
+                             want)
 
     def test_parse_shard(self):
         self.assertEqual(mxr.parse_shard("1/3"), (1, 3))

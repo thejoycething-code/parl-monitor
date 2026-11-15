@@ -228,7 +228,9 @@ def parse_estadistico(page):
     """A vote's totals: {title, date, groups: {group: [6 ints]}, total: [6 ints],
     lists: [(partidot, group)]}. The columns are a favor, en contra,
     abstención, solo asistencia, ausente, total."""
-    body = page.split("GRUPO PARLAMENTARIO", 1)
+    # The LXIV's page writes "Grupo Parlamentario" (raw archive, 15 November
+    # 2026); the LXV's and LXVI's "GRUPO PARLAMENTARIO".
+    body = re.split(r"GRUPO PARLAMENTARIO", page, maxsplit=1, flags=re.I)
     head = body[0]
     title = date = None
     for text in re.findall(r'<span class="Estilo61en\w*[^"]*"[^>]*>(.*?)</span>', head, flags=re.S):
@@ -654,6 +656,12 @@ def pull_votes(conn, client, today, legislature=LEGISLATURE, tax=None, gaceta=No
             gaps += 1
             continue
         for vt, date, title in votes:
+            if shard and int(vt) % shard[1] != shard[0]:
+                # Another shard's vote: not even indexed here. Each shard's
+                # staged rows must be its own, or the save merges a later
+                # shard's unread row (positions NULL) over an earlier shard's
+                # read one (15 November 2026: two thirds of the LXIV lost so).
+                continue
             key = "dip-{0}-{1}".format(legislature, vt)
             cur = conn.execute("INSERT OR IGNORE INTO mx_divisions (division_key, chamber, "
                                "legislature, votaciont, pert, period, date, title, first_seen, "
@@ -664,7 +672,7 @@ def pull_votes(conn, client, today, legislature=LEGISLATURE, tax=None, gaceta=No
             conn.execute("UPDATE mx_divisions SET last_seen=? WHERE division_key=?", (today, key))
         conn.commit()
     todo = conn.execute("SELECT division_key, votaciont, title FROM mx_divisions WHERE "
-                        "legislature=? AND positions IS NULL ORDER BY votaciont",
+                        "legislature=? AND (positions IS NULL OR positions = 0) ORDER BY votaciont",
                         (legislature,)).fetchall()
     if shard:
         # Side by side (15 November 2026: Chris, "Can we run these side by
@@ -682,6 +690,14 @@ def pull_votes(conn, client, today, legislature=LEGISLATURE, tax=None, gaceta=No
             est = parse_estadistico(decode(client.get_bytes(
                 base + "estadistico_votacion{0}.php?votaciont={1}".format(sfx, vt), FEED,
                 "sitl-{0}-est-{1}".format(legislature, vt))))
+            if not est["lists"]:
+                # No group's list found on the totals page: never store the
+                # vote as read with no positions (15 November 2026: the LXIV
+                # page parsed to no lists and 238 votes were marked
+                # positions = 0 with no mx_votes rows). 0 is read again.
+                raise FetchError("estadistico votaciont={0}".format(vt), FEED,
+                                 "sitl-{0}-est-{1}".format(legislature, vt), 0,
+                                 "no group lists on the totals page")
             positions = []
             for partidot, group in est["lists"]:
                 rows = parse_listado(decode(client.get_bytes(
