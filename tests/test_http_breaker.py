@@ -372,3 +372,18 @@ class ScopedBreakerTests(unittest.TestCase):
         self.assertIsNone(second.host_closed("www.parlament.hu"))
         self.assertEqual(second.get_bytes("https://www.parlament.hu/irom43/x.pdf", "f", "p",
                                           archive=False), b"ok")
+
+
+class PostJsonNetworkErrors(unittest.TestCase):
+    """15 November 2026: a POST whose reply timed out raised TimeoutError past
+    the caller, which only catches FetchError, and stopped Hungary's step."""
+
+    def test_a_timeout_is_a_fetch_error(self):
+        class Slow:
+            def open(self, request, timeout=None):
+                raise TimeoutError("The read operation timed out")
+        client = client_for(tempfile.mkdtemp(), Slow())
+        with redirect_stdout(io.StringIO()):
+            with self.assertRaises(http.FetchError):
+                client.post_json("https://www.parlament.hu/felicitas/api/query/select/x", "{}",
+                                 "hu-felicitas", "s")

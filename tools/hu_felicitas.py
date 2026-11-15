@@ -169,7 +169,7 @@ def run(conn, site, today, budget, tax, wl, since=None, until=None, log=print):
     last = until or today
     try:
         listed = site.votes(first, last, today)
-    except (FetchError, ValueError) as exc:
+    except (FetchError, ValueError, OSError) as exc:
         gap("felicitas vote list {0} to {1} failed: {2}".format(first, last, exc))
         return s
     votes = [v for v in (hu_felicitas.parse_vote(d) for d in listed) if v]
@@ -198,7 +198,7 @@ def run(conn, site, today, budget, tax, wl, since=None, until=None, log=print):
             continue
         try:
             got, size = site.voters(v["felicitas_id"])
-        except (FetchError, ValueError) as exc:
+        except (FetchError, ValueError, OSError) as exc:
             gap("felicitas voters {0} ({1}) failed: {2}".format(v["ts"], v["felicitas_id"], exc))
             continue
         voters = [(pid, name, faction, hu_store.wapi_position(word))

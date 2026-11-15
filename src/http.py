@@ -1059,7 +1059,11 @@ class HttpClient:
                 return self._opener.open(request, timeout=timeout).read()
             except _RedirectBlocked as exc:
                 raise RobotsRefused(url, feed, slug, exc.reason, exc.host_skipped)
-            except urllib.error.HTTPError as exc:
+            # A read that times out or a dropped connection is a failed
+            # request like an HTTP error (15 November 2026: one slow reply
+            # from parlament.hu's votes service stopped Hungary's whole step).
+            except (urllib.error.HTTPError, urllib.error.URLError, socket.timeout,
+                    TimeoutError, OSError, http.client.IncompleteRead) as exc:
                 raise FetchError(url, feed, slug, 1, exc)
 
         with state.semaphore:
