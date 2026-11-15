@@ -544,6 +544,7 @@ stored this week.
 | ch | www.parlament.ch (Council of States xlsx) | scraper | yes | allowed |
 | cl | opendata.camara.cl, tramitacion.senado.cl/wspublico/ | API | API | |
 | cl | www.senado.cl | scraper | yes | senators page; allowed |
+| cl | datos.bcn.cl/sparql (the sitting senators, when www.senado.cl refuses; 15 November 2026) | API | no | |
 | co | www.camara.gov.co (pages, admin-ajax), leyes.senado.gov.co/api | scraper | yes | allowed |
 | co | www.datos.gov.co/resource/ | API | API | Socrata |
 | do | www.diputadosrd.gob.do/sil/api/ | scraper | yes | SIL backend, undocumented; allowed |
