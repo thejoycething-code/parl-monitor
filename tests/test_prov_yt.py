@@ -130,6 +130,16 @@ class ThirtyFifthLists(unittest.TestCase):
         names, total, _i = yt._take_list(lines, 0, tokens)
         self.assertEqual((names, total), (["Dixon Cathers"], 7))
 
+    def test_a_surname_split_over_two_lines(self):
+        # Journals, 6 October 2010: "Mitchell Fairclo" / "ugh Cardiff". The
+        # 32nd Legislature's surnames.
+        tokens = {"mitchell", "fairclough", "cardiff", "mcrobb", "inverarity", "cathers", "elias"}
+        lines = ["Mitchell Fairclo", "ugh Cardiff  ", "McRobb Inverarity Cathers 7 ", "Elias", " ",
+                 " A debate arising on the motion as amended"]
+        names, total, _i = yt._take_list(lines, 0, tokens)
+        self.assertEqual((names, total),
+                         (["Mitchell Fairclough", "Cardiff", "McRobb Inverarity Cathers", "Elias"], 7))
+
     def test_a_nay_of_zero_is_an_empty_list(self):
         # Journals, 26 March 2014: "NAY / 0 / Document Filed" read as two names.
         tokens = pn.vocab_tokens(self.res.surname_vocab())
@@ -231,6 +241,23 @@ class PastMembers(unittest.TestCase):
         yt.fetch_past_members(ctx, 34)
         res = yt.make_resolver(conn)
         self.assertEqual(res.resolve("Ms. Dendys", "2018-03-01", 34)[0], "jeanie-mclean")
+
+    def test_the_34th_returns_add_no_second_dendys(self):
+        """The 34th's returns print "Mountainview, Jeanie Dendys": not a new
+        Member, and a key an earlier read made loses its term (12 November
+        2026 left 180 divisions ambiguous between the two)."""
+        conn = _roster_conn()
+        ctx = Context(conn, _Client({yt.PAST_MEMBERS: self.html}), "yt", log=lambda *a: None)
+        yt.fetch_past_members(ctx, 34)
+        ps.upsert_member(conn, "yt", "jeanie-dendys", name="Jeanie Dendys", surname="Dendys",
+                         given="Jeanie", riding="Mountainview", party=None, sitting=0, page_url=None)
+        ps.replace_terms(conn, "yt", "jeanie-dendys", [{"legislature": 34, "riding": "Mountainview"}],
+                         "members-elected", legislature=34)
+        self.assertEqual(yt.add_members_elected(ctx, 34, [("Mountainview", "Jeanie Dendys")]), 0)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM prov_member_terms WHERE prov='yt' "
+                                      "AND member_key='jeanie-dendys'").fetchone()[0], 0)
+        res = yt.make_resolver(conn)
+        self.assertEqual(res.resolve("Dendys", "2018-03-01", 34)[0], "jeanie-mclean")
 
 class Bills(unittest.TestCase):
     def test_every_legislature_tab_and_a_bills_newest_row(self):

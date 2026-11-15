@@ -282,9 +282,22 @@ def add_members_elected(ctx, legislature, rows):
         "ON t.prov=m.prov AND t.member_key=m.member_key WHERE m.prov=? AND t.legislature=?",
         (PROV, legislature))}
     known = {k for (k,) in ctx.conn.execute("SELECT member_key FROM prov_members WHERE prov=?", (PROV,))}
+    # A reviewed other surname of a Member with a term here is that Member:
+    # the 34th's returns print "Jeanie Dendys", the past-members page "Jeanie
+    # McLean". Without this a second key "jeanie-dendys" (12 November 2026)
+    # made every "Dendys" in 180 divisions ambiguous.
+    seated = {k for (k,) in ctx.conn.execute(
+        "SELECT member_key FROM prov_member_terms WHERE prov=? AND legislature=?", (PROV, legislature))}
+    also = {a["surname"].lower(): str(a["member"]) for a in pn.load_other_surnames(PROV)
+            if str(a["member"]) in seated}
     added = 0
     for riding, name in rows:
         given, surname = _split_name(name)
+        if surname.lower() in also:
+            stale = slug(name)
+            if stale != also[surname.lower()]:      # a key an earlier read made
+                ps.replace_terms(ctx.conn, PROV, stale, [], "members-elected", legislature=legislature)
+            continue
         if surname.lower() in have:
             continue
         key = slug(name)
@@ -414,6 +427,23 @@ _BILL = re.compile(r"\bBill No\.\s*(\d+)\b")
 _CAPS_HEAD = re.compile(r"^(?:[A-Z][A-Z'’]+(?:\s+[A-Z][A-Z'’]+)+|PAIR(?:ED|S))\s*:?\s*$")
 
 
+def _rejoin_split_surname(names, line, tokens):
+    """A surname broken over two lines ("Mitchell Fairclo" / "ugh Cardiff",
+    Journals, 6 October 2010): when the line opens with a lower-case piece that
+    completes the last name read into a known surname, glue it back and return
+    the rest of the line. Otherwise the line comes back unchanged."""
+    head, _sep, tail = line.partition(" ")
+    if not head[:1].islower():
+        return line
+    last = names[-1].rsplit(" ", 1)[-1]
+    if pn.fold(last + head) not in tokens:
+        return line
+    if tail.strip() and not pn.is_name_line(tail.strip(), tokens):
+        return line
+    names[-1] = names[-1] + head
+    return tail.strip()
+
+
 def _take_list(lines, i, tokens):
     """(name lines, printed total or None, next index) after a YEA/NAY head.
     A total may stand on its own line or lead or trail a name line."""
@@ -437,11 +467,14 @@ def _take_list(lines, i, tokens):
         rest = s
         if m:
             rest = (s[:m.start()] + " " + s[m.end():]).strip()
-        if not pn.is_name_line(rest, tokens):
+        if names and not pn.is_name_line(rest, tokens):
+            rest = _rejoin_split_surname(names, rest, tokens)
+        if rest and not pn.is_name_line(rest, tokens):
             break
         if m:
             total = int(m.group(1) or m.group(2) or m.group(3)) if total is None else total
-        names.append(rest)
+        if rest:
+            names.append(rest)
         i += 1
     return names, total, i
 
