@@ -457,6 +457,17 @@ class BrazilTests(unittest.TestCase):
                  "<p>O SR. FULANO (PL - SP) - E concluo.</p>")
         self.assertEqual(self.br.speech_words(mixed).split(), "Falo do aborto. E concluo.".split())
 
+    def test_labels_split_across_source_lines_before_2022(self):
+        # 15 November 2026: pages before 2022 break the label inside its bold
+        # tag, so every one read as empty (samples from the Mini's archive).
+        old = self.br.speech_words(fixture("br", "texto-15-2019-n-187360-4.html.gz"))
+        self.assertTrue(old.startswith("Sr. Presidente, apesar de ser Deputado por Minas"))
+        cpi = self.br.speech_words(fixture("br", "texto-126-2021-497441-3.html.gz"))
+        self.assertGreater(len(cpi), 2000)
+        self.assertNotIn("ALICE PORTUGAL", cpi)
+        new = self.br.speech_words(fixture("br", "texto-216-2023-3335585-1.html.gz"))
+        self.assertEqual(len(new), 2227)                 # unchanged from 2022 on
+
     def test_senate_speeches_by_date_and_their_own_words(self):
         # 13 November 2026: the Senate's speeches were never collected. The
         # list by date (fixture: 3 of October 2026's 244, captured from the
