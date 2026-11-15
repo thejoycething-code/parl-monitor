@@ -368,8 +368,18 @@ VOTES = [
              Period("nsw-{0}-r3".format(y), "{0}-01-01".format(y), "{0}-12-31".format(y),
                     ("tools/au_nsw_history.py", "--year", str(y), "--reread-before", "2026-11-16",
                      "--budget-seconds", B), 400)
-             for y in range(2015, 2009, -1)),
-         hosts=("data.openaustralia.org.au", "api.parliament.nsw.gov.au")),
+             for y in range(2015, 2009, -1)
+         ) + (
+             # 15 November 2026 (Chris: "Build and run it now"): the Northern
+             # Territory's divisions from the Minutes of Proceedings on the NT
+             # Library's Territory Stories, since the 15th Assembly. The weekly
+             # looks at 400 new records a run; this drains the first backlog
+             # (about 4,000 records of Minutes size) and exits 3 until done.
+             Period("nt-15th-assembly", "2024-08-27", "",
+                    ("tools/au_states.py", "--sources", "nt-votes", "--nt-records", "2500",
+                     "--nt-days", "150", "--budget-seconds", B), 4000),),
+         hosts=("data.openaustralia.org.au", "api.parliament.nsw.gov.au", "territorystories.nt.gov.au",
+                "ntdl-territorystories.s3.amazonaws.com")),
     Plan("eu", "votes", "ready", "EP open data API (documented): a year's sittings and their roll calls",
          "2019",
          "eu_rollcalls --year: every sitting of the year, the roll calls of the votes on our "

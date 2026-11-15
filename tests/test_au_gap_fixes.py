@@ -32,6 +32,9 @@ class PlanTests(unittest.TestCase):
         labels = [p.label for p in au_votes().periods if p.label.startswith("nsw-")]
         self.assertIn("nsw-2010", labels)
         self.assertEqual(labels[-1], "nsw-2010-r3")
+        nt = [p for p in au_votes().periods if p.label == "nt-15th-assembly"]
+        self.assertEqual(len(nt), 1)
+        self.assertIn("nt-votes", nt[0].argv)
 
     def test_2010_to_2015_are_read_again_with_the_fixed_parser(self):
         r2 = [p for p in au_votes().periods if p.label.startswith("nsw-") and p.label.endswith("-r2")]

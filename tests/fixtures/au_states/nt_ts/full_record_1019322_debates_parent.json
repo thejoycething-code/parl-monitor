@@ -1,0 +1,343 @@
+{
+    "success": true,
+    "total": 1,
+    "time": 71,
+    "request": {
+        "search": {
+            "handle": [
+                "https://hdl.handle.net/10070/1019322"
+            ],
+            "group": [
+                "0"
+            ]
+        }
+    },
+    "results": [
+        {
+            "id": "ts667b49f0-e181-4643-a0ce-730c7314df9b",
+            "resume": [
+                1.0005157,
+                1764028800000
+            ],
+            "collection_list": [
+                "parliamentnt",
+                "parliamentary record",
+                "15th assembly 2024 -",
+                "debates and questions for 15th assembly 2024 -"
+            ],
+            "date_available": "2025-11-24T23:37:00.000Z",
+            "date_type": 1,
+            "dc_relation_incollection": "['Debates and Questions for 15th Assembly 2024 -']",
+            "dc_relation_incommunity": "['Parliamentary Record', 'ParliamentNT', '15th Assembly 2024 -']",
+            "dc_rights": "['Attribution International 4.0 (CC BY 4.0)']",
+            "dc_rights_code": "['CC BY 4.0']",
+            "dc_rights_holder": "['Legislative Assembly of the Northern Territory']",
+            "dc_rights_license": "['https://creativecommons.org/licenses/by/4.0/']",
+            "dc_title": "Debates and Questions - Day 1 - 25 November 2025",
+            "end_date": "2025-11-25T00:00:00.000Z",
+            "format": "application/pdf",
+            "handle": "https://hdl.handle.net/10070/1019322",
+            "hasaudio": false,
+            "hasepubdocument": false,
+            "hasjpegimage": false,
+            "haspdfdocument": false,
+            "hastiffimage": false,
+            "hasunknownfiletype": false,
+            "hasvideo": false,
+            "identifier": "https://hdl.handle.net/10070/1019322",
+            "isparentrecord": true,
+            "jpegpath": "",
+            "language": "english",
+            "metadata": "{\"Title\": [\"Debates and Questions - Day 1 - 25 November 2025\"], \"Other title\": [\"Parliamentary Record 11\"], \"Collection\": [\"Debates and Questions for 15th Assembly 2024 -\", \"Parliamentary Record\", \"ParliamentNT\", \"15th Assembly 2024 -\"], \"Date\": [\"2025-11-25\"], \"Notes\": [\"Made available by the Legislative Assembly of the Northern Territory\"], \"Language\": [\"English\"], \"Subject\": [\"Debates and Questions\"], \"Publisher name\": [\"Legislative Assembly of the Northern Territory\"], \"Place of publication\": [\"Darwin\"], \"File type\": [\"application/pdf\"], \"Use\": [\"Attribution International 4.0 (CC BY 4.0)\"], \"Copyright owner\": [\"Legislative Assembly of the Northern Territory\"], \"License\": [\"https://creativecommons.org/licenses/by/4.0/\"], \"Parent handle\": [\"https://hdl.handle.net/10070/1019322\"], \"Citation address\": \"https://hdl.handle.net/10070/1019322\", \"Related items\": [\"https://hdl.handle.net/10070/1033728\"]}",
+            "modified": "2026-11-03T06:26:57.000Z",
+            "notes": "Made available by the Legislative Assembly of the Northern Territory",
+            "ntdl_type": "debate",
+            "oral_hist_file_no": 0.0,
+            "order": 0,
+            "rights": "['Attribution International 4.0 (CC BY 4.0)', 'https://creativecommons.org/licenses/by/4.0/', 'Legislative Assembly of the Northern Territory']",
+            "search_title": "Parliamentary Record 11",
+            "source": {
+                "name": "parliament nt",
+                "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                "id": 5
+            },
+            "start_date": "2025-11-25T00:00:00.000Z",
+            "subjects": [
+                "debates and questions"
+            ],
+            "tiffpath": "",
+            "title": "Debates and Questions - Day 1 - 25 November 2025",
+            "upload": "2026-11-03T16:10:27",
+            "viewer": 2,
+            "pages": [],
+            "related": [
+                {
+                    "id": "ts878989b4-caaf-4a67-b062-790cde775dc5",
+                    "resume": [
+                        0.72172683,
+                        1701129600000
+                    ],
+                    "collection_list": [
+                        "parliamentary record",
+                        "14th assembly 2020 - 2024",
+                        "debates and questions for 14th assembly 2020 - 2024",
+                        "14th assembly 2020 -14th assembly 2020 - 2024"
+                    ],
+                    "end_date": "2023-11-28T00:00:00.000Z",
+                    "handle": "https://hdl.handle.net/10070/953110",
+                    "hasaudio": false,
+                    "hasepubdocument": false,
+                    "hasjpegimage": false,
+                    "haspdfdocument": true,
+                    "hastiffimage": false,
+                    "hasvideo": false,
+                    "isparentrecord": false,
+                    "language": "english",
+                    "ntdl_type": "debate",
+                    "oral_hist_file_no": 0.0,
+                    "source": {
+                        "name": "parliament nt",
+                        "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                        "id": 5
+                    },
+                    "start_date": "2023-11-28T00:00:00.000Z",
+                    "subjects": [
+                        "debates and questions"
+                    ],
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/dc5/878989b4-caaf-4a67-b062-790cde775dc5/0.jpg",
+                    "title": "Debates and Questions - Day 1 - 28 November 2023"
+                },
+                {
+                    "id": "ts924577c3-75c6-4efe-b6e8-2ef868ed5307",
+                    "resume": [
+                        0.7217221,
+                        1770076800000
+                    ],
+                    "collection_list": [
+                        "parliamentnt",
+                        "parliamentary record",
+                        "15th assembly 2024 -",
+                        "debates and questions for 15th assembly 2024 -"
+                    ],
+                    "end_date": "2026-02-03T00:00:00.000Z",
+                    "handle": "https://hdl.handle.net/10070/1037563",
+                    "hasaudio": false,
+                    "hasepubdocument": false,
+                    "hasjpegimage": false,
+                    "haspdfdocument": true,
+                    "hastiffimage": false,
+                    "hasvideo": false,
+                    "isparentrecord": false,
+                    "language": "english",
+                    "ntdl_type": "debate",
+                    "oral_hist_file_no": 0.0,
+                    "source": {
+                        "name": "parliament nt",
+                        "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                        "id": 5
+                    },
+                    "start_date": "2026-02-03T00:00:00.000Z",
+                    "subjects": [
+                        "debates and questions"
+                    ],
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/307/924577c3-75c6-4efe-b6e8-2ef868ed5307/0.jpg",
+                    "title": "Debates and Questions - Day 1 - 3 February 2026"
+                },
+                {
+                    "id": "ts25e07b50-79fc-43e9-bb44-8751d0d121cc",
+                    "resume": [
+                        0.72169787,
+                        1638316800000
+                    ],
+                    "collection_list": [
+                        "parliamentnt",
+                        "parliamentary record",
+                        "debates and questions for 14th assembly 2020 - 2024",
+                        "14th assembly 2020 -14th assembly 2020 - 2024"
+                    ],
+                    "end_date": "2021-12-01T00:00:00.000Z",
+                    "handle": "https://hdl.handle.net/10070/894493",
+                    "hasaudio": false,
+                    "hasepubdocument": false,
+                    "hasjpegimage": false,
+                    "haspdfdocument": true,
+                    "hastiffimage": false,
+                    "hasvideo": false,
+                    "isparentrecord": false,
+                    "language": "english",
+                    "ntdl_type": "debate",
+                    "oral_hist_file_no": 0.0,
+                    "source": {
+                        "name": "parliament nt",
+                        "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                        "id": 5
+                    },
+                    "start_date": "2021-12-01T00:00:00.000Z",
+                    "subjects": [
+                        "debates and questions"
+                    ],
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/1cc/25e07b50-79fc-43e9-bb44-8751d0d121cc/0.jpg",
+                    "title": "Debates and Questions - Day 2 - 1 December 2021"
+                },
+                {
+                    "id": "ts82345a18-4bc2-4e4e-b291-8182606570de",
+                    "resume": [
+                        0.72169656,
+                        1684281600000
+                    ],
+                    "collection_list": [
+                        "parliamentary record",
+                        "14th assembly 2020 - 2024",
+                        "debates and questions for 14th assembly 2020 - 2024",
+                        "14th assembly 2020 -14th assembly 2020 - 2024"
+                    ],
+                    "end_date": "2023-05-17T00:00:00.000Z",
+                    "handle": "https://hdl.handle.net/10070/930771",
+                    "hasaudio": false,
+                    "hasepubdocument": false,
+                    "hasjpegimage": false,
+                    "haspdfdocument": true,
+                    "hastiffimage": false,
+                    "hasvideo": false,
+                    "isparentrecord": false,
+                    "language": "english",
+                    "ntdl_type": "debate",
+                    "oral_hist_file_no": 0.0,
+                    "source": {
+                        "name": "parliament nt",
+                        "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                        "id": 5
+                    },
+                    "start_date": "2023-05-17T00:00:00.000Z",
+                    "subjects": [
+                        "debates and questions"
+                    ],
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/0de/82345a18-4bc2-4e4e-b291-8182606570de/0.jpg",
+                    "title": "Debates and Questions - Day 5 - 17 May 2023"
+                },
+                {
+                    "id": "ts95532cf7-3c8c-4fd7-98de-b8873f7f2079",
+                    "resume": [
+                        0.7216797,
+                        1710288000000
+                    ],
+                    "collection_list": [
+                        "parliamentary record",
+                        "14th assembly 2020 - 2024",
+                        "debates and questions for 14th assembly 2020 - 2024",
+                        "14th assembly 2020 -14th assembly 2020 - 2024"
+                    ],
+                    "end_date": "2024-03-13T00:00:00.000Z",
+                    "handle": "https://hdl.handle.net/10070/965734",
+                    "hasaudio": false,
+                    "hasepubdocument": false,
+                    "hasjpegimage": false,
+                    "haspdfdocument": true,
+                    "hastiffimage": false,
+                    "hasvideo": false,
+                    "isparentrecord": false,
+                    "language": "english",
+                    "ntdl_type": "debate",
+                    "oral_hist_file_no": 0.0,
+                    "source": {
+                        "name": "parliament nt",
+                        "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                        "id": 5
+                    },
+                    "start_date": "2024-03-13T00:00:00.000Z",
+                    "subjects": [
+                        "debates and questions"
+                    ],
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/079/95532cf7-3c8c-4fd7-98de-b8873f7f2079/0.jpg",
+                    "title": "Debates and Questions - Day 2 - 13 March 2024"
+                },
+                {
+                    "id": "tsf7caea53-283b-4143-8990-ac3564556d01",
+                    "resume": [
+                        0.7216373,
+                        1652227200000
+                    ],
+                    "collection_list": [
+                        "parliamentary record",
+                        "14th assembly 2020 - 2024",
+                        "debates and questions for 14th assembly 2020 - 2024",
+                        "14th assembly 2020 -14th assembly 2020 - 2024"
+                    ],
+                    "end_date": "2022-05-11T00:00:00.000Z",
+                    "handle": "https://hdl.handle.net/10070/905650",
+                    "hasaudio": false,
+                    "hasepubdocument": false,
+                    "hasjpegimage": false,
+                    "haspdfdocument": true,
+                    "hastiffimage": false,
+                    "hasvideo": false,
+                    "isparentrecord": false,
+                    "language": "english",
+                    "ntdl_type": "debate",
+                    "oral_hist_file_no": 0.0,
+                    "source": {
+                        "name": "parliament nt",
+                        "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                        "id": 5
+                    },
+                    "start_date": "2022-05-11T00:00:00.000Z",
+                    "subjects": [
+                        "debates and questions"
+                    ],
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/d01/f7caea53-283b-4143-8990-ac3564556d01/0.jpg",
+                    "title": "Debates and Questions - Day 2 - 11 May 2022"
+                }
+            ],
+            "all": []
+        }
+    ],
+    "facets": {
+        "date": {
+            "2000-2026": 1
+        },
+        "source": {
+            "parliament nt": 1
+        },
+        "subject": {
+            "debates and questions": 1
+        },
+        "language": {
+            "english": 1
+        },
+        "ntdl_type": {
+            "debate": 1
+        },
+        "collection": {
+            "15th assembly 2024 -": 1,
+            "debates and questions for 15th assembly 2024 -": 1,
+            "parliamentary record": 1,
+            "parliamentnt": 1
+        }
+    },
+    "related_items": [
+        {
+            "thumbnailname": "Debates and Questions - 25 November 2025.pdf.jpg",
+            "viewer": 1,
+            "hasepubdocument": false,
+            "thumbnail": "ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/0.jpg",
+            "hasjpegimage": false,
+            "hasvideo": false,
+            "isparentrecord": false,
+            "handle": "https://hdl.handle.net/10070/1033728",
+            "source": {
+                "name": "parliament nt",
+                "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                "id": 5
+            },
+            "parent_handle": "https://hdl.handle.net/10070/1019322",
+            "title": "Debates and Questions - Day 1 - 25 November 2025",
+            "ntdl_type": "debate",
+            "parent_uuid": "667b49f0-e181-4643-a0ce-730c7314df9b",
+            "parent_id": "667b49f0-e181-4643-a0ce-730c7314df9b",
+            "hasaudio": false,
+            "order": 0,
+            "hastiffimage": false,
+            "haspdfdocument": true
+        }
+    ]
+}
