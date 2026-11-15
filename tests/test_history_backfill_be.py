@@ -30,7 +30,11 @@ class BelgiumTests(unittest.TestCase):
                                         be_chamber.FetchError("u", "f", "s", 1, "stop")]
         run = mock.Mock(term="53", since="2010-07-05", until="2014-05-25", today="2026-10-23",
                         client=client, conn=sqlite3.connect(":memory:"), dry_run=True)
-        with mock.patch.object(be_chamber.cs, "read_state", return_value=(None, None)):
+        # No archived records, whatever this clone's data/raw holds (15 November
+        # 2026: the Mini's deploy lane had the 53rd's pages archived, so the
+        # listing request this test pins was never made).
+        with mock.patch.object(be_chamber.cs, "read_state", return_value=(None, None)), \
+                mock.patch.object(be_chamber, "archived_records", return_value={}):
             run.out_of_time.return_value = False
             be_chamber.speeches(run)
         self.assertTrue(client.get_bytes.call_args_list[0][0][0].endswith("&legislat=53"))

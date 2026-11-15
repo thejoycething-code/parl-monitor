@@ -8,6 +8,7 @@ keystroke from pointing the repo at a store that is not there.
 import importlib.util
 import json
 import os
+import shlex
 import subprocess
 import sys
 import tempfile
@@ -75,7 +76,8 @@ class GitIntegrationTests(unittest.TestCase):
         os.makedirs(os.path.join(d, "data"))
         open(os.path.join(d, ".gitattributes"), "w").write("data/parl-monitor.db.json merge=db-sidecar\n")
         git("config", "merge.db-sidecar.driver",
-            "python3 {0} %O %A %B".format(os.path.join(ROOT, "tools", "merge_sidecar.py")))
+            # quoted: the Mini's clones live under "/Volumes/M6 Mini SSD/..." (15 Nov 2026)
+            "python3 {0} %O %A %B".format(shlex.quote(os.path.join(ROOT, "tools", "merge_sidecar.py"))))
         def write(side):
             with open(os.path.join(d, "data", "parl-monitor.db.json"), "w") as fh:
                 json.dump(side, fh, indent=2, sort_keys=True); fh.write("\n")
