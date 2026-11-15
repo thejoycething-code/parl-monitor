@@ -94,6 +94,29 @@ class OlderLayouts(unittest.TestCase):
         self.assertEqual(turns[0]["rubric"], "Government Notices Of Motion")
         self.assertIn("DATE: November 2, 2009", turns[1]["paras"])
 
+class UnclosedParagraphs(unittest.TestCase):
+    """The pages of 2011 (61-3, house_11nov01) never close a <p>: 36
+    sittings were stored unreadable ("no speaker turns parsed")."""
+
+    HTML = ("<html><body><!-- END hansard_toc -->\n<div class=\"hsd_body\">\n"
+            "<p class=\"hsd_center\">HALIFAX, TUESDAY,  NOVEMBER 1, 2011\n"
+            "<p class=\"hsd_center\">SPEAKER\n"
+            "<p class=\"hsd_general\">     <a name=\"speaker0001\"><a href=\"/members/speaker\" "
+            "title=\"View Profile\">MR. SPEAKER</a> <a href=\"#speaker0002\" title=\"Next\">&raquo;</a> : "
+            "Order, please.\n"
+            "<p class=\"hsd_general\">We will begin the daily routine.\n"
+            "<p class=\"hsd_general\"><a name=\"Keith_Bain0001\"><a href=\"/members/profiles/keith-bain\" "
+            "class=\"hsd_mla\" title=\"View Profile\">MR. KEITH BAIN</a> <a href=\"#Keith_Bain0002\" "
+            "title=\"Next\">&raquo;</a> :  Mr. Speaker, I beg leave to table a petition.\n"
+            "</div></body></html>")
+
+    def test_turns_are_read(self):
+        turns, slugs = h.parse_day(self.HTML)
+        self.assertEqual([t["label"] for t in turns], ["MR. SPEAKER", "MR. KEITH BAIN"])
+        self.assertEqual(turns[0]["paras"], ["Order, please.", "We will begin the daily routine."])
+        self.assertEqual(slugs, {"MR. KEITH BAIN": "keith-bain"})
+
+
 class StoreDay(unittest.TestCase):
     def test_nearly_every_member_turn_resolves_by_its_link(self):
         conn = roster_conn()
