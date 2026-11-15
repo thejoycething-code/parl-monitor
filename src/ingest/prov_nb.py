@@ -950,7 +950,10 @@ def list_hansards(html):
     ('49 2023-10-17bil.pdf'), backslashes turned; never constructed."""
     out = {}
     for href, inner in _LINK.findall(html or ""):
-        date = _date(html_text(inner))
+        label = re.sub(r"\s+", " ", html_text(inner)).strip()
+        # "October 21, 2026", or from 61-3 "Daily sitting - 2 : October 21, 2026".
+        m = re.search(r"[A-Z][a-z]+ \d{1,2}, \d{4}", label)
+        date = _date(m.group(0)) if m else None
         if date and date not in out:
             out[date] = _url(href)
     return out

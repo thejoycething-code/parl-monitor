@@ -90,6 +90,15 @@ class EmptySessionTests(unittest.TestCase):
         self.assertFalse(nb.session_empty(fx("nb_journals_602.html")))
         self.assertFalse(nb.session_empty("<html><body>Page not found</body></html>"))
 
+    def test_hansard_links_labelled_by_sitting_number(self):
+        # 61-3 (October 2026) labels each link "Daily sitting - 2 : October 21, 2026".
+        page = ('<a href="/content/house_business\\61\\3\\hansard\\02 2026-10-21bil.pdf"> Daily sitting - 2 : '
+                'October 21, 2026 </a><a href="/content/house_business\\61\\3\\hansard\\01 2026-10-20b.pdf">'
+                'Daily sitting - 1 : October 20, 2026</a>')
+        listed = nb.list_hansards(page)
+        self.assertEqual(sorted(listed), ["2026-10-20", "2026-10-21"])
+        self.assertTrue(listed["2026-10-21"].endswith("/61/3/hansard/02%202026-10-21bil.pdf"))
+
     def test_the_current_session_is_61_3(self):
         self.assertEqual(nb.CURRENT_SESSION, "61-3")
 

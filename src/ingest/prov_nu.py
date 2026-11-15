@@ -292,12 +292,20 @@ class SurnameResolver:
                       else "ambiguous: {0}".format(", ".join(hits)))
 
 
+def house_rose(text):
+    """True when the Hansard reaches the House's rising: ">> House concludes
+    at 15:54", "House stands adjourned", and on the Blues of 28 October 2026
+    ">>House adjourns 17:15"."""
+    return bool(re.search(r"stands?\s+adjourned|House\s+(?:conclude[sd]|adjourns)|adjourned\s+at",
+                          text or "", re.I))
+
+
 def fetch_day(ctx, day):
     raw = ctx.bytes(day["url"], "hansard-nu-{0}".format(day["date"]), archive=True)
     if raw is None:
         return None
     text = pdf_text(raw)
-    if not re.search(r"stands?\s+adjourned|House\s+conclude[sd]|adjourned\s+at", text, re.I):
+    if not house_rose(text):
         raise Unreadable("the Hansard PDF ends before the House adjourned")
     leg, sess = session_of(text)
     if leg is None:
