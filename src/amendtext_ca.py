@@ -77,6 +77,17 @@ TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
 FEED = "ca-amendment-text"
 COMMONS_VOTE = "https://www.ourcommons.ca/Members/en/votes/{0}/{1}/{2}"
 SENATE_VOTE = "https://sencanada.ca/en/in-the-chamber/votes/details/{0}/{1}-{2}"
+
+
+def senate_journal_url(row):
+    """The Journal day of a Senate vote read from the Journals (key
+    senate-<P>-<S>-j<NNN>-<n>, tools/ca_senate_journals.py), else None."""
+    key = row.get("key") or row.get("division_key") or ""
+    m = re.match(r"^senate-(\d+)-(\d)-j(\d{3})-\d+$", key)
+    if not m or not row.get("date"):
+        return None
+    return "https://sencanada.ca/en/content/sen/chamber/{0}{1}/journals/{2}jr_{3}-e".format(
+        m.group(1), m.group(2), m.group(3), str(row["date"])[:10])
 SENATE = "https://sencanada.ca"
 LOOKBACK_LINES = 120
 
@@ -286,15 +297,19 @@ class CanadaReader(amendtext.Reader):
             kind, row["key"], source, text, text, purpose_chars=amendtext.OPERATIVE_CHARS)])
 
     def _senate(self, row, refs):
-        url = SENATE_VOTE.format(row["number"], row["parliament"], row["session"])
-        try:
-            page = self.client.get_text(url, FEED, "senate-vote-{0}".format(row["number"]), archive=False)
-        except Exception as exc:                        # noqa: BLE001
-            return amendtext.unreadable(refs, "Senate vote page {0}: {1}".format(row["key"], str(exc)[:120]))
-        link = _SENATE_JOURNALS.search(page)
-        if not link:
-            return amendtext.unreadable(refs, "{0}: the vote page links no Journals".format(row["key"]))
-        jurl = SENATE + link.group(1)
+        if senate_journal_url(row):
+            # A vote read from the Journals itself (before 2016, no vote page).
+            jurl = senate_journal_url(row)
+        else:
+            url = SENATE_VOTE.format(row["number"], row["parliament"], row["session"])
+            try:
+                page = self.client.get_text(url, FEED, "senate-vote-{0}".format(row["number"]), archive=False)
+            except Exception as exc:                        # noqa: BLE001
+                return amendtext.unreadable(refs, "Senate vote page {0}: {1}".format(row["key"], str(exc)[:120]))
+            link = _SENATE_JOURNALS.search(page)
+            if not link:
+                return amendtext.unreadable(refs, "{0}: the vote page links no Journals".format(row["key"]))
+            jurl = SENATE + link.group(1)
         try:
             votes = senate_votes(page_lines(self._get(jurl, "senate-journals-{0}".format(row["date"]))))
         except Exception as exc:                        # noqa: BLE001
