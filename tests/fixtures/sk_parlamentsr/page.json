@@ -1,0 +1,26 @@
+{
+ "items": [
+  {
+   "mp_name": "Vančo, Branislav",
+   "nrsr_mp_id": 1135,
+   "speech_date": "2026-11-11T15:58:00",
+   "session_number": 61,
+   "speech_type": "Vystúpenie s faktickou poznámkou",
+   "speech_text": "Demokracia bránila. Nemajú záujem na demokracii, nemajú záujem na tom, aby sme boli odolní voči hybridným hrozbám, voči hybridnej vojne, pretože áno, sú tu ľudia, ktorí aj tomu veria, že trebárs očkovanie je niečo, čo je zlé. A na druhej strane sú tu ľudia. A nie sú to len ľudia, ktorí sú",
+   "video_url": "https://tv.nrsr.sk/archiv/schodza/9/61?id=379580",
+   "nrsr_speech_id": "379580"
+  },
+  {
+   "mp_name": "Gašpar, Tibor",
+   "nrsr_mp_id": 1154,
+   "speech_date": "2026-11-11T15:58:00",
+   "session_number": 61,
+   "speech_type": "Vystúpenie",
+   "speech_text": "Niečo iné ako v skutočnosti ste tam ako navrhovatelia zákona napísali. Tak nemám záujem. Pardon, nemám záujem na tom. Aby sa",
+   "video_url": "https://tv.nrsr.sk/archiv/schodza/9/61?id=379579",
+   "nrsr_speech_id": "379579"
+  }
+ ],
+ "next_cursor": null,
+ "has_more": false
+}

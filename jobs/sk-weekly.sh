@@ -70,6 +70,16 @@ fi
 # speech by speech, before the edition so it carries "Said in the chamber".
 # Time-boxed, never fatal, skipped on GitHub.
 bash tools/chamber_step.sh sk "$SECONDS"
+# Speeches since the debate record closed (15 November 2026): Parlament SR's
+# automatic transcripts of the session video (tools/sk_parlamentsr.py), the last
+# three weeks, a few requests, never fatal, skipped on GitHub like the chamber step.
+if [ "${GITHUB_ACTIONS:-}" != "true" ]; then
+  r=0
+  python3 tools/sk_parlamentsr.py --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" || r=$?
+  if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+    echo "  [gap] the Parlament SR speeches step failed (exit $r)"
+  fi
+fi
 # Positions owed since the vote pages closed (13 November 2026): the public
 # mirror github.com/zltastopa/nrsr-dochadzka holds 765 of them but declares no
 # licence (asked 7 November, its issue #1). --if-licensed asks GitHub for the
