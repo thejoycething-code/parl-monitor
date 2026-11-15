@@ -3757,7 +3757,7 @@
       "sha256": "65231a9a0afb85bf3c55a8e546f1af166a70bf00e589bcbf10e8771a048989b3"
     },
     "2026-11-15": {
-      "bytes": 3607228,
+      "bytes": 12178667,
       "feeds": [
         "bills",
         "committee",
@@ -3768,17 +3768,27 @@
         "hansard",
         "latam-ministers",
         "legislation-gov-uk",
+        "member-intel",
+        "member-service",
+        "pl-agenda",
+        "pl-chamber",
+        "pl-govdocs",
+        "pl-petitions",
+        "pl-pq-answers",
+        "pl-regional-agenda",
+        "pl-regions",
+        "pl-rollcalls",
         "pq",
         "uy-rollcalls",
         "uy-secleg",
         "whatson",
         "wms"
       ],
-      "files": 1101,
-      "parts": 2,
+      "files": 1590,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-11-15T09:40:24Z",
-      "sha256": "7d1b177e3bc159e758ca9ed234a4b976b41a34b38abfcb9cd1cc17e8ff9dea45"
+      "published_utc": "2026-11-15T09:42:26Z",
+      "sha256": "3497724e147714798ba824a1910581aa42ebd8730e958f31699cf9e1640de333"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

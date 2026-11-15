@@ -51,13 +51,14 @@
    "2026-10-18 tools/country_briefs.py refreshed by the builder",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-25 tools/country_briefs.py refreshed by the builder",
-   "2026-11-01 tools/country_briefs.py refreshed by the builder"
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-15 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "485eeb8d29db01d0881022dd875f50578410a82562be62e3242d16d5ced74c11",
+  "content": "afc7f60f98c8d1aa7028e66044e396171533cfca48e23513bfb0fb0f02439d0b",
   "generated": "2026-10-11",
   "key": "10/2110",
   "ready": false,
-  "sha": "73d9fc77ddf49ed2c69f1ccb5c65cfddea3c04a88afb75ae4296b07b245eb37f",
+  "sha": "8d6644e84f681bba08c5a677db1e85320bf7f86f5250a55090d6bc6715bcf8e6",
   "title": "Rządowy projekt ustawy o statusie osoby najbliższej w związku i umowie o wspólnym pożyciu"
  },
  "pl-rzadowy-projekt-ustawy-przepisy-wprowadzajace-us-10-2111": {
@@ -66,13 +67,14 @@
    "2026-10-18 tools/country_briefs.py refreshed by the builder",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-25 tools/country_briefs.py refreshed by the builder",
-   "2026-11-01 tools/country_briefs.py refreshed by the builder"
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-15 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "da61402299e60675cbebb34d343640a4228a912a206c5c4ba075ea9ecc657ef4",
+  "content": "df86cb70912c7a9fd70777dd0ed37af077bad6a37fc18c6ece695b7de43fea05",
   "generated": "2026-10-11",
   "key": "10/2111",
   "ready": false,
-  "sha": "805e390a1688252efa7db041ec55ab0ebd28647dc4a06df9bb5870d7f4bef038",
+  "sha": "29ba064fc55127ba39c0596d7ed76f43d017f47cee9fb72f204242b4e634d1d0",
   "title": "Rządowy projekt ustawy - Przepisy wprowadzające ustawę o statusie osoby najbliższej w związku i umowie o wspólnym pożyciu"
  },
  "pl-sprawozdanie-komisji-nadzwyczajnej-o-poselskim-p-67-13": {
@@ -101,13 +103,14 @@
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
-   "2026-11-01 tools/country_briefs.py refreshed by the builder"
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-15 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "b00ac44c6065dcbf747e18d04ebb1df3387ba4bfe070572b50f8fefd83fc02ec",
+  "content": "9808ec78dbff1989a498668c7e7933b7863c275a1a8695ccc4a51fe915b418e6",
   "generated": "2026-10-11",
   "key": "10/2880",
   "ready": false,
-  "sha": "c979f377c252a3737edd6fc611cf1cbad7f794a9b2cdf8faa77344509069b253",
+  "sha": "28d421c36b23a9940822ce3f87625a055c7981c0c8f50acf39db7a40f0e88fad",
   "title": "Sprawozdanie z realizacji programu polityki zdrowotnej \"Leczenie niepłodności obejmujące procedury medycznie wspomaganej prokreacji, w tym zapłodnienie pozaustrojowe prowadzone w ośrodku medycznie wspomaganej prokreacji, na lata 2024-2028\" za 2025 r."
  }
 }
