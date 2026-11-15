@@ -3757,8 +3757,19 @@
       "sha256": "982b97f14e514ac79f35bc4b473a4bac557d58a496f05efb1ce895bdd0a47a0c"
     },
     "2026-11-15": {
-      "bytes": 53867137,
+      "bytes": 71654511,
       "feeds": [
+        "au-agenda",
+        "au-committees",
+        "au-elections",
+        "au-govdocs",
+        "au-ministers",
+        "au-regional-agenda",
+        "au-rollcalls",
+        "au-schedule",
+        "au-seat-results",
+        "au-secleg",
+        "au-states",
         "bills",
         "bo-questions",
         "bo-rollcalls",
@@ -3809,10 +3820,11 @@
         "whatson",
         "wms"
       ],
-      "files": 5119,
+      "files": 5337,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-15T13:17:32Z",
-      "sha256": "fc99a8e975b5376d03e59560654d776e83e5c7bde5e570d1437474b64943b673"
+      "published_utc": "2026-11-15T13:20:13Z",
+      "sha256": "1515e50a28713beb1fb99decf3b5eb1fc3162707d03dd8c2ee97da9f08c87344"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
