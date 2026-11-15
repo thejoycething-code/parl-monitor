@@ -1,0 +1,1465 @@
+sitting ns-64-1-2022-10-24
+url https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_22oct24
+archive data/raw/2026-11-12/prov-ns-speeches_hansard-ns-ns-64-1-2022-10-24.json.gz
+bytes 188277
+
+<!DOCTYPE html>
+<html  lang="en" dir="ltr" prefix="content: http://purl.org/rss/1.0/modules/content/ dc: http://purl.org/dc/terms/ foaf: http://xmlns.com/foaf/0.1/ rdfs: http://www.w3.org/2000/01/rdf-schema# sioc: http://rdfs.org/sioc/ns# sioct: http://rdfs.org/sioc/types# skos: http://www.w3.org/2004/02/skos/core# xsd: http://www.w3.org/2001/XMLSchema#">
+<head>
+  <meta charset="utf-8" />
+<link rel="shortcut icon" href="https://nslegislature.ca/sites/all/themes/ns_leg/favicon.ico" type="image/vnd.microsoft.icon" />
+<script type="application/ld+json">
+{"@context":"http:\/\/schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"name":"Legislative Business","@id":"https:\/\/nslegislature.ca\/legislative-business"}},{"@type":"ListItem","position":2,"item":{"name":"Debates (Hansard)","@id":"https:\/\/nslegislature.ca\/legislative-business\/hansard-debates"}}]}
+</script><meta name="generator" content="Drupal 7 (http://drupal.org)" />
+<link rel="image_src" href="https://nslegislature.ca/sites/default/files/styles/full_width_with_sidebar/public/photo-gallery/Untitled_HDR_02RW.jpg" />
+<link rel="canonical" href="https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_22oct24" />
+<link rel="shortlink" href="https://nslegislature.ca/node/127825" />
+<meta property="og:site_name" content="Nova Scotia Legislature" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Hansard - Assembly 64, Session 1, Monday, October 24, 2022" />
+<meta property="og:url" content="https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_22oct24" />
+<meta property="og:updated_time" content="2023-02-22T11:32:18-04:00" />
+<meta property="og:image:url" content="https://nslegislature.ca/sites/default/files/styles/full_width_with_sidebar/public/photo-gallery/Untitled_HDR_02RW.jpg" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Hansard - Assembly 64, Session 1, Monday, October 24, 2022" />
+<meta name="twitter:url" content="https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_22oct24" />
+<meta name="twitter:image" content="https://nslegislature.ca/sites/default/files/styles/full_width_with_sidebar/public/photo-gallery/Untitled_HDR_02RW.jpg" />
+<meta property="article:published_time" content="2022-10-18T17:51:21-03:00" />
+<meta property="article:modified_time" content="2023-02-22T11:32:18-04:00" />
+<meta name="dcterms.title" content="Hansard - Assembly 64, Session 1, Monday, October 24, 2022" />
+<meta name="dcterms.creator" content="yi.yu@novascotia.ca" />
+<meta name="dcterms.date" content="2022-10-18T17:51-03:00" />
+<meta name="dcterms.type" content="Text" />
+<meta name="dcterms.format" content="text/html" />
+<meta name="dcterms.identifier" content="https://nslegislature.ca/legislative-business/hansard-debates/assembly-64-session-1/house_22oct24" />
+<meta name="dcterms.language" content="en" />
+<meta name="msvalidate.01" content="000D6DDD443057D867C9EEBF69FB4397" />
+<meta name="google-site-verification" content="7QQ1l_pagQb2HqJuDKYDgPh3mDsS21XdSi0IabiWHZM" />
+  <title>Nova Scotia Legislature - Hansard - Assembly 64, Session 1 - Monday, October 24, 2022</title>
+
+      <meta name="MobileOptimized" content="width">
+    <meta name="HandheldFriendly" content="true">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- www.Cludo.com search start CSS -->
+    <link href="//customer.cludo.com/assets/10000585/10001619/cludo-search.min.css" type="text/css" rel="stylesheet">
+  <!-- www.Cludo.com search end CSS   -->
+  <style>
+@import url("https://nslegislature.ca/sites/all/libraries/chosen/chosen.css?tnp42b");
+@import url("https://nslegislature.ca/sites/all/modules/chosen/css/chosen-drupal.css?tnp42b");
+</style>
+<style>
+@import url("https://nslegislature.ca/sites/all/modules/calendar/css/calendar_multiday.css?tnp42b");
+@import url("https://nslegislature.ca/sites/all/modules/date/date_repeat_field/date_repeat_field.css?tnp42b");
+@import url("https://nslegislature.ca/modules/field/theme/field.css?tnp42b");
+@import url("https://nslegislature.ca/modules/search/search.css?tnp42b");
+@import url("https://nslegislature.ca/modules/user/user.css?tnp42b");
+</style>
+<style>
+@import url("https://nslegislature.ca/sites/all/modules/ctools/css/ctools.css?tnp42b");
+@import url("https://nslegislature.ca/sites/all/modules/panels/css/panels.css?tnp42b");
+@import url("https://nslegislature.ca/sites/all/modules/panels/plugins/layouts/twocol_stacked/twocol_stacked.css?tnp42b");
+@import url("https://nslegislature.ca/modules/locale/locale.css?tnp42b");
+@import url("https://nslegislature.ca/sites/all/modules/compact_forms/compact_forms.css?tnp42b");
+@import url("https://nslegislature.ca/sites/all/modules/panels/plugins/layouts/onecol/onecol.css?tnp42b");
+</style>
+<style>
+@import url("https://nslegislature.ca/sites/all/themes/ns_leg/ns_leg_colorbox/ns_leg_colorbox_style.css?tnp42b");
+@import url("https://nslegislature.ca/sites/all/themes/ns_leg/js/meanmenu/meanmenu.css?tnp42b");
+@import url("https://nslegislature.ca/sites/all/themes/ns_leg/css/styles.css?tnp42b");
+</style>
+  <script src="https://nslegislature.ca/sites/all/libraries/jquery/jquery-3.7.1.min.js?v=3.7.1"></script>
+<script>jQuery.migrateMute=true;jQuery.migrateTrace=false;</script>
+<script src="https://nslegislature.ca/sites/all/libraries/jquery-migrate/jquery-migrate-3.6.0.min.js?v=3.6.0"></script>
+<script src="https://nslegislature.ca/misc/jquery-extend-3.4.0.js?v=3.7.1"></script>
+<script src="https://nslegislature.ca/misc/jquery-html-prefilter-3.5.0-backport.js?v=3.7.1"></script>
+<script src="https://nslegislature.ca/misc/jquery.once.js?v=1.2"></script>
+<script src="https://nslegislature.ca/misc/drupal.js?tnp42b"></script>
+<script src="https://nslegislature.ca/sites/all/modules/jquery_update/js/jquery_browser.js?v=0.0.1"></script>
+<script src="https://nslegislature.ca/sites/all/libraries/chosen/chosen.jquery.min.js?v=1.1.0"></script>
+<script src="https://nslegislature.ca/misc/form-single-submit.js?v=7.103"></script>
+<script src="https://www.googletagmanager.com/gtag/js?id=G-QBZGNH1RJX"></script>
+<script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-QBZGNH1RJX');</script>
+<script src="https://nslegislature.ca/sites/all/modules/entityreference/js/entityreference.js?tnp42b"></script>
+<script src="https://nslegislature.ca/sites/all/libraries/colorbox/jquery.colorbox-min.js?tnp42b"></script>
+<script src="https://nslegislature.ca/sites/all/modules/colorbox/js/colorbox.js?tnp42b"></script>
+<script src="https://nslegislature.ca/sites/all/modules/colorbox/js/colorbox_inline.js?tnp42b"></script>
+<script src="https://nslegislature.ca/sites/all/modules/compact_forms/compact_forms.js?tnp42b"></script>
+<script src="https://nslegislature.ca/sites/all/modules/chosen/chosen.js?v=1.1.0"></script>
+<script src="https://nslegislature.ca/sites/all/themes/ns_leg/js/superfish/hoverIntent.js?tnp42b"></script>
+<script src="https://nslegislature.ca/sites/all/themes/ns_leg/js/superfish/superfish.min.js?tnp42b"></script>
+<script src="https://nslegislature.ca/sites/all/themes/ns_leg/ns_leg_colorbox/ns_leg_colorbox_style.js?tnp42b"></script>
+<script src="https://nslegislature.ca/sites/all/themes/ns_leg/js/meanmenu/jquery.meanmenu.js?tnp42b"></script>
+<script src="https://nslegislature.ca/sites/all/themes/ns_leg/js/script.js?tnp42b"></script>
+<script src="https://nslegislature.ca/sites/all/modules/jquery_update/js/jquery_position.js?v=0.0.1"></script>
+<script>jQuery.extend(Drupal.settings, {"basePath":"\/","pathPrefix":"","setHasJsCookie":0,"ajaxPageState":{"theme":"ns_leg","theme_token":"JjBMnh7HV_jNIo5gwRmyCvIC6E_Xwqb6K6mlcWn6x8M","js":{"sites\/all\/libraries\/jquery\/jquery-3.7.1.min.js":1,"0":1,"sites\/all\/libraries\/jquery-migrate\/jquery-migrate-3.6.0.min.js":1,"misc\/jquery-extend-3.4.0.js":1,"misc\/jquery-html-prefilter-3.5.0-backport.js":1,"misc\/jquery.once.js":1,"misc\/drupal.js":1,"sites\/all\/modules\/jquery_update\/js\/jquery_browser.js":1,"sites\/all\/libraries\/chosen\/chosen.jquery.min.js":1,"misc\/form-single-submit.js":1,"https:\/\/www.googletagmanager.com\/gtag\/js?id=G-QBZGNH1RJX":1,"1":1,"sites\/all\/modules\/entityreference\/js\/entityreference.js":1,"sites\/all\/libraries\/colorbox\/jquery.colorbox-min.js":1,"sites\/all\/modules\/colorbox\/js\/colorbox.js":1,"sites\/all\/modules\/colorbox\/js\/colorbox_inline.js":1,"sites\/all\/modules\/compact_forms\/compact_forms.js":1,"sites\/all\/modules\/chosen\/chosen.js":1,"sites\/all\/themes\/ns_leg\/js\/superfish\/hoverIntent.js":1,"sites\/all\/themes\/ns_leg\/js\/superfish\/superfish.min.js":1,"sites\/all\/themes\/ns_leg\/ns_leg_colorbox\/ns_leg_colorbox_style.js":1,"sites\/all\/themes\/ns_leg\/js\/meanmenu\/jquery.meanmenu.js":1,"sites\/all\/themes\/ns_leg\/js\/script.js":1,"sites\/all\/modules\/jquery_update\/js\/jquery_position.js":1},"css":{"modules\/system\/system.base.css":1,"modules\/system\/system.menus.css":1,"modules\/system\/system.messages.css":1,"modules\/system\/system.theme.css":1,"sites\/all\/libraries\/chosen\/chosen.css":1,"sites\/all\/modules\/chosen\/css\/chosen-drupal.css":1,"sites\/all\/modules\/calendar\/css\/calendar_multiday.css":1,"sites\/all\/modules\/date\/date_repeat_field\/date_repeat_field.css":1,"modules\/field\/theme\/field.css":1,"modules\/node\/node.css":1,"modules\/search\/search.css":1,"modules\/user\/user.css":1,"sites\/all\/modules\/ctools\/css\/ctools.css":1,"sites\/all\/modules\/panels\/css\/panels.css":1,"sites\/all\/modules\/panels\/plugins\/layouts\/twocol_stacked\/twocol_stacked.css":1,"modules\/locale\/locale.css":1,"sites\/all\/modules\/compact_forms\/compact_forms.css":1,"sites\/all\/modules\/panels\/plugins\/layouts\/onecol\/onecol.css":1,"sites\/all\/themes\/ns_leg\/system.base.css":1,"sites\/all\/themes\/ns_leg\/system.menus.css":1,"sites\/all\/themes\/ns_leg\/system.messages.css":1,"sites\/all\/themes\/ns_leg\/system.theme.css":1,"sites\/all\/themes\/ns_leg\/comment.css":1,"sites\/all\/themes\/ns_leg\/node.css":1,"sites\/all\/themes\/ns_leg\/ns_leg_colorbox\/ns_leg_colorbox_style.css":1,"sites\/all\/themes\/ns_leg\/js\/meanmenu\/meanmenu.css":1,"sites\/all\/themes\/ns_leg\/css\/styles.css":1}},"colorbox":{"opacity":"0.85","current":"{current} of {total}","previous":"\u00ab Prev","next":"Next \u00bb","close":"Close","maxWidth":"98%","maxHeight":"98%","fixed":true,"mobiledetect":true,"mobiledevicewidth":"480px","file_public_path":"\/sites\/default\/files","specificPagesDefaultValue":"admin*\nimagebrowser*\nimg_assist*\nimce*\nnode\/add\/*\nnode\/*\/edit\nprint\/*\nprintpdf\/*\nsystem\/ajax\nsystem\/ajax\/*"},"compactForms":{"forms":["views-exposed-form-search-search-panel-pane","views-exposed-form-mla-search-search-panel-pane","views-exposed-form-mla-profile-search-mla-profile-search-pane","global-search"],"stars":2},"urlIsAjaxTrusted":{"":true,"\/legislative-business\/hansard-debates\/assembly-64-session-1":true},"chosen":{"selector":".view-speaker-s-rulings.view-id-speaker_s_rulings select:visible","minimum_single":25,"minimum_multiple":0,"minimum_width":0,"options":{"allow_single_deselect":false,"disable_search":false,"disable_search_threshold":0,"search_contains":false,"placeholder_text_multiple":"Choose some options","placeholder_text_single":"Choose an option","no_results_text":"No results match","inherit_select_classes":true}}});</script>
+      <!--[if lt IE 9]>
+    <script src="/sites/all/themes/zen/js/html5shiv.min.js"></script>
+    <![endif]-->
+  </head>
+<body class="html not-front not-logged-in no-sidebars page-node page-node- page-node-127825 node-type-hansard   i18n-en section-legislative-business page-panels" >
+      <p class="skip-link__wrapper">
+              <a href="#main-menu" class="skip-link visually-hidden visually-hidden--focusable" id="skip-link__main-menu">Skip to Navigation</a>
+              <a href="#main-content" class="skip-link visually-hidden visually-hidden--focusable" id="skip-link__main-content">Skip to Content</a>
+          </p>
+      <div class="page-wrap">
+
+  <div class="layout-center">
+
+          <header class="header" role="banner">
+        <div class="panel-pane pane-page-logo"  >
+  
+      
+  
+  <a href="/" rel="home" id="logo" title="Home"><img typeof="foaf:Image" src="https://nslegislature.ca/sites/all/themes/ns_leg/logo.png" alt="Home" /></a>
+  
+  </div>
+<div class="panel-pane pane-block pane-locale-language-content"  >
+  
+      
+  
+  <ul class="language-switcher-locale-url"><li class="en first active"><a href="/legislative-business/hansard-debates/assembly-64-session-1/house_22oct24" class="language-link active" xml:lang="en">English</a></li>
+<li class="fr last"><a href="/fr/legislative-business/hansard-debates/assembly-64-session-1/house_22oct24" class="language-link" xml:lang="fr">Français</a></li>
+</ul>
+  
+  </div>
+<div class="panel-pane pane-menu-tree pane-menu-pagetop-links"  >
+  
+      
+  
+  <div class="menu-block-wrapper menu-block-ctools-menu-pagetop-links-1 menu-name-menu-pagetop-links parent-mlid-0 menu-level-1">
+  <ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-1106 level-1"><a href="/content/rss-feeds" class="menu__link menu__link level-1">RSS Feeds</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-1105 level-1"><a href="/get-involved/social-media" class="menu__link menu__link level-1">Social Media</a></li>
+</ul></div>
+
+  
+  </div>
+<div class="panel-pane pane-ns-leg-gsa-search"  >
+  
+      
+  
+  <form onsubmit="event.preventDefault();" id="global-search" class="global-search" action="" method="" accept-charset="UTF-8"><div><input type="hidden" name="form_build_id" value="form-nNDRWpkfCtp-bXDE57UphzJ_OIoHyfhN2C3Jas7jydI" />
+<input type="hidden" name="form_id" value="global_search" />
+<div class="search-keywords-wrapper form-wrapper" id="edit-keywords-wrapper"><div class="form-item form-type-textfield form-item-q">
+  <label for="edit-keywords">Search </label>
+ <input autocomplete="off" placeholder="Search entire site" aria-autocomplete="list" aria-haspopup="true" type="text" id="edit-keywords" name="q" value="" size="60" maxlength="128" class="form-text" />
+</div>
+<input type="submit" id="edit-submit" name="submit" value="Submit" class="form-submit" /></div></div></form>
+  
+  </div>
+      </header>
+    
+    <div class="layout-3col layout-swap">
+
+      
+      <div class="highlighted layout-3col__full">
+        <div class="panel-pane pane-block pane-crumbs-breadcrumb"  >
+  
+      
+  
+  <h2 class="element-invisible">You are here</h2><div class="breadcrumb"><a href="/home">Home</a> &raquo; <a href="/legislative-business">Legislative Business</a> &raquo; <a href="/legislative-business/hansard-debates">Debates (Hansard)</a> &raquo; Transcripts</div>
+  
+  </div>
+      </div>
+
+      <main class="layout-3col__right-content" role="main">
+        <a href="#skip-link__main-content" class="visually-hidden visually-hidden--focusable" id="main-content">Back to top</a>
+        
+
+
+
+
+
+
+<div class="panel-pane pane-custom pane-1 skip-anchor"  >
+  
+      
+  
+  <a name="content"></a>
+  
+  </div>
+
+
+
+<div class="panel-display panel-1col clearfix" >
+  <div class="panel-panel panel-col">
+    <div><div class="panel-pane pane-node-content"  >
+  
+      
+  
+  <div  about="/legislative-business/hansard-debates/assembly-64-session-1/house_22oct24" typeof="sioc:Item foaf:Document" class="ds-1col node node-hansard view-mode-full clearfix">
+
+  
+  <div class="field field-name-field-hansard-date field-type-datetime field-label-hidden"><div class="field-items"><div class="field-item even">October 24, 2022</div></div></div><div class="field field-name-field-orders-of-business field-type-field-collection field-label-hidden"><div class="field-items"><div class="field-item even"><div  about="/field-collection/field-orders-of-business/73909">
+  <div class="content">
+    <div class="field field-name-field-order-text field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even">	<div class="hansard_header">
+			<p style="clear: both;" class="hansard_title">&nbsp;&nbsp;HANSARD<span class="alignright">22-49</span></p>
+			<p><img src="/sites/all/themes/ns_leg/img/arms.jpg"></p>
+			<p class="hansard_title">DEBATES AND PROCEEDINGS</p>
+			<p class="hansard_title">Speaker: Honourable Keith Bain </p>
+			<p class="hansard_small">Published by Order of the Legislature by Hansard Reporting Services and printed by the King's Printer.</p>
+			<p class="hansard_small">Available on INTERNET at <a href="http://nslegislature.ca/legislative-business/hansard-debates/">
+				http://nslegislature.ca/legislative-business/hansard-debates/</a></p>
+			<br><hr noshade>
+			<p class="hansard_title">First Session</p>
+			<p class="hansard_title">MONDAY, OCTOBER 24, 2022</p>
+			<p style="clear: both;" class="hansard_title"><span class="alignleft">TABLE OF CONTENTS</span><span class="alignright">PAGE</span><br />&nbsp;</p>
+		</div><!-- END hansard_header -->
+		<table id="hansard_toc">
+			<tr>
+				<td class="no_indent_misc"><div class="leader"><span class="leader">POINT OF ORDER</span></div></td>
+				<td class="page_no"><a  name=IPage3927></a><a href="#HPage3927">3927</a></td>
+			</tr>
+			<tr>
+				<td class="no_indent"><div class=""><span class="">GOVERNMENT NOTICES OF MOTION:</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Res. 413, Gould, Loretta: Airport Art Works Display - Congrats.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="karla-macfarlane0001"><a href="/members/profiles/karla-macfarlane" class="hsd_mla" title="View Profile">Hon. K. MacFarlane</a> <a href="#karla-macfarlane0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  name=IPage3928></a><a href="#HPage3928">3928</a></td>
+			</tr>
+			<tr>
+				<td class="indent15"><div class="leader"><span class="leader">Vote - Affirmative</span></div></td>
+				<td class="page_no"><a  href="#HPage3929">3929</a></td>
+			</tr>
+			<tr>
+				<td class="no_indent"><div class=""><span class="">PRESENTING REPORTS OF COMMITTEES:</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Law Amendments Committee, Bill Nos. 210 and 211,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="brad-(bj)-johns0001"><a href="/members/profiles/brad-bj-johns" class="hsd_mla" title="View Profile">Hon. B. Johns</a> <a href="#brad-(bj)-johns0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3929">3929</a></td>
+			</tr>
+			<tr>
+				<td class="no_indent"><div class=""><span class="">[GOVERNMENT NOTICES OF MOTION:]</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Res. 414, Intl. Day Against Climate Change: Crisis Impact -  Recog.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="timothy-halman0001"><a href="/members/profiles/timothy-halman" class="hsd_mla" title="View Profile">Hon. T. Halman</a> <a href="#timothy-halman0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  name=IPage3929></a><a href="#HPage3929">3929</a></td>
+			</tr>
+			<tr>
+				<td class="indent15"><div class="leader"><span class="leader">Vote - Affirmative</span></div></td>
+				<td class="page_no"><a  href="#HPage3930">3930</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Res. 415, Doelle, Dr. Meinhard: Death of - Tribute,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="steve-craig0001"><a href="/members/profiles/steve-craig" class="hsd_mla" title="View Profile">Hon. S. Craig</a> <a href="#steve-craig0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  name=IPage3930></a><a href="#HPage3930">3930</a></td>
+			</tr>
+			<tr>
+				<td class="indent15"><div class="leader"><span class="leader">Vote - Affirmative</span></div></td>
+				<td class="page_no"><a  href="#HPage3931">3931</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Res. 416, C.B. Intl. Students: Hurr. Supp. - Recog.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="brian-wong0001"><a href="/members/profiles/brian-wong" class="hsd_mla" title="View Profile">Hon. B. Wong</a> <a href="#brian-wong0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  name=IPage3931></a><a href="#HPage3931">3931</a></td>
+			</tr>
+			<tr>
+				<td class="indent15"><div class="leader"><span class="leader">Vote - Affirmative</span></div></td>
+				<td class="page_no"><a  href="#HPage3932">3932</a></td>
+			</tr>
+			<tr>
+				<td class="no_indent"><div class=""><span class="">INTRODUCTION OF BILLS:</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">No. 231, An Act to Amend Nova Scotia Regulation 163/2002,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class=""><span class="">the Veterans' Number Plates Regulations,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent15"><div class="leader"><span class="leader"><a name="fred-tilley0001"><a href="/members/profiles/fred-tilley" class="hsd_mla" title="View Profile"> F. Tilley</a> <a href="#fred-tilley0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3932">3932</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">No. 232, An Act to Amend Chapter 27 of the Acts of 2000,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class=""><span class="">the Employment Support and Income Assistance Act,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent15"><div class="leader"><span class="leader"><a name="braedon-clark0001"><a href="/members/profiles/braedon-clark" class="hsd_mla" title="View Profile"> B. Clark</a> <a href="#braedon-clark0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3932">3932</a></td>
+			</tr>
+			<tr>
+				<td class="no_indent"><div class=""><span class="">STATEMENTS BY MEMBERS:</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Diwali: Hindu Festival - Recog.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="tim-houston0001"><a href="/members/profiles/tim-houston" class="hsd_mla" title="View Profile">Hon. T. Houston</a> <a href="#tim-houston0002" title="Next">&raquo;</a>  (<a name="tim-houston0002"><a href="/members/profiles/tim-houston" class="hsd_mla" title="View Profile"> The Premier</a> <a href="#tim-houston0001" title="Previous">&laquo;</a> <a href="#tim-houston0003" title="Next">&raquo;</a> )</span></div></td>
+				<td class="page_no"><a  name=IPage3932></a><a href="#HPage3932">3932</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Zwicker, Mitch: Firefighting Awd. Recip. - Recog.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="zach-churchill0001"><a href="/members/profiles/zach-churchill" class="hsd_mla" title="View Profile">Hon. Z. Churchill</a> <a href="#zach-churchill0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3933">3933</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Mills, Betty Lou: Death of - Tribute,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="gary-burrill0001"><a href="/members/profiles/gary-burrill" class="hsd_mla" title="View Profile"> G. Burrill</a> <a href="#gary-burrill0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  name=IPage3933></a><a href="#HPage3933">3933</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Reid, Jenna: Canada Summer Games Medal - Congrats.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="karla-macfarlane0002"><a href="/members/profiles/karla-macfarlane" class="hsd_mla" title="View Profile">Hon. K. MacFarlane</a> <a href="#karla-macfarlane0001" title="Previous">&laquo;</a> <a href="#karla-macfarlane0003" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3934">3934</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Uncle Buck's: 25 Yrs. in Bus. - Congrats.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="brendan-o.-maguire0001"><a href="/members/profiles/brendan-o.-maguire" class="hsd_mla" title="View Profile">Hon. B. Maguire</a> <a href="#brendan-o.-maguire0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3934">3934</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">School Supp. Wkrs.: Strike - Solidarity,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="kendra-coombes0001"><a href="/members/profiles/kendra-coombes" class="hsd_mla" title="View Profile"> K. Coombes</a> <a href="#kendra-coombes0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  name=IPage3934></a><a href="#HPage3934">3934</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">GOVRC Workshop: 50th Anniv. - Congrats.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="tory-rushton0001"><a href="/members/profiles/tory-rushton" class="hsd_mla" title="View Profile">Hon. T. Rushton</a> <a href="#tory-rushton0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3935">3935</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Fairv.-Clayt. Pk. Farm. Mkt.: 2nd Season -  Congrats.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="patricia-arab0001"><a href="/members/profiles/patricia-arab" class="hsd_mla" title="View Profile">Hon. P. Arab</a> <a href="#patricia-arab0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  name=IPage3935></a><a href="#HPage3935">3935</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Treaty Truckhouse: Opening - Congrats.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="lisa-lachance0001"><a href="/members/profiles/lisa-lachance" class="hsd_mla" title="View Profile"> L. Lachance</a> <a href="#lisa-lachance0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3936">3936</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Pugwash: Coms. in Bloom Awd. Recip. - Congrats.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="elizabeth-smith-mccrossin0001"><a href="/members/profiles/elizabeth-smith-mccrossin" class="hsd_mla" title="View Profile"> E. Smith-McCrossin</a> <a href="#elizabeth-smith-mccrossin0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  name=IPage3936></a><a href="#HPage3936">3936</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Daughter, Maria - Birthday Wishes,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="brian-comer0001"><a href="/members/profiles/brian-comer" class="hsd_mla" title="View Profile">Hon. B. Comer</a> <a href="#brian-comer0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3937">3937</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Diwali: Hindu Festival - Recog.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="zach-churchill0002"><a href="/members/profiles/zach-churchill" class="hsd_mla" title="View Profile">Hon. Z. Churchill</a> <a href="#zach-churchill0001" title="Previous">&laquo;</a> <a href="#zach-churchill0003" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3937">3937</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Bennett, Geoff: Com. Serv. - Thanks,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="susan-leblanc0001"><a href="/members/profiles/susan-leblanc" class="hsd_mla" title="View Profile"> S. Leblanc</a> <a href="#susan-leblanc0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  name=IPage3937></a><a href="#HPage3937">3937</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Centenarians in Lun.: High No. - Recog.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="susan-corkum-greek0001"><a href="/members/profiles/susan-corkum-greek" class="hsd_mla" title="View Profile">Hon. S. Corkum-Greek</a> <a href="#susan-corkum-greek0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3938">3938</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Staff and Voluns.: Cdn. Blood Serv. - Recog.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="ali-duale0001"><a href="/members/profiles/ali-duale" class="hsd_mla" title="View Profile"> A. Duale</a> <a href="#ali-duale0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  name=IPage3938></a><a href="#HPage3938">3938</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Dal. CUPE Strike: Demand for Living Wages - Recog.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="gary-burrill0002"><a href="/members/profiles/gary-burrill" class="hsd_mla" title="View Profile"> G. Burrill</a> <a href="#gary-burrill0001" title="Previous">&laquo;</a> <a href="#gary-burrill0003" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3939">3939</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Uniacke &amp; Dist. Fire Dept.: Firefighters Fair - Thanks,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="brad-(bj)-johns0002"><a href="/members/profiles/brad-bj-johns" class="hsd_mla" title="View Profile">Hon. B. Johns</a> <a href="#brad-(bj)-johns0001" title="Previous">&laquo;</a> <a href="#brad-(bj)-johns0003" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3939">3939</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Barr, Sandra: Bancroft Awd. Recip. - Congrats.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="keith-irving0001"><a href="/members/profiles/keith-irving" class="hsd_mla" title="View Profile">Hon. K. Irving</a> <a href="#keith-irving0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  name=IPage3939></a><a href="#HPage3939">3939</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Horizon Achievement Ctr.: Grand Opening - Congrats.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="kendra-coombes0002"><a href="/members/profiles/kendra-coombes" class="hsd_mla" title="View Profile"> K. Coombes</a> <a href="#kendra-coombes0001" title="Previous">&laquo;</a> <a href="#kendra-coombes0003" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3940">3940</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Baglole, Richard: EMS Exempl. Serv. Medal Recip. - Recog.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="becky-druhan0001"><a href="/members/profiles/becky-druhan" class="hsd_mla" title="View Profile">Hon. B. Druhan</a> <a href="#becky-druhan0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  name=IPage3940></a><a href="#HPage3940">3940</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Diwali: Hindu Festival - Recog.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="ben-jessome0001"><a href="/members/profiles/ben-jessome" class="hsd_mla" title="View Profile">Hon. B. Jessome</a> <a href="#ben-jessome0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3941">3941</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Treaty Day: Peace and Friendship Treaties - Recog.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="lisa-lachance0002"><a href="/members/profiles/lisa-lachance" class="hsd_mla" title="View Profile"> L. Lachance</a> <a href="#lisa-lachance0001" title="Previous">&laquo;</a> <a href="#lisa-lachance0003" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  name=IPage3941></a><a href="#HPage3941">3941</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Friends of the Pug. Est. Grp.: Hurr. Cleanup - Recog.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="elizabeth-smith-mccrossin0002"><a href="/members/profiles/elizabeth-smith-mccrossin" class="hsd_mla" title="View Profile"> E. Smith-McCrossin</a> <a href="#elizabeth-smith-mccrossin0001" title="Previous">&laquo;</a> <a href="#elizabeth-smith-mccrossin0003" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3942">3942</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Shields, Taya: Terry Fox Run Org. - Thanks,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="melissa-sheehy-richard0001"><a href="/members/profiles/melissa-sheehy-richard" class="hsd_mla" title="View Profile"> M. Sheehy-Richard</a> <a href="#melissa-sheehy-richard0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  name=IPage3942></a><a href="#HPage3942">3942</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Cromwell, Chelee: Newbia Publication - Congrats.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="lorelei-nicoll0001"><a href="/members/profiles/lorelei-nicoll" class="hsd_mla" title="View Profile"> L. Nicoll</a> <a href="#lorelei-nicoll0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3943">3943</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Kerr, Ann-Marie: Siminovitch Prize Nom. - Congrats.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="susan-leblanc0002"><a href="/members/profiles/susan-leblanc" class="hsd_mla" title="View Profile"> S. Leblanc</a> <a href="#susan-leblanc0001" title="Previous">&laquo;</a> <a href="#susan-leblanc0003" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  name=IPage3943></a><a href="#HPage3943">3943</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Local Athletes: Summer Games Partic. - Congrats.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="steve-craig0002"><a href="/members/profiles/steve-craig" class="hsd_mla" title="View Profile">Hon. S. Craig</a> <a href="#steve-craig0001" title="Previous">&laquo;</a> <a href="#steve-craig0003" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3944">3944</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Ehsan, Mohammad: Bangl. Fest. Contribs. - Recog.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="rafah-dicostanzo0001"><a href="/members/profiles/rafah-dicostanzo" class="hsd_mla" title="View Profile"> R. DiCostanzo</a> <a href="#rafah-dicostanzo0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3944">3944</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">E. Hants Soccer Teams: Ch'ship Medals - Congrats.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader">J.A. MacDonald</span></div></td>
+				<td class="page_no"><a  name=IPage3944></a><a href="#HPage3944">3944</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">RCL Ladies Aux. Branch 8: 95th Anniv. - Congrats.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="fred-tilley0002"><a href="/members/profiles/fred-tilley" class="hsd_mla" title="View Profile"> F. Tilley</a> <a href="#fred-tilley0001" title="Previous">&laquo;</a> <a href="#fred-tilley0003" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3945">3945</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Amero, Alex: Can. Games Partic. - Congrats.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="tom-taggart0001"><a href="/members/profiles/tom-taggart" class="hsd_mla" title="View Profile"> T. Taggart</a> <a href="#tom-taggart0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  name=IPage3945></a><a href="#HPage3945">3945</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Comeau, Nadine: Mun. Counc. Election - Congrats.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="ronnie-leblanc0001"><a href="/members/profiles/ronnie-leblanc" class="hsd_mla" title="View Profile"> R. LeBlanc</a> <a href="#ronnie-leblanc0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3946">3946</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Peitzsche, Reece: QMJHL Draft Pick - Congrats.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="brian-wong0002"><a href="/members/profiles/brian-wong" class="hsd_mla" title="View Profile">Hon. B. Wong</a> <a href="#brian-wong0001" title="Previous">&laquo;</a> <a href="#brian-wong0003" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3946">3946</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Townsend, Emilie: Midd. Sports Wall of Fame Ind. -  Congrats.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="carman-kerr0001"><a href="/members/profiles/carman-kerr" class="hsd_mla" title="View Profile"> C. Kerr</a> <a href="#carman-kerr0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  name=IPage3946></a><a href="#HPage3946">3946</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Ryan, Ursula: Guys. &amp; Area Dem. Supp. Grp. Creation -  Congrats.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="greg-morrow0001"><a href="/members/profiles/greg-morrow" class="hsd_mla" title="View Profile">Hon. G. Morrow</a> <a href="#greg-morrow0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  name=IPage3947></a><a href="#HPage3947">3947</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Roach, Peyton: Advocacy for Disabled - Recog.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="iain-rankin0001"><a href="/members/profiles/iain-rankin" class="hsd_mla" title="View Profile">Hon. I. Rankin</a> <a href="#iain-rankin0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3948">3948</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Organizers: Barr. Axe Throwing Ch'ship - Congrats.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="nolan-young0001"><a href="/members/profiles/nolan-young" class="hsd_mla" title="View Profile"> N. Young</a> <a href="#nolan-young0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  name=IPage3948></a><a href="#HPage3948">3948</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Diwali: Hindu Festival - Recog.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="derek-mombourquette0001"><a href="/members/profiles/derek-mombourquette" class="hsd_mla" title="View Profile">Hon. D. Mombourquette</a> <a href="#derek-mombourquette0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3949">3949</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Sydney, Erin: Skate Park Fundraiser Org. - Recog.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="barbara-adams0001"><a href="/members/profiles/barbara-adams" class="hsd_mla" title="View Profile">Hon. B. Adams</a> <a href="#barbara-adams0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  name=IPage3949></a><a href="#HPage3949">3949</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Barb's Bench Walk: Dom. Viol. Awar. - Recog.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="brendan-o.-maguire0002"><a href="/members/profiles/brendan-o.-maguire" class="hsd_mla" title="View Profile">Hon. B. Maguire</a> <a href="#brendan-o.-maguire0001" title="Previous">&laquo;</a> <a href="#brendan-o.-maguire0003" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3950">3950</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Dig. Farmers &amp; Artisans Market: 5 Yrs. of Success - Congrats.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="jill-balser-0001"><a href="/members/profiles/jill-balser" class="hsd_mla" title="View Profile">Hon. J. Balser</a> <a href="#jill-balser-0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3950">3950</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">MSVU: 2022 Graduates - Congrats.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="patricia-arab0002"><a href="/members/profiles/patricia-arab" class="hsd_mla" title="View Profile">Hon. P. Arab</a> <a href="#patricia-arab0001" title="Previous">&laquo;</a> <a href="#patricia-arab0003" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  name=IPage3950></a><a href="#HPage3950">3950</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">STEPs on Arthur: Opening Delaney House - Congrats.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="dave-ritcey0001"><a href="/members/profiles/dave-ritcey" class="hsd_mla" title="View Profile"> D. Ritcey</a> <a href="#dave-ritcey0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3951">3951</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Bhardwaj, Vishal: Com. Serv. - Thanks,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="lorelei-nicoll0002"><a href="/members/profiles/lorelei-nicoll" class="hsd_mla" title="View Profile"> L. Nicoll</a> <a href="#lorelei-nicoll0001" title="Previous">&laquo;</a> <a href="#lorelei-nicoll0003" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  name=IPage3951></a><a href="#HPage3951">3951</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Decker, Mark: Terry Fox Run Team Org. - Thanks,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="timothy-halman0002"><a href="/members/profiles/timothy-halman" class="hsd_mla" title="View Profile">Hon. T. Halman</a> <a href="#timothy-halman0001" title="Previous">&laquo;</a> <a href="#timothy-halman0003" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  name=IPage3952></a><a href="#HPage3952">3952</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">LeBlanc, Olivia: Saving a Life with CPR - Thanks,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="colton-f.-leblanc0001"><a href="/members/profiles/colton-leblanc" class="hsd_mla" title="View Profile">Hon. C. LeBlanc</a> <a href="#colton-f.-leblanc0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3953">3953</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Leger, Patricia: Walking School Bus Init. - Recog.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="rafah-dicostanzo0002"><a href="/members/profiles/rafah-dicostanzo" class="hsd_mla" title="View Profile"> R. DiCostanzo</a> <a href="#rafah-dicostanzo0001" title="Previous">&laquo;</a> <a href="#rafah-dicostanzo0003" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  name=IPage3953></a><a href="#HPage3953">3953</a></td>
+			</tr>
+			<tr>
+				<td class="indent05"><div class=""><span class="">Celtic Colours Intl. Fest.: Celeb. of Culture - Recog.,</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="indent10"><div class="leader"><span class="leader"><a name="john-white0001"><a href="/members/profiles/john-white" class="hsd_mla" title="View Profile"> J. White</a> <a href="#john-white0002" title="Next">&raquo;</a> </span></div></td>
+				<td class="page_no"><a  href="#HPage3954">3954</a></td>
+			</tr>
+			<tr>
+				<td class="no_indent_misc"><div class="leader"><span class="leader">HOUSE RESOLVED INTO CWH ON BILLS AT 6:05 P.M</span></div></td>
+				<td class="page_no"><a  name=IPage3954></a><a href="#HPage3954">3954</a></td>
+			</tr>
+			<tr>
+				<td class="no_indent_misc"><div class=""><span class="">HOUSE RECONVENED AT 11:59 P.M</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+			<tr>
+				<td class="no_indent_misc"><div class=""><span class="">ADJOURNMENT, House rose to meet again on Tue., Oct. 25th  at 11:00 a.m</span></div></td>
+				<td class="page_no"></td>
+			</tr>
+		</table>
+		<h3>&nbsp;</h3><!-- END hansard_toc -->
+		<div class="hsd_body">
+			<p><a name="_Hlk85786099"></a><a name="_Hlk67570525"></a></p>
+			<p><a name=HPage3927></a>[<a href="#IPage3927">Page 3927</a>]</p>
+			<p class="hsd_center"><img src="/sites/all/themes/ns_leg/img/arms.jpg"></p>
+			<p class="hsd_center"><b>HALIFAX, MONDAY,  OCTOBER 24, 2022</b></p>
+			<p class="hsd_center"><b>Sixty-fourth  General Assembly</b></p>
+			<p class="hsd_center"><b>First Session</b></p>
+			<p class="hsd_center"><b>5:00 P.M.</b></p>
+			<p class="hsd_center">SPEAKER</p>
+			<p class="hsd_center">Hon.  Keith Bain</p>
+			<p class="hsd_center">DEPUTY  SPEAKERS</p>
+			<p class="hsd_center">Angela  Simmonds, Lisa Lachance</p>
+			<p>  <a name="speaker0001"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0002" title="Next">&raquo;</a> : Order, please. We'll begin the daily routine.</p>
+			<p><b>PRESENTING AND READING PETITIONS</b>  </p>
+			<p><a name="speaker0002"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0001" title="Previous">&laquo;</a> <a href="#speaker0003" title="Next">&raquo;</a> : The honourable member for Waverley-Fall  River-Beaver Bank.</p>
+			<p>  <a name="brian-wong0003"><a href="/members/profiles/brian-wong" class="hsd_mla" title="View Profile">HON. BRIAN WONG</a> <a href="#brian-wong0002" title="Previous">&laquo;</a> <a href="#brian-wong0004" title="Next">&raquo;</a> : Mr. Speaker, I actually have a point of order.</p>
+			<p>  On  October 19<sup>th</sup> the member for Northside-Westmount alleged that the  FOIPOP Commissioner said the PC government violated Section 7. I don't believe  he tabled the document that says that, because one doesn't exist. </p>
+			<p>Had the member looked at the dates covered by that request,  he would find that it was the previous Liberal government that did not comply  with Section 7. In fact, when the government came into office, there were 24  FOIPOP requests outstanding from the former two Liberal Premiers' Offices. </p>
+			<p>Furthermore, it took the FOIPOP team months to gain access  to the records of the staff of the former two Premiers, because they did not  provide them voluntarily.</p>
+			<p><a name=HPage3928></a>[<a href="#IPage3928">Page 3928</a>]</p>
+			<p>  I  ask that the member either table his documents or retract his statements. Thank  you, Mr. Speaker.</p>
+			<p>  <a name="speaker0003"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0002" title="Previous">&laquo;</a> <a href="#speaker0004" title="Next">&raquo;</a> : I will ask the member for Northside-Westmount if it was a quote that  it be tabled. If he doesn't have the quote to table, it is not a point of  order. We'll allow sufficient time for the honourable member, if he has it, to  table it.</p>
+			<p><b>  PRESENTING  REPORTS OF COMMITTEES</b></p>
+			<p><b>  TABLING  REPORTS, REGULATIONS AND OTHER PAPERS</b></p>
+			<p><b>  STATEMENTS  BY MINISTERS</b></p>
+			<p><b>  GOVERNMENT  NOTICES OF MOTION</b></p>
+			<p>  <a name="speaker0004"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0003" title="Previous">&laquo;</a> <a href="#speaker0005" title="Next">&raquo;</a> : The honourable member for Pictou West.</p>
+			<p class="hsd_center"><b>RESOLUTION NO. 413</b></p>
+			<p>  <a name="karla-macfarlane0003"><a href="/members/profiles/karla-macfarlane" class="hsd_mla" title="View Profile">HON. KARLA MACFARLANE</a> <a href="#karla-macfarlane0002" title="Previous">&laquo;</a> <a href="#karla-macfarlane0004" title="Next">&raquo;</a> : Mr. Speaker, I hereby give notice that on a future day I  shall move the adoption of the following resolution:</p>
+			<p>  Whereas  beautiful images depicting Mi'kmaw culture and traditions were created by  Loretta Gould, a Mi'kmaq artist from Waycobah First Nation in Cape Breton, and  are now on display for all to enjoy at Halifax Stanfield International Airport;  and</p>
+			<p>  Whereas  the permanent display was installed on the windows of the airport's check-in  hall, in honour of Mi'kmaq History Month, and showcases traditional Mi'kmaw  art; and</p>
+			<p>  Whereas  the collection of 24 images illustrates themes of nature and the seven sacred  teachings and will encourage Nova Scotians and visitors to learn more about the  Mi'kmaq and Mi'kmaw culture;</p>
+			<p>Therefore be it resolved that all members of this House of  Assembly join me congratulating Loretta Gould and the Halifax International  Airport Authority on this initiative and commit to finding opportunities to  highlight Mi'kmaw artists and their work in our communities.</p>
+			<p>Mr. Speaker, I request waiver of notice and passage without  debate.</p>
+			<p><a name="speaker0005"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0004" title="Previous">&laquo;</a> <a href="#speaker0006" title="Next">&raquo;</a> : There has been a request for waiver.</p>
+			<p>Is it agreed?</p>
+			<p><a name=HPage3929></a>[<a href="#IPage3929">Page 3929</a>]</p>
+			<p>It is agreed.</p>
+			<p>All those in favour? Contrary minded? Thank you.</p>
+			<p>The motion is carried.</p>
+			<p>  Before  we move on with Government Notices of Motion, with the unanimous consent of the  House, can we move back to Presenting Reports of Committees? </p>
+			<p>Is it agreed?</p>
+			<p>It is agreed.</p>
+			<p>  <b>[PRESENTING  REPORTS OF COMMITTEES]</b></p>
+			<p><a name="speaker0006"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0005" title="Previous">&laquo;</a> <a href="#speaker0007" title="Next">&raquo;</a> : The honourable Minister of Justice.</p>
+			<p>  <a name="brad-(bj)-johns0003"><a href="/members/profiles/brad-bj-johns" class="hsd_mla" title="View Profile">HON. BRAD JOHNS</a> <a href="#brad-(bj)-johns0002" title="Previous">&laquo;</a> <a href="#brad-(bj)-johns0004" title="Next">&raquo;</a> : Thank you, Mr. Speaker and members.</p>
+			<p>  As  Chair of the Committee on Law Amendments, I am directed to report that the  committee has met and considered the following bills:</p>
+			<p>  <b>Bill  No. 210 - Regulations Act (amended).</b></p>
+			<p><b>  Bill  No. 211 -</b> <b>Builders' Lien Act (amended).</b></p>
+			<p>and  the committee recommends these bills to the favourable consideration of the  House, each without amendment.</p>
+			<p>  <a name="speaker0007"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0006" title="Previous">&laquo;</a> <a href="#speaker0008" title="Next">&raquo;</a> : Ordered that these bills be referred to the Committee of the Whole  House on Bills.</p>
+			<p><b>[GOVERNMENT NOTICES OF MOTION]</b></p>
+			<p><a name="speaker0008"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0007" title="Previous">&laquo;</a> <a href="#speaker0009" title="Next">&raquo;</a> : The honourable Minister of Environment and  Climate Change.</p>
+			<p class="hsd_center"><b>RESOLUTION NO. 414</b></p>
+			<p><a name="timothy-halman0003"><a href="/members/profiles/timothy-halman" class="hsd_mla" title="View Profile">HON. TIMOTHY HALMAN</a> <a href="#timothy-halman0002" title="Previous">&laquo;</a> <a href="#timothy-halman0004" title="Next">&raquo;</a> : Mr. Speaker, I hereby give notice that  on a future day I shall move the adoption of the following resolution:</p>
+			<p>Whereas today is the International Day Against Climate  Change, a day to recognize the harmful impacts of this urgent global crisis,  which is impacting people around the world, including here in Nova Scotia; and</p>
+			<p><a name=HPage3930></a>[<a href="#IPage3930">Page 3930</a>]</p>
+			<p>Whereas Nova Scotians are doing the hard work to respond to  climate change, including developing and switching to sources of renewable  energy, reducing their emissions, making their homes more energy-efficient, and  preparing for the impacts of climate change; and</p>
+			<p>Whereas Nova Scotia has legislated targets and goals that  are guiding us forward to take the action we must take, including closing  coal-fired electricity plants, protecting more of our land to help capture and  store carbon, reducing industrial and consumer emissions, and more, with the  goal to achieve net zero by 2050;</p>
+			<p>Therefore be it resolved that all members of this House  join me in reaffirming our commitment to work together to address climate  change and ensure the health and sustainability of our planet, province, and  communities.</p>
+			<p>Mr. Speaker, I request waiver of notice and passage without  debate.</p>
+			<p><a name="speaker0009"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0008" title="Previous">&laquo;</a> <a href="#speaker0010" title="Next">&raquo;</a> : There has been a request for waiver.</p>
+			<p>Is it agreed?</p>
+			<p>It is agreed.</p>
+			<p>All those in favour? Contrary minded? Thank you.</p>
+			<p>The motion is carried.</p>
+			<p>The honourable Minister of Fisheries and Aquaculture.</p>
+			<p class="hsd_center"><b>RESOLUTION NO. 415</b></p>
+			<p><a name="steve-craig0003"><a href="/members/profiles/steve-craig" class="hsd_mla" title="View Profile">HON. STEVE CRAIG</a> <a href="#steve-craig0002" title="Previous">&laquo;</a> <a href="#steve-craig0004" title="Next">&raquo;</a> : Mr. Speaker, I hereby give notice that on  a future day I shall move the adoption of the following resolution:</p>
+			<p>Whereas Dr. Meinhard Doelle had a passion for learning and  teaching and believed there were solutions for even the most complex issues,  placing value on all perspectives; and</p>
+			<p>Whereas Dr. Doelle's leadership in environmental law and  his contributions to our academic community will echo for generations in Nova  Scotia and beyond; and</p>
+			<p>Whereas Dr. Doelle's work was instrumental in guiding the  development of Nova Scotia's aquaculture regulatory framework and his support  for its continuous improvement through ongoing conversations and planned  involvement with the coastal classification system now under development was  greatly appreciated;</p>
+			<p><a name=HPage3931></a>[<a href="#IPage3931">Page 3931</a>]</p>
+			<p>Therefore be it resolved that all members of this House  remember how Dr. Meinhard Doelle improved the quality of our environment and  the lives of Nova Scotians and offer his family and friends our best in this  difficult time.</p>
+			<p>Mr. Speaker, I request waiver of notice and passage without  debate.</p>
+			<p><a name="speaker0010"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0009" title="Previous">&laquo;</a> <a href="#speaker0011" title="Next">&raquo;</a> : There has been a request for waiver.</p>
+			<p>Is it agreed?</p>
+			<p>It is agreed.</p>
+			<p>All those in favour? Contrary minded? Thank you.</p>
+			<p>The motion is carried.</p>
+			<p>The honourable Minister of Advanced Education.</p>
+			<p class="hsd_center"><b>RESOLUTION NO. 416</b></p>
+			<p><a name="brian-wong0004"><a href="/members/profiles/brian-wong" class="hsd_mla" title="View Profile">HON. BRIAN WONG</a> <a href="#brian-wong0003" title="Previous">&laquo;</a> <a href="#brian-wong0005" title="Next">&raquo;</a> : Mr. Speaker, I hereby give notice that on  a future day I shall move the adoption of the following resolution:</p>
+			<p>Whereas on September 23, 2022, a destructive storm,  Hurricane Fiona, made landfall in Nova Scotia; and</p>
+			<p>Whereas approximately 450,000 Nova Scotians were without  power as a result of the hurricane, including more than 65,000 Cape Bretoners;  and</p>
+			<p>Whereas several Cape Breton international students  responded by giving back to their community, cooking food on an open fire and  serving hot meals and tea to thousands of people;</p>
+			<p>  Therefore  be it resolved that all members of this Legislature acknowledge the generosity  of these students, who continue to enrich our province with their customs,  traditions, and kindness. We hope they will choose to stay in Nova Scotia after  their studies.</p>
+			<p>Mr. Speaker, I request waiver of notice and passage without  debate.</p>
+			<p>  <a name="speaker0011"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0010" title="Previous">&laquo;</a> <a href="#speaker0012" title="Next">&raquo;</a> : There has been a request for waiver.</p>
+			<p><a name=HPage3932></a>[<a href="#IPage3932">Page 3932</a>]</p>
+			<p>Is it agreed?</p>
+			<p>  It  is agreed.</p>
+			<p>  All  those in favour? Contrary minded? Thank you.</p>
+			<p>  The  motion is carried.</p>
+			<p><b>  INTRODUCTION  OF BILLS</b></p>
+			<p><b>  Bill  No. 231 - An Act to Amend Nova Scotia Regulation 163/2002, the Veterans' Number  Plates Regulations. (Fred Tilley) </b></p>
+			<p><b>  Bill  No. 232 - An Act to Amend Chapter 27 of the Acts of 2000, the Employment  Support and Income Assistance Act. (Hon. Ben Jessome)</b></p>
+			<p>  <a name="speaker0012"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0011" title="Previous">&laquo;</a> <a href="#speaker0013" title="Next">&raquo;</a> : Ordered that these bills be read a second time on a future day.</p>
+			<p><b>  NOTICES  OF MOTION</b></p>
+			<p><b>  STATEMENTS  BY MEMBERS</b></p>
+			<p>  <a name="speaker0013"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0012" title="Previous">&laquo;</a> <a href="#speaker0014" title="Next">&raquo;</a> : The honourable member for Pictou East.</p>
+			<p class="hsd_center"><b>DIWALI: HINDU  FESTIVAL - RECOG.</b></p>
+			<p>  <a name="tim-houston0003"><a href="/members/profiles/tim-houston" class="hsd_mla" title="View Profile">HON. TIM HOUSTON (The Premier)</a> <a href="#tim-houston0002" title="Previous">&laquo;</a> <a href="#tim-houston0004" title="Next">&raquo;</a> : Mr. Speaker, I rise today to recognize the  celebration of the important annual Hindu festival of Diwali.</p>
+			<p>  Diwali  symbolizes the spiritual victory of light over darkness, good over evil, and  knowledge over ignorance. In many Hindu communities, this festival also marks  the commencement of the Hindu New Year.</p>
+			<p>  The  Hindu community of Nova Scotia has come a long way since the early 1960s. From  a few hundred families then, the community has grown to a few thousand now, and  continues to grow with every passing year. There are some Hindu families whose  third generation continue to reside in this province.</p>
+			<p>  Today,  students from India are studying in various professional vocational programs in  almost all universities and community colleges in the province. Many of these  students make Nova Scotia their home and will permanently put roots here.</p>
+			<p>  The  Hindu community, besides positively enhancing the diversity of the province,  has made and continues to make immense contributions to the economy of the  province in many sectors, especially technology, education, health care,  transportation, and retail.</p>
+			<p><a name=HPage3933></a>[<a href="#IPage3933">Page 3933</a>]</p>
+			<p>  I  would like to ask the member of the House to join me in congratulating the  Hindu community in Nova Scotia and wish them a happy and prosperous Diwali. </p>
+			<p>  <a name="speaker0014"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0013" title="Previous">&laquo;</a> <a href="#speaker0015" title="Next">&raquo;</a> : The honourable member for Yarmouth.</p>
+			<p class="hsd_center"><b>ZWICKER, MITCH:  FIREFIGHTING AWD. RECIP. - RECOG.</b></p>
+			<p>  <a name="zach-churchill0003"><a href="/members/profiles/zach-churchill" class="hsd_mla" title="View Profile">HON. ZACH CHURCHILL</a> <a href="#zach-churchill0002" title="Previous">&laquo;</a> <a href="#zach-churchill0004" title="Next">&raquo;</a> : Mr. Speaker, the Yarmouth Fire Department recently held its  annual banquet and awards night.</p>
+			<p>  After  a long career with the fire department, Mitch Zwicker was presented with an  award after retiring as a volunteer. The department said that this was a small  token to thank Mitch for the many years of service that he gave to his  community.</p>
+			<p>  I'd  like to ask this House to join me in thanking Mitch Zwicker for his many years  of dedication to the safety of his community, congratulating him on his  retirement, and wishing him a safe and healthy future.</p>
+			<p>  <a name="speaker0015"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0014" title="Previous">&laquo;</a> <a href="#speaker0016" title="Next">&raquo;</a> : The honourable member for Halifax Chebucto.</p>
+			<p class="hsd_center"><b>MILLS, BETTY LOU:  DEATH OF - TRIBUTE</b></p>
+			<p>  <a name="gary-burrill0003"><a href="/members/profiles/gary-burrill" class="hsd_mla" title="View Profile"> GARY BURRILL</a> <a href="#gary-burrill0002" title="Previous">&laquo;</a> <a href="#gary-burrill0004" title="Next">&raquo;</a> : I wish to pay tribute to the late Betty Lou Mills, who passed away in  New Glasgow on July 17<sup>th </sup>at the age of 84. </p>
+			<p>Belly Lou Mills worked at Michelin Tires Canada in Granton,  Pictou County for 20 years, where she was a principal leader in the three  attempts of the United Rubber Workers between 1977 and 1979 to organize a  Michelin workers' union. The third of these attempts was met in December 1979  by the passage of the Michelin Bill, an anti-labour law, which required that a  majority of all the workers at each site of a company with interdependent  plants must simultaneously vote in favour in order to certify a union. The bill  was enacted retroactively following a certification vote at the Granton plant,  with the result that the votes of the Granton workers were never counted. </p>
+			<p>Betty Lou Mills's leadership in all the union drives at  Michelin is prominently featured in the documentary <i>The Michelin Bill: The  Workers' Story</i>. Her voice was heard and her courage is remembered.</p>
+			<p>  <a name="speaker0016"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0015" title="Previous">&laquo;</a> <a href="#speaker0017" title="Next">&raquo;</a> : The honourable member for Pictou West.</p>
+			<p class="hsd_center"><b>REID, JENNA:  CANADA SUMMER GAMES MEDAL - CONGRATS.</b></p>
+			<p><a name=HPage3934></a>[<a href="#IPage3934">Page 3934</a>]</p>
+			<p>  <a name="karla-macfarlane0004"><a href="/members/profiles/karla-macfarlane" class="hsd_mla" title="View Profile">HON. KARLA MACFARLANE</a> <a href="#karla-macfarlane0003" title="Previous">&laquo;</a> <a href="#karla-macfarlane0005" title="Next">&raquo;</a> : Mr. Speaker, I am pleased to rise today to congratulate Jenna  Reid of Caribou on her silver medal in the javelin throw at the Canada Summer  Games that took place in August. </p>
+			<p>Jenna played several sports while attending high school at  Pictou Academy, including softball, soccer, and hockey. However, it was track  and field that secured her a place on the Nova Scotia Canada Games team.  Javelin is difficult to practice indoors, so during the winter months, Jenna  focused on strength training and the technical aspects of throwing. Her  medal-winning throw was 47.58 metres. Jenna currently attends Wofford College  in South Carolina and competes as part of the Wofford Terriers track and field  team. </p>
+			<p>Once again, I congratulate Jenna for her excellent showing  as a member of Team Nova Scotia and for her silver medal. I wish Jenna  continued success in track and field. </p>
+			<p>  <a name="speaker0017"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0016" title="Previous">&laquo;</a> <a href="#speaker0018" title="Next">&raquo;</a> : The honourable member for Halifax Atlantic.</p>
+			<p class="hsd_center"><b>UNCLE BUCK'S: 25  YRS. IN BUS. - CONGRATS.</b></p>
+			<p>  <a name="brendan-o.-maguire0003"><a href="/members/profiles/brendan-o.-maguire" class="hsd_mla" title="View Profile">HON. BRENDAN MAGUIRE</a> <a href="#brendan-o.-maguire0002" title="Previous">&laquo;</a> <a href="#brendan-o.-maguire0004" title="Next">&raquo;</a> : Mr. Speaker, I'd like to recognize Uncle Buck's of Spryfield  on their 25 years in business. Uncle Buck's has delivered delicious food from  one corner of the community to the other. Owner Ricky Tanner has stepped up  time and time again to supply free food to the community in times of need. He's  always only a phone call away to help with fundraisers and community events.  Ricky T. and family, congratulations on 25 years in business, and here's to 25  more, bud.</p>
+			<p>  <a name="speaker0018"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0017" title="Previous">&laquo;</a> <a href="#speaker0019" title="Next">&raquo;</a> : The honourable member for Cape Breton Centre-Whitney Pier.</p>
+			<p class="hsd_center"><b>SCHOOL SUPP.  WKRS.: STRIKE - SOLIDARITY</b></p>
+			<p>  <a name="kendra-coombes0003"><a href="/members/profiles/kendra-coombes" class="hsd_mla" title="View Profile"> KENDRA COOMBES</a> <a href="#kendra-coombes0002" title="Previous">&laquo;</a> <a href="#kendra-coombes0004" title="Next">&raquo;</a> : Thank you, Mr. Speaker. Happy Birthday.</p>
+			<p>  I  rise today to express my solidarity with school support workers. School support  workers are the glue that holds our schools and our classrooms together.  Unfortunately, their wages are very low, and the pay varies depending on their locations.  Today, more than 600 workers from the Annapolis Regional Centre for Education  walked off the job, and 160 workers at the South Shore Regional Centre for  Education intend to follow suit tomorrow.</p>
+			<p>  The  support workers include educational assistants, student assistants, student  support workers, library support workers, and early childhood educators. I wish  to express my solidarity with the members of NSGEU. </p>
+			<p>  <a name="speaker0019"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0018" title="Previous">&laquo;</a> <a href="#speaker0020" title="Next">&raquo;</a> : The honourable member for Cumberland South.</p>
+			<p><a name=HPage3935></a>[<a href="#IPage3935">Page 3935</a>]</p>
+			<p class="hsd_center"><b>GOVRC WORKSHOP: 50<sup>th</sup>  ANNIV. - CONGRATS.</b></p>
+			<p>  <a name="tory-rushton0002"><a href="/members/profiles/tory-rushton" class="hsd_mla" title="View Profile">HON. TORY RUSHTON</a> <a href="#tory-rushton0001" title="Previous">&laquo;</a> <a href="#tory-rushton0003" title="Next">&raquo;</a> : Thank you, Mr. Speaker, and Happy Birthday. Maybe the Leafs can  make it past first round this year for you on your 70<sup>th</sup>. </p>
+			<p>  <a name="speaker0020"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0019" title="Previous">&laquo;</a> <a href="#speaker0021" title="Next">&raquo;</a> : Order, please. (Laughter) You're beginning to push it.</p>
+			<p>  The  honourable member for Cumberland South.</p>
+			<p>  <a name="tory-rushton0003"><a href="/members/profiles/tory-rushton" class="hsd_mla" title="View Profile"> TORY RUSHTON</a> <a href="#tory-rushton0002" title="Previous">&laquo;</a> <a href="#tory-rushton0004" title="Next">&raquo;</a> : In all honestly, Mr. Speaker, I rise today to congratulate the GOVRC  workshop in Springhill on their 50<sup>th</sup> anniversary. The GOVRC workshop  is a vocational training facility in the Springhill Industrial Park for  intellectually challenged adults. They are a non-profit organization providing  work for these individuals so that they may lead productive lives. </p>
+			<p>The goal of the GOVRC is to develop potential in a work  environment to make it easier for these workers to move toward employment in  the community. </p>
+			<p>Please join me in congratulating the GOVRC workshop in  Springhill on 50 years of service to the community and for their dedication to  their clients' needs. I hope to see them in the greenhouse next Spring.</p>
+			<p><a name="speaker0021"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0020" title="Previous">&laquo;</a> <a href="#speaker0022" title="Next">&raquo;</a> : The honourable member for Fairview-Clayton  Park.</p>
+			<p class="hsd_center"><b>FAIRV.-CLAYT. PARK  FARM. MKT.: 2<sup>ND</sup> SEASON - CONGRATS.</b></p>
+			<p><a name="patricia-arab0003"><a href="/members/profiles/patricia-arab" class="hsd_mla" title="View Profile">HON. PATRICIA ARAB</a> <a href="#patricia-arab0002" title="Previous">&laquo;</a> <a href="#patricia-arab0004" title="Next">&raquo;</a> : I'm going to try this again: Happy  Birthday, Mr. Speaker.</p>
+			<p>I want to extend congratulations to the Fairview-Clayton  Park Farmers' Market on its successful second season. This small but mighty  market has a great selection of local crafters, producers, bakers, artists, and  community groups. When you shop at the indoor-outdoor market, you are greeted with  the musical stylings of the resident musicians, Jeff and Gary, who always keep  the shoppers entertained.</p>
+			<p>This small business could not have been so successful  without the support of our local arena, Centennial Arena, and all the staff who  helped out each week, including some whom those in this Chamber may know  already. Volunteer and planner extraordinaire Debbie MacKinnon has ensured that  a variety of goods and services was available, and was always there to greet  you with a smile. While the weekly market may be over, you can now shop for  local items at the Fall craft show and fundraiser coming up on November 24<sup>th</sup>.  </p>
+			<p>I want to extend my appreciation to Deb for her continued  service in our community and for ensuring that all the local small businesses have  a place to shine.</p>
+			<p><a name=HPage3936></a>[<a href="#IPage3936">Page 3936</a>]</p>
+			<p><a name="speaker0022"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0021" title="Previous">&laquo;</a> <a href="#speaker0023" title="Next">&raquo;</a> : The honourable member for Halifax  Citadel-Sable Island. </p>
+			<p class="hsd_center"><b>TREATY TRUCKHOUSE:  OPENING - CONGRATS.</b></p>
+			<p><a name="lisa-lachance0003"><a href="/members/profiles/lisa-lachance" class="hsd_mla" title="View Profile"> LISA LACHANCE</a> <a href="#lisa-lachance0002" title="Previous">&laquo;</a> <a href="#lisa-lachance0004" title="Next">&raquo;</a> : Mr. Speaker, I'd like to take a moment to  recognize a milestone for the Mi'kmaw community in my constituency. </p>
+			<p>The Treaty Truckhouse is a new enterprise that just opened  on the waterfront here in Kjipuktuk.  It is a Mi'kmaw-run store and gathering spot where Indigenous creators and  businesspeople can display, promote, and sell their work to visitors. </p>
+			<p>Beyond the  business aspect, truckhouses are an important place for Indigenous communities.  They are provided for in the 1752 Peace and Friendship Treaty as a type of  trading post for Indigenous communities to exchange goods and supplies. In  recent years, they have acted as a way for them to exercise their rights to  remain on land and advocate for important causes. This modern-day reimagination  of the truckhouse is a fusion of old and new that provides another way for  settlers and their descendants to consider the meaning of reconciliation.</p>
+			<p>I ask all my  fellow members to join me in congratulating the Treaty Truckhouse for opening  up a new channel where the Mi'kmaw community can showcase its arts and culture.</p>
+			<p><a name="speaker0023"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0022" title="Previous">&laquo;</a> <a href="#speaker0024" title="Next">&raquo;</a> :  The honourable member for Cumberland North.</p>
+			<p class="hsd_center"><b>PUGWASH: COMS. IN BLOOM AWD. RECIP. -  CONGRATS.</b></p>
+			<p><a name="elizabeth-smith-mccrossin0003"><a href="/members/profiles/elizabeth-smith-mccrossin" class="hsd_mla" title="View Profile"> ELIZABETH SMITH-MCCROSSIN</a> <a href="#elizabeth-smith-mccrossin0002" title="Previous">&laquo;</a> <a href="#elizabeth-smith-mccrossin0004" title="Next">&raquo;</a> : Mr. Speaker, today I rise to congratulate the Village of  Pugwash. The Village of Pugwash was the winner of the Class of Champions Small  Category in Communities in Bloom this year. </p>
+			<p>They received a rating of five blooms, silver, and a  special mention for prospering partnerships during the 2022 National and  International Symposium, an awards ceremony in Victoria, British Columbia.</p>
+			<p>The Village of Pugwash was in competition with Kinistino,  Saskatchewan. The community also received an Outstanding Achievement Award for  the Communities in Bloom Community Involvement Award. The Village of Pugwash is  a beautiful place, and the residents take pride in this. Pugwash is one of the  many gems in my constituency of Cumberland North, and I am very proud of their  accomplishment. It is truly a community in bloom. Please join me today in  congratulating the Village of Pugwash.</p>
+			<p><a name="speaker0024"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0023" title="Previous">&laquo;</a> <a href="#speaker0025" title="Next">&raquo;</a> : The honourable member for Cape Breton East. </p>
+			<p><a name=HPage3937></a>[<a href="#IPage3937">Page 3937</a>]</p>
+			<p class="hsd_center"><b>DAUGHTER, MARIA -  BIRTHDAY WISHES</b></p>
+			<p><a name="brian-comer0002"><a href="/members/profiles/brian-comer" class="hsd_mla" title="View Profile">HON. BRIAN COMER</a> <a href="#brian-comer0001" title="Previous">&laquo;</a> <a href="#brian-comer0003" title="Next">&raquo;</a> : Mr. Speaker, in the spirit of birthdays,  I'd like to acknowledge my daughter Maria. I think she's watching Legislative  TV for the first time this evening. God love her if she's starting that  tonight. </p>
+			<p>Earlier this month she celebrated her fifth birthday. I  certainly miss you, Maria. We had a really good time at your party. I know her  little brother Johnny is watching. He doesn't know what's going on, but that's  okay. I miss you too. </p>
+			<p>I'd also like to acknowledge my beautiful wife Jennifer. We  had our eighth anniversary earlier this month. I just want to acknowledge, with  all the members, we all sacrifice a lot to be here for our families and our communities.  I just want to acknowledge all of our families. (Applause)</p>
+			<p><a name="speaker0025"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0024" title="Previous">&laquo;</a> <a href="#speaker0026" title="Next">&raquo;</a> : It certainly appears with all these  celebrations, it's going to be one big party in Cape Breton pretty soon.</p>
+			<p>The honourable member for Yarmouth.</p>
+			<p class="hsd_center"><b>DIWALI: HINDU  FESTIVAL - RECOG.</b></p>
+			<p><a name="zach-churchill0004"><a href="/members/profiles/zach-churchill" class="hsd_mla" title="View Profile">HON. ZACH CHURCHILL</a> <a href="#zach-churchill0003" title="Previous">&laquo;</a> <a href="#zach-churchill0005" title="Next">&raquo;</a> : I'd like to wish Happy Diwali to all  Nova Scotians. Diwali is one of the most popular festivals in Hinduism. It  symbolizes the spiritual victory of light over darkness, good over evil, and  knowledge over ignorance.</p>
+			<p>Nova Scotia is home to thousands of Hindus who are our  friends, family, and co-workers. On this holiest of days, I wish all love and  light. </p>
+			<p><a name="speaker0026"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0025" title="Previous">&laquo;</a> <a href="#speaker0027" title="Next">&raquo;</a> : The honourable member for Dartmouth North.</p>
+			<p class="hsd_center"><b>BENNETT, GEOFF:  COM. SERV. - THANKS</b></p>
+			<p><a name="susan-leblanc0003"><a href="/members/profiles/susan-leblanc" class="hsd_mla" title="View Profile"> SUSAN LEBLANC</a> <a href="#susan-leblanc0002" title="Previous">&laquo;</a> <a href="#susan-leblanc0004" title="Next">&raquo;</a> : Mr. Speaker, I rise to  bring the attention of the House to a resident of Dartmouth North, Geoff  Bennett, who gives of his time and talents to many important causes.</p>
+			<p>I first met Geoff when he  delivered a Christmas tree to my home, which I had bought as a fundraiser for  the Banook Canoe Club. He regularly volunteers for events at the club, and this  past weekend Geoff was named the inaugural recipient of the Volunteer of the  Year Award at Banook.</p>
+			<p>Geoff is a past president and  current facility director on the board of directors, and he was instrumental in  helping Banook receive an important grant from the Province for a</p>
+			<p><a name=HPage3938></a>[<a href="#IPage3938">Page 3938</a>]</p>
+			<p>very exciting revitalization project. In his time away  from Banook, Geoff is an operating room nurse at the IWK. In his time away from  the IWK, he is part of the Canadian Rwanda  Open Heart Project, where he visits Rwanda with a surgical team which performs  heart surgeries on children. He is helping Rwanda establish its first  independent open heart surgery program.</p>
+			<p>  I  ask all members of the House to join me in thanking Geoff Bennett for his  enormous contribution to life in Dartmouth, Nova Scotia, and beyond.</p>
+			<p>  <a name="speaker0027"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0026" title="Previous">&laquo;</a> <a href="#speaker0028" title="Next">&raquo;</a> : The honourable member for Lunenburg.</p>
+			<p class="hsd_center"><b>CENTENARIANS IN  LUN.: HIGH NO. - RECOG.</b></p>
+			<p>  <a name="susan-corkum-greek0002"><a href="/members/profiles/susan-corkum-greek" class="hsd_mla" title="View Profile">HON. SUSAN CORKUM-GREEK</a> <a href="#susan-corkum-greek0001" title="Previous">&laquo;</a> <a href="#susan-corkum-greek0003" title="Next">&raquo;</a> : Mr. Speaker, I rise today to acknowledge a scientifically  documented phenomenon relating to the area I serve.</p>
+			<p>  Lunenburg  County is known as one of three areas of the world with the highest number of  centenarians, or people who live to 100 years of age. Over the past few weeks,  I have personally extended birthday greetings to Kay Genge of Mahone Bay,  Atwood Meisner of New Germany, Frances Feindel of Lunenburg, and Myrtle Taylor,  formerly of Barss Corner, on her - wait for it - 107<sup>th</sup> birthday this  past weekend.</p>
+			<p>  Mr.  Speaker, although I hold out little hope of ever joining this prestigious club,  I continue to be inspired by these incredible citizens, and their experiences  and stories.</p>
+			<p>  <a name="speaker0028"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0027" title="Previous">&laquo;</a> <a href="#speaker0029" title="Next">&raquo;</a> : The honourable member for Halifax Armdale.</p>
+			<p class="hsd_center"><b>STAFF &amp;  VOLUNS.: CDN. BLOOD SERV. - RECOG.</b></p>
+			<p>  <a name="ali-duale0002"><a href="/members/profiles/ali-duale" class="hsd_mla" title="View Profile"> ALI DUALE</a> <a href="#ali-duale0001" title="Previous">&laquo;</a> <a href="#ali-duale0003" title="Next">&raquo;</a> : Happy Birthday, Mr. Speaker.</p>
+			<p>  I'm  very proud to have the Halifax Canadian Blood Services donation centre within  my constituency of Halifax Armdale. I would like to recognize the centre's  staff and volunteers who help facilitate this service. If you can donate blood,  please book an appointment with the centre. You could help save a child  battling cancer or help a mother recovering from giving birth.</p>
+			<p>  The  Canadian Blood Services do amazing work, and I'm proud to bring attention to  their efforts.</p>
+			<p>  <a name="speaker0029"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0028" title="Previous">&laquo;</a> <a href="#speaker0030" title="Next">&raquo;</a> : The honourable member for Halifax Chebucto.</p>
+			<p class="hsd_center"><b>DAL. CUPE STRIKE:  DEMAND FOR LIVING WAGES - RECOG.</b></p>
+			<p><a name=HPage3939></a>[<a href="#IPage3939">Page 3939</a>]</p>
+			<p>  <a name="gary-burrill0004"><a href="/members/profiles/gary-burrill" class="hsd_mla" title="View Profile"> GARY BURRILL</a> <a href="#gary-burrill0003" title="Previous">&laquo;</a> <a href="#gary-burrill0005" title="Next">&raquo;</a> : Mr. Speaker, today is Day 6 in the CUPE strike at Dal, where the 1,500  members of local 3912 have been on strike since last Wednesday in an effort to  get the university to pay living wages to teaching assistants, markers,  demonstrators, and part-time faculty. Picket locations are moving daily in the  strike. Today's location is the Rowe Management Building on University Avenue,  where this morning picketers heard from Danny Cavanagh, president of the  Federation of Labour; as well as poet, professor, and activist El Jones; and  Dal's NDP MLA, the member for Halifax Citadel-Sable Island, among others. </p>
+			<p>All three spoke about the profound unfairness of a  situation where wages for union members have not increased since 2019, while  administrative and senior staff have received increases close to 8 per cent -  13 per cent, in the case of the university's president. Local 3912's slogan in  the strike is Living Wages for Living Here. Sounds pretty reasonable to me.</p>
+			<p>  <a name="speaker0030"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0029" title="Previous">&laquo;</a> <a href="#speaker0031" title="Next">&raquo;</a> : The honourable member for Sackville-Uniacke.</p>
+			<p class="hsd_center"><b>UNIACKE &amp;  DIST. FIRE DEPT.: FIREFIGHTERS FAIR - THANKS</b></p>
+			<p>  <a name="brad-(bj)-johns0004"><a href="/members/profiles/brad-bj-johns" class="hsd_mla" title="View Profile">HON. BRAD JOHNS</a> <a href="#brad-(bj)-johns0003" title="Previous">&laquo;</a> <a href="#brad-(bj)-johns0005" title="Next">&raquo;</a> : Mr. Speaker, I rise today to recognize another successful  firefighters' fair in Mount Uniacke District Fire Department. After a two-year  pause during the pandemic, this year's firefighters' fair, held on June 24<sup>th</sup>  and 25<sup>th</sup>, promised and delivered fun activities for everyone,  including fair rides, booths, bingo, a parade and a dance to wrap up the  weekend and wonderful festivities for all.</p>
+			<p>  I  would like take an opportunity to thank all those who attended this weekend of  fun in support of the Uniacke District Fire Department. I would also like to  take an opportunity to extend my gratitude to the volunteer firefighters for  continuously giving back to their community, whether it be through events like  this volunteer firefighters' fair, or by working hard keeping residents of  Uniacke safe every day.</p>
+			<p>  <a name="speaker0031"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0030" title="Previous">&laquo;</a> <a href="#speaker0032" title="Next">&raquo;</a> : The honourable member for Kings South.</p>
+			<p class="hsd_center"><b>BARR, SANDRA:  BANCROFT AWD. RECIP. - CONGRATS.</b></p>
+			<p>  <a name="keith-irving0002"><a href="/members/profiles/keith-irving" class="hsd_mla" title="View Profile">HON. KEITH IRVING</a> <a href="#keith-irving0001" title="Previous">&laquo;</a> <a href="#keith-irving0003" title="Next">&raquo;</a> : Mr. Speaker, from all the constituents of Kings South, Happy  Birthday.</p>
+			<p>  Mr.  Speaker, Sandra Barr is a geologist and professor in the Department of Earth  and Environmental Science at Acadian University and has compiled a remarkable  career. Sandra has mapped the geology of nearly half the Maritimes, taught  thousands of students, has hundreds of publications, and co-authored books on  the geology of Nova Scotia, New Brunswick, and Prince Edward Island. </p>
+			<p><a name=HPage3940></a>[<a href="#IPage3940">Page 3940</a>]</p>
+			<p>[5:30  p.m.]</p>
+			<p>To add to her many accolades, Sandra was recently named the  2022 recipient of the Bancroft Award by the Royal Society of Canada. This  biennial award is given for publication, instruction, and research in the Earth  sciences that have conspicuously contributed to the public understanding and  appreciation of the subject. </p>
+			<p>I ask all members of the Nova Scotia House of Assembly to  join me in congratulating Sandra Barr on this prestigious award and wish her  continued success in her research, teaching, and academic endeavours.</p>
+			<p>  <a name="speaker0032"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0031" title="Previous">&laquo;</a> <a href="#speaker0033" title="Next">&raquo;</a> : The honourable member for Cape Breton Centre-Whitney Pier.</p>
+			<p class="hsd_center"><b>HORIZON ACHIEV.  CTR.: GRAND OPENING - CONGRATS.</b></p>
+			<p>  <a name="kendra-coombes0004"><a href="/members/profiles/kendra-coombes" class="hsd_mla" title="View Profile"> KENDRA COOMBES</a> <a href="#kendra-coombes0003" title="Previous">&laquo;</a> <a href="#kendra-coombes0005" title="Next">&raquo;</a> : Mr. Speaker, I rise today to acknowledge Horizon Achievement Centre,  now located at Harbourside Commercial Park. Designed and built with the  clients' needs in mind, the building will help create and improve the lives of  adults with intellectual disabilities by providing vocational training and  employment opportunities.</p>
+			<p>  On  October 17<sup>th</sup> the member for Sydney-Membertou and I had the distinct  pleasure and honour to be at Horizon Achievement Centre's grand opening. It was  an emotional day for everyone, myself included. On November 4<sup>th</sup>,  from 10:00 a.m. to 3:00 p.m., they will have an open house.</p>
+			<p>  Mr.  Speaker, I ask this House to join me in welcoming the clients and staff of  Horizon Achievement Centre home.</p>
+			<p>  <a name="speaker0033"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0032" title="Previous">&laquo;</a> <a href="#speaker0034" title="Next">&raquo;</a> : The honourable member for Lunenburg West.</p>
+			<p class="hsd_center"><b>BAGLOLE, RICHARD:  EMS EXEMPL. SERV. MEDAL RECIP. - RECOG.</b></p>
+			<p>  <a name="becky-druhan0002"><a href="/members/profiles/becky-druhan" class="hsd_mla" title="View Profile">HON. BECKY DRUHAN</a> <a href="#becky-druhan0001" title="Previous">&laquo;</a> <a href="#becky-druhan0003" title="Next">&raquo;</a> : Thank you, Mr. Speaker, and happy birthday.</p>
+			<p>  Mr.  Speaker, I rise today to recognize Richard Baglole of Conquerall Bank, who is  one of 23 Nova Scotia paramedics awarded the Emergency Medical Services  Exemplary Service Medal in 2022 for dedication to the health and safety of all  Nova Scotians. The award recognizes professionals who perform their duties in  an exemplary manner.</p>
+			<p>  Richard  is a primary care paramedic who is in his fortieth year of service. He started  in 1983 with Mahone Funeral and Ambulance Service for summer employment and  never left. The Emergency Medical Care district operations supervisor, Greg  Bayers, says that Richard is a wealth of knowledge in paramedicine, a mentor to  younger paramedics, and helps his peers manage their stress after a tough call.  He personifies the reason why this award was created.</p>
+			<p><a name=HPage3941></a>[<a href="#IPage3941">Page 3941</a>]</p>
+			<p>  Richard  has been a senior operations paramedic and a platoon supervisor since 2000. He  has also been a member of the EMC peer and family support team since 2011 and  volunteers on various committees.</p>
+			<p>  I  ask all members of the Legislature to join me in thanking Richard Baglole for  his dedication to his profession and community.</p>
+			<p>  <a name="speaker0034"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0033" title="Previous">&laquo;</a> <a href="#speaker0035" title="Next">&raquo;</a> : The honourable member for Hammonds Plains-Lucasville.</p>
+			<p class="hsd_center"><b>DIWALI: HINDU  FESTIVAL - RECOG.</b></p>
+			<p>  <a name="ben-jessome0002"><a href="/members/profiles/ben-jessome" class="hsd_mla" title="View Profile">HON. BEN JESSOME</a> <a href="#ben-jessome0001" title="Previous">&laquo;</a> <a href="#ben-jessome0003" title="Next">&raquo;</a> : Thank you, Mr. Speaker, for the opportunity to wish all Nova  Scotians a happy Diwali. I was pleased this weekend to attend an event held at  the Halifax Exhibition Centre put on by the Nova Multifest Society, Utsav  Events, and the Maritime Multicultural Society. There were literally hundreds  of people there.</p>
+			<p>  It  was a wonderful celebration supporting family, sharing food, drinks, music,  culture. It was lovely. My wonderful colleague from Clayton Park West was there  as well, amongst a couple of other notable people.</p>
+			<p>  Again,  I just wanted to take this moment to extend my happiness and wish everybody  happy Diwali.</p>
+			<p>  <a name="speaker0035"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0034" title="Previous">&laquo;</a> <a href="#speaker0036" title="Next">&raquo;</a> : The honourable member for Halifax Citadel-Sable Island.</p>
+			<p class="hsd_center"><b>TREATY DAY: PEACE  &amp; FRIENDSHIP TREATIES - RECOG.</b></p>
+			<p>  <a name="lisa-lachance0004"><a href="/members/profiles/lisa-lachance" class="hsd_mla" title="View Profile"> LISA LACHANCE</a> <a href="#lisa-lachance0003" title="Previous">&laquo;</a> <a href="#lisa-lachance0005" title="Next">&raquo;</a> : Mr. Speaker, as Mi'kmaq History Month draws to a close, I'd like to  take a moment to recognize the Treaty Day celebrations being held here at Kjipuktuk. While we would  normally mark this occasion on the first day of October, Hurricane Fiona led to  it being held today.</p>
+			<p>  In  1986, Grand Chief Donald Marshall, Sr. proclaimed every October 1<sup>st</sup>  as Treaty Day to recognize the signing of the peace and friendship treaties  between settlers and Mi'kmaw people. To this day we all share a duty to uphold  the treaties in our consideration of the land we live on and use.</p>
+			<p>  Mr.  Speaker, I ask that my colleagues join me in reflecting on the meaning of  Treaty Day and our roles in this long-standing agreement and encouraging anyone  who is able to attend to go to the celebration taking place tonight at Pier 21  from 7:00 p.m. to 9:00 p.m.</p>
+			<p><a name=HPage3942></a>[<a href="#IPage3942">Page 3942</a>]</p>
+			<p>  <a name="speaker0036"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0035" title="Previous">&laquo;</a> <a href="#speaker0037" title="Next">&raquo;</a> : The honourable member for Cumberland North.</p>
+			<p class="hsd_center"><b>FRIENDS OF THE  PUG. EST. GRP.: HURR. CLEANUP - RECOG.</b></p>
+			<p>  <a name="elizabeth-smith-mccrossin0004"><a href="/members/profiles/elizabeth-smith-mccrossin" class="hsd_mla" title="View Profile"> ELIZABETH SMITH-MCCROSSIN</a> <a href="#elizabeth-smith-mccrossin0003" title="Previous">&laquo;</a> <a href="#elizabeth-smith-mccrossin0005" title="Next">&raquo;</a> : Mr. Speaker, today I rise to recognize the Friends of the  Pugwash Estuary group for getting together and cleaning up the trails after  Hurricane Fiona made them unrecognizable and not accessible. They have already  made significant headway, but it will take some people helping to get the  trails back for people to enjoy them.</p>
+			<p>  I  am proud to have this group, who are passionate about these trails, in my  constituency of Cumberland North. They take much pride and joy in the Pugwash  Estuary and its environment and care for this special place to make it look  beautiful again.</p>
+			<p>  Today,  join me in thanking the Friends of the Pugwash Estuary for their continued care  of the land.</p>
+			<p>  <a name="speaker0037"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0036" title="Previous">&laquo;</a> <a href="#speaker0038" title="Next">&raquo;</a> : The honourable member for Hants West.</p>
+			<p class="hsd_center"><b>SHIELDS, TAYA:  TERRY FOX RUN ORG. - THANKS</b></p>
+			<p>  <a name="melissa-sheehy-richard0002"><a href="/members/profiles/melissa-sheehy-richard" class="hsd_mla" title="View Profile"> MELISSA SHEEHY-RICHARD</a> <a href="#melissa-sheehy-richard0001" title="Previous">&laquo;</a> <a href="#melissa-sheehy-richard0003" title="Next">&raquo;</a> : Mr. Speaker, I rise today to commend Taya Shields on her role  as the organizer for our community's annual Terry Fox Run. Every year in  September citizens of West Hants and beyond gather at King's-Edgehill School,  where Taya is both a teacher and an administrator, to partake in the run. Taya  has been devoted and dedicated to this cause for over 30 years. Many volunteers  are required to make the event a successful one, but she really is the glue  that holds it all together.</p>
+			<p>  This  year on September 23<sup>rd</sup>, our run made history by breaking all  previous records for funds raised for the cause. Taya and her team of  volunteers, along with everyone who participated in the event, raised over  $50,000. Taya's dedication and her ability to pull the community together and  raise funds for the Terry Fox Foundation is remarkable.</p>
+			<p>  Taya  is a true role model who dedicates her time selflessly to the event year after  year, showing strong leadership, and making the run a success for our  community. I ask that all members of the Legislature going me in thanking Taya  for her commitment to not only this event, but to our community.</p>
+			<p>  <a name="speaker0038"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0037" title="Previous">&laquo;</a> <a href="#speaker0039" title="Next">&raquo;</a> : The honourable member for Cole Harbour-Dartmouth.</p>
+			<p class="hsd_center"><b>CROMWELL, CHELEE: <i>NEWBIA</i>  PUBLICATION - CONGRATS.</b></p>
+			<p><a name=HPage3943></a>[<a href="#IPage3943">Page 3943</a>]</p>
+			<p>  <a name="lorelei-nicoll0003"><a href="/members/profiles/lorelei-nicoll" class="hsd_mla" title="View Profile"> LORELEI NICOLL</a> <a href="#lorelei-nicoll0002" title="Previous">&laquo;</a> <a href="#lorelei-nicoll0004" title="Next">&raquo;</a> : Mr. Speaker, today I stand to recognize an independent and noble  author. Chelee Cromwell is the first Black woman from Nova Scotia to have  published a sci-fi fantasy romance book series.</p>
+			<p>  <i>Newbia</i>  is a science fiction fantasy romance story rated 18+ that she dreamed up from  two continuous months in the year of 2009. Ten years later, Chelee published <i>Newbia</i>.  Two weeks after publication, <i>Newbia</i> went worldwide, selling as far away  as Norway and in three third-world countries, such as Indonesia, Malaysia, and  the Bahamas.</p>
+			<p>  After  receiving her very own copy of <i>Newbia</i>, she was once again inspired and  began to dream again, creating <i>Newbia 2: The Chronicles Continue</i>.  Fortunately, she is still dreaming Book No. 3 and it is on its way. Chelee's  books are available worldwide through Amazon, Chapters, Indigo, and locally in  stores including Cole Harbour-Dartmouth's Dartmouth Book Exchange and Selby's  Bunker Coffee &amp; Gifts.</p>
+			<p>  I'm  looking forward to more of Chelee's dreams coming to fruition. </p>
+			<p>  <a name="speaker0039"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0038" title="Previous">&laquo;</a> <a href="#speaker0040" title="Next">&raquo;</a> : The honourable member for Dartmouth North.</p>
+			<p class="hsd_center"><b>KERR, ANN-MARIE:  SIMINOVITCH PRIZE NOM. - CONGRATS.</b></p>
+			<p>  <a name="susan-leblanc0004"><a href="/members/profiles/susan-leblanc" class="hsd_mla" title="View Profile"> SUSAN LEBLANC</a> <a href="#susan-leblanc0003" title="Previous">&laquo;</a> <a href="#susan-leblanc0005" title="Next">&raquo;</a> : Mr. Speaker, I rise to congratulate my very excellent friend and  artistic colleague Ann-Marie Kerr on being short-listed for the prestigious  Siminovitch Prize in theatre directing. </p>
+			<p>  The  Siminovitch Prize "celebrates a professional mid-career director, playwright,  or designer whose work is transformative and influential. The Prize also  recognizes the importance of mentorship to support emerging talent: the  Laureate receives $75,000 and selects a ProtÃ©gÃ© who receives $25,000."</p>
+			<p>  This  year, Ann-Marie is nominated along with Vancouver's Sherry Yoon, Quebec's Marie  Brassard, and Toronto's Ravi Jain. She is indeed in excellent company. </p>
+			<p>  Ann-Marie  is very deserving of this honour. She's generous, inventive, driven, and funny.  She fosters true collaboration with the teams that she works with. She's been  the creative lead on many award-winning and popular shows with 2b, Heist, the  Theatre Centre in Toronto, Crow's Theatre, and Zuppa Theatre with <i>The Debacle</i>,  which I had the great pleasure of co-creating with her. </p>
+			<p>  She's  toured around the world and it's impossible to know how many people have been  touched by her theatrical magic. Everyone please wish her a huge  congratulations.</p>
+			<p>  <a name="speaker0040"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0039" title="Previous">&laquo;</a> <a href="#speaker0041" title="Next">&raquo;</a> : The honourable member for Sackville-Cobequid.</p>
+			<p><a name=HPage3944></a>[<a href="#IPage3944">Page 3944</a>]</p>
+			<p class="hsd_center"><b>LOCAL ATHLETES:  SUMMER GAMES PARTIC. - CONGRATS.</b></p>
+			<p>  <a name="steve-craig0004"><a href="/members/profiles/steve-craig" class="hsd_mla" title="View Profile">HON. STEVE CRAIG</a> <a href="#steve-craig0003" title="Previous">&laquo;</a> <a href="#steve-craig0005" title="Next">&raquo;</a> : Mr. Speaker, I rise today to congratulate the athletes who  attended the Niagara 2022 Canada Summer Games. </p>
+			<p>  These  games bring together more than 2,000 young developing athletes from across  Canada to compete in the nation's largest multi-sport event. They provide the  opportunity for all participants to showcase their athleticism, dedication, and  commitment to their sport. </p>
+			<p>  I  would like to personally congratulate those who attended from Lower Sackville.   In the sport of wrestling, Myah Jackson, Julian Briand, Akwaima Akpan, and  Breton Maloney; in rugby, Lauren Maye; softball, Maddy Rogers; soccer, Jamie  Provo, and in box lacrosse, Maddi Hamilton and Madison Rossong. </p>
+			<p>  I  would like to ask that all Members of the House of Assembly join me in  congratulating the athletes on a job well done, along with their coaches and  families for their continued support and encouragement.</p>
+			<p>  <a name="speaker0041"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0040" title="Previous">&laquo;</a> <a href="#speaker0042" title="Next">&raquo;</a> : The honourable member for Clayton Park West.</p>
+			<p class="hsd_center"><b>EHSAN, MOHAMMAD:  BANGL. FEST. CONTRIBS. - RECOG.</b></p>
+			<p>  <a name="rafah-dicostanzo0003"><a href="/members/profiles/rafah-dicostanzo" class="hsd_mla" title="View Profile"> RAFAH DICOSTANZO</a> <a href="#rafah-dicostanzo0002" title="Previous">&laquo;</a> <a href="#rafah-dicostanzo0004" title="Next">&raquo;</a> : Mr. Speaker, I rise today to recognize Mohammad Ehsan for his  contributions to the Bangladesh Festival.</p>
+			<p>  In  August of this year, the Bangladesh Festival took place in Nova Scotia for the  first time. I was happy to attend and speak at this event and many of my  colleagues were there as well. Mohammad Ehsan helped ensure its success. It was  a grand celebration of the rich culture of Bangladesh through music, dance,  art, and food.</p>
+			<p>  I  would ask that the House join me in recognizing Mr. Ehsan for his great  contributions to the Bangladesh Festival and I look forward to next year's  festival. Thank you, Mohammad.</p>
+			<p>  <a name="speaker0042"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0041" title="Previous">&laquo;</a> <a href="#speaker0043" title="Next">&raquo;</a> : The honourable member for Hants East.</p>
+			<p class="hsd_center"><b>E. HANTS SOCCER  TEAMS: CH'SHIP MEDALS - CONGRATS.</b></p>
+			<p>  JOHN  A. MACDONALD: Mr. Speaker, I would like to congratulate both the East Hants  Boys and Girls Under 18 soccer teams for hosting the Nova Scotia Soccer  Championships at the East Hants Sportsplex fieldhouse in Lantz from August 26<sup>th</sup>  to  28<sup>th</sup>. </p>
+			<p>  Both  teams had a successful season, which prepared them for the challenges faced in  the championship tournament. Both teams won their tournaments to capture gold;  however, it wasn't easy. The teams both had an intense five-player penalty  shootout to determine the winner of the final games. </p>
+			<p><a name=HPage3945></a>[<a href="#IPage3945">Page 3945</a>]</p>
+			<p>  I'd  like to extend my congratulations to both the boys and girls Under-18 soccer  teams on their gold medals, and as well thank all of the volunteers who made  the tournament possible. Events like this take a lot of support from the  volunteers who work countless hours to ensure everything runs smoothly.</p>
+			<p>  <a name="speaker0043"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0042" title="Previous">&laquo;</a> <a href="#speaker0044" title="Next">&raquo;</a> : The honourable member for Northside-Westmount.</p>
+			<p class="hsd_center"><b>RCL LADIES AUX.  BRANCH 8: 95<sup>TH</sup> ANNIV. - CONGRATS.</b></p>
+			<p>  <a name="fred-tilley0003"><a href="/members/profiles/fred-tilley" class="hsd_mla" title="View Profile"> FRED TILLEY</a> <a href="#fred-tilley0002" title="Previous">&laquo;</a> <a href="#fred-tilley0004" title="Next">&raquo;</a> : Mr. Speaker, on Saturday evening I had the honour and privilege to be  the guest speaker at the 95<sup>th</sup> anniversary of the Ladies Auxiliary of  the Royal Canadian Legion Branch 8 in Sydney Mines.</p>
+			<p>  This  is the oldest active Ladies Auxiliary in Canada. It was a wonderful event, and  I would like to send my congratulations to the co-chairs, Debbie Milly and  Wendy Fraser, for putting on an amazing evening in celebration of the members  of the Ladies Auxiliary of Branch 8 Legion in Sydney Mines.</p>
+			<p>  Congratulations,  and I can't wait for another five years and the 100<sup>th</sup> anniversary.</p>
+			<p>  <a name="speaker0044"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0043" title="Previous">&laquo;</a> <a href="#speaker0045" title="Next">&raquo;</a> : The honourable member for Colchester North.</p>
+			<p class="hsd_center"><b>AMERO, ALEX: CAN.  GAMES PARTIC. - CONGRATS.</b></p>
+			<p>  <a name="tom-taggart0002"><a href="/members/profiles/tom-taggart" class="hsd_mla" title="View Profile"> TOM TAGGART</a> <a href="#tom-taggart0001" title="Previous">&laquo;</a> <a href="#tom-taggart0003" title="Next">&raquo;</a> : I must say, Mr. Speaker, there seems to be a theme here tonight,  congratulating great young athletes from Nova Scotia.</p>
+			<p>The Canada Games bring together more than 2,000 athletes  for the largest amateur multi-sport event in the country. Residents of  Colchester North are very proud of the athletes from our communities who  participated in the Games this past August in Niagara.</p>
+			<p>Alex Amero, a 21-year-old athlete from Valley, competed in  the 2022 Canada Games in the areas of javelin and discus. Alex also competed in  the 2019 Canadian national championships in Montreal.</p>
+			<p>I ask all members of the Legislature to join me in letting  Alex know how impressed we are with his accomplishments.</p>
+			<p>  <a name="speaker0045"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0044" title="Previous">&laquo;</a> <a href="#speaker0046" title="Next">&raquo;</a> : The honourable member for Clare.</p>
+			<p class="hsd_center"><b>COMEAU, NADINE:  MUN. COUNC. ELECTION - CONGRATS</b>.</p>
+			<p><a name=HPage3946></a>[<a href="#IPage3946">Page 3946</a>]</p>
+			<p>  <a name="ronnie-leblanc0002"><a href="/members/profiles/ronnie-leblanc" class="hsd_mla" title="View Profile"> RONNIE LEBLANC</a> <a href="#ronnie-leblanc0001" title="Previous">&laquo;</a> <a href="#ronnie-leblanc0003" title="Next">&raquo;</a> : Mr. Speaker, last November the Municipality of Clare held a  by-election to fill the seat left empty after the last provincial election. The  new member of council is Nadine Comeau, a financial services officer at the  Caisse populaire de Clare who lives in Meteghan with her husband Carl and her  son Nathan.</p>
+			<p>  Nadine  has always been involved in her community and is presently the treasurer of the  organizing committee and the president of the Saulnier Family Reunion for the  CongrÃ¨s mondial acadien 2024 and the president of the Clare Curling Club.  Currently, Nadine is the only female member of council.</p>
+			<p>  I  ask that all members join me in congratulating Nadine Comeau for her recent  election to the Municipal Council of Clare, a result that will hopefully  encourage more women to run for elected office. Merci.</p>
+			<p>  <a name="speaker0046"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0045" title="Previous">&laquo;</a> <a href="#speaker0047" title="Next">&raquo;</a> : The honourable member for Waverley-Fall River-Beaver Bank.</p>
+			<p class="hsd_center"><b>PEITZSCHE, REECE:  QMJHL DRAFT PICK - CONGRATS.</b></p>
+			<p>  <a name="brian-wong0005"><a href="/members/profiles/brian-wong" class="hsd_mla" title="View Profile">HON. BRIAN WONG</a> <a href="#brian-wong0004" title="Previous">&laquo;</a> <a href="#brian-wong0006" title="Next">&raquo;</a> : Mr. Speaker, I would like to congratulate a young hockey player for  being the 29<sup>th</sup> overall draft pick during the QMJHL draft. Reece  Peitzsche was the first Nova Scotian to be chosen.</p>
+			<p>Not only was Reece selected in the second round by the  Halifax Mooseheads, but he also fought through training camp to make the  2022-23 roster. </p>
+			<p>Reece finished seventh in scoring in the Nova Scotia  Under-18 league for the Cole Harbour Wolfpack, which is a great accomplishment.  The Mooseheads general manager is already excited about this Beaver Bank  native.</p>
+			<p>Reece will be joined by fellow Beaver Banker Jake Todd on  the Halifax Mooseheads' roster for the 2022-23 season.</p>
+			<p>Please help me congratulate Reece on his hockey talents and  wish him the best of luck in his bright future.</p>
+			<p>  <a name="speaker0047"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0046" title="Previous">&laquo;</a> <a href="#speaker0048" title="Next">&raquo;</a> : The honourable member for Annapolis.</p>
+			<p class="hsd_center"><b>TOWNSEND, EMILIE:  MIDD. SPORTS WALL OF FAME IND. - CONGRATS.</b></p>
+			<p>  <a name="carman-kerr0002"><a href="/members/profiles/carman-kerr" class="hsd_mla" title="View Profile"> CARMAN KERR</a> <a href="#carman-kerr0001" title="Previous">&laquo;</a> <a href="#carman-kerr0003" title="Next">&raquo;</a> : Thank you, Mr. Speaker, and Happy Birthday on behalf of everyone in  Annapolis.</p>
+			<p>  Last  month the Middleton Sports Heritage Wall of Fame held their 23<sup>rd</sup>  annual induction ceremony. One of these very deserving inductees was Emilie  Christine Townsend.</p>
+			<p><a name=HPage3947></a>[<a href="#IPage3947">Page 3947</a>]</p>
+			<p>  Emilie  began participating in judo when she was just six years old and started taking  home medals from significant competitions when she was nine. As she continued  with the sport, she consistently achieved tremendous success at very high-level  competitions. Some of the highlights include gold at the Nova Scotia  Provincials and bronze at the Atlantic Open in 2016; gold in the Eastern  Champions and silver at the Atlantic Open in 2017; and gold at the Atlantic  Championships and fifth place at the National Championships in 2018.</p>
+			<p>  In  2021-22, she placed fourth at the National Open Championship, and in 2022, she  received the Sport Nova Scotia Judo Senior Female Athlete of the Year.</p>
+			<p>  I  invite all members of the House of Assembly to join me in congratulating Emilie  on being inducted into the Middleton Sports Heritage Wall of Fame.</p>
+			<p>  <a name="speaker0048"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0047" title="Previous">&laquo;</a> <a href="#speaker0049" title="Next">&raquo;</a> : The honourable member for Guysborough-Tracadie.</p>
+			<p class="hsd_center"><b>RYAN, URSULA:  GUYS. &amp; AREA DEM. SUPP. GRP. CREATION - CONGRATS.</b></p>
+			<p>  <a name="greg-morrow0002"><a href="/members/profiles/greg-morrow" class="hsd_mla" title="View Profile">HON. GREG MORROW</a> <a href="#greg-morrow0001" title="Previous">&laquo;</a> <a href="#greg-morrow0003" title="Next">&raquo;</a> : Happy Birthday, Mr. Speaker. As a fellow Leafs fan, we know it  takes more than a cheap, tired, lazy shot from the member for Cumberland South  to hurt us. Our team can do that for themselves.</p>
+			<p>  Mr.  Speaker, I rise today to recognize Ursula Ryan of Guysborough. In Spring,  Ursula started the Guysborough and Area Dementia Support Group.</p>
+			<p>  Ursula  saw a need in her community for supports for caregivers, family, and friends  who care and help support loved ones who are living with dementia and dementia-related  illness. What started as a group of caregivers gathering to chat and share  their stories and challenges in a safe and understanding environment, has now,  seven months later, grown to having guest speakers from various networks within  the community who can offer advice and additional supports for this large  group.</p>
+			<p>  Ursula's  goal is to make Guysborough and area a dementia-friendly community. She hosted  a dementia cafÃ© this past September which provided a fun, positive, and safe gathering  place with music and entertainment. Another is scheduled for December.</p>
+			<p>  Mr.  Speaker, I would like to congratulate Ursula Ryan on her passion for helping  her community and her caring for those who may often suffer in isolation while  trying to care for a loved one of their own.</p>
+			<p>[5:45  p.m.]</p>
+			<p><a name=HPage3948></a>[<a href="#IPage3948">Page 3948</a>]</p>
+			<p>  <a name="speaker0049"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0048" title="Previous">&laquo;</a> <a href="#speaker0050" title="Next">&raquo;</a> : The honourable member for Timberlea-Prospect.</p>
+			<p class="hsd_center"><b>ROACH, PEYTON:  ADVOCACY FOR DISABLED - RECOG.</b></p>
+			<p>  <a name="iain-rankin0002"><a href="/members/profiles/iain-rankin" class="hsd_mla" title="View Profile">HON. IAIN RANKIN</a> <a href="#iain-rankin0001" title="Previous">&laquo;</a> <a href="#iain-rankin0003" title="Next">&raquo;</a> : Mr. Speaker, I rise today to recognize Peyton Roach. I first met  Peyton back in 2014, when he was 10 years old, and I was a very young MLA. Even  as a youth Peyton was full of positive energy and optimism as he worked with  the assistance of his family, and we all worked together to improve the  accessibility of the BLT Elementary School in Timberlea. </p>
+			<p>With his activism, Peyton was able to open doors, making  sure persons with disabilities had the same chances and access as everyone  else. His call for change resulted in the installation of an automatic door  opener, an asphalt ramp to the sports field, and a temporary track system  designed for Peyton to be able to get to the second level of the school to join  his classmates. Eventually, his advocacy for improvements in accessibility also  resulted in a chair lift being installed at the school.</p>
+			<p>  It's  hard to believe that this past June, Peyton graduated from Bayview High School.  With that accomplishment, some scholarships went his way in recognition of the  many barriers he has overcome to achieve this milestone event.</p>
+			<p>  I  would like the members of the House of Assembly to join me in congratulating  Peyton for championing inclusive features and accessible designs that will  benefit everyone.</p>
+			<p>  <a name="speaker0050"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0049" title="Previous">&laquo;</a> <a href="#speaker0051" title="Next">&raquo;</a> : The honourable member for Shelburne.</p>
+			<p class="hsd_center"><b>ORGANIZERS: BARR.  AXE THROWING CH'SHIP - CONGRATS.</b></p>
+			<p>  <a name="nolan-young0002"><a href="/members/profiles/nolan-young" class="hsd_mla" title="View Profile"> NOLAN YOUNG</a> <a href="#nolan-young0001" title="Previous">&laquo;</a> <a href="#nolan-young0003" title="Next">&raquo;</a> : Mr. Speaker, I rise today to recognize all the organizers of the World  Double-bit Axe Throwing Championship held recently in Barrington, the Lobster  Capital of Canada</p>
+			<p>  This  event, which hosted double-bit axe throwers from 10 countries around the world,  was a huge success in large part due to the efforts of our local world champion  throwers, Darren Hudson and Suzy Atwood. Special thanks as well to the Nova  Scotia Lumberjack Society who, since their founding in 2016, have had an impact  of over three quarters of a million dollars to the Nova Scotia economy.</p>
+			<p>  Mr.  Speaker, I respectfully ask all members of this House to join me in  congratulating and thanking all organizers and participants in this successful  event in Barrington.</p>
+			<p>  <a name="speaker0051"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0050" title="Previous">&laquo;</a> <a href="#speaker0052" title="Next">&raquo;</a> : The honourable member for Sydney-Membertou.</p>
+			<p><a name=HPage3949></a>[<a href="#IPage3949">Page 3949</a>]</p>
+			<p class="hsd_center"><b>DIWALI: HINDU  FESTIVAL - RECOG.</b></p>
+			<p>  <a name="derek-mombourquette0002"><a href="/members/profiles/derek-mombourquette" class="hsd_mla" title="View Profile">HON. DEREK MOMBOURQUETTE</a> <a href="#derek-mombourquette0001" title="Previous">&laquo;</a> <a href="#derek-mombourquette0003" title="Next">&raquo;</a> : Happy Birthday, Mr. Speaker, from the Montreal Canadiens.</p>
+			<p>  Mr.  Speaker, last night I had the opportunity to participate in Diwali events in  Sydney, which saw well over 800 participants, students, and members from the  community come together and celebrate. It was a great night for many students  at Cape Breton University to showcase their culture and their talent and the  story of the international students at home. </p>
+			<p>They have really changed our community. Their generosity  has been amazing. They are just as much Cape Bretoners as the rest of us. We  owe them a debt of gratitude not only for the support that they provided during  Hurricane Fiona to their fellow students but also to the community at large. It  was a great night to celebrate with everyone. As I said, it was a big event;  there were over 800 there. To all of them, thank you so much for inviting me.  Happy Diwali.</p>
+			<p>  <a name="speaker0052"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0051" title="Previous">&laquo;</a> <a href="#speaker0053" title="Next">&raquo;</a> : The honourable member for Eastern Passage.</p>
+			<p class="hsd_center"><b>SYDNEY, ERIN:  SKATE PARK FUNDRAISER ORG. - RECOG.</b></p>
+			<p>  <a name="barbara-adams0002"><a href="/members/profiles/barbara-adams" class="hsd_mla" title="View Profile">HON. BARBARA ADAMS</a> <a href="#barbara-adams0001" title="Previous">&laquo;</a> <a href="#barbara-adams0003" title="Next">&raquo;</a> : Happy Birthday, Mr. Speaker.</p>
+			<p>  Mr.  Speaker, I rise today to bring recognition to community member Erin Sydney for  her hard work and devotion to upgrading our Eastern Passage skate park. Erin,  family, and volunteers organized a fundraiser event at the skate park that  included music, face painting, skateboard and scooter tricks, pizza, cold  drinks, and more.</p>
+			<p>  She  was very proud to announce that through kind donations the event was a great  success, raising $1,580.25. These funds will go directly toward the much-needed  upgrades that the skate park needs in order to remain safe.</p>
+			<p>  I  ask all members of the Nova Scotia legislature to join me in recognizing Erin  Sidney and her team of volunteers for their efforts and time donated to giving  back to our community. For this, we thank you.</p>
+			<p>  <a name="speaker0053"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0052" title="Previous">&laquo;</a> <a href="#speaker0054" title="Next">&raquo;</a> : The honourable member for Halifax Atlantic.</p>
+			<p class="hsd_center"><b>BARB'S BENCH WALK:  DOM. VIOL. AWAR. - RECOG.</b></p>
+			<p><a name=HPage3950></a>[<a href="#IPage3950">Page 3950</a>]</p>
+			<p>  <a name="brendan-o.-maguire0004"><a href="/members/profiles/brendan-o.-maguire" class="hsd_mla" title="View Profile">HON. BRENDAN MAGUIRE</a> <a href="#brendan-o.-maguire0003" title="Previous">&laquo;</a> <a href="#brendan-o.-maguire0005" title="Next">&raquo;</a> : This past Sunday saw the annual Barb's Bench Walk. Barb  Baillie tragically lost her life decades ago to domestic violence, an incident  that rocked the community of Spryfield.</p>
+			<p>  Barb's  children never let her memory fade and worked to bring forward Barb's Benches  in remembrance of Barb. To the Ballies, the community loves you, and your mom  is so proud of each and every one of you. Your mom is looking down on you and  we all love you.</p>
+			<p>  <a name="speaker0054"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0053" title="Previous">&laquo;</a> <a href="#speaker0055" title="Next">&raquo;</a> : The honourable member for Digby-Annapolis.</p>
+			<p class="hsd_center"><b>DIG. FARMERS &amp;  ARTISANS MARKET: 5 YRS. OF SUCCESS - CONGRATS.</b></p>
+			<p>  <a name="jill-balser-0002"><a href="/members/profiles/jill-balser" class="hsd_mla" title="View Profile">HON. JILL BALSER</a> <a href="#jill-balser-0001" title="Previous">&laquo;</a> <a href="#jill-balser-0003" title="Next">&raquo;</a> : I rise today to bring recognition to Digby's Local Farmers' and  Artisans' Market. </p>
+			<p>The market is located on Admiral Walk, overlooking the  beautiful Annapolis Basin in downtown Digby. It operates throughout the Summer  months and early Fall. Every Friday and Sunday from 10:00 a.m. to 3:00 p.m.,  local residents and tourists visit the market to support local businesses. </p>
+			<p>The Digby Farmers' and Artisans' Market is a non-profit,  volunteer-run organization that has been running for the last five years. Since  its opening, Market President Nancy Mackin manages its operations. Over the  years she has devoted her time to making the market a success. From starting  out small to expanding its boundaries, Nancy and the board members have  certainly provided a safe, affordable, and positive environment for everyone.  </p>
+			<p>I would like to congratulate the Digby Farmers and Artisans  Market on five years of success. I am extremely happy and proud to see the  market continue to grow, and I can't wait to see what next year brings.</p>
+			<p><a name="speaker0055"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0054" title="Previous">&laquo;</a> <a href="#speaker0056" title="Next">&raquo;</a> : The honourable member for Fairview-Clayton  Park.</p>
+			<p class="hsd_center"><b>MSVU: 2022  GRADUATES - CONGRATS.</b></p>
+			<p><a name="patricia-arab0004"><a href="/members/profiles/patricia-arab" class="hsd_mla" title="View Profile">HON. PATRICIA ARAB</a> <a href="#patricia-arab0003" title="Previous">&laquo;</a> <a href="#patricia-arab0005" title="Next">&raquo;</a> : I rise today to congratulate the 475  new graduates from 16 countries who crossed the stage at Mount Saint Vincent  University's Fall convocation over the weekend. </p>
+			<p>Students from four faculties were awarded certificates,  diplomas, and degrees from the arts, science, education, and professional  programs, and a network of more than 36,000 Mount alumni worldwide. Dr. Joël  Dickinson, President and Vice-Chancellor, gave her first address to graduating  students, reminding them that as leaders and changemakers, the world has never  needed them more.</p>
+			<p><a name=HPage3951></a>[<a href="#IPage3951">Page 3951</a>]</p>
+			<p>I'm excited to see how these new alumni are going to change  the world around them, and I ask all members of this House to join me in  congratulating this tremendous achievement and welcome these graduates into the  best alumni group around.</p>
+			<p><a name="speaker0056"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0055" title="Previous">&laquo;</a> <a href="#speaker0057" title="Next">&raquo;</a> : The honourable member for Truro-Bible  Hill-Millbrook-Salmon River. </p>
+			<p class="hsd_center"><b>STEPS ON ARTHUR:  OPENING DELANEY HOUSE - CONGRATS.</b></p>
+			<p><a name="dave-ritcey0002"><a href="/members/profiles/dave-ritcey" class="hsd_mla" title="View Profile"> DAVE RITCEY</a> <a href="#dave-ritcey0001" title="Previous">&laquo;</a> <a href="#dave-ritcey0003" title="Next">&raquo;</a> : Mr. Speaker, Happy Birthday to you. I won't  comment on the Toronto Maple Leafs. The Boston Bruins are a pretty good team  too.</p>
+			<p>I am proud to  bring attention to an amazing community organization, STEPs on Arthur, and to  congratulate them on their expansion, Delaney House.  </p>
+			<p>STEPs supports  training employment programs and offers vocational programs designed to promote  independence and employability skills to adults with intellectual disabilities.  Delaney House utilizes a revitalized neighbouring property to expand the New To  You Thrift Store and CafÃ© and create six residential apartments for clients.  </p>
+			<p>These safe and  affordable apartments are offered exclusively to STEPs clients, and present a  unique social support system to alleviate some of the significant social  isolation commonly felt by many with intellectual disabilities.  </p>
+			<p>Thank you, STEPs  on Arthur, for the important work you do in our community and congratulations  on the opening of Delaney House.</p>
+			<p><a name="speaker0057"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0056" title="Previous">&laquo;</a> <a href="#speaker0058" title="Next">&raquo;</a> : The  honourable member for Cole Harbour-Dartmouth.</p>
+			<p class="hsd_center"><b>BHARHWAJ, VISHAL: COM. SERV. - THANKS</b></p>
+			<p>  <a name="lorelei-nicoll0004"><a href="/members/profiles/lorelei-nicoll" class="hsd_mla" title="View Profile"> LORELEI NICOLL</a> <a href="#lorelei-nicoll0003" title="Previous">&laquo;</a> <a href="#lorelei-nicoll0005" title="Next">&raquo;</a> : I rise today to speak about committed community volunteer: Vishal  Bharhwaj. He has served our community through the Shubenacadie Canal  Commission, Portland Estates and Hills Residents Association, Nova Scotia Human  Rights Commission, and HRM's Special Events Advisory Committee.</p>
+			<p>  Vishal  founded the Nova Multifest Society and brought back the Multicultural Festival  to HRM. Leading many initiatives and raising hundreds of thousands of dollars,  Vishal supports fellow Canadians in need and celebrates diversity and culture.  He raised $27,000 for the Heal India campaign to help Indian Red Cross to  support COVID-19 efforts in India. </p>
+			<p><a name=HPage3952></a>[<a href="#IPage3952">Page 3952</a>]</p>
+			<p>He raised $53,000, donating free groceries to people  impacted by the COVID-19 pandemic, raised $120,000 for a new playground for  Dartmouth Academy, raised $20,000 for Fort McMurray fire relief, raised $20,000  for Nepal earthquake relief, helped collect clothes and shoes for Haiti  earthquake relief, helped raise $200,000 for Vedanta Ashram Society.</p>
+			<p>I wish to thank Vishal Bhardwaj for his valuable  contributions in supporting people and communities near and far. </p>
+			<p>  <a name="speaker0058"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0057" title="Previous">&laquo;</a> <a href="#speaker0059" title="Next">&raquo;</a> : The honourable member for Pictou West on an introduction. </p>
+			<p>  <a name="karla-macfarlane0005"><a href="/members/profiles/karla-macfarlane" class="hsd_mla" title="View Profile">HON. KARLA MACFARLANE</a> <a href="#karla-macfarlane0004" title="Previous">&laquo;</a> <a href="#karla-macfarlane0006" title="Next">&raquo;</a> : Mr. Speaker, if I can draw your attention to the West Gallery  here, we have a wonderful international student here, 17 years old - Francesca Torta  from Italy. I am sure I am pronouncing her last name wrong, but she is with her  mom host, Pam Osborne, who many of us know. </p>
+			<p>  Francisca  has been able to already sail on <i>Bluenose II</i>, she has been to lots of  Victoria Park, and she even slept through her first hurricane here in Nova  Scotia. If we could just welcome her, that would be lovely. (Applause)</p>
+			<p>  <a name="speaker0059"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0058" title="Previous">&laquo;</a> <a href="#speaker0060" title="Next">&raquo;</a> : On behalf of everyone here at the Legislature, we want to welcome you.  You are so much of a part of living in Canada right now, it's unreal, maybe you  should stay. Thank you and enjoy the rest of the evening.</p>
+			<p>  The  honourable member for Dartmouth East. </p>
+			<p class="hsd_center"><b>DECKER, MARK: TERRY  FOX RUN TEAM ORG. - THANKS</b></p>
+			<p>  <a name="timothy-halman0004"><a href="/members/profiles/timothy-halman" class="hsd_mla" title="View Profile">HON. TIMOTHY HALMAN</a> <a href="#timothy-halman0003" title="Previous">&laquo;</a> <a href="#timothy-halman0005" title="Next">&raquo;</a> : Thank you, Mr. Speaker, and Happy Birthday. </p>
+			<p>Mr. Speaker, I rise today to recognize my good friend Mark  Decker. For the past five years, Mark has helped to organize a team for the  Dartmouth Terry Fox Run. Since 2018 he has helped organize the Better Together  team run and has helped with putting up signage, delivering flyers, and selling  Terry Fox T-shirts.</p>
+			<p>  When  the pandemic hit, Mark and his housemates organized and promoted a  COVID-19-safe neighbourhood run in the Woodlawn area. In addition to his  volunteerism with Terry Fox, Mark is also very involved with the Centennial  Legion poppy campaign and Remembrance Day services.</p>
+			<p>  Last  year a total of 81 volunteers joined Better Together for a poppy station shift,  veterans' graveside decorating, poppy donation tins re-labelling, and a  Remembrance Day service for Oakwood Terrace.</p>
+			<p><a name=HPage3953></a>[<a href="#IPage3953">Page 3953</a>]</p>
+			<p>  Mr.  Speaker, I'd like to thank Mark for his dedication to the Terry Fox Run and the  Centennial Legion. </p>
+			<p>  <a name="speaker0060"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0059" title="Previous">&laquo;</a> <a href="#speaker0061" title="Next">&raquo;</a> : The honourable member for Argyle.</p>
+			<p class="hsd_center"><b>LEBLANC, OLIVIA:  SAVING A LIFE WITH CPR - THANKS</b></p>
+			<p>  <a name="colton-f.-leblanc0002"><a href="/members/profiles/colton-leblanc" class="hsd_mla" title="View Profile">HON. COLTON LEBLANC</a> <a href="#colton-f.-leblanc0001" title="Previous">&laquo;</a> <a href="#colton-f.-leblanc0003" title="Next">&raquo;</a> : Happy Birthday, Mr. Speaker. I rise today to commend  16-year-old Olivia LeBlanc, whose quick and heroic actions saved a life. On  August 14, 2022, while at work she was alerted that an elderly gentleman was in  distress. After finding the man unresponsive, she immediately started CPR and,  with the help of his family members, continued until the West Pubnico Fire  Department's medical first responders and paramedics arrived. He was then  transported to the Yarmouth hospital and airlifted to Halifax, where he  continued to improve.</p>
+			<p>  I  ask all members of this House to join me in thanking Olivia for her quick  actions. Early CPR is a key link in the chain of survival and Olivia's quick  intervention contributed to the positive outcome. </p>
+			<p>  <a name="speaker0061"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0060" title="Previous">&laquo;</a> <a href="#speaker0062" title="Next">&raquo;</a> : The honourable member for Clayton Park West.</p>
+			<p class="hsd_center"><b>LEGER, PATRICIA:  WALKING SCHOOL BUS INIT. - RECOG.</b></p>
+			<p>  <a name="rafah-dicostanzo0004"><a href="/members/profiles/rafah-dicostanzo" class="hsd_mla" title="View Profile"> RAFAH DICOSTANZO</a> <a href="#rafah-dicostanzo0003" title="Previous">&laquo;</a> <a href="#rafah-dicostanzo0005" title="Next">&raquo;</a> : Mr. Speaker, I rise today to recognize Patricia Leger for her  community involvement. Ms. Leger has just recently become the Rockingham  Elementary School's principal. I would like to express my appreciation for her  enthusiastic support of the Walking School Bus initiative, an initiative that  encourages children to walk to school for physical well-being and for  alleviation of the traffic with the drop-off and pick-up at our school, which  is a big issue around Rockingham School.</p>
+			<p>  Recently,  on World Teachers' Day, I dropped in during recess to thank the teachers at  Rockingham Elementary School and to welcome Ms. Leger into her new role at this  school.</p>
+			<p>  I  would ask that the House join me in recognizing Ms. Leger for her contributions  to the Rockingham School community. Thank you, Patricia.</p>
+			<p>  <a name="speaker0062"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0061" title="Previous">&laquo;</a> <a href="#speaker0063" title="Next">&raquo;</a> : The honourable member for Glace Bay-Dominion.</p>
+			<p class="hsd_center"><b>CELTIC COLOURS  INTL. FEST.: CELEB. OF CULTURE - RECOG.</b></p>
+			<p><a name=HPage3954></a>[<a href="#IPage3954">Page 3954</a>]</p>
+			<p>  <a name="john-white0002"><a href="/members/profiles/john-white" class="hsd_mla" title="View Profile"> JOHN WHITE</a> <a href="#john-white0001" title="Previous">&laquo;</a> <a href="#john-white0003" title="Next">&raquo;</a> : Mr. Speaker, today I would like to recognize and celebrate the Celtic  Colours International Festival. The 2022 festival opened on October 7<sup>th</sup>,  only two weeks after Hurricane Fiona devastated much of Cape Breton Island. The  first responders in the audience were recognized for their dedication in  keeping people safe and helping us recover from Hurricane Fiona.</p>
+			<p>  The  festival is truly remarkable for the way it brings people together and  celebrates our culture, cuisine, and beautiful landscapes. Celtic Colours  brings the world to Cape Breton Island and our culture to the world.</p>
+			<p>  Mr.  Speaker, after the pandemic and then the hurricane, this year's event seemed to  be just what the residents needed. Celtic Colours is an island-wide  celebration, with activities happening in more than 60 communities, and takes  many volunteers to make it possible. I'd like to thank everyone who put so much  effort into bringing this year's festival to life. </p>
+			<p>  <a name="speaker0063"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0062" title="Previous">&laquo;</a> <a href="#speaker0064" title="Next">&raquo;</a> : Order, please. The time for Statements by Members has expired.</p>
+			<p>  The  honourable Government House Leader.</p>
+			<p>  <a name="kim-masland0001"><a href="/members/profiles/kim-masland" class="hsd_mla" title="View Profile">HON. KIM MASLAND</a> <a href="#kim-masland0002" title="Next">&raquo;</a> : Mr. Speaker, I move that you do  now leave the Chair and the House resolve itself into a Committee of the Whole  House on Bills.</p>
+			<p>  <a name="speaker0064"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0063" title="Previous">&laquo;</a> <a href="#speaker0065" title="Next">&raquo;</a> : The House will now resolve into the Committee of the Whole House on  Bills. We'll take a short recess.</p>
+			<p>  [6:00  p.m. The House recessed.]</p>
+			<p>  [6:05  p.m. The House resolved itself into the Committee of the Whole House on Bills  with Deputy Speaker Lisa Lachance in the Chair.]</p>
+			<p>  [11:59  p.m. CWH on Bills rose and the House reconvened. Deputy Speaker Lisa Lachance  assumed the Chair.]</p>
+			<p>  <a name="speaker0065"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0064" title="Previous">&laquo;</a> <a href="#speaker0066" title="Next">&raquo;</a> : Order. The Chair of the Committee of the Whole House on Bills reports:</p>
+			<p>  <a name="clerk0001"><a href="/about/supporting-offices/clerk/" title="View Profile">THE CLERK</a> <a href="#clerk0002" title="Next">&raquo;</a> : That the Committee of the Whole House on Bills has made most significant  progress on Bill No. 196 and begs leave to sit another day.</p>
+			<p>  <a name="speaker0066"><a href="/members/speaker/" title="View Profile">THE SPEAKER</a> <a href="#speaker0065" title="Previous">&laquo;</a> <a href="#speaker0067" title="Next">&raquo;</a> : The hour of adjournment has arrived. </p>
+			<p>The House stands adjourned until Tuesday, October 25<sup>th</sup>  at 11:00 a.m.</p>
+			<p>  [The  House rose at 11:59 p.m.]</p>
+			<p><a name=HPage3955></a>[<a href="#IPage3954">Page 3955</a>]</p>
+		</div></div></div></div>  </div>
+</div>
+</div></div></div></div>
+
+
+  
+  </div>
+</div>
+  </div>
+</div>
+
+
+      </main>
+
+              <div class="layout-swap__top layout-3col__full">
+          <div class="panel-pane pane-custom pane-2"  >
+  
+      
+  
+  <a name="main-menu"></a>
+  
+  </div>
+<div class="panel-pane pane-block pane-menu-block-1 navbar main-navigation"  >
+  
+      
+  
+  <div class="menu-block-wrapper menu-block-1 menu-name-main-menu parent-mlid-0 menu-level-1">
+  <ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-218 home level-1"><a href="/" class="menu__link menu__link level-1">Home</a></li>
+<li class="menu__item is-expanded is-active-trail menu__item is-expanded is-active-trail expanded active-trail menu-mlid-567 legislative-business level-1"><a href="/legislative-business" class="menu__link is-active-trail menu__link is-active-trail active-trail level-1">Legislative Business</a><ul class="menu"><li class="menu__item is-expanded is-active-trail menu__item is-expanded is-active-trail first expanded active-trail menu-mlid-1178 level-2"><a href="/legislative-business/hansard-debates" class="menu__link is-active-trail menu__link is-active-trail active-trail level-2">Debates (Hansard)</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-4546 level-3"><a href="/legislative-business/hansard-debates/hansard-index" class="menu__link menu__link level-3">Hansard Index</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1174 level-2"><a href="/legislative-business/house-rules" class="menu__link menu__link level-2">House Rules</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first last leaf menu-mlid-1942 level-3"><a href="https://0-nsleg--edeposit-gov-ns-ca.legcat.gov.ns.ca/deposit/b10537934.html" class="menu__link menu__link level-3">Archive (1868-Present)</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1242 level-2"><a href="/legislative-business/bills-statutes" class="menu__link menu__link level-2">Legislation</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-1864 level-3"><a href="https://nslegislature.ca//legislative-business/bills-statutes/bills" class="menu__link is-active menu__link is-active active level-3">Bills</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1358 level-3"><a href="/legislative-business/bills-statutes/consolidated-public-statutes" class="menu__link menu__link level-3">Consolidated Public Statutes</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1734 level-3"><a href="/legislative-business/bills-statutes/statutes-in-french" class="menu__link menu__link level-3">Statutes in French</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1891 level-3"><a href="/legislative-business/bills-statutes/table-public-statutes" class="menu__link menu__link level-3">Table of Public Statutes</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1763 level-3"><a href="/legislative-business/bills-statutes/index-private-and-local-acts" class="menu__link menu__link level-3">Index of Private and Local Acts</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1346 level-3"><a href="/legislation/proclamations-nova-scotia-statutes" class="menu__link menu__link level-3">Proclamations</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1868 level-3"><a href="/legislative-business/bills-statutes/statutes" class="menu__link menu__link level-3">Annual Statutes</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1348 level-3"><a href="/legislative-business/bills-statutes/historical-consolidated-statutes" class="menu__link menu__link level-3">Revised Statutes 1851-2023</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1838 level-3"><a href="/legislative-business/bills-statutes/assembly-dates" class="menu__link menu__link level-3">Dates of Assemblies, Sessions and Sittings</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-3868 level-3"><a href="/legislative-business/bills-statutes/official-version-statutes" class="menu__link menu__link level-3">Official Version of Statutes</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-3869 level-3"><a href="/content/citation-statutes" class="menu__link menu__link level-3">Citation of Statutes</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1176 level-2"><a href="/legislative-business/budget" class="menu__link menu__link level-2">Budget</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-1943 level-3"><a href="/legislative-business/budget/budget-process" class="menu__link menu__link level-3">Budget Process</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1940 level-3"><a href="https://0-nsleg--edeposit-gov-ns-ca.legcat.gov.ns.ca/deposit/b10566910.html" class="menu__link menu__link level-3">Archive (1995-2013)</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-1941 level-3"><a href="https://0-nsleg--edeposit-gov-ns-ca.legcat.gov.ns.ca/deposit/b1067973x.html" class="menu__link menu__link level-3">Archive (2014-Present)</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1179 level-2"><a href="/legislative-business/committees" class="menu__link menu__link level-2">Committees</a><ul class="menu"><li class="menu__item is-expanded menu__item is-expanded first expanded menu-mlid-1354 level-3"><a href="/legislative-business/committees/standing" class="menu__link menu__link level-3">Standing Committees</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-1748 level-4"><a href="/legislative-business/committees/standing/assembly-matters" class="menu__link menu__link level-4">Assembly Matters</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1747 level-4"><a href="/legislative-business/committees/standing/community-services" class="menu__link menu__link level-4">Community Services</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-3856 level-4"><a href="/legislative-business/committees/standing/health" class="menu__link menu__link level-4">Health</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1750 level-4"><a href="/legislative-business/committees/standing/human-resources" class="menu__link menu__link level-4">Human Resources</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1751 level-4"><a href="/legislative-business/committees/comites-permanents/internal-affairs" class="menu__link menu__link level-4">Internal Affairs</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1752 level-4"><a href="/legislative-business/committees/standing/law-amendments" class="menu__link menu__link level-4">Law Amendments</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-3858 level-4"><a href="/legislative-business/committees/standing/natural-resources-and-economic-development" class="menu__link menu__link level-4">Natural Resources and Economic Development</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1753 level-4"><a href="/legislative-business/committees/standing/private-and-local-bills" class="menu__link menu__link level-4">Private &amp; Local Bills</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1754 level-4"><a href="/legislative-business/committees/standing/public-accounts" class="menu__link menu__link level-4">Public Accounts</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-4654 level-4"><a href="/legislative-business/committees/standing/public-bills" class="menu__link menu__link level-4">Public Bills</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-1756 level-4"><a href="/legislative-business/committees/standing/veterans-affairs" class="menu__link menu__link level-4">Veterans Affairs</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1355 level-3"><a href="/legislative-business/committees/whole-house" class="menu__link menu__link level-3">Committees of the Whole House</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-1757 level-4"><a href="/legislative-business/committees/whole-house/committee-whole-house-bills" class="menu__link menu__link level-4">Bills</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1758 level-4"><a href="/legislative-business/committees/whole-house/committee-whole-house-supply" class="menu__link menu__link level-4">Supply</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-1759 level-4"><a href="/legislative-business/committees/whole-house/subcommittee-whole-house-supply" class="menu__link menu__link level-4">Supply Subcommittee</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1352 level-3"><a href="/legislative-business/committees/select" class="menu__link menu__link level-3">Select Committees</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-4655 level-4"><a href="/legislative-business/committees/select/select-committee-establishing-electoral-boundaries-commission-2025" class="menu__link menu__link level-4">Select Committee on Establishing an Electoral Boundaries Commission (2025)</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1760 level-4"><a href="/legislative-business/committees/select/special-committee-review-estimates-auditor-general-and-chief-electoral-officer" class="menu__link menu__link level-4">Special Committee to Review the Estimates of the Auditor General and the Chief Electoral Officer</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-3106 level-4"><a href="/legislative-business/committees/select/select-committee-establishing-electoral-boundaries-commission-2018" class="menu__link menu__link level-4">Select Committee on Establishing an Electoral Boundaries Commission (2018)</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded last expanded menu-mlid-3857 level-3"><a href="/legislative-business/committees/former-standing" class="menu__link menu__link level-3">Former Standing Committees</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-1749 level-4"><a href="/legislative-business/committees/former-standing/economic-development" class="menu__link menu__link level-4">Economic Development</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-1755 level-4"><a href="/legislative-business/committees/former-standing/resources" class="menu__link menu__link level-4">Resources</a></li>
+</ul></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1886 level-2"><a href="/legislative-business/journals" class="menu__link menu__link level-2">Journals</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first last leaf menu-mlid-1937 level-3"><a href="https://0-nsleg--edeposit-gov-ns-ca.legcat.gov.ns.ca/deposit/b10564470.htm" class="menu__link menu__link level-3">Historical Journals</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-576 level-2"><a href="/legislative-business/legislative-tv" class="menu__link menu__link level-2">Legislative TV</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-1436 level-3"><a href="/legislative-business/legislative-tv/legislative-tv-archive" class="menu__link menu__link level-3">Broadcast Archive</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-3870 level-3"><a href="/legislative-business/legislative-tv/cart" class="menu__link menu__link level-3">CART (Communication Access Realtime Translation)</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1180 level-2"><a href="/legislative-business/throne-speech" class="menu__link menu__link level-2">Throne Speech</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first last leaf menu-mlid-1936 level-3"><a href="https://0-nsleg--edeposit-gov-ns-ca.legcat.gov.ns.ca/deposit/b10451638.htm" class="menu__link menu__link level-3">Archive (1990-Present)</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded last expanded menu-mlid-1175 level-2"><a href="/legislative-business/daily-business" class="menu__link menu__link level-2">Daily Business</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first last leaf menu-mlid-1938 level-3"><a href="https://0-nsleg--edeposit-gov-ns-ca.legcat.gov.ns.ca/deposit/b10559620.html  " class="menu__link menu__link level-3">Order Papers (2001-Present)</a></li>
+</ul></li>
+<div class="main-menu-link-description">Welcome to the business centre for the Nova Scotia Legislature.   This section holds debates and transcripts, bills and statutes, committee meetings, and more. Find historic or legislative current documents, videos and audio files.</div></ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-568 members level-1"><a href="/members" class="menu__link menu__link level-1">Members</a><ul class="menu"><li class="menu__item is-expanded menu__item is-expanded first expanded menu-mlid-1537 level-2"><a href="/members/profiles" class="menu__link menu__link level-2">MLAs</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-1772 level-3"><a href="/members/profiles/contact" class="menu__link menu__link level-3">Contact an MLA</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1182 level-3"><a href="/members/cabinet" class="menu__link menu__link level-3">Cabinet</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1722 level-3"><a href="/members/profiles/membership-in-the-house" class="menu__link menu__link level-3">Membership in the House</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1723 level-3"><a href="/members/profiles/house-seating-plan" class="menu__link menu__link level-3">Seating Plan</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-3867 level-3"><a href="/content/mla-biographies-1758-present" class="menu__link menu__link level-3">MLA Biographies (1758 - Present)</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1719 level-2"><a href="/members/speaker" class="menu__link menu__link level-2">Speaker</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first last leaf menu-mlid-1764 level-3"><a href="/members/speaker/past-speakers" class="menu__link menu__link level-3">History of the Speaker</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1730 level-2"><a href="/members/governance-and-accountability" class="menu__link menu__link level-2">Governance and Accountability</a><ul class="menu"><li class="menu__item is-expanded menu__item is-expanded first expanded menu-mlid-1548 level-3"><a href="/members/governance-and-accountability/house-of-assembly-management-commission" class="menu__link menu__link level-3">House of Assembly Management Commission</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first last leaf menu-mlid-4569 level-4"><a href="/members/governance-and-accountability/house-of-assembly-management-commission/policies" class="menu__link menu__link level-4">House of Assembly Policies &amp; Publications</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1538 level-3"><a href="/members/governance-and-accountability/expenses" class="menu__link menu__link level-3">Expenses</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first last leaf menu-mlid-4544 level-4"><a href="/about/accountability/travel-and-hospitality-expenses/archive" class="menu__link menu__link level-4">Archived Reports</a></li>
+</ul></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1733 level-3"><a href="/members/governance-and-accountability/compensation" class="menu__link menu__link level-3">Compensation</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1732 level-3"><a href="/members/governance-and-accountability/pension" class="menu__link menu__link level-3">Pension</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1731 level-3"><a href="/members/governance-and-accountability/disclosure-statements" class="menu__link menu__link level-3">Disclosure Statements</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1444 level-3"><a href="/members/governance-and-accountability/barrier-free-constituency-offices" class="menu__link menu__link level-3">Barrier-free Constituency Offices</a></li>
+<li class="menu__item is-expanded menu__item is-expanded last expanded menu-mlid-2106 level-3"><a href="/about/accountability" class="menu__link menu__link level-3">Accountability</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first last leaf menu-mlid-4660 level-4"><a href="/about/accountability/travel-and-hospitality-expenses" class="menu__link menu__link level-4">Travel and Hospitality Expenses</a></li>
+</ul></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded last expanded menu-mlid-1724 level-2"><a href="/members/honours" class="menu__link menu__link level-2">Honours</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-1729 level-3"><a href="/members/honours/ecns" class="menu__link menu__link level-3">Executive Council of Nova Scotia (ECNS)</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-1728 level-3"><a href="/members/honours/ordre-de-la-pleiade" class="menu__link menu__link level-3">Ordre de la Pléiade</a></li>
+</ul></li>
+<div class="main-menu-link-description">Meet the Speaker, Members of the Legislative Assembly and Cabinet. Discover how members are governed, find financial information and learn about honours.</div></ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-569 about level-1"><a href="/about" class="menu__link menu__link level-1">About the Legislature</a><ul class="menu"><li class="menu__item is-expanded menu__item is-expanded first expanded menu-mlid-1191 level-2"><a href="/about/supporting-offices" class="menu__link menu__link level-2">Supporting Offices</a><ul class="menu"><li class="menu__item is-expanded menu__item is-expanded first expanded menu-mlid-1467 level-3"><a href="/about/supporting-offices/clerk" class="menu__link menu__link level-3">Clerk</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first last leaf menu-mlid-1773 level-4"><a href="/about/supporting-offices/clerk/chief-clerks-history" class="menu__link menu__link level-4">History of the Clerk</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1470 level-3"><a href="/about/supporting-offices/hansard-reporting-services" class="menu__link menu__link level-3">Hansard Reporting Services</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first last leaf menu-mlid-1703 level-4"><a href="/about/supporting-offices/hansard-reporting-services/history-hansard" class="menu__link menu__link level-4">History of Hansard</a></li>
+</ul></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1472 level-3"><a href="/about/supporting-offices/house-assembly-operations" class="menu__link menu__link level-3">House Operations</a></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1473 level-3"><a href="/about/supporting-offices/legislative-committees-office" class="menu__link menu__link level-3">Legislative Committees</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first last leaf menu-mlid-1701 level-4"><a href="/about/supporting-offices/legislative-committees/history" class="menu__link menu__link level-4">History of Legislative Committees</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1451 level-3"><a href="/about/supporting-offices/office-legislative-counsel" class="menu__link menu__link level-3">Legislative Counsel</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first last leaf menu-mlid-1704 level-4"><a href="/about/supporting-offices/office-legislative-counsel/history" class="menu__link menu__link level-4">History of the Legislative Counsel</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1882 level-3"><a href="/about/supporting-offices/legislative-library" class="menu__link menu__link level-3">Legislative Library</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first last leaf menu-mlid-1705 level-4"><a href="/content/history-legislative-library" class="menu__link menu__link level-4">History of the Legislative Library</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1475 level-3"><a href="/about/supporting-offices/legislative-television-and-broadcasting-services" class="menu__link menu__link level-3">Legislative TV Services</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first last leaf menu-mlid-1702 level-4"><a href="/content/history-legislative-tv-services" class="menu__link menu__link level-4">History of Legislative TV Services</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1463 level-3"><a href="/about/supporting-offices/sergeant-arms" class="menu__link menu__link level-3">Sergeant-at-Arms</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first last leaf menu-mlid-1464 level-4"><a href="/about/supporting-offices/sergeant-at-arms/history" class="menu__link menu__link level-4">History of Sergeant-at-Arms</a></li>
+</ul></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1477 level-3"><a href="/about/supporting-offices/speakers-administrative-office" class="menu__link menu__link level-3">Speaker&#039;s Administration Office</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1466 level-3"><a href="/about/supporting-offices/auditor-general" class="menu__link menu__link level-3">Auditor General</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1468 level-3"><a href="/about/supporting-offices/conflict-interest-commissioner" class="menu__link menu__link level-3">Conflict of Interest Commissioner</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1469 level-3"><a href="/about/supporting-offices/elections-nova-scotia" class="menu__link menu__link level-3">Elections Nova Scotia</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-1476 level-3"><a href="/about/supporting-offices/office-ombudsman" class="menu__link menu__link level-3">Ombudsman</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1188 level-2"><a href="/about/photo-galleries" class="menu__link menu__link level-2">Photo Galleries</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-1935 level-3"><a href="/about/photo-galleries/province-house" class="menu__link menu__link level-3">Province House</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1845 level-3"><a href="/about/photo-galleries/speakers" class="menu__link menu__link level-3">Speakers</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1843 level-3"><a href="/about/photo-galleries/premiers" class="menu__link menu__link level-3">Premiers</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1415 level-3"><a href="/about/photo-galleries/portraits-and-artifacts" class="menu__link menu__link level-3">Portraits and Artifacts</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1844 level-3"><a href="/about/photo-galleries/events" class="menu__link menu__link level-3">Events</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1846 level-3"><a href="/about/photo-galleries/symbols" class="menu__link menu__link level-3">Symbols</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-1851 level-3"><a href="/about/photo-galleries/all-photos" class="menu__link menu__link level-3">All Photos</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1459 level-2"><a href="/about/library-services" class="menu__link menu__link level-2">Library Services</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-1441 level-3"><a href="/about/library-services/catalogue-search" class="menu__link menu__link level-3">Search Library Catalogue</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1589 level-3"><a href="/about/library-services/library-resources" class="menu__link menu__link level-3">Library Resources</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-4549 level-3"><a href="/about/library-services//legislative-library-mission" class="menu__link menu__link level-3">Legislative Library Mission</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1706 level-2"><a href="/about/legislative-ceremonies" class="menu__link menu__link level-2">Ceremonies and Events</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-1707 level-3"><a href="/content/opening-legislature" class="menu__link menu__link level-3">Opening of the Legislature</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1465 level-3"><a href="/about/legislative-ceremonies/swearing-in" class="menu__link menu__link level-3">Swearing-in</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1720 level-3"><a href="/about/legislative-ceremonies/swearing-in/election-speaker" class="menu__link menu__link level-3">Election of the Speaker</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1966 level-3"><a href="/about/legislative-ceremonies/events" class="menu__link menu__link level-3">Events</a></li>
+<li class="menu__item is-expanded menu__item is-expanded last expanded menu-mlid-3852 level-3"><a href="/about/province-house-200" class="menu__link menu__link level-3">Province House 200</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-3860 level-4"><a href="/about/province-house-200/events" class="menu__link menu__link level-4">Events</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-3859 level-4"><a href="/about/province-house-200/resources" class="menu__link menu__link level-4">Resources</a></li>
+</ul></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1193 level-2"><a href="/about/how-legislature-works" class="menu__link menu__link level-2">How the Legislature Works</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-1785 level-3"><a href="/content/branches-government" class="menu__link menu__link level-3">Branches of Government</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1439 level-3"><a href="/about/how-legislature-works/lieutenant-governor" class="menu__link menu__link level-3">Lieutenant Governor</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1437 level-3"><a href="/about/how-legislature-works/how-bills-become-law" class="menu__link menu__link level-3">How a Bill Becomes Law</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1438 level-3"><a href="/about/how-legislature-works/legislative-procedures-and-rules" class="menu__link menu__link level-3">Legislative Procedures and Rules</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-1914 level-3"><a href="/about/how-legislature-works/progress-of-bills" class="menu__link menu__link level-3">Progress of Bills</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1835 level-2"><a href="/about/news-and-notices" class="menu__link menu__link level-2">News and Notices</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first last leaf menu-mlid-1717 level-3"><a href="/content/rss-feeds" class="menu__link menu__link level-3">RSS Feeds</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1448 level-2"><a href="/about/history" class="menu__link menu__link level-2">History</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-1685 level-3"><a href="/about/history/province-house" class="menu__link menu__link level-3">Province House</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1688 level-3"><a href="/about/history/timeline" class="menu__link menu__link level-3">Historical Timeline</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1442 level-3"><a href="/about/architecture-and-heritage/constituency-histories" class="menu__link menu__link level-3">Electoral Districts</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1684 level-3"><a href="/about/history/elections" class="menu__link menu__link level-3">Election and Dissolution Dates</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1692 level-3"><a href="/about/history/past-premiers" class="menu__link menu__link level-3">Premiers</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1449 level-3"><a href="/about/history/women-in-nova-scotia-politics" class="menu__link menu__link level-3">Women in Nova Scotia Politics</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1687 level-3"><a href="/about/history/history-voting-nova-scotia" class="menu__link menu__link level-3">History of the Vote</a></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1453 level-3"><a href="/about/history/joe-howe" class="menu__link menu__link level-3">Joseph Howe</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-1455 level-4"><a href="/about/history/joe-howe/indictment" class="menu__link menu__link level-4">Indictment</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1454 level-4"><a href="/about/history/joe-howe/howepaper" class="menu__link menu__link level-4">Libelous Letter</a></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1456 level-4"><a href="/about/history/joe-howe/howedefense" class="menu__link menu__link level-4">Libel Defence</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-1595 level-5"><a href="/about/history/joe-howe/howedefense-3" class="menu__link menu__link level-5">Libel Defence</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-1594 level-5"><a href="/about/history/joe-howe/howedefense-2" class="menu__link menu__link level-5">Libel Defence</a></li>
+</ul></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1602 level-4"><a href="/about/history/joe-howe/the-fight-for-responsible-government" class="menu__link menu__link level-4">Responsible Government</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1601 level-4"><a href="/about/history/joe-howe/to-the-electors-of-the-province-of-nova-scotia" class="menu__link menu__link level-4">Letter to the Electors (1851)</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-1853 level-4"><a href="https://nslegislature.ca//sites/default/files/images/Howe_letter1857.gif" class="menu__link menu__link level-4">Letter to the Electors (1857)</a></li>
+</ul></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1686 level-3"><a href="/about/history/legislative-council" class="menu__link menu__link level-3">Legislative Council</a></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-4554 level-3"><a href="/about/history/responsible_government" class="menu__link menu__link level-3">Responsible Government</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-4556 level-4"><a href="/content/first-responsible-executive-council-biographies" class="menu__link menu__link level-4">First Responsible Executive Council Biographies</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-4555 level-4"><a href="/content/responsible-government-timeline" class="menu__link menu__link level-4">Responsible Government Timeline</a></li>
+</ul></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1690 level-3"><a href="/about/history/constitutional-timeline" class="menu__link menu__link level-3">Constitutional Timeline</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-1691 level-3"><a href="/about/history/statute-of-westminster" class="menu__link menu__link level-3">Statute of Westminster</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1189 level-2"><a href="/about/publications" class="menu__link menu__link level-2">Publications</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first last leaf menu-mlid-1854 level-3"><a href="/about/publications/monthly-publications" class="menu__link menu__link level-3">Monthly Publications</a></li>
+</ul></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-3863 level-2"><a href="/about/educational-resources" class="menu__link menu__link level-2">Educational Resources</a></li>
+<div class="main-menu-link-description">Are you curious about who supports the House the Assembly? Do you want to learn how the Legislature operates? Do you want to learn about the history of the Legislature or view our media archive?  This is the place for you.</div></ul></li>
+<li class="menu__item is-expanded menu__item is-expanded last expanded menu-mlid-570 get-involved level-1"><a href="/get-involved" class="menu__link menu__link level-1">Get Involved</a><ul class="menu"><li class="menu__item is-expanded menu__item is-expanded first expanded menu-mlid-1200 level-2"><a href="/get-involved/visit-province-house" class="menu__link menu__link level-2">Visit Province House</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-1452 level-3"><a href="/get-involved/visit-province-house/location-and-hours" class="menu__link menu__link level-3">Location and Hours</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1680 level-3"><a href="/get-involved/visit-province-house/plan-your-visit" class="menu__link menu__link level-3">Plan Your Visit</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1681 level-3"><a href="/get-involved/visit-province-house/security" class="menu__link menu__link level-3">Security</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1683 level-3"><a href="/get-involved/visit-province-house/accessibility" class="menu__link menu__link level-3">Accessibility</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1682 level-3"><a href="/get-involved/visit-province-house/tours" class="menu__link menu__link level-3">Tours</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-4552 level-3"><a href="/get-involved/visit-province-house/observances" class="menu__link menu__link level-3">Observances</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1199 level-2"><a href="/get-involved/job-opportunities" class="menu__link menu__link level-2">Job Opportunities</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first last leaf menu-mlid-1890 level-3"><a href="/get-involved/job-opportunities/legislative-page-program" class="menu__link menu__link level-3">Pages</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1198 level-2"><a href="/get-involved/social-media" class="menu__link menu__link level-2">Social Media</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first last leaf menu-mlid-1910 level-3"><a href="/get-involved/social-media/guidelines-official-social-media-channels" class="menu__link menu__link level-3">Social Media Guidelines</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-1201 level-2"><a href="/get-involved/calendar" class="menu__link menu__link level-2">Calendar</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first last leaf menu-mlid-1457 level-3"><a href="/get-involved/calendar/ical-subscription" class="menu__link menu__link level-3">iCalendar Subscription</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded last expanded menu-mlid-1678 level-2"><a href="/get-involved/democratic-participation" class="menu__link menu__link level-2">Democratic Participation</a><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-1679 level-3"><a href="/get-involved/democratic-participation/how-be-mla" class="menu__link menu__link level-3">How to be an MLA</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1196 level-3"><a href="/get-involved/democratic-participation/presenting-to-committees" title="Sed tempor dolor metus, non suscipit erat mollis ut. Integer dapibus elit nulla, at tristique risus cursus pulvinar." class="menu__link menu__link level-3">Presenting to Committees</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-1450 level-3"><a href="/get-involved/democratic-participation/petitions" class="menu__link menu__link level-3">Petitions</a></li>
+</ul></li>
+<div class="main-menu-link-description">Learn how you can participate in the legislative process, plan a trip to visit Province House, and explore job opportunities. Find out what’s happening at the Legislature on social media and in our calendar of events.</div></ul></li>
+</ul></div>
+
+  
+  </div>
+        </div>
+      
+              <aside class="layout-3col__left-sidebar" role="complementary">
+          <div class="panel-pane pane-menu-tree pane-main-menu"  >
+  
+      
+  
+  <div class="menu-block-wrapper menu-block-ctools-main-menu-1 menu-name-main-menu parent-mlid-0 menu-level-3">
+  <ul class="menu"><h2><a href="/legislative-business/hansard-debates" class="active">Debates (Hansard)</a></h2><li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-4546 level-3"><a href="/legislative-business/hansard-debates/hansard-index" class="menu__link menu__link level-3">Hansard Index</a></li>
+</ul></div>
+
+  
+  </div>
+<div class="panel-pane pane-panels-mini pane-views-exposed-filters"  id="sidebar-views-exposed-filters" >
+  
+      
+  
+  <div class="panel-display panel-1col clearfix" id="mini-panel-views_exposed_filters">
+  <div class="panel-panel panel-col">
+    <div><div class="panel-pane pane-block pane-views-0ef1e8ae8627aa481aea3cf6db211f7b"  >
+  
+      
+  
+  <form action="/legislative-business/hansard-debates/assembly-64-session-1" method="get" id="views-exposed-form-hansards-listings-page-hansards" accept-charset="UTF-8"><div><div class="views-exposed-form">
+      <h2>Filtering</h2><div class="filter-intro">Use the filter to select a session</div>    <div class="views-exposed-widgets clearfix">
+          <div id="edit-hansard-session-redirect-wrapper" class="views-exposed-widget views-widget-filter-field_assembly_session_tid">
+                  <a href="#" for="edit-hansard-session-redirect">
+            Assembly (date)          </a>
+                        <div class="views-widget">
+          <div class="form-item form-type-select form-item-hansard-session-redirect">
+ <select id="edit-hansard-session-redirect" name="hansard_session_redirect" class="form-select"><option value="581">65-1 (2024 - 2026)</option><option value="576" selected="selected">64-1 (2021 - 2024)</option><option value="573">63-3 (2021)</option><option value="550">63-2 (2018 - 2020)</option><option value="506">63-1 (2017 - 2018)</option><option value="432">62-3 (2016 - 2017)</option><option value="431">62-2 (2014 - 2016)</option><option value="430">62-1 (2013 - 2014)</option><option value="429">61-5 (2013)</option><option value="428">61-4 (2012 - 2013)</option><option value="426">61-3 (2011 - 2012)</option><option value="409">61-2 (2010 - 2011)</option><option value="410">61-1 (2009 - 2010)</option><option value="412">60-2 (2007 - 2009)</option><option value="411">60-1 (2006 - 2007)</option><option value="414">59-2 (2006)</option><option value="413">59-1 (2003 - 2006)</option><option value="417">58-3 (2003)</option><option value="416">58-2 (2001 - 2003)</option><option value="415">58-1 (1999 - 2001)</option><option value="418">57-1 (1998 - 1999)</option><option value="424">56-6 (1997 - 1998)</option><option value="423">56-5 (1997)</option><option value="422">56-4 (1996 - 1997)</option><option value="421">56-3 (1995 - 1996)</option><option value="420">56-2 (1994 - 1995)</option></select>
+</div>
+        </div>
+              </div>
+                    <div class="views-exposed-widget views-submit-button">
+      <input type="submit" id="edit-submit-hansards-listings" value="Apply" class="form-submit" />    </div>
+      </div>
+</div>
+</div></form>
+  
+  </div>
+</div>
+  </div>
+</div>
+
+  
+  </div>
+        </aside>
+      
+      
+    </div>
+
+  </div>
+
+</div>
+
+<div class="layout-center">
+      <footer class="footer" role="contentinfo">
+      <div class="panel-pane pane-panels-mini pane-footer"  >
+  
+      
+  
+  <div class="panel-2col-stacked clearfix panel-display" id="mini-panel-footer">
+  
+  <div class="center-wrapper">
+    <div class="panel-col-first panel-panel">
+      <div class="inside"><div class="panel-pane pane-menu-tree pane-menu-footer"  >
+  
+      
+  
+  <div class="menu-block-wrapper menu-block-ctools-menu-footer-1 menu-name-menu-footer parent-mlid-0 menu-level-1">
+  <ul class="menu"><li class="menu__item is-expanded menu__item is-expanded first expanded menu-mlid-2018 level-1"><span class="menu__link menu__link level-1 nolink" tabindex="0">Help</span><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-4543 level-2"><a href="/help/contact-us" class="menu__link menu__link level-2">Contact Us</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1590 level-2"><a href="/help/faqs" class="menu__link menu__link level-2">FAQs</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-2019 level-2"><a href="/help/glossary" class="menu__link menu__link level-2">Glossary</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-522 level-1"><span class="menu__link menu__link level-1 nolink" tabindex="0">Search</span><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-1779 level-2"><a href="/members/profiles/contact" class="menu__link menu__link level-2">Find an MLA</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-1781 level-2"><a href="/about/library-services/catalogue-search" class="menu__link menu__link level-2">Library Catalogue</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded expanded menu-mlid-523 level-1"><span class="menu__link menu__link level-1 nolink" tabindex="0">Legislative Resources</span><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-2047 level-2"><a href="/legislative-business/hansard-debates" class="menu__link menu__link level-2">Debates (Hansard)</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-648 level-2"><a href="/about/publications" class="menu__link menu__link level-2">Publications</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-2017 level-2"><a href="/get-involved/calendar" class="menu__link menu__link level-2">Calendar</a></li>
+</ul></li>
+<li class="menu__item is-expanded menu__item is-expanded last expanded menu-mlid-524 level-1"><span class="menu__link menu__link level-1 nolink" tabindex="0">Legislation</span><ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-2045 level-2"><a href="/content/bills" class="menu__link menu__link level-2">Bills</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-2046 level-2"><a href="/legislative-business/bills-statutes/consolidated-public-statutes" class="menu__link menu__link level-2">Consolidated Public Statutes</a></li>
+</ul></li>
+</ul></div>
+
+  
+  </div>
+</div>
+    </div>
+    <div class="panel-col-last panel-panel">
+      <div class="inside"><div class="panel-pane pane-menu-tree pane-menu-footer-social"  >
+  
+        <span class="pane-title pane__title">
+      Stay Connected    </span>
+    
+  
+  <div class="menu-block-wrapper menu-block-ctools-menu-footer-social-1 menu-name-menu-footer-social parent-mlid-0 menu-level-1">
+  <ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-659 level-1"><a href="https://twitter.com/nsleg" class="menu__link menu__link icon-x level-1">X</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1911 level-1"><a href="https://www.facebook.com/NSLeg/" class="menu__link menu__link icon-facebook level-1">Facebook</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1912 level-1"><a href="https://www.youtube.com/channel/UC7uGg4Vl72PojfywgKz8gmA" class="menu__link menu__link icon-youtube level-1">YouTube</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-1172 level-1"><a href="/content/rss-feeds" class="menu__link menu__link icon-rss level-1">RSS Feeds</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-660 level-1"><a href="mailto:info@nslegislature.ca" class="menu__link menu__link icon-email level-1">Email</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-3865 level-1"><a href="https://instagram.com/nslegislature" class="menu__link menu__link icon-instagram level-1">Instagram</a></li>
+</ul></div>
+
+  
+  </div>
+</div>
+    </div>
+  </div>
+
+      <div class="panel-col-bottom panel-panel">
+      <div class="inside"><div class="panel-pane pane-menu-tree pane-menu-footer-legal"  >
+  
+      
+  
+  <div class="menu-block-wrapper menu-block-ctools-menu-footer-legal-1 menu-name-menu-footer-legal parent-mlid-0 menu-level-1">
+  <ul class="menu"><li class="menu__item is-leaf menu__item is-leaf first leaf menu-mlid-658 level-1"><a href="/legal/copyright" class="menu__link menu__link level-1">© 2025</a></li>
+<li class="menu__item is-leaf menu__item is-leaf leaf menu-mlid-655 level-1"><a href="/legal/privacy" class="menu__link menu__link level-1">Privacy Policy</a></li>
+<li class="menu__item is-leaf menu__item is-leaf last leaf menu-mlid-656 level-1"><a href="/legal/disclaimer" class="menu__link menu__link level-1">Disclaimer</a></li>
+</ul></div>
+
+  
+  </div>
+</div>
+    </div>
+  </div>
+
+  
+  </div>
+    </footer>
+  </div>
+    <!-- www.Cludo.com search start JS -->
+    <!--[if lte IE 9]>
+            <script src="//api.cludo.com/scripts/xdomain.js" slave="//api.cludo.com/proxy.html"></script>
+        <![endif]-->
+    <!-- www.Cludo.com search end JS -->
+    <!-- www.Cludo.com Search body init script start -->
+    <script type="text/javascript" src="https://customer.cludo.com/scripts/bundles/search-script.min.js"></script>
+    <script type="text/javascript" src="/sites/all/themes/ns_leg/js/cludo/global.js"></script>
+    <script type="text/javascript" src="/sites/all/themes/ns_leg/js/cludo/subsearch.js"></script>
+    <!-- www.Cludo.com Search body init script end -->
+</body>
+</html>

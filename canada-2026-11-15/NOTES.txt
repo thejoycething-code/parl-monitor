@@ -1,0 +1,29 @@
+A senate votes 41-2: status 200, 50919 chars, 0 votes/details/<id>/41-2 link(s)
+A senate votes 41-1: status 200, 50919 chars, 0 votes/details/<id>/41-1 link(s)
+A senate votes 40-3: status 200, 50916 chars, 0 votes/details/<id>/40-3 link(s)
+A senate journals 41-2: status 200, 108240 chars, 1 link(s) naming 41-2; first: ['/en/in-the-chamber/journals/41-2']
+   journal day https://sencanada.ca/en/in-the-chamber/journals/41-2: status 200, 108240 chars, YEAS/NAYS present: False
+A senate journal day with a division: None
+B on 2012-03-26: https://www.ola.org/en/legislative-business/house-documents/parliament-40/session-1/2012-03-26/hansard status 200, 422032 chars, 2 Ayes/Nays line(s): ['The ayes are 29; the nays are 39.', 'The ayes are 33; the nays are 40.']
+B on 2013-12-02: https://www.ola.org/en/legislative-business/house-documents/parliament-40/session-2/2013-12-02/hansard status 200, 411905 chars, 10 Ayes/Nays line(s): ['Ayes', 'Nays', 'The ayes are 40; the nays are 49.', 'Ayes', 'Nays', 'The ayes are 41; the nays are 49.']
+C nb hansard 57/1: status 200, 20989 chars, 0 pdf link(s)
+C nb hansard 58/4: status 200, 21561 chars, 2 pdf link(s)
+C nb hansard 58/1: status 200, 21007 chars, 0 pdf link(s)
+D untrusted-divisions.tsv: 51 row(s)
+D speech-sittings-not-ok.tsv: 76 row(s)
+D sittings-not-ok.tsv: 132 row(s)
+E ns-64-1-2022-10-25: archived data/raw/2026-11-12/prov-ns-speeches_hansard-ns-ns-64-1-2022-10-25.json.gz (268600 bytes) saved as text
+E ns-64-1-2022-10-24: archived data/raw/2026-11-12/prov-ns-speeches_hansard-ns-ns-64-1-2022-10-24.json.gz (188277 bytes) saved as text
+E ns-63-1-2018-03-23: archived data/raw/2026-11-12/prov-ns-speeches_hansard-ns-ns-63-1-2018-03-23.json.gz (272134 bytes) saved as text
+E nt-2023-12-07: archived data/raw/2026-11-11/prov-nt-speeches_hansard-nt-2023-12-07.json.gz (1037225 bytes) saved as text
+E nt-2023-11-30: archived data/raw/2026-11-11/prov-nt-speeches_hansard-nt-2023-11-30.json.gz (436814 bytes) saved as text
+E nt-2023-11-27: archived data/raw/2026-11-11/prov-nt-speeches_hansard-nt-2023-11-27.json.gz (767151 bytes) saved as text
+A2 https://sencanada.ca/en/content/sen/chamber/412/journals/001jr_2013-10-16-e: status 200, 107399 chars, YEAS/NAYS False, 1 journal-day link(s) ['002jr_2013-10-17-e']
+A2 https://sencanada.ca/en/content/sen/chamber/412/journals/: status FetchError('fetch failed after 1 attempt(s) for ca-senate-journals/-sencanada-ca-en-content-sen-chamber-412-journals-: https://sencanada.ca/en/content/sen/chamb, 0 chars, YEAS/NAYS False, 0 journal-day link(s) []
+A3 002jr_2013-10-17-e: 77412 chars, YEAS/NAYS False
+A3 003jr_2013-10-22-e: 61836 chars, YEAS/NAYS False
+A3 004jr_2013-10-23-e: 61502 chars, YEAS/NAYS False
+A3 005jr_2013-10-24-e: 73921 chars, YEAS/NAYS False
+A3 006jr_2013-10-25-e: 61861 chars, YEAS/NAYS False
+A3 007jr_2013-10-28-e: 67983 chars, YEAS/NAYS True
+A3 found a recorded division on https://sencanada.ca/en/content/sen/chamber/412/journals/007jr_2013-10-28-e
