@@ -291,6 +291,15 @@ def last_stage_at(b):
     return max(days) if days else None
 
 
+def latest_event_at(b):
+    """LEGISinfo's own latest-event time, or (it prints the placeholder
+    '0001-01-01T00:00:00' on almost every bill, seen 15 November 2026) the
+    bill's latest stage date, else its first reading: never the placeholder,
+    which sorts a bill's sponsorship before every vote in the 5CA."""
+    value = b.get("LatestBillEventDateTime")
+    return value if _day(value) else (last_stage_at(b) or introduced_at(b))
+
+
 def is_government(b):
     """From the document type ('House Government Bill', 'Senate Government
     Bill'); the list's IsGovernmentBill flag is False for every bill."""
@@ -340,7 +349,7 @@ def pull_bills(conn, client, today, session=CURRENT_SESSION, tax=None, wl=None):
              b.get("ShortTitleEn") or None, b.get("StatusNameEn"),
              is_government(b),
              (b.get("SponsorPersonName") or "").strip() or None, b.get("LatestBillEventTypeNameEn"),
-             b.get("LatestBillEventDateTime"), b.get("ReceivedRoyalAssentDateTime"),
+             latest_event_at(b), b.get("ReceivedRoyalAssentDateTime") if _day(b.get("ReceivedRoyalAssentDateTime")) else None,
              json.dumps(res.issue_areas or []),
              json.dumps((res.matched_terms or []) + (res.watchlist_hits or [])),
              res.tier, today, today,
