@@ -254,8 +254,9 @@ class SD5caTests(unittest.TestCase):
         col, conflict, best = self.m.place(
             [(1, "2026-03-17", "a"), (-1, "2025-05-13", "b")])
         self.assertTrue(conflict)
-        self.assertEqual(col, "+", "+1 and -1 is a flagged +1 (recency), "
-                                   "never a zero")
+        # Chris, 13 November 2026: a mixed record split evenly is 0
+        # ("mixed (0) is also a score"); the conflict is still flagged.
+        self.assertEqual(col, "0", "+1 and -1 is an even split: a flagged 0")
 
     def test_stance_file_confirmation_state(self):
         """Pins WHICH entries place. 623756 (the Oct 2024 member debate on
