@@ -314,11 +314,31 @@ def house_rose(text):
                           text or "", re.I))
 
 
+# A Blues printed as page images (5 March 2026: 315 KB, 4,950 characters of
+# text) is read by OCR on the Mac Mini (src/ocr.py, Tesseract + Poppler).
+# Elsewhere it stays unreadable, as before, and is asked for again.
+SCANNED_CHARS_PER_KB = 40
+OCR_MAX_PAGES = 150
+
+
+def scanned_text(raw, text, ocr_pages=None):
+    """The PDF's text, or its OCR when the text layer is near empty."""
+    if len(text or "") >= SCANNED_CHARS_PER_KB * len(raw or b"") / 1024:
+        return text
+    if ocr_pages is None:
+        from src import ocr
+        if ocr.why_not("eng") or not ocr.render_command():
+            return text
+        ocr_pages = ocr.rendered_pdf_text(raw, "eng", max_pages=OCR_MAX_PAGES) or []
+    read = "\n=====PAGE\n".join(t for _n, t in ocr_pages)
+    return read if len(read) > len(text or "") else text
+
+
 def fetch_day(ctx, day):
     raw = ctx.bytes(day["url"], "hansard-nu-{0}".format(day["date"]), archive=True)
     if raw is None:
         return None
-    text = pdf_text(raw)
+    text = scanned_text(raw, pdf_text(raw))
     if not house_rose(text):
         raise Unreadable("the Hansard PDF ends before the House adjourned")
     leg, sess = session_of(text)

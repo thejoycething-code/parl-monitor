@@ -48,6 +48,17 @@ class SessionBetween(unittest.TestCase):
         self.assertEqual(nu.session_between(conn, "2025-06-01"), (None, None))   # between two sessions
 
 
+class Scanned(unittest.TestCase):
+    def test_ocr_only_when_the_text_layer_is_near_empty(self):
+        raw = b"%PDF-" + b"x" * 315000
+        thin = "UNEDITED TRANSCRIPT, THURSDAY, MARCH 5, 2026"
+        pages = [(1, "Nunavut Hansard page one"), (2, ">> House adjourns 17:15")]
+        self.assertEqual(nu.scanned_text(raw, thin, ocr_pages=pages),
+                         "Nunavut Hansard page one\n=====PAGE\n>> House adjourns 17:15")
+        full = "y" * 200000
+        self.assertEqual(nu.scanned_text(raw, full, ocr_pages=pages), full)
+
+
 class HouseRose(unittest.TestCase):
     def test_closing_lines(self):
         self.assertTrue(nu.house_rose(">> House concludes at 15:54"))
