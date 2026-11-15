@@ -71,7 +71,7 @@ if [ -z "${GITHUB_ACTIONS:-}" ]; then
       exit 1
     fi
     echo "gt-weekly: waiting for GitHub run $run_id, holding the Mini's lock"
-    if ! gh run watch "$run_id" -R "$REPO" --exit-status >/dev/null; then
+    if ! gh run watch "$run_id" -R "$REPO" -i 60 --exit-status >/dev/null; then
       echo "gt-weekly: GitHub run $run_id failed: https://github.com/$REPO/actions/runs/$run_id" >&2
       exit 1
     fi
