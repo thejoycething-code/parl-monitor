@@ -369,7 +369,8 @@ class Jobs(unittest.TestCase):
         with open(os.path.join(ROOT, "jobs", "mx-weekly.sh"), encoding="utf-8") as fh:
             src = fh.read()
         self.assertIn("\n# mini_run: no-store", src)
-        self.assertIn("gh workflow run mx-weekly.yml", src)
+        self.assertIn("github_half mx-weekly.yml", src)
+        self.assertIn("\n# mini_run: collect-outside-lock\n", src)
 
     def test_the_workflow_is_gated_and_runs_the_collect_job(self):
         with open(os.path.join(ROOT, ".github", "workflows", "mx-weekly.yml"),
