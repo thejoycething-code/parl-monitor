@@ -3757,7 +3757,7 @@
       "sha256": "982b97f14e514ac79f35bc4b473a4bac557d58a496f05efb1ce895bdd0a47a0c"
     },
     "2026-11-15": {
-      "bytes": 263414762,
+      "bytes": 269428221,
       "feeds": [
         "au-agenda",
         "au-committees",
@@ -3780,6 +3780,9 @@
         "committee",
         "committees",
         "consultation",
+        "de-agenda",
+        "de-govdocs",
+        "de-ministers",
         "division",
         "do-agenda",
         "do-amendment-text",
@@ -3828,11 +3831,11 @@
         "whatson",
         "wms"
       ],
-      "files": 43386,
-      "parts": 20,
+      "files": 43532,
+      "parts": 21,
       "published_by": "local",
-      "published_utc": "2026-11-15T20:18:30Z",
-      "sha256": "be62f94b6c3e5cf4f841938368a461da80e3bfac7964ec31652132013a217782"
+      "published_utc": "2026-11-15T20:34:58Z",
+      "sha256": "e5791fed87981936532ec1176f08650cab54fee030cf4ead593753c05c918acb"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
