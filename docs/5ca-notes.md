@@ -753,3 +753,15 @@ voted to BLOCK them as voting for them (Lord Alton, Baroness O'Loan, the DUP
 peers). Override rules can now name their `divisions:`; the approval votes
 score Aye -1, the blocking motions Aye +2 / No -2, the 2022 regret motion
 Aye +1 / No -1.
+
+Later the same day Chris said "Yes" to the stricter assisted suicide rule
+everywhere: config/core_votes.yaml now caps every parliament at - for a vote
+for an assisted suicide or euthanasia bill, with `switch_column: "0"` for a
+member whose latest covered vote went our way after an earlier one against.
+Builders report both lobbies of a covered vote, with dates, through
+`cv.hit(..., date=, against=)`.
+
+The 2013 Lobbying Act (Transparency of Lobbying, Non-Party Campaigning and
+Trade Union Administration Bill, divisions h1144, h2192, h2193, h2194): "Don't
+have this vote score but mark it on our records of MPs". Its votes stay on
+every record at 0 and never move a free speech column.

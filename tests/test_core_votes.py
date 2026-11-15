@@ -33,7 +33,7 @@ class RulesFileTests(unittest.TestCase):
                           self.rules["abortion-decriminalisation"]["column"]), (1, "floor", "--"))
         self.assertEqual((self.rules["assisted-suicide"]["area"],
                           self.rules["assisted-suicide"]["effect"],
-                          self.rules["assisted-suicide"]["column"]), (2, "cap", "+"))
+                          self.rules["assisted-suicide"]["column"]), (2, "cap", "-"))
 
     def test_every_listed_bill_is_against_us_in_its_stance_file(self):
         for r in self.rules.values():
@@ -94,24 +94,50 @@ class MatchAndApplyTests(unittest.TestCase):
         self.assertEqual(cv.apply("--", hits), ("--", None))
         hits = {}
         cv.hit(hits, cap, "VOTE YEA: 2021-03-11 C-7")
-        got, note = cv.apply("++", hits)
-        self.assertEqual(got, "+")
-        self.assertIn("no one who previously voted in favour of assisted suicide can be a ++", note)
-        for column in ("+", "0", "-", "--"):
+        for column in ("++", "+", "0"):
+            got, note = cv.apply(column, hits)
+            self.assertEqual(got, "-")
+            self.assertIn("would put them at a -", note)
+        for column in ("-", "--"):
             self.assertEqual(cv.apply(column, hits), (column, None))
         self.assertEqual(cv.apply("++", {}), ("++", None))
 
+    def test_for_then_against_later_is_fixed_at_zero(self):
+        # Chris, 15 Nov 2026: "If they switched at Third Reading then that's a
+        # mixed vote and we should put them at 0 despite the change of heart."
+        cap = {r["id"]: r for r in self.rules}["assisted-suicide"]
+        hits = {}
+        cv.hit(hits, cap, "VOTE YEA: C-14 2nd reading", date="2016-05-04")
+        cv.hit(hits, cap, "VOTE NAY: C-14 3rd reading", date="2016-05-31", against=False)
+        for column in ("++", "-", "--"):
+            got, note = cv.apply(column, hits)
+            self.assertEqual(got, "0")
+            self.assertTrue(note.startswith("FIXED at 0: voted in favour of assisted suicide"))
+
+    def test_against_then_for_later_is_at_most_minus(self):
+        cap = {r["id"]: r for r in self.rules}["assisted-suicide"]
+        hits = {}
+        cv.hit(hits, cap, "VOTE NAY: 2016", date="2016-05-31", against=False)
+        cv.hit(hits, cap, "VOTE YEA: 2021", date="2021-03-11")
+        self.assertEqual(cv.apply("+", hits)[0], "-")
+
+    def test_votes_only_on_our_side_never_trigger(self):
+        cap = {r["id"]: r for r in self.rules}["assisted-suicide"]
+        hits = {}
+        cv.hit(hits, cap, "VOTE NAY", date="2021-03-11", against=False)
+        self.assertEqual(cv.apply("++", hits), ("++", None))
+
 
 class CountrySheetTests(unittest.TestCase):
-    def test_country_rows_take_the_hit_only_against_us(self):
+    def test_country_rows_take_both_sides_but_hit_only_against_us(self):
         from src import country5ca
         e = {"watched": "35534", "vote_kind": "final"}
         r = {}
-        country5ca._core_hit(r, "nl", 2, "nl-x", e, 2, "VOTE Tegen")
-        self.assertNotIn("core", r)
-        country5ca._core_hit(r, "nl", 2, "nl-x", e, -1, "VOTE Voor")
+        country5ca._core_hit(r, "nl", 2, "nl-x", e, 2, "VOTE Tegen", date="2020-01-01")
+        self.assertEqual(cv.apply("++", r["core"]), ("++", None))
+        country5ca._core_hit(r, "nl", 2, "nl-x", e, -1, "VOTE Voor", date="2021-01-01")
         self.assertIn("assisted-suicide", r["core"])
-        self.assertEqual(cv.apply("++", r["core"])[0], "+")
+        self.assertEqual(cv.apply("++", r["core"])[0], "-")
 
 
 if __name__ == "__main__":

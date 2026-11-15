@@ -83,6 +83,17 @@ overrides:
     why_aye: "Voted to regret the Northern Ireland abortion regulations"
     why_no: "Voted against regretting the Northern Ireland abortion regulations"
 
+  # Chris, 15 Nov 2026, on the Transparency of Lobbying, Non-Party Campaigning
+  # and Trade Union Administration Bill (the 2013 Lobbying Act): "Don't have
+  # this vote score but mark it on our records of MPs". Its four 2013
+  # divisions stay on every member's record, at 0, and never move a column.
+  - match: "Transparency of Lobbying, Non-Party Campaigning"
+    divisions: ["div:h1144", "div:h2192", "div:h2193", "div:h2194"]
+    aye: 0
+    no: 0
+    why_aye: "Lobbying Act 2013 vote: on the record, not scored (Chris, 15 November 2026)"
+    why_no: "Lobbying Act 2013 vote: on the record, not scored (Chris, 15 November 2026)"
+
   - match: "Border Security, Asylum and Immigration Bill"
     aye: 0
     no: 0

@@ -11,9 +11,13 @@
 #   abortion-decriminalisation (area 1, floor --): Chris, 22 Oct 2026: "If any
 #     MP voted for abortion decrim they are -- regardless of other votes."
 #     (config/stance_overrides.yaml, floors).
-#   assisted-suicide (area 2, cap +): Christopher, 12 Sept 2026: "no one who
-#     previously voted in favour of assisted suicide can be a ++"
-#     (config/stance_overrides.yaml, caps).
+#   assisted-suicide (area 2, cap -): Chris, 15 Nov 2026: "If they voted for
+#     decrim or in favour of assisted suicide I made it clear that would put
+#     them at a -. ... If they switched at Third Reading then that's a mixed
+#     vote and we should put them at 0 despite the change of heart." Asked
+#     whether this should go to every parliament, he said "Yes" (15 Nov). It
+#     replaces the 12 Sept cap at + ("no one who previously voted in favour
+#     of assisted suicide can be a ++"). A member already at -- stays --.
 #
 # WHAT COUNTS. A member's own recorded vote (never a group vote derived for
 # X5) on a vote listed below, in the lobby the reading scores AGAINST us: the
@@ -57,10 +61,12 @@ rules:
   - id: assisted-suicide
     area: 2
     effect: cap
-    column: "+"
-    quote: "no one who previously voted in favour of assisted suicide can be a ++"
-    source: "config/stance_overrides.yaml caps (Christopher, 12 September 2026)"
-    note: "CAPPED at +: voted in favour of assisted suicide or euthanasia"
+    column: "-"
+    switch_column: "0"
+    quote: "If they voted for decrim or in favour of assisted suicide I made it clear that would put them at a -."
+    source: "config/stance_overrides.yaml floors (Chris, 15 November 2026; applied to every parliament the same day: \"Yes\")"
+    note: "AT MOST -: voted in favour of assisted suicide or euthanasia"
+    switch_note: "FIXED at 0: voted in favour of assisted suicide or euthanasia, then against it at a later vote (a mixed vote, despite the change of heart)"
     scope: "Bills that legalise, extend or bring into force assisted suicide or euthanasia. Not palliative-care laws, referendums, leave around a death, or procedure."
     bills:
       ar:
