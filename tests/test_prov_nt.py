@@ -54,6 +54,18 @@ class _Client:
         return page if isinstance(page, bytes) else page.encode()
 
 
+
+class HouseRose(unittest.TestCase):
+    def test_the_house_and_a_committee_of_the_whole_assembly(self):
+        self.assertTrue(nt.house_rose("...\nThe House adjourned at 6:02 p.m."))
+        # Territorial Leadership Committee, 30 November 2023 (tlc231130): no
+        # House to adjourn, the record ends on its closing heading.
+        self.assertTrue(nt.house_rose("We stand adjourned.\n---ADJOURNMENT\n=====PAGE\nPage 18"))
+        self.assertFalse(nt.house_rose("Item 5: Oral Questions\nQuestion 12"))
+        # The heading only counts in the record's last pages.
+        self.assertFalse(nt.house_rose("---ADJOURNMENT\n" + "x" * 7000))
+
+
 class Listing(unittest.TestCase):
     def test_days_and_pdfs(self):
         days = nt.list_days(fxz("nt_hansard_listing_p0.html.gz"))
