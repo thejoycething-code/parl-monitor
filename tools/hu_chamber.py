@@ -146,9 +146,9 @@ def substantive(kind):
 def speeches(run):
     api = hu_wapi.Wapi(run.client, log=run.log)
     if not api.token:
-        run.gap("no W-API token ({0} is not set): no speech read this run".format(
+        run.gap("no W-API token ({0} is not set): the public pages are read instead".format(
             hu_wapi.TOKEN_ENV))
-        return
+        return felicitas_speeches(run)
 
     def ask(service, **params):
         try:
@@ -166,9 +166,11 @@ def speeches(run):
     try:
         root = ask("ulesnap", p_ckl=term)
     except hu_wapi.Blocked:
-        return
+        return felicitas_speeches(run)
     if root is None:
-        return
+        # The W-API refused (HTTP 401 since 4 November 2026): the same
+        # speeches from the site's public pages.
+        return felicitas_speeches(run)
     days = sorted(((s["date"], s["day_no"]) for s in hu_wapi.parse_sittings(root)
                    if s["day_no"] and run.since <= s["date"] <= (getattr(run, "until", None) or run.today)), reverse=True)
     run.log("  [ülésnapok] {0} sitting day(s) since {1}".format(len(days), run.since))
@@ -244,6 +246,127 @@ def speeches(run):
         run.log("  [ülésnap] {0} ({1}): {2} speech(es), {3} read this run, {4} on our ground{5}"
                 .format(doc_id, date, len(wanted), done, matched,
                         "" if complete else "; part-read, the rest next run"))
+        if not complete and run.stopped:
+            return
+
+
+def store_sittings(run, rows):
+    """The sitting days the speech list names, into hu_sittings: a day the
+    W-API stored is left as it is."""
+    from src import hu_store
+    hu_store.ensure_schema(run.conn)
+    days = {}
+    for r in rows:
+        if r["date"] and r["day_no"]:
+            days[r["date"]] = r["day_no"]
+    for date, day_no in days.items():
+        run.conn.execute(
+            "INSERT INTO hu_sittings (date, day_no, source, first_seen, last_seen) VALUES "
+            "(?,?,?,?,?) ON CONFLICT(date) DO UPDATE SET last_seen=excluded.last_seen "
+            "WHERE hu_sittings.source = excluded.source",
+            (date, day_no, FELICITAS, run.today, run.today))
+    return len(days)
+
+
+FELICITAS = "felicitas"
+
+
+def felicitas_speeches(run):
+    """What was said, from the JSON service behind the site's pages
+    (src/hu_felicitas.py; 15 November 2026), while the W-API refuses us.
+
+    One list of every speech in the window (a few requests a week), then each
+    substantive speech's text (one request each, 2 s apart), drained a sitting
+    day at a time under the same ids as the W-API's ('43/39' a day, '43/39#37'
+    a speech), so nothing is read twice when the W-API answers again. The
+    days the list names go into hu_sittings."""
+    from src import hu_felicitas
+    from src.http import FetchError
+    term = int(getattr(run, "term", None) or hu_felicitas.TERM)
+    site = hu_felicitas.FelicitasRecord(run.client)
+    until = getattr(run, "until", None) or run.today
+    try:
+        listed = site.speeches(run.since, until, term=term)
+    except (FetchError, ValueError, OSError) as exc:
+        run.gap("felicitas speech list {0} to {1} failed: {2}".format(run.since, until, exc))
+        return
+    rows = [r for r in (hu_felicitas.parse_speech_row(d) for d in listed) if r]
+    if not run.dry_run:
+        n = store_sittings(run, rows)
+        run.conn.commit()
+        run.log("  [felicitas] {0} speech(es) listed on {1} sitting day(s) since {2}".format(
+            len(rows), n, run.since))
+    by_day = {}
+    for r in rows:
+        by_day.setdefault((r["date"], r["day_no"]), []).append(r)
+    fetched = 0
+    for (date, day_no), day in sorted(by_day.items(), reverse=True):
+        doc_id = "{0}/{1}".format(term, day_no)
+        if cs.read_state(run.conn, CC, doc_id)[1] == "read":
+            if not run.dry_run:
+                cs.seen(run.conn, CC, doc_id, run.today)
+            continue
+        if run.out_of_time("felszólalások", fetched):
+            return
+        seen, wanted = set(), []
+        for r in sorted(day, key=lambda r: r["seq"]):
+            if r["seq"] in seen or not any(substantive(k) for k in r["kinds"]):
+                continue
+            seen.add(r["seq"])
+            wanted.append(r)
+        if not wanted:
+            run.log("  [ülésnap] {0} ({1}): no speech listed yet".format(doc_id, date))
+            continue
+        matched, done, chars = 0, 0, 0
+        titles = {}
+        for r in wanted:
+            file_id = "{0}#{1}".format(doc_id, r["seq"])
+            if cs.read_state(run.conn, CC, file_id)[1] == "read":
+                done += 1
+                continue
+            if not r["has_text"] or not r["felicitas_id"]:
+                continue
+            if run.out_of_time("felszólalások", fetched):
+                break
+            try:
+                got = site.speech(r["felicitas_id"])
+            except (FetchError, ValueError, OSError) as exc:
+                run.gap("felicitas speech {0} failed: {1}".format(file_id, exc))
+                continue
+            fetched += 1
+            if not got or not got["text"]:
+                continue        # listed, not transcribed yet: asked again next run
+            done += 1
+            chars += len(got["text"])
+            debate = "; ".join(r["items"]) or "(agenda item not printed)"
+            if debate not in titles:
+                titles[debate] = cs.classify_title(run.taxes, debate)
+            m = cs.classify_speech(run.taxes, got["text"], titles[debate])
+            hit = 0
+            if m:
+                hit = 1
+                matched += 1
+                run.speech({"speech_id": file_id, "doc_id": doc_id, "date": date,
+                            "chamber": None, "debate_id": cs.short_id(doc_id, debate),
+                            "debate": debate, "speaker": got["name"] or r["name"],
+                            "party": got["party"],
+                            "role": got["position"] or "member",
+                            "person_id": got["member_id"] or r["member_id"], "text": got["text"],
+                            "url": hu_wapi.public_url("felszolalas", p_ckl=term, p_uln=day_no,
+                                                      p_felsz=r["seq"]),
+                            "title_areas": titles[debate].areas}, m)
+            if not run.dry_run:
+                cs.mark_read(run.conn, CC, file_id, "speech-file", date, None, 1, hit,
+                             len(got["text"]), run.today)
+        complete = done >= len(wanted)
+        prior = run.conn.execute("SELECT matched FROM hu_record_reads WHERE doc_id=?",
+                                 (doc_id,)).fetchone()
+        run.read(doc_id, "speeches", date, None, len(wanted),
+                 matched + ((prior[0] or 0) if prior else 0), chars,
+                 "read" if complete else "partial")
+        run.log("  [ülésnap] {0} ({1}): {2} speech(es), {3} read, {4} on our ground (public "
+                "pages){5}".format(doc_id, date, len(wanted), done, matched,
+                                   "" if complete else "; part-read, the rest next run"))
         if not complete and run.stopped:
             return
 

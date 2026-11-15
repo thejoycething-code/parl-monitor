@@ -199,7 +199,7 @@ def store_mandate(conn, member_id, m):
                  (m["mandate_from"], m["mandate_to"], m["mandate_kind"], member_id))
 
 
-def store_mandates(conn, member_id, rec, today):
+def store_mandates(conn, member_id, rec, today, source=SOURCE):
     """Replace one member's mandates and group spells with their kepviselo
     record's (every term), stamp the read, and set the current term's
     mandate on hu_members. Returns how many mandates the record gave."""
@@ -209,11 +209,11 @@ def store_mandates(conn, member_id, rec, today):
         "INSERT OR REPLACE INTO hu_mandates (member_id, ciklus, start, term, end, elected_on, "
         "district, kind, source, as_of) VALUES (?,?,?,?,?,?,?,?,?,?)",
         [(member_id, m["ciklus"] or "", m["start"] or "", m["term"], m["end"], m["elected_on"],
-          m["district"], m["kind"], SOURCE, today) for m in rec["mandates"]])
+          m["district"], m["kind"], source, today) for m in rec["mandates"]])
     conn.executemany(
         "INSERT OR REPLACE INTO hu_group_spells (member_id, ciklus, grp, start, term, end, source, "
         "as_of) VALUES (?,?,?,?,?,?,?,?)",
-        [(member_id, g["ciklus"] or "", g["group"], g["start"] or "", g["term"], g["end"], SOURCE,
+        [(member_id, g["ciklus"] or "", g["group"], g["start"] or "", g["term"], g["end"], source,
           today) for g in rec["groups"]])
     conn.execute("UPDATE hu_members SET mandates_read = ?, mandates_found = ? WHERE member_id = ?",
                  (today, len(rec["mandates"]), member_id))
@@ -375,7 +375,7 @@ def store_paper_row(conn, p, tax, wl, today):
          int(watched), SOURCE, today, today, today))
 
 
-def store_paper_detail(conn, d, tax, wl, today):
+def store_paper_detail(conn, d, tax, wl, today, source=SOURCE):
     """A paper's iromany record: properties, promulgation and events."""
     key = d["paper_key"]
     areas, terms, tier, rule, watched = hu_store.classify_paper(tax, wl, key, d["title"])
@@ -402,13 +402,13 @@ def store_paper_detail(conn, d, tax, wl, today):
         (key, d["izon"], key.split("/")[0], d["type"], d["main_type"], d["title"], d["status"],
          d["submitted_on"], hu_store.dumps(d["submitters"]), d["addressee"], d["procedure"], issue,
          d["promulgated_on"], d["promulgation_no"], d["text_url"], d["page_url"],
-         hu_store.dumps(areas), hu_store.dumps(terms), tier, rule, int(watched), SOURCE, today,
+         hu_store.dumps(areas), hu_store.dumps(terms), tier, rule, int(watched), source, today,
          today, today, today, d["last_sub"]))
     conn.execute("DELETE FROM hu_paper_events WHERE paper_key = ?", (key,))
     conn.executemany(
         "INSERT INTO hu_paper_events (paper_key, seq, date, description, related, note, speech, "
         "source, as_of) VALUES (?,?,?,?,?,?,?,?,?)",
-        [(key, e["seq"], e["date"], e["description"], e["related"], e["note"], e["speech"], SOURCE,
+        [(key, e["seq"], e["date"], e["description"], e["related"], e["note"], e["speech"], source,
           today) for e in d["events"]])
 
 

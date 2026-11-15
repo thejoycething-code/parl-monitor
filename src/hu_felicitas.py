@@ -56,6 +56,7 @@ from __future__ import annotations
 
 import datetime
 import json
+import re
 from zoneinfo import ZoneInfo
 
 BASE = "https://www.parlament.hu/felicitas/api/query/select/"
@@ -202,3 +203,267 @@ class Felicitas:
         reply = self._post(VOTERS_QUERY, "page=0&size=-1", voters_body(vote_id, value),
                            "voters-{0}-{1}".format(vote_id, (value or "all").lower()))
         return parse_voters(reply), total_size(reply)
+
+
+# --- the rest of the record (15 November 2026) ----------------------------------
+#
+# Mapped from the Mini on 15 November 2026 (33 anonymous requests, Chris's
+# "merge and fill other gaps"; replies in tests/fixtures/hu/felicitas/
+# 2026-11-15/, README.md there names each query and body). Every member id is
+# the W-API's p_azon; papers, sitting days, speeches and committees carry
+# UUIDs. Times are UTC ('...Z'), dates are read in Budapest time.
+#
+#   papers     iromany-esemeny-benyujto-szerint-query  the term's papers in a
+#              date range ({pMultiCiklus: [43], pMultiIdoszakEleje, ...Vege}),
+#              newest first: iromanyId, iromanyNev 'K/1091', iromanyFotipus,
+#              iromanyCime, benyujtasDatuma, benyujto [...], allapot
+#   one paper  onallo-iromany-adatlap-for-intra-query  ({pId: iromanyId}):
+#              type, character, procedure, status, text link
+#              iromany-esemenyek-lista-query           its events, with the
+#              speech number ('39/52', the W-API's form) and the vote's id
+#   speeches   egy-kepviselo-felszolalasai-query        every speech in a date
+#              range: sitting day number, speech number, the roles
+#              (felszólalás, ülésvezetés, ...), the agenda items, the speaker
+#              felszolalas-adatlap-query                one speech with its
+#              full text (HTML) and the speaker's id and office
+#   members    kepviselo-adatok-query_v2 / -frakcioja-query_v2 /
+#              -valasztasi-adatok-query_v2              ({pId: p_azon}): name
+#              and group, the group spells, the mandates of every term
+
+SITE = "https://www.parlament.hu"
+PAPERS_QUERY = ("iromanyadatok-iromany-registry/iromanyok-query-provider/"
+                "iromany-esemeny-benyujto-szerint-query")
+PAPER_QUERY = ("iromanyadatokonlyintra-registry/onallo-iromany-adatlap-for-intra-query-provider/"
+               "onallo-iromany-adatlap-for-intra-query")
+PAPER_EVENTS_QUERY = "iromanyexportok-registry/iromany-adatlap-query-provider/iromany-esemenyek-lista-query"
+SPEECHES_QUERY = ("plenarisulesadatok-plenarisules-registry/plenaris-ules-adatok-query-provider/"
+                  "egy-kepviselo-felszolalasai-query")
+SPEECH_QUERY = ("plenarisulesadatok-plenarisules-registry/plenaris-ules-adatok-query-provider/"
+                "felszolalas-adatlap-query")
+MEMBER_QUERIES = {
+    "details": "registry/kepviselo-query-provider/kepviselo-adatok-query_v2",
+    "groups": "registry/kepviselo-query-provider/kepviselo-frakcioja-query_v2",
+    "mandates": "registry/kepviselo-query-provider/kepviselo-valasztasi-adatok-query_v2",
+}
+
+
+def local_date(utc):
+    """'2026-05-08T22:00:00Z' -> '2026-05-09' (Budapest), or None."""
+    ts = local_ts(utc)
+    return "{0}-{1}-{2}".format(ts[0:4], ts[5:7], ts[8:10]) if ts else None
+
+
+def _utc(v):
+    """The service's UTC times, with or without milliseconds -> '...Z' seconds."""
+    v = _t(v)
+    m = re.match(r"^(\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d)(?:\.\d+)?Z$", v)
+    return m.group(1) + "Z" if m else None
+
+
+def _date_of(v):
+    """A UTC time or a plain ISO date -> the Budapest date."""
+    u = _utc(v)
+    if u:
+        return local_date(u)
+    m = re.match(r"^(\d{4}-\d\d-\d\d)$", _t(v))
+    return m.group(1) if m else None
+
+
+def _submitters(items):
+    out = []
+    for b in items or []:
+        if isinstance(b, dict) and _t(b.get("benyujto")):
+            out.append(_t(b.get("benyujto")))
+    return out
+
+
+def parse_paper_row(d):
+    """One papers-list row -> {paper_key, izon, kind, main_type, title,
+    submitted_on, submitters, status, felicitas_id}; None without a number."""
+    key = _t(d.get("iromanyNev"))
+    if "/" not in key:
+        return None
+    return {"paper_key": key, "izon": key.split("/", 1)[1], "kind": key.split("/", 1)[0],
+            "main_type": _t(d.get("iromanyFotipus")) or None,
+            "title": _t(d.get("iromanyCime")) or None,
+            "submitted_on": _date_of(d.get("benyujtasDatuma")),
+            "submitters": _submitters(d.get("benyujto")),
+            "status": _t(d.get("allapot")) or None, "felicitas_id": _t(d.get("iromanyId")) or None}
+
+
+def parse_paper(header, events):
+    """A paper's header and events replies -> the detail dict
+    tools/hu_rollcalls.store_paper_detail takes (its keys, None where the
+    service gives nothing: the gazette issue and the promulgation stay the
+    gazette reader's)."""
+    got = rows(header)
+    if not got:
+        return None
+    h = got[0]
+    key = _t(h.get("iromanyNev"))
+    if "/" not in key:
+        return None
+    text = None
+    for s in h.get("iromanyszoveg") or []:
+        link = _t((s or {}).get("iromanyszovegLink"))
+        if link:
+            text = link if link.startswith("http") else SITE + link
+            break
+    last = re.search(r"/(\d+)\s*$", _t(h.get("utolsoModositoIromanySzam")))
+    evs = []
+    for n, e in enumerate(sorted(rows(events), key=lambda e: _t(e.get("esemenyIdeje"))), 1):
+        evs.append({"seq": n, "date": _date_of(e.get("esemenyIdeje")),
+                    "description": _t(e.get("esemenyfajtaNev")) or None,
+                    "related": _t(e.get("kapcsolodoSzemelyOnalloBizottsag")) or None,
+                    "note": _t(e.get("megjegyzes")) or None,
+                    "speech": _t(e.get("felszolalasSzam")) or None})
+    return {"paper_key": key, "izon": key.split("/", 1)[1], "title": _t(h.get("iromanyCim")) or None,
+            "type": _t(h.get("tipus")) or None, "main_type": _t(h.get("fotipus")) or None,
+            "character": _t(h.get("jelleg")) or None,
+            "submitted_on": _date_of(h.get("benyujtasDatum")),
+            "status": _t(h.get("allapot")) or None,
+            "procedure": _t(h.get("targyalasiMod")) or None, "mk_issue": None,
+            "promulgated_on": None, "promulgation_no": None, "addressee": None,
+            "submitters": _submitters(h.get("benyujtok")), "text_url": text, "page_url": None,
+            "last_sub": int(last.group(1)) if last else None, "events": evs}
+
+
+def _first_int(v):
+    m = re.match(r"\s*(\d+)", str(v or ""))
+    return int(m.group(1)) if m else None
+
+
+def parse_speech_row(d):
+    """One speeches-list row -> {felicitas_id, day_id, day_no, date, seq,
+    kinds, items, papers, member_id, name, has_text}; None without numbers.
+    A row standing for several numbered speeches ('2 - 4 - 6 - 8', the chair's
+    turns between them) keeps its first number."""
+    day_no, seq = _int(d.get("ulesnapSorszama")), _first_int(d.get("felszolalasSorszama"))
+    if day_no is None or seq is None:
+        return None
+    papers = []
+    for p in d.get("onalloInditvanyok") or []:
+        if isinstance(p, dict):
+            k = _t(p.get("iromanySzama") or p.get("iromanyNev") or p.get("iromanyszam"))
+            if k:
+                papers.append(k)
+    return {"felicitas_id": _t(d.get("felszolalasId")) or None,
+            "day_id": _t(d.get("ulesnapId")) or None, "day_no": day_no,
+            "date": _date_of(d.get("ulesnapKezdete")), "seq": seq,
+            "kinds": [_t(x.get("esemenyfajtaNeve")) for x in d.get("szerepek") or []
+                      if isinstance(x, dict) and _t(x.get("esemenyfajtaNeve"))],
+            "items": [_t(x.get("esemenyfajtaNeve")) for x in d.get("napirendiPontok") or []
+                      if isinstance(x, dict) and _t(x.get("esemenyfajtaNeve"))],
+            "papers": papers, "member_id": _t(d.get("kepviseloId")) or None,
+            "name": _t(d.get("kepviseloNev")) or None,
+            "has_text": d.get("szovegMegjelenhet") is not False}
+
+
+def html_paragraphs(html):
+    """The speech's HTML -> its paragraphs as plain text, one per line."""
+    import html as _html
+    out = []
+    for p in re.split(r"(?i)</p\s*>", html or ""):
+        t = _t(_html.unescape(re.sub(r"<[^>]+>", " ", p)))
+        if t:
+            out.append(t)
+    return "\n".join(out)
+
+
+def parse_speech(reply):
+    """One speech -> {text, member_id, name, party, position, kinds, papers}."""
+    got = rows(reply)
+    if not got:
+        return None
+    s = got[0]
+    label = _t(s.get("felszolalo"))
+    m = re.match(r"^(.*?)\s*\(([^()]+)\)\s*$", label)
+    kinds, papers = [], []
+    for k in s.get("felszolalasTipusa") or []:
+        if not isinstance(k, dict):
+            continue
+        if _t(k.get("esemenyNeve")):
+            kinds.append(_t(k.get("esemenyNeve")))
+        for p in k.get("kapcsolodoIromanyok") or []:
+            if isinstance(p, dict) and _t(p.get("iromanySzama")):
+                papers.append(_t(p.get("iromanySzama")))
+    return {"text": html_paragraphs(s.get("felszolalasSzovege")),
+            "member_id": _t(s.get("felszolaloId")) or None,
+            "name": m.group(1) if m else (label or None), "party": m.group(2) if m else None,
+            "position": _t(s.get("tisztseg")) or None, "kinds": kinds, "papers": papers}
+
+
+def parse_member(details, groups, mandates):
+    """A member's three replies -> {'member_id', 'name', 'faction', 'active',
+    'mandates': [...], 'groups': [...]} in src/hu_wapi.parse_mandates' shape."""
+    from src import hu_wapi
+    d = (rows(details) or [{}])[0]
+    ms, gs = [], []
+    for v in rows(mandates):
+        ciklus = _t(v.get("ciklus") or v.get("cikus")) or None
+        district = _t(v.get("valasztasiKerulet")) or None
+        start = _date_of(v.get("mandatumKezdete"))
+        if not (ciklus or start):
+            continue
+        ms.append({"ciklus": ciklus, "term": hu_wapi.term_number(ciklus),
+                   "elected_on": _date_of(v.get("megvalasztasNapja")), "start": start,
+                   "end": _date_of(v.get("mandatumVege")), "district": district,
+                   "kind": hu_wapi.mandate_kind(district)})
+    for g in rows(groups):
+        group = _t(g.get("frakcioNev"))
+        if not group:
+            continue
+        ciklus = _t(g.get("ciklus") or g.get("cikus")) or None
+        gs.append({"ciklus": ciklus, "term": hu_wapi.term_number(ciklus), "group": group,
+                   "start": _date_of(g.get("frakcioTagsagKezdete")),
+                   "end": _date_of(g.get("frakcioTagsagVege"))})
+
+    def order(x):
+        return (x["start"] or "", x["ciklus"] or "")
+    return {"member_id": _t(d.get("id")) or None, "name": _t(d.get("nev")) or None,
+            "faction": _t(d.get("frakcioNev")) or None,
+            "active": d.get("kepviseloAktivE"), "office": _t(d.get("allamiTisztseg")) or None,
+            "mandates": sorted(ms, key=order), "groups": sorted(gs, key=order)}
+
+
+class FelicitasRecord(Felicitas):
+    """The papers, speeches and members queries, over the same client."""
+
+    def _paged(self, query, body, slug, size=PAGE_SIZE, order=None, cap=50):
+        out, page = [], 0
+        while True:
+            params = "page={0}&size={1}".format(page, size) + ("&order=" + order if order else "")
+            reply = self._post(query, params, body, "{0}-p{1}".format(slug, page))
+            got = rows(reply)
+            out.extend(got)
+            total = total_size(reply)
+            page += 1
+            if not got or total is None or len(out) >= total or page >= cap:
+                return out
+
+    def papers(self, since, until, term=TERM):
+        return self._paged(PAPERS_QUERY, {"pMultiCiklus": [term], "pMultiIdoszakEleje": since,
+                                          "pMultiIdoszakVege": until},
+                           "papers-{0}-{1}".format(since, until))
+
+    def paper(self, paper_id):
+        header = self._post(PAPER_QUERY, "page=0&size=20", {"pId": paper_id},
+                            "paper-{0}".format(paper_id))
+        events = self._post(PAPER_EVENTS_QUERY, "page=0&size=-1", {"pId": paper_id},
+                            "paper-events-{0}".format(paper_id))
+        return parse_paper(header, events)
+
+    def speeches(self, since, until, term=TERM):
+        return self._paged(SPEECHES_QUERY, {"pMultiCiklus": [term], "pMultiIdoszakEleje": since,
+                                            "pMultiIdoszakVege": until},
+                           "speeches-{0}-{1}".format(since, until))
+
+    def speech(self, speech_id):
+        return parse_speech(self._post(SPEECH_QUERY, "page=0&size=20", {"pId": speech_id},
+                                       "speech-{0}".format(speech_id)))
+
+    def member(self, member_id):
+        got = {name: self._post(q, "page=0&size=-1", {"pId": member_id},
+                                "member-{0}-{1}".format(name, member_id))
+               for name, q in MEMBER_QUERIES.items()}
+        return parse_member(got["details"], got["groups"], got["mandates"])
