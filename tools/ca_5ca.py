@@ -430,7 +430,12 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
             r = rec(b["sponsor_person_id"])
             st = entry.get("sponsored") if status(entry) == "confirmed" else None
             if st is not None:
-                r["scored"].append((st, b["latest_event_at"] or "", label, "bill"))
+                # Bills stored before 15 November 2026 carry LEGISinfo's
+                # '0001-01-01' placeholder: the latest stage date stands in.
+                when = b["latest_event_at"] or ""
+                if not when or when.startswith("0001"):
+                    when = b["last_stage_at"] or b["introduced_at"] or ""
+                r["scored"].append((st, when, label, "bill"))
                 r["lines"].append("{0} [{1:+d}: {2}]".format(
                     label, st, " ".join((entry.get("why_sponsored") or "").split())[:120]))
             else:
