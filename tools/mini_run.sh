@@ -420,6 +420,17 @@ fi
 # rebase or uncommitted edits are leftovers of a crashed run. Local COMMITS
 # are kept, so data a crashed run committed but never pushed goes out now.
 STAGE="update clone"
+# A NEW CLONE GOES WHERE THE WRITERS' CLONE IS (15 November 2026). Since
+# the SSD move ~/runner is an internal folder whose entries link to the SSD
+# (docs/mac-mini.md); a lane made straight in ~/runner landed on the
+# internal disk (lane-deploy, 13 GB, filled it to 11 GB free) and could not
+# clone the store there. So when the writers' clone is a link, the new
+# folder is made beside its target and linked into ~/runner.
+if [ -n "${LOCK_SUFFIX:-}" ] && [ ! -e "$CLONE" ] && [ -L "$RUNNER/parl-monitor" ]; then
+  data_home=$(dirname "$(cd "$RUNNER/parl-monitor" && pwd -P)")
+  mkdir -p "$data_home/${CLONE##*/}" && ln -s "$data_home/${CLONE##*/}" "$CLONE" \
+    && echo "  made ${CLONE##*/} on the data volume ($data_home) and linked it"
+fi
 if [ -n "${LOCK_SUFFIX:-}" ] && [ ! -d "$CLONE/.git" ]; then
   echo "  first run in $CLONE: cloning it"
   # Borrows the writers' git objects (step 2a): seconds, not 0.7 GB.
