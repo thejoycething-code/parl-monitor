@@ -69,6 +69,12 @@ THROTTLE_S = 2.0
 PAGE_SIZE = 100
 TERM = 43
 TERM_START = "2026-05-09"
+# Earlier terms (15 November 2026): the history drain reads their votes here
+# while the W-API refuses our access code (tools/hu_felicitas.py --term N).
+# (first day, last day), as src/history_plans.py's Hungary periods.
+TERMS = {42: ("2022-05-02", "2026-05-08"), 41: ("2018-05-08", "2022-05-01"),
+         40: ("2014-05-06", "2018-05-07"), 39: ("2010-05-14", "2014-05-05"),
+         38: ("2006-05-16", "2010-05-13")}
 BUDAPEST = ZoneInfo("Europe/Budapest")
 
 # The positions the unfiltered list carries, as the store names them
@@ -184,16 +190,20 @@ class Felicitas:
         self.requests += 1
         return self.client.post_json(url, json.dumps(body, ensure_ascii=False), FEED, slug)
 
-    def votes(self, since, until, today):
-        """Every vote from `since` to `until` (ISO dates), oldest first, paged."""
+    def votes(self, since, until, today, term=TERM, term_start=TERM_START):
+        """Every vote from `since` to `until` (ISO dates), oldest first, paged.
+        self.listed_total is the size the service reported (more than were
+        returned when the 50-page cap stopped the listing)."""
         out, page = [], 0
+        self.listed_total = None
         while True:
             reply = self._post(LIST_QUERY, "page={0}&size={1}&order=idopont".format(
-                page, PAGE_SIZE), list_body(since, until, today),
+                page, PAGE_SIZE), list_body(since, until, today, term, term_start),
                 "list-{0}-{1}-p{2}".format(since, until, page))
             got = rows(reply)
             out.extend(got)
             size = total_size(reply)
+            self.listed_total = size
             page += 1
             if not got or size is None or len(out) >= size or page > 50:
                 return out
