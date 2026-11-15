@@ -425,6 +425,8 @@ def _take_list(lines, i, tokens):
         if s.isdigit():                    # the printed total (before the furniture
             total = int(s) if total is None else total   # test, which takes it for a page number)
             i += 1
+            if total == 0 and not names:   # "NAY / 0": an empty list; the next line is a
+                break                      # heading ("Document Filed", 26 March 2014)
             continue
         if not s or pn.is_furniture(raw) or _DAY_HEADER.search(s):
             i += 1

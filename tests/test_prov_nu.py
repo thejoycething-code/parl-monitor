@@ -37,6 +37,16 @@ def text_2026():
     return fxz("nu_blues_20261105.txt.gz")
 
 
+class HouseRose(unittest.TestCase):
+    def test_closing_lines(self):
+        self.assertTrue(nu.house_rose(">> House concludes at 15:54"))
+        self.assertTrue(nu.house_rose("The House stands adjourned until 1:30"))
+        # The Blues of 28 October 2026.
+        self.assertTrue(nu.house_rose("Thank you.\n>>House adjourns 17:15\n"))
+        self.assertFalse(nu.house_rose("Item 12: Oral Questions\nQuestion 1"))
+        self.assertTrue(nu.house_rose(text_2026()))
+
+
 class Listing(unittest.TestCase):
     def test_english_days(self):
         days = nu.list_days(fxz("nu_hansard_listing_p0.html.gz"))

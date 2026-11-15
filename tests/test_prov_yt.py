@@ -130,6 +130,13 @@ class ThirtyFifthLists(unittest.TestCase):
         names, total, _i = yt._take_list(lines, 0, tokens)
         self.assertEqual((names, total), (["Dixon Cathers"], 7))
 
+    def test_a_nay_of_zero_is_an_empty_list(self):
+        # Journals, 26 March 2014: "NAY / 0 / Document Filed" read as two names.
+        tokens = pn.vocab_tokens(self.res.surname_vocab())
+        lines = ["   0 ", " ", "Document Filed ", "During Government Private Member' Business"]
+        names, total, _i = yt._take_list(lines, 0, tokens)
+        self.assertEqual((names, total), ([], 0))
+
 
 class MembersElected(unittest.TestCase):
     """12 November 2026: the past-members page lists each Legislature at
