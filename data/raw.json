@@ -3757,7 +3757,7 @@
       "sha256": "982b97f14e514ac79f35bc4b473a4bac557d58a496f05efb1ce895bdd0a47a0c"
     },
     "2026-11-15": {
-      "bytes": 71654511,
+      "bytes": 178040070,
       "feeds": [
         "au-agenda",
         "au-committees",
@@ -3774,6 +3774,7 @@
         "bo-questions",
         "bo-rollcalls",
         "br-chamber",
+        "br-rollcalls",
         "ch-rollcalls",
         "committee",
         "committees",
@@ -3784,12 +3785,16 @@
         "do-chamber",
         "do-govdocs",
         "do-rollcalls",
+        "ec-rollcalls",
         "edm",
+        "es-rollcalls",
         "hansard",
+        "hr-rollcalls",
         "hu-felicitas",
         "hu-gazette",
         "hu-govdocs",
         "hu-ministers",
+        "ie-rollcalls",
         "latam-ministers",
         "legislation-gov-uk",
         "member-intel",
@@ -3820,11 +3825,11 @@
         "whatson",
         "wms"
       ],
-      "files": 5337,
-      "parts": 2,
+      "files": 25824,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-11-15T13:20:13Z",
-      "sha256": "1515e50a28713beb1fb99decf3b5eb1fc3162707d03dd8c2ee97da9f08c87344"
+      "published_utc": "2026-11-15T13:30:58Z",
+      "sha256": "2c6256b3619c8b4e49984b4d55276a0a1313e724828384e735d47251ce1b8a2d"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
