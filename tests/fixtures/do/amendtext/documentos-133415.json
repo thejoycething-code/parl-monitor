@@ -1,0 +1,51 @@
+{
+ "page": 1,
+ "pageSize": 10,
+ "total": 4,
+ "results": [
+  {
+   "id": 231834,
+   "documento": "Acta 31 del miércoles 11 de junio de 2025",
+   "descripcion": "Acta 31 del miércoles 11 de junio de 2025",
+   "extension": "pdf",
+   "cargado": "2025-12-09T06:49:22.6348301",
+   "orden": null,
+   "ruta": null,
+   "tagKey": 133415,
+   "tipoAgenda": null
+  },
+  {
+   "id": 231838,
+   "documento": "Sesión 31 del miércoles 11 de junio de 2025",
+   "descripcion": "Orden del día conocido por el Pleno en la sesión 31 del miércoles 11 de junio de 2025",
+   "extension": "pdf",
+   "cargado": "2025-06-12T09:55:29.2677072",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 133415,
+   "tipoAgenda": null
+  },
+  {
+   "id": 231833,
+   "documento": "Votaciones verificadas sesión 31 del miércoles 11 de junio de 2025",
+   "descripcion": "Transcripción de las mociones sometidas a votación en la sesión 31 del miércoles 11 de junio de 2025",
+   "extension": "pdf",
+   "cargado": "2025-06-12T09:41:18.9175758",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 133415,
+   "tipoAgenda": null
+  },
+  {
+   "id": 231781,
+   "documento": "SESIÓN ORDINARIA NO. 00031, MIÉRCOLES 11 DE JUNIO DE 2025, 10.00 A M",
+   "descripcion": "Orden del día presentado para la sesión correspondiente al miércoles 11 de junio de 2025.",
+   "extension": "pdf",
+   "cargado": "2025-06-11T12:06:40.6701031",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 133415,
+   "tipoAgenda": null
+  }
+ ]
+}

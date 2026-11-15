@@ -1,0 +1,51 @@
+{
+ "page": 1,
+ "pageSize": 10,
+ "total": 4,
+ "results": [
+  {
+   "id": 232701,
+   "documento": "Acta 34 del miércoles 18 de junio de 2025",
+   "descripcion": "Acta 34 del miércoles 18 de junio de 2025",
+   "extension": "pdf",
+   "cargado": "2026-02-02T11:00:03.683596",
+   "orden": null,
+   "ruta": null,
+   "tagKey": 133418,
+   "tipoAgenda": null
+  },
+  {
+   "id": 244727,
+   "documento": "Votaciones verificadas sesión 34 del miércoles 18 de junio de 2025",
+   "descripcion": "Transcripción de las mociones sometidas a votación en la sesión 34 del miércoles 18 de junio de 2025",
+   "extension": "pdf",
+   "cargado": "2026-01-08T11:15:11.1541128",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 133418,
+   "tipoAgenda": null
+  },
+  {
+   "id": 244726,
+   "documento": "Sesión 34 del miércoles 18 de junio de 2025",
+   "descripcion": "Orden del día conocido por el Pleno en la sesión sesión 34 del miércoles 18 de junio de 2025",
+   "extension": "pdf",
+   "cargado": "2026-01-08T11:13:46.7949213",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 133418,
+   "tipoAgenda": null
+  },
+  {
+   "id": 232282,
+   "documento": "SESIÓN ORDINARIA NO.00034, MIÉRCOLES 18 DE JUNIO DE 2025, 10.00 AM",
+   "descripcion": "Orden del día presentado para la sesión correspondiente al miércoles 18 de junio de 2025.",
+   "extension": "pdf",
+   "cargado": "2025-06-18T12:44:15.5729348",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 133418,
+   "tipoAgenda": null
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "page": 1,
+ "pageSize": 10,
+ "total": 4,
+ "results": [
+  {
+   "id": 235211,
+   "documento": "Acta 03 del miércoles 30 de julio de 2025",
+   "descripcion": "Acta 03 del miércoles 30 de julio de 2025",
+   "extension": "pdf",
+   "cargado": "2025-12-02T08:56:08.5606487",
+   "orden": null,
+   "ruta": null,
+   "tagKey": 133445,
+   "tipoAgenda": null
+  },
+  {
+   "id": 240147,
+   "documento": "Votaciones verificadas sesión 03 del miércoles 30 de julio de 2025",
+   "descripcion": "Transcripción de las mociones sometidas a votación en la sesión 03 del miércoles 30 de julio de 2025",
+   "extension": "pdf",
+   "cargado": "2025-10-30T09:51:31.1743555",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 133445,
+   "tipoAgenda": null
+  },
+  {
+   "id": 235047,
+   "documento": "Sesión 03 del miércoles 30 de julio de 2025",
+   "descripcion": "Orden del día conocido por el Pleno en la sesión 03 del miércoles 30 de julio de 2025",
+   "extension": "pdf",
+   "cargado": "2025-07-31T13:51:09.5114457",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 133445,
+   "tipoAgenda": null
+  },
+  {
+   "id": 234947,
+   "documento": "SESIÓN ORDINARIA NO.00003, MIÉRCOLES 30 DE JULIO DE 2025, 11.00 AM",
+   "descripcion": "Orden del día presentado para la sesión correspondiente al miércoles 30 de julio de 2025.",
+   "extension": "pdf",
+   "cargado": "2025-07-30T11:43:58.2969231",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 133445,
+   "tipoAgenda": null
+  }
+ ]
+}
