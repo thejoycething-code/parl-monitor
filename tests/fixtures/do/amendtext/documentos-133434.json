@@ -1,0 +1,51 @@
+{
+ "page": 1,
+ "pageSize": 10,
+ "total": 4,
+ "results": [
+  {
+   "id": 234209,
+   "documento": "Acta 50 del viernes 18 de julio de 2025",
+   "descripcion": "Publicada 06-05-26",
+   "extension": "pdf",
+   "cargado": "2026-05-06T14:52:33.4433351",
+   "orden": null,
+   "ruta": null,
+   "tagKey": 133434,
+   "tipoAgenda": null
+  },
+  {
+   "id": 234182,
+   "documento": "Sesión 50 del viernes 18 de julio de 2025",
+   "descripcion": "Orden del día conocido por el Pleno en la sesión 050 del viernes 18 de julio de 2025",
+   "extension": "pdf",
+   "cargado": "2025-07-18T15:45:49.9799835",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 133434,
+   "tipoAgenda": null
+  },
+  {
+   "id": 234179,
+   "documento": "Votaciones verificadas sesión 50 del viernes 18 de julio de 2025",
+   "descripcion": "Transcripción de las mociones sometidas a votación en la sesión 050 del viernes 18 de julio de 2025",
+   "extension": "pdf",
+   "cargado": "2025-07-18T15:27:21.6127014",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 133434,
+   "tipoAgenda": null
+  },
+  {
+   "id": 234036,
+   "documento": "SESIÓN EXTRAORDINARIA NO.00050, VIERNES 18 DE JULIO DE 2025, 10.00 AM",
+   "descripcion": "Orden del día presentado para la sesión correspondiente al viernes 18 de julio de 2025.",
+   "extension": "pdf",
+   "cargado": "2025-07-17T14:32:05.0214093",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 133434,
+   "tipoAgenda": null
+  }
+ ]
+}
