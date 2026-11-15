@@ -215,3 +215,121 @@ class Store(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+# --- meeting invitations (fixtures from branch claude/hu-felicitas-fixtures-4) ---------
+
+INV_9 = "f05f509b-6e4c-4b2b-8904-afbbfb569103"
+INV_14 = "fcb08dc4-c312-4a9b-b054-24be04ccaec2"
+INV_3 = "382adffa-596c-4519-b88d-893dd65e5b56"     # not captured: its page fails here
+
+
+def page(name):
+    with open(os.path.join(FIX, name), encoding="utf-8") as f:
+        return f.read()
+
+
+class InvitationClient:
+    def __init__(self, ids=(INV_9, INV_14, INV_3)):
+        self.ids, self.posts, self.gets = ids, [], []
+
+    def post_json(self, url, body, feed, slug):
+        self.posts.append((url, json.loads(body)))
+        assert hf.INVITATIONS_QUERY in url, url
+        reply = load("committee-invitations-upcoming.json")
+        reply["rows"] = [[i] for i in self.ids]
+        reply["response"]["totalSize"] = len(self.ids)
+        return reply
+
+    def get_text(self, url, feed, slug):
+        self.gets.append(url)
+        for iid, name in ((INV_9, "invitation-f05f509b.html"), (INV_14, "invitation-fcb08dc4.html")):
+            if url.endswith(iid):
+                return page(name)
+        return "<html><body>Request rejected</body></html>"
+
+
+class Invitations(unittest.TestCase):
+    def setUp(self):
+        self.conn = db.connect(os.path.join(tempfile.mkdtemp(), "t.db"))
+        db.init_db(self.conn)
+        hu_store.ensure_schema(self.conn)
+        self.conn.executemany(
+            "INSERT INTO hu_committees (committee_id, name, kind, parent_id, source) VALUES (?,?,?,?,'wapi')",
+            [("0034", "A Végrehajtási Visszaéléseket Feltáró Vizsgálóbizottság", "vizsgáló", None),
+             ("002J", "Agrár- és Élelmiszergazdasági Bizottság", "állandó", None),
+             ("003E", "Ellenőrző Albizottság", "Albizottság", "002J")])
+        self.conn.execute("INSERT INTO hu_papers (paper_key, izon, kind, title, source) VALUES "
+                          "('T/961', '961', 'T', 'cím', 'felicitas')")
+        self.conn.commit()
+
+    def step(self, client, today="2026-11-15"):
+        s, gaps = {"left": 0, "invitations": 0}, []
+        tool.invitations_step(self.conn, hf.FelicitasInvitations(client), today, drain.Budget(600),
+                              gaps.append, s)
+        return s, gaps
+
+    def test_parse(self):
+        inv = hf.parse_invitation(page("invitation-f05f509b.html"))
+        self.assertEqual((inv["committee"], inv["date"], inv["time"], inv["modified"]),
+                         ("A Végrehajtási Visszaéléseket Feltáró Vizsgálóbizottság", "2026-11-18",
+                          "09:00", "2026-11-12"))
+        self.assertEqual(inv["place"], "az Országház Apponyi Albert gróf termében (főemelet 58.)")
+        self.assertEqual(len(inv["agenda"]), 1)
+        self.assertTrue(inv["agenda"][0].startswith("Dr. Bárándy Péter, volt igazságügyi miniszter"))
+        self.assertIn("HHSZ 108. §", inv["note"])
+        # the site's cookie script is markup only: never part of what is read
+        self.assertNotIn("setCookie", json.dumps(inv, ensure_ascii=False))
+        self.assertIsNone(hf.parse_invitation("<html><body>Request rejected</body></html>"))
+        self.assertEqual(hf.invitation_when("2026. december 2-án (szerda) 10.30 órakor"),
+                         ("2026-12-02", "10:30"))
+
+    def test_invitations_become_meetings_and_agenda_points(self):
+        s, gaps = self.step(InvitationClient())
+        self.assertEqual(s["invitations"], 2)
+        self.assertEqual(len(gaps), 1)
+        self.assertIn(INV_3, gaps[0])
+        rows = self.conn.execute("SELECT committee_id, date, time, place, invitation_id, url FROM "
+                                 "hu_committee_meetings ORDER BY time").fetchall()
+        self.assertEqual([tuple(r[:3]) for r in rows], [("0034", "2026-11-18", "09:00"),
+                                                         ("0034", "2026-11-18", "14:00")])
+        self.assertEqual(rows[0][4], INV_9)
+        self.assertTrue(rows[0][5].endswith("/hivatalos-meghivo-html/" + INV_9))
+        from src.agendas import hu as hu_agenda
+        got = hu_agenda.read_store(self.conn, "2026-11-15", 14, log=lambda *a: None)
+        p = [x for x in got.points if x["kind"] == "committee"]
+        self.assertEqual(len(p), 2)
+        self.assertEqual((p[0]["body"], p[0]["time"]),
+                         ("A Végrehajtási Visszaéléseket Feltáró Vizsgálóbizottság", "09:00"))
+        self.assertIn("Bárándy Péter", p[0]["detail"])
+        self.assertIn("Apponyi", p[0]["detail"])
+        self.assertIn("Bárándy Péter", p[0]["text"])
+
+    def test_withdrawn_only_after_a_full_read(self):
+        self.step(InvitationClient())
+        # the 3rd page still fails: nothing is marked withdrawn
+        self.step(InvitationClient(ids=(INV_9, INV_3)))
+        self.assertIsNone(self.conn.execute("SELECT withdrawn FROM hu_committee_meetings WHERE "
+                                            "invitation_id = ?", (INV_14,)).fetchone()[0])
+        self.step(InvitationClient(ids=(INV_9,)))
+        self.assertEqual(self.conn.execute("SELECT withdrawn FROM hu_committee_meetings WHERE "
+                                           "invitation_id = ?", (INV_14,)).fetchone()[0], "2026-11-15")
+        from src.agendas import hu as hu_agenda
+        got = hu_agenda.read_store(self.conn, "2026-11-15", 14, log=lambda *a: None)
+        self.assertEqual([x["time"] for x in got.points if x["kind"] == "committee"], ["09:00"])
+
+    def test_committee_by_name(self):
+        self.assertEqual(tool.invitation_committee(
+            self.conn, "Agrár- és Élelmiszergazdasági Bizottság Ellenőrző Albizottsága"), "003E")
+        self.assertEqual(tool.invitation_committee(self.conn, "Az Agrár- és Élelmiszergazdasági "
+                                                   "Bizottság"), "002J")
+        self.assertIsNone(tool.invitation_committee(self.conn, "Valami Bizottság"))
+        # an agenda naming a stored paper refs it
+        page_ = page("invitation-fcb08dc4.html").replace("meghallgatása</div>",
+                                                         "meghallgatása a T/961. számú javaslatról</div>")
+        client = InvitationClient(ids=(INV_14,))
+        client.get_text = lambda url, feed, slug: page_
+        self.step(client)
+        from src.agendas import hu as hu_agenda
+        got = hu_agenda.read_store(self.conn, "2026-11-15", 14, log=lambda *a: None)
+        self.assertEqual([x["refs"] for x in got.points if x["kind"] == "committee"], [["T/961"]])

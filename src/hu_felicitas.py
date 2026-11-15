@@ -55,6 +55,7 @@ not yet seen measured against the W-API's own times.
 from __future__ import annotations
 
 import datetime
+import html.parser
 import json
 import re
 from zoneinfo import ZoneInfo
@@ -485,8 +486,14 @@ class FelicitasRecord(Felicitas):
 #   bizottsag-ulesei              the meetings held, newest first: date, number,
 #                                 public or closed, length, the minutes' PDF
 #
-# The invitations search (meghivo-szurt-for-www) gives only invitation ids,
-# and the invitation's text did not answer on 15 November: not read yet.
+#   meghivo-szurt-for-www         the invitations in a date range, ids only
+#   hivatalos-meghivo-html/<id>   one invitation as a small public HTML page
+#                                 (GET; what the committee page itself loads):
+#                                 committee and room (the two h2), date and
+#                                 time (div.idopont), the agenda
+#                                 (li.alpont-tartalom). The page ends with the
+#                                 site's bot-management cookie script; it is
+#                                 never run, only the markup is read.
 
 COMMITTEES_URL = ("https://www.parlament.hu/felicitas/api/query/execute/DOMAINS/"
                   "bizottsagadatok-bizottsag-meghivo/meghivo-szurt-query-for-www/"
@@ -495,6 +502,12 @@ COMMITTEE_BASE = "bizottsagadatok-bizottsag-registry/bizottsag-query-provider/"
 COMMITTEE_QUERY = COMMITTEE_BASE + "bizottsag-mini-adatlap-query"
 COMMITTEE_MEMBERS_QUERY = COMMITTEE_BASE + "bizottsag-tagjai-query"
 COMMITTEE_MEETINGS_QUERY = COMMITTEE_BASE + "bizottsag-ulesei"
+INVITATIONS_QUERY = "bizottsagadatok-bizottsag-meghivo/meghivo-queries/meghivo-szurt-for-www"
+INVITATION_URL = ("https://www.parlament.hu/felicitas/api/query/resource/bizottsagadatok-"
+                  "bizottsag-meghivo/hivatalos-meghivo-query-provider/hivatalos-meghivo-html/{0}")
+MONTHS = {m: i + 1 for i, m in enumerate((
+    "január", "február", "március", "április", "május", "június", "július", "augusztus",
+    "szeptember", "október", "november", "december"))}
 UUID = re.compile(r"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$")
 
 
@@ -585,3 +598,105 @@ class FelicitasCommittees(FelicitasRecord):
         return parse_committee_meetings(self._one(
             COMMITTEE_MEETINGS_QUERY, uuid, "committee-meetings",
             params="page=0&size=20&order=-ulesDatuma"))
+
+
+class _InvitationParser(html.parser.HTMLParser):
+    """Collects the text of the invitation's marked parts. Script content is
+    dropped (the site's cookie script is never run or read)."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.stack = []          # (tag, classes) of the open elements
+        self.h2, self.idopont, self.footnote, self.modified, self.items = [], [], [], [], []
+        self.item = None
+
+    def _in(self, cls):
+        return any(cls in c for _, c in self.stack)
+
+    def handle_starttag(self, tag, attrs):
+        classes = (dict(attrs).get("class") or "").split()
+        if tag in ("br", "meta", "img", "hr", "input", "link"):
+            return
+        self.stack.append((tag, classes))
+        if tag == "h2":
+            self.h2.append([])
+        if tag == "li" and "alpont-tartalom" in classes:
+            self.item = []
+        if tag == "div" and self.item is not None and self.item and self.item[-1] != "\n":
+            self.item.append("\n")
+
+    def handle_endtag(self, tag):
+        while self.stack:
+            t, classes = self.stack.pop()
+            if t == "li" and "alpont-tartalom" in classes and self.item is not None:
+                self.items.append(self.item)
+                self.item = None
+            if t == tag:
+                break
+
+    def handle_data(self, data):
+        if any(t == "script" for t, _ in self.stack) or not self.stack:
+            return
+        if self._in("footnote-ct"):
+            self.footnote.append(data)
+        elif self._in("idopont"):
+            self.idopont.append(data)
+        elif self._in("utolso-modositas"):
+            self.modified.append(data)
+        elif self.stack[-1][0] == "h2" and self.h2:
+            self.h2[-1].append(data)
+        elif self.item is not None:
+            self.item.append(data)
+
+
+def invitation_when(text):
+    """'2026. november 18-án (szerda) 9:00 órakor' -> ('2026-11-18', '09:00');
+    (None, None) when it is not one."""
+    t = _t(text).lower()
+    m = re.search(r"(\d{4})\.\s*([a-záéíóöőúüű]+)\s+(\d{1,2})", t)
+    if not m or m.group(2) not in MONTHS:
+        return None, None
+    date = "{0}-{1:02d}-{2:02d}".format(m.group(1), MONTHS[m.group(2)], int(m.group(3)))
+    h = re.search(r"(\d{1,2})[:.](\d{2})\s*óra", t)
+    return date, ("{0:0>2}:{1}".format(*h.groups()) if h else None)
+
+
+def parse_invitation(page):
+    """One invitation's HTML -> {committee, place, date, time, note, agenda,
+    modified}; None when the page holds no invitation (a challenge page, an
+    error)."""
+    if not page or "hivatalos-meghivo" not in page:
+        return None
+    p = _InvitationParser()
+    p.feed(page)
+    p.close()
+    date, time_ = invitation_when("".join(p.idopont))
+    h2 = [_t("".join(x)) for x in p.h2]
+    if not date or not h2 or not h2[0]:
+        return None
+    agenda = []
+    for item in p.items:
+        lines = [_t(x) for x in "".join(item).split("\n")]
+        text = " ".join(x for x in lines if x)
+        if text:
+            agenda.append(text)
+    m = re.search(r"(\d{4})\.\s*(\d{1,2})\.\s*(\d{1,2})\.", "".join(p.modified))
+    return {"committee": h2[0], "place": h2[1] if len(h2) > 1 and h2[1] else None,
+            "date": date, "time": time_, "note": _t("".join(p.footnote)) or None,
+            "agenda": agenda,
+            "modified": "{0}-{1:0>2}-{2:0>2}".format(*m.groups()) if m else None}
+
+
+class FelicitasInvitations(FelicitasCommittees):
+    """The committees' meeting invitations, over the same client."""
+
+    def invitations(self, since, until, term=TERM):
+        got = self._paged(INVITATIONS_QUERY, {"pCiklus": term, "pIdoszakEleje": since,
+                                              "pIdoszakVege": until},
+                          "invitations-{0}-{1}".format(since, until), size=50)
+        return [_t(d.get("meghivoId")) for d in got if _t(d.get("meghivoId"))]
+
+    def invitation(self, invitation_id):
+        self.requests += 1
+        return parse_invitation(self.client.get_text(INVITATION_URL.format(invitation_id), FEED,
+                                                     "invitation-{0}".format(invitation_id)))

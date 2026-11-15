@@ -329,6 +329,15 @@ ADDED_COLUMNS = (
     # read, and what it gave (20 October 2026): tools/hu_rollcalls.mandates_queue.
     ("hu_members", "mandates_read", "TEXT"),
     ("hu_members", "mandates_found", "INTEGER"),
+    # The invitation as the public pages give it (15 November 2026,
+    # tools/hu_felicitas.py invitations_step): its id, the room, the agenda
+    # (JSON list of the items, verbatim), the time's footnote, and the day a
+    # listed invitation was no longer listed (withdrawn; the agenda skips it).
+    ("hu_committee_meetings", "invitation_id", "TEXT"),
+    ("hu_committee_meetings", "place", "TEXT"),
+    ("hu_committee_meetings", "agenda", "TEXT"),
+    ("hu_committee_meetings", "note", "TEXT"),
+    ("hu_committee_meetings", "withdrawn", "TEXT"),
 )
 
 # The six positions the record carries, plus an excused absence (igazoltan
