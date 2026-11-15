@@ -158,7 +158,8 @@ def needs_positions(conn, ts):
 
 def run(conn, site, today, budget, tax, wl, since=None, until=None, log=print):
     s = {"listed": 0, "new": 0, "kept": 0, "positions_read": 0, "positions": 0, "gaps": 0,
-         "unplaced": set(), "offsets": {}, "mismatch": 0, "left": 0}
+         "unplaced": set(), "offsets": {}, "mismatch": 0, "left": 0,
+         "papers": 0, "papers_read": 0, "members": 0}
     from src.http import FetchError
 
     def gap(detail):
@@ -171,7 +172,7 @@ def run(conn, site, today, budget, tax, wl, since=None, until=None, log=print):
         listed = site.votes(first, last, today)
     except (FetchError, ValueError, OSError) as exc:
         gap("felicitas vote list {0} to {1} failed: {2}".format(first, last, exc))
-        return s
+        listed = []
     votes = [v for v in (hu_felicitas.parse_vote(d) for d in listed) if v]
     s["listed"] = len(votes)
     izon = izon_map(conn, votes)
@@ -225,6 +226,9 @@ def run(conn, site, today, budget, tax, wl, since=None, until=None, log=print):
         s["positions"] += n
         s["unplaced"].update(unplaced)
         conn.commit()
+    if hasattr(site, "papers"):
+        papers_step(conn, site, first, last, today, budget, tax, wl, gap, s, log=log)
+        members_step(conn, site, today, budget, gap, s)
     hu_rollcalls.link_divisions(conn, tax, wl)
     if s["unplaced"]:
         gap("felicitas: {0} name(s) join no member: {1}".format(
@@ -234,6 +238,102 @@ def run(conn, site, today, budget, tax, wl, since=None, until=None, log=print):
     record_source(conn, today)
     conn.commit()
     return s
+
+
+# --- papers and members (15 November 2026) ---------------------------------------
+
+MEMBERS_MAX = 25        # members' records a run reads (three requests each)
+PAPERS_MAX = 40         # papers on our ground whose events a run reads (two each)
+
+
+def store_paper_row(conn, p, tax, wl, today):
+    """A listed paper: added when the store lacks it, refreshed while it is
+    this reader's own and no record of its events has been read; a paper the
+    W-API stored is left as it is. Returns its classification's areas."""
+    areas, terms, tier, rule, watched = hu_store.classify_paper(tax, wl, p["paper_key"], p["title"])
+    conn.execute(
+        "INSERT INTO hu_papers (paper_key, izon, kind, main_type, title, status, submitted_on, "
+        "submitters, areas, matched_terms, tier, rule, watched, source, as_of, first_seen, "
+        "last_seen) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(paper_key) DO UPDATE SET "
+        "main_type=excluded.main_type, title=excluded.title, status=excluded.status, "
+        "submitted_on=excluded.submitted_on, submitters=excluded.submitters, areas=excluded.areas, "
+        "matched_terms=excluded.matched_terms, tier=excluded.tier, rule=excluded.rule, "
+        "watched=excluded.watched, as_of=excluded.as_of, last_seen=excluded.last_seen "
+        "WHERE hu_papers.source = excluded.source AND hu_papers.details_at IS NULL",
+        (p["paper_key"], p["izon"], p["kind"], p["main_type"], p["title"], p["status"],
+         p["submitted_on"], hu_store.dumps(p["submitters"]), hu_store.dumps(areas),
+         hu_store.dumps(terms), tier, rule, int(watched), SOURCE, today, today, today))
+    return areas, watched
+
+
+def papers_step(conn, site, first, last, today, budget, tax, wl, gap, s, log=print):
+    """The term's papers submitted in the window; for those on our ground,
+    the paper's record and its events (the W-API's iromany), at most
+    PAPERS_MAX a run, each once a day."""
+    from src.http import FetchError
+    try:
+        listed = site.papers(first, last)
+    except (FetchError, ValueError, OSError) as exc:
+        gap("felicitas papers {0} to {1} failed: {2}".format(first, last, exc))
+        return
+    ours = []
+    for d in listed:
+        p = hu_felicitas.parse_paper_row(d)
+        if not p:
+            continue
+        s["papers"] += 1
+        areas, watched = store_paper_row(conn, p, tax, wl, today)
+        if (areas or watched) and p["felicitas_id"]:
+            ours.append(p)
+    conn.commit()
+    for p in ours[:PAPERS_MAX]:
+        done = conn.execute("SELECT details_at FROM hu_papers WHERE paper_key = ?",
+                            (p["paper_key"],)).fetchone()
+        if done and done[0] == today:
+            continue
+        if budget.exhausted():
+            s["left"] += 1
+            continue
+        try:
+            d = site.paper(p["felicitas_id"])
+        except (FetchError, ValueError, OSError) as exc:
+            gap("felicitas paper {0} failed: {1}".format(p["paper_key"], exc))
+            continue
+        if not d:
+            gap("felicitas paper {0}: no record".format(p["paper_key"]))
+            continue
+        hu_rollcalls.store_paper_detail(conn, d, tax, wl, today, source=SOURCE)
+        s["papers_read"] += 1
+        conn.commit()
+    if len(ours) > PAPERS_MAX:
+        log("  {0} paper(s) on our ground left for the next run".format(len(ours) - PAPERS_MAX))
+
+
+def members_step(conn, site, today, budget, gap, s):
+    """Each member whose record is due (tools/hu_rollcalls.mandates_queue: a
+    new member, a seat taken or left), at most MEMBERS_MAX a run: their
+    mandates and group spells, and the name and group of a member this
+    reader added."""
+    from src.http import FetchError
+    for mid in hu_rollcalls.mandates_queue(conn, today)[:MEMBERS_MAX]:
+        if budget.exhausted():
+            s["left"] += 1
+            break
+        try:
+            rec = site.member(mid)
+        except (FetchError, ValueError, OSError) as exc:
+            gap("felicitas member {0} failed: {1}".format(mid, exc))
+            continue
+        if rec["member_id"] and rec["member_id"] != mid:
+            gap("felicitas member {0}: the record is {1}'s".format(mid, rec["member_id"]))
+            continue
+        hu_rollcalls.store_mandates(conn, mid, rec, today, source=SOURCE)
+        if rec["name"]:
+            conn.execute("UPDATE hu_members SET name = ?, faction = COALESCE(?, faction), "
+                         "as_of = ?, last_seen = ? WHERE member_id = ? AND source = ?",
+                         (rec["name"], rec["faction"], today, today, mid, SOURCE))
+        s["members"] += 1
+        conn.commit()
 
 
 def record_source(conn, today):
@@ -269,14 +369,15 @@ def main(argv=None):
     from src.http import HttpClient
     from src.robots_guard import guard
     client = guard(HttpClient(raw_dir=args.raw_dir, throttle=hu_felicitas.THROTTLE_S), FEED)
-    site = hu_felicitas.Felicitas(client)
+    site = hu_felicitas.FelicitasRecord(client)
     started = time.monotonic()
     s = run(conn, site, today, drain.Budget(args.budget_seconds), tax, wl,
             since=args.since, until=args.until)
     offs = ", ".join("{0:+d} h: {1}".format(k, v) for k, v in sorted(s["offsets"].items())) or "none"
     print("hu-felicitas: {listed} vote(s) listed, {new} new, {kept} kept from the W-API; positions "
           "of {positions_read} vote(s) ({positions} positions); {mismatch} list(s) not matching "
-          "their tally; matched stored votes by clock offset: {offs}; {gaps} gap(s); {req} "
+          "their tally; matched stored votes by clock offset: {offs}; {papers} paper(s) listed, "
+          "{papers_read} paper record(s) read; {members} member record(s) read; {gaps} gap(s); {req} "
           "request(s) in {secs:.0f}s".format(offs=offs, req=site.requests,
                                             secs=time.monotonic() - started, **s))
     conn.close()

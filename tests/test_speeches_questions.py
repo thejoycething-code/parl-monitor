@@ -542,22 +542,31 @@ class HungaryTests(unittest.TestCase):
         self.assertEqual(got["member_id"], "a011")
         self.assertEqual(got["text"], "Tisztelt Elnök Úr!\nMásodik.")
 
-    def test_no_token_is_one_gap_and_no_request(self):
+    def test_no_token_asks_the_public_pages_not_the_wapi(self):
+        # 15 November 2026: without the token (or refused) the speeches come
+        # from the site's public pages (hu_chamber.felicitas_speeches).
         import hu_chamber as hu
+        from src.http import FetchError
 
         class NoClient:
+            posts = 0
+
             def set_host_throttle(self, *a):
                 pass
 
             def get_bytes(self, *a, **k):
-                raise AssertionError("asked without a token")
+                raise AssertionError("asked the W-API without a token")
+
+            def post_json(self, url, body, feed, slug):
+                NoClient.posts += 1
+                raise FetchError(url, feed, slug, 1, "refused")
 
         old = os.environ.pop("HU_WAPI_TOKEN", None)
         try:
             run = Recorder("hu", store(), taxes=[])
             run.client = NoClient()
             hu.speeches(run)
-            self.assertEqual(run.gaps, 1)
+            self.assertEqual((run.gaps, NoClient.posts), (2, 1))
         finally:
             if old is not None:
                 os.environ["HU_WAPI_TOKEN"] = old

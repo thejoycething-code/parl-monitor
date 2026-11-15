@@ -90,7 +90,10 @@ fi
 # November), the votes and who voted yes, no and abstain come from the JSON
 # service behind www.parlament.hu/web/guest/szavazasok, which needs no token
 # and answers the Mini. It only fills: a vote the W-API stored with its
-# positions is left alone, so with the W-API back it costs one request. At
+# positions is left alone, so with the W-API back it costs one request. Since
+# 15 November 2026 it also lists the term's papers (reading the record and
+# events of those on our ground) and reads the members' records that are due;
+# the speeches and sitting days come the same way in tools/hu_chamber.py. At
 # most ten minutes of what the hour leaves; never fatal.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   r=0
