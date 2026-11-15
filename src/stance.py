@@ -503,7 +503,15 @@ def load_overrides(path):
             "excluded_from_5ca": [int(a) for a in (raw.get("excluded_from_5ca") or [])]}
 
 
-def _rule_matches(rule, title):
+def _rule_matches(rule, title, ref=None):
+    # divisions: (optional) the exact division refs a rule covers. Lords
+    # amendments to a statutory instrument carry the instrument's own title,
+    # and on a fatal or regret motion Aye is the side AGAINST it, so a title
+    # substring alone scored Lords votes to block the NI abortion regulations
+    # as votes for them (found 15 Nov 2026).
+    divs = rule.get("divisions")
+    if divs is not None and (ref is None or ref.rsplit(":", 1)[0] not in set(divs)):
+        return False
     low = (title or "").lower()
     if (rule.get("match") or "").lower() not in low:
         return False
@@ -530,7 +538,7 @@ def apply_overrides(conn, cfg, scored_at):
         direction = "aye" if r["ref"].endswith(":aye") else "no"
         title = (r["line"] or "").split(": ", 1)[-1]
         for rule in cfg["overrides"]:
-            if direction not in rule or not _rule_matches(rule, title):
+            if direction not in rule or not _rule_matches(rule, title, r["ref"]):
                 continue  # a rule may score only one direction
             conn.execute(
                 "UPDATE stance SET stance = ?, why = ?, model = 'override', "
@@ -879,10 +887,30 @@ def applicable_floor(evidence_rows, floors, area=None):
     placement, whatever else is on the record. Rules name exact lobby refs,
     never title substrings ("New Clause 1" is also in "New Clause 106").
     A rule with refs_all fires only when the member is in every one of
-    those lobbies: a mixed record pinned to one column.
+    those lobbies: a mixed record pinned to one column. A rule with
+    at_most: true is a ceiling that beats the vote count: it pulls the member
+    down to `floor` but never lifts one already lower (returned 4th).
     """
     for rule in floors or []:
         if rule.get("area") is not None and area is not None and int(rule["area"]) != int(area):
+            continue
+        if rule.get("readings"):
+            # Chris, 15 Nov 2026: an Aye at a reading puts the member at - at
+            # best; one who voted Aye at a reading and No at a LATER reading
+            # switched, a mixed vote: 0 "despite the change of heart". Bases
+            # are division refs without the lobby (div:c2071).
+            bases = set(rule["readings"])
+            hits = sorted((r for r in evidence_rows
+                           if r["ref"].rsplit(":", 1)[0] in bases
+                           and r["ref"].rsplit(":", 1)[1] in ("aye", "no")),
+                          key=lambda r: r["date"])
+            if not hits:
+                continue
+            last = hits[-1]
+            if last["ref"].endswith(":aye"):
+                return int(rule.get("floor", -1)), rule.get("note") or "", last, True
+            if any(r["ref"].endswith(":aye") for r in hits):
+                return 0, rule.get("switch_note") or "", last, False
             continue
         refs_all = set(rule.get("refs_all") or [])
         if refs_all:
@@ -893,7 +921,8 @@ def applicable_floor(evidence_rows, floors, area=None):
             refs = set(rule.get("refs") or [])
             hits = [r for r in evidence_rows if r["ref"] in refs]
         if hits:
-            return int(rule.get("floor", -2)), rule.get("note") or "", max(hits, key=lambda r: r["date"])
+            return (int(rule.get("floor", -2)), rule.get("note") or "", max(hits, key=lambda r: r["date"]),
+                    bool(rule.get("at_most")))
     return None
 
 
@@ -1417,6 +1446,8 @@ def suggest_rows(conn, area, full_roster=False, overrides_cfg=None,
             if champ_note:
                 cap_notes = [champ_note] + cap_notes
         floor = applicable_floor(evs, (overrides_cfg or {}).get("floors"), area)
+        if floor is not None and floor[3] and stance <= floor[0]:
+            floor = None            # an at-most rule never lifts a member already lower
         if floor is not None:
             # When the floor changes the placement, the floor vote is what
             # decided it, so the "based on" and "moved" columns follow it. When

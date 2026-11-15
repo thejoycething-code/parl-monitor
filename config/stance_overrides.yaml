@@ -51,17 +51,37 @@ overrides:
   # Voting to extend abortion services to Northern Ireland is a genuinely bad
   # vote, but it was government business implementing a legal obligation and
   # it must not by itself brand a member a strong opponent (Christopher,
-  # 2026-08-05). Scored as a real but non-decisive negative, and capped
-  # below ++ by the `caps` rule below, so a member with an otherwise good
-  # record lands at + rather than --.
+  # 2026-08-05). Scored as a real but non-decisive negative; since 15 Nov
+  # 2026 the AT MOST 0 floor below also keeps such a member off + and ++.
   #
   # NOTE, deliberately absent: no discount for ministerial or whipped votes
   # on conscience issues. Christopher, 2026-08-05, on Stephen Kinnock voting
   # for assisted suicide: "Regardless of 'ministerial duty' he was wrong to
   # do so." A vote is the vote.
+  # The approval votes only: Commons 2020, 2021, 2022 and the Lords approval
+  # motion of 2020. The other Lords divisions on these instruments were
+  # motions to block or regret them, where Aye is OUR side (below).
   - match: "Abortion (Northern Ireland)"
+    divisions: ["div:c798", "div:c1022", "div:c1324", "div:l2268"]
     aye: -1
     why_aye: "Voted to extend abortion services to Northern Ireland"
+
+  # Lords motions to block (decline to approve) the NI abortion regulations,
+  # 2020 and 2021. Aye = for blocking them; No = for letting them through.
+  - match: "Abortion (Northern Ireland)"
+    divisions: ["div:l2267", "div:l2517", "div:l2518", "div:l2519"]
+    aye: 2
+    no: -2           # as the classifier already scored it; not softened
+    why_aye: "Voted to block the Northern Ireland abortion regulations"
+    why_no: "Voted against blocking the Northern Ireland abortion regulations"
+
+  # Lords regret motion on the 2022 regulations (it could not block them).
+  - match: "Abortion (Northern Ireland)"
+    divisions: ["div:l2840"]
+    aye: 1
+    no: -1
+    why_aye: "Voted to regret the Northern Ireland abortion regulations"
+    why_no: "Voted against regretting the Northern Ireland abortion regulations"
 
   - match: "Border Security, Asylum and Immigration Bill"
     aye: 0
@@ -73,21 +93,11 @@ overrides:
 # matter how good the rest of their record. A capped member keeps all their
 # positive evidence in the Comments column -- the cap only stops the sheet
 # calling them a strong ally, and the note says why.
-caps:
-  - match: "Abortion (Northern Ireland)"
-    direction: aye
-    ceiling: 1       # + at best, never ++
-    note: "CAPPED at + : voted for the Northern Ireland abortion regulations"
-  # Christopher, 12 Sept 2026: "no one who previously voted in favour of assisted
-  # suicide can be a ++". An Aye at any Commons stage of either Terminally Ill
-  # Adults Bill (2024 Second Reading, 2025 Third Reading, 2026 Second Reading)
-  # caps the member at + for good, however they voted since. The seven who moved
-  # to No on 11 Sept 2026 read as + with this note, not ++.
-  - match: "Terminally Ill Adults"
-    when_any: ["Second Reading", "Third Reading"]   # the Bill itself; an Aye on a report-stage amendment can be ours
-    direction: aye
-    ceiling: 1
-    note: "CAPPED at + : voted for the assisted suicide Bill at an earlier stage"
+caps: []
+  # (The 5 Aug 2026 cap at + for an Aye on the Northern Ireland abortion
+  # regulations is replaced by the AT MOST 0 rule under floors, 15 Nov 2026.)
+  # (The 12 Sept 2026 cap at + for an Aye on the Terminally Ill Adults Bill is
+  # replaced by the stricter assisted suicide rule under floors, 15 Nov 2026.)
 
 # Floors: one vote that fixes a member's placement, whatever else is on the
 # record. Stricter than a cap: it pins the column rather than limiting it.
@@ -101,6 +111,22 @@ floors:
     refs: ["div:c2058:aye", "div:c243:aye"]
     floor: -2
     note: "FIXED at -- : voted to decriminalise abortion"
+  # Chris, 15 Nov 2026: "If they voted for decrim or in favour of assisted
+  # suicide I made it clear that would put them at a -. That's a very recent
+  # negative marker and the worst vote on this issue either could have gone
+  # for. If they switched at Third Reading then that's a mixed vote and we
+  # should put them at 0 despite the change of heart." Readings of an assisted
+  # suicide Bill: Terminally Ill Adults Bill 2024 Second Reading c1877, 2025
+  # Third Reading c2071, 2026 Second Reading c2428; Assisted Dying (No. 2) Bill
+  # 2015 Second Reading h1591. Latest reading vote Aye: - at best (members
+  # already -- stay --), however the other votes count up. Aye at a reading,
+  # then No at a later one: 0. Report-stage amendments are not readings. This
+  # replaces the 12 Sept cap at + for those who switched.
+  - area: 2
+    readings: ["div:c1877", "div:c2071", "div:c2428", "div:h1591"]
+    floor: -1
+    note: "AT MOST - : voted for an assisted suicide Bill at a reading"
+    switch_note: "FIXED at 0 : voted for an assisted suicide Bill at a reading, then against it at a later one (a mixed vote, despite the change of heart)"
   # Chris, 23 Oct 2026: a member who voted against decriminalisation (No on
   # New Clause 1, division 2058) AND for the Abortion (Northern Ireland)
   # Regulations 2021 (Aye, division 1022) is a mixed record: 0, whatever
@@ -110,6 +136,20 @@ floors:
     refs_all: ["div:c2058:no", "div:c1022:aye"]
     floor: 0
     note: "FIXED at 0 : mixed record - voted against decriminalising abortion (NC1, 2025) but for the Northern Ireland abortion regulations (2021)"
+  # Chris, 15 Nov 2026, on whether a vote for the Northern Ireland abortion
+  # regulations should count like decriminalisation: "We can go slightly
+  # softer here and do a - or mixed but most champions or ++ will have
+  # rejected this." So: at most 0. A member whose votes already count to -
+  # stays -; anyone higher comes down to 0. Commons approvals 2020-2022 and
+  # the Lords approval (Aye), and the Lords motions to block them (No). The
+  # 2022 Lords regret motion is left out: voting against a regret motion is
+  # not a vote for the regulations.
+  - area: 1
+    refs: ["div:c798:aye", "div:c1022:aye", "div:c1324:aye", "div:l2268:aye",
+           "div:l2267:no", "div:l2517:no", "div:l2518:no", "div:l2519:no"]
+    floor: 0
+    at_most: true
+    note: "AT MOST 0 : voted for the Northern Ireland abortion regulations"
 
 # CHAMPIONS (Chris, 14 Nov 2026: "++ is a champion on an issue, they speak
 # out, they're on committees etc."). ++ needs every vote with us AND
