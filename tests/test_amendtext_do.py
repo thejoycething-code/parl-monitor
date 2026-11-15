@@ -120,6 +120,77 @@ class EarlierReadingTests(unittest.TestCase):
         self.assertTrue(d.AGENDA.search("Sometida a votación la propuesta de modificación al orden del día"))
 
 
+SAMPLES = os.path.join(ROOT, "tests", "fixtures", "do", "amendtext")
+
+
+def sample(name):
+    with open(os.path.join(SAMPLES, name), encoding="utf-8") as handle:
+        return handle.read()
+
+
+class ReadingsByProposerTests(unittest.TestCase):
+    """15 November 2026: 24 votes read 'no modification text before it'
+    (fixtures from the Mini, tests/fixtures/do/amendtext/README.txt)."""
+
+    def test_a_list_read_together_and_voted_last_first(self):
+        # Acta 234209, 18 July 2025: seven modifications read in one go
+        # ("Proponentes de la enmienda", plural and over two lines), then
+        # voted "al revés", one vote per proposer or pair of proposers.
+        v = {x["number"]: x for x in d.votes(sample("acta-133434-234209.txt"))}
+        first = lambda n: v[n]["amendments"][0]["text"]                  # noqa: E731
+        self.assertIn("Corregir la puntuación", first("008"))            # Pacheco, the last read
+        self.assertIn("Abogado general de la administración", first("009"))   # Cedeño and Wessin
+        self.assertIn("Artículo 101", first("010"))                      # Genao and Pacheco, second
+        self.assertIn("diez días", first("011"))                         # Pacheco, first
+        self.assertIn("Sesión de control", first("012"))                 # Genao and Pacheco, first
+        self.assertIn("acusación de juicio político", first("014"))      # Genao alone
+        self.assertEqual(v["007"]["amendments"], [])                     # Abreu's, quoted in the motion
+        self.assertTrue(v["007"]["quoted"].startswith("Agregar en el"))
+        self.assertTrue(all(len(v[n]["amendments"]) == 1 for n in ("008", "009", "010", "011", "012", "014")))
+
+    def test_a_tally_with_split_digits(self):
+        v = {x["number"]: x for x in d.votes(sample("acta-133434-234209.txt"))}
+        self.assertEqual((v["014"]["yes"], v["014"]["no"], v["014"]["present"]), (124, 0, 124))   # "1 24"
+        self.assertEqual(v["010"]["yes"], 111)                           # "PRE SENTES"
+
+    def test_names(self):
+        self.assertEqual(d.motion_names("Sometida a votación la propuesta de modificación presen tada por el "
+                                        "diputado preside nte Alfredo Pacheco Osoria, leída por Secretaría"),
+                         ("alfredopachecoosoria",))
+        self.assertEqual(d.motion_names(MOTION), ("amadoantoniodiazjimenez", "dharuellyleanydazacaraballo",
+                                                  "pedroantoniomartinezmoronta"))
+        self.assertEqual(d.names_of("D iputados Rogelio Alfonso Genao  Lanza y\nAlfredo Pacheco Osoria"),
+                         ("alfredopachecoosoria", "rogelioalfonsogenaolanza"))
+
+    def test_a_group_vote_takes_its_groups_readings(self):
+        v = {x["number"]: x for x in d.votes(sample("acta-133415-231834-extract.txt"))}
+        self.assertEqual([a["proposer"] for a in v["005"]["amendments"]],
+                         ["Eduviges María Bautista Gomera", "Francisco Rodolfo Villegas Pérez"])
+        # The 35th group's readings were made the day before: not in this acta.
+        self.assertEqual(v["002"]["amendments"], [])
+
+
+class QuotedTests(unittest.TestCase):
+    """Acta 235211 (Código Penal, 30 July 2025), excerpts."""
+
+    def setUp(self):
+        self.v = {}
+        for x in d.votes(sample("acta-133445-235211-excerpts.txt")):
+            self.v.setdefault(x["number"], x)
+
+    def test_the_words_straight_after_the_name(self):
+        self.assertTrue(self.v["009"]["quoted"].startswith("Artículo 251"))
+
+    def test_split_que_dice(self):
+        self.assertTrue([x for x in d.votes(sample("acta-133445-235211-excerpts.txt"))
+                         if x["number"] == "016" and x["yes"] == 142][0]["quoted"].startswith("Agregar un artículo"))
+
+    def test_read_by_the_president(self):
+        self.assertTrue(self.v["010"]["quoted"].endswith("artículos 41 y 42 de este Código"))
+        self.assertIn("Kinsberly Taveras", self.v["017"]["quoted"])
+        self.assertEqual(self.v["017"]["result"], "VOTACIÓN NO VÁLIDA")
+
+
 class FetchTests(unittest.TestCase):
     def setUp(self):
         self._pdf = d.pdf_pages_text

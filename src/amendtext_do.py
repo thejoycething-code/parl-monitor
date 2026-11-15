@@ -36,6 +36,19 @@ tallies the acta prints as "VOTACIÓN NO VÁLIDA" or in a form not parsed).
 The tallies are checked when both sides print them: a mismatch is a gap,
 never a text filed against the wrong vote.
 
+15 November 2026: 24 of 52 unread votes said "no modification text before
+it". The Secretaría often reads a whole list of enmiendas first, each closed
+by "Proponente(s) de la enmienda: <names>", and the president then votes
+them one by one, sometimes "al revés"; the motion names only the proposers
+("presentada por los diputados X y Y, leída por Secretaría"). A vote now
+takes the reading by exactly the proposers its motion names that no earlier
+vote took (votes(), _pick()). Two more ways a modification's words are
+printed: straight after the proposer's name ("presentada por el diputado X:
+“...”"), and inside the president's own statement when he read it himself
+("leída por el diputado presidente"; chair_reading()). pypdf's split
+digits ("1 24 DIPUTADOS") and words ("PRE SENTES", "q ue dice") are
+tolerated.
+
 PURPOSE: each modification's own words (what it adds, removes or replaces).
 Applied to do_divisions areas AND own_areas (the motion's own match, which
 places members), union only, as amendtext does everywhere.
@@ -70,16 +83,38 @@ PAGE_MARK = re.compile(r"\f?\[\[page \d+\]\]")
 HEADER = re.compile(r"^\s*(C[ÁA]MARA DE DIPUTADOS|ACTA NO\..*P[ÁA]GINA NO\..*|-\s*\d+\s*-|\|)\s*$")
 HEAD = re.compile(r"^Votaci[óo]n (\d{3})\s*$", re.M)
 RESULT = re.compile(
-    r"(?:result(?:[óo]|aron)\s*)?:\s*(APROBAD[OA]S?|RECHAZAD[OA]S?|VOTACI[ÓO]N\s+NO\s+V[ÁA]LIDA)[^.]*\.?\s*(.*?)"
-    r"(?:PRESENTES\s+PARA\s+ESTA\s+VOTACI[ÓO]N|VOTOS\s+EMITIDOS)\.?", re.S | re.I)
-COUNTS = re.compile(r"(\d+)\s+DIPUTADOS?\s+A\s+FAVOR(?:,\s*(\d+)\s+(?:DIPUTADOS?\s+)?EN\s+CONTRA)?\s+DE\s+(\d+)", re.I)
-ENMIENDA = re.compile(r"ENMIENDAS?\s*(?:\(S\))?\s*PRESENTADAS?\s*(?:\(S\))?\s*[:.]?(.*?)"
-                      r"Proponente de la enmienda:\s*([^\n”\"]+)", re.S)
+    r"(?:result(?:[óo]|aron)\s*)?:\s*(A\s*P\s*R\s*O\s*B\s*A\s*D\s*[OA]\s*S?|R\s*E\s*C\s*H\s*A\s*Z\s*A\s*D\s*[OA]\s*S?"
+    r"|V\s*O\s*T\s*A\s*C\s*I\s*[ÓO]\s*N\s+N\s*O\s+V\s*[ÁA]\s*L\s*I\s*D\s*A)[^.]*\.?\s*(.*?)"
+    r"(?:P\s*R\s*E\s*S\s*E\s*N\s*T\s*E\s*S\s+PARA\s+ESTA\s+VOTACI\s*[ÓO]\s*N|VOTOS\s+EMITIDOS)\.?", re.S | re.I)
+# pypdf splits digits too ("1 24 DIPUTADOS A FAVOR DE 124", acta 234209
+# votación 014, 18 July 2025): a count is up to three digits with single
+# spaces between them.
+_N = r"(\d(?:[ \n]?\d){0,2})"
+COUNTS = re.compile(_N + r"\s+DIPUTADOS?\s+A\s+FAVOR(?:,\s*" + _N + r"\s+(?:DIPUTADOS?\s+)?EN\s+CONTRA)?\s+DE\s+"
+                    + _N, re.I)
+# "ENMIENDA(S) PRESENTADA(S)", "ENMIENDA (S) PRESENTADA (S)" or "ENMIENDAS
+# PRESENTADAS:", closed by "Proponente(s) de la enmienda: <names>" in any
+# case; the names may run onto a second line and end at a quote, ".(sic)",
+# a full stop at the end of a line or a blank line (actas of June and July
+# 2025: the plural and capital forms were missed, so one block swallowed the
+# next and took its proposer).
+ENMIENDA = re.compile(r"ENMIENDAS?\s*(?:\(\s*S\s*\))?\s*PRESENTADAS?\s*(?:\(\s*S\s*\))?\s*[:.]?(.*?)"
+                      r"Proponentes?\s+de\s+la\s+enmienda\s*:\s*([^”\"]+?)\s*(?=[”\"]|\.\s*\(sic\)|\.[ \t]*\n|\n[ \t]*\n|$)",
+                      re.S | re.I)
 BILL = re.compile(r"\b(\d{5}-\d{4}-\d{4}-(?:CD|SEN))\b")
 # A single modification's words, quoted in the motion ("que dice: “...”" or
 # "que dice: ‘...’"), up to the result.
-QUOTED = re.compile(r"que\s*d\s*i\s*c\s*e\s*:\s*(.+?)\s*[,:]?\s*(?:result(?:[óo]|aron)|VOTACI[ÓO]N\s+NO\s+V|APROBAD|RECHAZAD)",
+# ... "que dice: “...”" ("q ue dice" as pypdf splits it), or the proposer's
+# name followed straight by the quoted words ("presentada por el diputado X:
+# “Artículo 251 ...”", acta 235211 votación 009, 30 July 2025).
+QUOTED = re.compile(r"(?:q\s*u\s*e\s*d\s*i\s*c\s*e\s*:|:(?=\s*[“\"‘]))\s*(.+?)\s*[,:]?\s*"
+                    r"(?:r\s*e\s*s\s*u\s*l\s*t\s*(?:[óo]|aron)|V\s*O\s*T\s*A\s*C\s*I\s*[ÓO]\s*N\s+N\s*O\s+V|A\s*P\s*R\s*O\s*B\s*A\s*D|R\s*E\s*C\s*H\s*A\s*Z\s*A\s*D)",
                     re.S | re.I)
+# A modification the president read out himself ("leída por el diputado
+# presidente"): its words are quoted inside his own statement just before
+# the vote, followed by its proposer's name ("... ’. Firma el colega Sadoky
+# Duarte", acta 235211 votación 010).
+BY_CHAIR = re.compile(r"(?i)l\s*e\s*[ií]\s*d\s*a\s+p\s*o\s*r\s+el\s+d\s*i\s*p\s*u\s*t\s*a\s*d\s*o\s+p\s*r\s*e\s*s\s*i\s*d\s*e\s*n\s*t\s*e")
 AGAIN = re.compile(r"(?i)por\s+(segunda|tercera|cuarta|quinta)\s+vez")
 
 
@@ -111,13 +146,17 @@ def squash(text):
 
 
 def blocks(text):
-    """The read-out modifications in a stretch of the acta: [{text, proposer, bill_refs}]."""
+    """The read-out modifications in a stretch of the acta: [{text, proposer,
+    names, bill_refs, group, start, end}] (start/end: offsets in the stretch)."""
     out = []
-    for e in ENMIENDA.finditer(text or ""):
+    text = text or ""
+    for e in ENMIENDA.finditer(text):
         words = one(e.group(1))
-        out.append({"text": words, "proposer": one(e.group(2)).rstrip(".”\" "),
+        proposer = one(e.group(2)).rstrip(".”\" ")
+        out.append({"text": words, "proposer": proposer, "names": names_of(proposer),
                     "bill_refs": sorted(set(BILL.findall(words))),
-                    "group": group_of((text or "")[max(0, e.start() - 500):e.start()])})
+                    "group": group_of(text[max(0, e.start() - 3000):e.end()]),
+                    "start": e.start(), "end": e.end()})
     return out
 
 
@@ -131,46 +170,165 @@ def group_of(text):
     return squash(got[-1]) if got else None
 
 
+_TITLE = re.compile(r"^(?:d\s*i\s*p\s*u\s*t\s*a\s*d\s*[oa]\s*s?\s+)?(?:p\s*r\s*e\s*s\s*i\s*d\s*e\s*n\s*t\s*[ea]\s+)?")
+
+
+def names_of(text):
+    """The squashed names in a list of proposers ('diputados A, B y C')."""
+    t = _TITLE.sub("", fold(text).replace("(sic)", "").strip(" .,:"))
+    parts = re.split(r",|\s+y\s+", t)
+    return tuple(sorted(n for n in (squash(_TITLE.sub("", p.strip())) for p in parts) if len(n) > 5))
+
+
+def _spaced(word):
+    return r"\s*".join(word)
+
+
+# The proposers a motion names: "presentada por el diputado presidente X",
+# "propuestas por los diputados X, Y y Z, respectivamente, a los informes",
+# up to what follows the names. Tolerates pypdf's broken words.
+_BY = re.compile(r"(?:" + _spaced("presentad") + "|" + _spaced("propuest") + r")\s*[oa]\s*s?\s*,?\s*(?:" + _spaced("leída") + r"[^,]*,\s*)?por\s+(?:el|la|los|las)\s+"
+                 + _spaced("diputad") + r"[oa]s?\s+(.+?)\s*(?:[,.:;]|\s" + _spaced("leíd") + r"|\s" + _spaced("que")
+                 + r"\s+" + _spaced("dice") + r"|\s" + _spaced("result") + r"|\sa\s+los\s+informes|\sal?\s+(?:proyecto|informe)"
+                 + r"|\sdel\s+proyecto|$)", re.S | re.I)
+
+
+def motion_names(motion):
+    """The squashed names of the proposers a vote's motion names, or ()."""
+    m = _BY.search(motion or "")
+    if not m:
+        return ()
+    rest = (motion or "")[m.start(1):]
+    # A list of three or more names is "A, B y C": take the commas that
+    # precede a capital up to the " y ", stopping at the first other comma.
+    stop = re.search(r"(?i),\s*(?:" + _spaced("leíd") + r"|" + _spaced("respectivamente") + r"|" + _spaced("que")
+                     + r"\s+" + _spaced("dice") + r"|" + _spaced("result") + r"|a\s+los\s+informes)|\s" + _spaced("leíd")
+                     + r"|\s" + _spaced("que") + r"\s+" + _spaced("dice") + r"|\s" + _spaced("result")
+                     + r"|\sa\s+los\s+informes|\sal?\s+(?:proyecto|informe)|\sdel\s+proyecto|[.:;]", rest)
+    seg = rest[:stop.start()] if stop else rest[:300]
+    return names_of(seg)
+
+
+_PUNTO = re.compile(r"(?m)^\s*PUNTO\s+NO\.?\s*\d")
+AL_REVES = re.compile(r"(?i)al\s+rev[ée]s|en\s+orden\s+inverso")
+
+
+def chair_reading(stretch, motion):
+    """The words the president read out for a modification, from his own
+    statement in the stretch before the vote, or None. The reading is the
+    last quoted passage before a mention of the proposer (first two words of
+    a name the motion gives); it starts at his statement's opening quote."""
+    m = _BY.search(motion or "")
+    if not m:
+        return None
+    parts = [p.split() for p in re.split(r",|\s+y\s+", _TITLE.sub("", fold(m.group(1))))]
+    keys = [squash(" ".join(p[:2])) for p in parts if len(p) >= 2]
+    if not keys:
+        return None
+    hits = [i for i in (_squashed_find(stretch, k) for k in keys) if i is not None]
+    if not hits:
+        return None
+    end = stretch.rfind("’", 0, min(hits))
+    if end < 0:
+        return None
+    start = stretch.rfind("“", 0, end)
+    words = one(stretch[start + 1 if start >= 0 else max(0, end - 6000):end])
+    return words[-6000:].strip(" ‘’“”\"") or None
+
+
+def _squashed_find(text, key):
+    """Where the squashed key last starts in the text, or None."""
+    chars = [(i, fold(c)) for i, c in enumerate(text) if not c.isspace()]
+    joined = "".join(c for _, c in chars)
+    j = joined.rfind(key)
+    if j < 0:
+        return None
+    pos = 0
+    for i, c in chars:                  # fold() keeps one character per letter
+        if pos >= j:
+            return i
+        pos += len(c)
+    return None
+
+
+def result_of(word):
+    """APROBADA(S), RECHAZADO(S)... or VOTACIÓN NO VÁLIDA, with pypdf's breaks out."""
+    w = re.sub(r"\s+", "", word.upper())
+    return "VOTACIÓN NO VÁLIDA" if w.startswith("VOTACI") else w
+
+
+def _pick(cands, body, until):
+    """One reading among several by the same proposers: the earliest not yet
+    voted, or the latest when the president put them "al revés" (acta
+    234209, 18 July 2025: seven modifications read, voted last first)."""
+    if len(cands) > 1 and AL_REVES.search(body[cands[0]["start"]:until]):
+        return cands[-1]
+    return cands[0]
+
+
 def votes(text):
     """Every vote in the acta's body, in order: {number, motion, result, yes,
-    no, present, amendments: [{text, proposer, bill_refs}], quoted}."""
+    no, present, amendments: [{text, proposer, bill_refs}], quoted}.
+
+    A vote's modifications, in order of preference:
+      * a group of resolutions' vote ("... al trigésimo quinto grupo"): every
+        reading for that group by the proposers the motion names;
+      * a motion that names its proposers: the reading by exactly those
+        proposers not yet voted (a list read out together and voted one by
+        one, in any order), else, for "X, Y y Z" read one by one, theirs;
+      * otherwise the readings between the previous vote and this one."""
     body = clean(text)
     heads = list(HEAD.finditer(body))
+    every = blocks(body)
+    used = set()
     out, prev_end = [], 0
     for i, h in enumerate(heads):
         nxt = heads[i + 1].start() if i + 1 < len(heads) else len(body)
         seg = body[h.end():nxt]
         r = RESULT.search(seg)
         motion = seg[:r.end()] if r else seg[:1500]
-        preamble = body[prev_end:h.start()]
-        amend = blocks(preamble)
-        if not amend and _MODS.search(seg[:600]):
-            # Read out earlier in the sitting ("Se leyó más temprano por
-            # Secretaría"): the blocks before this vote whose proposer the
-            # motion names, latest reading first.
-            said = squash(seg[:900])
-            named = [a for a in blocks(body[:h.start()]) if squash(a["proposer"]) and squash(a["proposer"]) in said]
-            grp = group_of(seg[:900])
-            if grp:                     # the reading for this vote's group of resolutions
-                named = [a for a in named if a["group"] == grp]
-            seen, amend = set(), []
-            for a in reversed(named):
-                if a["proposer"] not in seen:
-                    seen.add(a["proposer"])
-                    amend.insert(0, a)
+        before = [b for b in every if b["end"] <= h.start()]
+        preamble = [b for b in before if b["start"] >= prev_end]
+        named = motion_names(seg[:900]) if _MODS.search(seg[:600]) else ()
+        grp = group_of(seg[:900]) if named else None
+        amend = []
+        if grp:
+            amend = [b for b in before if b["group"] == grp and set(b["names"]) <= set(named)]
+        elif named:
+            punto = [m.start() for m in _PUNTO.finditer(body, 0, h.start())]
+            scope = [b for b in before if not punto or b["start"] >= punto[-1]] or before
+            exact = [b for b in scope if b["names"] == named and b["start"] not in used]
+            if exact:
+                amend = [_pick(exact, body, h.start())]
+            elif len(named) > 1:
+                amend = [b for b in preamble if b["names"] and set(b["names"]) <= set(named)]
+                if not amend:
+                    seen = {}
+                    for b in scope:
+                        if len(b["names"]) == 1 and b["names"][0] in named:
+                            seen[b["names"][0]] = b         # the latest reading of each
+                    amend = [seen[n] for n in named if n in seen]
+        else:
+            amend = preamble
+        used.update(b["start"] for b in amend)
         yes = no = present = None
         if r:
             c = COUNTS.search(r.group(0))
             if c:
-                yes, no, present = int(c.group(1)), int(c.group(2) or 0), int(c.group(3))
+                num = lambda g: int(re.sub(r"\s", "", g)) if g else 0      # noqa: E731
+                yes, no, present = num(c.group(1)), num(c.group(2)), num(c.group(3))
         q = QUOTED.search(motion)
         quoted = one(q.group(1)).strip("“”\"‘’' ") if q else None
         if not amend and not quoted and out and AGAIN.search(motion):
             # A vote taken again after a void one ("por segunda vez"): the
             # same modifications, read out once before the first attempt.
-            amend, quoted = out[-1]["amendments"], out[-1]["quoted"]
-        out.append({"number": h.group(1), "motion": one(motion), "result": r.group(1).upper() if r else None,
-                    "yes": yes, "no": no, "present": present, "amendments": amend,
+            out_amend, quoted = out[-1]["amendments"], out[-1]["quoted"]
+            amend = [dict(a, start=None) for a in out_amend] if out_amend else []
+        if not amend and not quoted and BY_CHAIR.search(motion):
+            quoted = chair_reading(body[prev_end:h.start()], motion)
+        out.append({"number": h.group(1), "motion": one(motion), "result": result_of(r.group(1)) if r else None,
+                    "yes": yes, "no": no, "present": present,
+                    "amendments": [{k: a[k] for k in ("text", "proposer", "bill_refs")} for a in amend],
                     "quoted": quoted})
         prev_end = h.end() + (r.end() if r else 0)
     return out
