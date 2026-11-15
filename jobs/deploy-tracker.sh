@@ -134,11 +134,14 @@ if [ -z "${GITHUB_ACTIONS:-}" ]; then
   git clean -q -fdx -- partner_site
 fi
 
-# The store as pulled, kept aside (Mini only; a clone costs no space on APFS).
+# The store as pulled, kept aside (Mini only; a clone costs no space on APFS,
+# but only on the store's own volume: since the SSD move, 15 November 2026,
+# ~/runner itself is on the internal disk, so the copy sits inside the
+# clone's .git, beside the store, never tracked).
 STORE=data/parl-monitor.db
 SNAP=
 if [ -z "${GITHUB_ACTIONS:-}" ] && [ -f "$STORE" ]; then
-  SNAP="$RUNNER/deploy-tracker.store"
+  SNAP="$(git rev-parse --absolute-git-dir)/deploy-tracker.store"
   rm -f "$SNAP"
   cp -c -p "$STORE" "$SNAP" 2>/dev/null || cp -p "$STORE" "$SNAP" || SNAP=
 fi

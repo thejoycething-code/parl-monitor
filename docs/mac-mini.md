@@ -1599,11 +1599,13 @@ venv path changes. Two macOS privacy rules decide this shape, both learnt on
   `/Library/Frameworks/Python.framework/Versions/3.14/bin/python3.14`. A
   TCC refusal shows in `log show --last 30m --predicate 'subsystem ==
   "com.apple.TCC"'` as `kTCCServiceSystemPolicyRemovableVolumes`.
-- A new top-level folder that `mini_run.sh` makes in `~/runner` lands on the
-  internal disk. The lane folders are therefore made on the SSD and linked
-  before the switch; a new kind of lane needs the same (`mkdir` on the SSD,
-  `ln -s` into `~/runner`), or its store clone becomes a full copy on the
-  internal disk.
+- A new top-level folder made in `~/runner` lands on the internal disk. So
+  `mini_run.sh` makes a new lane (judge, read-only, deploy, collect,
+  backfill) beside the writers' clone's target on the SSD and links it into
+  `~/runner` (15 November: `lane-deploy`, made before this, took 13 GB of
+  the internal disk). The deploy's pulled-store copy sits in its clone's
+  `.git`, beside the store. Anything else new goes on the SSD by hand
+  (`mkdir` there, `ln -s` into `~/runner`).
 - The lanes' disk floor (`MINI_COLLECT_MIN_FREE_GB`) and `tools/disk_check.py`
   measure the volume of `~/runner/parl-monitor` (the SSD), not of `~/runner`.
 
