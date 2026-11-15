@@ -204,7 +204,9 @@ if [ -z "${LOCK_SUFFIX:-}" ] && [ "${MINI_COLLECT:-1}" != 0 ] && [ -z "${JUDGE_P
    [ "$(cat "$LOCK/pid" 2>/dev/null)" != "$$" ] &&
    grep -qs '^# mini_run: collect-outside-lock' "$CLONE/jobs/$JOB.sh" \
      "$(cd "$(dirname "$0")/.." 2>/dev/null && pwd)/jobs/$JOB.sh"; then
-  free_kb=$(df -Pk "$RUNNER" 2>/dev/null | awk 'NR==2 {print $4}')
+  # The lanes live where the writers' clone does: on the SSD since 15
+  # November 2026, while ~/runner itself (and its logs) stays internal.
+  free_kb=$(df -Pk "$RUNNER/parl-monitor/." 2>/dev/null | awk 'NR==2 {print $4}')
   case "$free_kb" in ''|*[!0-9]*) free_kb=0 ;; esac
   free_gb=$(( free_kb / 1048576 ))
   if [ -z "${COLLECT_PHASE:-}" ] && [ "$free_gb" -lt "${MINI_COLLECT_MIN_FREE_GB:-15}" ]; then

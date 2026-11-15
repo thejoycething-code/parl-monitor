@@ -34,7 +34,16 @@ STAMP = os.path.join(RUNNER, "locks", "disk-alerted")
 EXTRA = ("~/.cache", "~/Library/Caches")
 
 
-def free_gb(path=RUNNER):
+def data_path(runner=RUNNER):
+    """Where the runner's data is: the writers' clone, through its link to
+    the SSD (15 November 2026: ~/runner stays an internal folder holding the
+    logs, and every other entry links to the SSD)."""
+    clone = os.path.join(runner, "parl-monitor")
+    return clone if os.path.exists(clone) else runner
+
+
+def free_gb(path=None):
+    path = path or data_path()
     try:
         usage = shutil.disk_usage(path if os.path.exists(path) else os.path.expanduser("~"))
     except OSError:
@@ -47,9 +56,11 @@ def biggest(runner=RUNNER, n=6, timeout=120):
     largest first. du's own errors (a file a job just removed) are ignored."""
     paths = []
     try:
-        paths = [os.path.join(runner, name) for name in sorted(os.listdir(runner))
-                 if os.path.isdir(os.path.join(runner, name))
-                 and not os.path.islink(os.path.join(runner, name))]
+        # A folder linked to the SSD is measured through its link (the
+        # trailing separator makes du follow it).
+        paths = [os.path.join(runner, name) + (os.sep if os.path.islink(os.path.join(runner, name)) else "")
+                 for name in sorted(os.listdir(runner))
+                 if os.path.isdir(os.path.join(runner, name))]
     except OSError:
         pass
     paths += [p for p in (os.path.expanduser(e) for e in EXTRA) if os.path.isdir(p)]
@@ -71,6 +82,7 @@ def biggest(runner=RUNNER, n=6, timeout=120):
 
 def short(path):
     home = os.path.expanduser("~")
+    path = path.rstrip(os.sep) or path
     return "~" + path[len(home):] if path.startswith(home + os.sep) else path
 
 

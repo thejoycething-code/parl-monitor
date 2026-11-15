@@ -30,6 +30,20 @@ class DiskCheckTests(unittest.TestCase):
             got = dc.biggest(runner, n=5)
         self.assertEqual([os.path.basename(p) for _gb, p in got], ["big", "small"])
 
+    def test_biggest_measures_folders_linked_to_the_ssd(self):
+        # 15 November 2026: ~/runner is internal, its folders link to the SSD.
+        ssd, runner = tempfile.mkdtemp(), tempfile.mkdtemp()
+        os.makedirs(os.path.join(ssd, "parl-monitor"))
+        with open(os.path.join(ssd, "parl-monitor", "f"), "wb") as h:
+            h.write(b"x" * 300000)
+        os.symlink(os.path.join(ssd, "parl-monitor"), os.path.join(runner, "parl-monitor"))
+        os.makedirs(os.path.join(runner, "logs"))
+        with mock.patch.object(dc, "EXTRA", ()):
+            got = dc.biggest(runner, n=5)
+        self.assertEqual(os.path.basename(dc.short(got[0][1])), "parl-monitor")
+        self.assertGreater(got[0][0], 0.0002)
+        self.assertEqual(dc.data_path(runner), os.path.join(runner, "parl-monitor"))
+
     def test_alert_only_under_the_floor_and_once_in_the_window(self):
         stamp = os.path.join(tempfile.mkdtemp(), "locks", "disk-alerted")
         sent = []
