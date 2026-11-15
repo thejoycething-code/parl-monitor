@@ -282,9 +282,22 @@ def add_members_elected(ctx, legislature, rows):
         "ON t.prov=m.prov AND t.member_key=m.member_key WHERE m.prov=? AND t.legislature=?",
         (PROV, legislature))}
     known = {k for (k,) in ctx.conn.execute("SELECT member_key FROM prov_members WHERE prov=?", (PROV,))}
+    # A reviewed other surname of a Member with a term here is that Member:
+    # the 34th's returns print "Jeanie Dendys", the past-members page "Jeanie
+    # McLean". Without this a second key "jeanie-dendys" (12 November 2026)
+    # made every "Dendys" in 180 divisions ambiguous.
+    seated = {k for (k,) in ctx.conn.execute(
+        "SELECT member_key FROM prov_member_terms WHERE prov=? AND legislature=?", (PROV, legislature))}
+    also = {a["surname"].lower(): str(a["member"]) for a in pn.load_other_surnames(PROV)
+            if str(a["member"]) in seated}
     added = 0
     for riding, name in rows:
         given, surname = _split_name(name)
+        if surname.lower() in also:
+            stale = slug(name)
+            if stale != also[surname.lower()]:      # a key an earlier read made
+                ps.replace_terms(ctx.conn, PROV, stale, [], "members-elected", legislature=legislature)
+            continue
         if surname.lower() in have:
             continue
         key = slug(name)
