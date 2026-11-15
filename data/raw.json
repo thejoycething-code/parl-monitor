@@ -3757,7 +3757,7 @@
       "sha256": "982b97f14e514ac79f35bc4b473a4bac557d58a496f05efb1ce895bdd0a47a0c"
     },
     "2026-11-15": {
-      "bytes": 35740826,
+      "bytes": 40202875,
       "feeds": [
         "bills",
         "ch-rollcalls",
@@ -3780,6 +3780,7 @@
         "legislation-gov-uk",
         "member-intel",
         "member-service",
+        "mx-rollcalls",
         "pl-agenda",
         "pl-chamber",
         "pl-govdocs",
@@ -3797,11 +3798,10 @@
         "whatson",
         "wms"
       ],
-      "files": 3194,
-      "parts": 8,
-      "published_by": "local",
-      "published_utc": "2026-11-15T09:59:31Z",
-      "sha256": "65542e3b8c8b3c2ff5eecfe294f80b3bd0a4134b92394da089fe6df8218cdeb6"
+      "files": 3981,
+      "published_by": "run 43702347796",
+      "published_utc": "2026-11-15T10:23:10Z",
+      "sha256": "9c003092694f392f275eee6a70bc31ef9626e912d79bcc7c736ef473a07f6566"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
