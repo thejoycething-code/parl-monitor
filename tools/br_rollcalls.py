@@ -482,14 +482,36 @@ def pull_camara_positions(conn, client, today, log=print, limit=None, budget=Non
         if not positions:
             # A vote the year file counts as nominal but the API holds no
             # position for: a hole in the source, said, and retried next run.
-            _gap(conn, today, "camara votos {0}: no positions returned".format(sid))
-            log("  [gap] camara votos {0}: no positions returned".format(sid))
+            # After HOLE_DAYS different days of the same answer it is marked
+            # 3 (a hole in the source) and no longer asked (15 November 2026:
+            # one such 2026 vote, 2160856-58, kept the history backfill's
+            # since-2010 period "partial" on every run, and so never done).
+            detail = "camara votos {0}: no positions returned".format(sid)
+            _gap(conn, today, detail)
+            seen = conn.execute("SELECT COUNT(DISTINCT edition) FROM gaps WHERE feed=? AND "
+                                "detail=?", (FEED, detail)).fetchone()[0]
+            if seen >= HOLE_DAYS and (date or "9999") < _days_ago(today, HOLE_AGE_DAYS):
+                conn.execute("UPDATE br_divisions SET positions_fetched=3 WHERE division_key=?",
+                             (dkey,))
+                conn.commit()
+                log("  camara votos {0}: no positions on {1} days; a hole in the source, not "
+                    "asked again".format(sid, seen))
+                continue
+            log("  [gap] " + detail)
             gaps += 1
             continue
         store_positions(conn, dkey, positions, date, "camara", today)
         conn.commit()
         done += 1
     return done, gaps
+
+
+HOLE_DAYS = 3        # days a nominal vote answered no positions before it is a hole
+HOLE_AGE_DAYS = 30   # and only once the vote is this old (late records still land)
+
+
+def _days_ago(today, days):
+    return (datetime.date.fromisoformat(today) - datetime.timedelta(days=days)).isoformat()
 
 
 def symbolic(conn, dkey):
