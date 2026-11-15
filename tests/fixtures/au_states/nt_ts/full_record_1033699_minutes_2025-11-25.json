@@ -1,0 +1,472 @@
+{
+    "success": true,
+    "total": 1,
+    "time": 76,
+    "request": {
+        "search": {
+            "handle": [
+                "https://hdl.handle.net/10070/1033699"
+            ],
+            "group": [
+                "0"
+            ]
+        }
+    },
+    "results": [
+        {
+            "id": "ts58614cf1-a15c-4b22-af5b-ea474b2b93ef",
+            "resume": [
+                2.4779673,
+                1764028800000
+            ],
+            "bitstreamname": "finalised - minutes of proceedings for meeting 39 on tuesday 25 november 2025.pdf",
+            "bitstreamuuid": "58614cf1-a15c-4b22-af5b-ea474b2b93ef",
+            "collection_list": [
+                "parliamentnt",
+                "parliamentary record",
+                "15th assembly 2024 -",
+                "minutes of proceedings for 15th assembly 2024 -"
+            ],
+            "date_available": "2025-11-17T04:15:31.000Z",
+            "date_type": 1,
+            "dc_relation_incollection": "['Minutes of Proceedings for 15th Assembly 2024 -']",
+            "dc_relation_incommunity": "['Parliamentary Record', 'ParliamentNT', '15th Assembly 2024 -']",
+            "dc_rights": "['Attribution International 4.0 (CC BY 4.0)']",
+            "dc_rights_code": "['CC BY 4.0']",
+            "dc_rights_holder": "['Legislative Assembly of the Northern Territory']",
+            "dc_title": "Minutes of Proceedings for Meeting 39 on Tuesday 25 November 2025",
+            "download": "ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/finalised - minutes of proceedings for meeting 39 on tuesday 25 november 2025.pdf",
+            "end_date": "2025-11-25T00:00:00.000Z",
+            "format": "application/pdf",
+            "handle": "https://hdl.handle.net/10070/1033699",
+            "hasaudio": false,
+            "hasepubdocument": false,
+            "hasjpegimage": false,
+            "haspdfdocument": true,
+            "hasthumbnail": true,
+            "hastiffimage": false,
+            "hasunknownfiletype": false,
+            "hasvideo": false,
+            "height": 595,
+            "identifier": "https://hdl.handle.net/10070/1018671",
+            "isparentrecord": false,
+            "jpegpath": "",
+            "language": "english",
+            "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/0.pdf",
+            "linktype": "pdf",
+            "metadata": "{\"Title\": [\"Minutes of Proceedings for Meeting 39 on Tuesday 25 November 2025\"], \"Other title\": [\"Parliamentary Record\"], \"Collection\": [\"Minutes of Proceedings for 15th Assembly 2024 -\", \"Parliamentary Record\", \"ParliamentNT\", \"15th Assembly 2024 -\"], \"Date\": [\"2025-11-25\"], \"Notes\": [\"Made available by the Legislative Assembly of the Northern Territory\"], \"Language\": [\"English\"], \"Subject\": [\"Minutes of Proceedings\"], \"Publisher name\": [\"Legislative Assembly of the Northern Territory\"], \"Place of publication\": [\"Darwin (NT)\"], \"File type\": [\"application/pdf\"], \"Use\": [\"Attribution International 4.0 (CC BY 4.0)\"], \"Copyright owner\": [\"Legislative Assembly of the Northern Territory\"], \"Parent handle\": [\"https://hdl.handle.net/10070/1018671\"]}",
+            "modified": "2026-11-03T08:34:38.000Z",
+            "name": "finalised - minutes of proceedings for meeting 39 on tuesday 25 november 2025",
+            "notes": "Made available by the Legislative Assembly of the Northern Territory",
+            "ntdl_type": "debate",
+            "oral_hist_file_no": 0.0,
+            "order": 0,
+            "parent_handle": "https://hdl.handle.net/10070/1018671",
+            "parent_id": "f335b267-c807-4f14-82d6-7eacd57d7346",
+            "pdfpath": "ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/finalised - minutes of proceedings for meeting 39 on tuesday 25 november 2025.pdf",
+            "pdfsize": "(6.91MB)",
+            "rights": "['Legislative Assembly of the Northern Territory', 'Attribution International 4.0 (CC BY 4.0)']",
+            "search_title": "Minutes of Proceedings for Meeting 39 on Tuesday 25 November 2025",
+            "source": {
+                "name": "parliament nt",
+                "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                "id": 5
+            },
+            "start_date": "2025-11-25T00:00:00.000Z",
+            "subjects": [
+                "minutes of proceedings"
+            ],
+            "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/0.jpg",
+            "thumbnailname": "Finalised - Minutes of Proceedings for Meeting 39 on Tuesday 25 November 2025.pdf.jpg",
+            "tiffpath": "",
+            "title": "Minutes of Proceedings for Meeting 39 on Tuesday 25 November 2025",
+            "upload": "2026-11-03T18:10:09",
+            "viewer": 1,
+            "width": 841,
+            "pages": [
+                {
+                    "id": "ts58614cf1-a15c-4b22-af5b-ea474b2b93ef_0",
+                    "order": 0,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/0.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/0.jpg"
+                },
+                {
+                    "id": "ts58614cf1-a15c-4b22-af5b-ea474b2b93ef_1",
+                    "order": 1,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/1.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/1.jpg"
+                },
+                {
+                    "id": "ts58614cf1-a15c-4b22-af5b-ea474b2b93ef_2",
+                    "order": 2,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/2.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/2.jpg"
+                },
+                {
+                    "id": "ts58614cf1-a15c-4b22-af5b-ea474b2b93ef_3",
+                    "order": 3,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/3.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/3.jpg"
+                },
+                {
+                    "id": "ts58614cf1-a15c-4b22-af5b-ea474b2b93ef_4",
+                    "order": 4,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/4.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/4.jpg"
+                },
+                {
+                    "id": "ts58614cf1-a15c-4b22-af5b-ea474b2b93ef_5",
+                    "order": 5,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/5.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/5.jpg"
+                },
+                {
+                    "id": "ts58614cf1-a15c-4b22-af5b-ea474b2b93ef_6",
+                    "order": 6,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/6.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/6.jpg"
+                },
+                {
+                    "id": "ts58614cf1-a15c-4b22-af5b-ea474b2b93ef_7",
+                    "order": 7,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/7.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/7.jpg"
+                },
+                {
+                    "id": "ts58614cf1-a15c-4b22-af5b-ea474b2b93ef_8",
+                    "order": 8,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/8.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/8.jpg"
+                },
+                {
+                    "id": "ts58614cf1-a15c-4b22-af5b-ea474b2b93ef_9",
+                    "order": 9,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/9.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/9.jpg"
+                },
+                {
+                    "id": "ts58614cf1-a15c-4b22-af5b-ea474b2b93ef_10",
+                    "order": 10,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/10.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/10.jpg"
+                },
+                {
+                    "id": "ts58614cf1-a15c-4b22-af5b-ea474b2b93ef_11",
+                    "order": 11,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/11.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/11.jpg"
+                }
+            ],
+            "related": [
+                {
+                    "id": "ts3ab5ed40-47a5-4a2b-b14c-2db45a7f55c7",
+                    "resume": [
+                        0.7217325,
+                        1613606400000
+                    ],
+                    "collection_list": [
+                        "parliamentary record",
+                        "14th assembly 2020 - 2024",
+                        "minutes of proceedings for 14th assembly 2020 - 2024",
+                        "14th assembly 2020 -14th assembly 2020 - 2024"
+                    ],
+                    "end_date": "2021-02-18T00:00:00.000Z",
+                    "handle": "https://hdl.handle.net/10070/823658",
+                    "hasaudio": false,
+                    "hasepubdocument": false,
+                    "hasjpegimage": false,
+                    "haspdfdocument": true,
+                    "hastiffimage": false,
+                    "hasvideo": false,
+                    "isparentrecord": false,
+                    "language": "english",
+                    "ntdl_type": "debate",
+                    "oral_hist_file_no": 0.0,
+                    "source": {
+                        "name": "parliament nt",
+                        "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                        "id": 5
+                    },
+                    "start_date": "2021-02-18T00:00:00.000Z",
+                    "subjects": [
+                        "minutes of proceedings"
+                    ],
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/5c7/3ab5ed40-47a5-4a2b-b14c-2db45a7f55c7/0.jpg",
+                    "title": "Minutes of Proceedings for Meeting 10 on Thursday 18 February 2021"
+                },
+                {
+                    "id": "tsc5578f6d-0ea3-4723-83d5-23e118b93b8d",
+                    "resume": [
+                        0.7217264,
+                        957916800000
+                    ],
+                    "collection_list": [
+                        "parliamentnt",
+                        "parliamentary record",
+                        "8th assembly 1997 - 2001",
+                        "minutes of proceedings for 8th assembly 1997 - 2001"
+                    ],
+                    "end_date": "2000-05-10T00:00:00.000Z",
+                    "handle": "https://hdl.handle.net/10070/419086",
+                    "hasaudio": false,
+                    "hasepubdocument": false,
+                    "hasjpegimage": false,
+                    "haspdfdocument": true,
+                    "hastiffimage": false,
+                    "hasvideo": false,
+                    "isparentrecord": false,
+                    "language": "english",
+                    "ntdl_type": "debate",
+                    "source": {
+                        "name": "parliament nt",
+                        "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                        "id": 5
+                    },
+                    "start_date": "2000-05-10T00:00:00.000Z",
+                    "subjects": [
+                        "minutes of proceedings"
+                    ],
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/b8d/c5578f6d-0ea3-4723-83d5-23e118b93b8d/0.jpg",
+                    "title": "Minutes of Proceedings Day 2 - Wednesday 10 May 2000"
+                },
+                {
+                    "id": "tsff584295-f5e1-47e7-82de-376100c04784",
+                    "resume": [
+                        0.72172624,
+                        1568678400000
+                    ],
+                    "collection_list": [
+                        "parliamentnt",
+                        "parliamentary record",
+                        "13th assembly 2016 - 2020",
+                        "minutes of proceedings for 13th assembly 2016 - 2020"
+                    ],
+                    "end_date": "2019-09-17T00:00:00.000Z",
+                    "handle": "https://hdl.handle.net/10070/805319",
+                    "hasaudio": false,
+                    "hasepubdocument": false,
+                    "hasjpegimage": false,
+                    "haspdfdocument": true,
+                    "hastiffimage": false,
+                    "hasvideo": false,
+                    "isparentrecord": false,
+                    "language": "english",
+                    "ntdl_type": "debate",
+                    "source": {
+                        "name": "parliament nt",
+                        "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                        "id": 5
+                    },
+                    "start_date": "2019-09-17T00:00:00.000Z",
+                    "subjects": [
+                        "minutes of proceedings"
+                    ],
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/784/ff584295-f5e1-47e7-82de-376100c04784/0.jpg",
+                    "title": "Minutes of Proceedings for Meeting 97 on Tuesday 17 September 2019"
+                },
+                {
+                    "id": "tsf7640eab-4fa3-4411-aff2-270b23d2cb7b",
+                    "resume": [
+                        0.7217255,
+                        1196121600000
+                    ],
+                    "collection_list": [
+                        "parliamentary record",
+                        "10th assembly 2005 - 2008",
+                        "minutes of proceedings for 10th assembly 2005 - 2008"
+                    ],
+                    "end_date": "2007-11-27T00:00:00.000Z",
+                    "handle": "https://hdl.handle.net/10070/422958",
+                    "hasaudio": false,
+                    "hasepubdocument": false,
+                    "hasjpegimage": false,
+                    "haspdfdocument": true,
+                    "hastiffimage": false,
+                    "hasvideo": false,
+                    "isparentrecord": false,
+                    "language": "english",
+                    "ntdl_type": "debate",
+                    "source": {
+                        "name": "parliament nt",
+                        "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                        "id": 5
+                    },
+                    "start_date": "2007-11-27T00:00:00.000Z",
+                    "subjects": [
+                        "minutes of proceedings"
+                    ],
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/b7b/f7640eab-4fa3-4411-aff2-270b23d2cb7b/0.jpg",
+                    "title": "Minutes of Proceedings Day 1 - Tuesday 27 November 2007"
+                },
+                {
+                    "id": "ts3eec3e2d-9107-4438-93f9-dbdc756baf20",
+                    "resume": [
+                        0.7217114,
+                        1250208000000
+                    ],
+                    "collection_list": [
+                        "parliamentnt",
+                        "parliamentary record",
+                        "minutes of proceedings for 11th assembly 2008 - 2012",
+                        "11th assembly 2008 - 2012"
+                    ],
+                    "end_date": "2009-08-14T00:00:00.000Z",
+                    "handle": "https://hdl.handle.net/10070/423480",
+                    "hasaudio": false,
+                    "hasepubdocument": false,
+                    "hasjpegimage": false,
+                    "haspdfdocument": true,
+                    "hastiffimage": false,
+                    "hasvideo": false,
+                    "isparentrecord": false,
+                    "language": "english",
+                    "ntdl_type": "debate",
+                    "source": {
+                        "name": "parliament nt",
+                        "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                        "id": 5
+                    },
+                    "start_date": "2009-08-14T00:00:00.000Z",
+                    "subjects": [
+                        "minutes of proceedings"
+                    ],
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/f20/3eec3e2d-9107-4438-93f9-dbdc756baf20/0.jpg",
+                    "title": "Minutes of Proceedings Day 2 - Friday 14 August 2009"
+                },
+                {
+                    "id": "ts18c8a59b-ea82-4bef-adab-4601a270de6e",
+                    "resume": [
+                        0.7217063,
+                        794102400000
+                    ],
+                    "collection_list": [
+                        "parliamentnt",
+                        "7th assembly 1994 - 1997",
+                        "parliamentary record",
+                        "minutes of proceedings for 7th assembly 1994 - 1997"
+                    ],
+                    "end_date": "1995-03-02T00:00:00.000Z",
+                    "handle": "https://hdl.handle.net/10070/413160",
+                    "hasaudio": false,
+                    "hasepubdocument": false,
+                    "hasjpegimage": false,
+                    "haspdfdocument": true,
+                    "hastiffimage": false,
+                    "hasvideo": false,
+                    "isparentrecord": false,
+                    "language": "english",
+                    "ntdl_type": "debate",
+                    "source": {
+                        "name": "parliament nt",
+                        "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                        "id": 5
+                    },
+                    "start_date": "1995-03-02T00:00:00.000Z",
+                    "subjects": [
+                        "minutes of proceedings"
+                    ],
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/e6e/18c8a59b-ea82-4bef-adab-4601a270de6e/0.jpg",
+                    "title": "Minutes of Proceedings Day 3 - Thursday 2 March 1995"
+                }
+            ],
+            "all": [
+                {
+                    "id": "ts58614cf1-a15c-4b22-af5b-ea474b2b93ef_0",
+                    "order": 0,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/0.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/0.jpg"
+                },
+                {
+                    "id": "ts58614cf1-a15c-4b22-af5b-ea474b2b93ef_1",
+                    "order": 1,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/1.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/1.jpg"
+                },
+                {
+                    "id": "ts58614cf1-a15c-4b22-af5b-ea474b2b93ef_2",
+                    "order": 2,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/2.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/2.jpg"
+                },
+                {
+                    "id": "ts58614cf1-a15c-4b22-af5b-ea474b2b93ef_3",
+                    "order": 3,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/3.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/3.jpg"
+                },
+                {
+                    "id": "ts58614cf1-a15c-4b22-af5b-ea474b2b93ef_4",
+                    "order": 4,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/4.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/4.jpg"
+                },
+                {
+                    "id": "ts58614cf1-a15c-4b22-af5b-ea474b2b93ef_5",
+                    "order": 5,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/5.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/5.jpg"
+                },
+                {
+                    "id": "ts58614cf1-a15c-4b22-af5b-ea474b2b93ef_6",
+                    "order": 6,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/6.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/6.jpg"
+                },
+                {
+                    "id": "ts58614cf1-a15c-4b22-af5b-ea474b2b93ef_7",
+                    "order": 7,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/7.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/7.jpg"
+                },
+                {
+                    "id": "ts58614cf1-a15c-4b22-af5b-ea474b2b93ef_8",
+                    "order": 8,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/8.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/8.jpg"
+                },
+                {
+                    "id": "ts58614cf1-a15c-4b22-af5b-ea474b2b93ef_9",
+                    "order": 9,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/9.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/9.jpg"
+                },
+                {
+                    "id": "ts58614cf1-a15c-4b22-af5b-ea474b2b93ef_10",
+                    "order": 10,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/10.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/10.jpg"
+                },
+                {
+                    "id": "ts58614cf1-a15c-4b22-af5b-ea474b2b93ef_11",
+                    "order": 11,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/11.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3ef/58614cf1-a15c-4b22-af5b-ea474b2b93ef/11.jpg"
+                }
+            ]
+        }
+    ],
+    "facets": {
+        "date": {
+            "2000-2026": 1
+        },
+        "source": {
+            "parliament nt": 1
+        },
+        "subject": {
+            "minutes of proceedings": 1
+        },
+        "language": {
+            "english": 1
+        },
+        "ntdl_type": {
+            "debate": 1
+        },
+        "collection": {
+            "15th assembly 2024 -": 1,
+            "minutes of proceedings for 15th assembly 2024 -": 1,
+            "parliamentary record": 1,
+            "parliamentnt": 1
+        }
+    },
+    "related_items": null
+}

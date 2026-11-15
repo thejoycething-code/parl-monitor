@@ -1,0 +1,1858 @@
+{
+    "success": true,
+    "total": 1,
+    "time": 141,
+    "request": {
+        "search": {
+            "handle": [
+                "https://hdl.handle.net/10070/1033728"
+            ],
+            "group": [
+                "0"
+            ]
+        }
+    },
+    "results": [
+        {
+            "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4",
+            "resume": [
+                2.477814,
+                1764028800000
+            ],
+            "bitstreamname": "debates and questions - 25 november 2025.pdf",
+            "bitstreamuuid": "7844eac4-52be-454a-98a5-252c2d5463d4",
+            "collection_list": [
+                "parliamentnt",
+                "parliamentary record",
+                "15th assembly 2024 -",
+                "debates and questions for 15th assembly 2024 -"
+            ],
+            "date_available": "2025-11-24T23:37:00.000Z",
+            "date_type": 1,
+            "dc_relation_incollection": "['Debates and Questions for 15th Assembly 2024 -']",
+            "dc_relation_incommunity": "['Parliamentary Record', 'ParliamentNT', '15th Assembly 2024 -']",
+            "dc_rights": "['Attribution International 4.0 (CC BY 4.0)']",
+            "dc_rights_code": "['CC BY 4.0']",
+            "dc_rights_holder": "['Legislative Assembly of the Northern Territory']",
+            "dc_rights_license": "['https://creativecommons.org/licenses/by/4.0/']",
+            "dc_title": "Debates and Questions - Day 1 - 25 November 2025",
+            "download": "ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/debates and questions - 25 november 2025.pdf",
+            "end_date": "2025-11-25T00:00:00.000Z",
+            "format": "application/pdf",
+            "handle": "https://hdl.handle.net/10070/1033728",
+            "hasaudio": false,
+            "hasepubdocument": false,
+            "hasjpegimage": false,
+            "haspdfdocument": true,
+            "hasthumbnail": true,
+            "hastiffimage": false,
+            "hasunknownfiletype": false,
+            "hasvideo": false,
+            "height": 841,
+            "identifier": "https://hdl.handle.net/10070/1019322",
+            "isparentrecord": false,
+            "jpegpath": "",
+            "language": "english",
+            "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/0.pdf",
+            "linktype": "pdf",
+            "metadata": "{\"Title\": [\"Debates and Questions - Day 1 - 25 November 2025\"], \"Other title\": [\"Parliamentary Record 11\"], \"Collection\": [\"Debates and Questions for 15th Assembly 2024 -\", \"Parliamentary Record\", \"ParliamentNT\", \"15th Assembly 2024 -\"], \"Date\": [\"2025-11-25\"], \"Notes\": [\"Made available by the Legislative Assembly of the Northern Territory\"], \"Language\": [\"English\"], \"Subject\": [\"Debates and Questions\"], \"Publisher name\": [\"Legislative Assembly of the Northern Territory\"], \"Place of publication\": [\"Darwin\"], \"File type\": [\"application/pdf\"], \"Use\": [\"Attribution International 4.0 (CC BY 4.0)\"], \"Copyright owner\": [\"Legislative Assembly of the Northern Territory\"], \"License\": [\"https://creativecommons.org/licenses/by/4.0/\"], \"Parent handle\": [\"https://hdl.handle.net/10070/1019322\"]}",
+            "modified": "2026-11-03T06:26:57.000Z",
+            "name": "debates and questions - 25 november 2025",
+            "notes": "Made available by the Legislative Assembly of the Northern Territory",
+            "ntdl_type": "debate",
+            "oral_hist_file_no": 0.0,
+            "order": 0,
+            "parent_handle": "https://hdl.handle.net/10070/1019322",
+            "parent_id": "667b49f0-e181-4643-a0ce-730c7314df9b",
+            "pdfpath": "ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/debates and questions - 25 november 2025.pdf",
+            "pdfsize": "(1.9MB)",
+            "rights": "['Attribution International 4.0 (CC BY 4.0)', 'https://creativecommons.org/licenses/by/4.0/', 'Legislative Assembly of the Northern Territory']",
+            "search_title": "Parliamentary Record 11",
+            "source": {
+                "name": "parliament nt",
+                "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                "id": 5
+            },
+            "start_date": "2025-11-25T00:00:00.000Z",
+            "subjects": [
+                "debates and questions"
+            ],
+            "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/0.jpg",
+            "thumbnailname": "Debates and Questions - 25 November 2025.pdf.jpg",
+            "tiffpath": "",
+            "title": "Debates and Questions - Day 1 - 25 November 2025",
+            "upload": "2026-11-03T16:10:27",
+            "viewer": 1,
+            "width": 595,
+            "pages": [
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_0",
+                    "order": 0,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/0.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/0.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_1",
+                    "order": 1,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/1.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/1.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_2",
+                    "order": 2,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/2.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/2.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_3",
+                    "order": 3,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/3.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/3.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_4",
+                    "order": 4,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/4.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/4.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_5",
+                    "order": 5,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/5.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/5.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_6",
+                    "order": 6,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/6.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/6.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_7",
+                    "order": 7,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/7.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/7.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_8",
+                    "order": 8,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/8.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/8.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_9",
+                    "order": 9,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/9.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/9.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_10",
+                    "order": 10,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/10.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/10.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_11",
+                    "order": 11,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/11.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/11.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_12",
+                    "order": 12,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/12.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/12.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_13",
+                    "order": 13,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/13.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/13.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_14",
+                    "order": 14,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/14.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/14.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_15",
+                    "order": 15,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/15.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/15.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_16",
+                    "order": 16,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/16.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/16.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_17",
+                    "order": 17,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/17.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/17.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_18",
+                    "order": 18,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/18.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/18.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_19",
+                    "order": 19,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/19.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/19.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_20",
+                    "order": 20,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/20.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/20.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_21",
+                    "order": 21,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/21.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/21.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_22",
+                    "order": 22,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/22.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/22.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_23",
+                    "order": 23,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/23.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/23.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_24",
+                    "order": 24,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/24.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/24.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_25",
+                    "order": 25,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/25.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/25.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_26",
+                    "order": 26,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/26.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/26.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_27",
+                    "order": 27,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/27.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/27.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_28",
+                    "order": 28,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/28.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/28.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_29",
+                    "order": 29,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/29.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/29.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_30",
+                    "order": 30,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/30.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/30.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_31",
+                    "order": 31,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/31.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/31.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_32",
+                    "order": 32,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/32.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/32.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_33",
+                    "order": 33,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/33.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/33.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_34",
+                    "order": 34,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/34.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/34.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_35",
+                    "order": 35,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/35.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/35.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_36",
+                    "order": 36,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/36.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/36.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_37",
+                    "order": 37,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/37.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/37.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_38",
+                    "order": 38,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/38.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/38.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_39",
+                    "order": 39,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/39.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/39.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_40",
+                    "order": 40,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/40.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/40.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_41",
+                    "order": 41,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/41.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/41.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_42",
+                    "order": 42,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/42.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/42.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_43",
+                    "order": 43,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/43.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/43.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_44",
+                    "order": 44,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/44.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/44.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_45",
+                    "order": 45,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/45.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/45.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_46",
+                    "order": 46,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/46.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/46.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_47",
+                    "order": 47,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/47.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/47.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_48",
+                    "order": 48,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/48.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/48.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_49",
+                    "order": 49,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/49.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/49.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_50",
+                    "order": 50,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/50.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/50.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_51",
+                    "order": 51,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/51.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/51.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_52",
+                    "order": 52,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/52.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/52.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_53",
+                    "order": 53,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/53.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/53.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_54",
+                    "order": 54,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/54.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/54.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_55",
+                    "order": 55,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/55.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/55.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_56",
+                    "order": 56,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/56.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/56.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_57",
+                    "order": 57,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/57.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/57.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_58",
+                    "order": 58,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/58.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/58.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_59",
+                    "order": 59,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/59.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/59.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_60",
+                    "order": 60,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/60.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/60.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_61",
+                    "order": 61,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/61.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/61.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_62",
+                    "order": 62,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/62.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/62.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_63",
+                    "order": 63,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/63.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/63.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_64",
+                    "order": 64,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/64.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/64.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_65",
+                    "order": 65,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/65.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/65.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_66",
+                    "order": 66,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/66.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/66.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_67",
+                    "order": 67,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/67.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/67.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_68",
+                    "order": 68,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/68.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/68.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_69",
+                    "order": 69,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/69.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/69.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_70",
+                    "order": 70,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/70.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/70.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_71",
+                    "order": 71,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/71.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/71.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_72",
+                    "order": 72,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/72.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/72.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_73",
+                    "order": 73,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/73.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/73.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_74",
+                    "order": 74,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/74.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/74.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_75",
+                    "order": 75,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/75.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/75.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_76",
+                    "order": 76,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/76.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/76.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_77",
+                    "order": 77,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/77.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/77.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_78",
+                    "order": 78,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/78.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/78.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_79",
+                    "order": 79,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/79.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/79.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_80",
+                    "order": 80,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/80.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/80.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_81",
+                    "order": 81,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/81.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/81.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_82",
+                    "order": 82,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/82.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/82.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_83",
+                    "order": 83,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/83.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/83.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_84",
+                    "order": 84,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/84.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/84.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_85",
+                    "order": 85,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/85.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/85.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_86",
+                    "order": 86,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/86.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/86.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_87",
+                    "order": 87,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/87.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/87.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_88",
+                    "order": 88,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/88.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/88.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_89",
+                    "order": 89,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/89.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/89.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_90",
+                    "order": 90,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/90.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/90.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_91",
+                    "order": 91,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/91.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/91.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_92",
+                    "order": 92,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/92.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/92.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_93",
+                    "order": 93,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/93.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/93.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_94",
+                    "order": 94,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/94.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/94.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_95",
+                    "order": 95,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/95.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/95.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_96",
+                    "order": 96,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/96.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/96.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_97",
+                    "order": 97,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/97.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/97.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_98",
+                    "order": 98,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/98.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/98.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_99",
+                    "order": 99,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/99.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/99.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_100",
+                    "order": 100,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/100.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/100.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_101",
+                    "order": 101,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/101.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/101.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_102",
+                    "order": 102,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/102.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/102.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_103",
+                    "order": 103,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/103.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/103.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_104",
+                    "order": 104,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/104.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/104.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_105",
+                    "order": 105,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/105.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/105.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_106",
+                    "order": 106,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/106.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/106.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_107",
+                    "order": 107,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/107.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/107.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_108",
+                    "order": 108,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/108.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/108.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_109",
+                    "order": 109,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/109.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/109.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_110",
+                    "order": 110,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/110.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/110.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_111",
+                    "order": 111,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/111.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/111.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_112",
+                    "order": 112,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/112.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/112.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_113",
+                    "order": 113,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/113.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/113.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_114",
+                    "order": 114,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/114.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/114.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_115",
+                    "order": 115,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/115.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/115.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_116",
+                    "order": 116,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/116.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/116.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_117",
+                    "order": 117,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/117.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/117.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_118",
+                    "order": 118,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/118.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/118.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_119",
+                    "order": 119,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/119.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/119.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_120",
+                    "order": 120,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/120.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/120.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_121",
+                    "order": 121,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/121.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/121.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_122",
+                    "order": 122,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/122.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/122.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_123",
+                    "order": 123,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/123.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/123.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_124",
+                    "order": 124,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/124.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/124.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_125",
+                    "order": 125,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/125.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/125.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_126",
+                    "order": 126,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/126.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/126.jpg"
+                }
+            ],
+            "related": [
+                {
+                    "id": "tsdc745c72-8a94-4168-b0c3-57e56b4e43b5",
+                    "resume": [
+                        0.72173405,
+                        1753833600000
+                    ],
+                    "collection_list": [
+                        "debates and questions for 15th assembly 2024 -",
+                        "15th assembly 2024 -",
+                        "parliamentary record",
+                        "parliamentnt"
+                    ],
+                    "end_date": "2025-07-30T00:00:00.000Z",
+                    "handle": "https://hdl.handle.net/10070/1017504",
+                    "hasaudio": false,
+                    "hasepubdocument": false,
+                    "hasjpegimage": false,
+                    "haspdfdocument": true,
+                    "hastiffimage": false,
+                    "hasvideo": false,
+                    "isparentrecord": false,
+                    "language": "english",
+                    "ntdl_type": "debate",
+                    "oral_hist_file_no": 0.0,
+                    "source": {
+                        "name": "parliament nt",
+                        "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                        "id": 5
+                    },
+                    "start_date": "2025-07-30T00:00:00.000Z",
+                    "subjects": [
+                        "debates and questions"
+                    ],
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3b5/dc745c72-8a94-4168-b0c3-57e56b4e43b5/0.jpg",
+                    "title": "Debates and Questions - Day 2 - 30 July 2025"
+                },
+                {
+                    "id": "ts14163174-df2e-4eca-b7fa-cc7133a8cecb",
+                    "resume": [
+                        0.7217324,
+                        1571270400000
+                    ],
+                    "collection_list": [
+                        "parliamentnt",
+                        "parliamentary record",
+                        "13th assembly 2016 - 2020",
+                        "debates and questions for 13th assembly 2019 - 2020"
+                    ],
+                    "end_date": "2019-10-17T00:00:00.000Z",
+                    "handle": "https://hdl.handle.net/10070/799054",
+                    "hasaudio": false,
+                    "hasepubdocument": false,
+                    "hasjpegimage": false,
+                    "haspdfdocument": true,
+                    "hastiffimage": false,
+                    "hasvideo": false,
+                    "isparentrecord": false,
+                    "language": "english",
+                    "ntdl_type": "debate",
+                    "source": {
+                        "name": "parliament nt",
+                        "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                        "id": 5
+                    },
+                    "start_date": "2019-10-17T00:00:00.000Z",
+                    "subjects": [
+                        "debates and questions"
+                    ],
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/ecb/14163174-df2e-4eca-b7fa-cc7133a8cecb/0.jpg",
+                    "title": "Debates and Questions - Day 3 - 17 October 2019"
+                },
+                {
+                    "id": "ts82345a18-4bc2-4e4e-b291-8182606570de",
+                    "resume": [
+                        0.72169095,
+                        1684281600000
+                    ],
+                    "collection_list": [
+                        "parliamentary record",
+                        "14th assembly 2020 - 2024",
+                        "debates and questions for 14th assembly 2020 - 2024",
+                        "14th assembly 2020 -14th assembly 2020 - 2024"
+                    ],
+                    "end_date": "2023-05-17T00:00:00.000Z",
+                    "handle": "https://hdl.handle.net/10070/930771",
+                    "hasaudio": false,
+                    "hasepubdocument": false,
+                    "hasjpegimage": false,
+                    "haspdfdocument": true,
+                    "hastiffimage": false,
+                    "hasvideo": false,
+                    "isparentrecord": false,
+                    "language": "english",
+                    "ntdl_type": "debate",
+                    "oral_hist_file_no": 0.0,
+                    "source": {
+                        "name": "parliament nt",
+                        "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                        "id": 5
+                    },
+                    "start_date": "2023-05-17T00:00:00.000Z",
+                    "subjects": [
+                        "debates and questions"
+                    ],
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/0de/82345a18-4bc2-4e4e-b291-8182606570de/0.jpg",
+                    "title": "Debates and Questions - Day 5 - 17 May 2023"
+                },
+                {
+                    "id": "ts76ef8092-69a3-438e-bfd9-1697c59e76ff",
+                    "resume": [
+                        0.7216738,
+                        1669075200000
+                    ],
+                    "collection_list": [
+                        "parliamentnt",
+                        "parliamentary record",
+                        "debates and questions for 14th assembly 2020 - 2024",
+                        "14th assembly 2020 -14th assembly 2020 - 2024"
+                    ],
+                    "end_date": "2022-11-22T00:00:00.000Z",
+                    "handle": "https://hdl.handle.net/10070/919031",
+                    "hasaudio": false,
+                    "hasepubdocument": false,
+                    "hasjpegimage": false,
+                    "haspdfdocument": true,
+                    "hastiffimage": false,
+                    "hasvideo": false,
+                    "isparentrecord": false,
+                    "language": "english",
+                    "ntdl_type": "debate",
+                    "oral_hist_file_no": 0.0,
+                    "source": {
+                        "name": "parliament nt",
+                        "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                        "id": 5
+                    },
+                    "start_date": "2022-11-22T00:00:00.000Z",
+                    "subjects": [
+                        "debates and questions"
+                    ],
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/6ff/76ef8092-69a3-438e-bfd9-1697c59e76ff/0.jpg",
+                    "title": "Debates and Questions - Day 1 - 22 November 2022"
+                },
+                {
+                    "id": "ts055dd27f-0c9d-41f7-9974-4bbc66de3f9c",
+                    "resume": [
+                        0.72165376,
+                        1742256000000
+                    ],
+                    "collection_list": [
+                        "debates and questions for 15th assembly 2024 -",
+                        "15th assembly 2024 -",
+                        "parliamentary record",
+                        "parliamentnt"
+                    ],
+                    "end_date": "2025-03-18T00:00:00.000Z",
+                    "handle": "https://hdl.handle.net/10070/1002682",
+                    "hasaudio": false,
+                    "hasepubdocument": false,
+                    "hasjpegimage": false,
+                    "haspdfdocument": true,
+                    "hastiffimage": false,
+                    "hasvideo": false,
+                    "isparentrecord": false,
+                    "language": "english",
+                    "ntdl_type": "debate",
+                    "oral_hist_file_no": 0.0,
+                    "source": {
+                        "name": "parliament nt",
+                        "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                        "id": 5
+                    },
+                    "start_date": "2025-03-18T00:00:00.000Z",
+                    "subjects": [
+                        "debates and questions"
+                    ],
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/f9c/055dd27f-0c9d-41f7-9974-4bbc66de3f9c/0.jpg",
+                    "title": "Debates and Questions - Day 1 - 18 March 2025"
+                },
+                {
+                    "id": "ts22a2b6c6-8a20-46a4-8c6a-1d7331ea2ba4",
+                    "resume": [
+                        0.7216336,
+                        1778112000000
+                    ],
+                    "collection_list": [
+                        "parliamentnt",
+                        "parliamentary record",
+                        "15th assembly 2024 -",
+                        "debates and questions for 15th assembly 2024 -"
+                    ],
+                    "end_date": "2026-05-07T00:00:00.000Z",
+                    "handle": "https://hdl.handle.net/10070/1048775",
+                    "hasaudio": false,
+                    "hasepubdocument": false,
+                    "hasjpegimage": false,
+                    "haspdfdocument": true,
+                    "hastiffimage": false,
+                    "hasvideo": false,
+                    "isparentrecord": false,
+                    "language": "english",
+                    "ntdl_type": "debate",
+                    "oral_hist_file_no": 0.0,
+                    "source": {
+                        "name": "parliament nt",
+                        "brand": "https://ntdl-territorystories.s3.amazonaws.com/brand/legislativeassembly.png",
+                        "id": 5
+                    },
+                    "start_date": "2026-05-07T00:00:00.000Z",
+                    "subjects": [
+                        "debates and questions"
+                    ],
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/ba4/22a2b6c6-8a20-46a4-8c6a-1d7331ea2ba4/0.jpg",
+                    "title": "Debates and Questions - Day 3 - 7 May 2026"
+                }
+            ],
+            "all": [
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_0",
+                    "order": 0,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/0.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/0.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_1",
+                    "order": 1,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/1.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/1.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_2",
+                    "order": 2,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/2.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/2.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_3",
+                    "order": 3,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/3.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/3.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_4",
+                    "order": 4,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/4.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/4.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_5",
+                    "order": 5,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/5.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/5.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_6",
+                    "order": 6,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/6.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/6.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_7",
+                    "order": 7,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/7.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/7.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_8",
+                    "order": 8,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/8.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/8.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_9",
+                    "order": 9,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/9.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/9.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_10",
+                    "order": 10,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/10.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/10.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_11",
+                    "order": 11,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/11.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/11.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_12",
+                    "order": 12,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/12.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/12.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_13",
+                    "order": 13,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/13.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/13.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_14",
+                    "order": 14,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/14.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/14.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_15",
+                    "order": 15,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/15.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/15.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_16",
+                    "order": 16,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/16.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/16.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_17",
+                    "order": 17,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/17.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/17.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_18",
+                    "order": 18,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/18.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/18.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_19",
+                    "order": 19,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/19.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/19.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_20",
+                    "order": 20,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/20.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/20.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_21",
+                    "order": 21,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/21.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/21.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_22",
+                    "order": 22,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/22.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/22.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_23",
+                    "order": 23,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/23.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/23.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_24",
+                    "order": 24,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/24.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/24.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_25",
+                    "order": 25,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/25.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/25.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_26",
+                    "order": 26,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/26.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/26.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_27",
+                    "order": 27,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/27.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/27.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_28",
+                    "order": 28,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/28.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/28.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_29",
+                    "order": 29,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/29.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/29.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_30",
+                    "order": 30,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/30.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/30.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_31",
+                    "order": 31,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/31.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/31.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_32",
+                    "order": 32,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/32.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/32.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_33",
+                    "order": 33,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/33.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/33.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_34",
+                    "order": 34,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/34.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/34.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_35",
+                    "order": 35,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/35.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/35.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_36",
+                    "order": 36,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/36.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/36.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_37",
+                    "order": 37,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/37.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/37.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_38",
+                    "order": 38,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/38.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/38.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_39",
+                    "order": 39,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/39.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/39.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_40",
+                    "order": 40,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/40.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/40.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_41",
+                    "order": 41,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/41.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/41.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_42",
+                    "order": 42,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/42.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/42.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_43",
+                    "order": 43,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/43.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/43.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_44",
+                    "order": 44,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/44.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/44.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_45",
+                    "order": 45,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/45.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/45.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_46",
+                    "order": 46,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/46.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/46.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_47",
+                    "order": 47,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/47.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/47.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_48",
+                    "order": 48,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/48.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/48.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_49",
+                    "order": 49,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/49.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/49.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_50",
+                    "order": 50,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/50.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/50.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_51",
+                    "order": 51,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/51.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/51.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_52",
+                    "order": 52,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/52.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/52.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_53",
+                    "order": 53,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/53.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/53.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_54",
+                    "order": 54,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/54.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/54.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_55",
+                    "order": 55,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/55.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/55.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_56",
+                    "order": 56,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/56.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/56.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_57",
+                    "order": 57,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/57.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/57.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_58",
+                    "order": 58,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/58.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/58.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_59",
+                    "order": 59,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/59.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/59.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_60",
+                    "order": 60,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/60.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/60.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_61",
+                    "order": 61,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/61.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/61.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_62",
+                    "order": 62,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/62.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/62.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_63",
+                    "order": 63,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/63.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/63.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_64",
+                    "order": 64,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/64.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/64.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_65",
+                    "order": 65,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/65.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/65.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_66",
+                    "order": 66,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/66.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/66.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_67",
+                    "order": 67,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/67.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/67.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_68",
+                    "order": 68,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/68.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/68.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_69",
+                    "order": 69,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/69.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/69.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_70",
+                    "order": 70,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/70.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/70.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_71",
+                    "order": 71,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/71.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/71.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_72",
+                    "order": 72,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/72.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/72.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_73",
+                    "order": 73,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/73.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/73.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_74",
+                    "order": 74,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/74.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/74.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_75",
+                    "order": 75,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/75.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/75.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_76",
+                    "order": 76,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/76.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/76.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_77",
+                    "order": 77,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/77.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/77.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_78",
+                    "order": 78,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/78.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/78.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_79",
+                    "order": 79,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/79.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/79.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_80",
+                    "order": 80,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/80.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/80.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_81",
+                    "order": 81,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/81.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/81.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_82",
+                    "order": 82,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/82.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/82.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_83",
+                    "order": 83,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/83.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/83.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_84",
+                    "order": 84,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/84.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/84.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_85",
+                    "order": 85,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/85.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/85.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_86",
+                    "order": 86,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/86.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/86.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_87",
+                    "order": 87,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/87.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/87.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_88",
+                    "order": 88,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/88.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/88.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_89",
+                    "order": 89,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/89.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/89.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_90",
+                    "order": 90,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/90.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/90.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_91",
+                    "order": 91,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/91.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/91.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_92",
+                    "order": 92,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/92.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/92.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_93",
+                    "order": 93,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/93.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/93.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_94",
+                    "order": 94,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/94.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/94.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_95",
+                    "order": 95,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/95.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/95.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_96",
+                    "order": 96,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/96.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/96.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_97",
+                    "order": 97,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/97.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/97.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_98",
+                    "order": 98,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/98.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/98.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_99",
+                    "order": 99,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/99.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/99.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_100",
+                    "order": 100,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/100.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/100.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_101",
+                    "order": 101,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/101.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/101.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_102",
+                    "order": 102,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/102.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/102.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_103",
+                    "order": 103,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/103.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/103.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_104",
+                    "order": 104,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/104.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/104.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_105",
+                    "order": 105,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/105.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/105.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_106",
+                    "order": 106,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/106.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/106.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_107",
+                    "order": 107,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/107.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/107.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_108",
+                    "order": 108,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/108.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/108.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_109",
+                    "order": 109,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/109.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/109.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_110",
+                    "order": 110,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/110.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/110.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_111",
+                    "order": 111,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/111.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/111.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_112",
+                    "order": 112,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/112.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/112.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_113",
+                    "order": 113,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/113.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/113.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_114",
+                    "order": 114,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/114.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/114.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_115",
+                    "order": 115,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/115.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/115.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_116",
+                    "order": 116,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/116.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/116.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_117",
+                    "order": 117,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/117.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/117.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_118",
+                    "order": 118,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/118.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/118.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_119",
+                    "order": 119,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/119.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/119.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_120",
+                    "order": 120,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/120.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/120.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_121",
+                    "order": 121,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/121.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/121.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_122",
+                    "order": 122,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/122.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/122.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_123",
+                    "order": 123,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/123.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/123.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_124",
+                    "order": 124,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/124.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/124.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_125",
+                    "order": 125,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/125.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/125.jpg"
+                },
+                {
+                    "id": "ts7844eac4-52be-454a-98a5-252c2d5463d4_126",
+                    "order": 126,
+                    "link": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/126.pdf",
+                    "thumbnail": "https://ntdl-territorystories.s3.amazonaws.com/ts/3d4/7844eac4-52be-454a-98a5-252c2d5463d4/126.jpg"
+                }
+            ]
+        }
+    ],
+    "facets": {
+        "date": {
+            "2000-2026": 1
+        },
+        "source": {
+            "parliament nt": 1
+        },
+        "subject": {
+            "debates and questions": 1
+        },
+        "language": {
+            "english": 1
+        },
+        "ntdl_type": {
+            "debate": 1
+        },
+        "collection": {
+            "15th assembly 2024 -": 1,
+            "debates and questions for 15th assembly 2024 -": 1,
+            "parliamentary record": 1,
+            "parliamentnt": 1
+        }
+    },
+    "related_items": null
+}

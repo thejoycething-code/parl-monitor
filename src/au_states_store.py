@@ -178,6 +178,18 @@ SCHEMA = (
         topics   INTEGER,
         PRIMARY KEY (state, date, chamber)
     )""",
+    # The Northern Territory's Territory Stories records already looked at
+    # (15 November 2026, tools/au_states.py pull_nt_votes): one row per
+    # handle, so a weekly run asks full_record only for handles it never saw.
+    """CREATE TABLE IF NOT EXISTS aus_nt_records (
+        handle      INTEGER PRIMARY KEY,  -- 10070/<handle> on territorystories.nt.gov.au
+        kind        TEXT,                 -- 'minutes', 'debates', 'parent' or 'other'
+        date        TEXT,
+        title       TEXT,
+        pages       INTEGER,
+        checked_on  TEXT,
+        read_on     TEXT                  -- when its divisions were read (minutes only)
+    )""",
     """CREATE TABLE IF NOT EXISTS aus_reads (
         source      TEXT PRIMARY KEY,     -- 'nsw', 'vic', 'qld-bills', 'qld-acts', ...
         last_seen   TEXT,                 -- ISO date of the last read, ok or not (status says)

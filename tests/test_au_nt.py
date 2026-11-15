@@ -1,0 +1,127 @@
+"""The Northern Territory's divisions from Territory Stories (15 November
+2026): the Minutes of Proceedings parser, the sitemap filter and the pull,
+against records and pages fetched from the Mac Mini that day
+(tests/fixtures/au_states/nt_ts/README.md)."""
+
+import gzip
+import json
+import os
+import shutil
+import sys
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+import au_states as S  # noqa: E402
+from src import au_states_votes as votes, db, drain  # noqa: E402
+
+FIX = os.path.join(ROOT, "tests", "fixtures", "au_states", "nt_ts")
+
+
+def fixture(name, mode="r"):
+    with open(os.path.join(FIX, name), mode) as f:
+        return f.read()
+
+
+def record(name):
+    return json.loads(fixture(name))["results"][0]
+
+
+class MinutesParserTests(unittest.TestCase):
+    def setUp(self):
+        self.divs = votes.parse_nt_minutes(fixture("minutes_2026-07-23_meeting60_p2.layout.txt") + "\n"
+                                           + fixture("minutes_2026-07-23_meeting60_p3.layout.txt"))
+
+    def test_both_divisions_on_the_bill(self):
+        self.assertEqual(len(self.divs), 2)
+        for d in self.divs:
+            self.assertEqual(d["heading"], "Attorney-General Legislation Amendment (Boards, Committees "
+                                           "and Statutory Offices) Bill 2026")
+            self.assertEqual((d["ayes"], d["noes"]), (15, 6))
+            self.assertEqual(sum(1 for v in d["votes"] if v[1] == "aye"), 15)
+            self.assertEqual(sum(1 for v in d["votes"] if v[1] == "no"), 6)
+        self.assertEqual(self.divs[0]["question"], "that the Bill be agreed to")
+        self.assertEqual(self.divs[0]["result"], "Question agreed to")
+        self.assertEqual(self.divs[1]["question"], "that the Bill be now read a third time")
+        self.assertEqual(self.divs[1]["result"], "Motion passed")
+
+    def test_glued_honorifics_are_mended_and_bare_initials_kept(self):
+        names = [v[0] for v in self.divs[0]["votes"]]
+        for want in ("Mr Edgington", "Mr O'Gallagher", "Mr Yan", "J Davis", "Mr Guyula", "Mrs Zio"):
+            self.assertIn(want, names)
+        self.assertFalse(any(n.startswith(("MrE", "MrY")) for n in names))
+
+    @unittest.skipUnless(shutil.which("pdftotext"), "poppler's pdftotext not installed")
+    def test_the_pdfs_read_the_same_through_pdftotext(self):
+        text = "\n".join(S._pdftotext_layout(fixture(n, "rb")) for n in (
+            "minutes_2026-07-23_meeting60_p2.pdf", "minutes_2026-07-23_meeting60_p3.pdf"))
+        divs = votes.parse_nt_minutes(text)
+        self.assertEqual([(d["ayes"], d["noes"], len(d["votes"])) for d in divs], [(15, 6, 21)] * 2)
+
+
+class RecordTests(unittest.TestCase):
+    def test_kinds_and_dates(self):
+        self.assertEqual(S.nt_record_kind(record("full_record_1047080_minutes_2026-07-23.json")), "minutes")
+        self.assertEqual(S.nt_record_kind(record("full_record_1033699_minutes_2025-11-25.json")), "minutes")
+        self.assertEqual(S.nt_record_kind(record("full_record_1033728_debates_2025-11-25.json")), "debates")
+        self.assertEqual(S.nt_record_kind(record("full_record_997077_minutes_parent_2025-05-15.json")), "parent")
+        self.assertEqual(S.nt_record_date(record("full_record_1047080_minutes_2026-07-23.json")), "2026-07-23")
+        self.assertFalse(S.nt_is_draft(record("full_record_1047080_minutes_2026-07-23.json")))
+
+    def test_sitemap_counts_pages_per_handle(self):
+        self.assertIn("sitemap", S.parse_nt_sitemap_index(fixture("sitemap_index.xml.gz", "rb"))[0])
+        shard = gzip.compress(
+            b'<urlset><url><loc>https://territorystories.nt.gov.au/10070/1047080/0</loc></url>'
+            + b"".join(b'<url><loc>https://territorystories.nt.gov.au/10070/1047080/0/%d</loc></url>' % k
+                       for k in range(1, 6))
+            + b'<url><loc>https://territorystories.nt.gov.au/10070/997077/0</loc></url></urlset>')
+        self.assertEqual(S.parse_nt_sitemap(shard), {1047080: 5, 997077: 0})
+        self.assertEqual(S.parse_nt_sitemap(fixture("sitemap_sample.xml"))[1047080], 0)
+
+
+class PullTests(unittest.TestCase):
+    @unittest.skipUnless(shutil.which("pdftotext"), "poppler's pdftotext not installed")
+    def test_a_new_minutes_record_is_found_and_its_divisions_stored(self):
+        rec = json.loads(fixture("full_record_1047080_minutes_2026-07-23.json"))
+        rec["results"][0]["pages"] = rec["results"][0]["pages"][:2]
+        page_pdfs = {rec["results"][0]["pages"][0]["link"]: fixture("minutes_2026-07-23_meeting60_p2.pdf", "rb"),
+                     rec["results"][0]["pages"][1]["link"]: fixture("minutes_2026-07-23_meeting60_p3.pdf", "rb")}
+        shard = gzip.compress(b"<urlset>" + b"".join(
+            b"<url><loc>https://territorystories.nt.gov.au/10070/%d/0%s</loc></url>" % (h, s)
+            for h, n in ((1047080, 5), (1047081, 1), (900000, 8))
+            for s in [b""] + [b"/%d" % k for k in range(1, n + 1)]) + b"</urlset>")
+        index = gzip.compress(b"<sitemapindex><sitemap><loc>https://territorystories.nt.gov.au/sitemap_0.txt.gz"
+                              b"</loc></sitemap></sitemapindex>")
+        asked = []
+
+        class Client:
+            def get_bytes(self, url, feed, slug, *a, **kw):
+                asked.append(url)
+                return {S.NT_TS_SITEMAP: index,
+                        "https://territorystories.nt.gov.au/sitemap_0.txt.gz": shard}.get(url) or page_pdfs[url]
+
+            def get_json(self, url, feed, slug, *a, **kw):
+                asked.append(url)
+                self.test.assertEqual(url, S.NT_TS_RECORD.format(1047080))   # 1 page / below floor: never asked
+                return rec
+
+        c = Client()
+        c.test = self
+        conn = db.init_db(db.connect(":memory:"))
+        r, d, _o, g = S.pull_nt_votes(conn, c, "2026-11-15", S.load_taxonomy(), drain.Budget(600))
+        self.assertEqual((r, d, g), (1, 2, 0))
+        rows = conn.execute("SELECT division_key, ayes, noes, url FROM aus_divisions ORDER BY 1").fetchall()
+        self.assertEqual(tuple(rows[0]), ("nt:2026-07-23:la:1", 15, 6, "https://territorystories.nt.gov.au/10070/1047080"))
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM aus_votes WHERE member_key='nt:name:mr-edgington'")
+                         .fetchone()[0], 2)
+        # A second run asks nothing new of full_record and reads no page.
+        asked.clear()
+        r2, _d, _o, _g = S.pull_nt_votes(conn, c, "2026-11-16", S.load_taxonomy(), drain.Budget(600))
+        self.assertEqual(r2, 0)
+        self.assertFalse([u for u in asked if "amazonaws" in u or "full_record" in u])
+
+
+if __name__ == "__main__":
+    unittest.main()

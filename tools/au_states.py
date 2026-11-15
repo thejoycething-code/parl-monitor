@@ -149,7 +149,7 @@ BUDGET_S = drain.DEFAULT_S
 SOURCE_ORDER = ("nsw", "vic", "qld", "sa", "wa", "tas", "act", "nt")
 # Divisions beyond NSW (13 October 2026, src/au_states_votes.py): the official
 # records with each member's vote, on hosts that answer us.
-VOTES_ORDER = ("vic-votes", "sa-votes", "tas-votes", "act-votes", "qld-votes")
+VOTES_ORDER = ("vic-votes", "sa-votes", "tas-votes", "act-votes", "qld-votes", "nt-votes")
 # A plain run reads the list sources, then the votes records, then NSW, whose
 # first backfill is the slow part and drains under the budget over weeks.
 DEFAULT_ORDER = ("vic", "qld", "sa", "wa", "tas", "act", "nt") + VOTES_ORDER + ("nsw",)
@@ -236,11 +236,27 @@ TAS_WINDOW_DAYS = 180
 TAS_GIVE_UP_DAYS = 21            # a House with no Hansard this long after a sitting day did not sit
 CHAMBER_CODE = {"Legislative Assembly": "la", "Legislative Council": "lc", "House of Assembly": "ha"}
 
+# The Northern Territory (15 November 2026, Chris: "Build and run it now"):
+# parliament.nt.gov.au challenges every request (Cloudflare), so the Minutes
+# of Proceedings come from the NT Library's Territory Stories. robots.txt
+# there allows /api/full_record (one record per call) and lists its sitemap
+# (an index of 100 shards, every handle with an entry per page). The page
+# PDFs are on Amazon S3 (no robots rules: 403).
+NT_TS = "https://territorystories.nt.gov.au"
+NT_TS_SITEMAP = NT_TS + "/sitemap.txt.gz"
+NT_TS_RECORD = NT_TS + "/api/full_record?handle=10070/{0}"
+NT_TS_ITEM = NT_TS + "/10070/{0}"
+NT_TS_FLOOR = 970000           # about the 15th Assembly's first sitting (August 2024)
+NT_TS_PAGES = (3, 40)          # a day's Minutes run 5 to 15 pages; photos have 1, Debates 50+
+NT_TS_RECORDS_PER_RUN = 400    # full_record calls, newest handles first
+NT_VOTES_PER_RUN = 12          # sitting days' Minutes read
+
 # robots.txt Crawl-delays raise these where higher (src/robots_guard).
 HOST_THROTTLE = {"api.parliament.nsw.gov.au": 1.5, "www.legislation.act.gov.au": 10.0,
                  "www.legislation.vic.gov.au": 2.0, "www.parliament.vic.gov.au": 2.0,
                  "dynamic-content-api.parliament.sa.gov.au": 2.0,
-                 "search.parliament.tas.gov.au": 3.0, "www.hansard.act.gov.au": 2.0}
+                 "search.parliament.tas.gov.au": 3.0, "www.hansard.act.gov.au": 2.0,
+                 "territorystories.nt.gov.au": 1.5, "ntdl-territorystories.s3.amazonaws.com": 1.0}
 
 
 # --- small helpers ------------------------------------------------------------
@@ -1853,8 +1869,167 @@ def pull_qld_votes(conn, client, today, tax, budget):
     return read, ndiv, ours, gaps
 
 
+
+# The Northern Territory
+
+def parse_nt_sitemap_index(raw):
+    """The shard URLs a Territory Stories sitemap index lists."""
+    text = _gunzip(raw)
+    return re.findall(r"<loc>\s*(\S+?)\s*</loc>", text)
+
+
+def parse_nt_sitemap(raw):
+    """{handle: page count} from one sitemap shard ('10070/<n>/0' for the
+    record, '10070/<n>/0/<k>' for each page)."""
+    out = {}
+    for n, k in re.findall(r"/10070/(\d+)/0(?:/(\d+))?\s*<", _gunzip(raw)):
+        n = int(n)
+        out[n] = out.get(n, 0) + (1 if k else 0)
+    return out
+
+
+def _gunzip(raw):
+    import gzip
+    if isinstance(raw, str):
+        return raw
+    if raw[:2] == b"\x1f\x8b":
+        raw = gzip.decompress(raw)
+    return raw.decode("utf-8", "replace")
+
+
+def nt_record_kind(rec):
+    """'minutes', 'debates', 'parent' or 'other' for a full_record result."""
+    cols = " ".join(rec.get("collection_list") or []).lower()
+    if rec.get("isparentrecord") or not rec.get("pages"):
+        return "parent" if ("minutes of proceedings" in cols or "debates and questions" in cols) else "other"
+    if "minutes of proceedings for" in cols:
+        return "minutes"
+    if "debates and questions for" in cols:
+        return "debates"
+    return "other"
+
+
+def nt_record_date(rec):
+    return ((rec.get("start_date") or "")[:10]) or votes.iso_dmy_words(rec.get("title"))
+
+
+def nt_is_draft(rec):
+    return "draft" in ((rec.get("pdfpath") or "") + " " + (rec.get("title") or "")).lower()
+
+
+def _pdftotext_layout(raw):
+    """`pdftotext -layout` of one PDF (poppler: the Mini's Homebrew copy when
+    launchd's PATH lacks it). The Minutes' pages are rotated, and pypdf
+    interleaves their name columns."""
+    import shutil
+    import subprocess
+    exe = shutil.which("pdftotext") or next(
+        (p for p in ("/opt/homebrew/bin/pdftotext", "/usr/local/bin/pdftotext") if os.path.exists(p)), None)
+    if not exe:
+        raise RuntimeError("pdftotext (poppler) not installed")
+    out = subprocess.run([exe, "-layout", "-enc", "UTF-8", "-", "-"], input=raw, capture_output=True,
+                         timeout=120, check=True)
+    return out.stdout.decode("utf-8", "replace")
+
+
+def pull_nt_votes(conn, client, today, tax, budget):
+    """The Legislative Assembly's divisions from the Minutes of Proceedings
+    on Territory Stories: new handles from the sitemap (newest first, those
+    with a Minutes-sized page count), each asked once with full_record; each
+    sitting day's Minutes read page by page."""
+    chamber = "Legislative Assembly"
+    gaps = read = ndiv = ours = 0
+    seen = {h for (h,) in conn.execute("SELECT handle FROM aus_nt_records")}
+    cand = {}
+    try:
+        shards = parse_nt_sitemap_index(client.get_bytes(NT_TS_SITEMAP, FEED, "nt-ts-sitemap", archive=False))
+    except FetchError as e:
+        _gap(conn, today, "NT Territory Stories sitemap: " + _cause(e))
+        shards, gaps = [], 1
+    for k, url in enumerate(shards):
+        if budget.exhausted():
+            break
+        try:
+            for h, pages in parse_nt_sitemap(client.get_bytes(url, FEED, "nt-ts-sitemap-{0}".format(k),
+                                                              archive=False)).items():
+                if h >= NT_TS_FLOOR and NT_TS_PAGES[0] <= pages <= NT_TS_PAGES[1] and h not in seen:
+                    cand[h] = pages
+        except FetchError as e:
+            _gap(conn, today, "NT Territory Stories sitemap shard {0}: {1}".format(k, _cause(e)))
+            gaps += 1
+    asked = 0
+    for h in sorted(cand, reverse=True):
+        if asked >= NT_TS_RECORDS_PER_RUN or budget.exhausted():
+            _gap(conn, today, "NT Territory Stories: {0} record(s) left to look at (next run)".format(
+                len(cand) - asked))
+            gaps += 1
+            break
+        try:
+            data = client.get_json(NT_TS_RECORD.format(h), FEED, "nt-ts-record-{0}".format(h))
+        except FetchError as e:
+            _gap(conn, today, "NT Territory Stories record {0}: {1}".format(h, _cause(e)))
+            gaps += 1
+            continue
+        asked += 1
+        rec = ((data or {}).get("results") or [{}])[0]
+        kind = nt_record_kind(rec)
+        conn.execute("INSERT OR REPLACE INTO aus_nt_records (handle, kind, date, title, pages, checked_on, "
+                     "read_on) VALUES (?,?,?,?,?,?,NULL)",
+                     (h, kind, nt_record_date(rec) if kind != "other" else None,
+                      (rec.get("title") or "")[:200] if kind != "other" else None,
+                      len(rec.get("pages") or []), today))
+        if kind == "minutes":
+            conn.execute("UPDATE aus_nt_records SET title=? WHERE handle=?",
+                         (("[draft] " if nt_is_draft(rec) else "") + (rec.get("title") or "")[:190], h))
+        if asked % 50 == 0:
+            conn.commit()
+    conn.commit()
+    done = _days_read(conn, "nt")
+    todo = conn.execute("SELECT handle, date, title FROM aus_nt_records WHERE kind='minutes' AND read_on "
+                        "IS NULL ORDER BY date DESC, handle DESC").fetchall()
+    for h, date, title in todo:
+        draft = (title or "").startswith("[draft]")
+        prior = done.get((date, chamber))
+        if prior and not (prior.endswith(":draft") and not draft):
+            conn.execute("UPDATE aus_nt_records SET read_on=? WHERE handle=?", (today, h))
+            continue
+        if read >= NT_VOTES_PER_RUN or budget.exhausted():
+            _gap(conn, today, "NT Minutes: sitting days left to read (next run)")
+            gaps += 1
+            break
+        try:
+            rec = ((client.get_json(NT_TS_RECORD.format(h), FEED, "nt-ts-record-{0}".format(h)) or {})
+                   .get("results") or [{}])[0]
+            texts = []
+            for page in sorted(rec.get("pages") or [], key=lambda p: int(p.get("order") or 0)):
+                texts.append(_pdftotext_layout(client.get_bytes(
+                    page["link"], FEED, "nt-minutes-{0}-{1}".format(date, page.get("order")), archive=False)))
+            divs = votes.parse_nt_minutes("\n".join(texts))
+        except FetchError as e:
+            _gap(conn, today, "NT Minutes {0} ({1}): {2}".format(date, h, _cause(e)))
+            gaps += 1
+            continue
+        except Exception as e:
+            _gap(conn, today, "NT Minutes {0} ({1}): unreadable ({2})".format(date, h, str(e)[:80]))
+            gaps += 1
+            continue
+        doc = "ts:10070/{0}".format(h) + (":draft" if draft else "")
+        if prior:   # the finalised Minutes replace a draft's divisions
+            keys = "nt:{0}:{1}:%".format(date, CHAMBER_CODE.get(chamber, slug(chamber)))
+            conn.execute("DELETE FROM aus_votes WHERE division_key LIKE ?", (keys,))
+            conn.execute("DELETE FROM aus_divisions WHERE division_key LIKE ?", (keys,))
+        ours += _store_record(conn, tax, "nt", date, chamber, divs, NT_TS_ITEM.format(h), today, doc)
+        conn.execute("UPDATE aus_nt_records SET read_on=? WHERE handle=?", (today, h))
+        done[(date, chamber)] = doc
+        read += 1
+        ndiv += len(divs)
+        conn.commit()
+    _votes_read(conn, "nt-votes", today, read, gaps)
+    return read, ndiv, ours, gaps
+
 VOTES_PULL = {"vic-votes": pull_vic_votes, "sa-votes": pull_sa_votes, "tas-votes": pull_tas_votes,
-              "act-votes": pull_act_votes, "qld-votes": pull_qld_votes}
+              "act-votes": pull_act_votes, "qld-votes": pull_qld_votes,
+              "nt-votes": pull_nt_votes}
 
 
 # --- reclassify ------------------------------------------------------------------------
@@ -1956,6 +2131,7 @@ def run(conn, client, today, tax, budget, wanted, nsw_years_=None):
 
 
 def main(argv=None):
+    global NT_TS_RECORDS_PER_RUN, NT_VOTES_PER_RUN
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"),
                     help="store path (default: the shared store)")
@@ -1965,6 +2141,11 @@ def main(argv=None):
     ap.add_argument("--reclassify", action="store_true",
                     help="re-derive every stored row's areas, offline")
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
+    ap.add_argument("--nt-records", type=int,
+                    help="Territory Stories records to look at this run (default {0}; the "
+                         "history backfill asks for more)".format(NT_TS_RECORDS_PER_RUN))
+    ap.add_argument("--nt-days", type=int,
+                    help="NT sitting days' Minutes to read this run (default {0})".format(NT_VOTES_PER_RUN))
     ap.add_argument("--raw-dir", help="raw archive directory (default data/raw)")
     ap.add_argument("--date", help="ISO date to stamp the run with (tests)")
     args = ap.parse_args(argv)
@@ -1981,6 +2162,8 @@ def main(argv=None):
             print("au-states: unknown source {0!r}".format(src))
             return 1
     today = args.date or datetime.date.today().isoformat()
+    NT_TS_RECORDS_PER_RUN = args.nt_records or NT_TS_RECORDS_PER_RUN
+    NT_VOTES_PER_RUN = args.nt_days or NT_VOTES_PER_RUN
     gaps = run(conn, make_client(args.raw_dir), today, tax, drain.Budget(args.budget_seconds), wanted,
                args.nsw_years.split(",") if args.nsw_years else None)
     conn.commit()

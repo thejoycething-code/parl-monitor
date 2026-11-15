@@ -732,3 +732,118 @@ def parse_qld(page_texts):
             "ayes": int(ayes_m.group(1)), "noes": int(noes_m.group(1)),
             "pairs": len(pairs) // 2, "votes": votes}))
     return out
+
+
+# --- The Northern Territory: the Minutes of Proceedings ----------------------
+#
+# 15 November 2026 (Chris: "Build and run it now"): parliament.nt.gov.au puts
+# every request behind a Cloudflare challenge, robots.txt included. The NT
+# Library's Territory Stories (territorystories.nt.gov.au, robots allows
+# /api/full_record) holds each sitting day's Minutes of Proceedings, CC BY
+# 4.0, as one PDF per page on ntdl-territorystories.s3.amazonaws.com. The
+# pages are rotated; `pdftotext -layout` keeps the name grid. A division:
+#
+#     On the question that the Bill be agreed to, the Assembly divided:
+#       Ayes 15
+#       Ms Boothby       Ms Cahill    Mrs Carlson     Mr Charls
+#       MrEdgington      ...
+#       Noes 6
+#       Mr Brown         J Davis      MrGuyula        Mr Paech
+#
+#     Question agreed to.
+
+NT_DIVIDED = re.compile(r"(?:Assembly|Committee) divided\s*:?", re.I)
+NT_SIDE = re.compile(r"^\s*(Ayes|Noes|Pairs?)\s*(\d+)?\s*$", re.I)
+NT_RESULT = re.compile(r"^\s*((?:Question|Motion|Amendment)s?\s+(?:agreed to|passed|negatived|"
+                       r"not agreed to|defeated|lost)[^\n]*)", re.I)
+NT_ITEM = re.compile(r"^\s{0,8}(\d{1,3})\.\s+(\S.*)$")
+NT_RUNNING = re.compile(r"^\s*(MINUTES OF PROCEEDINGS:.*|\d{1,4})\s*$")
+NT_HONORIFIC = re.compile(r"^(Mrs|Miss|Mr|Ms|Mx|Dr|Prof)(?=[A-Z])")
+
+
+def nt_name(raw):
+    """'MrEdgington' -> 'Mr Edgington'; 'J Davis' kept; None for a non-name."""
+    s = re.sub(r"\s+", " ", (raw or "").replace("\xa0", " ")).strip(" .;,")
+    s = NT_HONORIFIC.sub(r"\1 ", s)
+    got = clean_name(s)
+    if not got or not re.match(r"^(?:Mrs|Miss|Mr|Ms|Mx|Dr|Prof|[A-Z])\b", got[0]):
+        return None
+    return got
+
+
+def _nt_lines(text):
+    """The day's lines without the running heads and page numbers."""
+    return [ln for ln in (text or "").replace("\f", "\n").split("\n") if not NT_RUNNING.match(ln)]
+
+
+def _nt_heading(lines, i):
+    """The order-of-business item the division sits under ('15. ATTORNEY-
+    GENERAL ... BILL 2026 (SERIAL 65)', its title over two lines)."""
+    for j in range(i, -1, -1):
+        m = NT_ITEM.match(lines[j])
+        if not m:
+            continue
+        title = m.group(2).strip()
+        for nxt in lines[j + 1:j + 3]:
+            s = nxt.strip()
+            letters = re.findall(r"[A-Za-z]", s)
+            if s and letters and sum(c.isupper() for c in letters) >= 0.9 * len(letters):
+                title += " " + s
+            else:
+                break
+        return tidy_caps(re.sub(r"\s*\(SERIAL \d+\)\s*$", "", title, flags=re.I))
+    return None
+
+
+def _nt_question(lines, i):
+    """'that the Bill be agreed to' from the division's own line, or from the
+    motion just before 'Question put and the Assembly divided'."""
+    m = re.search(r"question that (.+?),?\s+the (?:Assembly|Committee) divided", lines[i], re.I)
+    if m:
+        return "that " + m.group(1).strip()
+    back = " ".join(x.strip() for x in lines[max(0, i - 8):i] if x.strip())
+    found = re.findall(r"moved (?:that|an amendment[^.]*?to)\s?(.+?)(?:\.\s|\.$|$)", back)
+    if found:
+        return ("that " + found[-1].strip()) if not found[-1].lower().startswith("that") else found[-1]
+    return None
+
+
+def parse_nt_minutes(text):
+    """Divisions from a sitting day's Minutes of Proceedings (the pages'
+    `pdftotext -layout` text joined in order)."""
+    lines = _nt_lines(text)
+    out = []
+    for i, line in enumerate(lines):
+        if not NT_DIVIDED.search(line):
+            continue
+        d = {"heading": _nt_heading(lines, i), "question": _nt_question(lines, i), "result": None,
+             "ayes": None, "noes": None, "pairs": 0, "votes": []}
+        side = None
+        for ln in lines[i + 1:i + 80]:
+            m = NT_SIDE.match(ln)
+            if m:
+                word = m.group(1).lower()
+                side = "aye" if word == "ayes" else "no" if word == "noes" else "pair"
+                if m.group(2) and side in ("aye", "no"):
+                    d["ayes" if side == "aye" else "noes"] = int(m.group(2))
+                continue
+            r = NT_RESULT.match(ln)
+            if r:
+                d["result"] = r.group(1).strip().rstrip(".")
+                break
+            if not ln.strip():
+                continue
+            if side is None or NT_DIVIDED.search(ln):
+                break
+            cells = [c for c in re.split(r"\s{2,}", ln.strip()) if c]
+            names = [nt_name(c) for c in cells]
+            if not all(names):
+                if d["votes"]:
+                    break      # prose after the lists with no result line
+                continue
+            d["votes"] += [(n, side, t) for n, t in names]
+        if d["ayes"] is None or not d["votes"]:
+            continue
+        d["pairs"] = sum(1 for v in d["votes"] if v[1] == "pair") // 2
+        out.append(d)
+    return out

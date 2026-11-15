@@ -1,0 +1,18 @@
+
+User-agent: *
+Disallow: /*.doc$
+Disallow: /*.docx$
+Disallow: /*.epub$
+Disallow: /*.pdf$
+Disallow: /*.xls$
+Disallow: /*.xlsx$
+Disallow: /api/
+Allow: /api/content
+Allow: /api/full_record
+Disallow: /cms/
+Disallow: /documents/
+Disallow: /harvest/items/
+Disallow: /search/
+Sitemap: http://territorystories.nt.gov.au/sitemap.xml
+Sitemap: https://territorystories.nt.gov.au/sitemap.txt.gz
+

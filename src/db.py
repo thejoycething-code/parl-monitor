@@ -2379,6 +2379,7 @@ TABLES = (
     "aus_members",
     "aus_hansard_days",
     "aus_reads",
+    "aus_nt_records",
     # The week ahead (tools/us_schedule.py, 9 October 2026).
     "us_schedule",
     "us_meetings",
