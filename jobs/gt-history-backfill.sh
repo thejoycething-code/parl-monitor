@@ -4,12 +4,13 @@
 # mini_run: no-store   (reads and writes no store, so the Mini skips the pull)
 # mini_run: collect-outside-lock
 #
-# Run by hand: tools/mini_run.sh gt-history-backfill (15 November 2026: Chris,
-# "Find alternative ways around the remaining gaps"). congreso.gob.gt answers
+# Weekly, Thursdays 14:00 London (ops/launchd/...gt-history-backfill.plist; 15
+# November 2026: Chris, "Once a week"), or by hand: tools/mini_run.sh
+# gt-history-backfill. congreso.gob.gt answers
 # the Mini with an Incapsula challenge, never worked around, so this asks for
 # .github/workflows/gt-history.yml, which runs jobs/gt-history-collect.sh on
 # GitHub's runner. Each run costs up to about an hour of Actions minutes:
-# run it only when Chris asks.
+# once a week, as Chris asked; unload the plist once the history is read.
 #
 #     JOB_TIMEOUT=6000 tools/mini_run.sh gt-history-backfill
 #
