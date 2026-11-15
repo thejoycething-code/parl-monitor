@@ -57,7 +57,13 @@ fail() {
   [ -d "$LOCK" ] && [ "$(cat "$LOCK/pid" 2>/dev/null)" = "$$" ] && rm -rf "$LOCK"
   hc="HC_$UPPER"; [ -n "${!hc:-}" ] && curl -fsS -m 10 --retry 3 "${!hc}/fail" >/dev/null
   # Never let the alerter mask the failure: it prints when Slack is down.
-  ( cd "$CLONE" 2>/dev/null &&
+  # A run that fails before step 2b (a new lane's clone, a failed clone or
+  # update) has no config/secrets.yaml of its own, so its DM went nowhere:
+  # it alerts from the writers' clone, which always has the Slack token.
+  alert_dir="$CLONE"
+  { [ -f "$alert_dir/tools/alert_failure.py" ] && [ -e "$alert_dir/config/secrets.yaml" ]; } \
+    || alert_dir="$RUNNER/parl-monitor"
+  ( cd "$alert_dir" 2>/dev/null &&
     FAILED_DETAIL="$(tail -n 15 "${JOBLOG:-/dev/null}" 2>/dev/null)" \
     FAILED_WORKFLOW="Mini: $JOB${JUDGE_PHASE:+ ($JUDGE_PHASE phase)}${COLLECT_PHASE:+ ($COLLECT_PHASE phase)}" FAILED_STEP="$STAGE" \
     FAILED_RUN_URL="Mac Mini log: $RUNNER/logs/$JOB.log" \
