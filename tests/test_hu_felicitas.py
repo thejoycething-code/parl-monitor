@@ -251,6 +251,20 @@ class Collecting(unittest.TestCase):
         self.assertEqual(self.one("SELECT source, positions_read FROM hu_divisions WHERE vote_ts = "
                                   "'2026.11.03.13:35:18'"), ("wapi", 0))
 
+    def test_a_timeout_on_one_vote_is_a_gap_and_the_run_goes_on(self):
+        class Slow(FakeClient):
+            def post_json(self, url, body, feed, slug):
+                if json.loads(body).get("pSzavazasId") == FINAL_ID:
+                    raise TimeoutError("The read operation timed out")
+                return FakeClient.post_json(self, url, body, feed, slug)
+        client = Slow()
+        s = tool.run(self.conn, hu_felicitas.Felicitas(client), "2026-11-13", drain.Budget(600),
+                     self.tax, self.wl, log=lambda *a: None)
+        self.assertEqual(s["new"], 20)
+        self.assertGreater(len(client.posts), 2)      # it went on to the next votes
+        self.assertTrue(any("failed" in r[0] and FINAL_ID in r[0] for r in self.conn.execute(
+            "SELECT detail FROM gaps WHERE feed = ?", (tool.FEED,))))
+
     def test_budget_spent_leaves_positions_for_next_run(self):
         s, client = self.run_step(budget=0)
         self.assertEqual(s["positions_read"], 0)
