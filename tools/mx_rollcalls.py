@@ -253,7 +253,7 @@ def parse_estadistico(page):
             link = re.search(r"partidot=(\d+)&(?:amp;)?votaciont=\d+", cells[0])
             name = clean(cells[0])
             nums = [_int(clean(c)) for c in cells[1:]]
-            if name == "TOTAL":
+            if name.upper() == "TOTAL":
                 total = nums
             elif name:
                 groups[name] = nums
@@ -266,7 +266,11 @@ def parse_listado(page):
     """[(iddipt, name, position)] from one group's list on one vote."""
     out = []
     for dipt, name, pos in re.findall(
-            r"iddipt=(\d+)[^\"]*\"[^>]*>(.*?)</a>.*?<span class=\"Estiloparrafoc\">(.*?)</span>",
+            # The position is the next cell's span: class "Estiloparrafoc" on
+            # the LXV/LXVI, "textoNegro" on the LXIV (raw archive, 15 November
+            # 2026), so match the cell, not the class.
+            r"iddipt=(\d+)[^\"]*\"[^>]*>(.*?)</a>\s*</span>\s*</td>\s*<td[^>]*>\s*"
+            r"<span[^>]*>(.*?)</span>",
             page, flags=re.S):
         out.append((int(dipt), clean(name), clean(pos)))
     return out
@@ -708,6 +712,13 @@ def pull_votes(conn, client, today, legislature=LEGISLATURE, tax=None, gaceta=No
         except FetchError as exc:
             _gap(conn, today, "sitl vote {0}: {1}".format(vt, exc.cause))
             log("  [gap] sitl vote {0}: {1}".format(vt, str(exc.cause)[:80]))
+            gaps += 1
+            continue
+        if not positions:
+            # Lists found but no deputy read from them: a gap, never a read
+            # stored as positions = 0 (15 November 2026: the LXIV's lists).
+            _gap(conn, today, "sitl vote {0}: no positions in its lists".format(vt))
+            log("  [gap] sitl vote {0}: no positions in its lists".format(vt))
             gaps += 1
             continue
         expected = est["total"][5] if est.get("total") else None
