@@ -3840,17 +3840,24 @@
       "sha256": "71e149614f7ecff7a507abb513e563afcb81412bdb242dcbd16dcb081e04ac7b"
     },
     "2026-11-16": {
-      "bytes": 258860,
+      "bytes": 92487520,
       "feeds": [
+        "au-states",
         "bills",
+        "ch-rollcalls",
+        "cl-rollcalls",
+        "do-rollcalls",
+        "es-rollcalls",
+        "hr-rollcalls",
         "members",
         "scotland",
         "whatson"
       ],
-      "files": 106,
+      "files": 16640,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-16T04:08:39Z",
-      "sha256": "46d12055f31de6de107e976ccf918ee37f8cc37fedf44f839e6ace070a2ab73a"
+      "published_utc": "2026-11-16T04:44:51Z",
+      "sha256": "f4a83171eef2b10953f0a4adc39e65a2d0d17ada3a66160c8468abfcb9cfa2af"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
