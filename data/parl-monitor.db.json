@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 3070062592,
+  "bytes": 3070971904,
   "form": "shards",
   "gz_bytes": 63439548,
-  "gz_total_bytes": 681117360,
-  "manifest_sha256": "f145c75d18e6ddf659034cd76b24cdf02d91832de36e1bca1b7601779dcde6fe",
+  "gz_total_bytes": 681410905,
+  "manifest_sha256": "a5dbc08bb596221afa054b91bbae545719c8aa52f97af6aab05e00689c768b93",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-11-16T14:48:30Z",
-  "sha256": "de7cea9d67ed5a7f4c10d0c1306f99cefe914d86a5131587f5d8fecd8ae2e3b3",
+  "published_utc": "2026-11-16T17:09:06Z",
+  "sha256": "40184b0828853ec43c9c4ba6ad2a0f25a268f0d2b6a17215ee4eccfe14851e85",
   "shards": {
     "ar": {
       "asset": "store-ar-e33e3caad647764d.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "db49a1c3dc4a659598faa7ecb173979dbfd117a6e1a5f1dbcc2faaebc7b81453"
     },
     "core": {
-      "asset": "store-core-ad3bcb3f92799d5e.db.gz",
+      "asset": "store-core-1c73e337c4916ad7.db.gz",
       "bytes": 160120832,
-      "gz_bytes": 29127848,
-      "gz_sha256": "ad3bcb3f92799d5e6c6b531b8c47013b28db617f441445c5f37551090464275c",
-      "sha256": "07b636344ab09f9b197ddf8e6ef8a70456de1449a636501d3cc6efc5565bf049"
+      "gz_bytes": 29128102,
+      "gz_sha256": "1c73e337c4916ad703b455baaf6bb352a52bfb4cb6fee3d8e92a64c976f7b23b",
+      "sha256": "ceb154f1f7acefb3b199b542b54f49f2ff1cdb5901b595b8b52d9dc7761771c5"
     },
     "de": {
       "asset": "store-de-86f1855cba033786.db.gz",
@@ -271,11 +271,11 @@
       "sha256": "28d2456de2623ab75d3a1ed53dc4dda7e551b727fe2a742ab763a635321cf59a"
     },
     "prov": {
-      "asset": "store-prov-7a897392ccb193b7.db.gz",
-      "bytes": 188784640,
-      "gz_bytes": 38454374,
-      "gz_sha256": "7a897392ccb193b7e75f52d22bae0c7a3449e67bde5977923eec09ef4cdfbe12",
-      "sha256": "ed96c2e98cd761ee38bf15e81b177507e1c3a27aa9998ca417461a35d3b949ea"
+      "asset": "store-prov-cc11d11b631154e9.db.gz",
+      "bytes": 189698048,
+      "gz_bytes": 38747623,
+      "gz_sha256": "cc11d11b631154e9c87ae02c451a318c689781696d18f6a15a8edcbf40da0847",
+      "sha256": "83edac3a8823dbb2c126181a87bec2a3d9c45197f434c681852717662d1be9cc"
     },
     "pt": {
       "asset": "store-pt-4c84e26629ef2b5c.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "70214b5c3786cc23a8909fd07be15d72b2ce0c4e32064679bff159f66a5e2d2f"
     },
     "runs": {
-      "asset": "store-runs-cba11aaff1eec885.db.gz",
+      "asset": "store-runs-5661e981cee245fa.db.gz",
       "bytes": 28672,
-      "gz_bytes": 5401,
-      "gz_sha256": "cba11aaff1eec88578a9265c70a8f42d6765e1183d9911354033ad0e0c51d77f",
-      "sha256": "690b0d4632be072a46dac25f7565910a9e21445601b69c763ebde066e6444f67"
+      "gz_bytes": 5443,
+      "gz_sha256": "5661e981cee245fab140b001e78d175e31980508a554c4636a51d77c1f5f18e1",
+      "sha256": "2c4281b1d0becae27a490dc8ec7e1f1ecbe87e1662d51b76a42141a90b886219"
     },
     "sk": {
       "asset": "store-sk-7a3e62f57c991777.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "ca8f99289072c7c36cf754d3e8c115017f63f875e8a1db6a13d6fdb2d7ac2212"
     }
   },
-  "store_sha": "3dd85bc2055a51335e69b743de55c8daa921d2d9d80de70f1be4304b526a9515",
+  "store_sha": "2956ccde9f5aac3e57e539ded4b04ce5f0f265bbdd6c50ef79f5ce339624411e",
   "tables": {
-    "_delta_applied": 38,
+    "_delta_applied": 39,
     "amendment_text": 62883,
     "api_spend": 5416,
     "appg_officers": 24,
@@ -660,7 +660,7 @@
     "fr_votes": 2892883,
     "fr_votes_n": 2892883,
     "fundraising_series": 15,
-    "gaps": 25964,
+    "gaps": 25965,
     "gov_departments": 27,
     "gov_doc_runs": 490,
     "gov_doc_text_reads": 3089,
@@ -858,8 +858,8 @@
     "prov_members": 2909,
     "prov_scores": 442,
     "prov_sittings": 11870,
-    "prov_speech_sittings": 12423,
-    "prov_speeches": 14289,
+    "prov_speech_sittings": 12835,
+    "prov_speeches": 14458,
     "prov_votes": 655894,
     "pt_authors": 148658,
     "pt_divisions": 18936,
