@@ -1620,6 +1620,11 @@ ON_DEMAND = {
                                "the stored backlog of country votes whose "
                                "amendment or motion text is unread; rerun until "
                                "nothing is left, so no cadence is expected.",
+    "Slovakia steno backfill": "run by hand on the Mac Mini "
+                               "(jobs/sk-steno-backfill.sh, 16 November 2026): "
+                               "the 9th term's speeches December 2024 to January "
+                               "2026 from the Hugging Face dataset "
+                               "PiotrSty/nrsr-steno-slovak; a one-off.",
     "Slovakia documents backfill": "run by hand on the Mac Mini "
                                    "(jobs/sk-docs-backfill.sh, SK6): the term's "
                                    "backlog of bill documents, rerun until no print "
