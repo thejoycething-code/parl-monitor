@@ -1207,6 +1207,13 @@ with the end of its output. Nothing caps the clock here, but give
       nohup ~/runner/parl-monitor/tools/mini_run.sh prov-backfill \
       >> ~/runner/logs/prov-backfill.log 2>&1 &
 
+    # New Brunswick Hansard 2009-2016 from the Legislative Library's emailed
+    # PDFs (16 November 2026; see "New Brunswick Hansard from the Library"
+    # below). About 30 minutes for the 412 days; days read cleanly are skipped.
+    cd ~ && ONE_OFF=nb-library MINUTES=60 JOB_TIMEOUT=4800 \
+      nohup ~/runner/parl-monitor/tools/mini_run.sh prov-backfill \
+      >> ~/runner/logs/prov-backfill.log 2>&1 &
+
     # The puberty blocker vote audit's backfills (13 October 2026, PR #192),
     # ONE AT A TIME: ONE_OFF= us-118 | au-46 | au-47 | nl-2021 | fr-senat |
     # at-xxvii | cl-2024 (jobs/pb-backfill.sh says what each reads).
@@ -1238,6 +1245,26 @@ and Austria's weekly gave up after 7,200 s.
 The scoping probes (`*-probe.yml`, `probe-hosts.yml`) stay on GitHub: they
 exist to ask whether a site answers GitHub's runners, which only a runner
 can answer. They are one-off; delete each once its collector is built.
+
+### New Brunswick Hansard from the Library (16 November 2026)
+
+legnb.ca publishes Hansard from session 58-3 (November 2016) on. The
+Legislative Library emailed everything before that, 17 November 2009 (56-4)
+to 2 November 2016 (58-2), as PDFs: 42 emails numbered #1 to #43 (#30 never
+arrived), 412 sitting days, about 180 MB. Every session's sitting numbers run
+without a break except 57-2 sitting 26 (11 April 2012), asked for again.
+
+The PDFs live on the SSD in `~/runner/nb-library-hansard` (a top-level
+`~/runner` folder symlinked to `/Volumes/M6 Mini SSD/runner`), never in
+`data/raw` (30-day retention) and never in the repo. `ONE_OFF=nb-library`
+runs `tools/nb_library_hansard.py --dir ~/runner/nb-library-hansard`
+(`NB_LIBRARY_DIR` to point elsewhere), then New Brunswick's 5CA sheets. Days
+are keyed as the weekly keys them (`nb-<legislature>-<session>-<date>`), so a
+day is never stored twice; a later email's PDFs are added by copying them in
+and running it again. The reader (`src/ingest/prov_nb_library.py`) keeps
+each turn in the language it was spoken: 15,372 of the 71,375 turns are
+French, stored as `fr` and matched against the French layer. On the full
+set 99.6% of member turns resolve to a member.
 
 ### New Brunswick 56-4 (13 October 2026, branch `nb-56-4-gaps`)
 
