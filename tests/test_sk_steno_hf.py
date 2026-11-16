@@ -44,6 +44,23 @@ class ParseTests(unittest.TestCase):
         self.assertIn("documentId=249492", row["url"])
         self.assertIsNone(hf.row_of({"id": "x", "created": "2025-01-01"}, ATT))
 
+    def test_dataset_attribution_shape(self):
+        """The keys the published attribution.jsonl carries (read on the Mini, 16 Nov 2026)."""
+        att = hf.load_attribution([
+            '{"date": "2025-03-05", "document_id": 249500, "id": "nrsr_steno_sk_249500_2", '
+            '"license": "LicenseRef-PD-Official", "meeting_nr": 32, "speaker": "x", "term": 9, '
+            '"text_sha256": "ab", "url": "https://www.nrsr.sk/dl/Browser/Document?documentId=249500"}',
+            '{"date": "2025-03-06", "document_id": 249501, "id": "nrsr_steno_sk_249501_1", '
+            '"meeting_nr": null, "term": 9, "url": "https://www.nrsr.sk/dl/x"}'])
+        row = hf.row_of(rec(2, doc=249500, day="2025-03-05"), att)
+        self.assertEqual((row["meeting"], row["term"]), (32, 9))
+        self.assertIn("documentId=249500", row["url"])
+        self.assertTrue(hf.record(row, None, [])["debate"].startswith("32. schôdza NR SR"))
+        bare = hf.row_of(rec(1, doc=249501, day="2025-03-06"), att)
+        self.assertIsNone(bare["meeting"])
+        self.assertTrue(hf.record(bare, None, [])["debate"].startswith(
+            "Schôdza NR SR 2025-03-06 (9. volebné obdobie)"))
+
 
 class RunTests(unittest.TestCase):
     def setUp(self):
