@@ -1264,7 +1264,7 @@ day is never stored twice; a later email's PDFs are added by copying them in
 and running it again. The reader (`src/ingest/prov_nb_library.py`) keeps
 each turn in the language it was spoken: 15,372 of the 71,375 turns are
 French, stored as `fr` and matched against the French layer. On the full
-set 99.6% of member turns resolve to a member.
+set 63,562 of the 63,600 member turns (99.9%) resolve to a member.
 
 ### New Brunswick 56-4 (13 October 2026, branch `nb-56-4-gaps`)
 
