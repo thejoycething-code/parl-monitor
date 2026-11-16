@@ -96,6 +96,22 @@ class Day(unittest.TestCase):
         self.assertIn("Hon. Ms. Blais", {t["label"] for t in lib.parse_pdf(raw())})
 
 
+class FrenchLedDay(unittest.TestCase):
+    def test_a_day_that_opens_in_french_is_read(self):
+        # 7 November 2013: the record opens "Jour de séance 03" and the reply
+        # to the Throne Speech is narrated in French, with no comma.
+        paras = ["Jour de séance 3 le jeudi 7 novembre 2013", "Débat sur le discours du trône M. Gallant. . . .",
+                 "Jour de séance 03", "Chambre de l’Assemblée législative le jeudi 7 novembre 2013",
+                 "(La séance est ouverte à 13 h 5 sous la présidence de l’hon. D. Graham.", "Prière.)",
+                 "Débat sur le discours du trône",
+                 "M. Gallant reprend le débat ajourné sur la motion d’adresse en réponse au discours du "
+                 "trône, en ces termes : Avant de commencer, je veux remercier les gens de Kent.",
+                 "We should always remember that we are here for the people."]
+        turns = lib.parse_paragraphs(paras)
+        self.assertEqual([t["label"] for t in turns], ["Mr. Gallant"])
+        self.assertTrue(turns[0]["paras"][0].startswith("Avant de commencer"))
+
+
 class Folder(unittest.TestCase):
     def setUp(self):
         self.dir = tempfile.mkdtemp()

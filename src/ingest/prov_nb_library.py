@@ -70,7 +70,21 @@ _NARRATED = re.compile(
     r"^(?P<l>(?:" + _HON + r"\s*(?:" + _TITLE + r"\s*)?|" + _TITLE + r"\s*)[^,:]{1,50}),\s"
     r"(?:(?:after|as|having|rising|resuming|on behalf|with leave|à|après|au nom|reprenant)\b[^:]{0,300}?"
     r"|[^:]{0,300}?\b(?:spoke as follows|prononce le discours suivant))\s*:\s*(?P<r>.*)$", re.S)
-_OPEN = re.compile(r"^(?:Daily Sitting \d+|Assembly Chamber,?)$")
+# A French-led day: "M. Gallant reprend le débat ajourné sur la motion
+# d'adresse en réponse au discours du trône, en ces termes : ..." (7 November
+# 2013), with no comma after the name.
+_NARRATED_FR = re.compile(
+    r"^(?P<l>(?:" + _HON + r"\s*(?:" + _TITLE + r"\s*)?|" + _TITLE + r"\s*)[^,:]{1,50}?)\s+"
+    r"(?:reprend|prend la parole|propose)\b[^:]{0,300}?\ben ces termes\s*:\s*(?P<r>.*)$", re.S)
+# The record opens on "Daily Sitting 54 / Assembly Chamber," or, on a day
+# whose first words were French, "Jour de séance 03 / Chambre de
+# l'Assemblée législative le jeudi 7 novembre 2013".
+_OPEN = re.compile(r"^(?:Daily Sitting \d+|Assembly Chamber,?|Jour de séance \d+"
+                   r"|Chambre de l[’']Assemblée législative(?: \w+ \d{1,2}(?:er)? \w+ \d{4})?\.?)$")
+
+
+def _narrated(p):
+    return _NARRATED.match(p) or _NARRATED_FR.match(p)
 
 
 def parse_name(filename):
@@ -167,7 +181,7 @@ def parse_paragraphs(paras):
                 blocks[-1] = ("rubric", blocks[-1][1])
             blocks.append(("subject", p, sp.bill_number(p)))
             continue
-        m = _NARRATED.match(p) or _LABEL.match(p)
+        m = _narrated(p) or _LABEL.match(p)
         if m and len(m.group("l").split()) <= 7:
             blocks.append(("label", fix_label(m.group("l").strip()), m.group("r").strip()))
         elif p.startswith("(") or p.startswith("["):
@@ -213,13 +227,13 @@ def fix_label(label):
 
 
 def heading(p, nxt):
-    if _LABEL.match(p) or _NARRATED.match(p):
+    if _LABEL.match(p) or _narrated(p):
         return False
     return nbh.is_heading(p, nxt) or (
         # 'Questions orales' then 'Gaz de schiste' then 'M. Gallant : ...'
         len(p) <= 90 and len(p.split()) <= 12 and p[:1].isupper()
         and not re.search(r"[.?!:;,”\"’)\]—–-]$", p) and not re.match(r"^\d", p)
-        and bool(_LABEL.match(nxt) or _NARRATED.match(nxt)))
+        and bool(_LABEL.match(nxt) or _narrated(nxt)))
 
 
 def two_column(frags):
