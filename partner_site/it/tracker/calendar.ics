@@ -4,48 +4,38 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:it-row-15dff390da-20261110@parl-monitor
-DTSTAMP:20261109T060000Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:Date: Audizioni informali\, nell’ambito dell’esame della proposta di legge C. 2659 Marchetti\, recante “Istituzione e disciplina della figura professionale dell’assistente spirituale nell’ambito della rete per le cure
-CATEGORIES:Assisted dying
-DESCRIPTION:Xii commissione (affari sociali)\; also on the agenda: ore 12.35: rappresentanti della società italiana di psico-oncologia
-URL:https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202611&slGiorno=10&shadow_organo_parlamentare=3512
-END:VEVENT
-BEGIN:VEVENT
-UID:it-row-3822a7d19c-20261110@parl-monitor
-DTSTAMP:20261109T060000Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
+UID:it-row-6f36356775-20261117@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
 SUMMARY:Date: Modifiche alla legge 11 febbraio 1992\, n. 157\, recante norme per la protezione della fauna selvatica omeoterma e per il prelievo venatorio
 CATEGORIES:Freedom of religion
 DESCRIPTION:Xiii commissione (agricoltura)
-URL:https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202611&slGiorno=10&shadow_organo_parlamentare=3513
+URL:https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202611&slGiorno=17&shadow_organo_parlamentare=3513
 END:VEVENT
 BEGIN:VEVENT
-UID:it-row-9d08081062-20261112@parl-monitor
-DTSTAMP:20261109T060000Z
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261113
-SUMMARY:Date: Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso (seguito esame C. 2562 Kelany\, C. 1385 Iezzi e C. 2702 Bordonali - Rel. Kelany) (Non sono previste votazioni)
+UID:it-row-31f6e21e3d-20261118@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Date: Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso (seguito esame C. 2562 Kelany\, C. 1385 Iezzi e C. 2702 Bordonali - Rel. Kelany) (Sono previste votazioni)
 CATEGORIES:Freedom of religion
 DESCRIPTION:I commissione (affari costituzionali\, della presidenza del consiglio e interni)
-URL:https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202611&slGiorno=12&shadow_organo_parlamentare=3501
+URL:https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202611&slGiorno=18&shadow_organo_parlamentare=3501
 END:VEVENT
 BEGIN:VEVENT
-UID:it-row-350ed9890d-20261208@parl-monitor
-DTSTAMP:20261109T060000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Closes: PMA PER TUTTE PIÙ DIRITTI PIÙ MAMME
-CATEGORIES:Marriage family\,Surrogacy embryology
-DESCRIPTION:The popular-initiative proposal "PMA per tutte" closes on 8 December\; it would amend Law 40/2004 to open medically assisted procreation\, now reserved for heterosexual couples\, to single women\, female couples and others.
-URL:https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/6800002
+UID:it-row-73664b5130-20261119@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Date: rappresentanti della Rete nazionale per il contrasto ai fenomeni e ai discorsi d'odio
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:Vii commissione (cultura\, scienza e istruzione)
+URL:https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202611&slGiorno=19&shadow_organo_parlamentare=3507
 END:VEVENT
 BEGIN:VEVENT
 UID:it-row-0d48cfcb61-20261212@parl-monitor
-DTSTAMP:20261109T060000Z
+DTSTAMP:20261116T060000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Closes: Disposizioni per l’introduzione del congedo paritario obbligatorio tra madre e padre: Per il superamento delle disuguaglianze di genere\, la redistribuzione del lavoro di cura

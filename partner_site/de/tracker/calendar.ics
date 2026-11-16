@@ -4,43 +4,13 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:de-row-90dd215010-20261110@parl-monitor
-DTSTAMP:20261109T060000Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:Date: Drs. 23/3039 Bürgerschaftliches Ersuchen vom 15. Januar 2025: „Für eine Entkriminalisierung von Schwangerschaftsabbrüchen“ - Drs. 22/17542 (Unterrichtung durch die Präsidentin der Bürgerschaft)
-CATEGORIES:Abortion
-DESCRIPTION:A Hamburg Landtag committee on equality and anti-discrimination takes up a parliamentary request of 15 January 2025 calling for abortion to be decriminalised\, together with a report from the Bürgerschaft president on it.
-URL:https://www.hamburgische-buergerschaft.de/resource/blob/1102804/012b3f34b3e5b61ae8c97e5ace1564de/261110-dl-data.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:de-row-ea99d24fc9-20261110@parl-monitor
-DTSTAMP:20261109T060000Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:Date: Drs. 23/3811 Gleichstellungsbeauftragte - ihre Aufgaben und Ressourcen. Wie läuft es in den Dienststellen? (Große Anfrage SPD\, GRÜNE)
-CATEGORIES:Sex based rights
-DESCRIPTION:A Hamburg Landtag committee on equality and anti-discrimination takes a major inquiry from the SPD and Greens on the tasks and resources of equality officers in public offices.
-URL:https://www.hamburgische-buergerschaft.de/resource/blob/1102804/012b3f34b3e5b61ae8c97e5ace1564de/261110-dl-data.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:de-row-7109aa2ffd-20261111@parl-monitor
-DTSTAMP:20261109T060000Z
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261112
-SUMMARY:Date: 3. Fortschrittsbericht zum Landesaktionsplan Istanbul-Konvention
-CATEGORIES:Sex based rights\,Freedom of religion
-DESCRIPTION:Chamber business\, plenum\; also on the agenda: abschlussbericht zum „bremer landesaktionsplan zur umsetzung der istanbul-konvention\; antisemitismus im land bremen\; zwischenbericht: eckpunkte des zweiten landesaktionsplans zur umsetzung der
-URL:https://sd.bremische-buergerschaft.de/tops/?__=UGhVM0hpd2NXNFdFcExjZRT62-3swLy5X0hFTbsG_FA
-END:VEVENT
-BEGIN:VEVENT
-UID:de-row-f676a8423d-20261111@parl-monitor
-DTSTAMP:20261109T060000Z
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261112
-SUMMARY:Date: Schutzräume für Frauen erhalten: Das „Selbstbestimmungsgesetz“ (SBGG) muss aufgehoben und Objektivität im Personenstandswesen gewährleistet werden
-CATEGORIES:Sex based rights\,Freedom of religion
-DESCRIPTION:Bill stage\, plenum\; also on the agenda: staatsvertrag mit islamischen religionsgemeinschaften im land bremen - umsetzung
-URL:https://sd.bremische-buergerschaft.de/tops/?__=UGhVM0hpd2NXNFdFcExjZRT62-3swLy5X0hFTbsG_FA
+UID:de-row-27450dc214-20261224@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Closes: Änderung des Beflaggungserlasses des Bundes
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:Petition closes (co-signature)
+URL:https://epetitionen.bundestag.de/petitionen/_2026/_07/_14/Petition_204719.nc.html
 END:VEVENT
 END:VCALENDAR

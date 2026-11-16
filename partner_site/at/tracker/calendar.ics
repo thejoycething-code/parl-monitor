@@ -4,13 +4,13 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:at-row-3ed4e1356b-20261110@parl-monitor
-DTSTAMP:20261109T060000Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:Date: Selbstständiger Antrag von Abgeordneten: Kindergrundsicherung einführen: Kein Kind soll in Armut aufwachsen müssen
+UID:at-row-3a30b7f166-20261118@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Date: Bericht des Rechnungshofausschusses über den Bericht des Rechnungshofes betreffend Leistungen nach dem Kinderbetreuungsgeldgesetz\; Follow-up-Überprüfung - Reihe BUND 2024/31 (III-54 /673 d.B.)
 CATEGORIES:Marriage family
-DESCRIPTION:Motion\, ausschuss für soziales
-URL:https://pallast2.stmk.gv.at/pallast-p/pub/document?ref=fd62adac-892f-4cd7-85d7-6b22eb2ebcec
+DESCRIPTION:Nationalrat\, plenary
+URL:https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/105/TO_16770204.html
 END:VEVENT
 END:VCALENDAR

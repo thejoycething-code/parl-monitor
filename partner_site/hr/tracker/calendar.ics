@@ -4,23 +4,13 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:hr-row-032d3507cb-20261110@parl-monitor
-DTSTAMP:20261109T060000Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:Date: IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2025. GODINU - podnositeljica: pravobraniteljica za djecu
-CATEGORIES:Parental rights education
-DESCRIPTION:40. sjednica odbora za obitelj\, mlade i sport
-URL:https://www.sabor.hr/hr/press/40-sjednica-odbora-za-obitelj-mlade-i-sport-0
-END:VEVENT
-BEGIN:VEVENT
-UID:hr-row-4c52c32d22-20261111@parl-monitor
-DTSTAMP:20261109T060000Z
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261112
-SUMMARY:Date: Stajalište Republike Hrvatske o Prijedlogu direktive Europskog parlamenta i Vijeća o suzbijanju seksualnog zlostavljanja i seksualnog iskorištavanja djece i dječje pornografije
-CATEGORIES:Prostitution\, trafficking and sexual exploitation
-DESCRIPTION:31. sjednica odbora za europske poslove
-URL:https://www.sabor.hr/hr/press/31-sjednica-odbora-za-europske-poslove-0
+UID:hr-row-29516766c8-20261119@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Date: PREDSTAVLJANJE REZULTATA ISTRAŽIVANJA „WOMEN IN MEDIA” O SEKSUALNOM UZNEMIRAVANJU I NASILJU NAD ŽENAMA U MEDIJIMA - Sindikat novinara Hrvatske
+CATEGORIES:Sex based rights\,Free speech\, privacy and civil liberties
+DESCRIPTION:42. sjednica odbora za ravnopravnost spolova
+URL:https://www.sabor.hr/hr/press/42-sjednica-odbora-za-ravnopravnost-spolova
 END:VEVENT
 END:VCALENDAR

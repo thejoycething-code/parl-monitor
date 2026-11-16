@@ -3,34 +3,4 @@ VERSION:2.0
 PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
-BEGIN:VEVENT
-UID:mx-row-042121ee3b-20261110@parl-monitor
-DTSTAMP:20261109T060000Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:Date: De la Comisión de Derechos Humanos\, a la tercera reunión de junta directiva\, que se realizará el martes 10 de noviembre\, a las 17:00 horas
-CATEGORIES:Surrogacy embryology\,Prostitution\, trafficking and sexual exploitation
-DESCRIPTION:Comisión de derechos humanos\; also on the agenda: de la comisión de derechos humanos\, a la tercera reunión ordinaria
-URL:https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261106.html#Convocatoria3
-END:VEVENT
-BEGIN:VEVENT
-UID:mx-row-b5eb948e74-20261110@parl-monitor
-DTSTAMP:20261109T060000Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:Date: INTERVENCIÓN DE LA DIPUTADA ARLENE MORENO MACIEL \, PRESIDENTA DE LA COMISIÓN PERMANENTE DE IGUALDAD DE GÉNERO.
-CATEGORIES:Sex based rights
-DESCRIPTION:Chamber business\, pleno
-URL:https://www.cbcs.gob.mx/index.php/xvii-legislatura/xvii-leg-tercer-ano/xvii-leg-tercer-ano-primer-periodo/orden-del-dia/9475-sesion-publica-solemne-del-martes-10-de-noviembre-de-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:mx-row-e2fbab53a9-20261110@parl-monitor
-DTSTAMP:20261109T060000Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:Date: PRIMERA LECTURA DEL DICTAMEN CON PROYECTO DE DECRETO QUE PRESENTAN LAS COMISIONES UNIDAS DE IGUALDAD DE GÉNERO Y DE CULTURA Y ARTES
-CATEGORIES:Sex based rights
-DESCRIPTION:Bill stage\, pleno
-URL:https://www.cbcs.gob.mx/index.php/xvii-legislatura/xvii-leg-tercer-ano/xvii-leg-tercer-ano-primer-periodo/orden-del-dia/9476-sesion-publica-ordinaria-del-martes-10-de-noviembre-de-2026
-END:VEVENT
 END:VCALENDAR

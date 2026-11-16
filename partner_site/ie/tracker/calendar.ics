@@ -3,14 +3,4 @@ VERSION:2.0
 PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
-BEGIN:VEVENT
-UID:ie-2026-54-20261110@parl-monitor
-DTSTAMP:20261109T060000Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:Committee Stage (Seanad): Broadcasting (Amendment) Bill 2026
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Committee Stage (Seanad)
-URL:https://www.oireachtas.ie/en/bills/bill/2026/54/
-END:VEVENT
 END:VCALENDAR

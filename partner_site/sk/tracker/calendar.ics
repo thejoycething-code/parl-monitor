@@ -3,4 +3,24 @@ VERSION:2.0
 PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:sk-row-2277af5098-20261117@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Closes: Návrh vyhlášky Ministerstva práce\, sociálnych vecí a rodiny Slovenskej republiky\, ktorou sa mení a dopĺňa Vyhláška Ministerstva práce\, sociálnych vecí a rodiny Slovenskej republiky č. 103/2018 Z. z.
+CATEGORIES:Parental rights education
+DESCRIPTION:Consultation closes
+URL:https://www.slov-lex.sk/elegislativa/legislativne-procesy/SK/PI/2026/266
+END:VEVENT
+BEGIN:VEVENT
+UID:sk-doc-843f2ecfa1-20261117@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Closes: Návrh vyhlášky Ministerstva práce\, sociálnych vecí a rodiny Slovenskej republiky\, ktorou sa mení a dopĺňa Vyhláška Ministerstva práce\, sociálnych vecí a rodiny Slovenskej republiky č. 103/2018 Z. z.\, ktorou sa vykonávajú niektoré ustanove
+CATEGORIES:Parental rights education
+DESCRIPTION:Open
+URL:https://www.slov-lex.sk/elegislativa/legislativne-procesy/SK/PI/2026/266
+END:VEVENT
 END:VCALENDAR

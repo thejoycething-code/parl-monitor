@@ -187,10 +187,29 @@ watches:
   note: 'auto: Oral evidence; conversion practices; Conversion Practices Bill'
   source: auto
 - date: '2026-11-16'
+  house: Joint
+  term: Draft Conversion Practices Bill (Joint Committee)
+  area: 4
+  note: 'auto: Oral evidence; conversion practices; Conversion Practices Bill'
+  source: auto
+- date: '2026-11-16'
   house: Lords
   term: Courts and Tribunals Bill - committee stage (day 2)
   area: 6
   note: 'auto: Legislation; Courts and Tribunals Bill'
+  source: auto
+- date: '2026-11-17'
+  house: Commons
+  term: Immigration and Asylum Bill
+  area: 11
+  note: 'Immigration and Asylum Bill: Report stage (bill 4254)'
+  source: bill
+  bill: 4254
+- date: '2026-11-17'
+  house: Commons
+  term: 'Immigration and Asylum Bill: Remaining stages'
+  area: 11
+  note: 'auto: Legislation; Immigration and Asylum Bill; immigration'
   source: auto
 - date: '2026-11-17'
   house: Lords
@@ -200,6 +219,18 @@ watches:
   source: bill
   bill: 4124
   min_speakers: 8
+- date: '2026-11-19'
+  house: Joint
+  term: Draft Conversion Practices Bill (Joint Committee)
+  area: 4
+  note: 'auto: Oral evidence; conversion practices; Conversion Practices Bill'
+  source: auto
+- date: '2026-11-20'
+  house: Lords
+  term: Complications from Abortions (Annual Report) Bill - second r
+  area: 1
+  note: 'auto: Legislation; abortions'
+  source: auto
 - date: '2026-11-23'
   house: Lords
   term: Health Bill
@@ -216,3 +247,9 @@ watches:
   source: bill
   bill: 4124
   min_speakers: 8
+- date: '2026-11-26'
+  house: Commons
+  term: Islamophobia Awareness Month
+  area: 7
+  note: 'auto: Westminster Hall debate; Islamophobia'
+  source: auto

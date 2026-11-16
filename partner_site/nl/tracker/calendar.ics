@@ -4,26 +4,26 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:nl-36390-20261214@parl-monitor
-DTSTAMP:20261109T060000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+UID:nl-36390-20270111@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
 SUMMARY:Plenary: Wijziging van Boek 1 en Boek 10 van het Burgerlijk : 36390
 CATEGORIES:Marriage family\,Surrogacy embryology
 DESCRIPTION:Plenary: Wijziging van Boek 1 en Boek 10 van het Burgerlijk Wetboek en enige and
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-36663-20261210@parl-monitor
-DTSTAMP:20261109T060000Z
+DTSTAMP:20261116T060000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:vaste commissie voor Onderwijs\, Cultuur en Wetenschap: RSJ-a: Wijziging van de Leerplichtwet 1969 en enige andere onderwijswetten in verband met het voorkomen en het terugdringen van verzuim in het funderend onderwijs en het beroepsonderwijs (Wet te
+SUMMARY:vaste commissie voor Onderwijs\, Cultuur en Wetenschap: RSJ-a: Wet terugdringen schoolverzuim
 CATEGORIES:Parental rights education
 DESCRIPTION:vaste commissie voor Onderwijs\, Cultuur en Wetenschap: RSJ-advies Strafrechtelij
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-f9e2778bfb-20261118@parl-monitor
-DTSTAMP:20261109T060000Z
+DTSTAMP:20261116T060000Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Big date: Antwoorden op vragen commissie over de Kabinetsreactie op mededeling Europese Commissie inzake abortuszorg (Kamerstuk 32 279-292)
@@ -32,8 +32,28 @@ DESCRIPTION:A health committee debate on medical ethics and organ donation inclu
 URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=d8bdb873-99ff-431f-b066-92246066b02d
 END:VEVENT
 BEGIN:VEVENT
+UID:nl-row-30987034d5-20261119@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Date: Wijziging van de Wet educatie en beroepsonderwijs in verband met de uitwerking van de burgerschapsopdracht voor instellingen die beroepsonderwijs of een opleiding voortgezet algemeen volwassenenonderwijs verzorgen
+CATEGORIES:Parental rights education
+DESCRIPTION:Vaste commissie voor onderwijs\, cultuur en wetenschap
+URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=19f60de0-4cb3-4f0b-9d79-145eaafe6ad0
+END:VEVENT
+BEGIN:VEVENT
+UID:nl-row-17ead8f812-20261119@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Date: Inzet voor internationale aandacht voor een internationale dag met betrekking tot huwelijkse gevangenschap
+CATEGORIES:Marriage family
+DESCRIPTION:Vaste commissie voor onderwijs\, cultuur en wetenschap
+URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=753c4342-6eb3-4be4-9a79-4319011eb5c7
+END:VEVENT
+BEGIN:VEVENT
 UID:nl-row-a4a770c7d6-20261123@parl-monitor
-DTSTAMP:20261109T060000Z
+DTSTAMP:20261116T060000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Date: Rectificatie Lhbtiqa+-monitor 2024
@@ -42,8 +62,18 @@ DESCRIPTION:The Dutch education\, culture and science committee holds a legislat
 URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=4c478d33-d7e9-4cb0-ab9f-49d6a68c434f
 END:VEVENT
 BEGIN:VEVENT
+UID:nl-row-6ee279cfd5-20261126@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Date: Intrekking van de Rijkswet van 10 februari 2017\, houdende wijziging van de Rijkswet op het Nederlanderschap in verband met het intrekken van het Nederlanderschap
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:Vaste commissie voor justitie en veiligheid
+URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=e1ec3ad7-8dd2-4247-8069-ae519e0cf6f2
+END:VEVENT
+BEGIN:VEVENT
 UID:nl-row-63e840d984-20261202@parl-monitor
-DTSTAMP:20261109T060000Z
+DTSTAMP:20261116T060000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Date: Rapport wetsevaluatie verduidelijking wettelijke burgerschapsopdracht
@@ -53,7 +83,7 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-798243e883-20261202@parl-monitor
-DTSTAMP:20261109T060000Z
+DTSTAMP:20261116T060000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Date: Kabinetsreactie advies Gezondheidsraad Transgenderzorg voor Jongeren
@@ -63,7 +93,7 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-2b6168a8f6-20261203@parl-monitor
-DTSTAMP:20261109T060000Z
+DTSTAMP:20261116T060000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Date: Technische briefing over de Strategiebrief Online kinderrechten
@@ -73,7 +103,7 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-8c37db403c-20261207@parl-monitor
-DTSTAMP:20261109T060000Z
+DTSTAMP:20261116T060000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Date: Wijziging van de Wet gelijke behandeling van mannen en vrouwen en enige andere wetten in verband met de implementatie van Richtlijn 2023/970 ter versterking van de toepassing van het beginsel van gelijke beloning van
@@ -83,7 +113,7 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-2924e60be9-20261208@parl-monitor
-DTSTAMP:20261109T060000Z
+DTSTAMP:20261116T060000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Date: Reactie op verzoek commissie over de brand brief van Privacy First over verplichtstelling Europese digitale identiteit bij banken
@@ -93,7 +123,7 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-268d3aa407-20261209@parl-monitor
-DTSTAMP:20261109T060000Z
+DTSTAMP:20261116T060000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Date: Beleidsreactie op de bevindingen uit het onderzoeksrapport: 'Femicide in de Nederlandse rechtspraktijk: juridische erkenning en straftoemeting'
@@ -103,7 +133,7 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-d994133a50-20261209@parl-monitor
-DTSTAMP:20261109T060000Z
+DTSTAMP:20261116T060000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Date: Rondetafelgesprek Sociale media en kinderrechten
@@ -113,7 +143,7 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-b8374c6d2a-20261210@parl-monitor
-DTSTAMP:20261109T060000Z
+DTSTAMP:20261116T060000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Date: RSJ-advies Strafrechtelijke aanpak van schoolverzuim
@@ -122,18 +152,8 @@ DESCRIPTION:An advisory paper on criminal enforcement of truancy is tabled for a
 URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=94dfe3dc-57fd-4800-927b-d87ebcd624a8
 END:VEVENT
 BEGIN:VEVENT
-UID:nl-row-05ed468390-20261214@parl-monitor
-DTSTAMP:20261109T060000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Big date: Wijziging van Boek 1 en Boek 10 van het Burgerlijk Wetboek en enige andere wetten in verband met de introductie van onder meer een regeling voor draagmoederschap en de versterking van het recht van het kind op
-CATEGORIES:Marriage family\,Surrogacy embryology
-DESCRIPTION:The Tweede Kamer holds a plenary debate on bill 36390\, which would amend the Civil Code to introduce rules on surrogacy and strengthen a child's right to information about their parentage.
-URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=614ef65e-7b65-4dc5-aeee-4ad0089c3d3a
-END:VEVENT
-BEGIN:VEVENT
 UID:nl-row-afa1ea2349-20261216@parl-monitor
-DTSTAMP:20261109T060000Z
+DTSTAMP:20261116T060000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Date: Fiche: Aanbeveling gemeenschappelijk kader leeftijdsverificatie
@@ -143,12 +163,22 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-d8b03228fd-20261217@parl-monitor
-DTSTAMP:20261109T060000Z
+DTSTAMP:20261116T060000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Date: Plan tegen huwelijkse gevangenschap van Nederlanders in het buitenland
 CATEGORIES:Marriage family
 DESCRIPTION:The Dutch foreign affairs committee debates the state of consular affairs on 18 November\, with a plan against Dutch nationals being held in marriages abroad on the agenda.
 URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=f1132a7a-9555-4002-a50c-02419b2c6a87
+END:VEVENT
+BEGIN:VEVENT
+UID:nl-row-948815d3af-20270111@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Big date: Wijziging van Boek 1 en Boek 10 van het Burgerlijk Wetboek en enige andere wetten in verband met de introductie van onder meer een regeling voor draagmoederschap en de versterking van het recht van het kind op
+CATEGORIES:Marriage family\,Surrogacy embryology
+DESCRIPTION:The Tweede Kamer holds a plenary debate on bill 36390\, which would amend the Civil Code to introduce rules on surrogacy and strengthen a child's right to information about their parentage.
+URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=614ef65e-7b65-4dc5-aeee-4ad0089c3d3a
 END:VEVENT
 END:VCALENDAR

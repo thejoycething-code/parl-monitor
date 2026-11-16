@@ -4,58 +4,8 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:ch-row-7b1bb8d4f6-20261109@parl-monitor
-DTSTAMP:20261109T060000Z
-DTSTART;VALUE=DATE:20261109
-DTEND;VALUE=DATE:20261110
-SUMMARY:Date: Jahresberichte und Nachweis der Einhaltung der negativen Zweckbindung der Kirchensteuern der juristischen Personen 2025 der Evangelisch-reformierten Landeskirche
-CATEGORIES:Sex based rights\,Freedom of religion
-DESCRIPTION:Chamber business\, kantonsrat\; also on the agenda: lernen aus femiziden: standardisierte indikatorengestütztes monitoring und
-URL:https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/7e1c50e5db034f7d8ea3991092d4e718-332/1/pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:ch-row-734ec1d89b-20261109@parl-monitor
-DTSTAMP:20261109T060000Z
-DTSTART;VALUE=DATE:20261109
-DTEND;VALUE=DATE:20261110
-SUMMARY:Date: Standesinitiative: Konversionsmassnahmen wirksam verbieten (Reduzierte Debatte)
-CATEGORIES:Conversion practices
-DESCRIPTION:Debate\, kantonsrat
-URL:https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/7e1c50e5db034f7d8ea3991092d4e718-332/1/pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:ch-row-6f6a1a1728-20261111@parl-monitor
-DTSTAMP:20261109T060000Z
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261112
-SUMMARY:Date: Gesichtserkennungs-Software für Kantonspolizei und Staatsanwaltschaft
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:The cantonal Grosser Rat takes up facial recognition software for the cantonal police and public prosecutor\, which concerns surveillance and civil liberties.
-URL:https://grosserrat.bs.ch/ratsbetrieb/ratsprotokolle
-END:VEVENT
-BEGIN:VEVENT
-UID:ch-row-7b22e70dfb-20261111@parl-monitor
-DTSTAMP:20261109T060000Z
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261112
-SUMMARY:Date: Interpellation Rahel Zimmermann\, PS\, Lisa Salamin\, PS\, und Noémie Constantin\, PS: Deepfakes\, pornografische Inhalte und digitale sexualisierte Gewalt im Kanton Wallis 2026.05.137
-CATEGORIES:Free speech\, privacy and civil liberties\,Prostitution\, trafficking and sexual exploitation
-DESCRIPTION:The Valais Grand Council hears an interpellation from three Socialist members on deepfakes\, pornographic content and digital sexualised violence in the canton\, which bears on online content and sexual exploitation.
-URL:https://parlement.vs.ch/app/de/search/parl_session/280737
-END:VEVENT
-BEGIN:VEVENT
-UID:ch-row-96863d88fc-20261112@parl-monitor
-DTSTAMP:20261109T060000Z
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261113
-SUMMARY:Date: Motion Marie-Claude Schöpfer-Pfaffen\, neo - Die sozialliberale Mitte\, Caroline Kreuzer-Pfammatter\, neo - Die sozialliberale Mitte\, Philipp Loretan\, neo - Die sozialliberale Mitte\, und Marco Wenger\, neo
-CATEGORIES:Sex based rights\,Marriage family
-DESCRIPTION:The Valais Grand Council takes a motion from four members of the neo group to introduce individual taxation in the canton\, which bears on how couples and families are taxed.
-URL:https://parlement.vs.ch/app/de/search/parl_session/280737
-END:VEVENT
-BEGIN:VEVENT
 UID:ch-row-4f46fd1a0d-20261118@parl-monitor
-DTSTAMP:20261109T060000Z
+DTSTAMP:20261116T060000Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Date: Gesichtserkennungs-Software für Kantonspolizei und Staatsanwaltschaft
@@ -65,7 +15,7 @@ URL:https://grosserrat.bs.ch/ratsbetrieb/ratsprotokolle
 END:VEVENT
 BEGIN:VEVENT
 UID:ch-row-74297e7509-20261118@parl-monitor
-DTSTAMP:20261109T060000Z
+DTSTAMP:20261116T060000Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Date: Postulat FDP-Fraktion «Chancen der Individualbesteuerung für eine liberale Steuerreform nutzen»
@@ -75,7 +25,7 @@ URL:https://www.gl.ch/parlament/landrat/traktandenliste-landrat-.html/238
 END:VEVENT
 BEGIN:VEVENT
 UID:ch-row-3839092168-20261119@parl-monitor
-DTSTAMP:20261109T060000Z
+DTSTAMP:20261116T060000Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Date: Perspektive Berufsbildung: Geschlechtergerechte MINT-Förderung ab Kindergartenbeginn
@@ -85,7 +35,7 @@ URL:https://baselland.talus.ch/de/politik/cdws/sitzung.php?gid=059a45326f0049909
 END:VEVENT
 BEGIN:VEVENT
 UID:ch-row-aaabdda814-20261123@parl-monitor
-DTSTAMP:20261109T060000Z
+DTSTAMP:20261116T060000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Date: Lernen aus Femiziden: standardisiertes\, indikatorengestütztes Monitoring und interdisziplinäre Reviews
@@ -95,7 +45,7 @@ URL:https://www.gr.be.ch/de/start/sessionen/sessionen-auswahl/sessionsdetail.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:ch-row-d67043b8ca-20261130@parl-monitor
-DTSTAMP:20261109T060000Z
+DTSTAMP:20261116T060000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Big date: Gesetzliche Grundlagen für die Zulassung des assistierten Suizids schaffen
@@ -105,7 +55,7 @@ URL:https://www.ratsinfo.sg.ch/sessionen/110
 END:VEVENT
 BEGIN:VEVENT
 UID:ch-row-5600d2c839-20261130@parl-monitor
-DTSTAMP:20261109T060000Z
+DTSTAMP:20261116T060000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Date: Kostenexplosion bei schulergänzender Kinderbetreuung - Überforderung kleiner Schulgemeinden?

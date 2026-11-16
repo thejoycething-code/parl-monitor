@@ -4,8 +4,28 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
+UID:fr-row-62b5d3a653-20261117@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Date: nomination de rapporteurs sur :
+CATEGORIES:Surrogacy embryology
+DESCRIPTION:Commission des affaires sociales
+URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461548
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-row-f09ea94cdd-20261118@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Date: - Conférence organisée dans le cadre de la journée internationale des droits de l’enfant autour du thème : les enfants\, une minorité discriminée ? Avec M. Benjamin Moron-Puech
+CATEGORIES:Parental rights education
+DESCRIPTION:Délégation aux droits des enfants
+URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461673
+END:VEVENT
+BEGIN:VEVENT
 UID:fr-row-613f1fbbb3-20261118@parl-monitor
-DTSTAMP:20261109T060000Z
+DTSTAMP:20261116T060000Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Date: Nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans : examen de la proposition de résolution européenne \;
@@ -15,7 +35,7 @@ URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461513
 END:VEVENT
 BEGIN:VEVENT
 UID:fr-row-cc206f34bc-20261125@parl-monitor
-DTSTAMP:20261109T060000Z
+DTSTAMP:20261116T060000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Date: Examen du texte
@@ -24,8 +44,18 @@ DESCRIPTION:A possible European affairs committee review of an unnamed text. Not
 URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461514
 END:VEVENT
 BEGIN:VEVENT
+UID:fr-row-179214fd6c-20261201@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Date: Discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples\, et des femmes engagées dans une démarche d’assistance médicale à la procréation
+CATEGORIES:Surrogacy embryology
+DESCRIPTION:Séance publique
+URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31104
+END:VEVENT
+BEGIN:VEVENT
 UID:fr-row-f882cca830-20261202@parl-monitor
-DTSTAMP:20261109T060000Z
+DTSTAMP:20261116T060000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Date: Table ronde\, non ouverte à la presse\, de la réponse de l'État avec les organismes SDFE\, OFAC / PHAROS\, le Pôle national de lutte contre la haine en ligne\, la DILCRAH\, le ministère de l'Éducation nationale\, l'Arcom
