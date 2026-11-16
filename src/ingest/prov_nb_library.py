@@ -48,8 +48,9 @@ SUPER_RISE = 8
 _ORD = {"first": 1, "second": 2, "third": 3, "fourth": 4, "fifth": 5, "sixth": 6}
 _SESSION = re.compile(r"(first|second|third|fourth|fifth|sixth)session(\d{2})(?:st|nd|rd|th)assembly", re.I)
 # "54 2013-06-18c.pdf", "13 2009-12-08 c.pdf", "15 2016-02-04b.pdf", and from
-# December 2015 "07 2015-12-10 BL.pdf" (one column, as spoken, like "c").
-_FILE = re.compile(r"^(?P<n>\d{1,3})\s+(?P<d>\d{4}-\d{2}-\d{2})\s*(?P<ed>[a-z]{0,2})\.pdf$", re.I)
+# December 2015 "07 2015-12-10 BL.pdf" (one column, as spoken, like "c"),
+# and once "02 2013-11-06c .pdf".
+_FILE = re.compile(r"^(?P<n>\d{1,3})\s+(?P<d>\d{4}-\d{2}-\d{2})\s*(?P<ed>[a-z]{0,2})\s*\.pdf$", re.I)
 _CLOCK = re.compile(r"^\d{3}\s+\d{1,2}:\d{2}$|^\d{1,2}:\d{2}$")
 _HON = r"(?:Hon\.|L[’']hon\.)"
 _TITLE = r"(?:Mr\.|Ms\.|Mrs\.|Miss|Dr\.|M\.|Mme|Mlle)"
