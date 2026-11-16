@@ -1172,6 +1172,14 @@ with the end of its output. Nothing caps the clock here, but give
     cd ~ && nohup ~/runner/parl-monitor/tools/mini_run.sh sk-docs-backfill \
       >> ~/runner/logs/sk-docs-backfill.log 2>&1 &
 
+    # Slovakia, 16 November 2026: the 9th term's speeches December 2024 to
+    # January 2026 from the Hugging Face dataset PiotrSty/nrsr-steno-slovak
+    # (a one-off; downloads 230 MB once into ~/runner/cache/sk-steno/ and
+    # pyarrow into ~/runner/pylib/sk-steno/). Dry run first (SK_STENO_DRY=1),
+    # then the same without it.
+    cd ~ && SK_STENO_DRY=1 nohup ~/runner/parl-monitor/tools/mini_run.sh sk-steno-backfill \
+      >> ~/runner/logs/sk-steno-backfill.log 2>&1 &
+
     # Slovakia, P7: every member's position on the term's 4,606 votes (the
     # weekly reads about 440 a week); vote pages only, as long as JOB_TIMEOUT
     # leaves after the publish; rerun until it says no vote is owed.
