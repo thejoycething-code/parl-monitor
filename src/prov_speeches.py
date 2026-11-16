@@ -83,7 +83,7 @@ def feed(prov):
 _CHAIR = re.compile(
     r"^(?:the\s+|madam\s+|madame\s+|mister\s+|mr\.?\s+|mrs\.?\s+|ms\.?\s+|m\.\s+|mme\s+|le\s+|la\s+)?"
     r"(?:hon\.\s+the\s+)?(?:(?:deputy|acting|assistant|associate|second|third)\s+(?:deputy\s+)?)?"
-    r"(?:speaker|chair(?:person|man|woman)?|(?:vice-)?presidente?|presiding\s+officer)\b"
+    r"(?:vice-?)?(?:speaker|chair(?:person|man|woman)?|presidente?|presiding\s+officer)\b"
     r"|^(?:the\s+|le\s+|la\s+)?(?:(?:deputy|assistant|acting|principal)\s+)?"
     r"(?:clerk|table\s+officer|sergeant|interpreter|secretaire|greffier|greffiere)\b"
     r"|^(?:his|her|son)\s+(?:honour|excellence)\b|^(?:the\s+)?(?:lieutenant|administrator)\b")
@@ -328,10 +328,15 @@ def classify_turn(tax, wl, prov, turn, language, titles=(), bill_key=None):
     return res
 
 
-def store_day(ctx, day, turns, resolver, tax, wl, language="en", problems=(), when=None):
+def store_day(ctx, day, turns, resolver, tax, wl, language="en", problems=(), when=None, fr_tax=None):
     """Store one day's speeches on our ground and its prov_speech_sittings
     row. `day`: {key, date, legislature, session, url}. `turns`: [{label,
-    paras, rubric, subject, bill, hint}]. Returns the totals."""
+    paras, rubric, subject, bill, hint}]. Returns the totals.
+
+    A turn may carry its own 'language' (16 November 2026: New Brunswick's
+    pre-2016 Hansard from the Legislative Library is one column as spoken,
+    English or French turn by turn). A French turn goes to `fr_tax` when
+    the run has one, else to `tax` as before; it is stored as 'fr' either way."""
     when = when or ps.today()
     conn, prov = ctx.conn, ctx.prov
     keys = resolve_turns(conn, prov, resolver, turns, day["date"], day.get("legislature"),
@@ -358,7 +363,9 @@ def store_day(ctx, day, turns, resolver, tax, wl, language="en", problems=(), wh
                 titles = []
             bills[cache] = (bk, titles)
         bill_key, titles = bills[cache]
-        res = classify_turn(tax, wl, prov, t, language, titles=titles, bill_key=bill_key)
+        lang = t.get("language") or language
+        res = classify_turn(fr_tax if lang == "fr" and fr_tax is not None else tax, wl, prov, t, lang,
+                            titles=titles, bill_key=bill_key)
         if not res.on_our_ground():
             continue
         if not key:
@@ -369,7 +376,7 @@ def store_day(ctx, day, turns, resolver, tax, wl, language="en", problems=(), wh
             "legislature, session, seq, rubric, how, matched_terms, tier, source_url) "
             "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
             ("{0}-{1}".format(day["key"], seq), prov, day["key"], day["date"], t.get("subject"),
-             bill_key, key, clean_label(t["label"]), language, text, json.dumps(res.areas),
+             bill_key, key, clean_label(t["label"]), lang, text, json.dumps(res.areas),
              res.excerpt or lead(text), when, day.get("legislature"), day.get("session"), seq, t.get("rubric"),
              how, json.dumps(res.terms), res.tier, day.get("url")))
         totals["stored"] += 1
@@ -462,7 +469,7 @@ def unreadable_note(conn, key):
     return (row[1] or "") if row and row[0] == "unreadable" else None
 
 
-def collect_days(ctx, days, read_day, resolver_for, tax, wl, language="en", recheck=None):
+def collect_days(ctx, days, read_day, resolver_for, tax, wl, language="en", recheck=None, fr_tax=None):
     """Read every listed day in the window not already read cleanly.
     read_day(day) -> (turns, problems) or raises prov_fetch.Unreadable, or
     NoSitting when the page is the House's own notice that it did not sit;
@@ -517,7 +524,8 @@ def collect_days(ctx, days, read_day, resolver_for, tax, wl, language="en", rech
             store_unreadable(ctx, day, "; ".join(problems or ["not fetched"]))
             stats["day_gaps"] += 1
             continue
-        t = store_day(ctx, day, turns, resolver_for(day), tax, wl, language=language, problems=problems)
+        t = store_day(ctx, day, turns, resolver_for(day), tax, wl, language=language, problems=problems,
+                      fr_tax=fr_tax)
         stats["days_read"] += 1
         stats["turns"] += t["turns"]
         stats["members"] += t["members"]

@@ -107,7 +107,7 @@ class LabelTests(unittest.TestCase):
                       "The Deputy Clerk (Mr. Todd Decker)", "Some Hon. Members", "An Honourable Member",
                       "Le Président", "La Vice- Présidente (Mme Soucy)", "Des voix", "Une voix",
                       "Le Secrétaire adjoint", "SPEAKER (Lane)", "CLERK", "His Honour", "Interjection",
-                      "The C hair", "Disclaimer"):
+                      "The C hair", "Disclaimer", "Mr. Vice-Chairman"):
             self.assertTrue(sp.is_chair(label), label)
         for label in ("Hon. Doug Ford", "MLA Asagwara", "S. CROCKER", "M. Legault", "Mrs. Smith",
                       "Hon. Mr. Cockrill", "Member LaGrange", "PREMIER WAKEHAM"):
@@ -303,6 +303,21 @@ class StoreTests(unittest.TestCase):
         sp.store_day(ctx, day, [turn("M. Jolin-Barrette", "Ce qu'on vient faire, c'est d'inscrire la laïcité de l'État.")],
                      pn.Resolver.from_conn(conn, "qc"), pc.load_french_taxonomy("qc"), pc.load_watchlist("qc"),
                      language="fr")
+        row = conn.execute("SELECT member_key, language, areas FROM prov_speeches").fetchone()
+        self.assertEqual((row["member_key"], row["language"]), ("1", "fr"))
+        self.assertIn(8, json.loads(row["areas"]))
+
+    def test_a_turn_in_its_own_language_goes_to_that_languages_taxonomy(self):
+        # New Brunswick before 2016 (prov_nb_library): one column as spoken.
+        conn = _conn()
+        member(conn, "qc", "1", "Simon", "Jolin-Barrette", "Borduas", leg=42)
+        conn.commit()
+        ctx = Ctx(conn, "qc")
+        day = {"key": "qc-42-1-2019-06-16", "date": "2019-06-16", "legislature": 42, "session": 1}
+        fr = turn("M. Jolin-Barrette", "Ce qu'on vient faire, c'est d'inscrire la laïcité de l'État.")
+        fr["language"] = "fr"
+        sp.store_day(ctx, day, [fr], pn.Resolver.from_conn(conn, "qc"), pc.load_taxonomy(),
+                     pc.load_watchlist("qc"), language="en", fr_tax=pc.load_french_taxonomy("qc"))
         row = conn.execute("SELECT member_key, language, areas FROM prov_speeches").fetchone()
         self.assertEqual((row["member_key"], row["language"]), ("1", "fr"))
         self.assertIn(8, json.loads(row["areas"]))

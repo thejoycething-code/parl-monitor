@@ -70,6 +70,17 @@
 #                         nohup ~/runner/parl-monitor/tools/mini_run.sh prov-backfill \
 #                         >> ~/runner/logs/prov-backfill.log 2>&1 &
 #
+#                       nb-library  New Brunswick Hansard 2009-2016 from the
+#                                Legislative Library's emailed PDFs (16 November
+#                                2026), read from NB_LIBRARY_DIR (default
+#                                ~/runner/nb-library-hansard, on the SSD; never
+#                                data/raw, which keeps 30 days). Days read cleanly
+#                                are skipped, so drop new PDFs in and run again.
+#                                Then New Brunswick's 5CA sheets.
+#                       cd ~ && ONE_OFF=nb-library MINUTES=60 JOB_TIMEOUT=4800 \
+#                         nohup ~/runner/parl-monitor/tools/mini_run.sh prov-backfill \
+#                         >> ~/runner/logs/prov-backfill.log 2>&1 &
+#
 # A day or session read badly stays owed and is read again by the next run.
 # Runs under the Mini's lock, so it queues behind (and holds up) the
 # scheduled jobs: start long ones when the calendar is quiet.
@@ -84,8 +95,8 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Provinces backfill}"
 export PYTHONUNBUFFERED=1
 case "${ONE_OFF:-}" in
-  ""|nb-56-4|on-closure|on-untrusted|untrusted|on-v128) ;;
-  *) echo "ONE_OFF must be nb-56-4, on-closure, on-untrusted, untrusted or on-v128, not '${ONE_OFF}'"; exit 2 ;;
+  ""|nb-56-4|nb-library|on-closure|on-untrusted|untrusted|on-v128) ;;
+  *) echo "ONE_OFF must be nb-56-4, nb-library, on-closure, on-untrusted, untrusted or on-v128, not '${ONE_OFF}'"; exit 2 ;;
 esac
 [ -n "${PROVINCES:-}" ] || [ -n "${ONE_OFF:-}" ] || { echo "PROVINCES is required (e.g. PROVINCES=\"nb on\")"; exit 2; }
 MINUTES="${MINUTES:-280}"
@@ -125,6 +136,14 @@ if [ "${ONE_OFF:-}" = "nb-56-4" ]; then
   step python3 tools/prov_speeches.py --prov mb --session 43-1 --since 2024-05-10 --until 2024-05-10 \
     --budget-seconds 300
   set -- nb nl mb
+elif [ "${ONE_OFF:-}" = "nb-library" ]; then
+  # New Brunswick 2009-2016 from the Library's PDFs (tools/nb_library_hansard.py).
+  NB_LIBRARY_DIR="${NB_LIBRARY_DIR:-$HOME/runner/nb-library-hansard}"
+  [ -d "$NB_LIBRARY_DIR" ] || { echo "no folder of Library PDFs at $NB_LIBRARY_DIR"; exit 2; }
+  [ "$MINUTES" -ge 20 ] || { echo "ONE_OFF=nb-library needs MINUTES of at least 20"; exit 2; }
+  echo "one-off nb-library: $(ls "$NB_LIBRARY_DIR"/*.pdf 2>/dev/null | wc -l | tr -d ' ') PDF(s) in $NB_LIBRARY_DIR, ${MINUTES} minutes of clock"
+  step python3 tools/nb_library_hansard.py --dir "$NB_LIBRARY_DIR" --budget-seconds $(( MINUTES * 60 - 600 ))
+  set -- nb
 elif [ "${ONE_OFF:-}" = "on-v128" ]; then
   # Taxonomy v1.28 (19 October 2026): "forced conversion*" is vetoed by
   # parking, so Catherine Fife's GO Transit speech of 9 March 2020 leaves
