@@ -4,17 +4,7 @@
     "reported": "2026-11-12",
     "reported_age": 12
   },
-  "feed:hu_committees": {
-    "first": "2026-11-02",
-    "reported": "2026-11-09",
-    "reported_age": 19
-  },
   "feed:hu_members": {
-    "first": "2026-11-05",
-    "reported": "2026-11-12",
-    "reported_age": 19
-  },
-  "feed:hu_papers": {
     "first": "2026-11-05",
     "reported": "2026-11-12",
     "reported_age": 19
@@ -30,11 +20,6 @@
     "reported_age": 15
   },
   "lost:Hungary weekly:hu_members": {
-    "first": "2026-11-15",
-    "reported": "2026-11-15",
-    "reported_age": 22
-  },
-  "lost:Hungary weekly:hu_papers": {
     "first": "2026-11-15",
     "reported": "2026-11-15",
     "reported_age": 22
