@@ -3840,7 +3840,7 @@
       "sha256": "71e149614f7ecff7a507abb513e563afcb81412bdb242dcbd16dcb081e04ac7b"
     },
     "2026-11-16": {
-      "bytes": 93414103,
+      "bytes": 93753493,
       "feeds": [
         "au-states",
         "bills",
@@ -3852,16 +3852,17 @@
         "hr-rollcalls",
         "igov",
         "members",
+        "niassembly",
         "pga",
         "scotland",
         "uncal",
         "whatson"
       ],
-      "files": 16664,
-      "parts": 4,
+      "files": 16670,
+      "parts": 5,
       "published_by": "local",
-      "published_utc": "2026-11-16T19:00:08Z",
-      "sha256": "1be1bc3c6d2ecb6db6805fe128a2ada6902c4f237b8f1dbb9c9db61155b34d90"
+      "published_utc": "2026-11-16T20:31:18Z",
+      "sha256": "254f8687a598c809b69dcea32d8b5b999b3f907ec3cc5e877710c4800806bdfe"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
