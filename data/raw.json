@@ -3840,12 +3840,13 @@
       "sha256": "71e149614f7ecff7a507abb513e563afcb81412bdb242dcbd16dcb081e04ac7b"
     },
     "2026-11-16": {
-      "bytes": 93414059,
+      "bytes": 93414103,
       "feeds": [
         "au-states",
         "bills",
         "ch-rollcalls",
         "cl-rollcalls",
+        "division",
         "do-rollcalls",
         "es-rollcalls",
         "hr-rollcalls",
@@ -3856,11 +3857,11 @@
         "uncal",
         "whatson"
       ],
-      "files": 16662,
-      "parts": 3,
+      "files": 16664,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-11-16T08:34:58Z",
-      "sha256": "9652cacdd29d7a6dfde29e4fb095ebbb8e1fece75cf4999a7934b58499466f75"
+      "published_utc": "2026-11-16T19:00:08Z",
+      "sha256": "1be1bc3c6d2ecb6db6805fe128a2ada6902c4f237b8f1dbb9c9db61155b34d90"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
