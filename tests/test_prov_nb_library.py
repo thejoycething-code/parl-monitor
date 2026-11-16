@@ -29,6 +29,7 @@ class NameAndCover(unittest.TestCase):
         self.assertEqual(lib.parse_name("54 2013-06-18c.pdf"), (54, "2013-06-18", "c"))
         self.assertEqual(lib.parse_name("13 2009-12-08 c.pdf"), (13, "2009-12-08", "c"))
         self.assertEqual(lib.parse_name("07 2015-12-10 BL.pdf"), (7, "2015-12-10", "bl"))
+        self.assertEqual(lib.parse_name("02 2013-11-06c .pdf"), (2, "2013-11-06", "c"))
         self.assertIsNone(lib.parse_name("notes.pdf"))
 
     def test_the_session_is_read_through_corels_spacing(self):
