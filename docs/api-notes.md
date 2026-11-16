@@ -1678,6 +1678,20 @@ www.gov.wales). Whether Akamai lets the browser UA through is not yet
 observed: the cloud sandbox's proxy refuses the host, so the Mini's first
 request is the probe. Record what it answers here.
 
+**16 November 2026: the Senado's answer, and what the Mini saw.** The
+Departamento de Información (Humberto Moro, informacion@senado.es) replied on
+15 November that access to the vote files "ha estado temporalmente
+deshabilitado por motivos técnicos" and is enabled again, and gave the pattern
+of the plenary vote files: `https://www.senado.es/legis[N]/votaciones/ses_[S].xml`
+(N the legislature, S the plenary session; example `legis15/votaciones/ses_78.xml`).
+Thanked the same day (Chris approved). Probed from the Mini (31.51.160.193) on
+16 November with our honest UA: `robots.txt` and `legis15/votaciones/ses_78.xml`
+both **403 Access Denied (Akamai, errors.edgesuite.net)**. So access is not back
+for an identified client from our address. The browser-UA probe was not run.
+No Senado collector exists yet (docs/spain-scope.md); when one is built it reads
+that pattern, one session per request, weekly. Next step is Chris's: tell the
+Senado it is still refused and ask them to allow our address or UA.
+
 ## The Belgian Senate's site refuses programs (28 October 2026, tools/be_senators.py)
 
 - www.senate.be and senate.be answer every request, robots.txt included, with a Cloudflare challenge: HTTP 403, `Server: cloudflare`, `Cf-Mitigated: challenge`. Read from the laptop on 28 October 2026 with our honest user agent (3 requests) and then with the browser user agent Chris authorised for this host that day (2 requests): the same challenge, so the browser user agent was not kept (src/http.py has no entry for the host). A challenge needs a browser to run its script, and none is ever passed. The cloud sandbox's proxy refuses the host outright.

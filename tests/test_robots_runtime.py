@@ -91,7 +91,9 @@ class WrittenPermissionTests(unittest.TestCase):
     RIS = {"https://data.bka.gv.at/ris/api/v2.6/" + c for c in
            ("Bundesrecht", "History", "Judikatur", "Landesrecht")} | {
         "https://data.bka.gv.at/ris/ogd/v2.6/ogdrisservice.asmx", "https://ogd.ris.bka.gv.at/Dokumente/"}
-    API_WIDE = {AW, SRU, IC_RSS} | RIS
+    # Parlament SR (16 November 2026): one keyed function of a base44 app.
+    SK_SPEECHES = "https://parlamentny-monitor-d6d7f53f.base44.app/functions/speechesApi"
+    API_WIDE = {AW, SRU, IC_RSS, SK_SPEECHES} | RIS
 
     def client(self, permissions=None):
         from tests.robots_fakes import RobotsServing
@@ -154,7 +156,8 @@ class WrittenPermissionTests(unittest.TestCase):
                 self.assertIn(prefix.split("/datasets/")[1].rstrip("/"), doc)
         self.assertEqual(hosts, {"data.bs.ch", "data.tg.ch", "data.bl.ch", "dadosabertos.almg.gov.br",
                                  "www.abgeordnetenwatch.de", "repository.overheid.nl",
-                                 "www.internetconsultatie.nl", "data.bka.gv.at", "ogd.ris.bka.gv.at"})
+                                 "www.internetconsultatie.nl", "data.bka.gv.at", "ogd.ris.bka.gv.at",
+                                 "parlamentny-monitor-d6d7f53f.base44.app"})
         self.assertIn("Sie können sehr gerne die API benutzen", rg.PERMISSIONS[0].condition)
         self.assertIsNone(rg.probe_refusal(self.BS + "100311/records"))
         self.assertIsNotNone(rg.permission_for(self.TG + "sk-stat-140/exports/json"))

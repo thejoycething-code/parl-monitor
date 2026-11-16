@@ -16,21 +16,39 @@ states no licence; a request to reuse the speeches was sent on 15 November
 2026 and Chris asked for collection to start meanwhile. Nothing is asked of
 nrsr.sk here, in any form.
 
-THE SOURCE. The site is a base44 app whose pages load their data from a
-public JSON API on the same host (no login, no key; robots.txt allows / but
-for the account pages; probed from the MacBook Air on 15 November 2026):
+THE SOURCE (16 November 2026). Kristián Zgibor, Parlament SR's founder,
+answered our request with a key for his app's speeches function and a limit
+of 200 records a week (docs/robots-runtime.md, "Written permissions"; Chris
+had us confirm the limit and the credit the same day):
 
-    https://parlamentsr.sk/api/apps/<app>/entities/MPSpeech/v2/list
-        ?q=<JSON filter>&sort=speech_date&limit=500&fields=...&cursor=<next>
+    https://parlamentny-monitor-d6d7f53f.base44.app/functions/speechesApi
+        ?limit=N[&cursor=<next_cursor>]          header x-api-key: <key>
 
-The reply is {items, next_cursor, has_more}; a cursor is only valid with the
-same q, sort and fields. A speech: nrsr_speech_id (tv.nrsr.sk's archive id,
-the key tools/sk_chamber.py used), nrsr_mp_id (the PoslanecID), mp_name,
-speech_date, session_number, speech_type, speech_text, video_url. Its text is
-an automatic transcript of the session video, not the stenographic record,
-and lags the sitting by a day or two: a row with no text yet is counted as
-pending and read on the next run (the window looks back LOOKBACK_DAYS).
-Print numbers (cpt) are empty, so a speech is not tied to a print.
+The key is SK_PARLAMENTSR_KEY (~/runner/env on the Mini), sent only as a
+header, never in a URL, a log or the raw archive. The reply is {count,
+has_more, next_cursor, limit, items}. Probed from the Mini on 16 November
+2026: the list is NEWEST FIRST and ignores q, sort and since, so the only
+way back is the cursor, and every record read spends the allowance. A
+speech: nrsr_speech_id (tv.nrsr.sk's archive id, the key tools/sk_chamber.py
+used), nrsr_mp_id (the PoslanecID), mp_name, speech_date, session_number,
+speech_type, speech_text, video_url. Its text is an automatic transcript of
+the session video and lags the sitting by a day or more (the two newest
+speeches had none on 16 November): a row with no text yet is counted as
+pending and read on a later run. Print numbers (cpt) are empty.
+
+THE LIMIT, IN CODE. Every record the API returns counts against a rolling
+seven-day ledger (sk_record_reads, doc_id 'parlamentsr/api/<day>', the
+records in `segments`), even in a dry run. A run asks at most WEEKLY_CAP
+(190: 200 less room for a hand probe) minus what the last seven days used,
+in pages of at most PAGE, and stops there with a gap. It reads back from the
+newest speech to `since`: by default the newest day it has read text for
+before (doc_id FRONTIER) less TEXT_LAG_DAYS, never more than LOOKBACK_DAYS
+back. A sitting week with more speeches than the allowance leaves the rest
+as a gap: that is the price of the permission.
+
+Before the reply (15 November 2026) the reader used the site's own public
+JSON list, which filtered by date; the term's history read went through it.
+That list is no longer read.
 
 WHAT IS STORED: speeches on our ground only (taxonomy-sk over the speech
 text), in sk_speeches beside the debate record's own rows, speech_id
@@ -41,14 +59,6 @@ video. A speech our own debate-record reader already stored
 lines are left out, as tools/sk_chamber.py leaves out "Vstup
 predsedajúceho". person_id is the nrsr_mp_id when it is a stored member;
 the club is the member's latest (sk_members.club).
-
-HISTORY (15 November 2026, Chris: "more work to cover Slovakia gaps"). Our
-9th-term speeches ran to 2024 (SloPal) and then from September 2026 (the
-debate record). Until the term has been read once from its first day
-(TERM_START), a run without --since reads from where the last history run
-stopped (sk_record_reads doc_id HISTORY: date = the last day read whole,
-status 'partial'; 'done' when a run reached the list's end), so the weekly
-fills the term over one or a few Tuesdays with no machine but the Mini.
 
 Exit 0 when everything in the window was read, 3 when it stored what it
 could and recorded gaps (the collector convention), 1 when nothing was read.
@@ -72,30 +82,56 @@ from src.http import FetchError  # noqa: E402
 
 CC = "sk"
 FEED = "sk-parlamentsr"
-HOST = "parlamentsr.sk"
-APP = "6a982747630cddffd6d7f53f"
-LIST = "https://parlamentsr.sk/api/apps/{0}/entities/MPSpeech/v2/list?".format(APP)
-FIELDS = ("nrsr_speech_id", "nrsr_mp_id", "mp_name", "speech_date", "session_number",
-          "speech_type", "speech_text", "video_url")
-PAGE = 500
-MAX_PAGES = 40
+HOST = "parlamentny-monitor-d6d7f53f.base44.app"
+API = "https://{0}/functions/speechesApi".format(HOST)
+KEY_ENV = "SK_PARLAMENTSR_KEY"
+WEEKLY_CAP = 190          # the owner's limit is 200 records a week; 10 kept for hand probes
+PAGE = 50
 PACE_S = 2.0
 LOOKBACK_DAYS = 21
+TEXT_LAG_DAYS = 3
 TERM = 9
-TERM_START = "2023-10-25"
-HISTORY = "parlamentsr/history"
-HISTORY_PAGES = 400
+LEDGER = "parlamentsr/api/"
+FRONTIER = "parlamentsr/text-frontier"
 CREDIT = "Parlament SR / Civis Actum, automatický prepis"
 CHAIR_TYPES = ("vstup predsedajúceho", "vstup predsedajuceho")
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}")
 
 
-def list_url(since, cursor=None, limit=PAGE):
-    params = {"q": json.dumps({"speech_date": {"$gte": since}}, separators=(",", ":")),
-              "sort": "speech_date", "limit": limit, "fields": ",".join(FIELDS)}
+def api_url(limit, cursor=None):
+    params = {"limit": limit}
     if cursor:
         params["cursor"] = cursor
-    return LIST + urlencode(params)
+    return API + "?" + urlencode(params)
+
+
+def key_from_env(environ=None):
+    return ((environ if environ is not None else os.environ).get(KEY_ENV) or "").strip() or None
+
+
+def used_this_week(conn, today):
+    """Records the API returned in the seven days to `today` (the ledger)."""
+    first = (datetime.date.fromisoformat(today) - datetime.timedelta(days=6)).isoformat()
+    try:
+        row = conn.execute("SELECT COALESCE(SUM(segments), 0) FROM sk_record_reads "
+                           "WHERE doc_id >= ? AND doc_id <= ?",
+                           (LEDGER + first, LEDGER + today)).fetchone()
+    except Exception:                               # noqa: BLE001 - no table yet
+        return 0
+    return int(row[0] or 0)
+
+
+def spend(conn, today, records):
+    """Add `records` to today's ledger row and commit at once."""
+    doc = LEDGER + today
+    row = conn.execute("SELECT segments FROM sk_record_reads WHERE doc_id = ?", (doc,)).fetchone()
+    cs.mark_read(conn, CC, doc, FEED, today, None, int(row[0] or 0) + records if row else records,
+                 0, 0, today, status="ledger")
+    conn.commit()
+
+
+def allowance(conn, today):
+    return max(0, WEEKLY_CAP - used_this_week(conn, today))
 
 
 def parse_items(payload):
@@ -150,29 +186,38 @@ def record(row, roster, title_areas):
             "url": row["url"], "title_areas": title_areas}
 
 
-def run_window(run, since, max_pages=MAX_PAGES, history=False):
-    """Read every speech dated since `since`, page by page. Returns
-    (pages, listed, with text, pending, at_end). history=True records the
-    last day read whole after each page (HISTORY), so a cut run resumes."""
+def run_window(run, since, key):
+    """Read the newest speeches back to `since`, within the week's allowance.
+    Returns (pages, listed, with text, pending, at_end, newest texted day)."""
     roster = members(run.conn)
     title = cs.classify_title(run.taxes, "")
-    cursor, pages, listed, read, pending, at_end = None, 0, 0, 0, 0, False
-    failed = False
-    while pages < max_pages:
+    cursor, pages, listed, read, pending, at_end, frontier = None, 0, 0, 0, 0, False, None
+    failed = capped = False
+    while True:
         if run.out_of_time("Parlament SR pages", pages):
             break
+        left = allowance(run.conn, run.today)
+        if left < 1:
+            capped = True
+            break
         try:
-            payload = run.client.get_json(list_url(since, cursor), FEED,
-                                          "speeches-{0}-p{1}".format(since, pages + 1),
-                                          timeout=90)
+            raw = run.client.get_text(api_url(min(PAGE, left), cursor), FEED,
+                                      "speeches-p{0}".format(pages + 1), timeout=90,
+                                      headers={"x-api-key": key, "Accept": "application/json"})
+            payload = json.loads(raw)
         except (FetchError, ValueError) as exc:
-            run.gap("Parlament SR speeches since {0}, page {1} unreadable: {2}".format(
-                since, pages + 1, str(exc)[:120]))
+            run.gap("Parlament SR speeches, page {0} unreadable: {1}".format(
+                pages + 1, str(exc)[:120].replace(key, "REDACTED")))
             failed = True
             break
+        spend(run.conn, run.today, len((payload or {}).get("items") or []))
         rows, cursor = parse_items(payload)
         pages += 1
+        older = False
         for row in rows:
+            if row["date"] < since:
+                older = True
+                continue
             if is_chair(row):
                 continue
             listed += 1
@@ -180,49 +225,47 @@ def run_window(run, since, max_pages=MAX_PAGES, history=False):
                 pending += 1
                 continue
             read += 1
+            frontier = max(frontier or row["date"], row["date"])
             m = cs.classify_speech(run.taxes, row["text"], title)
             if not m or ours_already(run.conn, row):
                 continue
             run.speech(record(row, roster, title.areas), m)
-        if history and not run.dry_run:
-            last = rows[-1]["date"] if rows else None
-            if cursor and last:
-                # The last day may continue on the next page: resume from it.
-                cs.mark_read(run.conn, CC, HISTORY, "parlamentsr", last, None, 0, 0, 0,
-                             run.today, status="partial")
         if not run.dry_run:
             run.conn.commit()
-        if not cursor:
+        if older or not cursor:
             at_end = True
             break
-    if history and at_end and not failed and not run.dry_run:
-        cs.mark_read(run.conn, CC, HISTORY, "parlamentsr", run.today, None, 0, 0, 0,
-                     run.today, status="done")
+    if capped:
+        run.gap("Parlament SR speeches: the week's allowance ({0} records) is spent before "
+                "{1} was reached; the rest next week".format(WEEKLY_CAP, since))
+    elif not at_end and not run.stopped and not failed:
+        run.gap("Parlament SR speeches back to {0}: stopped after {1} pages".format(since, pages))
+    if frontier and not run.dry_run:
+        old = last_frontier(run.conn)
+        if not old or frontier > old:
+            cs.mark_read(run.conn, CC, FRONTIER, FEED, frontier, None, 0, 0, 0, run.today,
+                         status="read")
         run.conn.commit()
-    if not at_end and not run.stopped and not failed:
-        run.gap("Parlament SR speeches since {0}: stopped after {1} pages; the rest next "
-                "run".format(since, pages))
-    return pages, listed, read, pending, at_end
+    return pages, listed, read, pending, at_end, frontier
 
 
-def default_since(today):
-    return (datetime.date.fromisoformat(today)
-            - datetime.timedelta(days=LOOKBACK_DAYS)).isoformat()
-
-
-def history_since(conn):
-    """Where the term's one-off history read goes on from, or None once done."""
-    date, status = None, None
+def last_frontier(conn):
     try:
-        row = conn.execute("SELECT date, status FROM sk_record_reads WHERE doc_id = ?",
-                           (HISTORY,)).fetchone()
-        if row:
-            date, status = row
+        row = conn.execute("SELECT date FROM sk_record_reads WHERE doc_id = ?",
+                           (FRONTIER,)).fetchone()
     except Exception:                               # noqa: BLE001 - no table yet
-        pass
-    if status == "done":
         return None
-    return date or TERM_START
+    return row[0] if row else None
+
+
+def default_since(conn, today):
+    """The newest day read with text, less the text lag; never over LOOKBACK_DAYS back."""
+    floor = (datetime.date.fromisoformat(today) - datetime.timedelta(days=LOOKBACK_DAYS)).isoformat()
+    front = last_frontier(conn)
+    if not front:
+        return floor
+    back = (datetime.date.fromisoformat(front[:10]) - datetime.timedelta(days=TEXT_LAG_DAYS)).isoformat()
+    return max(floor, back)
 
 
 def main(argv=None):
@@ -233,28 +276,35 @@ def main(argv=None):
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
-    ap.add_argument("--since", help="first day to read (default: {0} days back)".format(
-        LOOKBACK_DAYS))
+    ap.add_argument("--since", help="first day to read (default: the newest day read with text, less {0} days; "
+                    "at most {1} days back). The weekly allowance still applies".format(
+                        TEXT_LAG_DAYS, LOOKBACK_DAYS))
     ap.add_argument("--budget-seconds", type=float, default=600.0)
     ap.add_argument("--dry-run", action="store_true", help="fetch and count; store nothing")
     args = ap.parse_args(argv)
     today = datetime.date.today().isoformat()
     conn = db.init_db(db.connect(args.db))
     cs.ensure_schema(conn, (CC,))
-    history = None if args.since else history_since(conn)
-    since = args.since or history or default_since(today)
+    since = args.since or default_since(conn, today)
     client = guard(HttpClient(raw_dir=args.raw_dir), FEED)
     client.set_host_throttle(HOST, PACE_S)
     run = cs.Run(CC, conn, client, today, since, drain.Budget(args.budget_seconds),
                  cs.load_taxonomies(CC), dry_run=args.dry_run)
-    pages, listed, read, pending, at_end = run_window(
-        run, since, HISTORY_PAGES if history else MAX_PAGES, history=bool(history))
+    key = key_from_env()
+    if not key:
+        run.gap("Parlament SR speeches: no {0} in the environment; nothing asked".format(KEY_ENV))
+        conn.commit()
+        conn.close()
+        print("sk-parlamentsr: no {0}; skipped (1 gap).".format(KEY_ENV))
+        return 3
+    pages, listed, read, pending, at_end, _ = run_window(run, since, key)
     if not args.dry_run:
         conn.commit()
     print("sk-parlamentsr: {0} page(s), {1} speech(es) since {2}, {3} with text, {4} waiting "
-          "for text, {5} on our ground{6}; {7} gap(s).".format(
+          "for text, {5} on our ground{6}; {7} of {8} records used this week; {9} gap(s).".format(
               pages, listed, since, read, pending, run.speeches,
-              " (dry run, nothing stored)" if args.dry_run else "", run.gaps))
+              " (dry run, nothing stored)" if args.dry_run else "",
+              used_this_week(conn, today), WEEKLY_CAP, run.gaps))
     conn.close()
     if run.gaps:
         return 3 if pages else 1
