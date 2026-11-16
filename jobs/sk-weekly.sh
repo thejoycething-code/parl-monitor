@@ -71,11 +71,20 @@ fi
 # Time-boxed, never fatal, skipped on GitHub.
 bash tools/chamber_step.sh sk "$SECONDS"
 # Speeches since the debate record closed (15 November 2026): Parlament SR's
-# automatic transcripts of the session video (tools/sk_parlamentsr.py), the last
-# three weeks, a few requests, never fatal, skipped on GitHub like the chamber step.
+# automatic transcripts of the session video (tools/sk_parlamentsr.py), through
+# the owner's keyed API (16 November 2026) at most 200 records a week (the
+# reader keeps a ledger and stops at 190), never fatal, skipped on GitHub like
+# the chamber step. The key SK_PARLAMENTSR_KEY is in ~/runner/env; exported
+# here for this step if the file only assigns it (as hu-weekly does), never echoed.
 if [ "${GITHUB_ACTIONS:-}" != "true" ]; then
   r=0
-  # SK_PARLAMENTSR_SINCE=YYYY-MM-DD reads further back than three weeks (a catch-up run).
+  if [ -z "${SK_PARLAMENTSR_KEY:-}" ] && [ -r "$HOME/runner/env" ]; then
+    set -a
+    # shellcheck disable=SC1091
+    . "$HOME/runner/env"
+    set +a
+  fi
+  # SK_PARLAMENTSR_SINCE=YYYY-MM-DD reads further back (still within the week's allowance).
   python3 tools/sk_parlamentsr.py ${SK_PARLAMENTSR_SINCE:+--since "$SK_PARLAMENTSR_SINCE"} --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" || r=$?
   if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
     echo "  [gap] the Parlament SR speeches step failed (exit $r)"

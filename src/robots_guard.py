@@ -332,6 +332,19 @@ PERMISSIONS = (
         "Bundesgesetzblatt and the Begutachtungsentwürfe with attribution (CC BY 4.0). "
         "Enforced in src/ris_ogd.py.",
         "docs/robots-runtime.md#written-permissions"),
+    # Slovakia, Parlament SR's speeches API (16 November 2026). Kristián Zgibor,
+    # founder of parlamentsr.sk (Civis Actum), answered our request of 15
+    # November with a key for his app's speeches function on base44.app. The
+    # one endpoint only; the 200-a-week cap is enforced in tools/sk_parlamentsr.py.
+    Permission(
+        ("https://parlamentny-monitor-d6d7f53f.base44.app/functions/speechesApi",),
+        "Slovakia Parlament SR: Kristián Zgibor, founder of parlamentsr.sk (Civis Actum)",
+        "2026-11-16",
+        "\"Regarding your request, you are welcome to reuse the speech transcripts through the "
+        "following API, with a limit of 200 records per week\" (key sent by email, kept in "
+        "~/runner/env as SK_PARLAMENTSR_KEY). We confirmed the limit and the credit "
+        "\"Parlament SR, Civis Actum\" on every speech the same day (Chris approved).",
+        "docs/robots-runtime.md#written-permissions"),
 )
 
 
