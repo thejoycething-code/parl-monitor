@@ -30,8 +30,10 @@ speaker.
     data/train-00000-of-00001.parquet   id, text, source, added, created
                                         (the sitting date), token_count,
                                         license, author ("Surname, Name, office")
-    artifacts/attribution.jsonl         per id: term, meeting, sitting date,
-                                        the source URL (nrsr.sk/dl document)
+    artifacts/attribution.jsonl         per id: date, document_id, term,
+                                        meeting_nr (often empty), speaker,
+                                        license, text_sha256, url (the nrsr.sk/dl
+                                        document; read on the Mini 16 Nov 2026)
 
 The parquet needs pyarrow, which the Mini's python lacks: the job
 (jobs/sk-steno-backfill.sh) installs it into a folder of its own for this
@@ -101,7 +103,8 @@ def load_attribution(lines):
         if not rid:
             continue
         out[rid] = {"url": r.get("source_url") or r.get("url"),
-                    "meeting": r.get("meeting") or r.get("meeting_number") or r.get("schodza"),
+                    "meeting": (r.get("meeting_nr") or r.get("meeting")
+                                    or r.get("meeting_number") or r.get("schodza")),
                     "term": r.get("term") or r.get("volebne_obdobie"),
                     "date": r.get("date") or r.get("sitting_date")}
     return out
@@ -141,7 +144,10 @@ def already_held(conn, row, person_id):
 def record(row, member, title_areas):
     from sk_chamber import role_of
     term = row["term"] or TERM
-    label = "{0}. schôdza NR SR ({1}. volebné obdobie)".format(row["meeting"] or "?", term)
+    if row["meeting"]:
+        label = "{0}. schôdza NR SR ({1}. volebné obdobie)".format(row["meeting"], term)
+    else:
+        label = "Schôdza NR SR {0} ({1}. volebné obdobie)".format(row["date"], term)
     return {"speech_id": "nrsr-steno-hf/{0}".format(row["id"]),
             "doc_id": "nrsr-steno-hf/{0}".format(row["doc"]),
             "date": row["date"], "chamber": None,
