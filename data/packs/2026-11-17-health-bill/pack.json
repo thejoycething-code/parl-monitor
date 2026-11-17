@@ -1,0 +1,473 @@
+{
+ "event_start": "2026-11-17T11:05:01+00:00",
+ "title": "Health Bill",
+ "house": "Lords",
+ "date": "2026-11-17",
+ "ext_id": "21AE7296-CC4F-41C3-AECB-0519ED9DD23A",
+ "event": "0a3c1964-ccf2-4521-b053-292456fad4e6",
+ "divisions": [],
+ "location": "Lords Chamber",
+ "manifest": "https://d29v48pe1zgac5.cloudfront.net/ukp/clr-premium/abbcc833/index.m3u8",
+ "directions": {
+  "347": {
+   "stance": 0,
+   "why": "Minister replies on children's waiting times and service duties; no position on the given areas.",
+   "words": 2681,
+   "by": "session"
+  },
+  "2134": {
+   "stance": 0,
+   "why": "Supports amendments on children's waiting times and spending transparency; not on these areas.",
+   "words": 1673,
+   "by": "session"
+  },
+  "5369": {
+   "stance": 0,
+   "why": "Moves amendments prioritising children in NHS structures and waiting times; not on these areas.",
+   "words": 1475,
+   "by": "session"
+  },
+  "4726": {
+   "stance": 0,
+   "why": "Speaks to children's digital environments as a public health issue; not on these areas.",
+   "words": 1143,
+   "by": "session"
+  },
+  "4231": {
+   "stance": 0,
+   "why": "Supports an amendment on outcomes for children in the health system; not on these areas.",
+   "words": 892,
+   "by": "session"
+  },
+  "2501": {
+   "stance": 0,
+   "why": "Seeks voluntary sector commissioning in neighbourhood health plans; not on these areas.",
+   "words": 796,
+   "by": "session"
+  },
+  "4703": {
+   "stance": 0,
+   "why": "Seeks safety standards for digital medical technology prescribed to children; not on these areas.",
+   "words": 766,
+   "by": "session"
+  },
+  "4258": {
+   "stance": 0,
+   "why": "Supports amendments on children's digital harms and NHS technology; not on these areas.",
+   "words": 764,
+   "by": "session"
+  },
+  "57": {
+   "stance": 0,
+   "why": "Backs keeping an adopted child's NHS number; not on these areas.",
+   "words": 709,
+   "by": "session"
+  },
+  "3685": {
+   "stance": 0,
+   "why": "Supports keeping NHS numbers on adoption for continuity of records; not on these areas.",
+   "words": 670,
+   "by": "session"
+  },
+  "4947": {
+   "stance": 0,
+   "why": "Moves an amendment to keep adopted children's NHS numbers; not on these areas.",
+   "words": 644,
+   "by": "session"
+  },
+  "5387": {
+   "stance": 0,
+   "why": "Frontbench summary of children's health amendments; no position on the given areas.",
+   "words": 638,
+   "by": "session"
+  },
+  "3609": {
+   "stance": 0,
+   "why": "Speaks on support for parents when a child is near death; not on these areas.",
+   "words": 564,
+   "by": "session"
+  },
+  "5431": {
+   "stance": 2,
+   "why": "Demands outcome data and accountability from gender clinics prescribing hormones and surgery to young patients.",
+   "words": 480,
+   "by": "session"
+  },
+  "4167": {
+   "stance": 0,
+   "why": "Supports amendments on community health waiting times for children; not on these areas.",
+   "words": 416,
+   "by": "session"
+  },
+  "4081": {
+   "stance": 0,
+   "why": "Frontbench summary on voluntary sector and access amendments; not on these areas.",
+   "words": 414,
+   "by": "session"
+  },
+  "4098": {
+   "stance": 0,
+   "why": "Probes clauses on dispensing doctors and rural medicines access; not on these areas.",
+   "words": 397,
+   "by": "session"
+  },
+  "4719": {
+   "stance": 0,
+   "why": "Supports voluntary sector and anonymous sexual health service amendments; not on these areas.",
+   "words": 373,
+   "by": "session"
+  },
+  "3703": {
+   "stance": 0,
+   "why": "Speaks on stalking and NHS demand and voluntary sector services; not on these areas.",
+   "words": 273,
+   "by": "session"
+  },
+  "5425": {
+   "stance": 0,
+   "why": "Procedural announcement adjourning the Committee for Oral Questions.",
+   "words": 43,
+   "by": "session"
+  }
+ },
+ "areas": [
+  1,
+  5,
+  6,
+  9
+ ],
+ "speakers": [
+  {
+   "key": "347",
+   "name": "The Parliamentary Under-Secretary of State, Department of Health and Social Care",
+   "party": "Lab",
+   "seat": "Baroness Merron",
+   "spans": [
+    [
+     "2026-11-17T12:30:00+00:00",
+     "2026-11-17T12:39:52+00:00"
+    ],
+    [
+     "2026-11-17T12:40:39+00:00",
+     "2026-11-17T12:42:10+00:00"
+    ],
+    [
+     "2026-11-17T12:45:33+00:00",
+     "2026-11-17T12:46:07+00:00"
+    ],
+    [
+     "2026-11-17T12:46:35+00:00",
+     "2026-11-17T12:46:52+00:00"
+    ],
+    [
+     "2026-11-17T12:47:48+00:00",
+     "2026-11-17T12:48:00+00:00"
+    ],
+    [
+     "2026-11-17T13:15:00+00:00",
+     "2026-11-17T13:16:26+00:00"
+    ],
+    [
+     "2026-11-17T13:17:13+00:00",
+     "2026-11-17T13:21:36+00:00"
+    ],
+    [
+     "2026-11-17T13:22:08+00:00",
+     "2026-11-17T13:22:19+00:00"
+    ],
+    [
+     "2026-11-17T13:23:10+00:00",
+     "2026-11-17T13:23:27+00:00"
+    ]
+   ],
+   "first": "2026-11-17T12:30:00+00:00"
+  },
+  {
+   "key": "2134",
+   "name": "Lord Russell of Liverpool",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-17T11:45:00+00:00",
+     "2026-11-17T11:52:16+00:00"
+    ],
+    [
+     "2026-11-17T13:00:00+00:00",
+     "2026-11-17T13:03:23+00:00"
+    ],
+    [
+     "2026-11-17T13:16:26+00:00",
+     "2026-11-17T13:17:13+00:00"
+    ]
+   ],
+   "first": "2026-11-17T11:45:00+00:00"
+  },
+  {
+   "key": "5369",
+   "name": "Baroness Cass",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-17T11:06:00+00:00",
+     "2026-11-17T11:14:01+00:00"
+    ],
+    [
+     "2026-11-17T12:48:00+00:00",
+     "2026-11-17T12:50:00+00:00"
+    ]
+   ],
+   "first": "2026-11-17T11:06:00+00:00"
+  },
+  {
+   "key": "4726",
+   "name": "Baroness Penn",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-17T11:15:00+00:00",
+     "2026-11-17T11:21:52+00:00"
+    ],
+    [
+     "2026-11-17T12:46:52+00:00",
+     "2026-11-17T12:47:48+00:00"
+    ]
+   ],
+   "first": "2026-11-17T11:15:00+00:00"
+  },
+  {
+   "key": "4231",
+   "name": "Baroness Tyler of Enfield",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-17T11:34:23+00:00",
+     "2026-11-17T11:40:25+00:00"
+    ]
+   ],
+   "first": "2026-11-17T11:34:23+00:00"
+  },
+  {
+   "key": "2501",
+   "name": "Baroness Barker",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-17T12:50:00+00:00",
+     "2026-11-17T12:54:22+00:00"
+    ],
+    [
+     "2026-11-17T13:22:19+00:00",
+     "2026-11-17T13:23:10+00:00"
+    ],
+    [
+     "2026-11-17T13:23:27+00:00",
+     "2026-11-17T13:23:49+00:00"
+    ]
+   ],
+   "first": "2026-11-17T12:50:00+00:00"
+  },
+  {
+   "key": "4703",
+   "name": "Baroness Barran",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-17T11:21:52+00:00",
+     "2026-11-17T11:26:22+00:00"
+    ],
+    [
+     "2026-11-17T12:39:52+00:00",
+     "2026-11-17T12:40:39+00:00"
+    ]
+   ],
+   "first": "2026-11-17T11:21:52+00:00"
+  },
+  {
+   "key": "4258",
+   "name": "Baroness Kidron",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-17T12:04:49+00:00",
+     "2026-11-17T12:09:37+00:00"
+    ],
+    [
+     "2026-11-17T12:46:07+00:00",
+     "2026-11-17T12:46:35+00:00"
+    ]
+   ],
+   "first": "2026-11-17T12:04:49+00:00"
+  },
+  {
+   "key": "57",
+   "name": "Lord Young of Cookham",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-17T12:00:00+00:00",
+     "2026-11-17T12:04:49+00:00"
+    ]
+   ],
+   "first": "2026-11-17T12:00:00+00:00"
+  },
+  {
+   "key": "3685",
+   "name": "Baroness Morgan of Drefelin",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-17T12:15:00+00:00",
+     "2026-11-17T12:19:34+00:00"
+    ]
+   ],
+   "first": "2026-11-17T12:15:00+00:00"
+  },
+  {
+   "key": "4947",
+   "name": "The Lord Bishop of Leicester",
+   "party": null,
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-17T11:30:00+00:00",
+     "2026-11-17T11:34:23+00:00"
+    ]
+   ],
+   "first": "2026-11-17T11:30:00+00:00"
+  },
+  {
+   "key": "5387",
+   "name": "Baroness Cash",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-17T12:19:34+00:00",
+     "2026-11-17T12:23:55+00:00"
+    ]
+   ],
+   "first": "2026-11-17T12:19:34+00:00"
+  },
+  {
+   "key": "3609",
+   "name": "Baroness Finlay of Llandaff",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-17T11:40:25+00:00",
+     "2026-11-17T11:43:49+00:00"
+    ],
+    [
+     "2026-11-17T12:45:00+00:00",
+     "2026-11-17T12:45:33+00:00"
+    ]
+   ],
+   "first": "2026-11-17T11:40:25+00:00"
+  },
+  {
+   "key": "5431",
+   "name": "Baroness Davies of Devonport",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-17T13:23:49+00:00",
+     "2026-11-17T13:27:07+00:00"
+    ]
+   ],
+   "first": "2026-11-17T13:23:49+00:00"
+  },
+  {
+   "key": "4167",
+   "name": "Baroness Benjamin",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-17T11:52:16+00:00",
+     "2026-11-17T11:55:08+00:00"
+    ]
+   ],
+   "first": "2026-11-17T11:52:16+00:00"
+  },
+  {
+   "key": "4081",
+   "name": "Lord Evans of Rainow",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-17T13:08:42+00:00",
+     "2026-11-17T13:11:33+00:00"
+    ]
+   ],
+   "first": "2026-11-17T13:08:42+00:00"
+  },
+  {
+   "key": "4098",
+   "name": "Baroness Coffey",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-17T13:03:23+00:00",
+     "2026-11-17T13:06:07+00:00"
+    ]
+   ],
+   "first": "2026-11-17T13:03:23+00:00"
+  },
+  {
+   "key": "4719",
+   "name": "Baroness Bennett of Manor Castle",
+   "party": "GP",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-17T13:06:07+00:00",
+     "2026-11-17T13:08:42+00:00"
+    ]
+   ],
+   "first": "2026-11-17T13:06:07+00:00"
+  },
+  {
+   "key": "3703",
+   "name": "Baroness Royall of Blaisdon",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-17T12:54:22+00:00",
+     "2026-11-17T12:55:51+00:00"
+    ],
+    [
+     "2026-11-17T13:21:36+00:00",
+     "2026-11-17T13:22:08+00:00"
+    ]
+   ],
+   "first": "2026-11-17T12:54:22+00:00"
+  },
+  {
+   "key": "5425",
+   "name": "Baroness in Waiting/Government Whip",
+   "party": "Lab",
+   "seat": "Baroness Hyde of Bemerton",
+   "spans": [
+    [
+     "2026-11-17T13:30:00+00:00",
+     "2026-11-17T13:30:23+00:00"
+    ]
+   ],
+   "first": "2026-11-17T13:30:00+00:00"
+  }
+ ]
+}
