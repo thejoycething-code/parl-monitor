@@ -84,10 +84,18 @@ if [ "${GITHUB_ACTIONS:-}" != "true" ]; then
     . "$HOME/runner/env"
     set +a
   fi
-  # SK_PARLAMENTSR_SINCE=YYYY-MM-DD reads further back (still within the week's allowance).
-  python3 tools/sk_parlamentsr.py ${SK_PARLAMENTSR_SINCE:+--since "$SK_PARLAMENTSR_SINCE"} --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" || r=$?
+  # Since 17 November 2026 the week's speeches come from his export function
+  # (tools/sk_parlamentsr_export.py: what changed since the last sync, no weekly
+  # limit). Only when it reads nothing does the capped speeches function run.
+  python3 tools/sk_parlamentsr_export.py --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" || r=$?
   if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
-    echo "  [gap] the Parlament SR speeches step failed (exit $r)"
+    echo "  [gap] the Parlament SR export step failed (exit $r); the capped speeches function instead"
+    r=0
+    # SK_PARLAMENTSR_SINCE=YYYY-MM-DD reads further back (still within the week's allowance).
+    python3 tools/sk_parlamentsr.py ${SK_PARLAMENTSR_SINCE:+--since "$SK_PARLAMENTSR_SINCE"} --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" || r=$?
+    if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+      echo "  [gap] the Parlament SR speeches step failed (exit $r)"
+    fi
   fi
 fi
 # Positions owed since the vote pages closed (13 November 2026): the public
