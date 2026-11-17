@@ -377,7 +377,16 @@ VOTES = [
              # (about 4,000 records of Minutes size) and exits 3 until done.
              Period("nt-15th-assembly", "2024-08-27", "",
                     ("tools/au_states.py", "--sources", "nt-votes", "--nt-records", "2500",
-                     "--nt-days", "150", "--budget-seconds", B), 4000),),
+                     "--nt-days", "150", "--budget-seconds", B), 4000),
+             # 17 November 2026: the first pass ran names together where the
+             # grid's columns sit close ('Mr Charls Mr Edgington'), took a
+             # numbered paper for the item of business, and kept to 3-40 page
+             # records (53 of 69 meetings). r2 reads every day again and looks
+             # at the 2-page and 41-60-page records too.
+             Period("nt-15th-assembly-r2", "2024-08-27", "",
+                    ("tools/au_states.py", "--sources", "nt-votes", "--nt-records", "4000",
+                     "--nt-days", "150", "--nt-reread-before", "2026-11-17", "--budget-seconds", B),
+                    4000),),
          hosts=("data.openaustralia.org.au", "api.parliament.nsw.gov.au", "territorystories.nt.gov.au",
                 "ntdl-territorystories.s3.amazonaws.com")),
     Plan("eu", "votes", "ready", "EP open data API (documented): a year's sittings and their roll calls",

@@ -123,5 +123,42 @@ class PullTests(unittest.TestCase):
         self.assertFalse([u for u in asked if "amazonaws" in u or "full_record" in u])
 
 
+class FirstResultsFixTests(unittest.TestCase):
+    """What the first pass on the Mini got wrong (17 November 2026)."""
+
+    def test_names_run_together_are_split(self):
+        text = ("15. SOME BILL 2026 (SERIAL 1)\n"
+                "   Question put and the Assembly divided:\n"
+                "     Ayes 5\n"
+                "     Mr Charls Mr Edgington   Mrs Finocchiaro Mr Howe\n"
+                "     Dr Rahman\n"
+                "     Noes 3\n"
+                "     Mr Brown J Davis K McNamara\n"
+                "\n"
+                "   Question agreed to.\n")
+        d = votes.parse_nt_minutes(text)[0]
+        self.assertEqual([v[0] for v in d["votes"]],
+                         ["Mr Charls", "Mr Edgington", "Mrs Finocchiaro", "Mr Howe", "Dr Rahman",
+                          "Mr Brown", "J Davis", "K McNamara"])
+
+    def test_a_numbered_paper_is_not_the_item_of_business(self):
+        text = ("7. MOTION - REMOTE HOUSING\n"
+                "   Papers tabled:\n"
+                "     1. Photo, Signing of the 10-year Partnership Agreement\n"
+                "   Question put and the Assembly divided:\n"
+                "     Ayes 1\n     Mr Yan\n     Noes 1\n     Mr Brown\n\n   Motion passed.\n")
+        self.assertEqual(votes.parse_nt_minutes(text)[0]["heading"], "Motion - Remote Housing")
+
+    def test_misprinted_names_fold_into_the_member(self):
+        conn = db.init_db(db.connect(":memory:"))
+        rows = [("d{0}".format(k), "nt:name:j-davis", "no") for k in range(12)]
+        rows += [("d0", "nt:name:j-davjs", "no"), ("d1", "nt:name:mr-charts", "aye")]
+        rows += [("d{0}".format(k), "nt:name:mr-charls", "aye") for k in range(2, 14)]
+        conn.executemany("INSERT INTO aus_votes (division_key, member_key, vote, teller) VALUES (?,?,?,0)", rows)
+        self.assertEqual(S.mend_nt_names(conn), 2)
+        got = dict(conn.execute("SELECT member_key, COUNT(*) FROM aus_votes GROUP BY 1").fetchall())
+        self.assertEqual(got, {"nt:name:j-davis": 12, "nt:name:mr-charls": 13})
+
+
 if __name__ == "__main__":
     unittest.main()
