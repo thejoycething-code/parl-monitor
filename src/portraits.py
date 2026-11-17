@@ -238,19 +238,18 @@ class NoRoute(Exception):
 #           ("educational, private study, research, criticism, review or news
 #           reporting"); the partner pages count (Chris, 12 October 2026).
 #   Commons ourcommons.ca files the official photo by name and party
-#           (OfficialMPPhotos/45/...), read from the member page. Since 21
-#           October 2026 www.ourcommons.ca, www.noscommunes.ca and www.parl.ca
-#           refuse our IP, which the laptop, the Mini and Chris's own browser
-#           share, so NOTHING is requested from them (no hotlink either: the
-#           page would fail for anyone on that IP). Every MP is recorded as
-#           missing with the reason, rechecked after RECHECK_MISSING_DAYS,
-#           and the card shows initials, as the UK's does when its image fails.
+#           (OfficialMPPhotos/45/...), read from the member page. This route
+#           asks nothing of the House (it was written while the House
+#           refused our IP, 21 to 27 October 2026): the MPs' portraits come
+#           from src/member_photos.py, which asks www.ourcommons.ca again
+#           since 8 November 2026. Here every MP is recorded as missing with
+#           the reason, rechecked after RECHECK_MISSING_DAYS.
 CA_SENATE = "https://sencanada.ca"
 CA_SENATE_BIO = (CA_SENATE + "/umbraco/surface/SenatorBioAjax/GetBio?displayFor=senatorheader"
                  "&senatorId={0}&columns=0")
 CA_SENATE_PHOTO = re.compile(r'(/media/[^"\'\s?]*sen_pho_[^"\'\s?]+\.(?:jpe?g|png))', re.I)
-CA_COMMONS_GAP = ("House of Commons portraits not collected: www.ourcommons.ca refuses our IP "
-                  "since 21 October 2026 and no other official source serves them")
+CA_COMMONS_GAP = ("House of Commons portraits not collected by this route: src/member_photos.py "
+                  "reads them from www.ourcommons.ca")
 
 
 def ca_photo_in(fragment):
@@ -261,7 +260,7 @@ def ca_photo_in(fragment):
 
 def _ca_from_page(client, key, m):
     """Canada: senators from sencanada.ca's bio fragment; MPs not collected
-    while the Commons refuses us (CA_COMMONS_GAP)."""
+    here (src/member_photos.py does; CA_COMMONS_GAP)."""
     k = str(key)
     hit = re.fullmatch(r"senator-(\d{1,7})", k)
     if hit:
@@ -324,8 +323,8 @@ SOURCES = {
     # no Camera ID (it_members.camera_id empty); senato.it serves us empty
     # pages (no photo path readable, nothing bypassed).
     # Canada (22 October 2026): the Senate's portraits (internal-only terms);
-    # the Commons' are "used, licence unclear" in the doc but not collected
-    # while www.ourcommons.ca refuses our IP (CA_COMMONS_GAP).
+    # the Commons' are "used, licence unclear" in the doc and collected by
+    # src/member_photos.py, not here (CA_COMMONS_GAP).
     "ca": _src("ca", "Senate of Canada (House of Commons not collected)", "internal",
                "educational, research, review or news reporting use (Senate IP notice)",
                "https://sencanada.ca/en/intellectual-property/",

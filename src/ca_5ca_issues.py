@@ -59,7 +59,7 @@ collected from sencanada.ca (data/portraits/ca.json), and only when the
 thumbnail is on the site; any other member's comes from the photos src/member_photos.py packs at
 /member-photos/ca.json (fetched by the page, by member key), once the Mini has
 collected them. Until then an MP shows initials, as the UK row does when its
-image fails (MPs' portraits are a recorded gap: the House's site refuses our IP). A federal member's name opens their card on /ca-votes.html
+image fails (src/member_photos.py reads the MPs' portraits from the House's site). A federal member's name opens their card on /ca-votes.html
 (by name: "#m=<name>", which templates/country-votes.html resolves); a
 provincial member's opens their profile on the staff site
 (/ca/members/<prov>/, tools/prov_profiles.py) where one is written, else

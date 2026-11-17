@@ -10,9 +10,11 @@
                                                         # earlier sessions' written questions (8)
 
 A FALLBACK, NOTHING MORE (22 October 2026: Chris, openparliament.ca fallback
-while the House refuses us). Since 21 October 2026 www.ourcommons.ca,
-www.noscommunes.ca and www.parl.ca answer 403 to our address (an Azure
-Application Gateway block; see src/http.py's breaker, #354). This reader
+while the House refuses us). From 21 to 27 October 2026 www.ourcommons.ca,
+www.noscommunes.ca and www.parl.ca answered 403 to our address (an Azure
+Application Gateway block; see src/http.py's breaker, #354); they answer
+again since (checked 17 November 2026), and on a day the House answers this
+reader stands down ("the House answered today; not read here"). This reader
 NEVER asks those hosts: it reads the same House records as republished by
 openparliament.ca's JSON API (https://openparliament.ca/api/) and writes them
 into the tables the House's own collectors write, so the 5CA, the judge and

@@ -112,9 +112,7 @@ www.senato.it/leg/19/Immagini/Senatori/<8-digit id>.jpg), paced 2.5 s
 (HOST_PACE), and the host is left for the run at its first refusal
 (HOST_STRIKE_LIMIT), Commons then covering the senators.
 
-HOSTS NEVER ASKED (HELD_HOSTS), whatever a route says: www.noscommunes.ca
-and www.parl.ca (refusing our IP since 21 October 2026; www.ourcommons.ca
-answers again since 8 November 2026 and left the list), aph.gov.au (403),
+HOSTS NEVER ASKED (HELD_HOSTS), whatever a route says: aph.gov.au (403),
 www.nrsr.sk outside /opendata/ (the owner's scope, src/robots_guard), and
 the hcdn.gob.ar hosts except on the Mini (AR4: the Mini's scheduled
 monitor only; GITHUB_ACTIONS and a laptop run never ask them).
@@ -176,8 +174,6 @@ HOST_STRIKES = 5            # non-image answers in a row before a host is left f
 # Never requested, by any route, on any machine (22 October 2026). The
 # value is the reason a [gap] line gives.
 HELD_HOSTS = {
-    "www.noscommunes.ca": "www.noscommunes.ca refuses our IP (since 21 October 2026)",
-    "www.parl.ca": "www.parl.ca refuses our IP (since 21 October 2026)",
     "www.aph.gov.au": "aph.gov.au answers 403",
     "aph.gov.au": "aph.gov.au answers 403",
     "parlinfo.aph.gov.au": "aph.gov.au answers 403",
@@ -196,8 +192,12 @@ HELD_HOSTS = {
 # www.ourcommons.ca (8 November 2026), after its refusal of 21 October to
 # early November: paced at 2 s and left for the run at its first refusal or
 # non-image answer, the House's Commons fallback then covering the MPs.
-HOST_PACE = {"www.senato.it": 2.5, "www.ourcommons.ca": 2.0}
-HOST_STRIKE_LIMIT = {"www.senato.it": 1, "www.ourcommons.ca": 1}
+# www.noscommunes.ca and www.parl.ca (17 November 2026) left HELD_HOSTS the
+# same way: they answer again (no 403 since 27 October).
+HOST_PACE = {"www.senato.it": 2.5, "www.ourcommons.ca": 2.0, "www.noscommunes.ca": 2.0,
+             "www.parl.ca": 2.0}
+HOST_STRIKE_LIMIT = {"www.senato.it": 1, "www.ourcommons.ca": 1, "www.noscommunes.ca": 1,
+                     "www.parl.ca": 1}
 # Asked from the Mac Mini's scheduled run only (AR4), never from GitHub or a laptop.
 MINI_ONLY_HOSTS = ("www.hcdn.gob.ar", "datos.hcdn.gob.ar", "parlamentaria.hcdn.gob.ar",
                    "hcdn.gob.ar")
