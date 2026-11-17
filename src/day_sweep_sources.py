@@ -785,6 +785,10 @@ class PT(Reader):
 HR_NEW_ACTS = "/hr/sjednice/novi-akti"
 HR_ROW = re.compile(r"(?s)<div class=\"date export-row-data\">\s*(\d\d)\.(\d\d)\.(\d{4})\.\s*</div>"
                     r"\s*<div class=\"title export-row-data\">(.*?)</div>.*?<a href=\"([^\"]+)\">")
+# The list's own container with nothing in it: every act received has gone on
+# to a plenary agenda. Measured 13 and 17 November 2026: the same layout as a
+# full day, the views-listing-items div simply empty. Not a changed page.
+HR_EMPTY = re.compile(r"<div class=\"views-listing-items export-items[^\"]*\">\s*</div>")
 HR_TABLE = """CREATE TABLE IF NOT EXISTS hr_sweep_acts (
     act_key       TEXT PRIMARY KEY,   -- the bill '11/352', or 'act:<page slug>'
     received      TEXT,               -- the date the list prints
@@ -827,7 +831,7 @@ class HR(Reader):
         _throttle(client, "www.sabor.hr", hr.THROTTLE_S)
         page = client.get_text(hr.SITE + HR_NEW_ACTS, hr.FEED, "sweep-novi-akti-{0}".format(today))
         acts = hr_new_acts(page)
-        if not acts and "export-row-data" not in page:
+        if not acts and "export-row-data" not in page and not HR_EMPTY.search(page):
             raise ValueError("the new-acts page has changed: no rows found")
         conn.execute(HR_TABLE)
         tax = hr.load_taxonomy()
