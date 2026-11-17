@@ -1,5 +1,5 @@
 {
- "fetched_on": "2026-11-16",
+ "fetched_on": "2026-11-17",
  "reply": {
   "resultcount": 5,
   "results": [
@@ -38,17 +38,6 @@
    },
    {
     "columns": {
-     "appno": "33037/22",
-     "conclusion": null,
-     "docname": "CASE OF T.H. AGAINST THE CZECH REPUBLIC",
-     "doctype": "Resolution - Execution",
-     "itemid": "001-252833",
-     "kpdate": "2026-09-16",
-     "respondent": null
-    }
-   },
-   {
-    "columns": {
      "appno": "40888/17;54006/20;12918/19",
      "conclusion": null,
      "docname": "CASE OF RANA AGAINST HUNGARY AND 2 OTHER CASES",
@@ -57,10 +46,21 @@
      "kpdate": "2026-09-16",
      "respondent": null
     }
+   },
+   {
+    "columns": {
+     "appno": "33037/22",
+     "conclusion": null,
+     "docname": "CASE OF T.H. AGAINST THE CZECH REPUBLIC",
+     "doctype": "Resolution - Execution",
+     "itemid": "001-252833",
+     "kpdate": "2026-09-16",
+     "respondent": null
+    }
    }
   ],
   "via": "rss"
  },
- "start": "2026-08-18",
+ "start": "2026-08-19",
  "term": "gender reassignment"
 }
