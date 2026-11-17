@@ -217,6 +217,11 @@ class FetchTests(unittest.TestCase):
         self.assertEqual(got.status, "unreadable")
         self.assertIn("prints 131-0, the SIL 99-0", got.reason)
 
+    def test_a_tally_a_vote_or_two_apart_is_the_same_vote(self):
+        r = d.DominicanReader(FakeClient())
+        self.assertEqual(r.fetch(row(yes=129), r.refs(row())).status, "ok")          # acta 131-0
+        self.assertEqual(r.fetch(row(yes=128), r.refs(row())).status, "unreadable")
+
     def test_no_acta_yet(self):
         r = d.DominicanReader(FakeClient({"results": []}))
         got = r.fetch(row(), r.refs(row()))

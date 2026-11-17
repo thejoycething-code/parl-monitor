@@ -334,6 +334,19 @@ def votes(text):
     return out
 
 
+# The acta and the SIL can differ by a vote or two on the same numbered
+# vote (17 November 2026: cd/19822 104-0 vs 102-0, cd/19421 96-1 vs 95-2, a
+# member's vote recorded by voice after the board closed). The vote number
+# links the two; the tally only guards against the wrong vote, which is never
+# that close.
+TALLY_SLACK = 2
+
+
+def close_tally(v, row):
+    return (abs(v["yes"] - row["yes"]) <= TALLY_SLACK
+            and abs((v["no"] or 0) - (row.get("no") or 0)) <= TALLY_SLACK)
+
+
 def acta_doc(listing):
     """The acta's documento id from a session's document list, or None."""
     for d in (listing or {}).get("results") or []:
@@ -431,7 +444,7 @@ class DominicanReader(amendtext.Reader):
             return amendtext.unreadable(refs, "acta {0} heads {1} vote(s) numbered {2}".format(
                 doc, len(found), row["number"]))
         v = found[0]
-        if v["yes"] is not None and row.get("yes") is not None and (v["yes"], v["no"]) != (row["yes"], row["no"] or 0):
+        if v["yes"] is not None and row.get("yes") is not None and not close_tally(v, row):
             return amendtext.unreadable(refs, "acta {0} votación {1} prints {2}-{3}, the SIL {4}-{5}".format(
                 doc, row["number"], v["yes"], v["no"], row["yes"], row["no"]))
         texts = texts_for(v, doc)
