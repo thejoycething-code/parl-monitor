@@ -1878,3 +1878,27 @@ untrimmed) and the XML reader saw "no total". Asked with
 (probed from the Mini). Every open-data request now sends
 `pq_answers_be.OD_ACCEPT`, and a JSON reply is recorded as a gap. A plain
 curl (`*/*`) gets XML, which is why the 13 November probes did not show it.
+
+## Canada: the House refuses the Mini again, and the division list moved (17 November 2026)
+
+From 16 November 2026 www.ourcommons.ca and www.parl.ca answer 403 to the Mac
+Mini (31.51.160.193), as from 21 October to 8 November. Read from a GitHub
+runner on 17 November with the repo's UA (probe-hosts.yml, runs 44154226507,
+44154678989, 44154959257, 44155213053): both robots.txt files answer 200 and
+allow the paths we read, the LEGISinfo bills list
+(`/legisinfo/en/bills/json?parlsession=45-1`) answers 200 (1 MB), and so does
+`www.ourcommons.ca/Members/en/votes/xml` with NO query (current session,
+divisions to 16 November). So the refusal is of the Mini's address, not of
+our UA. The cloud sandbox's proxy refuses both hosts outright.
+
+Separately, `/Members/en/votes/xml?parlSession=45-1` (either case of
+"members") and `/Members/en/votes?parlSession=45-1` now answer 302 to
+`/ErrorPage/Default.aspx?...StatusCode=404` from every network. The votes
+page's own Export link is the bare `/members/en/votes/xml`.
+tools/ca_rollcalls.divisions_url() reads the bare export for the current
+session. An earlier session's list may no longer be served.
+
+While the House refuses the Mini, the daily vote briefs read new Commons
+divisions from openparliament.ca (src/vote_brief_sources.CA, Chris 17
+November 2026: "Try and solve with workarounds first"), as the weekly has
+since 22 October.
