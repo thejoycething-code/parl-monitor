@@ -944,10 +944,12 @@ SPEECHES += [
     Plan("do", "speeches", "ready", "SIL session documents: Debates, then Actas", "2020",
          "do_chamber: each sitting's transcript (the Acta replaces the Debates once published), "
          "for the sittings do_sessions holds, so the 2020-2024 votes backfill comes first.",
-         periods=(Period("period-2024-2028", "2024-08-16", "2026-08-31",
+         # -r2 (17 November 2026): READER do-2 re-reads every Acta for the
+         # speaker introductions do-1 missed.
+         periods=(Period("period-2024-2028-r2", "2024-08-16", "2026-08-31",
                          ("tools/do_chamber.py", "--only", "speeches", "--since", "2024-08-16",
                           "--until", "2026-08-31", "--budget-seconds", B), 400),
-                  Period("period-2020-2024", "2020-08-16", "2024-08-15",
+                  Period("period-2020-2024-r2", "2020-08-16", "2024-08-15",
                          ("tools/do_chamber.py", "--only", "speeches", "--since", "2020-08-16",
                           "--until", "2024-08-15", "--budget-seconds", B), 600)),
          hosts=("www.diputadosrd.gob.do", "s-sil.camaradediputados.gob.do")),

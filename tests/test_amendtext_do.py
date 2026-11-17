@@ -217,6 +217,11 @@ class FetchTests(unittest.TestCase):
         self.assertEqual(got.status, "unreadable")
         self.assertIn("prints 131-0, the SIL 99-0", got.reason)
 
+    def test_a_tally_a_vote_or_two_apart_is_the_same_vote(self):
+        r = d.DominicanReader(FakeClient())
+        self.assertEqual(r.fetch(row(yes=129), r.refs(row())).status, "ok")          # acta 131-0
+        self.assertEqual(r.fetch(row(yes=128), r.refs(row())).status, "unreadable")
+
     def test_no_acta_yet(self):
         r = d.DominicanReader(FakeClient({"results": []}))
         got = r.fetch(row(), r.refs(row()))
@@ -264,6 +269,41 @@ class StoreTests(unittest.TestCase):
         sys.path.insert(0, os.path.join(ROOT, "tools"))
         import amendment_text
         self.assertIn("do", amendment_text.COUNTRIES)
+
+
+FIX2 = os.path.join(ROOT, "tests", "fixtures", "do", "amendtext2")
+
+
+def fix2(name):
+    with open(os.path.join(FIX2, name), encoding="utf-8") as f:
+        return f.read()
+
+
+class RoundTwoTests(unittest.TestCase):
+    """The unreadable kinds of 17 November 2026 (tests/fixtures/do/amendtext2/README.txt)."""
+
+    def test_a_reading_without_the_enmienda_heading(self):
+        got = {v["number"]: v for v in d.votes(fix2("acta-134507-254217.txt"))}
+        self.assertEqual([a["proposer"] for a in got["010"]["amendments"]], ["Fanny Selinés Méndez Simonó"])
+        self.assertIn("Corregir los dispositivos", got["010"]["amendments"][0]["text"])
+        self.assertEqual([a["proposer"] for a in got["015"]["amendments"]], ["Julio Emil Durán Rodríguez"])
+        self.assertEqual((got["015"]["yes"], got["015"]["no"]), (117, 0))
+
+    def test_show_of_hands_votes(self):
+        got = {v["number"]: v for v in d.votes(fix2("acta-130996-123453.txt"))}
+        self.assertEqual(sorted(got), ["033", "034", "035", "036"])     # not the contents page
+        v = got["034"]
+        self.assertEqual((v["result"], v["yes"], v["no"]), ("APROBADO", None, None))
+        self.assertTrue(v["quoted"].startswith("para agregar en la parte in fine"))
+        self.assertIn("matrimonio será nulo", v["quoted"])
+        self.assertIsNone(got["033"]["quoted"])          # a procedural vote reads nothing
+
+    def test_a_minute_when_no_acta_is_listed(self):
+        for sid in (132174, 133354):
+            listing = json.loads(fix2("documentos-{0}.json".format(sid)))
+            minute = [r["id"] for r in listing["results"] if r["documento"].lower().startswith("minuta")]
+            self.assertEqual(d.acta_doc(listing), minute[0])
+        self.assertIsNone(d.acta_doc(json.loads(fix2("documentos-133492.json"))))   # only Debates
 
 
 if __name__ == "__main__":

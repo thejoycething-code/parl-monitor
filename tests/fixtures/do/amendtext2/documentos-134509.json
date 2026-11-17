@@ -1,0 +1,51 @@
+{
+ "page": 1,
+ "pageSize": 10,
+ "total": 4,
+ "results": [
+  {
+   "id": 254602,
+   "documento": "Acta 26 del martes 09 de junio de 2026",
+   "descripcion": "Acta 26 del martes 09 de junio de 2026",
+   "extension": "pdf",
+   "cargado": "2026-10-22T15:53:23.0777593",
+   "orden": null,
+   "ruta": null,
+   "tagKey": 134509,
+   "tipoAgenda": null
+  },
+  {
+   "id": 260841,
+   "documento": "Votaciones verificadas sesión 26 del martes 09 de junio de 2026",
+   "descripcion": "Transcripción de las mociones sometidas a votación en la sesión 26 del martes 09 de junio de 2026",
+   "extension": "pdf",
+   "cargado": "2026-09-01T17:58:38.3810311",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 134509,
+   "tipoAgenda": null
+  },
+  {
+   "id": 254569,
+   "documento": "Sesión 26 del martes 09 de junio de 2026",
+   "descripcion": "Orden del día conocido por el Pleno en la sesión 26 del martes 09 de junio de 2026",
+   "extension": "pdf",
+   "cargado": "2026-06-09T15:59:34.1435134",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 134509,
+   "tipoAgenda": null
+  },
+  {
+   "id": 254478,
+   "documento": "SESIÓN ORDINARIA NO.00026, MARTES 09 DE JUNIO DE 2026, 11.00 AM",
+   "descripcion": "Orden del día presentado para la sesión correspondiente al martes 09 de junio de 2026.",
+   "extension": "pdf",
+   "cargado": "2026-06-08T14:56:28.9971126",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 134509,
+   "tipoAgenda": 1
+  }
+ ]
+}
