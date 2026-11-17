@@ -92,7 +92,7 @@ THROTTLE_S = 1.0
 MAX_PDFS = 6              # transcripts read in one weekly run, at most
 SPEECH_LOOKBACK_DAYS = 60
 SPEECH_YEARS_BACK = 1     # the weekly reaches back to 1 January of last year
-READER = "do-1"
+READER = "do-2"     # 17 November 2026: acta intros without el/la, "quien ...", phrases
 
 
 def configure(client):
@@ -230,8 +230,20 @@ _ACTA_RUNNING = re.compile(r"(?i)^\s*(?:C[ÁA]MARA DE DIPUTADOS|ACTA NO\.? .*P[�
                            r"=== page \d+ ===)\s*$")
 # "..., el diputado Miguel Ángel de los Santos Figueroa expresó:  “", the
 # office and name lazily up to one verb word (which may itself be split).
-_INTRO = re.compile(r"\b(?:el|la)\s+d\s?i\s?p\s?u\s?t\s?a\s?d\s?([oa])\s+"
-                    r"([^:“”\n.;,]{3,200}?)\s+(?!dice\b|dicen\b)([a-záéíóúñ]{1,14})\s*:\s*“", re.I)
+# "la diputada X expresó: “", and (17 November 2026, actas 233710 and
+# 247434) without "el/la", with "quien" or "se" before the verb, and with a
+# phrase after it: "diputado X quien expuso lo transcrito a continuación: “",
+# "... quien señaló lo siguiente: “", "... se manifestó como sigue: “",
+# "... desarrolló la siguiente intervención: “". The phrase must start with
+# lo/la/las/como so a name is never cut short into a "verb". "hizo uso de la
+# palabra y dijo" too. A "name" holding another "Diputado" is a list of
+# signatories (a committee's report), not a speaker.
+_INTRO = re.compile(r"\b(?:(?:el|la)\s+)?d\s?i\s?p\s?u\s?t\s?a\s?d\s?([oa])\s+"
+                    r"([^:“”\n.;,]{3,200}?)\s+(?:quien\s+|se\s+|hizo\s+uso\s+de\s+la\s+palabra\s+y\s+)?(?!dice\b|dicen\b|quien\b)([a-záéíóúñ]{1,14})"
+                    r"(?:\s+(?:lo|la|las|como)\b[^:“”.;]{0,40}?)?\s*:\s*“", re.I)
+
+
+_LISTED = re.compile(r"(?i)\bd\s?i\s?p\s?u\s?t\s?a\s?d\s?[oa]")
 
 
 def acta_turns(text):
@@ -245,6 +257,8 @@ def acta_turns(text):
         if end < 0:
             continue
         office, name = split_label(m.group(2))
+        if _LISTED.search(name):
+            continue
         out.append({"office": office, "name": name, "text": flat[start:end].strip()})
     return out
 
@@ -335,6 +349,14 @@ def speeches(run):
 def process(run, doc_id, date, url, debate, kind, turns, members):
     title = cs.classify_title(run.taxes, debate)
     matched, chars, said, keep = 0, 0, 0, []
+    # A re-read in a newer READER finds turns the old one missed, which
+    # shifts the turn numbers: a speech already stored keeps its id (found
+    # by its words), so a stance read against it stays on it; a new one
+    # gets an id of this version.
+    known = {} if run.dry_run else {
+        (text or "")[:200]: sid for sid, text in run.conn.execute(
+            "SELECT speech_id, text FROM {0}_speeches WHERE doc_id=?".format(CC), (doc_id,)).fetchall()}
+    taken = set(known.values())
     for n, t in enumerate(turns, 1):
         if is_chair(t["office"]) or not t["text"]:
             continue
@@ -345,7 +367,12 @@ def process(run, doc_id, date, url, debate, kind, turns, members):
             continue
         matched += 1
         who = resolve(t["name"], members)
-        sid = "{0}#{1}".format(doc_id, n)
+        sid = known.get(t["text"][:200])
+        if sid is None:
+            sid = "{0}#{1}".format(doc_id, n)
+            if sid in taken:
+                sid = "{0}#{1}-{2}".format(doc_id, n, READER)
+        taken.add(sid)
         keep.append(sid)
         run.speech({"speech_id": sid, "doc_id": doc_id, "date": date, "chamber": CHAMBER,
                     "debate_id": cs.short_id(doc_id), "debate": debate,

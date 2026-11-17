@@ -36,6 +36,11 @@ def text(name):
         return handle.read()
 
 
+def text_more(name):
+    with open(os.path.join(ROOT, "tests", "fixtures", "do", "debates-more", name), encoding="utf-8") as handle:
+        return handle.read()
+
+
 def listing(sid):
     with open(os.path.join(FIX, "documentos-{0}.json".format(sid)), encoding="utf-8") as handle:
         return json.load(handle)
@@ -144,6 +149,25 @@ class ActaTests(unittest.TestCase):
                          ["Alfredo Pacheco Osoria", "Miguel Ángel de los Santos Figueroa expres"])
         self.assertEqual(turns[1]["text"], "Defendemos el derecho a la vida desde la concepción, y no al aborto")
 
+    def test_intros_without_article_or_with_a_phrase(self):
+        # 17 November 2026: actas yielded ~9 contributions a sitting against
+        # ~25 from Debates (tests/fixtures/do/debates-more/README.txt).
+        turns = dc.acta_turns(text_more("acta-133427-233710.txt"))
+        names = [t["name"] for t in turns if not dc.is_chair(t["office"])]
+        for who in ("Gregorio Domínguez Domínguez", "Franklin Ramírez de los Santos",
+                    "Charles Noel Mariotti Paz", "Rafael A ugusto Castillo Casado"):
+            self.assertIn(who, names)
+        self.assertTrue(len(names) >= 14)
+        more = [t["name"] for t in dc.acta_turns(text_more("acta-133491-247434.txt")) if not dc.is_chair(t["office"])]
+        self.assertEqual(more, ["Carmen Ligia Barceló González", "Liz Adriana Mieses Díaz", "Nelsa Shoraya Suárez Ariza"])
+
+    def test_inline_forms(self):
+        sample = ("PÁGINA 3 diputado Gregorio Domínguez Domínguez quien expuso lo tr anscrito a continuación : "
+                  "“Hablo del aborto”. Luego la diputada Ana Pérez se manifestó como sigue: “Sí”. "
+                  "FIRMANTES: Diputado Juan Uno Diputada Ana Dos: “firmado”.")
+        got = [(t["name"], t["text"]) for t in dc.acta_turns(sample)]
+        self.assertEqual(got, [("Gregorio Domínguez Domínguez", "Hablo del aborto"), ("Ana Pérez", "Sí")])
+
 
 class FakeClient:
     def __init__(self, routes):
@@ -227,6 +251,25 @@ class RunTests(unittest.TestCase):
         self.conn.execute("DELETE FROM do_sessions WHERE period='2020-2024'")
         run = self.run_once(since="2020-08-16", until="2024-08-15")
         self.assertEqual(run.gaps, 1)
+
+    def test_a_reread_keeps_stored_speech_ids(self):
+        # A newer reader finds a turn before one already stored: the stored
+        # speech keeps its id, the new one gets another.
+        self.run_once()
+        before = dict(self.conn.execute("SELECT text, speech_id FROM do_speeches").fetchall())
+        extra = DEBATES.replace("Diputada Ydenia", "Diputado Miguel Ángel de los Santos Figueroa:  "
+                                "“Rechazamos el aborto siempre”.\n\nDiputada Ydenia", 1)
+        reader, dc.READER = dc.READER, "do-test"
+        dc.pdf_text = lambda raw: extra if b"266073" in raw else ACTA
+        try:
+            self.run_once()
+        finally:
+            dc.READER = reader
+        after = dict(self.conn.execute("SELECT text, speech_id FROM do_speeches").fetchall())
+        for text, sid in before.items():
+            self.assertEqual(after[text], sid)
+        self.assertEqual(len(set(after.values())), len(after))
+        self.assertIn("Rechazamos el aborto siempre", after)
 
 
 if __name__ == "__main__":
