@@ -20,6 +20,26 @@
    "bytes": 10057,
    "sitting": true
   },
+  "0144c49c-859b-4a54-a109-e969c76e6a33": {
+   "name": "Boelhouwer A.J.W.",
+   "route": "tweede-kamer",
+   "file": "1aaebb41fbebf226.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0144c49c-859b-4a54-a109-e969c76e6a33)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0144c49c-859b-4a54-a109-e969c76e6a33)",
+   "fetched": "2026-11-17",
+   "bytes": 4217,
+   "sitting": true
+  },
+  "02d6be0f-0377-4293-8835-17004dfce694": {
+   "name": "Servaes, M.",
+   "route": "tweede-kamer",
+   "file": "9c8f65a7c2800b2e.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(02d6be0f-0377-4293-8835-17004dfce694)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(02d6be0f-0377-4293-8835-17004dfce694)",
+   "fetched": "2026-11-17",
+   "bytes": 3960,
+   "sitting": true
+  },
   "02da66c7-029f-4207-a00d-21babf0d3cc6": {
    "name": "Doğukan Ergin",
    "route": "tweede-kamer",
@@ -48,6 +68,46 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(034829b1-019f-4ee2-8961-83e82ac2eaa3)",
    "fetched": "2026-10-22",
    "bytes": 8642,
+   "sitting": true
+  },
+  "038cce0f-d321-4059-9e78-fb72de1a529e": {
+   "name": "Spies J.W.E.",
+   "route": "tweede-kamer",
+   "file": "485fc3507707515b.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(038cce0f-d321-4059-9e78-fb72de1a529e)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(038cce0f-d321-4059-9e78-fb72de1a529e)",
+   "fetched": "2026-11-17",
+   "bytes": 8936,
+   "sitting": true
+  },
+  "03a9cbc5-b47d-45b5-81a4-f926c6a326a8": {
+   "name": "Monasch, J.S.",
+   "route": "tweede-kamer",
+   "file": "2ad57853550e96b8.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(03a9cbc5-b47d-45b5-81a4-f926c6a326a8)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(03a9cbc5-b47d-45b5-81a4-f926c6a326a8)",
+   "fetched": "2026-11-17",
+   "bytes": 7871,
+   "sitting": true
+  },
+  "0544b8ed-a3d6-4f24-923d-b8b48b08de3d": {
+   "name": "Beek van, W.I.I.",
+   "route": "tweede-kamer",
+   "file": "8d2e48cf2fdf0642.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0544b8ed-a3d6-4f24-923d-b8b48b08de3d)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0544b8ed-a3d6-4f24-923d-b8b48b08de3d)",
+   "fetched": "2026-11-17",
+   "bytes": 7092,
+   "sitting": true
+  },
+  "057fc6e9-356c-4b52-8a5c-b67ca2a9a00b": {
+   "name": "Pieper H.T.M.",
+   "route": "tweede-kamer",
+   "file": "b96dfcbca10ca260.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(057fc6e9-356c-4b52-8a5c-b67ca2a9a00b)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(057fc6e9-356c-4b52-8a5c-b67ca2a9a00b)",
+   "fetched": "2026-11-17",
+   "bytes": 4313,
    "sitting": true
   },
   "059453a7-a169-477c-9f89-54dda55b6d40": {
@@ -80,6 +140,16 @@
    "bytes": 8516,
    "sitting": true
   },
+  "06bae45b-cf45-43d1-b96f-0348406cacdc": {
+   "name": "Hazekamp, A.A.H.",
+   "route": "tweede-kamer",
+   "file": "3ed83d3cb56b423f.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(06bae45b-cf45-43d1-b96f-0348406cacdc)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(06bae45b-cf45-43d1-b96f-0348406cacdc)",
+   "fetched": "2026-11-17",
+   "bytes": 7727,
+   "sitting": true
+  },
   "08ad50b1-831e-4f50-bed4-97d9d42b0752": {
    "name": "Ralf Dekker",
    "route": "tweede-kamer",
@@ -90,6 +160,76 @@
    "bytes": 4453,
    "sitting": true
   },
+  "0a77cc29-6953-4ca2-af45-37d4c83108a2": {
+   "name": "Caluwé de, I.S.H.",
+   "route": "tweede-kamer",
+   "file": "b7f0cf94499978aa.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0a77cc29-6953-4ca2-af45-37d4c83108a2)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0a77cc29-6953-4ca2-af45-37d4c83108a2)",
+   "fetched": "2026-11-17",
+   "bytes": 8892,
+   "sitting": true
+  },
+  "0aabc3b1-ea43-46b5-82e8-6a4b26a553df": {
+   "name": "Langkamp M.C.",
+   "route": "tweede-kamer",
+   "file": "0b0716a16a03d6ba.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0aabc3b1-ea43-46b5-82e8-6a4b26a553df)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0aabc3b1-ea43-46b5-82e8-6a4b26a553df)",
+   "fetched": "2026-11-17",
+   "bytes": 3969,
+   "sitting": true
+  },
+  "0acc1501-5d05-4aa1-8683-a52a9d4e3acf": {
+   "name": "Blom L.",
+   "route": "tweede-kamer",
+   "file": "f550c5eb3a4772ab.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0acc1501-5d05-4aa1-8683-a52a9d4e3acf)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0acc1501-5d05-4aa1-8683-a52a9d4e3acf)",
+   "fetched": "2026-11-17",
+   "bytes": 3864,
+   "sitting": true
+  },
+  "0b4c65fd-3673-4ecd-8c26-182203dd0f35": {
+   "name": "Lucassen, E.",
+   "route": "tweede-kamer",
+   "file": "6e5d10000824a929.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0b4c65fd-3673-4ecd-8c26-182203dd0f35)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0b4c65fd-3673-4ecd-8c26-182203dd0f35)",
+   "fetched": "2026-11-17",
+   "bytes": 7302,
+   "sitting": true
+  },
+  "0b55495e-b33f-4707-96b7-d9c62bb68669": {
+   "name": "Duisenberg, P.J.",
+   "route": "tweede-kamer",
+   "file": "ea6b06fbf7489336.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0b55495e-b33f-4707-96b7-d9c62bb68669)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0b55495e-b33f-4707-96b7-d9c62bb68669)",
+   "fetched": "2026-11-17",
+   "bytes": 4685,
+   "sitting": true
+  },
+  "0c33030f-88e2-44c8-803d-6dd7c58c1378": {
+   "name": "Laar van, R.P.",
+   "route": "tweede-kamer",
+   "file": "ad9bbfdce2100936.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0c33030f-88e2-44c8-803d-6dd7c58c1378)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0c33030f-88e2-44c8-803d-6dd7c58c1378)",
+   "fetched": "2026-11-17",
+   "bytes": 11773,
+   "sitting": true
+  },
+  "0c78eba7-66a3-4ec9-b084-ed30e0ec5d6f": {
+   "name": "Miltenburg van, A.",
+   "route": "tweede-kamer",
+   "file": "dc5e53081b7f7224.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0c78eba7-66a3-4ec9-b084-ed30e0ec5d6f)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0c78eba7-66a3-4ec9-b084-ed30e0ec5d6f)",
+   "fetched": "2026-11-17",
+   "bytes": 12020,
+   "sitting": true
+  },
   "0d036fcf-a456-4798-9b76-3f44eb74a451": {
    "name": "Jesse Klaver",
    "route": "tweede-kamer",
@@ -98,6 +238,16 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0d036fcf-a456-4798-9b76-3f44eb74a451)",
    "fetched": "2026-10-22",
    "bytes": 4085,
+   "sitting": true
+  },
+  "0d09a569-a906-4f4f-a2fb-cb2fedbf1c8c": {
+   "name": "Veen van, M.S.",
+   "route": "tweede-kamer",
+   "file": "f5e3a47c63e1fd90.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0d09a569-a906-4f4f-a2fb-cb2fedbf1c8c)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0d09a569-a906-4f4f-a2fb-cb2fedbf1c8c)",
+   "fetched": "2026-11-17",
+   "bytes": 3723,
    "sitting": true
   },
   "0ea8e29d-3bfe-4982-8594-9350b527d553": {
@@ -120,6 +270,16 @@
    "bytes": 9219,
    "sitting": true
   },
+  "0feb84fd-bd50-4da4-aa46-1e22f3c6550b": {
+   "name": "Sharpe, J.E.J.W.",
+   "route": "tweede-kamer",
+   "file": "87479ccfb9b8a583.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0feb84fd-bd50-4da4-aa46-1e22f3c6550b)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0feb84fd-bd50-4da4-aa46-1e22f3c6550b)",
+   "fetched": "2026-11-17",
+   "bytes": 7906,
+   "sitting": true
+  },
   "10c4f889-d7de-48bb-a0b7-9a7125f1fc98": {
    "name": "Annelotte Lammers",
    "route": "tweede-kamer",
@@ -128,6 +288,26 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(10c4f889-d7de-48bb-a0b7-9a7125f1fc98)",
    "fetched": "2026-10-22",
    "bytes": 8358,
+   "sitting": true
+  },
+  "10eeecd7-86d3-462c-b305-b66c787d6c9b": {
+   "name": "Straus, K.C.J.",
+   "route": "tweede-kamer",
+   "file": "a48d04e3ed2f1d7e.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(10eeecd7-86d3-462c-b305-b66c787d6c9b)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(10eeecd7-86d3-462c-b305-b66c787d6c9b)",
+   "fetched": "2026-11-17",
+   "bytes": 3753,
+   "sitting": true
+  },
+  "124aa6a9-2a05-4d4b-b931-1cf6aa4e1352": {
+   "name": "Schreijer-Pierik J.M.G.",
+   "route": "tweede-kamer",
+   "file": "02ec90b2f4b1959e.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(124aa6a9-2a05-4d4b-b931-1cf6aa4e1352)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(124aa6a9-2a05-4d4b-b931-1cf6aa4e1352)",
+   "fetched": "2026-11-17",
+   "bytes": 8246,
    "sitting": true
   },
   "12d92cdf-9eb4-4e5c-8d1b-b2fa2b00a8ab": {
@@ -140,6 +320,46 @@
    "bytes": 8281,
    "sitting": true
   },
+  "13212269-878d-4abd-82b3-dcebd68073fd": {
+   "name": "Potters, S.C.C.M.",
+   "route": "tweede-kamer",
+   "file": "cc7e955a2a02cdd1.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(13212269-878d-4abd-82b3-dcebd68073fd)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(13212269-878d-4abd-82b3-dcebd68073fd)",
+   "fetched": "2026-11-17",
+   "bytes": 4956,
+   "sitting": true
+  },
+  "1343eaa0-a848-42c0-98d5-56b00a0817bd": {
+   "name": "Peters, M.",
+   "route": "tweede-kamer",
+   "file": "771f6d06d206988c.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1343eaa0-a848-42c0-98d5-56b00a0817bd)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1343eaa0-a848-42c0-98d5-56b00a0817bd)",
+   "fetched": "2026-11-17",
+   "bytes": 8887,
+   "sitting": true
+  },
+  "13446ead-584b-4835-88bd-26550c4c2ef2": {
+   "name": "Gerbrands, K.",
+   "route": "tweede-kamer",
+   "file": "fb62e2bcbf256b4d.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(13446ead-584b-4835-88bd-26550c4c2ef2)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(13446ead-584b-4835-88bd-26550c4c2ef2)",
+   "fetched": "2026-11-17",
+   "bytes": 5712,
+   "sitting": true
+  },
+  "1349943f-35c6-4cd0-8d13-9b9be8da761f": {
+   "name": "Roos de T.",
+   "route": "tweede-kamer",
+   "file": "fcb9092396b4b983.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1349943f-35c6-4cd0-8d13-9b9be8da761f)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1349943f-35c6-4cd0-8d13-9b9be8da761f)",
+   "fetched": "2026-11-17",
+   "bytes": 8887,
+   "sitting": true
+  },
   "13d5095e-c5df-4cbb-a2f4-c0bb142e9397": {
    "name": "Ruud Verkuijlen",
    "route": "tweede-kamer",
@@ -148,6 +368,16 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(13d5095e-c5df-4cbb-a2f4-c0bb142e9397)",
    "fetched": "2026-10-22",
    "bytes": 3537,
+   "sitting": true
+  },
+  "1456a009-770b-4820-8919-55287a5780a7": {
+   "name": "Oosten van, F.",
+   "route": "tweede-kamer",
+   "file": "5a4a0c529b97befc.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1456a009-770b-4820-8919-55287a5780a7)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1456a009-770b-4820-8919-55287a5780a7)",
+   "fetched": "2026-11-17",
+   "bytes": 4691,
    "sitting": true
   },
   "14642402-bfc5-4471-9246-7fb6742a35e8": {
@@ -160,6 +390,46 @@
    "bytes": 9129,
    "sitting": true
   },
+  "148dfb11-3f22-46f3-9c7d-62a0c3c98d7e": {
+   "name": "Burg van der, B.I.",
+   "route": "tweede-kamer",
+   "file": "b2502cf38c89f959.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(148dfb11-3f22-46f3-9c7d-62a0c3c98d7e)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(148dfb11-3f22-46f3-9c7d-62a0c3c98d7e)",
+   "fetched": "2026-11-17",
+   "bytes": 4661,
+   "sitting": true
+  },
+  "14a5b9c6-b7e3-4a59-9083-ab81f1d50f7e": {
+   "name": "Ypma, L.",
+   "route": "tweede-kamer",
+   "file": "2f015514c71dd791.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(14a5b9c6-b7e3-4a59-9083-ab81f1d50f7e)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(14a5b9c6-b7e3-4a59-9083-ab81f1d50f7e)",
+   "fetched": "2026-11-17",
+   "bytes": 3964,
+   "sitting": true
+  },
+  "14ae70bd-a8e6-4c99-af02-d5c285e9c49c": {
+   "name": "Blanksma-van den Heuvel, P.J.M.G.",
+   "route": "tweede-kamer",
+   "file": "c1f56deefcf02400.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(14ae70bd-a8e6-4c99-af02-d5c285e9c49c)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(14ae70bd-a8e6-4c99-af02-d5c285e9c49c)",
+   "fetched": "2026-11-17",
+   "bytes": 8409,
+   "sitting": true
+  },
+  "14d9be8b-5e75-401c-a1cc-7a8ab59b36e7": {
+   "name": "Asante, A.A.",
+   "route": "tweede-kamer",
+   "file": "ff5a867f05f3c2ce.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(14d9be8b-5e75-401c-a1cc-7a8ab59b36e7)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(14d9be8b-5e75-401c-a1cc-7a8ab59b36e7)",
+   "fetched": "2026-11-17",
+   "bytes": 11334,
+   "sitting": true
+  },
   "14fbb153-c31c-4ffd-ac58-2e6314388a38": {
    "name": "Tamara ten Hove",
    "route": "tweede-kamer",
@@ -168,6 +438,16 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(14fbb153-c31c-4ffd-ac58-2e6314388a38)",
    "fetched": "2026-10-22",
    "bytes": 8581,
+   "sitting": true
+  },
+  "17eaf1ba-10ea-42f2-8804-41aa0073bcd4": {
+   "name": "Mastwijk J.J.",
+   "route": "tweede-kamer",
+   "file": "958319c8246a7f30.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(17eaf1ba-10ea-42f2-8804-41aa0073bcd4)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(17eaf1ba-10ea-42f2-8804-41aa0073bcd4)",
+   "fetched": "2026-11-17",
+   "bytes": 4214,
    "sitting": true
   },
   "1a02adff-bc47-4d06-bc1e-fec2d3ed193d": {
@@ -200,6 +480,36 @@
    "bytes": 9981,
    "sitting": true
   },
+  "1c7a04af-61df-4f66-901f-a101743ad1b0": {
+   "name": "Leeuwen van H.",
+   "route": "tweede-kamer",
+   "file": "9ac03581c90ea982.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1c7a04af-61df-4f66-901f-a101743ad1b0)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1c7a04af-61df-4f66-901f-a101743ad1b0)",
+   "fetched": "2026-11-17",
+   "bytes": 8384,
+   "sitting": true
+  },
+  "1c807638-b891-4d82-8c47-bb83c149411f": {
+   "name": "Haverkamp, M.C.",
+   "route": "tweede-kamer",
+   "file": "4d2b7b27c6748db5.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1c807638-b891-4d82-8c47-bb83c149411f)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1c807638-b891-4d82-8c47-bb83c149411f)",
+   "fetched": "2026-11-17",
+   "bytes": 4163,
+   "sitting": true
+  },
+  "1d4b5617-98da-409c-afda-48bc097f51e4": {
+   "name": "Smits, M.",
+   "route": "tweede-kamer",
+   "file": "3ad868f47b98c248.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1d4b5617-98da-409c-afda-48bc097f51e4)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1d4b5617-98da-409c-afda-48bc097f51e4)",
+   "fetched": "2026-11-17",
+   "bytes": 8397,
+   "sitting": true
+  },
   "1ee767b9-67f3-47e5-9e28-045da1c37b05": {
    "name": "Inge van Dijk",
    "route": "tweede-kamer",
@@ -208,6 +518,36 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1ee767b9-67f3-47e5-9e28-045da1c37b05)",
    "fetched": "2026-10-22",
    "bytes": 9125,
+   "sitting": true
+  },
+  "1fdf1475-c4bb-4175-835e-4e2785b6826b": {
+   "name": "Cohen, M.J.",
+   "route": "tweede-kamer",
+   "file": "140219e7de223e28.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1fdf1475-c4bb-4175-835e-4e2785b6826b)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1fdf1475-c4bb-4175-835e-4e2785b6826b)",
+   "fetched": "2026-11-17",
+   "bytes": 7714,
+   "sitting": true
+  },
+  "202e3325-7f81-4c5a-8aee-386a4bcd87e2": {
+   "name": "Grashoff, H.J. (Rik)",
+   "route": "tweede-kamer",
+   "file": "0047a733e3e4c2d2.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(202e3325-7f81-4c5a-8aee-386a4bcd87e2)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(202e3325-7f81-4c5a-8aee-386a4bcd87e2)",
+   "fetched": "2026-11-17",
+   "bytes": 4684,
+   "sitting": true
+  },
+  "20427a83-6da2-4f6d-aee0-7516ba4feab1": {
+   "name": "Tanamal, G.S.I.A.",
+   "route": "tweede-kamer",
+   "file": "370c96f255f084d8.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(20427a83-6da2-4f6d-aee0-7516ba4feab1)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(20427a83-6da2-4f6d-aee0-7516ba4feab1)",
+   "fetched": "2026-11-17",
+   "bytes": 5474,
    "sitting": true
   },
   "209ce05e-66ee-4999-928c-00f152b40ead": {
@@ -240,6 +580,26 @@
    "bytes": 8105,
    "sitting": true
   },
+  "2211a588-7417-4e26-a386-801fe8798bd1": {
+   "name": "Kooiman, C.J.E.",
+   "route": "tweede-kamer",
+   "file": "6ae0adc569a92703.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2211a588-7417-4e26-a386-801fe8798bd1)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2211a588-7417-4e26-a386-801fe8798bd1)",
+   "fetched": "2026-11-17",
+   "bytes": 5785,
+   "sitting": true
+  },
+  "23fcb971-c02b-4a00-aa1f-6feed871c5d4": {
+   "name": "Engelshoven van, I.K.",
+   "route": "tweede-kamer",
+   "file": "5d14d81b889108bc.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(23fcb971-c02b-4a00-aa1f-6feed871c5d4)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(23fcb971-c02b-4a00-aa1f-6feed871c5d4)",
+   "fetched": "2026-11-17",
+   "bytes": 5495,
+   "sitting": true
+  },
   "2690bccc-5463-459a-b1df-cb93e222b348": {
    "name": "Jan Paternotte",
    "route": "tweede-kamer",
@@ -248,6 +608,16 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2690bccc-5463-459a-b1df-cb93e222b348)",
    "fetched": "2026-10-22",
    "bytes": 8482,
+   "sitting": true
+  },
+  "26fafe12-cb5a-4eee-bca0-dc78cb688be3": {
+   "name": "Günal-Gezer, S.",
+   "route": "tweede-kamer",
+   "file": "1163088f358f7711.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(26fafe12-cb5a-4eee-bca0-dc78cb688be3)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(26fafe12-cb5a-4eee-bca0-dc78cb688be3)",
+   "fetched": "2026-11-17",
+   "bytes": 5890,
    "sitting": true
   },
   "28982db2-a196-4026-9cfb-43aace37f150": {
@@ -260,6 +630,36 @@
    "bytes": 8601,
    "sitting": true
   },
+  "2b2e9cc5-0ebf-42b5-a5ec-19a7a383fb2c": {
+   "name": "Smeets, P.E.",
+   "route": "tweede-kamer",
+   "file": "d5f28465b7b092c1.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2b2e9cc5-0ebf-42b5-a5ec-19a7a383fb2c)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2b2e9cc5-0ebf-42b5-a5ec-19a7a383fb2c)",
+   "fetched": "2026-11-17",
+   "bytes": 8048,
+   "sitting": true
+  },
+  "2b537cd5-1203-4c08-8118-b295796deb07": {
+   "name": "Hiddema, T.U.",
+   "route": "tweede-kamer",
+   "file": "7f39c819eb5eae89.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2b537cd5-1203-4c08-8118-b295796deb07)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2b537cd5-1203-4c08-8118-b295796deb07)",
+   "fetched": "2026-11-17",
+   "bytes": 4480,
+   "sitting": true
+  },
+  "2b7cd8fb-28c1-4530-af89-6711c4878cfa": {
+   "name": "Meeuwis C.L.M.",
+   "route": "tweede-kamer",
+   "file": "d1f49e513ccfdb43.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2b7cd8fb-28c1-4530-af89-6711c4878cfa)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2b7cd8fb-28c1-4530-af89-6711c4878cfa)",
+   "fetched": "2026-11-17",
+   "bytes": 4277,
+   "sitting": true
+  },
   "2bea63db-715f-401f-b710-e91c7650df0c": {
    "name": "André Flach",
    "route": "tweede-kamer",
@@ -268,6 +668,76 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2bea63db-715f-401f-b710-e91c7650df0c)",
    "fetched": "2026-10-22",
    "bytes": 8534,
+   "sitting": true
+  },
+  "2c1bbe45-f5e6-4896-b487-5d2864198a11": {
+   "name": "Leegte, R.W.",
+   "route": "tweede-kamer",
+   "file": "c08b61a81f80a3b1.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2c1bbe45-f5e6-4896-b487-5d2864198a11)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2c1bbe45-f5e6-4896-b487-5d2864198a11)",
+   "fetched": "2026-11-17",
+   "bytes": 3896,
+   "sitting": true
+  },
+  "2c8a7846-e95d-4e6b-888f-9260189bf83b": {
+   "name": "Griffith L.J.",
+   "route": "tweede-kamer",
+   "file": "927bab15557d47f1.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2c8a7846-e95d-4e6b-888f-9260189bf83b)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2c8a7846-e95d-4e6b-888f-9260189bf83b)",
+   "fetched": "2026-11-17",
+   "bytes": 4486,
+   "sitting": true
+  },
+  "2d120900-fed8-43ae-a234-2bc4af510867": {
+   "name": "Klever, R.J.",
+   "route": "tweede-kamer",
+   "file": "e76fe5d44880585e.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2d120900-fed8-43ae-a234-2bc4af510867)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2d120900-fed8-43ae-a234-2bc4af510867)",
+   "fetched": "2026-11-17",
+   "bytes": 4018,
+   "sitting": true
+  },
+  "2d1a4211-d500-4922-bbf5-0bd64353329c": {
+   "name": "Liefde de, B.C.",
+   "route": "tweede-kamer",
+   "file": "47f77bc1b136f272.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2d1a4211-d500-4922-bbf5-0bd64353329c)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2d1a4211-d500-4922-bbf5-0bd64353329c)",
+   "fetched": "2026-11-17",
+   "bytes": 4010,
+   "sitting": true
+  },
+  "2d6d4590-453c-4970-9640-6a64c5d9645c": {
+   "name": "Huizing, M.E.",
+   "route": "tweede-kamer",
+   "file": "73b405d4648ecdcd.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2d6d4590-453c-4970-9640-6a64c5d9645c)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2d6d4590-453c-4970-9640-6a64c5d9645c)",
+   "fetched": "2026-11-17",
+   "bytes": 4038,
+   "sitting": true
+  },
+  "2e1211a4-9506-4dbe-ab15-1b881bb87074": {
+   "name": "Tongeren van, L.",
+   "route": "tweede-kamer",
+   "file": "04b0cb42e01401e3.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2e1211a4-9506-4dbe-ab15-1b881bb87074)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2e1211a4-9506-4dbe-ab15-1b881bb87074)",
+   "fetched": "2026-11-17",
+   "bytes": 4743,
+   "sitting": true
+  },
+  "2e6e88f2-4746-4d22-9f12-b1b56310c3a5": {
+   "name": "Timmer A.J.",
+   "route": "tweede-kamer",
+   "file": "5066634206ba3332.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2e6e88f2-4746-4d22-9f12-b1b56310c3a5)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(2e6e88f2-4746-4d22-9f12-b1b56310c3a5)",
+   "fetched": "2026-11-17",
+   "bytes": 4574,
    "sitting": true
   },
   "3322191a-8ca5-4a69-bb2f-d516086c28ae": {
@@ -290,6 +760,16 @@
    "bytes": 8310,
    "sitting": true
   },
+  "33647c30-4edf-4fdf-93e5-5977180982a0": {
+   "name": "Elias, T.M.Ch.",
+   "route": "tweede-kamer",
+   "file": "9b733faf7b5ff067.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(33647c30-4edf-4fdf-93e5-5977180982a0)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(33647c30-4edf-4fdf-93e5-5977180982a0)",
+   "fetched": "2026-11-17",
+   "bytes": 14751,
+   "sitting": true
+  },
   "34fc7be9-6938-4163-8c47-f95c5f87e6b5": {
    "name": "Tijs van den Brink",
    "route": "tweede-kamer",
@@ -298,6 +778,56 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(34fc7be9-6938-4163-8c47-f95c5f87e6b5)",
    "fetched": "2026-10-22",
    "bytes": 8835,
+   "sitting": true
+  },
+  "355d0879-92d5-483a-84b3-94eaeb340b2d": {
+   "name": "Willemse-van der Ploeg A.A.M.",
+   "route": "tweede-kamer",
+   "file": "79110db23318887c.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(355d0879-92d5-483a-84b3-94eaeb340b2d)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(355d0879-92d5-483a-84b3-94eaeb340b2d)",
+   "fetched": "2026-11-17",
+   "bytes": 4588,
+   "sitting": true
+  },
+  "35d9ddbe-1687-4f95-8821-d5b82c2cf205": {
+   "name": "Samsom, D.M.",
+   "route": "tweede-kamer",
+   "file": "66104022bbfc088b.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(35d9ddbe-1687-4f95-8821-d5b82c2cf205)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(35d9ddbe-1687-4f95-8821-d5b82c2cf205)",
+   "fetched": "2026-11-17",
+   "bytes": 7833,
+   "sitting": true
+  },
+  "36509264-72a2-439a-90fc-11e06b8389b9": {
+   "name": "Leerdam J.A.W.J.",
+   "route": "tweede-kamer",
+   "file": "9860ac1bada22b31.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(36509264-72a2-439a-90fc-11e06b8389b9)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(36509264-72a2-439a-90fc-11e06b8389b9)",
+   "fetched": "2026-11-17",
+   "bytes": 8546,
+   "sitting": true
+  },
+  "368c2b6e-0c03-4497-8982-d2eebcd38bc1": {
+   "name": "Dijken van M.J.",
+   "route": "tweede-kamer",
+   "file": "ff3a0824c593b435.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(368c2b6e-0c03-4497-8982-d2eebcd38bc1)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(368c2b6e-0c03-4497-8982-d2eebcd38bc1)",
+   "fetched": "2026-11-17",
+   "bytes": 4352,
+   "sitting": true
+  },
+  "36b52dc3-d754-477c-a01c-47dce35e9fdc": {
+   "name": "Bochove van, B.J.",
+   "route": "tweede-kamer",
+   "file": "338b2ceeed8b44c0.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(36b52dc3-d754-477c-a01c-47dce35e9fdc)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(36b52dc3-d754-477c-a01c-47dce35e9fdc)",
+   "fetched": "2026-11-17",
+   "bytes": 3708,
    "sitting": true
   },
   "36ed934d-56c7-4903-a0a8-a9f186d5a96f": {
@@ -330,6 +860,16 @@
    "bytes": 3888,
    "sitting": true
   },
+  "39023322-8e6c-4cb4-b42d-c5bf80377dd6": {
+   "name": "Voortman, L.G.J.",
+   "route": "tweede-kamer",
+   "file": "fe135b9475cf2cc3.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(39023322-8e6c-4cb4-b42d-c5bf80377dd6)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(39023322-8e6c-4cb4-b42d-c5bf80377dd6)",
+   "fetched": "2026-11-17",
+   "bytes": 5769,
+   "sitting": true
+  },
   "3b3c7923-b604-4902-97c1-210aa85182c1": {
    "name": "Alisha Müller",
    "route": "tweede-kamer",
@@ -360,6 +900,16 @@
    "bytes": 8217,
    "sitting": true
   },
+  "3dbbf804-bad5-44f2-b8c7-091baf63758d": {
+   "name": "Broeke ten, J.H.",
+   "route": "tweede-kamer",
+   "file": "9242a2cf61898605.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(3dbbf804-bad5-44f2-b8c7-091baf63758d)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(3dbbf804-bad5-44f2-b8c7-091baf63758d)",
+   "fetched": "2026-11-17",
+   "bytes": 4543,
+   "sitting": true
+  },
   "3dd43fe1-c99a-4826-b08f-4ed3fc0dd9ba": {
    "name": "Mariëtte Patijn",
    "route": "tweede-kamer",
@@ -370,6 +920,106 @@
    "bytes": 8137,
    "sitting": true
   },
+  "3dd45c3b-636a-4f17-b11c-72e3cfc56330": {
+   "name": "Roemer, E.G.M.",
+   "route": "tweede-kamer",
+   "file": "5a6dbc3dc77b5356.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(3dd45c3b-636a-4f17-b11c-72e3cfc56330)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(3dd45c3b-636a-4f17-b11c-72e3cfc56330)",
+   "fetched": "2026-11-17",
+   "bytes": 4689,
+   "sitting": true
+  },
+  "3f57c8c6-117b-4ef4-a240-d621a8ae7dfb": {
+   "name": "Cramer E.A.",
+   "route": "tweede-kamer",
+   "file": "744a115c81f424a6.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(3f57c8c6-117b-4ef4-a240-d621a8ae7dfb)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(3f57c8c6-117b-4ef4-a240-d621a8ae7dfb)",
+   "fetched": "2026-11-17",
+   "bytes": 4009,
+   "sitting": true
+  },
+  "4017fb3f-a6d5-438f-80bb-487f1dd27629": {
+   "name": "Vries J.M. de (Jan)",
+   "route": "tweede-kamer",
+   "file": "51a76c86a9f778df.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(4017fb3f-a6d5-438f-80bb-487f1dd27629)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(4017fb3f-a6d5-438f-80bb-487f1dd27629)",
+   "fetched": "2026-11-17",
+   "bytes": 8562,
+   "sitting": true
+  },
+  "40a6732a-f900-4846-aa89-7de07ede54d4": {
+   "name": "Sap, J.C.M.",
+   "route": "tweede-kamer",
+   "file": "7bc3a5c35104d594.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(40a6732a-f900-4846-aa89-7de07ede54d4)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(40a6732a-f900-4846-aa89-7de07ede54d4)",
+   "fetched": "2026-11-17",
+   "bytes": 4286,
+   "sitting": true
+  },
+  "412ecb41-f20c-477d-b8e7-d7b548a10a44": {
+   "name": "Slob, A.",
+   "route": "tweede-kamer",
+   "file": "831c2be674ee1641.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(412ecb41-f20c-477d-b8e7-d7b548a10a44)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(412ecb41-f20c-477d-b8e7-d7b548a10a44)",
+   "fetched": "2026-11-17",
+   "bytes": 4364,
+   "sitting": true
+  },
+  "43fd0a28-6a9c-4427-a55c-211fbae70091": {
+   "name": "Dijk van, O.E.T. (Otwin)",
+   "route": "tweede-kamer",
+   "file": "a623021201a13c0a.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(43fd0a28-6a9c-4427-a55c-211fbae70091)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(43fd0a28-6a9c-4427-a55c-211fbae70091)",
+   "fetched": "2026-11-17",
+   "bytes": 3855,
+   "sitting": true
+  },
+  "44664c36-6527-4c66-9f8e-89a901bc7c3a": {
+   "name": "El Fassed, A.",
+   "route": "tweede-kamer",
+   "file": "b9b3cf7cd45a08ed.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(44664c36-6527-4c66-9f8e-89a901bc7c3a)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(44664c36-6527-4c66-9f8e-89a901bc7c3a)",
+   "fetched": "2026-11-17",
+   "bytes": 8121,
+   "sitting": true
+  },
+  "44d2b41e-0e28-46c4-972b-daf49b4d9824": {
+   "name": "Smaling, E.M.A.",
+   "route": "tweede-kamer",
+   "file": "eb03bd771f79b087.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(44d2b41e-0e28-46c4-972b-daf49b4d9824)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(44d2b41e-0e28-46c4-972b-daf49b4d9824)",
+   "fetched": "2026-11-17",
+   "bytes": 11724,
+   "sitting": true
+  },
+  "44d37034-16f3-4d8e-acc3-ac8e1e45bca2": {
+   "name": "Kraneveldt-van der Veen M.",
+   "route": "tweede-kamer",
+   "file": "354cae5c69b8538e.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(44d37034-16f3-4d8e-acc3-ac8e1e45bca2)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(44d37034-16f3-4d8e-acc3-ac8e1e45bca2)",
+   "fetched": "2026-11-17",
+   "bytes": 4302,
+   "sitting": true
+  },
+  "44f6140e-9776-4c08-bd68-5dde99f2ab62": {
+   "name": "Schouw, A.G.",
+   "route": "tweede-kamer",
+   "file": "81065cdb492c92a6.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(44f6140e-9776-4c08-bd68-5dde99f2ab62)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(44f6140e-9776-4c08-bd68-5dde99f2ab62)",
+   "fetched": "2026-11-17",
+   "bytes": 7529,
+   "sitting": true
+  },
   "45e9917b-95cc-428c-b8a0-9d50cff58a59": {
    "name": "Shanna Schilder",
    "route": "tweede-kamer",
@@ -378,6 +1028,16 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(45e9917b-95cc-428c-b8a0-9d50cff58a59)",
    "fetched": "2026-10-22",
    "bytes": 4205,
+   "sitting": true
+  },
+  "460e8d0a-273b-406c-9b9e-2ec4a79e7e54": {
+   "name": "Werf van der, M.C.I.",
+   "route": "tweede-kamer",
+   "file": "dff9aaed624def96.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(460e8d0a-273b-406c-9b9e-2ec4a79e7e54)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(460e8d0a-273b-406c-9b9e-2ec4a79e7e54)",
+   "fetched": "2026-11-17",
+   "bytes": 5180,
    "sitting": true
   },
   "48108814-4f16-4de8-85b2-e20e75294676": {
@@ -398,6 +1058,66 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(48d02bab-281c-4bd0-8a50-26bf90a38cc0)",
    "fetched": "2026-10-22",
    "bytes": 8645,
+   "sitting": true
+  },
+  "48dc35ff-c33d-47ee-9b8e-83fa3c0941e9": {
+   "name": "Çörüz, C.",
+   "route": "tweede-kamer",
+   "file": "4705ee94904071ac.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(48dc35ff-c33d-47ee-9b8e-83fa3c0941e9)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(48dc35ff-c33d-47ee-9b8e-83fa3c0941e9)",
+   "fetched": "2026-11-17",
+   "bytes": 7974,
+   "sitting": true
+  },
+  "48dc8814-e5ec-48a3-a427-e73cf873279f": {
+   "name": "Ormel, H.J.",
+   "route": "tweede-kamer",
+   "file": "623124e06dea8301.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(48dc8814-e5ec-48a3-a427-e73cf873279f)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(48dc8814-e5ec-48a3-a427-e73cf873279f)",
+   "fetched": "2026-11-17",
+   "bytes": 8130,
+   "sitting": true
+  },
+  "49f5b5f1-da8f-40a0-b78e-0616e2f30f78": {
+   "name": "Çegerek, Y.",
+   "route": "tweede-kamer",
+   "file": "e2da089ea2ce6bb3.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(49f5b5f1-da8f-40a0-b78e-0616e2f30f78)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(49f5b5f1-da8f-40a0-b78e-0616e2f30f78)",
+   "fetched": "2026-11-17",
+   "bytes": 12762,
+   "sitting": true
+  },
+  "4a92f48a-0387-47c7-800e-cf59692e6411": {
+   "name": "Rog, M.R.J.",
+   "route": "tweede-kamer",
+   "file": "c1aa01cd36913bc5.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(4a92f48a-0387-47c7-800e-cf59692e6411)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(4a92f48a-0387-47c7-800e-cf59692e6411)",
+   "fetched": "2026-11-17",
+   "bytes": 4733,
+   "sitting": true
+  },
+  "4a9d1641-505a-4e22-96d3-36be9d1e6322": {
+   "name": "Groot, V.A.",
+   "route": "tweede-kamer",
+   "file": "f01f2d40b5dc4b97.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(4a9d1641-505a-4e22-96d3-36be9d1e6322)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(4a9d1641-505a-4e22-96d3-36be9d1e6322)",
+   "fetched": "2026-11-17",
+   "bytes": 7395,
+   "sitting": true
+  },
+  "4aa76e80-51db-4c6f-b97c-e7926b39a66c": {
+   "name": "Thieme, M.L.",
+   "route": "tweede-kamer",
+   "file": "dcae48a7e4339dd5.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(4aa76e80-51db-4c6f-b97c-e7926b39a66c)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(4aa76e80-51db-4c6f-b97c-e7926b39a66c)",
+   "fetched": "2026-11-17",
+   "bytes": 5293,
    "sitting": true
   },
   "4acb1921-a68d-40af-9f14-35112c020da5": {
@@ -430,6 +1150,36 @@
    "bytes": 7878,
    "sitting": true
   },
+  "4bfc5a46-654d-445f-9b71-fc3e06d40ae4": {
+   "name": "Bashir, F.",
+   "route": "tweede-kamer",
+   "file": "34143c8816dcfbde.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(4bfc5a46-654d-445f-9b71-fc3e06d40ae4)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(4bfc5a46-654d-445f-9b71-fc3e06d40ae4)",
+   "fetched": "2026-11-17",
+   "bytes": 4139,
+   "sitting": true
+  },
+  "4d13ea1d-c9b6-4313-8ba0-fd040d8a319e": {
+   "name": "Rutte, A.C.L. (Arno)",
+   "route": "tweede-kamer",
+   "file": "89a3b9167ddb96df.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(4d13ea1d-c9b6-4313-8ba0-fd040d8a319e)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(4d13ea1d-c9b6-4313-8ba0-fd040d8a319e)",
+   "fetched": "2026-11-17",
+   "bytes": 4788,
+   "sitting": true
+  },
+  "4d73ea92-7e5c-4964-bc40-d80f38860ae4": {
+   "name": "Yücel, K.",
+   "route": "tweede-kamer",
+   "file": "daed9caa0e6bb8d5.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(4d73ea92-7e5c-4964-bc40-d80f38860ae4)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(4d73ea92-7e5c-4964-bc40-d80f38860ae4)",
+   "fetched": "2026-11-17",
+   "bytes": 14939,
+   "sitting": true
+  },
   "4e24b3c9-966c-48bf-947d-231d3feb649d": {
    "name": "Anouschka Biekman",
    "route": "tweede-kamer",
@@ -438,6 +1188,16 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(4e24b3c9-966c-48bf-947d-231d3feb649d)",
    "fetched": "2026-10-22",
    "bytes": 8869,
+   "sitting": true
+  },
+  "4e8545ce-64b7-48bb-be83-c46c11009f55": {
+   "name": "Schippers E.I.",
+   "route": "tweede-kamer",
+   "file": "53876a5458cf305b.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(4e8545ce-64b7-48bb-be83-c46c11009f55)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(4e8545ce-64b7-48bb-be83-c46c11009f55)",
+   "fetched": "2026-11-17",
+   "bytes": 4995,
    "sitting": true
   },
   "50b2f0b4-0fd9-473e-bcde-17bdff81fc73": {
@@ -470,6 +1230,16 @@
    "bytes": 8408,
    "sitting": true
   },
+  "51e0ca40-eedf-4a02-bf00-a6ce42666aab": {
+   "name": "Jager de, J.C.",
+   "route": "tweede-kamer",
+   "file": "9c9674d545c4d48b.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(51e0ca40-eedf-4a02-bf00-a6ce42666aab)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(51e0ca40-eedf-4a02-bf00-a6ce42666aab)",
+   "fetched": "2026-11-17",
+   "bytes": 7528,
+   "sitting": true
+  },
   "5222c31a-b0b0-496b-8f74-55988b1b8dda": {
    "name": "Nicole Moinat",
    "route": "tweede-kamer",
@@ -478,6 +1248,46 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(5222c31a-b0b0-496b-8f74-55988b1b8dda)",
    "fetched": "2026-10-22",
    "bytes": 8778,
+   "sitting": true
+  },
+  "5262140f-31f6-4ae3-b4d7-8c9243c3df09": {
+   "name": "Bonis, D.E.",
+   "route": "tweede-kamer",
+   "file": "2ee7870c833f2efc.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(5262140f-31f6-4ae3-b4d7-8c9243c3df09)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(5262140f-31f6-4ae3-b4d7-8c9243c3df09)",
+   "fetched": "2026-11-17",
+   "bytes": 11270,
+   "sitting": true
+  },
+  "5269f5ed-ae77-42d9-b163-a77bd3faf009": {
+   "name": "Marijnissen J.G.C.A.",
+   "route": "tweede-kamer",
+   "file": "9bcd05f00df84023.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(5269f5ed-ae77-42d9-b163-a77bd3faf009)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(5269f5ed-ae77-42d9-b163-a77bd3faf009)",
+   "fetched": "2026-11-17",
+   "bytes": 8316,
+   "sitting": true
+  },
+  "52e9efb7-5e3d-4773-b78e-d2735af90d7d": {
+   "name": "Verdonk M.C.F.",
+   "route": "tweede-kamer",
+   "file": "c311205fa9d05bf2.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(52e9efb7-5e3d-4773-b78e-d2735af90d7d)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(52e9efb7-5e3d-4773-b78e-d2735af90d7d)",
+   "fetched": "2026-11-17",
+   "bytes": 4347,
+   "sitting": true
+  },
+  "54cbf78c-ae5e-49b7-8fcc-41d0fb7b5855": {
+   "name": "Merkies, A.Z.",
+   "route": "tweede-kamer",
+   "file": "94e95a1935df427b.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(54cbf78c-ae5e-49b7-8fcc-41d0fb7b5855)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(54cbf78c-ae5e-49b7-8fcc-41d0fb7b5855)",
+   "fetched": "2026-11-17",
+   "bytes": 4119,
    "sitting": true
   },
   "557f8bd5-9f66-4bed-9b5f-86746bb0600a": {
@@ -490,6 +1300,36 @@
    "bytes": 4437,
    "sitting": true
   },
+  "55cf391b-8f76-42e6-96e8-52ef14c8822c": {
+   "name": "Koopmans, G.P.J.",
+   "route": "tweede-kamer",
+   "file": "65eec646f60ed32a.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(55cf391b-8f76-42e6-96e8-52ef14c8822c)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(55cf391b-8f76-42e6-96e8-52ef14c8822c)",
+   "fetched": "2026-11-17",
+   "bytes": 3799,
+   "sitting": true
+  },
+  "58835430-f237-4251-badf-6149acafb64d": {
+   "name": "Vietsch C.A.",
+   "route": "tweede-kamer",
+   "file": "aad5ef10127c6276.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(58835430-f237-4251-badf-6149acafb64d)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(58835430-f237-4251-badf-6149acafb64d)",
+   "fetched": "2026-11-17",
+   "bytes": 8542,
+   "sitting": true
+  },
+  "58f69a1b-f42b-4c8f-b1e4-a56b8f412cc3": {
+   "name": "Heijnen, P.M.M.",
+   "route": "tweede-kamer",
+   "file": "80e41b7870b085b2.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(58f69a1b-f42b-4c8f-b1e4-a56b8f412cc3)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(58f69a1b-f42b-4c8f-b1e4-a56b8f412cc3)",
+   "fetched": "2026-11-17",
+   "bytes": 7535,
+   "sitting": true
+  },
   "59f4fe08-4b7e-42a0-9551-082b07c5945a": {
    "name": "Fatimazhra Belhirch",
    "route": "tweede-kamer",
@@ -498,6 +1338,16 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(59f4fe08-4b7e-42a0-9551-082b07c5945a)",
    "fetched": "2026-10-22",
    "bytes": 9160,
+   "sitting": true
+  },
+  "5bc66be6-9793-4470-8d84-53894830043d": {
+   "name": "Nerée tot Babberich de F.J.F.M.",
+   "route": "tweede-kamer",
+   "file": "b1cb89c8f97c3c48.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(5bc66be6-9793-4470-8d84-53894830043d)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(5bc66be6-9793-4470-8d84-53894830043d)",
+   "fetched": "2026-11-17",
+   "bytes": 4024,
    "sitting": true
   },
   "5c9533b7-a733-480e-bb38-711e96129684": {
@@ -510,6 +1360,46 @@
    "bytes": 8280,
    "sitting": true
   },
+  "5cb04ec8-d8e1-4ed5-a248-2b0dd57683e1": {
+   "name": "Nicolaï A.",
+   "route": "tweede-kamer",
+   "file": "3df07bf08bab0483.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(5cb04ec8-d8e1-4ed5-a248-2b0dd57683e1)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(5cb04ec8-d8e1-4ed5-a248-2b0dd57683e1)",
+   "fetched": "2026-11-17",
+   "bytes": 7883,
+   "sitting": true
+  },
+  "5cddc51f-e65e-409d-8cd1-5580d8ad96d8": {
+   "name": "Schinkelshoek J.",
+   "route": "tweede-kamer",
+   "file": "5da5cd71b34b8525.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(5cddc51f-e65e-409d-8cd1-5580d8ad96d8)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(5cddc51f-e65e-409d-8cd1-5580d8ad96d8)",
+   "fetched": "2026-11-17",
+   "bytes": 4197,
+   "sitting": true
+  },
+  "5d3c16f6-cad0-432f-b850-8a62cfb6526c": {
+   "name": "Jadnanansing, T.M.",
+   "route": "tweede-kamer",
+   "file": "2c23018a2de04d38.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(5d3c16f6-cad0-432f-b850-8a62cfb6526c)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(5d3c16f6-cad0-432f-b850-8a62cfb6526c)",
+   "fetched": "2026-11-17",
+   "bytes": 7750,
+   "sitting": true
+  },
+  "5de363a4-4138-4471-86ae-c249efb5e42a": {
+   "name": "Jager H.",
+   "route": "tweede-kamer",
+   "file": "afa58f8a2bf226e8.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(5de363a4-4138-4471-86ae-c249efb5e42a)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(5de363a4-4138-4471-86ae-c249efb5e42a)",
+   "fetched": "2026-11-17",
+   "bytes": 4088,
+   "sitting": true
+  },
   "5f70fd14-3d7a-4936-9667-d76b0d524a61": {
    "name": "Henk-Jan Oosterhuis",
    "route": "tweede-kamer",
@@ -520,6 +1410,16 @@
    "bytes": 8424,
    "sitting": true
   },
+  "605b2a00-173b-4c0d-b030-d28938e19b17": {
+   "name": "Velzen K. van",
+   "route": "tweede-kamer",
+   "file": "d590afc7e28f0662.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(605b2a00-173b-4c0d-b030-d28938e19b17)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(605b2a00-173b-4c0d-b030-d28938e19b17)",
+   "fetched": "2026-11-17",
+   "bytes": 8429,
+   "sitting": true
+  },
   "60a80b41-2618-47c0-8212-2feb0f67c221": {
    "name": "Elles van Ark",
    "route": "tweede-kamer",
@@ -528,6 +1428,46 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(60a80b41-2618-47c0-8212-2feb0f67c221)",
    "fetched": "2026-10-22",
    "bytes": 8519,
+   "sitting": true
+  },
+  "61301ff2-ae21-47e0-8172-fcd86e249062": {
+   "name": "Dibi, T.",
+   "route": "tweede-kamer",
+   "file": "bf678805a031d041.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(61301ff2-ae21-47e0-8172-fcd86e249062)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(61301ff2-ae21-47e0-8172-fcd86e249062)",
+   "fetched": "2026-11-17",
+   "bytes": 4234,
+   "sitting": true
+  },
+  "62f807a5-d94d-4114-9c8c-b3a792a517f8": {
+   "name": "Krom de P.",
+   "route": "tweede-kamer",
+   "file": "5d24fd97e781d024.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(62f807a5-d94d-4114-9c8c-b3a792a517f8)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(62f807a5-d94d-4114-9c8c-b3a792a517f8)",
+   "fetched": "2026-11-17",
+   "bytes": 7962,
+   "sitting": true
+  },
+  "63d47171-ac34-4938-94da-56fd7af2c50e": {
+   "name": "Verburg, G.",
+   "route": "tweede-kamer",
+   "file": "b9f656f0e09c3290.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(63d47171-ac34-4938-94da-56fd7af2c50e)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(63d47171-ac34-4938-94da-56fd7af2c50e)",
+   "fetched": "2026-11-17",
+   "bytes": 8160,
+   "sitting": true
+  },
+  "6490a01c-b871-4639-8d60-820be9ac7834": {
+   "name": "Bosma, R.P.G. (Remco)",
+   "route": "tweede-kamer",
+   "file": "0cf662048aaaeffe.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(6490a01c-b871-4639-8d60-820be9ac7834)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(6490a01c-b871-4639-8d60-820be9ac7834)",
+   "fetched": "2026-11-17",
+   "bytes": 8579,
    "sitting": true
   },
   "64f39510-b420-4b01-8b5e-2b2f2b0aad91": {
@@ -550,6 +1490,16 @@
    "bytes": 8328,
    "sitting": true
   },
+  "662efaf6-6aaf-40cd-b5c6-7e54a2cf444a": {
+   "name": "Kalma P.",
+   "route": "tweede-kamer",
+   "file": "d361f905a27ecde5.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(662efaf6-6aaf-40cd-b5c6-7e54a2cf444a)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(662efaf6-6aaf-40cd-b5c6-7e54a2cf444a)",
+   "fetched": "2026-11-17",
+   "bytes": 3770,
+   "sitting": true
+  },
   "67261924-770e-4746-88d3-22e85bf217ed": {
    "name": "Renilde Huizenga",
    "route": "tweede-kamer",
@@ -558,6 +1508,36 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(67261924-770e-4746-88d3-22e85bf217ed)",
    "fetched": "2026-10-22",
    "bytes": 9281,
+   "sitting": true
+  },
+  "679f692b-8dad-4e3d-92f7-0d0831695f7c": {
+   "name": "Anker E.W.",
+   "route": "tweede-kamer",
+   "file": "83cb76b54ae77267.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(679f692b-8dad-4e3d-92f7-0d0831695f7c)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(679f692b-8dad-4e3d-92f7-0d0831695f7c)",
+   "fetched": "2026-11-17",
+   "bytes": 8111,
+   "sitting": true
+  },
+  "680a360e-c51c-44da-b26d-9cd290a979b2": {
+   "name": "Plasterk, R.H.A.",
+   "route": "tweede-kamer",
+   "file": "3dd66cabc409ea1c.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(680a360e-c51c-44da-b26d-9cd290a979b2)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(680a360e-c51c-44da-b26d-9cd290a979b2)",
+   "fetched": "2026-11-17",
+   "bytes": 7511,
+   "sitting": true
+  },
+  "68a869d7-3216-4208-9b57-e87405a11abb": {
+   "name": "Özdil, Z.",
+   "route": "tweede-kamer",
+   "file": "d6697e82fdf40bee.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(68a869d7-3216-4208-9b57-e87405a11abb)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(68a869d7-3216-4208-9b57-e87405a11abb)",
+   "fetched": "2026-11-17",
+   "bytes": 4963,
    "sitting": true
   },
   "68d64b36-9e16-4f0f-9a78-6f22b3aa093a": {
@@ -580,6 +1560,16 @@
    "bytes": 8342,
    "sitting": true
   },
+  "69d38a18-60cf-4c25-b731-5c30654359ee": {
+   "name": "Luijben A.P.M.",
+   "route": "tweede-kamer",
+   "file": "b6fa89d0b57f5b34.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(69d38a18-60cf-4c25-b731-5c30654359ee)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(69d38a18-60cf-4c25-b731-5c30654359ee)",
+   "fetched": "2026-11-17",
+   "bytes": 8168,
+   "sitting": true
+  },
   "6a54c095-9872-4322-81be-114b74233d40": {
    "name": "Hanneke van der Werf",
    "route": "tweede-kamer",
@@ -590,6 +1580,46 @@
    "bytes": 9514,
    "sitting": true
   },
+  "6b31b20b-6fce-4949-8276-7f7315a6ecf8": {
+   "name": "Mos de, R.",
+   "route": "tweede-kamer",
+   "file": "c23af4f928be7dd6.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(6b31b20b-6fce-4949-8276-7f7315a6ecf8)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(6b31b20b-6fce-4949-8276-7f7315a6ecf8)",
+   "fetched": "2026-11-17",
+   "bytes": 3898,
+   "sitting": true
+  },
+  "6c2ee55a-fa05-4a41-b522-c878c6a61ce8": {
+   "name": "Vries de, A.A. (Albert)",
+   "route": "tweede-kamer",
+   "file": "eabdff87b3d188ea.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(6c2ee55a-fa05-4a41-b522-c878c6a61ce8)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(6c2ee55a-fa05-4a41-b522-c878c6a61ce8)",
+   "fetched": "2026-11-17",
+   "bytes": 3912,
+   "sitting": true
+  },
+  "6c3ba956-4422-460d-af24-2e25bc89df69": {
+   "name": "Braakhuis, B.A.M.",
+   "route": "tweede-kamer",
+   "file": "e7dd3dd3ca708f7c.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(6c3ba956-4422-460d-af24-2e25bc89df69)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(6c3ba956-4422-460d-af24-2e25bc89df69)",
+   "fetched": "2026-11-17",
+   "bytes": 7672,
+   "sitting": true
+  },
+  "6cf382f6-d1fb-4c91-8348-6ddd52d1e334": {
+   "name": "Dekker, S. (Sander)",
+   "route": "tweede-kamer",
+   "file": "7831a578466f702c.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(6cf382f6-d1fb-4c91-8348-6ddd52d1e334)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(6cf382f6-d1fb-4c91-8348-6ddd52d1e334)",
+   "fetched": "2026-11-17",
+   "bytes": 5015,
+   "sitting": true
+  },
   "6d33b9bc-7d3a-4a60-b2d7-c2b70cd11ab1": {
    "name": "Geert Wilders",
    "route": "tweede-kamer",
@@ -598,6 +1628,26 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(6d33b9bc-7d3a-4a60-b2d7-c2b70cd11ab1)",
    "fetched": "2026-10-22",
    "bytes": 9086,
+   "sitting": true
+  },
+  "6e4027b2-cb08-44ca-b030-07d9074512d1": {
+   "name": "Dikkers, S.W.",
+   "route": "tweede-kamer",
+   "file": "71e9c3a06e7e7769.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(6e4027b2-cb08-44ca-b030-07d9074512d1)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(6e4027b2-cb08-44ca-b030-07d9074512d1)",
+   "fetched": "2026-11-17",
+   "bytes": 7825,
+   "sitting": true
+  },
+  "6ed54983-88ec-44b4-ae9e-cbd7d6a5d523": {
+   "name": "Bilder E.J.",
+   "route": "tweede-kamer",
+   "file": "3bbc6542625bfbe3.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(6ed54983-88ec-44b4-ae9e-cbd7d6a5d523)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(6ed54983-88ec-44b4-ae9e-cbd7d6a5d523)",
+   "fetched": "2026-11-17",
+   "bytes": 9228,
    "sitting": true
   },
   "6edaeec8-fad8-4c2c-8103-7aae8594e772": {
@@ -630,6 +1680,16 @@
    "bytes": 8436,
    "sitting": true
   },
+  "70af2625-600a-4ff6-bfe5-52b2ca26b437": {
+   "name": "Hennis-Plasschaert, J.A.",
+   "route": "tweede-kamer",
+   "file": "e34ea7a3bb854690.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(70af2625-600a-4ff6-bfe5-52b2ca26b437)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(70af2625-600a-4ff6-bfe5-52b2ca26b437)",
+   "fetched": "2026-11-17",
+   "bytes": 4571,
+   "sitting": true
+  },
   "71653caa-dc3a-4441-80cb-34f6a737ee1e": {
    "name": "Elmar Vlottes",
    "route": "tweede-kamer",
@@ -648,6 +1708,66 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(71a23ba5-15b7-4057-9349-70bf28be58c4)",
    "fetched": "2026-10-22",
    "bytes": 8014,
+   "sitting": true
+  },
+  "71df2edb-5973-46ec-82d7-c65ccd00abd4": {
+   "name": "Maij, M.E.",
+   "route": "tweede-kamer",
+   "file": "9165396dbd4388e3.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(71df2edb-5973-46ec-82d7-c65ccd00abd4)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(71df2edb-5973-46ec-82d7-c65ccd00abd4)",
+   "fetched": "2026-11-17",
+   "bytes": 4538,
+   "sitting": true
+  },
+  "71e50c77-a08e-4a77-812b-6b2f89afe009": {
+   "name": "Swinkels, H.A.J.M.",
+   "route": "tweede-kamer",
+   "file": "6cc379dbdf1b3a2f.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(71e50c77-a08e-4a77-812b-6b2f89afe009)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(71e50c77-a08e-4a77-812b-6b2f89afe009)",
+   "fetched": "2026-11-17",
+   "bytes": 11433,
+   "sitting": true
+  },
+  "71fb72e5-d46c-4cfc-843f-9ce4a7e2bd5f": {
+   "name": "Hoopen ten J.",
+   "route": "tweede-kamer",
+   "file": "bdb286c3f35ef243.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(71fb72e5-d46c-4cfc-843f-9ce4a7e2bd5f)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(71fb72e5-d46c-4cfc-843f-9ce4a7e2bd5f)",
+   "fetched": "2026-11-17",
+   "bytes": 4255,
+   "sitting": true
+  },
+  "7265b8e8-62d4-4ba2-8117-8f758fbf606e": {
+   "name": "Bommel van, H.",
+   "route": "tweede-kamer",
+   "file": "c51798e951a8ee79.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(7265b8e8-62d4-4ba2-8117-8f758fbf606e)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(7265b8e8-62d4-4ba2-8117-8f758fbf606e)",
+   "fetched": "2026-11-17",
+   "bytes": 8623,
+   "sitting": true
+  },
+  "739de902-0206-4206-8f48-c8066489a527": {
+   "name": "Bijleveld-Schouten, A.Th.B.",
+   "route": "tweede-kamer",
+   "file": "4c3f5986569cd0f0.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(739de902-0206-4206-8f48-c8066489a527)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(739de902-0206-4206-8f48-c8066489a527)",
+   "fetched": "2026-11-17",
+   "bytes": 8242,
+   "sitting": true
+  },
+  "75459d70-d630-4aba-8db9-236c92d3a14a": {
+   "name": "Tang P.J.G.",
+   "route": "tweede-kamer",
+   "file": "1949923a70548dd5.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(75459d70-d630-4aba-8db9-236c92d3a14a)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(75459d70-d630-4aba-8db9-236c92d3a14a)",
+   "fetched": "2026-11-17",
+   "bytes": 8486,
    "sitting": true
   },
   "754f2d87-8990-4b77-8181-54d8df8fa63a": {
@@ -680,6 +1800,16 @@
    "bytes": 8521,
    "sitting": true
   },
+  "75f4c1ff-5825-42d5-b45b-1fba913b43e6": {
+   "name": "Veen van der, E.",
+   "route": "tweede-kamer",
+   "file": "dc8a52cda94fd79e.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(75f4c1ff-5825-42d5-b45b-1fba913b43e6)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(75f4c1ff-5825-42d5-b45b-1fba913b43e6)",
+   "fetched": "2026-11-17",
+   "bytes": 7677,
+   "sitting": true
+  },
   "77c541d2-49e3-483f-869d-134df420c5ea": {
    "name": "Alexander Kops",
    "route": "tweede-kamer",
@@ -688,6 +1818,36 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(77c541d2-49e3-483f-869d-134df420c5ea)",
    "fetched": "2026-10-22",
    "bytes": 8306,
+   "sitting": true
+  },
+  "77d2c6f1-3af4-4256-b52f-23fcb7bb8be2": {
+   "name": "Boer de, B.G.",
+   "route": "tweede-kamer",
+   "file": "6586194fbdf7cece.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(77d2c6f1-3af4-4256-b52f-23fcb7bb8be2)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(77d2c6f1-3af4-4256-b52f-23fcb7bb8be2)",
+   "fetched": "2026-11-17",
+   "bytes": 8213,
+   "sitting": true
+  },
+  "78464103-e740-4fff-b508-c5377a089cb7": {
+   "name": "Litjens, P.J.M.",
+   "route": "tweede-kamer",
+   "file": "d6c4e020cd72047d.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(78464103-e740-4fff-b508-c5377a089cb7)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(78464103-e740-4fff-b508-c5377a089cb7)",
+   "fetched": "2026-11-17",
+   "bytes": 4497,
+   "sitting": true
+  },
+  "78d8748c-7690-4c87-b927-42311124607c": {
+   "name": "Weekers F.H.H.",
+   "route": "tweede-kamer",
+   "file": "71a25b08ac7f04ac.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(78d8748c-7690-4c87-b927-42311124607c)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(78d8748c-7690-4c87-b927-42311124607c)",
+   "fetched": "2026-11-17",
+   "bytes": 7905,
    "sitting": true
   },
   "7a727f46-0e36-493f-8779-736d3250fb27": {
@@ -710,6 +1870,26 @@
    "bytes": 3745,
    "sitting": true
   },
+  "7ab9c0fc-1503-4b03-a7f9-a872ac0bb85e": {
+   "name": "Ree van der, D.A.",
+   "route": "tweede-kamer",
+   "file": "5f54372bd7b47cad.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(7ab9c0fc-1503-4b03-a7f9-a872ac0bb85e)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(7ab9c0fc-1503-4b03-a7f9-a872ac0bb85e)",
+   "fetched": "2026-11-17",
+   "bytes": 11188,
+   "sitting": true
+  },
+  "7b99e5d7-a336-4ba6-a823-768ecbe6d857": {
+   "name": "Algra R.H.",
+   "route": "tweede-kamer",
+   "file": "c59a0688dda5cfc5.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(7b99e5d7-a336-4ba6-a823-768ecbe6d857)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(7b99e5d7-a336-4ba6-a823-768ecbe6d857)",
+   "fetched": "2026-11-17",
+   "bytes": 4101,
+   "sitting": true
+  },
   "7cbb2d95-46b2-4fcb-b129-9505f56e7f07": {
    "name": "Don Ceder",
    "route": "tweede-kamer",
@@ -730,6 +1910,36 @@
    "bytes": 3663,
    "sitting": true
   },
+  "7dc8c80e-6b9a-47e5-b61f-d57bcb36158f": {
+   "name": "Geleijnse, S.",
+   "route": "tweede-kamer",
+   "file": "0fc59e7ce5e80e94.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(7dc8c80e-6b9a-47e5-b61f-d57bcb36158f)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(7dc8c80e-6b9a-47e5-b61f-d57bcb36158f)",
+   "fetched": "2026-11-17",
+   "bytes": 4224,
+   "sitting": true
+  },
+  "7f11ad79-297b-4b42-9fe0-f3fd38a470a9": {
+   "name": "Schut-Welkzijn, A.",
+   "route": "tweede-kamer",
+   "file": "0e07b9e86fa579f9.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(7f11ad79-297b-4b42-9fe0-f3fd38a470a9)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(7f11ad79-297b-4b42-9fe0-f3fd38a470a9)",
+   "fetched": "2026-11-17",
+   "bytes": 4291,
+   "sitting": true
+  },
+  "808636f6-10d2-4ed6-a5fe-f98ab3fcbbee": {
+   "name": "Boer den, M.G.W.",
+   "route": "tweede-kamer",
+   "file": "d7b4fa632a068985.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(808636f6-10d2-4ed6-a5fe-f98ab3fcbbee)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(808636f6-10d2-4ed6-a5fe-f98ab3fcbbee)",
+   "fetched": "2026-11-17",
+   "bytes": 5510,
+   "sitting": true
+  },
   "80d02106-9cf3-473d-9b4f-3951f48f57ef": {
    "name": "Luciënne Boelsma-Hoekstra",
    "route": "tweede-kamer",
@@ -738,6 +1948,56 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(80d02106-9cf3-473d-9b4f-3951f48f57ef)",
    "fetched": "2026-10-22",
    "bytes": 8630,
+   "sitting": true
+  },
+  "80d891ee-7f80-4d4f-b486-3b0d1a9fd67a": {
+   "name": "Marcouch, A.",
+   "route": "tweede-kamer",
+   "file": "d28345ed0394390e.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(80d891ee-7f80-4d4f-b486-3b0d1a9fd67a)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(80d891ee-7f80-4d4f-b486-3b0d1a9fd67a)",
+   "fetched": "2026-11-17",
+   "bytes": 3621,
+   "sitting": true
+  },
+  "8116fdda-784d-4a46-8efe-141a8116ff80": {
+   "name": "Roefs C.W.J.M.",
+   "route": "tweede-kamer",
+   "file": "e765c849ab9449f2.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(8116fdda-784d-4a46-8efe-141a8116ff80)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(8116fdda-784d-4a46-8efe-141a8116ff80)",
+   "fetched": "2026-11-17",
+   "bytes": 4003,
+   "sitting": true
+  },
+  "8129f279-1ddd-45e3-8de4-e9ceb5a68d34": {
+   "name": "Mulder, A. (Anne)",
+   "route": "tweede-kamer",
+   "file": "4678638711a5518a.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(8129f279-1ddd-45e3-8de4-e9ceb5a68d34)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(8129f279-1ddd-45e3-8de4-e9ceb5a68d34)",
+   "fetched": "2026-11-17",
+   "bytes": 4441,
+   "sitting": true
+  },
+  "8133067c-1a90-482b-9ee4-e585a096ffb5": {
+   "name": "Swinkels, J.C.M.",
+   "route": "tweede-kamer",
+   "file": "ec94026d2bbf0712.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(8133067c-1a90-482b-9ee4-e585a096ffb5)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(8133067c-1a90-482b-9ee4-e585a096ffb5)",
+   "fetched": "2026-11-17",
+   "bytes": 11387,
+   "sitting": true
+  },
+  "8141d31f-aada-4f96-9363-8f8e6364dbf1": {
+   "name": "Dijk J.J. van (Jan Jacob)",
+   "route": "tweede-kamer",
+   "file": "62413bb1adbb9156.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(8141d31f-aada-4f96-9363-8f8e6364dbf1)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(8141d31f-aada-4f96-9363-8f8e6364dbf1)",
+   "fetched": "2026-11-17",
+   "bytes": 3868,
    "sitting": true
   },
   "81552958-ef83-4fab-8a92-6e5b1975c9ef": {
@@ -760,6 +2020,36 @@
    "bytes": 5193,
    "sitting": true
   },
+  "81d3a9a6-03c1-424b-873f-2df53af69e6c": {
+   "name": "Oskam, P.",
+   "route": "tweede-kamer",
+   "file": "5114e90b5888cfd9.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(81d3a9a6-03c1-424b-873f-2df53af69e6c)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(81d3a9a6-03c1-424b-873f-2df53af69e6c)",
+   "fetched": "2026-11-17",
+   "bytes": 4209,
+   "sitting": true
+  },
+  "82b05cd3-ac8f-47f1-8fc0-bb52e3784be4": {
+   "name": "Heerts A.J.M.",
+   "route": "tweede-kamer",
+   "file": "0e75e19b0add8325.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(82b05cd3-ac8f-47f1-8fc0-bb52e3784be4)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(82b05cd3-ac8f-47f1-8fc0-bb52e3784be4)",
+   "fetched": "2026-11-17",
+   "bytes": 7844,
+   "sitting": true
+  },
+  "835df114-8949-4926-946c-0e98a28f1f9d": {
+   "name": "Besselaar van den, I.H.C.",
+   "route": "tweede-kamer",
+   "file": "b855b92c8eefb481.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(835df114-8949-4926-946c-0e98a28f1f9d)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(835df114-8949-4926-946c-0e98a28f1f9d)",
+   "fetched": "2026-11-17",
+   "bytes": 3916,
+   "sitting": true
+  },
   "83886cc3-def7-45bb-bea6-e10200c1cd9e": {
    "name": "Björn Schutz",
    "route": "tweede-kamer",
@@ -768,6 +2058,36 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(83886cc3-def7-45bb-bea6-e10200c1cd9e)",
    "fetched": "2026-10-22",
    "bytes": 8428,
+   "sitting": true
+  },
+  "83a1ccbf-fe6a-4f7a-a0d0-4cf90337ab90": {
+   "name": "Berndsen-Jansen, M.A.",
+   "route": "tweede-kamer",
+   "file": "ede78d114c5a9c6a.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(83a1ccbf-fe6a-4f7a-a0d0-4cf90337ab90)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(83a1ccbf-fe6a-4f7a-a0d0-4cf90337ab90)",
+   "fetched": "2026-11-17",
+   "bytes": 8423,
+   "sitting": true
+  },
+  "846d70f1-4676-4cbf-a33a-8bed4b89066a": {
+   "name": "Kortenoeven, W.R.F.",
+   "route": "tweede-kamer",
+   "file": "f09a5fce67cde8b7.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(846d70f1-4676-4cbf-a33a-8bed4b89066a)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(846d70f1-4676-4cbf-a33a-8bed4b89066a)",
+   "fetched": "2026-11-17",
+   "bytes": 8195,
+   "sitting": true
+  },
+  "85357bf2-1404-4f97-8182-2a4c8fbc2a04": {
+   "name": "Uitslag, A.S.",
+   "route": "tweede-kamer",
+   "file": "5b8a27507cb3d3ec.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(85357bf2-1404-4f97-8182-2a4c8fbc2a04)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(85357bf2-1404-4f97-8182-2a4c8fbc2a04)",
+   "fetched": "2026-11-17",
+   "bytes": 8005,
    "sitting": true
   },
   "859e1824-cc60-4304-9293-dca932ebbed2": {
@@ -780,6 +2100,26 @@
    "bytes": 8466,
    "sitting": true
   },
+  "8626f5a6-b0d5-4d74-98b6-8ccd9baaf8c0": {
+   "name": "Pater-van der Meer de M.L.",
+   "route": "tweede-kamer",
+   "file": "4ff3867d6bc24cb2.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(8626f5a6-b0d5-4d74-98b6-8ccd9baaf8c0)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(8626f5a6-b0d5-4d74-98b6-8ccd9baaf8c0)",
+   "fetched": "2026-11-17",
+   "bytes": 4488,
+   "sitting": true
+  },
+  "872e3c31-98a5-40cb-b7dc-9c821f3b1bca": {
+   "name": "Siderius, T.E.",
+   "route": "tweede-kamer",
+   "file": "099876ce3b800311.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(872e3c31-98a5-40cb-b7dc-9c821f3b1bca)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(872e3c31-98a5-40cb-b7dc-9c821f3b1bca)",
+   "fetched": "2026-11-17",
+   "bytes": 12709,
+   "sitting": true
+  },
   "8767e9de-869e-4e8a-940f-1a63d15eab3c": {
    "name": "Daan de Kort",
    "route": "tweede-kamer",
@@ -788,6 +2128,16 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(8767e9de-869e-4e8a-940f-1a63d15eab3c)",
    "fetched": "2026-10-22",
    "bytes": 8790,
+   "sitting": true
+  },
+  "879fdbfb-a2a2-4039-b8dc-99df7e396484": {
+   "name": "Joldersma F.",
+   "route": "tweede-kamer",
+   "file": "97874e4315cf9563.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(879fdbfb-a2a2-4039-b8dc-99df7e396484)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(879fdbfb-a2a2-4039-b8dc-99df7e396484)",
+   "fetched": "2026-11-17",
+   "bytes": 8077,
    "sitting": true
   },
   "89d70a20-bd10-46ed-866a-2c79362a0559": {
@@ -820,6 +2170,26 @@
    "bytes": 8802,
    "sitting": true
   },
+  "8d823b39-6b87-4b18-bab8-eb0b2eff872d": {
+   "name": "Driessen, J.H.A.",
+   "route": "tweede-kamer",
+   "file": "2211f0a693475c8f.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(8d823b39-6b87-4b18-bab8-eb0b2eff872d)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(8d823b39-6b87-4b18-bab8-eb0b2eff872d)",
+   "fetched": "2026-11-17",
+   "bytes": 7562,
+   "sitting": true
+  },
+  "8dcd68d9-3f9b-4c92-b3e6-9f6c48a3bdfe": {
+   "name": "Zijlstra, H.",
+   "route": "tweede-kamer",
+   "file": "4aa3ebda80d6e620.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(8dcd68d9-3f9b-4c92-b3e6-9f6c48a3bdfe)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(8dcd68d9-3f9b-4c92-b3e6-9f6c48a3bdfe)",
+   "fetched": "2026-11-17",
+   "bytes": 4702,
+   "sitting": true
+  },
   "8f38a474-1b0a-4fcc-a727-28531df173a6": {
    "name": "Sjoukje van Oosterhout",
    "route": "tweede-kamer",
@@ -840,6 +2210,36 @@
    "bytes": 3832,
    "sitting": true
   },
+  "909e3fd2-9883-448f-bb9f-33e57ad81f93": {
+   "name": "Blok, S.A.",
+   "route": "tweede-kamer",
+   "file": "959fcbdc914b922c.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(909e3fd2-9883-448f-bb9f-33e57ad81f93)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(909e3fd2-9883-448f-bb9f-33e57ad81f93)",
+   "fetched": "2026-11-17",
+   "bytes": 3847,
+   "sitting": true
+  },
+  "9127fe40-4d0f-43e3-97e5-c714ada422e4": {
+   "name": "Vlies van der B.J.",
+   "route": "tweede-kamer",
+   "file": "a51283fa15076461.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9127fe40-4d0f-43e3-97e5-c714ada422e4)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9127fe40-4d0f-43e3-97e5-c714ada422e4)",
+   "fetched": "2026-11-17",
+   "bytes": 8611,
+   "sitting": true
+  },
+  "93ab40af-c3b7-4479-a8c5-63cf411c0e90": {
+   "name": "Geselschap, J.H.",
+   "route": "tweede-kamer",
+   "file": "e302d3aef391c9e9.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(93ab40af-c3b7-4479-a8c5-63cf411c0e90)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(93ab40af-c3b7-4479-a8c5-63cf411c0e90)",
+   "fetched": "2026-11-17",
+   "bytes": 12116,
+   "sitting": true
+  },
   "942a29b8-057f-4dba-a8cd-3c35e5a81aaf": {
    "name": "Henri Bontenbal",
    "route": "tweede-kamer",
@@ -848,6 +2248,16 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(942a29b8-057f-4dba-a8cd-3c35e5a81aaf)",
    "fetched": "2026-10-22",
    "bytes": 8547,
+   "sitting": true
+  },
+  "9431dc1b-9891-4d15-aaf1-b98e347c3b46": {
+   "name": "Lange de, L.A.",
+   "route": "tweede-kamer",
+   "file": "a318e54b0e0d1b86.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9431dc1b-9891-4d15-aaf1-b98e347c3b46)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9431dc1b-9891-4d15-aaf1-b98e347c3b46)",
+   "fetched": "2026-11-17",
+   "bytes": 4514,
    "sitting": true
   },
   "950c21d2-8a14-406d-b3af-877360bbd0ab": {
@@ -860,6 +2270,36 @@
    "bytes": 8389,
    "sitting": true
   },
+  "9511d515-fb3d-41de-b146-a7a06401de94": {
+   "name": "Ortega-Martijn, C.A.",
+   "route": "tweede-kamer",
+   "file": "481cc612eda4e756.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9511d515-fb3d-41de-b146-a7a06401de94)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9511d515-fb3d-41de-b146-a7a06401de94)",
+   "fetched": "2026-11-17",
+   "bytes": 8267,
+   "sitting": true
+  },
+  "9522ae6b-a187-4f51-9df7-1b0feb767d6e": {
+   "name": "Koolmees, W.",
+   "route": "tweede-kamer",
+   "file": "e891b7784ca86686.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9522ae6b-a187-4f51-9df7-1b0feb767d6e)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9522ae6b-a187-4f51-9df7-1b0feb767d6e)",
+   "fetched": "2026-11-17",
+   "bytes": 4732,
+   "sitting": true
+  },
+  "95b979e4-888d-402d-8167-4f817cea413b": {
+   "name": "Ulenbelt, P.",
+   "route": "tweede-kamer",
+   "file": "ef2e6a55079f819c.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(95b979e4-888d-402d-8167-4f817cea413b)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(95b979e4-888d-402d-8167-4f817cea413b)",
+   "fetched": "2026-11-17",
+   "bytes": 3821,
+   "sitting": true
+  },
   "973da897-66c7-4010-a98d-505e0e97a60c": {
    "name": "Ingrid Michon-Derkzen",
    "route": "tweede-kamer",
@@ -870,6 +2310,16 @@
    "bytes": 8883,
    "sitting": true
   },
+  "974099ff-20a6-4119-84be-96e244befc55": {
+   "name": "Azmani, M.",
+   "route": "tweede-kamer",
+   "file": "f57b97045de6687a.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(974099ff-20a6-4119-84be-96e244befc55)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(974099ff-20a6-4119-84be-96e244befc55)",
+   "fetched": "2026-11-17",
+   "bytes": 4645,
+   "sitting": true
+  },
   "98aa8bde-85b0-49ed-9795-e2eeb206e3b8": {
    "name": "Chris Stoffer",
    "route": "tweede-kamer",
@@ -878,6 +2328,16 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(98aa8bde-85b0-49ed-9795-e2eeb206e3b8)",
    "fetched": "2026-10-22",
    "bytes": 8567,
+   "sitting": true
+  },
+  "98cf30be-80d9-498a-966f-10f3ae8ffe22": {
+   "name": "Neppérus, H.",
+   "route": "tweede-kamer",
+   "file": "995625c597688f32.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(98cf30be-80d9-498a-966f-10f3ae8ffe22)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(98cf30be-80d9-498a-966f-10f3ae8ffe22)",
+   "fetched": "2026-11-17",
+   "bytes": 7749,
    "sitting": true
   },
   "98f026ef-74d5-4b6e-80ae-4a76e9ec7e81": {
@@ -900,6 +2360,56 @@
    "bytes": 7923,
    "sitting": true
   },
+  "990c794a-2170-435a-8c43-97d4fd0e621e": {
+   "name": "Vermue, J.G.P.",
+   "route": "tweede-kamer",
+   "file": "ee4a4552b8a955ef.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(990c794a-2170-435a-8c43-97d4fd0e621e)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(990c794a-2170-435a-8c43-97d4fd0e621e)",
+   "fetched": "2026-11-17",
+   "bytes": 11147,
+   "sitting": true
+  },
+  "9a979ceb-f6db-4780-a11c-6ceb1d3436e9": {
+   "name": "Laaper S.",
+   "route": "tweede-kamer",
+   "file": "85a53bc4ff69afee.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9a979ceb-f6db-4780-a11c-6ceb1d3436e9)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9a979ceb-f6db-4780-a11c-6ceb1d3436e9)",
+   "fetched": "2026-11-17",
+   "bytes": 4340,
+   "sitting": true
+  },
+  "9c4710f5-fb0b-42cc-9d53-4cf5dfe6e27c": {
+   "name": "Wolbert, A.G.",
+   "route": "tweede-kamer",
+   "file": "7b7a164c3f2f83f7.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9c4710f5-fb0b-42cc-9d53-4cf5dfe6e27c)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9c4710f5-fb0b-42cc-9d53-4cf5dfe6e27c)",
+   "fetched": "2026-11-17",
+   "bytes": 3914,
+   "sitting": true
+  },
+  "9c4877f9-c69b-4005-ad47-45687282431a": {
+   "name": "Smilde, M.C.A.",
+   "route": "tweede-kamer",
+   "file": "8eb3ed30f7bf88c6.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9c4877f9-c69b-4005-ad47-45687282431a)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9c4877f9-c69b-4005-ad47-45687282431a)",
+   "fetched": "2026-11-17",
+   "bytes": 7741,
+   "sitting": true
+  },
+  "9d2229a5-c46a-485a-9b82-315e270c3e9a": {
+   "name": "Veldhoven van, S.",
+   "route": "tweede-kamer",
+   "file": "d0d7151c033dad63.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9d2229a5-c46a-485a-9b82-315e270c3e9a)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9d2229a5-c46a-485a-9b82-315e270c3e9a)",
+   "fetched": "2026-11-17",
+   "bytes": 5039,
+   "sitting": true
+  },
   "9d29cdee-6873-41d1-b4f5-61940ef11cb7": {
    "name": "Tom Russcher",
    "route": "tweede-kamer",
@@ -908,6 +2418,16 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9d29cdee-6873-41d1-b4f5-61940ef11cb7)",
    "fetched": "2026-10-22",
    "bytes": 8700,
+   "sitting": true
+  },
+  "9e009009-0ec2-4eea-9a2e-dfd82f88db87": {
+   "name": "Dam van, M.H.P.",
+   "route": "tweede-kamer",
+   "file": "9dc97c5e3e55471d.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9e009009-0ec2-4eea-9a2e-dfd82f88db87)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9e009009-0ec2-4eea-9a2e-dfd82f88db87)",
+   "fetched": "2026-11-17",
+   "bytes": 8004,
    "sitting": true
   },
   "9e16daf1-18e6-4563-b371-aa50c31b79f6": {
@@ -930,6 +2450,26 @@
    "bytes": 9157,
    "sitting": true
   },
+  "9ea41959-b952-4e42-92fb-bc616ac17241": {
+   "name": "Ronnes, H.A.G.",
+   "route": "tweede-kamer",
+   "file": "a27d38d1d22dfb45.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9ea41959-b952-4e42-92fb-bc616ac17241)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9ea41959-b952-4e42-92fb-bc616ac17241)",
+   "fetched": "2026-11-17",
+   "bytes": 4486,
+   "sitting": true
+  },
+  "9f3aadb0-0f76-49b8-9e54-126c97fc0ae8": {
+   "name": "Fokke, H. (Manon)",
+   "route": "tweede-kamer",
+   "file": "fb9442e7ce51152b.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9f3aadb0-0f76-49b8-9e54-126c97fc0ae8)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9f3aadb0-0f76-49b8-9e54-126c97fc0ae8)",
+   "fetched": "2026-11-17",
+   "bytes": 3752,
+   "sitting": true
+  },
   "9f855643-68a2-409e-b4fe-81b92547212a": {
    "name": "Songül Mutluer",
    "route": "tweede-kamer",
@@ -938,6 +2478,16 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(9f855643-68a2-409e-b4fe-81b92547212a)",
    "fetched": "2026-10-22",
    "bytes": 8976,
+   "sitting": true
+  },
+  "a03bbf8f-b6d8-4eda-bc16-bf53f78fd188": {
+   "name": "Besselink M.",
+   "route": "tweede-kamer",
+   "file": "30cfc773920391c2.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a03bbf8f-b6d8-4eda-bc16-bf53f78fd188)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a03bbf8f-b6d8-4eda-bc16-bf53f78fd188)",
+   "fetched": "2026-11-17",
+   "bytes": 8254,
    "sitting": true
   },
   "a08790d3-915b-44d3-9556-6c53048917a0": {
@@ -960,6 +2510,36 @@
    "bytes": 8363,
    "sitting": true
   },
+  "a13ac64e-5f5f-4fa3-9239-9387c089e607": {
+   "name": "Dille, W.R.",
+   "route": "tweede-kamer",
+   "file": "849fd9365ceca6e7.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a13ac64e-5f5f-4fa3-9239-9387c089e607)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a13ac64e-5f5f-4fa3-9239-9387c089e607)",
+   "fetched": "2026-11-17",
+   "bytes": 8085,
+   "sitting": true
+  },
+  "a1811d65-87c9-484a-ac37-d0ba90214f91": {
+   "name": "Berckmoes-Duindam, Y.",
+   "route": "tweede-kamer",
+   "file": "c1434a6122b09a03.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a1811d65-87c9-484a-ac37-d0ba90214f91)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a1811d65-87c9-484a-ac37-d0ba90214f91)",
+   "fetched": "2026-11-17",
+   "bytes": 3704,
+   "sitting": true
+  },
+  "a1bfba13-cc0b-4a86-93ff-ff8b8088da9d": {
+   "name": "Bouchibti S.",
+   "route": "tweede-kamer",
+   "file": "9fb24eb79343cf62.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a1bfba13-cc0b-4a86-93ff-ff8b8088da9d)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a1bfba13-cc0b-4a86-93ff-ff8b8088da9d)",
+   "fetched": "2026-11-17",
+   "bytes": 4305,
+   "sitting": true
+  },
   "a396ae20-6309-456b-a5ae-e4068dea8a67": {
    "name": "Tony van Dijck",
    "route": "tweede-kamer",
@@ -970,6 +2550,16 @@
    "bytes": 9461,
    "sitting": true
   },
+  "a3986ffd-c057-46cc-afd5-54846c9955ef": {
+   "name": "Teeven, F.",
+   "route": "tweede-kamer",
+   "file": "9135291f59a7c83f.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a3986ffd-c057-46cc-afd5-54846c9955ef)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a3986ffd-c057-46cc-afd5-54846c9955ef)",
+   "fetched": "2026-11-17",
+   "bytes": 3784,
+   "sitting": true
+  },
   "a437e923-725f-415e-a01d-5588a7af933e": {
    "name": "Kati Piri",
    "route": "tweede-kamer",
@@ -978,6 +2568,36 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a437e923-725f-415e-a01d-5588a7af933e)",
    "fetched": "2026-10-22",
    "bytes": 8757,
+   "sitting": true
+  },
+  "a443d715-d176-482d-ba36-e0ab88833800": {
+   "name": "Irrgang, E.",
+   "route": "tweede-kamer",
+   "file": "c455d4b8812bb3f8.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a443d715-d176-482d-ba36-e0ab88833800)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a443d715-d176-482d-ba36-e0ab88833800)",
+   "fetched": "2026-11-17",
+   "bytes": 8251,
+   "sitting": true
+  },
+  "a495a125-1b90-4961-bc36-7256acb5ce08": {
+   "name": "Holtackers, M.P.M.",
+   "route": "tweede-kamer",
+   "file": "445575a75b60137c.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a495a125-1b90-4961-bc36-7256acb5ce08)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a495a125-1b90-4961-bc36-7256acb5ce08)",
+   "fetched": "2026-11-17",
+   "bytes": 4042,
+   "sitting": true
+  },
+  "a4a1f84a-e1ab-41d5-ad59-0eaf0d8269f9": {
+   "name": "Polderman H.J.",
+   "route": "tweede-kamer",
+   "file": "5de4a1b6beb6fb44.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a4a1f84a-e1ab-41d5-ad59-0eaf0d8269f9)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a4a1f84a-e1ab-41d5-ad59-0eaf0d8269f9)",
+   "fetched": "2026-11-17",
+   "bytes": 4148,
    "sitting": true
   },
   "a4e91a4e-3bc4-4dbc-af65-f5770d2eafcb": {
@@ -998,6 +2618,16 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a4eb6b9e-dd6c-4cc8-a95c-ccb76860b162)",
    "fetched": "2026-10-22",
    "bytes": 8169,
+   "sitting": true
+  },
+  "a5010e7a-9f44-45a6-af07-cacbd8e81c6e": {
+   "name": "Verbeet, G.A.",
+   "route": "tweede-kamer",
+   "file": "1721b655e2af5150.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a5010e7a-9f44-45a6-af07-cacbd8e81c6e)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a5010e7a-9f44-45a6-af07-cacbd8e81c6e)",
+   "fetched": "2026-11-17",
+   "bytes": 8711,
    "sitting": true
   },
   "a68468b6-51ea-440c-9387-b44ba10ad8b6": {
@@ -1030,6 +2660,16 @@
    "bytes": 8293,
    "sitting": true
   },
+  "a89e9395-7f35-40ab-a7d0-cb57b880db9e": {
+   "name": "Snijder-Hazelhoff, J.F.",
+   "route": "tweede-kamer",
+   "file": "58de044679b50571.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a89e9395-7f35-40ab-a7d0-cb57b880db9e)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a89e9395-7f35-40ab-a7d0-cb57b880db9e)",
+   "fetched": "2026-11-17",
+   "bytes": 7699,
+   "sitting": true
+  },
   "a8ec9ff1-6a91-4063-9a8d-c3af07a11a0d": {
    "name": "Ouafa Oualhadj",
    "route": "tweede-kamer",
@@ -1038,6 +2678,26 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a8ec9ff1-6a91-4063-9a8d-c3af07a11a0d)",
    "fetched": "2026-10-22",
    "bytes": 8466,
+   "sitting": true
+  },
+  "a900b4e7-92d9-4903-ab21-3189f17fe2e0": {
+   "name": "Volp, M.J.J.",
+   "route": "tweede-kamer",
+   "file": "8936b1c694c082f4.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a900b4e7-92d9-4903-ab21-3189f17fe2e0)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a900b4e7-92d9-4903-ab21-3189f17fe2e0)",
+   "fetched": "2026-11-17",
+   "bytes": 12605,
+   "sitting": true
+  },
+  "a901d2d2-35f6-4341-bbfb-38e5d9b21d07": {
+   "name": "Diks, L.I.",
+   "route": "tweede-kamer",
+   "file": "b0dd8eb3d51be333.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a901d2d2-35f6-4341-bbfb-38e5d9b21d07)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a901d2d2-35f6-4341-bbfb-38e5d9b21d07)",
+   "fetched": "2026-11-17",
+   "bytes": 5148,
    "sitting": true
   },
   "a962ffcb-a300-45e1-8850-70c7173c233e": {
@@ -1058,6 +2718,136 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a9b2e7ac-3f50-4f60-bea6-4d78d3d2aefa)",
    "fetched": "2026-10-22",
    "bytes": 8655,
+   "sitting": true
+  },
+  "aa1e9a02-c901-49a3-8e76-2059d94aa37e": {
+   "name": "Aasted-Madsen-van Stiphout J.D.M.P.",
+   "route": "tweede-kamer",
+   "file": "63f698ddfc126504.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(aa1e9a02-c901-49a3-8e76-2059d94aa37e)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(aa1e9a02-c901-49a3-8e76-2059d94aa37e)",
+   "fetched": "2026-11-17",
+   "bytes": 4263,
+   "sitting": true
+  },
+  "aa316142-d6ee-4138-bf48-37cd7d11d058": {
+   "name": "Vermeij, R.A.",
+   "route": "tweede-kamer",
+   "file": "ece7c535e6b7c92a.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(aa316142-d6ee-4138-bf48-37cd7d11d058)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(aa316142-d6ee-4138-bf48-37cd7d11d058)",
+   "fetched": "2026-11-17",
+   "bytes": 7918,
+   "sitting": true
+  },
+  "aa612b6e-b61d-43a8-8775-c83839a9f6ef": {
+   "name": "Klaveren van, J.J.",
+   "route": "tweede-kamer",
+   "file": "5af2f80edf68be38.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(aa612b6e-b61d-43a8-8775-c83839a9f6ef)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(aa612b6e-b61d-43a8-8775-c83839a9f6ef)",
+   "fetched": "2026-11-17",
+   "bytes": 6964,
+   "sitting": true
+  },
+  "aad5c590-194e-4ead-be8c-3cbc8e0fa54f": {
+   "name": "Schermers J.P.",
+   "route": "tweede-kamer",
+   "file": "f8b0f1026b6818d9.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(aad5c590-194e-4ead-be8c-3cbc8e0fa54f)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(aad5c590-194e-4ead-be8c-3cbc8e0fa54f)",
+   "fetched": "2026-11-17",
+   "bytes": 9154,
+   "sitting": true
+  },
+  "ab97f146-7308-4a7e-9197-2ef5ee467a95": {
+   "name": "Dijkgraaf, E.",
+   "route": "tweede-kamer",
+   "file": "751aa7f0547e5b75.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ab97f146-7308-4a7e-9197-2ef5ee467a95)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ab97f146-7308-4a7e-9197-2ef5ee467a95)",
+   "fetched": "2026-11-17",
+   "bytes": 4799,
+   "sitting": true
+  },
+  "ac61813c-2d49-4318-b5d0-32e3559b8db4": {
+   "name": "Gesthuizen, S.M.J.G.",
+   "route": "tweede-kamer",
+   "file": "eee38e9968936a19.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ac61813c-2d49-4318-b5d0-32e3559b8db4)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ac61813c-2d49-4318-b5d0-32e3559b8db4)",
+   "fetched": "2026-11-17",
+   "bytes": 7980,
+   "sitting": true
+  },
+  "ac969248-8799-4f53-ad71-76815c79da35": {
+   "name": "Jansen, P.F.C. (Paulus)",
+   "route": "tweede-kamer",
+   "file": "dc3cfb70122e586d.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ac969248-8799-4f53-ad71-76815c79da35)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ac969248-8799-4f53-ad71-76815c79da35)",
+   "fetched": "2026-11-17",
+   "bytes": 4127,
+   "sitting": true
+  },
+  "ad69d8cc-17f6-4f3f-ba63-134a97a51bb2": {
+   "name": "Gill'ard C.D.M.",
+   "route": "tweede-kamer",
+   "file": "b874b68e1028fa1b.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ad69d8cc-17f6-4f3f-ba63-134a97a51bb2)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ad69d8cc-17f6-4f3f-ba63-134a97a51bb2)",
+   "fetched": "2026-11-17",
+   "bytes": 4107,
+   "sitting": true
+  },
+  "af1f450a-1336-4d5c-910f-5c3726e720e0": {
+   "name": "Ham van der, B.",
+   "route": "tweede-kamer",
+   "file": "4051ef1886633193.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(af1f450a-1336-4d5c-910f-5c3726e720e0)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(af1f450a-1336-4d5c-910f-5c3726e720e0)",
+   "fetched": "2026-11-17",
+   "bytes": 8131,
+   "sitting": true
+  },
+  "af31a147-9feb-4f6e-8e8a-aeced0fcc56f": {
+   "name": "Vuijk, R.",
+   "route": "tweede-kamer",
+   "file": "67d5a2a3eb62039b.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(af31a147-9feb-4f6e-8e8a-aeced0fcc56f)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(af31a147-9feb-4f6e-8e8a-aeced0fcc56f)",
+   "fetched": "2026-11-17",
+   "bytes": 5206,
+   "sitting": true
+  },
+  "af6d5f33-b2d2-4301-9133-9037caf666ed": {
+   "name": "Albayrak, N.",
+   "route": "tweede-kamer",
+   "file": "64832e9eed8f95d2.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(af6d5f33-b2d2-4301-9133-9037caf666ed)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(af6d5f33-b2d2-4301-9133-9037caf666ed)",
+   "fetched": "2026-11-17",
+   "bytes": 9165,
+   "sitting": true
+  },
+  "b1e4718d-bf16-4b46-91fd-946b42bed3af": {
+   "name": "Jacobi, L.",
+   "route": "tweede-kamer",
+   "file": "53ab7759bb6008c0.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(b1e4718d-bf16-4b46-91fd-946b42bed3af)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(b1e4718d-bf16-4b46-91fd-946b42bed3af)",
+   "fetched": "2026-11-17",
+   "bytes": 7969,
+   "sitting": true
+  },
+  "b23257b9-1d5e-4d4f-a2ee-cc4501ae5c6a": {
+   "name": "Velde van der, R.",
+   "route": "tweede-kamer",
+   "file": "77c7f63ebb4327f1.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(b23257b9-1d5e-4d4f-a2ee-cc4501ae5c6a)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(b23257b9-1d5e-4d4f-a2ee-cc4501ae5c6a)",
+   "fetched": "2026-11-17",
+   "bytes": 10925,
    "sitting": true
   },
   "b29c0e00-7ac2-4c28-ab4f-8fceb156337b": {
@@ -1100,6 +2890,26 @@
    "bytes": 8917,
    "sitting": true
   },
+  "b5e5a2b4-fdbe-4103-859e-65d0e8fdc7d8": {
+   "name": "Elissen, A.",
+   "route": "tweede-kamer",
+   "file": "e10ee90bf6923ba5.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(b5e5a2b4-fdbe-4103-859e-65d0e8fdc7d8)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(b5e5a2b4-fdbe-4103-859e-65d0e8fdc7d8)",
+   "fetched": "2026-11-17",
+   "bytes": 8443,
+   "sitting": true
+  },
+  "b6cc28af-27ba-4f88-a0bb-93cefc35f575": {
+   "name": "Lange de, J.",
+   "route": "tweede-kamer",
+   "file": "7fbb1acbd99a7bff.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(b6cc28af-27ba-4f88-a0bb-93cefc35f575)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(b6cc28af-27ba-4f88-a0bb-93cefc35f575)",
+   "fetched": "2026-11-17",
+   "bytes": 8428,
+   "sitting": true
+  },
   "b7a52679-bac9-4e00-9dfd-06a22a7cf088": {
    "name": "Mohammed Mohandis",
    "route": "tweede-kamer",
@@ -1120,6 +2930,36 @@
    "bytes": 9223,
    "sitting": true
   },
+  "ba8ff110-a29e-46bc-94c4-25df37854f82": {
+   "name": "Spekman J.L.",
+   "route": "tweede-kamer",
+   "file": "307c8d6b1fd899d1.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ba8ff110-a29e-46bc-94c4-25df37854f82)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ba8ff110-a29e-46bc-94c4-25df37854f82)",
+   "fetched": "2026-11-17",
+   "bytes": 4042,
+   "sitting": true
+  },
+  "bdadad68-b920-4b3a-aba2-9a3141d26821": {
+   "name": "Moors, P.J.M.J.",
+   "route": "tweede-kamer",
+   "file": "f0dbd5491f260e9c.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(bdadad68-b920-4b3a-aba2-9a3141d26821)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(bdadad68-b920-4b3a-aba2-9a3141d26821)",
+   "fetched": "2026-11-17",
+   "bytes": 10735,
+   "sitting": true
+  },
+  "befdbb37-57c2-4fe4-a2be-ba4eb0b0d1ab": {
+   "name": "Poppe R.J.L.",
+   "route": "tweede-kamer",
+   "file": "00200ba590e58eda.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(befdbb37-57c2-4fe4-a2be-ba4eb0b0d1ab)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(befdbb37-57c2-4fe4-a2be-ba4eb0b0d1ab)",
+   "fetched": "2026-11-17",
+   "bytes": 3957,
+   "sitting": true
+  },
   "bf494e35-c009-4c74-a5c6-3cb2cd26bb51": {
    "name": "Thom van Campen",
    "route": "tweede-kamer",
@@ -1128,6 +2968,16 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(bf494e35-c009-4c74-a5c6-3cb2cd26bb51)",
    "fetched": "2026-10-22",
    "bytes": 8274,
+   "sitting": true
+  },
+  "c01b88c4-5507-49c5-9ec3-f08af6e6eace": {
+   "name": "Dekken van, T.R.",
+   "route": "tweede-kamer",
+   "file": "e45297021092d9e5.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c01b88c4-5507-49c5-9ec3-f08af6e6eace)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c01b88c4-5507-49c5-9ec3-f08af6e6eace)",
+   "fetched": "2026-11-17",
+   "bytes": 8017,
    "sitting": true
   },
   "c055003b-034e-4d30-ae78-dd271b00dcbf": {
@@ -1140,6 +2990,46 @@
    "bytes": 8383,
    "sitting": true
   },
+  "c128a46d-ebd9-4ee9-80cc-16bfe505e539": {
+   "name": "Bruins Slot, H.G.J.",
+   "route": "tweede-kamer",
+   "file": "f185e91c21de1a45.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c128a46d-ebd9-4ee9-80cc-16bfe505e539)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c128a46d-ebd9-4ee9-80cc-16bfe505e539)",
+   "fetched": "2026-11-17",
+   "bytes": 4808,
+   "sitting": true
+  },
+  "c1c11045-81c6-43a3-96e4-4cc6d5f2fbb4": {
+   "name": "Koşer Kaya, F.",
+   "route": "tweede-kamer",
+   "file": "e0714e01b2c9356d.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c1c11045-81c6-43a3-96e4-4cc6d5f2fbb4)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c1c11045-81c6-43a3-96e4-4cc6d5f2fbb4)",
+   "fetched": "2026-11-17",
+   "bytes": 7722,
+   "sitting": true
+  },
+  "c2f59c5f-84e3-42f2-bcca-932cd7a83b53": {
+   "name": "Depla G.C.F.M.",
+   "route": "tweede-kamer",
+   "file": "cab86cffce8e5657.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c2f59c5f-84e3-42f2-bcca-932cd7a83b53)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c2f59c5f-84e3-42f2-bcca-932cd7a83b53)",
+   "fetched": "2026-11-17",
+   "bytes": 8897,
+   "sitting": true
+  },
+  "c3adeaa2-c232-48f9-967d-caf4b0b51719": {
+   "name": "Lucas, A.W.",
+   "route": "tweede-kamer",
+   "file": "63e068ab3127de24.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c3adeaa2-c232-48f9-967d-caf4b0b51719)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c3adeaa2-c232-48f9-967d-caf4b0b51719)",
+   "fetched": "2026-11-17",
+   "bytes": 3815,
+   "sitting": true
+  },
   "c4082506-df19-49de-a2e2-ccee0c5c7a81": {
    "name": "Marieke Vellinga-Beemsterboer",
    "route": "tweede-kamer",
@@ -1148,6 +3038,16 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c4082506-df19-49de-a2e2-ccee0c5c7a81)",
    "fetched": "2026-10-22",
    "bytes": 4043,
+   "sitting": true
+  },
+  "c606904d-daef-44ff-bd30-cfdc1e6b5185": {
+   "name": "Bontes, L.",
+   "route": "tweede-kamer",
+   "file": "2acb65a49ff970e8.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c606904d-daef-44ff-bd30-cfdc1e6b5185)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c606904d-daef-44ff-bd30-cfdc1e6b5185)",
+   "fetched": "2026-11-17",
+   "bytes": 7873,
    "sitting": true
   },
   "c60c655f-40ba-47b0-8e93-a2c8d1ff4743": {
@@ -1160,6 +3060,16 @@
    "bytes": 8390,
    "sitting": true
   },
+  "c6b2bdaf-8c1f-4b88-a8cb-167941b98bfb": {
+   "name": "Vliet van, R.A.",
+   "route": "tweede-kamer",
+   "file": "9f3f63b97b8c8eb4.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c6b2bdaf-8c1f-4b88-a8cb-167941b98bfb)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c6b2bdaf-8c1f-4b88-a8cb-167941b98bfb)",
+   "fetched": "2026-11-17",
+   "bytes": 7508,
+   "sitting": true
+  },
   "c6e26bd3-724f-45d3-93af-ef431e6fcd42": {
    "name": "Joost Eerdmans",
    "route": "tweede-kamer",
@@ -1168,6 +3078,16 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c6e26bd3-724f-45d3-93af-ef431e6fcd42)",
    "fetched": "2026-10-22",
    "bytes": 8914,
+   "sitting": true
+  },
+  "c6f061f1-9cb7-4e0a-a281-4fc80527c5d7": {
+   "name": "Dijksma, S.A.M.",
+   "route": "tweede-kamer",
+   "file": "4ffdb1eed9171fdc.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c6f061f1-9cb7-4e0a-a281-4fc80527c5d7)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c6f061f1-9cb7-4e0a-a281-4fc80527c5d7)",
+   "fetched": "2026-11-17",
+   "bytes": 5048,
    "sitting": true
   },
   "c7822b58-103f-4612-87ef-648be97192c6": {
@@ -1180,6 +3100,36 @@
    "bytes": 8674,
    "sitting": true
   },
+  "c9003aed-498b-4e28-bdfa-1c276fd5c28d": {
+   "name": "Biskop, J.J.G.M.",
+   "route": "tweede-kamer",
+   "file": "78a1a030f8e726d9.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c9003aed-498b-4e28-bdfa-1c276fd5c28d)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c9003aed-498b-4e28-bdfa-1c276fd5c28d)",
+   "fetched": "2026-11-17",
+   "bytes": 3731,
+   "sitting": true
+  },
+  "c955972d-2702-4d28-8461-262072218f3f": {
+   "name": "Visser, B.",
+   "route": "tweede-kamer",
+   "file": "6e884783e8cf2e6d.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c955972d-2702-4d28-8461-262072218f3f)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c955972d-2702-4d28-8461-262072218f3f)",
+   "fetched": "2026-11-17",
+   "bytes": 5090,
+   "sitting": true
+  },
+  "c9e1c52d-a742-46ac-93fd-b40da777b36a": {
+   "name": "Remkes J.W.",
+   "route": "tweede-kamer",
+   "file": "881286cbc8254a41.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c9e1c52d-a742-46ac-93fd-b40da777b36a)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c9e1c52d-a742-46ac-93fd-b40da777b36a)",
+   "fetched": "2026-11-17",
+   "bytes": 4710,
+   "sitting": true
+  },
   "c9f8c464-6703-49e3-96af-366d76b161f6": {
    "name": "Sarath Hamstra",
    "route": "tweede-kamer",
@@ -1188,6 +3138,36 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(c9f8c464-6703-49e3-96af-366d76b161f6)",
    "fetched": "2026-10-22",
    "bytes": 8873,
+   "sitting": true
+  },
+  "ca7fecb3-8206-455c-a20b-9e2148b94cb9": {
+   "name": "Jonker C.W.A.",
+   "route": "tweede-kamer",
+   "file": "246183dce275fc91.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ca7fecb3-8206-455c-a20b-9e2148b94cb9)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ca7fecb3-8206-455c-a20b-9e2148b94cb9)",
+   "fetched": "2026-11-17",
+   "bytes": 4854,
+   "sitting": true
+  },
+  "caaae646-de85-453f-b6e0-9b9b4f710f03": {
+   "name": "Vos, J.C. (Jan)",
+   "route": "tweede-kamer",
+   "file": "45043245604f120a.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(caaae646-de85-453f-b6e0-9b9b4f710f03)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(caaae646-de85-453f-b6e0-9b9b4f710f03)",
+   "fetched": "2026-11-17",
+   "bytes": 3728,
+   "sitting": true
+  },
+  "cb943835-1985-4db3-a1fd-234215dfff91": {
+   "name": "Eski N.",
+   "route": "tweede-kamer",
+   "file": "4e2feabd9d79ac4d.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(cb943835-1985-4db3-a1fd-234215dfff91)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(cb943835-1985-4db3-a1fd-234215dfff91)",
+   "fetched": "2026-11-17",
+   "bytes": 4778,
    "sitting": true
   },
   "ccea26dd-dcae-4174-8945-ec5cb568e951": {
@@ -1200,6 +3180,56 @@
    "bytes": 9284,
    "sitting": true
   },
+  "cd5a2cfd-7689-4a6e-aed1-df2a773bab9c": {
+   "name": "Leenders, H.J.M.",
+   "route": "tweede-kamer",
+   "file": "4f769ad8094086ea.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(cd5a2cfd-7689-4a6e-aed1-df2a773bab9c)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(cd5a2cfd-7689-4a6e-aed1-df2a773bab9c)",
+   "fetched": "2026-11-17",
+   "bytes": 12204,
+   "sitting": true
+  },
+  "ce747c36-3ef4-49e3-b55e-1bc99db62413": {
+   "name": "Eijsink, A.M.C.",
+   "route": "tweede-kamer",
+   "file": "8ddd062472fdcbd9.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ce747c36-3ef4-49e3-b55e-1bc99db62413)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ce747c36-3ef4-49e3-b55e-1bc99db62413)",
+   "fetched": "2026-11-17",
+   "bytes": 4487,
+   "sitting": true
+  },
+  "ce9a807e-3618-4086-80ea-deb91fca6080": {
+   "name": "Wiegman-van Meppelen Scheppink, E.E.",
+   "route": "tweede-kamer",
+   "file": "a8111ab58d343517.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ce9a807e-3618-4086-80ea-deb91fca6080)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ce9a807e-3618-4086-80ea-deb91fca6080)",
+   "fetched": "2026-11-17",
+   "bytes": 7928,
+   "sitting": true
+  },
+  "ced8fb40-278b-4806-b351-1179ddf5da34": {
+   "name": "Schaart, A.H.M.",
+   "route": "tweede-kamer",
+   "file": "4bfcfcdc8eaad55b.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ced8fb40-278b-4806-b351-1179ddf5da34)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ced8fb40-278b-4806-b351-1179ddf5da34)",
+   "fetched": "2026-11-17",
+   "bytes": 7985,
+   "sitting": true
+  },
+  "cf664cd1-e731-49cd-8bf1-60e5fdb1e6e0": {
+   "name": "Hernandez, M.M.",
+   "route": "tweede-kamer",
+   "file": "726cbb5a907748fc.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(cf664cd1-e731-49cd-8bf1-60e5fdb1e6e0)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(cf664cd1-e731-49cd-8bf1-60e5fdb1e6e0)",
+   "fetched": "2026-11-17",
+   "bytes": 7724,
+   "sitting": true
+  },
   "cf6c0969-6741-4130-bd75-ee65ad71ad1d": {
    "name": "Ranjith Clemminck",
    "route": "tweede-kamer",
@@ -1208,6 +3238,26 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(cf6c0969-6741-4130-bd75-ee65ad71ad1d)",
    "fetched": "2026-10-22",
    "bytes": 8562,
+   "sitting": true
+  },
+  "cfb17042-9f10-4e44-99f4-358bad067455": {
+   "name": "Rooijen van, M.J.",
+   "route": "tweede-kamer",
+   "file": "6d01e9b3b6d62e5f.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(cfb17042-9f10-4e44-99f4-358bad067455)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(cfb17042-9f10-4e44-99f4-358bad067455)",
+   "fetched": "2026-11-17",
+   "bytes": 4859,
+   "sitting": true
+  },
+  "cfd07390-25a9-4fdb-bced-8a463530bf51": {
+   "name": "Bouwmeester, L.T.",
+   "route": "tweede-kamer",
+   "file": "4586733d551b395e.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(cfd07390-25a9-4fdb-bced-8a463530bf51)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(cfd07390-25a9-4fdb-bced-8a463530bf51)",
+   "fetched": "2026-11-17",
+   "bytes": 8299,
    "sitting": true
   },
   "d081e81a-72b1-4c57-9d25-2f34292da0cf": {
@@ -1228,6 +3278,16 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(d0ddd0c4-ece0-4b75-85b7-d2396a05f921)",
    "fetched": "2026-10-22",
    "bytes": 3827,
+   "sitting": true
+  },
+  "d3023879-e3c7-411b-bb8a-1a0be0ca6035": {
+   "name": "Taverne, J.",
+   "route": "tweede-kamer",
+   "file": "ef821c02015d1315.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(d3023879-e3c7-411b-bb8a-1a0be0ca6035)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(d3023879-e3c7-411b-bb8a-1a0be0ca6035)",
+   "fetched": "2026-11-17",
+   "bytes": 3871,
    "sitting": true
   },
   "d32c6620-c63d-41d7-8762-a1dc31ecb882": {
@@ -1260,6 +3320,16 @@
    "bytes": 8649,
    "sitting": true
   },
+  "d3eeba5c-e756-485b-978e-a91629c31e57": {
+   "name": "Wit de, J.M.A.M.",
+   "route": "tweede-kamer",
+   "file": "9b9649d56b66634e.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(d3eeba5c-e756-485b-978e-a91629c31e57)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(d3eeba5c-e756-485b-978e-a91629c31e57)",
+   "fetched": "2026-11-17",
+   "bytes": 3874,
+   "sitting": true
+  },
   "d4b77771-411c-4d3d-a893-767f38e07c67": {
    "name": "Mpanzu Bamenga",
    "route": "tweede-kamer",
@@ -1280,6 +3350,46 @@
    "bytes": 8369,
    "sitting": true
   },
+  "d5f342fc-0db8-451b-9f16-96fb04027157": {
+   "name": "Ferrier, K.G.",
+   "route": "tweede-kamer",
+   "file": "42a743187a6edfb8.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(d5f342fc-0db8-451b-9f16-96fb04027157)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(d5f342fc-0db8-451b-9f16-96fb04027157)",
+   "fetched": "2026-11-17",
+   "bytes": 4228,
+   "sitting": true
+  },
+  "d653bf17-e60f-4512-9258-a68ec026e381": {
+   "name": "Hachchi, W.",
+   "route": "tweede-kamer",
+   "file": "c5726ae5734b31d5.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(d653bf17-e60f-4512-9258-a68ec026e381)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(d653bf17-e60f-4512-9258-a68ec026e381)",
+   "fetched": "2026-11-17",
+   "bytes": 4306,
+   "sitting": true
+  },
+  "d669fcc9-9668-4720-a4fc-039b8c378e1b": {
+   "name": "Çelik, M.",
+   "route": "tweede-kamer",
+   "file": "0cd8cac240ecdd11.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(d669fcc9-9668-4720-a4fc-039b8c378e1b)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(d669fcc9-9668-4720-a4fc-039b8c378e1b)",
+   "fetched": "2026-11-17",
+   "bytes": 8197,
+   "sitting": true
+  },
+  "d6c2b5eb-b21a-440a-b628-75492d313ffa": {
+   "name": "Houwers, J.",
+   "route": "tweede-kamer",
+   "file": "10d0a0bc779c2085.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(d6c2b5eb-b21a-440a-b628-75492d313ffa)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(d6c2b5eb-b21a-440a-b628-75492d313ffa)",
+   "fetched": "2026-11-17",
+   "bytes": 3915,
+   "sitting": true
+  },
   "d89044ef-b7df-4a15-be10-d342fe381664": {
    "name": "Wieke Paulusma",
    "route": "tweede-kamer",
@@ -1298,6 +3408,16 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(da9f33b0-80ca-49eb-a1ec-def3b46538d9)",
    "fetched": "2026-10-22",
    "bytes": 8298,
+   "sitting": true
+  },
+  "dbc965f3-2e2f-4644-b716-370b5857966f": {
+   "name": "Gerkens A.M.V.",
+   "route": "tweede-kamer",
+   "file": "d0d7d32a7de37554.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(dbc965f3-2e2f-4644-b716-370b5857966f)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(dbc965f3-2e2f-4644-b716-370b5857966f)",
+   "fetched": "2026-11-17",
+   "bytes": 4214,
    "sitting": true
   },
   "dc160d87-fc55-486d-9b55-a307330e4da0": {
@@ -1330,6 +3450,26 @@
    "bytes": 8662,
    "sitting": true
   },
+  "ddaff486-ef62-4200-aeb9-eeb4bedcc620": {
+   "name": "Pechtold, A.",
+   "route": "tweede-kamer",
+   "file": "8e094c3a94da88c0.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ddaff486-ef62-4200-aeb9-eeb4bedcc620)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ddaff486-ef62-4200-aeb9-eeb4bedcc620)",
+   "fetched": "2026-11-17",
+   "bytes": 4413,
+   "sitting": true
+  },
+  "de076177-b820-4aff-9629-6829277e1c16": {
+   "name": "Verheijen, M.L.",
+   "route": "tweede-kamer",
+   "file": "48491b41b32a6851.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(de076177-b820-4aff-9629-6829277e1c16)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(de076177-b820-4aff-9629-6829277e1c16)",
+   "fetched": "2026-11-17",
+   "bytes": 4019,
+   "sitting": true
+  },
   "de1735dc-a542-4e58-8c06-9effd9005686": {
    "name": "Wim Meulenkamp",
    "route": "tweede-kamer",
@@ -1350,6 +3490,16 @@
    "bytes": 8253,
    "sitting": true
   },
+  "de674538-350f-4a5a-9f8e-fa8f7c4b93ca": {
+   "name": "Rouwe de, S.",
+   "route": "tweede-kamer",
+   "file": "2f222559c3ae0e99.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(de674538-350f-4a5a-9f8e-fa8f7c4b93ca)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(de674538-350f-4a5a-9f8e-fa8f7c4b93ca)",
+   "fetched": "2026-11-17",
+   "bytes": 7974,
+   "sitting": true
+  },
   "e0ccfbe3-9f51-4eaa-8ed6-c1ba3f6236b5": {
    "name": "Arend Kisteman",
    "route": "tweede-kamer",
@@ -1358,6 +3508,36 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e0ccfbe3-9f51-4eaa-8ed6-c1ba3f6236b5)",
    "fetched": "2026-10-22",
    "bytes": 8592,
+   "sitting": true
+  },
+  "e15e49bd-4098-4ac0-9521-fef27afe0aca": {
+   "name": "Azough N.",
+   "route": "tweede-kamer",
+   "file": "e99a0817a67ed6a4.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e15e49bd-4098-4ac0-9521-fef27afe0aca)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e15e49bd-4098-4ac0-9521-fef27afe0aca)",
+   "fetched": "2026-11-17",
+   "bytes": 5513,
+   "sitting": true
+  },
+  "e20987d2-3f77-4737-bdd4-d8c566ff3e73": {
+   "name": "Klijnsma, J.",
+   "route": "tweede-kamer",
+   "file": "5b937364dafc3e8f.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e20987d2-3f77-4737-bdd4-d8c566ff3e73)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e20987d2-3f77-4737-bdd4-d8c566ff3e73)",
+   "fetched": "2026-11-17",
+   "bytes": 4224,
+   "sitting": true
+  },
+  "e349057c-4f1d-481f-8411-fcc0a29d672d": {
+   "name": "Klink, A.",
+   "route": "tweede-kamer",
+   "file": "de8401bfe2945ebf.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e349057c-4f1d-481f-8411-fcc0a29d672d)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e349057c-4f1d-481f-8411-fcc0a29d672d)",
+   "fetched": "2026-11-17",
+   "bytes": 7385,
    "sitting": true
   },
   "e48a9b77-8c42-4369-a967-7262e8facb29": {
@@ -1370,6 +3550,36 @@
    "bytes": 8543,
    "sitting": true
   },
+  "e4a25928-aee0-404b-9352-df96c8e4c9e1": {
+   "name": "Rouvoet, A.",
+   "route": "tweede-kamer",
+   "file": "709029fbdba9ed43.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e4a25928-aee0-404b-9352-df96c8e4c9e1)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e4a25928-aee0-404b-9352-df96c8e4c9e1)",
+   "fetched": "2026-11-17",
+   "bytes": 7769,
+   "sitting": true
+  },
+  "e55ca731-e1aa-44c0-a5f3-0008c23976f7": {
+   "name": "Atsma J.J.",
+   "route": "tweede-kamer",
+   "file": "1484c27626005525.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e55ca731-e1aa-44c0-a5f3-0008c23976f7)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e55ca731-e1aa-44c0-a5f3-0008c23976f7)",
+   "fetched": "2026-11-17",
+   "bytes": 8633,
+   "sitting": true
+  },
+  "e5a188f3-91be-440a-9af1-44fbf7e62807": {
+   "name": "Hilkens, M.",
+   "route": "tweede-kamer",
+   "file": "ba086699d5218d20.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e5a188f3-91be-440a-9af1-44fbf7e62807)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e5a188f3-91be-440a-9af1-44fbf7e62807)",
+   "fetched": "2026-11-17",
+   "bytes": 4022,
+   "sitting": true
+  },
   "e5c4753f-d2d8-4a4a-ae9d-62118892a731": {
    "name": "Ruben Brekelmans",
    "route": "tweede-kamer",
@@ -1380,6 +3590,16 @@
    "bytes": 8285,
    "sitting": true
   },
+  "e5c9b4ba-9064-4858-a052-bb3bbecfac4b": {
+   "name": "Klein, N.P.M.",
+   "route": "tweede-kamer",
+   "file": "4ba247e5f2d96390.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e5c9b4ba-9064-4858-a052-bb3bbecfac4b)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e5c9b4ba-9064-4858-a052-bb3bbecfac4b)",
+   "fetched": "2026-11-17",
+   "bytes": 11971,
+   "sitting": true
+  },
   "e5f316f0-e4e7-4cf0-a064-ed9321737487": {
    "name": "Vicky Maeijer",
    "route": "tweede-kamer",
@@ -1388,6 +3608,16 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e5f316f0-e4e7-4cf0-a064-ed9321737487)",
    "fetched": "2026-10-22",
    "bytes": 9190,
+   "sitting": true
+  },
+  "e6e673f5-f0a7-4d34-a6aa-d2f12fed24ed": {
+   "name": "Steur van der, G.A.",
+   "route": "tweede-kamer",
+   "file": "7c9f6dc4a0cc1027.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e6e673f5-f0a7-4d34-a6aa-d2f12fed24ed)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e6e673f5-f0a7-4d34-a6aa-d2f12fed24ed)",
+   "fetched": "2026-11-17",
+   "bytes": 3815,
    "sitting": true
   },
   "e70c3ee3-cca2-4521-abea-b124dcec0952": {
@@ -1410,6 +3640,36 @@
    "bytes": 9056,
    "sitting": true
   },
+  "e7f46d21-700f-46a3-a47d-dd46e2d79300": {
+   "name": "Koppejan, A.J.",
+   "route": "tweede-kamer",
+   "file": "6a79a1a2d025ac33.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e7f46d21-700f-46a3-a47d-dd46e2d79300)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e7f46d21-700f-46a3-a47d-dd46e2d79300)",
+   "fetched": "2026-11-17",
+   "bytes": 4452,
+   "sitting": true
+  },
+  "e814959e-9ca8-4dae-b9a2-481bb2c7bd67": {
+   "name": "Geel van P.L.B.A.",
+   "route": "tweede-kamer",
+   "file": "c694352f85db2a45.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e814959e-9ca8-4dae-b9a2-481bb2c7bd67)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e814959e-9ca8-4dae-b9a2-481bb2c7bd67)",
+   "fetched": "2026-11-17",
+   "bytes": 4785,
+   "sitting": true
+  },
+  "e9b31790-fdc7-42d1-a417-0ed58a42d4fe": {
+   "name": "Bijsterveldt-Vliegenthart van, J.M.",
+   "route": "tweede-kamer",
+   "file": "765bd24fd2e42a5e.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e9b31790-fdc7-42d1-a417-0ed58a42d4fe)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(e9b31790-fdc7-42d1-a417-0ed58a42d4fe)",
+   "fetched": "2026-11-17",
+   "bytes": 8988,
+   "sitting": true
+  },
   "ea21d788-7cfe-41ff-b22f-0664397139af": {
    "name": "Ulysse Ellian",
    "route": "tweede-kamer",
@@ -1418,6 +3678,16 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ea21d788-7cfe-41ff-b22f-0664397139af)",
    "fetched": "2026-10-22",
    "bytes": 8682,
+   "sitting": true
+  },
+  "eb86605b-38f2-4793-bd59-212c4ebbf4d4": {
+   "name": "Bemmel van, J.J.G.",
+   "route": "tweede-kamer",
+   "file": "00835a1fc930e674.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(eb86605b-38f2-4793-bd59-212c4ebbf4d4)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(eb86605b-38f2-4793-bd59-212c4ebbf4d4)",
+   "fetched": "2026-11-17",
+   "bytes": 7767,
    "sitting": true
   },
   "ebb3123c-6520-45ad-9045-d78dd5313b30": {
@@ -1430,6 +3700,26 @@
    "bytes": 3990,
    "sitting": true
   },
+  "ec273841-069f-408b-b434-8524904ae314": {
+   "name": "Haersma Buma van, S.",
+   "route": "tweede-kamer",
+   "file": "dda2b562655f934b.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ec273841-069f-408b-b434-8524904ae314)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ec273841-069f-408b-b434-8524904ae314)",
+   "fetched": "2026-11-17",
+   "bytes": 4818,
+   "sitting": true
+  },
+  "ec58dfcb-0a86-4a8a-97da-96ae0ece6ba4": {
+   "name": "Lempens P.P.E.",
+   "route": "tweede-kamer",
+   "file": "47363a5cc8bc9d3a.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ec58dfcb-0a86-4a8a-97da-96ae0ece6ba4)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ec58dfcb-0a86-4a8a-97da-96ae0ece6ba4)",
+   "fetched": "2026-11-17",
+   "bytes": 8313,
+   "sitting": true
+  },
   "ed5b0339-d627-4d4e-8d65-4a9eb88cb6b0": {
    "name": "Femke Wiersma",
    "route": "tweede-kamer",
@@ -1438,6 +3728,56 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ed5b0339-d627-4d4e-8d65-4a9eb88cb6b0)",
    "fetched": "2026-10-22",
    "bytes": 8485,
+   "sitting": true
+  },
+  "edb8800b-6f1b-4e13-be0a-5b88fbd13c82": {
+   "name": "Oosenbrug, R.F.A.",
+   "route": "tweede-kamer",
+   "file": "f6d6f7c3a1967ac7.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(edb8800b-6f1b-4e13-be0a-5b88fbd13c82)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(edb8800b-6f1b-4e13-be0a-5b88fbd13c82)",
+   "fetched": "2026-11-17",
+   "bytes": 4196,
+   "sitting": true
+  },
+  "edefa48b-f14e-4ec3-ab3c-dfe2aa0126ec": {
+   "name": "Vos, M.L. (Mei Li)",
+   "route": "tweede-kamer",
+   "file": "1fa6a81a7f13f83d.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(edefa48b-f14e-4ec3-ab3c-dfe2aa0126ec)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(edefa48b-f14e-4ec3-ab3c-dfe2aa0126ec)",
+   "fetched": "2026-11-17",
+   "bytes": 3797,
+   "sitting": true
+  },
+  "eef0e09f-c709-4de5-8b44-086876d5f631": {
+   "name": "Recourt, J.",
+   "route": "tweede-kamer",
+   "file": "f4f49b6d41b402a6.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(eef0e09f-c709-4de5-8b44-086876d5f631)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(eef0e09f-c709-4de5-8b44-086876d5f631)",
+   "fetched": "2026-11-17",
+   "bytes": 7823,
+   "sitting": true
+  },
+  "eef6a399-b56c-4efd-8a9f-fbf1effdf196": {
+   "name": "Kant A.C.",
+   "route": "tweede-kamer",
+   "file": "038e462bcd7340e0.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(eef6a399-b56c-4efd-8a9f-fbf1effdf196)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(eef6a399-b56c-4efd-8a9f-fbf1effdf196)",
+   "fetched": "2026-11-17",
+   "bytes": 8816,
+   "sitting": true
+  },
+  "f0ff5ae5-e0e8-4a26-af3a-93c8b5947dc4": {
+   "name": "Hoogland, D.",
+   "route": "tweede-kamer",
+   "file": "2d14dc04934b28d2.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(f0ff5ae5-e0e8-4a26-af3a-93c8b5947dc4)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(f0ff5ae5-e0e8-4a26-af3a-93c8b5947dc4)",
+   "fetched": "2026-11-17",
+   "bytes": 11803,
    "sitting": true
   },
   "f177383d-2044-4a7b-b6bb-2b45ff30e972": {
@@ -1450,6 +3790,26 @@
    "bytes": 10105,
    "sitting": true
   },
+  "f18c15f6-5c28-46e8-aba3-259c27d9dc11": {
+   "name": "Brouwer, H.",
+   "route": "tweede-kamer",
+   "file": "764e7c27e188a68a.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(f18c15f6-5c28-46e8-aba3-259c27d9dc11)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(f18c15f6-5c28-46e8-aba3-259c27d9dc11)",
+   "fetched": "2026-11-17",
+   "bytes": 8382,
+   "sitting": true
+  },
+  "f1d3519e-eca2-4635-8994-04a6c1a73f69": {
+   "name": "Aptroot, Ch.B.",
+   "route": "tweede-kamer",
+   "file": "2efe87fbb014a47e.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(f1d3519e-eca2-4635-8994-04a6c1a73f69)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(f1d3519e-eca2-4635-8994-04a6c1a73f69)",
+   "fetched": "2026-11-17",
+   "bytes": 7337,
+   "sitting": true
+  },
   "f3ebacbe-ae1d-4ee9-bf9f-cef7d9e0f489": {
    "name": "Marina Vondeling",
    "route": "tweede-kamer",
@@ -1458,6 +3818,16 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(f3ebacbe-ae1d-4ee9-bf9f-cef7d9e0f489)",
    "fetched": "2026-10-22",
    "bytes": 3482,
+   "sitting": true
+  },
+  "f6e59e50-f22a-450c-8d4f-8a7072e50277": {
+   "name": "Popken, G.J.F.",
+   "route": "tweede-kamer",
+   "file": "a9d1a0aa1ab7539e.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(f6e59e50-f22a-450c-8d4f-8a7072e50277)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(f6e59e50-f22a-450c-8d4f-8a7072e50277)",
+   "fetched": "2026-11-17",
+   "bytes": 4700,
    "sitting": true
   },
   "f94a1293-6e79-40b5-b796-5ad73d1d6aff": {
@@ -1470,6 +3840,106 @@
    "bytes": 8593,
    "sitting": true
   },
+  "fa167c8e-0097-4597-8873-190d8c8eee85": {
+   "name": "Vendrik C.C.M.",
+   "route": "tweede-kamer",
+   "file": "55cfe25df676fc0e.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fa167c8e-0097-4597-8873-190d8c8eee85)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fa167c8e-0097-4597-8873-190d8c8eee85)",
+   "fetched": "2026-11-17",
+   "bytes": 4749,
+   "sitting": true
+  },
+  "fa2e1d7e-0ec4-4f8f-aaee-7eeb41540457": {
+   "name": "Sterk, W.R.C.",
+   "route": "tweede-kamer",
+   "file": "528167c07beba8a9.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fa2e1d7e-0ec4-4f8f-aaee-7eeb41540457)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fa2e1d7e-0ec4-4f8f-aaee-7eeb41540457)",
+   "fetched": "2026-11-17",
+   "bytes": 8525,
+   "sitting": true
+  },
+  "fa81f20f-ea16-4c00-bfcb-49a08695dae0": {
+   "name": "Dijsselbloem, J.R.V.A.",
+   "route": "tweede-kamer",
+   "file": "cfc16e27ca3f1321.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fa81f20f-ea16-4c00-bfcb-49a08695dae0)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fa81f20f-ea16-4c00-bfcb-49a08695dae0)",
+   "fetched": "2026-11-17",
+   "bytes": 4722,
+   "sitting": true
+  },
+  "fae5c0ff-a1bd-46a9-bd09-69528db0bfb9": {
+   "name": "Verhagen, M.J.M.",
+   "route": "tweede-kamer",
+   "file": "b9832b8f973c9a82.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fae5c0ff-a1bd-46a9-bd09-69528db0bfb9)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fae5c0ff-a1bd-46a9-bd09-69528db0bfb9)",
+   "fetched": "2026-11-17",
+   "bytes": 7090,
+   "sitting": true
+  },
+  "fb13ec29-eeae-42ed-9de6-1286cb43963d": {
+   "name": "Gent van, W.",
+   "route": "tweede-kamer",
+   "file": "13c4f359891a86ed.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fb13ec29-eeae-42ed-9de6-1286cb43963d)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fb13ec29-eeae-42ed-9de6-1286cb43963d)",
+   "fetched": "2026-11-17",
+   "bytes": 8470,
+   "sitting": true
+  },
+  "fb33a705-4b8e-4943-a57c-5403a2f4aed8": {
+   "name": "Halsema F.",
+   "route": "tweede-kamer",
+   "file": "b79355d49607fb37.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fb33a705-4b8e-4943-a57c-5403a2f4aed8)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fb33a705-4b8e-4943-a57c-5403a2f4aed8)",
+   "fetched": "2026-11-17",
+   "bytes": 4312,
+   "sitting": true
+  },
+  "fca3f8b1-2b2d-4621-b18b-c6864f76ae51": {
+   "name": "Dezentjé Hamming-Bluemink I.",
+   "route": "tweede-kamer",
+   "file": "cd60d5f88880dadf.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fca3f8b1-2b2d-4621-b18b-c6864f76ae51)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fca3f8b1-2b2d-4621-b18b-c6864f76ae51)",
+   "fetched": "2026-11-17",
+   "bytes": 7798,
+   "sitting": true
+  },
+  "fcdd8eba-ce4c-40ad-b68e-4fe542abd6b3": {
+   "name": "Hamer, M.I.",
+   "route": "tweede-kamer",
+   "file": "574f40ca0e50a170.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fcdd8eba-ce4c-40ad-b68e-4fe542abd6b3)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fcdd8eba-ce4c-40ad-b68e-4fe542abd6b3)",
+   "fetched": "2026-11-17",
+   "bytes": 8314,
+   "sitting": true
+  },
+  "fcf2cfbc-c7d7-4d89-98fe-3c8104397980": {
+   "name": "Waalkens H.E.",
+   "route": "tweede-kamer",
+   "file": "8eff1d2d3822522e.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fcf2cfbc-c7d7-4d89-98fe-3c8104397980)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fcf2cfbc-c7d7-4d89-98fe-3c8104397980)",
+   "fetched": "2026-11-17",
+   "bytes": 8418,
+   "sitting": true
+  },
+  "fdda013d-4d31-437b-a3d2-d388b3251915": {
+   "name": "Brinkman, H.",
+   "route": "tweede-kamer",
+   "file": "144adf2fba0b662d.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fdda013d-4d31-437b-a3d2-d388b3251915)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fdda013d-4d31-437b-a3d2-d388b3251915)",
+   "fetched": "2026-11-17",
+   "bytes": 8069,
+   "sitting": true
+  },
   "fe1727e3-35bc-4b62-869b-be60b0c861f7": {
    "name": "Marjolein Faber",
    "route": "tweede-kamer",
@@ -1478,6 +3948,26 @@
    "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fe1727e3-35bc-4b62-869b-be60b0c861f7)",
    "fetched": "2026-10-22",
    "bytes": 9692,
+   "sitting": true
+  },
+  "fee4b6df-a726-4753-84fd-eb5ee1fb2f23": {
+   "name": "Linhard P.",
+   "route": "tweede-kamer",
+   "file": "7efbdeec88108b55.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fee4b6df-a726-4753-84fd-eb5ee1fb2f23)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fee4b6df-a726-4753-84fd-eb5ee1fb2f23)",
+   "fetched": "2026-11-17",
+   "bytes": 8959,
+   "sitting": true
+  },
+  "ffb9d98c-95af-42f8-974f-a0eb99c90837": {
+   "name": "Nieuwenhuizen van-Wijbenga, C.",
+   "route": "tweede-kamer",
+   "file": "33f04635b836b609.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ffb9d98c-95af-42f8-974f-a0eb99c90837)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(ffb9d98c-95af-42f8-974f-a0eb99c90837)",
+   "fetched": "2026-11-17",
+   "bytes": 4056,
    "sitting": true
   },
   "ffcac8a5-952b-42e8-975a-09860c123d3f": {
@@ -1496,6 +3986,21 @@
    "checked": "2026-10-22",
    "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(01be9ad7-0444-483a-9983-5f66f1402f6a)/resource",
    "why": "fetch failed: smagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(01be9ad7-0444-483a-9983-5f66f1402f6a)/resource (HTTP Error 404: Not Found)"
+  },
+  "a657d1aa-76a0-4077-a057-baf55ab950d5": {
+   "checked": "2026-11-17",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a657d1aa-76a0-4077-a057-baf55ab950d5)/resource",
+   "why": "fetch failed: smagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a657d1aa-76a0-4077-a057-baf55ab950d5)/resource (HTTP Error 404: Not Found)"
+  },
+  "f1eff7d1-9fc0-41ea-bd5f-0f2fa0773b8b": {
+   "checked": "2026-11-17",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(f1eff7d1-9fc0-41ea-bd5f-0f2fa0773b8b)/resource",
+   "why": "fetch failed: smagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(f1eff7d1-9fc0-41ea-bd5f-0f2fa0773b8b)/resource (HTTP Error 404: Not Found)"
+  },
+  "fac3056b-df3b-4712-9ae3-56472806747b": {
+   "checked": "2026-11-17",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fac3056b-df3b-4712-9ae3-56472806747b)/resource",
+   "why": "fetch failed: smagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(fac3056b-df3b-4712-9ae3-56472806747b)/resource (HTTP Error 404: Not Found)"
   }
  },
  "country": "nl",

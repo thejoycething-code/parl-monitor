@@ -40,6 +40,26 @@
    "bytes": 8057,
    "sitting": true
   },
+  "ahmetovic-mirela-9-saziv": {
+   "name": "Ahmetović, Mirela",
+   "route": "hrvatski-sabor",
+   "file": "30ec2112a810bb5e.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Ahmetovic%2C%2BMirela.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/ahmetovic-mirela-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4756,
+   "sitting": true
+  },
+  "aleksic-goran-9-saziv": {
+   "name": "Aleksić, Goran",
+   "route": "hrvatski-sabor",
+   "file": "e17fefbf16488cad.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/aleksic%2C%20goran.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/aleksic-goran-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3816,
+   "sitting": true
+  },
   "antolic-vupora-barbara-10-saziv": {
    "name": "Antolić Vupora, Barbara",
    "route": "hrvatski-sabor",
@@ -80,6 +100,26 @@
    "bytes": 8083,
    "sitting": true
   },
+  "babic-ante-9-saziv": {
+   "name": "Babić, Ante",
+   "route": "hrvatski-sabor",
+   "file": "48d70295fae8dbcd.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/babic%20ante.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/babic-ante-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4356,
+   "sitting": true
+  },
+  "babic-vedran-9-saziv": {
+   "name": "Babić, Vedran",
+   "route": "hrvatski-sabor",
+   "file": "61c9345fa354aa7d.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/babic%2C%20vedran.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/babic-vedran-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3859,
+   "sitting": true
+  },
   "bacic-ante-10-saziv": {
    "name": "Bačić, Ante",
    "route": "hrvatski-sabor",
@@ -88,6 +128,26 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/bacic-ante-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4564,
+   "sitting": true
+  },
+  "bacic-ante-9-saziv": {
+   "name": "Bačić, Ante",
+   "route": "hrvatski-sabor",
+   "file": "f02940ae97bec76c.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Bacic%2C%2BAnte.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/bacic-ante-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4156,
+   "sitting": true
+  },
+  "bacic-branko-9-saziv": {
+   "name": "Bačić, Branko",
+   "route": "hrvatski-sabor",
+   "file": "1067cf3fc3959b94.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/bacic%2C%20branko.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/bacic-branko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4031,
    "sitting": true
   },
   "bajs-damir-10-saziv": {
@@ -138,6 +198,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/balic-marijana-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4900,
+   "sitting": true
+  },
+  "balic-marijana-9-saziv": {
+   "name": "Balić, Marijana",
+   "route": "hrvatski-sabor",
+   "file": "c9a0246846b94cf1.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/balic%2C%20marijana.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/balic-marijana-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4293,
    "sitting": true
   },
   "ban-vlahek-boska-10-saziv": {
@@ -230,6 +300,16 @@
    "bytes": 7777,
    "sitting": true
   },
+  "baricevic-martin-9-saziv": {
+   "name": "Baričević, Martin",
+   "route": "hrvatski-sabor",
+   "file": "a92a2ead5742505f.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/baricevic_martin.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/baricevic-martin-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3983,
+   "sitting": true
+  },
   "barisic-drazen-10-saziv": {
    "name": "Barišić, Dražen",
    "route": "hrvatski-sabor",
@@ -240,6 +320,16 @@
    "bytes": 4667,
    "sitting": true
   },
+  "barisic-drazen-9-saziv": {
+   "name": "Barišić, Dražen",
+   "route": "hrvatski-sabor",
+   "file": "d6fffad8f5d8eff9.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/barisic%2C%20drazen.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/barisic-drazen-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3948,
+   "sitting": true
+  },
   "bartulica-stephen-nikola-10-saziv": {
    "name": "Bartulica, Stephen Nikola",
    "route": "hrvatski-sabor",
@@ -248,6 +338,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/bartulica-stephen-nikola-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4455,
+   "sitting": true
+  },
+  "batinic-milorad-9-saziv": {
+   "name": "Batinić, Milorad",
+   "route": "hrvatski-sabor",
+   "file": "3a99f8cd5974c438.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/batinic%2C%20milorad.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/batinic-milorad-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3990,
    "sitting": true
   },
   "bauk-arsen-10-saziv": {
@@ -268,6 +368,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/bauk-arsen-11-saziv",
    "fetched": "2026-10-22",
    "bytes": 7837,
+   "sitting": true
+  },
+  "bauk-arsen-9-saziv": {
+   "name": "Bauk, Arsen",
+   "route": "hrvatski-sabor",
+   "file": "044e398921534e07.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/bauk%2C%20arsen.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/bauk-arsen-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4082,
    "sitting": true
   },
   "bedekovic-vesna-10-saziv": {
@@ -310,6 +420,16 @@
    "bytes": 4263,
    "sitting": true
   },
+  "beljak-kreso-9-saziv": {
+   "name": "Beljak, Krešo",
+   "route": "hrvatski-sabor",
+   "file": "1496e24a78507f8a.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/beljak%2C%20kreso.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/beljak-kreso-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3934,
+   "sitting": true
+  },
   "bencic-sandra-10-saziv": {
    "name": "Benčić, Sandra",
    "route": "hrvatski-sabor",
@@ -340,6 +460,26 @@
    "bytes": 4621,
    "sitting": true
   },
+  "bernardic-davor-9-saziv": {
+   "name": "Bernardić, Davor",
+   "route": "hrvatski-sabor",
+   "file": "7d6eb3d140c4a76c.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/bernardic%2C%20davor.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/bernardic-davor-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4621,
+   "sitting": true
+  },
+  "beus-richembergh-goran-9-saziv": {
+   "name": "Beus Richembergh, Goran",
+   "route": "hrvatski-sabor",
+   "file": "ae20a373116849c7.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/beus%20richemberg%2C%20goran.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/beus-richembergh-goran-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4008,
+   "sitting": true
+  },
   "bilek-vladimir-10-saziv": {
    "name": "Bilek, Vladimir",
    "route": "hrvatski-sabor",
@@ -358,6 +498,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/bilek-vladimir-11-saziv",
    "fetched": "2026-10-22",
    "bytes": 7827,
+   "sitting": true
+  },
+  "bilek-vladimir-9-saziv": {
+   "name": "Bilek, Vladimir",
+   "route": "hrvatski-sabor",
+   "file": "fd3b0a2d9e20aba3.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/bilek%2C%20vladimir.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/bilek-vladimir-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3807,
    "sitting": true
   },
   "bilic-dubravko-11-saziv": {
@@ -440,6 +590,16 @@
    "bytes": 8221,
    "sitting": true
   },
+  "boric-josip-9-saziv": {
+   "name": "Borić, Josip",
+   "route": "hrvatski-sabor",
+   "file": "5cf22fbca3b07c52.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/boric%2C%20josip.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/boric-josip-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4094,
+   "sitting": true
+  },
   "boric-rada-11-saziv": {
    "name": "Borić, Rada",
    "route": "hrvatski-sabor",
@@ -478,6 +638,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/brkan-jure-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4703,
+   "sitting": true
+  },
+  "brkic-milijan-9-saziv": {
+   "name": "Brkić, Milijan",
+   "route": "hrvatski-sabor",
+   "file": "4964be42cebac7c3.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/brkic%2C%20milijan.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/brkic-milijan-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4269,
    "sitting": true
   },
   "brumnic-zvane-10-saziv": {
@@ -538,6 +708,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/bulj-miro-11-saziv",
    "fetched": "2026-10-22",
    "bytes": 7966,
+   "sitting": true
+  },
+  "bulj-miro-9-saziv": {
+   "name": "Bulj, Miro",
+   "route": "hrvatski-sabor",
+   "file": "4e644e63d1afed93.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/bulj%2C%20miro.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/bulj-miro-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3809,
    "sitting": true
   },
   "buric-majda-10-saziv": {
@@ -610,6 +790,26 @@
    "bytes": 4197,
    "sitting": true
   },
+  "celic-ivan-9-saziv": {
+   "name": "Ćelić, Ivan",
+   "route": "hrvatski-sabor",
+   "file": "dae6d2ca5dd1b5fd.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/celic%2C%20ivan.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/celic-ivan-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3888,
+   "sitting": true
+  },
+  "cikotic-sonja-9-saziv": {
+   "name": "Čikotić, Sonja",
+   "route": "hrvatski-sabor",
+   "file": "96cf9301f662dccf.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Cikotic%2C%20Sonja.JPG",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/cikotic-sonja-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4262,
+   "sitting": true
+  },
   "corva-marin-11-saziv": {
    "name": "Corva, Marin",
    "route": "hrvatski-sabor",
@@ -638,6 +838,36 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/cosic-pero-11-saziv",
    "fetched": "2026-10-22",
    "bytes": 8135,
+   "sitting": true
+  },
+  "cosic-pero-9-saziv": {
+   "name": "Ćosić, Pero",
+   "route": "hrvatski-sabor",
+   "file": "b6b7e1b8fab8919f.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/cosic%2C%20pero.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/cosic-pero-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4010,
+   "sitting": true
+  },
+  "culej-stevo-9-saziv": {
+   "name": "Culej, Stevo",
+   "route": "hrvatski-sabor",
+   "file": "16909dee9e85b00b.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/culej%2C%20stevo.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/culej-stevo-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3852,
+   "sitting": true
+  },
+  "curaj-stjepan-9-saziv": {
+   "name": "Čuraj, Stjepan",
+   "route": "hrvatski-sabor",
+   "file": "a88af60ce9a553f5.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/curaj_stjepan.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/curaj-stjepan-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4331,
    "sitting": true
   },
   "curis-krok-anita-11-saziv": {
@@ -690,6 +920,16 @@
    "bytes": 7819,
    "sitting": true
   },
+  "dakic-josip-9-saziv": {
+   "name": "Đakić, Josip",
+   "route": "hrvatski-sabor",
+   "file": "c68dca65d1e1677a.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/djakic%2C%20josip.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/dakic-josip-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3892,
+   "sitting": true
+  },
   "daus-emil-10-saziv": {
    "name": "Daus, Emil",
    "route": "hrvatski-sabor",
@@ -698,6 +938,26 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/daus-emil-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4375,
+   "sitting": true
+  },
+  "daus-emil-9-saziv": {
+   "name": "Daus, Emil",
+   "route": "hrvatski-sabor",
+   "file": "722a90b937c5694c.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Daus%2C%20Emil.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/daus-emil-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3885,
+   "sitting": true
+  },
+  "demetlika-tulio-9-saziv": {
+   "name": "Demetlika, Tulio",
+   "route": "hrvatski-sabor",
+   "file": "9fe2b627e31b227e.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Demetlika%2C%20tulio.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/demetlika-tulio-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3904,
    "sitting": true
   },
   "deur-ante-10-saziv": {
@@ -720,6 +980,16 @@
    "bytes": 7726,
    "sitting": true
   },
+  "dobrovic-slaven-9-saziv": {
+   "name": "Dobrović, Slaven",
+   "route": "hrvatski-sabor",
+   "file": "16a0d53849933725.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Dobrovic%2C%2BSlaven.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/dobrovic-slaven-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4237,
+   "sitting": true
+  },
   "dodig-goran-10-saziv": {
    "name": "Dodig, Goran",
    "route": "hrvatski-sabor",
@@ -728,6 +998,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/dodig-goran-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4337,
+   "sitting": true
+  },
+  "dodig-goran-9-saziv": {
+   "name": "Dodig, Goran",
+   "route": "hrvatski-sabor",
+   "file": "402b9855e8ab6e74.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/dodig%2C%20goran.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/dodig-goran-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3755,
    "sitting": true
   },
   "domitrovic-dalibor-11-saziv": {
@@ -750,6 +1030,16 @@
    "bytes": 8208,
    "sitting": true
   },
+  "dragovan-igor-9-saziv": {
+   "name": "Dragovan, Igor",
+   "route": "hrvatski-sabor",
+   "file": "b49900a8ea590c26.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/dragovan%2C%20igor.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/dragovan-igor-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4236,
+   "sitting": true
+  },
   "dretar-davor-10-saziv": {
    "name": "Dretar, Davor",
    "route": "hrvatski-sabor",
@@ -770,6 +1060,36 @@
    "bytes": 7844,
    "sitting": true
   },
+  "dujic-sasa-9-saziv": {
+   "name": "Đujić, Saša",
+   "route": "hrvatski-sabor",
+   "file": "31aed346f2663457.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/djujic%2C%20sasa.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/dujic-sasa-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3509,
+   "sitting": true
+  },
+  "dumbovic-darinko-9-saziv": {
+   "name": "Dumbović, Darinko",
+   "route": "hrvatski-sabor",
+   "file": "8b5018ab985d5f8d.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/dumbovic%2C%20darinko.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/dumbovic-darinko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4112,
+   "sitting": true
+  },
+  "esih-bruna-9-saziv": {
+   "name": "Esih, Bruna",
+   "route": "hrvatski-sabor",
+   "file": "e3563d9f7decef3a.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/esih%2C%20bruna.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/esih-bruna-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4232,
+   "sitting": true
+  },
   "fabijanic-erik-10-saziv": {
    "name": "Fabijanić, Erik",
    "route": "hrvatski-sabor",
@@ -778,6 +1098,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/fabijanic-erik-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4425,
+   "sitting": true
+  },
+  "felak-damir-9-saziv": {
+   "name": "Felak, Damir",
+   "route": "hrvatski-sabor",
+   "file": "d3b94344cc652046.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/felak%2C%20damir.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/felak-damir-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4209,
    "sitting": true
   },
   "frankovic-mato-10-saziv": {
@@ -820,6 +1150,16 @@
    "bytes": 4990,
    "sitting": true
   },
+  "glasnovic-zeljko-9-saziv": {
+   "name": "Glasnović, Željko",
+   "route": "hrvatski-sabor",
+   "file": "a54ff73f42ccf33c.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/glasnovic%2C%20zeljko.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/glasnovic-zeljko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3860,
+   "sitting": true
+  },
   "glasovac-sabina-10-saziv": {
    "name": "Glasovac, Sabina",
    "route": "hrvatski-sabor",
@@ -840,6 +1180,26 @@
    "bytes": 8123,
    "sitting": true
   },
+  "glasovac-sabina-9-saziv": {
+   "name": "Glasovac, Sabina",
+   "route": "hrvatski-sabor",
+   "file": "9604953b99968f6d.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/glasovac%2C%20sabina.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/glasovac-sabina-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3586,
+   "sitting": true
+  },
+  "glavas-branimir-9-saziv": {
+   "name": "Glavaš, Branimir",
+   "route": "hrvatski-sabor",
+   "file": "1e0c619bc9c548f1.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/glavas%20branimir_1.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/glavas-branimir-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3726,
+   "sitting": true
+  },
   "glavasevic-bojan-10-saziv": {
    "name": "Glavašević, Bojan",
    "route": "hrvatski-sabor",
@@ -848,6 +1208,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/glavasevic-bojan-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4633,
+   "sitting": true
+  },
+  "glavasevic-bojan-9-saziv": {
+   "name": "Glavašević, Bojan",
+   "route": "hrvatski-sabor",
+   "file": "2d935e767041b21a.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/glavasevic%2C%20bojan.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/glavasevic-bojan-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4302,
    "sitting": true
   },
   "glavic-zeljko-11-saziv": {
@@ -880,6 +1250,16 @@
    "bytes": 4492,
    "sitting": true
   },
+  "grbin-peda-9-saziv": {
+   "name": "Grbin, Peđa",
+   "route": "hrvatski-sabor",
+   "file": "d8a42549f329c64a.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/grbin%2C%20pedja.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/grbin-peda-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3941,
+   "sitting": true
+  },
   "grcic-branko-10-saziv": {
    "name": "Grčić, Branko",
    "route": "hrvatski-sabor",
@@ -888,6 +1268,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/grcic-branko-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4504,
+   "sitting": true
+  },
+  "grcic-branko-9-saziv": {
+   "name": "Grčić, Branko",
+   "route": "hrvatski-sabor",
+   "file": "f5e64e5fc87c5676.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/grcic%2C%20branko.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/grcic-branko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3956,
    "sitting": true
   },
   "gregurovic-zoran-10-saziv": {
@@ -920,6 +1310,16 @@
    "bytes": 4104,
    "sitting": true
   },
+  "grgic-vinko-9-saziv": {
+   "name": "Grgić, Vinko",
+   "route": "hrvatski-sabor",
+   "file": "7d044154cdb67566.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Grgic%2C%2BVinko.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/grgic-vinko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4104,
+   "sitting": true
+  },
   "grmoja-nikola-10-saziv": {
    "name": "Grmoja, Nikola",
    "route": "hrvatski-sabor",
@@ -938,6 +1338,26 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/grmoja-nikola-11-saziv",
    "fetched": "2026-10-22",
    "bytes": 8210,
+   "sitting": true
+  },
+  "grmoja-nikola-9-saziv": {
+   "name": "Grmoja, Nikola",
+   "route": "hrvatski-sabor",
+   "file": "caa46fda41a2dcde.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/grmoja%2C%20nikola.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/grmoja-nikola-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3949,
+   "sitting": true
+  },
+  "habek-mario-9-saziv": {
+   "name": "Habek, Mario",
+   "route": "hrvatski-sabor",
+   "file": "1493e2d688473110.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/habek%2C%20mario.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/habek-mario-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4300,
    "sitting": true
   },
   "hajdas-doncic-sinisa-10-saziv": {
@@ -960,6 +1380,16 @@
    "bytes": 7805,
    "sitting": true
   },
+  "hajdas-doncic-sinisa-9-saziv": {
+   "name": "Hajdaš Dončić, Siniša",
+   "route": "hrvatski-sabor",
+   "file": "c5fd5785628a5fb1.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/hajdas%20doncic%2C%20sinisa.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/hajdas-doncic-sinisa-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3956,
+   "sitting": true
+  },
   "hajdukovic-domagoj-10-saziv": {
    "name": "Hajduković, Domagoj",
    "route": "hrvatski-sabor",
@@ -970,6 +1400,16 @@
    "bytes": 4461,
    "sitting": true
   },
+  "hajdukovic-domagoj-9-saziv": {
+   "name": "Hajduković, Domagoj",
+   "route": "hrvatski-sabor",
+   "file": "71208402b9b42ab6.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/hajdukovic%2C%20domagoj.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/hajdukovic-domagoj-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4185,
+   "sitting": true
+  },
   "hasanbegovic-zlatko-10-saziv": {
    "name": "Hasanbegović, Zlatko",
    "route": "hrvatski-sabor",
@@ -978,6 +1418,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/hasanbegovic-zlatko-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4680,
+   "sitting": true
+  },
+  "hasanbegovic-zlatko-9-saziv": {
+   "name": "Hasanbegović, Zlatko",
+   "route": "hrvatski-sabor",
+   "file": "4fb5953b767268c6.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/hasanbegovic%2C%20zlatko.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/hasanbegovic-zlatko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3585,
    "sitting": true
   },
   "herman-mislav-11-saziv": {
@@ -1028,6 +1478,26 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/hrelja-silvano-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4470,
+   "sitting": true
+  },
+  "hrelja-silvano-9-saziv": {
+   "name": "Hrelja, Silvano",
+   "route": "hrvatski-sabor",
+   "file": "7d426e1a7e8403d2.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/hrelja%2C%20silvano.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/hrelja-silvano-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3710,
+   "sitting": true
+  },
+  "hrg-branko-9-saziv": {
+   "name": "Hrg, Branko",
+   "route": "hrvatski-sabor",
+   "file": "c5ca15f750dc3f63.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/hrg%2C%20branko.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/hrg-branko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3810,
    "sitting": true
   },
   "ikic-banicek-kristina-11-saziv": {
@@ -1090,6 +1560,16 @@
    "bytes": 4268,
    "sitting": true
   },
+  "jandrokovic-gordan-9-saziv": {
+   "name": "Jandroković, Gordan",
+   "route": "hrvatski-sabor",
+   "file": "1486ca2f9094fdc0.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/jandrokovic%2C%20gordan.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/jandrokovic-gordan-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4266,
+   "sitting": true
+  },
   "jankovics-robert-10-saziv": {
    "name": "Jankovics, Robert",
    "route": "hrvatski-sabor",
@@ -1108,6 +1588,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/jankovics-robert-11-saziv",
    "fetched": "2026-10-22",
    "bytes": 7769,
+   "sitting": true
+  },
+  "jankovics-robert-9-saziv": {
+   "name": "Jankovics, Robert",
+   "route": "hrvatski-sabor",
+   "file": "fe8c729ba84b0697.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/jankovics%2C%20robert.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/jankovics-robert-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4036,
    "sitting": true
   },
   "jeckov-dragana-10-saziv": {
@@ -1130,6 +1620,16 @@
    "bytes": 8486,
    "sitting": true
   },
+  "jeckov-dragana-9-saziv": {
+   "name": "Jeckov, Dragana",
+   "route": "hrvatski-sabor",
+   "file": "7e8b3412855ef276.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/jeckov_dragana.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/jeckov-dragana-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4395,
+   "sitting": true
+  },
   "jelkovac-marija-10-saziv": {
    "name": "Jelkovac, Marija",
    "route": "hrvatski-sabor",
@@ -1138,6 +1638,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/jelkovac-marija-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4520,
+   "sitting": true
+  },
+  "jelkovac-marija-9-saziv": {
+   "name": "Jelkovac, Marija",
+   "route": "hrvatski-sabor",
+   "file": "a7ec001952c4d77d.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/jelkovac%2C%20marija.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/jelkovac-marija-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4455,
    "sitting": true
   },
   "jembrih-ljubica-10-saziv": {
@@ -1180,6 +1690,26 @@
    "bytes": 7735,
    "sitting": true
   },
+  "josic-zeljka-9-saziv": {
+   "name": "Josić, Željka",
+   "route": "hrvatski-sabor",
+   "file": "91a2fba624b9b41b.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/josic%2C%20zeljka.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/josic-zeljka-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4372,
+   "sitting": true
+  },
+  "jovanovic-zeljko-9-saziv": {
+   "name": "Jovanović, Željko",
+   "route": "hrvatski-sabor",
+   "file": "847317fb326ae87b.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/jovanovic%2C%20zeljko.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/jovanovic-zeljko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4245,
+   "sitting": true
+  },
   "jurcevic-josip-11-saziv": {
    "name": "Jurčević, Josip",
    "route": "hrvatski-sabor",
@@ -1210,6 +1740,16 @@
    "bytes": 8181,
    "sitting": true
   },
+  "juricev-martincev-branka-9-saziv": {
+   "name": "Juričev-Martinčev, Branka",
+   "route": "hrvatski-sabor",
+   "file": "1112994c9a868f17.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/juricev-martincev%2C%20branka.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/juricev-martincev-branka-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3998,
+   "sitting": true
+  },
   "kajtazi-veljko-10-saziv": {
    "name": "Kajtazi, Veljko",
    "route": "hrvatski-sabor",
@@ -1228,6 +1768,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/kajtazi-veljko-11-saziv",
    "fetched": "2026-10-22",
    "bytes": 7983,
+   "sitting": true
+  },
+  "kajtazi-veljko-9-saziv": {
+   "name": "Kajtazi, Veljko",
+   "route": "hrvatski-sabor",
+   "file": "3856dbe3ce975588.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/kajtazi%2C%20veljko.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/kajtazi-veljko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4063,
    "sitting": true
   },
   "kaniski-goran-11-saziv": {
@@ -1258,6 +1808,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/karlic-mladen-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4865,
+   "sitting": true
+  },
+  "karlic-mladen-9-saziv": {
+   "name": "Karlić, Mladen",
+   "route": "hrvatski-sabor",
+   "file": "893550a4c180a67e.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/karlic%2C%20mladen.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/karlic-mladen-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4025,
    "sitting": true
   },
   "katicic-krunoslav-10-saziv": {
@@ -1310,6 +1870,16 @@
    "bytes": 4686,
    "sitting": true
   },
+  "kirin-ivan-9-saziv": {
+   "name": "Kirin, Ivan",
+   "route": "hrvatski-sabor",
+   "file": "5432391fd65438dd.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/kirin%2C%20ivan.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/kirin-ivan-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4158,
+   "sitting": true
+  },
   "klaric-tomislav-10-saziv": {
    "name": "Klarić, Tomislav",
    "route": "hrvatski-sabor",
@@ -1328,6 +1898,26 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/klaric-tomislav-11-saziv",
    "fetched": "2026-10-22",
    "bytes": 8036,
+   "sitting": true
+  },
+  "klaric-tomislav-9-saziv": {
+   "name": "Klarić, Tomislav",
+   "route": "hrvatski-sabor",
+   "file": "6aea9d82070fec6b.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/klaric%2C%20tomislav.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/klaric-tomislav-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3874,
+   "sitting": true
+  },
+  "klarin-ivan-9-saziv": {
+   "name": "Klarin, Ivan",
+   "route": "hrvatski-sabor",
+   "file": "7449b512ad62551f.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/klarin%2C%20ivan.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/klarin-ivan-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3805,
    "sitting": true
   },
   "klasic-darko-10-saziv": {
@@ -1368,6 +1958,26 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/kliman-anton-11-saziv",
    "fetched": "2026-10-22",
    "bytes": 7934,
+   "sitting": true
+  },
+  "kliman-anton-9-saziv": {
+   "name": "Kliman, Anton",
+   "route": "hrvatski-sabor",
+   "file": "83de88c26cd18836.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/kliman%2C%20anton.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/kliman-anton-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4154,
+   "sitting": true
+  },
+  "klisovic-josko-9-saziv": {
+   "name": "Klisović, Joško",
+   "route": "hrvatski-sabor",
+   "file": "e7fa08d1ed009e9f.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/klisovic%2C%20josko.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/klisovic-josko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3959,
    "sitting": true
   },
   "kolarek-ljubomir-11-saziv": {
@@ -1420,6 +2030,26 @@
    "bytes": 7996,
    "sitting": true
   },
+  "komparic-devcic-ana-9-saziv": {
+   "name": "Komparić Devčić, Ana",
+   "route": "hrvatski-sabor",
+   "file": "bb8e8931062530b3.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/komparic%20devcic%2C%20ana.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/komparic-devcic-ana-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4542,
+   "sitting": true
+  },
+  "kopic-vlatko-9-saziv": {
+   "name": "Kopić, Vlatko",
+   "route": "hrvatski-sabor",
+   "file": "9af06593ff3edba5.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/kopic%2C%20vlatko.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/kopic-vlatko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4276,
+   "sitting": true
+  },
   "kordic-martin-11-saziv": {
    "name": "Kordić, Martin",
    "route": "hrvatski-sabor",
@@ -1430,6 +2060,26 @@
    "bytes": 4211,
    "sitting": true
   },
+  "kosor-darinko-9-saziv": {
+   "name": "Kosor, Darinko",
+   "route": "hrvatski-sabor",
+   "file": "a78f64606ff51475.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/kosor%2C%20darinko.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/kosor-darinko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3925,
+   "sitting": true
+  },
+  "kovac-miro-9-saziv": {
+   "name": "Kovač, Miro",
+   "route": "hrvatski-sabor",
+   "file": "2715456b9d1216a5.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/kovac%2C%2Bmiro.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/kovac-miro-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3989,
+   "sitting": true
+  },
   "kovac-stjepan-10-saziv": {
    "name": "Kovač, Stjepan",
    "route": "hrvatski-sabor",
@@ -1438,6 +2088,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/kovac-stjepan-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4355,
+   "sitting": true
+  },
+  "kovac-stjepan-9-saziv": {
+   "name": "Kovač, Stjepan",
+   "route": "hrvatski-sabor",
+   "file": "c87f26478ead420b.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/kovac%2C%20stjepan.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/kovac-stjepan-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4140,
    "sitting": true
   },
   "kralj-denis-11-saziv": {
@@ -1458,6 +2118,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/kricka-marko-11-saziv",
    "fetched": "2026-10-22",
    "bytes": 7993,
+   "sitting": true
+  },
+  "krizanic-josip-9-saziv": {
+   "name": "Križanić, Josip",
+   "route": "hrvatski-sabor",
+   "file": "72ba3ddffe6abd2b.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/krizanic%2C%20josip.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/krizanic-josip-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3993,
    "sitting": true
   },
   "krpan-sandra-11-saziv": {
@@ -1520,6 +2190,16 @@
    "bytes": 7990,
    "sitting": true
   },
+  "kujundzic-milan-9-saziv": {
+   "name": "Kujundžić, Milan",
+   "route": "hrvatski-sabor",
+   "file": "21fdba5656573bc2.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Kujundzic_Milan_9.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/kujundzic-milan-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4668,
+   "sitting": true
+  },
   "kukavica-ivica-11-saziv": {
    "name": "Kukavica, Ivica",
    "route": "hrvatski-sabor",
@@ -1528,6 +2208,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/kukavica-ivica-11-saziv",
    "fetched": "2026-10-22",
    "bytes": 7707,
+   "sitting": true
+  },
+  "kuscevic-lovro-9-saziv": {
+   "name": "Kuščević, Lovro",
+   "route": "hrvatski-sabor",
+   "file": "fd60f5c145077223.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Kuscevic%2C%2BLovro.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/kuscevic-lovro-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4038,
    "sitting": true
   },
   "kuzmanic-matko-10-saziv": {
@@ -1550,6 +2240,16 @@
    "bytes": 7925,
    "sitting": true
   },
+  "lackovic-zeljko-9-saziv": {
+   "name": "Lacković, Željko",
+   "route": "hrvatski-sabor",
+   "file": "310cdd6afb5d6eb5.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/lackovic%2C%20zeljko.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/lackovic-zeljko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4419,
+   "sitting": true
+  },
   "lalovac-boris-10-saziv": {
    "name": "Lalovac, Boris",
    "route": "hrvatski-sabor",
@@ -1570,6 +2270,26 @@
    "bytes": 8017,
    "sitting": true
   },
+  "lalovac-boris-9-saziv": {
+   "name": "Lalovac, Boris",
+   "route": "hrvatski-sabor",
+   "file": "d9a508878d5c8c7e.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/lalovac%2C%20boris.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/lalovac-boris-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3981,
+   "sitting": true
+  },
+  "leakovic-karolina-9-saziv": {
+   "name": "Leaković, Karolina",
+   "route": "hrvatski-sabor",
+   "file": "f7179cd087e96496.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Leakovic_Karolina_9.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/leakovic-karolina-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3968,
+   "sitting": true
+  },
   "lekaj-prljaskaj-ermina-10-saziv": {
    "name": "Lekaj Prljaskaj, Ermina",
    "route": "hrvatski-sabor",
@@ -1578,6 +2298,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/lekaj-prljaskaj-ermina-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4516,
+   "sitting": true
+  },
+  "lekaj-prljaskaj-ermina-9-saziv": {
+   "name": "Lekaj Prljaskaj, Ermina",
+   "route": "hrvatski-sabor",
+   "file": "70276835680965b4.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/lekaj%20prljaskaj%2C%20ermina.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/lekaj-prljaskaj-ermina-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4454,
    "sitting": true
   },
   "lenart-zeljko-10-saziv": {
@@ -1590,6 +2320,16 @@
    "bytes": 4346,
    "sitting": true
   },
+  "lenart-zeljko-9-saziv": {
+   "name": "Lenart, Željko",
+   "route": "hrvatski-sabor",
+   "file": "fa86ba14883f808b.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/lenart%2C%20zeljko.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/lenart-zeljko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4014,
+   "sitting": true
+  },
   "lerotic-marin-10-saziv": {
    "name": "Lerotić, Marin",
    "route": "hrvatski-sabor",
@@ -1600,6 +2340,16 @@
    "bytes": 4671,
    "sitting": true
   },
+  "liposcak-tomislav-9-saziv": {
+   "name": "Lipošćak, Tomislav",
+   "route": "hrvatski-sabor",
+   "file": "fcf8d32dcdb83feb.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/lipovscak%2C%20tomislav%2C.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/liposcak-tomislav-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3903,
+   "sitting": true
+  },
   "lipovac-pehar-dubravka-11-saziv": {
    "name": "Lipovac Pehar, Dubravka",
    "route": "hrvatski-sabor",
@@ -1608,6 +2358,56 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/lipovac-pehar-dubravka-11-saziv",
    "fetched": "2026-10-22",
    "bytes": 7872,
+   "sitting": true
+  },
+  "ljubic-bozo-9-saziv": {
+   "name": "Ljubić, Božo",
+   "route": "hrvatski-sabor",
+   "file": "81f79998fe1ce2d0.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/ljubic%2C%20bozo.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/ljubic-bozo-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3881,
+   "sitting": true
+  },
+  "loncar-davor-9-saziv": {
+   "name": "Lončar, Davor",
+   "route": "hrvatski-sabor",
+   "file": "0cb751756c9e4a26.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/loncar%2C%20davor.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/loncar-davor-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4296,
+   "sitting": true
+  },
+  "lovrinovic-ivan-9-saziv": {
+   "name": "Lovrinović, Ivan",
+   "route": "hrvatski-sabor",
+   "file": "c31127c68b7262db.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/lovrinovic%2C%20ivan.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/lovrinovic-ivan-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4261,
+   "sitting": true
+  },
+  "luc-polanc-marta-9-saziv": {
+   "name": "Luc-Polanc, Marta",
+   "route": "hrvatski-sabor",
+   "file": "1d570fe2fedd6a7e.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/luc-polanc%2C%20marta.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/luc-polanc-marta-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4107,
+   "sitting": true
+  },
+  "lucic-franjo-9-saziv": {
+   "name": "Lucić, Franjo",
+   "route": "hrvatski-sabor",
+   "file": "6bae1619e36ae5db.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/lucic%2C%20franjo.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/lucic-franjo-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3972,
    "sitting": true
   },
   "lugaric-marija-11-saziv": {
@@ -1640,6 +2440,36 @@
    "bytes": 7440,
    "sitting": true
   },
+  "lukacic-ljubica-9-saziv": {
+   "name": "Lukačić, Ljubica",
+   "route": "hrvatski-sabor",
+   "file": "fc7f1e1ae416ea03.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/lukacic%2C%20ljubica.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/lukacic-ljubica-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3736,
+   "sitting": true
+  },
+  "mackovic-marija-9-saziv": {
+   "name": "Mačković, Marija",
+   "route": "hrvatski-sabor",
+   "file": "fc5c007c77897fd1.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Mackovic%2C%2BMarija.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/mackovic-marija-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3842,
+   "sitting": true
+  },
+  "madjer-mladen-9-saziv": {
+   "name": "Madjer, Mladen",
+   "route": "hrvatski-sabor",
+   "file": "c09192f3ff1d1edf.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/madjer%2C%20mladen.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/madjer-mladen-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3955,
+   "sitting": true
+  },
   "maduna-sanda-livia-11-saziv": {
    "name": "Maduna, Sanda Livia",
    "route": "hrvatski-sabor",
@@ -1650,6 +2480,16 @@
    "bytes": 7641,
    "sitting": true
   },
+  "makar-bozica-9-saziv": {
+   "name": "Makar, Božica",
+   "route": "hrvatski-sabor",
+   "file": "dbd9424154b126e3.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/makar%2C%20bozica.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/makar-bozica-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4281,
+   "sitting": true
+  },
   "maksimcuk-ljubica-10-saziv": {
    "name": "Maksimčuk, Ljubica",
    "route": "hrvatski-sabor",
@@ -1658,6 +2498,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/maksimcuk-ljubica-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4170,
+   "sitting": true
+  },
+  "maksimcuk-ljubica-9-saziv": {
+   "name": "Maksimčuk, Ljubica",
+   "route": "hrvatski-sabor",
+   "file": "2885eb4f5cbd4a2c.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/maksimcuk%2C%20ljubica.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/maksimcuk-ljubica-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4100,
    "sitting": true
   },
   "malenica-ivan-11-saziv": {
@@ -1700,6 +2550,16 @@
    "bytes": 7664,
    "sitting": true
   },
+  "maras-gordan-9-saziv": {
+   "name": "Maras, Gordan",
+   "route": "hrvatski-sabor",
+   "file": "45a7d310f55efd8c.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/maras%2C%20gordan.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/maras-gordan-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4031,
+   "sitting": true
+  },
   "maric-andreja-10-saziv": {
    "name": "Marić, Andreja",
    "route": "hrvatski-sabor",
@@ -1708,6 +2568,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/maric-andreja-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 5207,
+   "sitting": true
+  },
+  "maric-goran-9-saziv": {
+   "name": "Marić, Goran",
+   "route": "hrvatski-sabor",
+   "file": "506058bf6498845c.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/maric_goran_9.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/maric-goran-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3955,
    "sitting": true
   },
   "markovic-ivana-11-saziv": {
@@ -1738,6 +2608,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/martincevic-natalija-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4673,
+   "sitting": true
+  },
+  "mateljan-damir-9-saziv": {
+   "name": "Mateljan, Damir",
+   "route": "hrvatski-sabor",
+   "file": "4b91da41473c9732.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/mateljan%2C%20damir.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/mateljan-damir-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3732,
    "sitting": true
   },
   "matic-ivan-11-saziv": {
@@ -1780,6 +2660,16 @@
    "bytes": 4479,
    "sitting": true
   },
+  "mikulic-domagoj-9-saziv": {
+   "name": "Mikulić, Domagoj",
+   "route": "hrvatski-sabor",
+   "file": "4497af746e13b54b.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/mikulic_domagoj.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/mikulic-domagoj-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4014,
+   "sitting": true
+  },
   "milan-dalibor-11-saziv": {
    "name": "Milan, Dalibor",
    "route": "hrvatski-sabor",
@@ -1818,6 +2708,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/miletic-marin-11-saziv",
    "fetched": "2026-10-22",
    "bytes": 7762,
+   "sitting": true
+  },
+  "milinkovic-drazen-9-saziv": {
+   "name": "Milinković, Dražen",
+   "route": "hrvatski-sabor",
+   "file": "1e88b9c9aa70f199.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Milinkovic_Drazen_9_saziv.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/milinkovic-drazen-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4256,
    "sitting": true
   },
   "milinkovic-mario-11-saziv": {
@@ -1868,6 +2768,36 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/milosevic-boris-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4478,
+   "sitting": true
+  },
+  "milosevic-boris-9-saziv": {
+   "name": "Milošević, Boris",
+   "route": "hrvatski-sabor",
+   "file": "5b993211d9c40070.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/milosevic%2C%20boris.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/milosevic-boris-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4103,
+   "sitting": true
+  },
+  "milosevic-domagoj-ivan-9-saziv": {
+   "name": "Milošević, Domagoj Ivan",
+   "route": "hrvatski-sabor",
+   "file": "da57cfb11e341910.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/milosevic%2C%20domagoj%20ivan.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/milosevic-domagoj-ivan-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4182,
+   "sitting": true
+  },
+  "misic-ivica-9-saziv": {
+   "name": "Mišić, Ivica",
+   "route": "hrvatski-sabor",
+   "file": "0a41533818eb9022.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/misic%2C%20ivica.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/misic-ivica-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4093,
    "sitting": true
   },
   "misic-predrag-11-saziv": {
@@ -1930,6 +2860,26 @@
    "bytes": 7946,
    "sitting": true
   },
+  "mrak-taritas-anka-9-saziv": {
+   "name": "Mrak-Taritaš, Anka",
+   "route": "hrvatski-sabor",
+   "file": "0387bbdf36b001ec.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/mrak%20taritas%2C%20anka.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/mrak-taritas-anka-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4338,
+   "sitting": true
+  },
+  "mrsic-mirando-9-saziv": {
+   "name": "Mrsić, Mirando",
+   "route": "hrvatski-sabor",
+   "file": "c3ceb1b91045ce5b.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/mrsic%2C%20mirando.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/mrsic-mirando-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4036,
+   "sitting": true
+  },
   "murganic-nada-10-saziv": {
    "name": "Murganić, Nada",
    "route": "hrvatski-sabor",
@@ -1970,6 +2920,16 @@
    "bytes": 5038,
    "sitting": true
   },
+  "nincevic-lesandric-ivana-9-saziv": {
+   "name": "Ninčević-Lesandrić, Ivana",
+   "route": "hrvatski-sabor",
+   "file": "a3c703fc416f6474.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/nincevic-lesandric%2C%20ivana.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/nincevic-lesandric-ivana-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4311,
+   "sitting": true
+  },
   "novak-dubravka-11-saziv": {
    "name": "Novak, Dubravka",
    "route": "hrvatski-sabor",
@@ -1998,6 +2958,26 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/opacak-bilic-marina-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4167,
+   "sitting": true
+  },
+  "opacic-milanka-9-saziv": {
+   "name": "Opačić, Milanka",
+   "route": "hrvatski-sabor",
+   "file": "951ed72f83a2b384.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/opacic%2C%20milanka.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/opacic-milanka-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3593,
+   "sitting": true
+  },
+  "orepic-vlaho-9-saziv": {
+   "name": "Orepić, Vlaho",
+   "route": "hrvatski-sabor",
+   "file": "6bcd9793e3f727a2.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Orepic%2C%2BVlaho.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/orepic-vlaho-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4134,
    "sitting": true
   },
   "oreskovic-dalija-10-saziv": {
@@ -2040,6 +3020,16 @@
    "bytes": 7754,
    "sitting": true
   },
+  "ostojic-ranko-9-saziv": {
+   "name": "Ostojić, Ranko",
+   "route": "hrvatski-sabor",
+   "file": "c0eed9c2c1e2f11d.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/ostojic%2C%20ranko.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/ostojic-ranko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4082,
+   "sitting": true
+  },
   "ostrogovic-josip-11-saziv": {
    "name": "Ostrogović, Josip",
    "route": "hrvatski-sabor",
@@ -2048,6 +3038,26 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/ostrogovic-josip-11-saziv",
    "fetched": "2026-10-22",
    "bytes": 8017,
+   "sitting": true
+  },
+  "panenic-tomislav-9-saziv": {
+   "name": "Panenić, Tomislav",
+   "route": "hrvatski-sabor",
+   "file": "11d93d32fad6ef13.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/panenic%2C%20tomislav.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/panenic-tomislav-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4224,
+   "sitting": true
+  },
+  "paric-darko-9-saziv": {
+   "name": "Parić, Darko",
+   "route": "hrvatski-sabor",
+   "file": "33bf3649d2a2f050.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/paric%2C%20darko.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/paric-darko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4094,
    "sitting": true
   },
   "paus-dalibor-11-saziv": {
@@ -2140,6 +3150,26 @@
    "bytes": 4072,
    "sitting": true
   },
+  "peric-grozdana-9-saziv": {
+   "name": "Perić, Grozdana",
+   "route": "hrvatski-sabor",
+   "file": "48271db714b62088.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/peric%2C%20grozdana.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/peric-grozdana-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4273,
+   "sitting": true
+  },
+  "pernar-ivan-9-saziv": {
+   "name": "Pernar, Ivan",
+   "route": "hrvatski-sabor",
+   "file": "0f41345fc7eb43ca.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/pernar%2C%20ivan.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/pernar-ivan-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3903,
+   "sitting": true
+  },
   "peternel-igor-11-saziv": {
    "name": "Peternel, Igor",
    "route": "hrvatski-sabor",
@@ -2148,6 +3178,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/peternel-igor-11-saziv",
    "fetched": "2026-10-22",
    "bytes": 4569,
+   "sitting": true
+  },
+  "petin-ana-marija-9-saziv": {
+   "name": "Petin, Ana-Marija",
+   "route": "hrvatski-sabor",
+   "file": "0217a3d4a66a6e1a.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/petin%2C%20ana-marija.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/petin-ana-marija-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4427,
    "sitting": true
   },
   "petir-marijana-10-saziv": {
@@ -2170,6 +3210,16 @@
    "bytes": 8582,
    "sitting": true
   },
+  "petrijevcanin-vuksanovic-irena-9-saziv": {
+   "name": "Petrijevčanin Vuksanović, Irena",
+   "route": "hrvatski-sabor",
+   "file": "0222df34042edf8d.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/petrijevcanin%20vuksanovic%2C%20irena.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/petrijevcanin-vuksanovic-irena-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4729,
+   "sitting": true
+  },
   "petrov-bozo-10-saziv": {
    "name": "Petrov, Božo",
    "route": "hrvatski-sabor",
@@ -2188,6 +3238,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/petrov-bozo-11-saziv",
    "fetched": "2026-10-22",
    "bytes": 8104,
+   "sitting": true
+  },
+  "petrov-bozo-9-saziv": {
+   "name": "Petrov, Božo",
+   "route": "hrvatski-sabor",
+   "file": "6f65ba995c507707.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/petrov%2C%20bozo.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/petrov-bozo-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4308,
    "sitting": true
   },
   "piletic-marin-11-saziv": {
@@ -2210,6 +3270,16 @@
    "bytes": 7902,
    "sitting": true
   },
+  "plazonic-ante-9-saziv": {
+   "name": "Plazonić, Ante",
+   "route": "hrvatski-sabor",
+   "file": "4817bbebb768b024.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Plazonic_Ante.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/plazonic-ante-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4042,
+   "sitting": true
+  },
   "pocrnic-radosevic-anita-10-saziv": {
    "name": "Pocrnić-Radošević, Anita",
    "route": "hrvatski-sabor",
@@ -2218,6 +3288,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/pocrnic-radosevic-anita-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4657,
+   "sitting": true
+  },
+  "podolnjak-robert-9-saziv": {
+   "name": "Podolnjak, Robert",
+   "route": "hrvatski-sabor",
+   "file": "02eb15e520b5c8ba.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/podolnjak%2C%20robert.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/podolnjak-robert-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3784,
    "sitting": true
   },
   "polovic-drazenka-11-saziv": {
@@ -2240,6 +3320,26 @@
    "bytes": 4413,
    "sitting": true
   },
+  "pranic-ante-9-saziv": {
+   "name": "Pranić, Ante",
+   "route": "hrvatski-sabor",
+   "file": "fd28a41db69654be.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Pranic_Ante.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/pranic-ante-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3923,
+   "sitting": true
+  },
+  "prelec-alen-9-saziv": {
+   "name": "Prelec, Alen",
+   "route": "hrvatski-sabor",
+   "file": "0305d1ce12273122.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/prelec%2C%20alen.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/prelec-alen-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3907,
+   "sitting": true
+  },
   "prkacin-ante-10-saziv": {
    "name": "Prkačin, Ante",
    "route": "hrvatski-sabor",
@@ -2248,6 +3348,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/prkacin-ante-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4341,
+   "sitting": true
+  },
+  "puh-marija-9-saziv": {
+   "name": "Puh, Marija",
+   "route": "hrvatski-sabor",
+   "file": "2bdd61f7ff208986.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/puh%2C%20marija.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/puh-marija-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4267,
    "sitting": true
   },
   "puljak-marijana-10-saziv": {
@@ -2290,6 +3400,16 @@
    "bytes": 7957,
    "sitting": true
   },
+  "pupovac-milorad-9-saziv": {
+   "name": "Pupovac, Milorad",
+   "route": "hrvatski-sabor",
+   "file": "9aefd773ee4ece99.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/pupovac%2C%20milorad.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/pupovac-milorad-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4130,
+   "sitting": true
+  },
   "pusic-dario-11-saziv": {
    "name": "Pušić, Dario",
    "route": "hrvatski-sabor",
@@ -2298,6 +3418,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/pusic-dario-11-saziv",
    "fetched": "2026-10-22",
    "bytes": 8013,
+   "sitting": true
+  },
+  "pusic-vesna-9-saziv": {
+   "name": "Pusić, Vesna",
+   "route": "hrvatski-sabor",
+   "file": "3c8d3d5dc6a1d785.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/pusic%2C%20vesna.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/pusic-vesna-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4448,
    "sitting": true
   },
   "puz-kukuljan-ana-11-saziv": {
@@ -2360,6 +3490,16 @@
    "bytes": 4281,
    "sitting": true
   },
+  "radin-furio-9-saziv": {
+   "name": "Radin, Furio",
+   "route": "hrvatski-sabor",
+   "file": "2f0787c4186ece56.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/radin%2C%20furio.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/radin-furio-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4184,
+   "sitting": true
+  },
   "radojcic-dusica-11-saziv": {
    "name": "Radojčić, Dušica",
    "route": "hrvatski-sabor",
@@ -2388,6 +3528,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/radolovic-sanja-11-saziv",
    "fetched": "2026-10-22",
    "bytes": 8154,
+   "sitting": true
+  },
+  "raguz-zeljko-9-saziv": {
+   "name": "Raguž, Željko",
+   "route": "hrvatski-sabor",
+   "file": "84606ba081ca5c89.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/raguz%2C%20zeljko.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/raguz-zeljko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3957,
    "sitting": true
   },
   "raspudic-nino-10-saziv": {
@@ -2450,6 +3600,16 @@
    "bytes": 7892,
    "sitting": true
   },
+  "reiner-zeljko-9-saziv": {
+   "name": "Reiner, Željko",
+   "route": "hrvatski-sabor",
+   "file": "049119decce7405c.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/reiner%2C%20zeljko.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/reiner-zeljko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3942,
+   "sitting": true
+  },
   "restovic-tonci-11-saziv": {
    "name": "Restović, Tonči",
    "route": "hrvatski-sabor",
@@ -2460,6 +3620,26 @@
    "bytes": 8202,
    "sitting": true
   },
+  "ronko-zdravko-9-saziv": {
+   "name": "Ronko, Zdravko",
+   "route": "hrvatski-sabor",
+   "file": "4153918996e4c0df.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/ronko%2C%20zdravko.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/ronko-zdravko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3829,
+   "sitting": true
+  },
+  "runtic-hrvoje-9-saziv": {
+   "name": "Runtić, Hrvoje",
+   "route": "hrvatski-sabor",
+   "file": "7a041980a2059c23.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/runtic%2C%20hrvoje.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/runtic-hrvoje-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4466,
+   "sitting": true
+  },
   "sabljar-dracevac-renata-10-saziv": {
    "name": "Sabljar-Dračevac, Renata",
    "route": "hrvatski-sabor",
@@ -2468,6 +3648,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/sabljar-dracevac-renata-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4406,
+   "sitting": true
+  },
+  "sabolek-snjezana-9-saziv": {
+   "name": "Sabolek, Snježana",
+   "route": "hrvatski-sabor",
+   "file": "557e4f74a85808ec.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Sabolek%2C%2BSnjezana.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/sabolek-snjezana-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4339,
    "sitting": true
   },
   "sacic-zeljko-10-saziv": {
@@ -2510,6 +3700,26 @@
    "bytes": 7740,
    "sitting": true
   },
+  "sanader-ante-9-saziv": {
+   "name": "Sanader, Ante",
+   "route": "hrvatski-sabor",
+   "file": "746428ff40fa04ac.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/sanader%2C%20ante.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/sanader-ante-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4042,
+   "sitting": true
+  },
+  "sapina-stipo-9-saziv": {
+   "name": "Šapina, Stipo",
+   "route": "hrvatski-sabor",
+   "file": "0c2934690599e63c.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/sapina%2C%2Bstipo.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/sapina-stipo-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4068,
+   "sitting": true
+  },
   "saric-josip-10-saziv": {
    "name": "Šarić, Josip",
    "route": "hrvatski-sabor",
@@ -2540,6 +3750,16 @@
    "bytes": 4503,
    "sitting": true
   },
+  "saucha-tomislav-9-saziv": {
+   "name": "Saucha, Tomislav",
+   "route": "hrvatski-sabor",
+   "file": "40593ba905e898c8.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/saucha%2C%20tomislav.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/saucha-tomislav-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3896,
+   "sitting": true
+  },
   "selak-raspudic-marija-10-saziv": {
    "name": "Selak Raspudić, Marija",
    "route": "hrvatski-sabor",
@@ -2558,6 +3778,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/selak-raspudic-marija-11-saziv",
    "fetched": "2026-10-22",
    "bytes": 8476,
+   "sitting": true
+  },
+  "simic-marko-9-saziv": {
+   "name": "Šimić, Marko",
+   "route": "hrvatski-sabor",
+   "file": "f902d7e0978ccbf6.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/simic%2C%20marko.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/simic-marko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4143,
    "sitting": true
   },
   "simicevic-rade-10-saziv": {
@@ -2600,6 +3830,36 @@
    "bytes": 4819,
    "sitting": true
   },
+  "sipic-ivan-9-saziv": {
+   "name": "Šipić, Ivan",
+   "route": "hrvatski-sabor",
+   "file": "211309484ae71b6d.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/sipic%2C%20ivan.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/sipic-ivan-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 2846,
+   "sitting": true
+  },
+  "skibola-marin-9-saziv": {
+   "name": "Škibola, Marin",
+   "route": "hrvatski-sabor",
+   "file": "3c485ea1b2a29736.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/skibola%2C%20marin.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/skibola-marin-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3990,
+   "sitting": true
+  },
+  "skoric-petar-9-saziv": {
+   "name": "Škorić, Petar",
+   "route": "hrvatski-sabor",
+   "file": "e02dc9793c00db82.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/skoric%2C%20petar.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/skoric-petar-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3857,
+   "sitting": true
+  },
   "skoro-miroslav-10-saziv": {
    "name": "Škoro, Miroslav",
    "route": "hrvatski-sabor",
@@ -2608,6 +3868,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/skoro-miroslav-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4668,
+   "sitting": true
+  },
+  "sladoljev-marko-9-saziv": {
+   "name": "Sladoljev, Marko",
+   "route": "hrvatski-sabor",
+   "file": "4ba12c20cf9ce87d.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/sladoljev%2C%20marko.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/sladoljev-marko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4080,
    "sitting": true
   },
   "sobota-darko-10-saziv": {
@@ -2640,6 +3910,16 @@
    "bytes": 8186,
    "sitting": true
   },
+  "sponza-giovanni-9-saziv": {
+   "name": "Sponza, Giovanni",
+   "route": "hrvatski-sabor",
+   "file": "ce4fa2e46ad0c237.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/sponza%2C%20giovanni.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/sponza-giovanni-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3907,
+   "sitting": true
+  },
   "srpak-drazen-10-saziv": {
    "name": "Srpak, Dražen",
    "route": "hrvatski-sabor",
@@ -2650,6 +3930,26 @@
    "bytes": 4566,
    "sitting": true
   },
+  "srpak-drazen-9-saziv": {
+   "name": "Srpak, Dražen",
+   "route": "hrvatski-sabor",
+   "file": "c647288dec7edb56.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Srpak_Drazen_9.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/srpak-drazen-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4316,
+   "sitting": true
+  },
+  "stazic-nenad-9-saziv": {
+   "name": "Stazić, Nenad",
+   "route": "hrvatski-sabor",
+   "file": "83bbd9efcb2bba46.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/stazic%2C%20nenad.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/stazic-nenad-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4101,
+   "sitting": true
+  },
   "stier-davor-ivo-10-saziv": {
    "name": "Stier, Davor Ivo",
    "route": "hrvatski-sabor",
@@ -2658,6 +3958,36 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/stier-davor-ivo-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4541,
+   "sitting": true
+  },
+  "stier-davor-ivo-9-saziv": {
+   "name": "Stier, Davor Ivo",
+   "route": "hrvatski-sabor",
+   "file": "33ef913464e707a8.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/stier%2C%2Bdavor%2Bivo.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/stier-davor-ivo-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4201,
+   "sitting": true
+  },
+  "strenja-ines-9-saziv": {
+   "name": "Strenja, Ines",
+   "route": "hrvatski-sabor",
+   "file": "7b42286f53485702.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/ines-strenja%209s.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/strenja-ines-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4468,
+   "sitting": true
+  },
+  "stricak-andelko-9-saziv": {
+   "name": "Stričak, Anđelko",
+   "route": "hrvatski-sabor",
+   "file": "7b6fca87ac142713.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/stricak%2C%20andjelko.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/stricak-andelko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4013,
    "sitting": true
   },
   "stromar-predrag-10-saziv": {
@@ -2680,6 +4010,16 @@
    "bytes": 8002,
    "sitting": true
   },
+  "suker-ivan-9-saziv": {
+   "name": "Šuker, Ivan",
+   "route": "hrvatski-sabor",
+   "file": "41509b45eea93ce4.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/suker%2Bivan_3.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/suker-ivan-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3841,
+   "sitting": true
+  },
   "suta-tomislav-11-saziv": {
    "name": "Šuta, Tomislav",
    "route": "hrvatski-sabor",
@@ -2688,6 +4028,36 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/suta-tomislav-11-saziv",
    "fetched": "2026-10-22",
    "bytes": 8197,
+   "sitting": true
+  },
+  "tolusic-tomislav-9-saziv": {
+   "name": "Tolušić, Tomislav",
+   "route": "hrvatski-sabor",
+   "file": "f33c23e432297446.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Tolusic%2C%2BTomislav.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/tolusic-tomislav-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3864,
+   "sitting": true
+  },
+  "tomic-damir-9-saziv": {
+   "name": "Tomić, Damir",
+   "route": "hrvatski-sabor",
+   "file": "1bf82c3b42d8b7db.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/tomic%2C%20damir.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/tomic-damir-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3869,
+   "sitting": true
+  },
+  "topolko-bernarda-9-saziv": {
+   "name": "Topolko, Bernarda",
+   "route": "hrvatski-sabor",
+   "file": "2467e1f786186f73.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/topolko%2C%20bernarda.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/topolko-bernarda-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4328,
    "sitting": true
   },
   "totgergeli-miro-10-saziv": {
@@ -2708,6 +4078,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/totgergeli-miro-11-saziv",
    "fetched": "2026-10-22",
    "bytes": 7962,
+   "sitting": true
+  },
+  "totgergeli-miro-9-saziv": {
+   "name": "Totgergeli, Miro",
+   "route": "hrvatski-sabor",
+   "file": "f8c1c9b6fb55f9ca.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/totgergeli%2C%20miro.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/totgergeli-miro-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4022,
    "sitting": true
   },
   "tramisak-natasa-10-saziv": {
@@ -2740,6 +4120,26 @@
    "bytes": 7888,
    "sitting": true
   },
+  "tudman-miroslav-9-saziv": {
+   "name": "Tuđman, Miroslav",
+   "route": "hrvatski-sabor",
+   "file": "67a2aa701c1759b3.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/tudjman%2C%20miroslav.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/tudman-miroslav-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3745,
+   "sitting": true
+  },
+  "turina-duric-nada-9-saziv": {
+   "name": "Turina-Đurić, Nada",
+   "route": "hrvatski-sabor",
+   "file": "e9d00a4feeba1dca.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/turina%20djuric%2C%20nada.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/turina-duric-nada-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4533,
+   "sitting": true
+  },
   "turk-zeljko-11-saziv": {
    "name": "Turk, Željko",
    "route": "hrvatski-sabor",
@@ -2760,6 +4160,16 @@
    "bytes": 4595,
    "sitting": true
   },
+  "tusek-zarko-9-saziv": {
+   "name": "Tušek, Žarko",
+   "route": "hrvatski-sabor",
+   "file": "044e57824de982e1.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/tusek%2C%20zarko.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/tusek-zarko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4047,
+   "sitting": true
+  },
   "udovic-sanja-10-saziv": {
    "name": "Udović, Sanja",
    "route": "hrvatski-sabor",
@@ -2768,6 +4178,36 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/udovic-sanja-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4320,
+   "sitting": true
+  },
+  "varda-kazimir-9-saziv": {
+   "name": "Varda, Kažimir",
+   "route": "hrvatski-sabor",
+   "file": "c764166b25c63299.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/varda%2C%20kazimir.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/varda-kazimir-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4162,
+   "sitting": true
+  },
+  "varga-sinisa-9-saziv": {
+   "name": "Varga, Siniša",
+   "route": "hrvatski-sabor",
+   "file": "0f970129d1535377.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/varga%2C%20sinisa.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/varga-sinisa-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4083,
+   "sitting": true
+  },
+  "vesligaj-marko-9-saziv": {
+   "name": "Vešligaj, Marko",
+   "route": "hrvatski-sabor",
+   "file": "b24f55cdf0d9a3c6.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/vesligaj%2C%20marko.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/vesligaj-marko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4086,
    "sitting": true
   },
   "vidovic-davorko-10-saziv": {
@@ -2790,6 +4230,16 @@
    "bytes": 4798,
    "sitting": true
   },
+  "vidovic-franko-9-saziv": {
+   "name": "Vidović, Franko",
+   "route": "hrvatski-sabor",
+   "file": "6aed68d7646c3ec5.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/vidovic_franko.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/vidovic-franko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4457,
+   "sitting": true
+  },
   "vidovic-kristo-karolina-10-saziv": {
    "name": "Vidović Krišto, Karolina",
    "route": "hrvatski-sabor",
@@ -2808,6 +4258,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/vidovic-radoje-10-saziv",
    "fetched": "2026-11-15",
    "bytes": 4422,
+   "sitting": true
+  },
+  "vlaovic-davor-9-saziv": {
+   "name": "Vlaović, Davor",
+   "route": "hrvatski-sabor",
+   "file": "8a9b9aaf442d0d7b.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/vlaovic%2C%20davor.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/vlaovic-davor-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4082,
    "sitting": true
   },
   "vlasic-iljkic-martina-10-saziv": {
@@ -2860,6 +4320,16 @@
    "bytes": 4444,
    "sitting": true
   },
+  "vucelic-damjan-9-saziv": {
+   "name": "Vucelić, Damjan",
+   "route": "hrvatski-sabor",
+   "file": "be7f2c78dc1a87fb.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Vucelic%2C%2BDamjan.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/vucelic-damjan-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3886,
+   "sitting": true
+  },
   "vucemilovic-vesna-10-saziv": {
    "name": "Vučemilović, Vesna",
    "route": "hrvatski-sabor",
@@ -2878,6 +4348,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/vucemilovic-vesna-11-saziv",
    "fetched": "2026-10-22",
    "bytes": 7818,
+   "sitting": true
+  },
+  "vucetic-marko-9-saziv": {
+   "name": "Vučetić, Marko",
+   "route": "hrvatski-sabor",
+   "file": "7f8b4ef6969b5885.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/vucetic%2C%20marko.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/vucetic-marko-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 4296,
    "sitting": true
   },
   "vukas-niksa-10-saziv": {
@@ -2930,6 +4410,16 @@
    "bytes": 4666,
    "sitting": true
   },
+  "zagar-tomislav-9-saziv": {
+   "name": "Žagar, Tomislav",
+   "route": "hrvatski-sabor",
+   "file": "166bd8c2c9893e0d.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/zagar%2C%20tomislav.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/zagar-tomislav-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3968,
+   "sitting": true
+  },
   "zekanovic-hrvoje-10-saziv": {
    "name": "Zekanović, Hrvoje",
    "route": "hrvatski-sabor",
@@ -2948,6 +4438,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/zekanovic-hrvoje-11-saziv",
    "fetched": "2026-10-22",
    "bytes": 7889,
+   "sitting": true
+  },
+  "zekanovic-hrvoje-9-saziv": {
+   "name": "Zekanović, Hrvoje",
+   "route": "hrvatski-sabor",
+   "file": "fbb00f4513a61816.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/zekanovic%2C%20hrvoje.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/zekanovic-hrvoje-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3716,
    "sitting": true
   },
   "zelic-ivo-11-saziv": {
@@ -2988,6 +4488,16 @@
    "page_url": "https://www.sabor.hr/hr/zastupnici/zmajlovic-mihael-11-saziv",
    "fetched": "2026-10-22",
    "bytes": 7763,
+   "sitting": true
+  },
+  "zmajlovic-mihael-9-saziv": {
+   "name": "Zmajlović, Mihael",
+   "route": "hrvatski-sabor",
+   "file": "ad1b229f4de5c1ec.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/zmajlovic%2C%20mihael.jpg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/zmajlovic-mihael-9-saziv",
+   "fetched": "2026-11-17",
+   "bytes": 3925,
    "sitting": true
   },
   "zurovec-dario-10-saziv": {
