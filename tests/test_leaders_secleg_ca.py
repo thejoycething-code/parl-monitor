@@ -54,8 +54,8 @@ class Refuses:
     get_json = get_bytes = get_text
 
 
-class RegsNeverAskedTests(unittest.TestCase):
-    def test_the_gazette_is_read_and_parl_ca_is_never_asked(self):
+class RegsTests(unittest.TestCase):
+    def test_the_gazette_is_read_and_a_refused_parl_ca_is_a_gap(self):
         conn = store()
         conn.execute("CREATE TABLE IF NOT EXISTS ca_gazette_items (item_key TEXT PRIMARY KEY, issue_key TEXT, "
                      "part INTEGER, date TEXT, section TEXT, department TEXT, title TEXT, url TEXT, kind TEXT, "
@@ -66,10 +66,20 @@ class RegsNeverAskedTests(unittest.TestCase):
                      "areas, matched_terms, tier) VALUES ('k1', 'i1', 2, '2026-10-07', 'Regulations', "
                      "'Regulations Amending the Medical Assistance in Dying Regulations', 'https://gazette.gc.ca/x', "
                      "'SOR/2026-195', '[2]', '[]', 1)")
-        self.assertTrue(sl_ca.REGS_BLOCKED)
-        got = sl_ca.read(conn, Refuses(), TODAY, QUIET)
+        from src.http import FetchError
+
+        class Forbidden:
+            def get_text(self, url, feed, slug, **k):
+                raise FetchError(url, feed, slug, 1, Exception("HTTP Error 403: Forbidden"))
+        got = sl_ca.read(conn, Forbidden(), TODAY, QUIET)
         self.assertEqual([i["inst_id"] for i in got.instruments], ["p2:SOR/2026-195"])
-        self.assertEqual(got.gaps, [sl_ca.REGS_BLOCKED])
+        self.assertTrue(got.gaps)           # the minutes were asked, refused: a gap, never fatal
+        blocked, sl_ca.REGS_BLOCKED = sl_ca.REGS_BLOCKED, "parl.ca refuses us"
+        try:
+            got = sl_ca.read(conn, Refuses(), TODAY, QUIET)
+            self.assertEqual(got.gaps, ["parl.ca refuses us"])
+        finally:
+            sl_ca.REGS_BLOCKED = blocked
         self.assertIn("Statutory Instruments Act, s. 19", sl_ca.PROCEDURE)
 
 

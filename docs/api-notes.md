@@ -1878,3 +1878,31 @@ untrimmed) and the XML reader saw "no total". Asked with
 (probed from the Mini). Every open-data request now sends
 `pq_answers_be.OD_ACCEPT`, and a JSON reply is recorded as a gap. A plain
 curl (`*/*`) gets XML, which is why the 13 November probes did not show it.
+
+## Canada: the House answers the Mini; the division list moved (17 November 2026)
+
+A report on 17 November 2026 that www.ourcommons.ca and www.parl.ca refused
+the Mac Mini since 16 November was checked and is NOT so. From the Mini
+(31.51.160.193) and the MacBook Air (another address) both robots.txt files
+answered 200 that evening (ourcommons: Kestrel; parl.ca: IIS; no WAF or CDN
+headers), and the Mini's logs hold no House 403 after 27 October 2026 (the
+block of 21 October ran to 27 October in the logs). That day's ca-weekly read
+191 divisions, Hansard and the committees with no House refusal, and
+tools/ca_openparliament.py stood down ("the House answered today").
+
+Read from a GitHub runner that day with the repo's UA (probe-hosts.yml, runs
+44154226507, 44154678989, 44154959257, 44155213053): the LEGISinfo bills
+list answers 200, and `www.ourcommons.ca/Members/en/votes/xml` with NO query
+answers 200 (current session, divisions to 16 November), while
+`/Members/en/votes/xml?parlSession=45-1` (either case of "members") and
+`/Members/en/votes?parlSession=45-1` answered 302 to
+`/ErrorPage/Default.aspx?...StatusCode=404`. The votes page's own Export link
+is the bare `/members/en/votes/xml`, so tools/ca_rollcalls.divisions_url()
+reads that for the current session. The same weekly met ErrorPage redirects
+on /Members/en and one SECU minutes page in the morning; /Members/en
+answered GitHub 200 in the evening.
+
+src/secondary_leg_sources/ca.REGS_BLOCKED is cleared: the Scrutiny of
+Regulations committee's minutes on www.parl.ca are asked again. The daily
+vote briefs fall back to openparliament.ca (src/vote_brief_sources.CA) only
+if the House refuses the division list, as the weekly does.

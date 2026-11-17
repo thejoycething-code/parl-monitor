@@ -75,10 +75,10 @@ from src.http import FetchError
 CC = "ca"
 PROCEDURE = ("Canada Gazette Part I comment period; permanent referral to the Standing Joint "
              "Committee for the Scrutiny of Regulations (Statutory Instruments Act, s. 19)")
-# The House's hosts refuse us (see THE MINUTES ARE NEVER ASKED above); None
-# the day they answer again.
-REGS_BLOCKED = ("www.parl.ca refuses our address (403 since 21 October 2026), so the Scrutiny of "
-                "Regulations committee's minutes are not asked for; no committee step is recorded")
+# None: www.parl.ca answers the Mini again (200 on 17 November 2026; its last
+# 403 in the Mini's logs was 27 October), so the minutes are asked again.
+# Set it back to a reason string if the House refuses us for weeks.
+REGS_BLOCKED = None
 SESSION = ("45", "1")
 REGS_MEETINGS = "https://www.parl.ca/Committees/en/REGS/Meetings?parl={0}&session={1}"
 REGS_MINUTES = "https://www.parl.ca/DocumentViewer/en/{0}-{1}/REGS/meeting-{2}/minutes"

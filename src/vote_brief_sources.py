@@ -110,6 +110,7 @@ import json
 import os
 import re
 import sys
+import sqlite3
 import urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -650,15 +651,23 @@ class CA:
     position payloads the brief cites are archived."""
 
     @staticmethod
-    def collect(conn, client, since, today, log=print):
+    def collect(conn, client, since, today, log=print, parents_dir=None):
         import ca_rollcalls as car
         from src import filter as filt
         session = car.CURRENT_SESSION
         tax = filt.load_taxonomy(car.TAXONOMY)
         wl = filt.load_watchlist(car.WATCHLIST)
         import xml.etree.ElementTree as ET
-        text = client.get_text(car.DIVISIONS.format(session), car.FEED,
-                               "brief-divisions-" + session, archive=False)
+        try:
+            text = client.get_text(car.divisions_url(session), car.FEED,
+                                   "brief-divisions-" + session, archive=False)
+        except FetchError as exc:
+            if not CA.refused(exc):
+                raise
+            log("ca: the House refused the division list ({0}); reading openparliament.ca "
+                "instead".format(str(exc)[:100]))
+            return CA.collect_openparliament(conn, client, since, today, tax, wl, log=log,
+                                            parents_dir=parents_dir)
         try:
             rows = car.parse_divisions(text)
         except ET.ParseError as exc:
@@ -676,17 +685,104 @@ class CA:
                                                                      session))
         return n
 
+    # THE HOUSE'S FALLBACK, openparliament.ca (17 November 2026: Chris, "Try
+    # and solve with workarounds first", when www.ourcommons.ca refused the
+    # Mini again from 16 November). The same fallback the weekly has used
+    # since 22 October 2026 (tools/ca_openparliament.py, Chris's approval
+    # that day; its API host a documented API in src/robots_guard), read
+    # only when the House refuses the division list: a 401/403/429 or the
+    # host closed by the breaker. The new divisions since `since` (one or two
+    # requests) and the ballots of those the brief would send. Each
+    # politician's House PersonId and party come from
+    # data/vote-briefs/ca-parents.json, which the weekly's brief step writes
+    # from ca_openparl_politicians, so a ballot read asks nothing more; a
+    # politician the weekly has not met is looked up once
+    # (/politicians/<slug>/). Without that file the ballots wait for the
+    # weekly. Every row carries source='openparliament'.
+
+    @staticmethod
+    def refused(exc):
+        from src.http import refusal_status
+        return bool(getattr(exc, "host_skipped", False) or refusal_status(exc))
+
+    @staticmethod
+    def export(conn):
+        """ca-parents.json: {"politicians": {slug: [person_id, party,
+        {membership url: party}]}} from ca_openparl_politicians."""
+        out = {}
+        try:
+            rows = conn.execute("SELECT slug, person_id, party, memberships FROM "
+                                "ca_openparl_politicians WHERE person_id IS NOT NULL").fetchall()
+        except sqlite3.Error:
+            rows = []
+        for slug, pid, party, ships in rows:
+            try:
+                ships = json.loads(ships or "{}") or {}
+            except ValueError:
+                ships = {}
+            out[slug] = [pid, party, ships]
+        return {"politicians": out}
+
+    @staticmethod
+    def seed(conn, parents, today):
+        import ca_openparliament as op
+        n = 0
+        for slug, (pid, party, ships) in ((parents or {}).get("politicians") or {}).items():
+            op.remember(conn, slug, pid, today, party=party, memberships=ships or {})
+            n += 1
+        conn.commit()
+        return n
+
+    @staticmethod
+    def collect_openparliament(conn, client, since, today, tax, wl, log=print, parents_dir=None):
+        import ca_openparliament as op
+        import ca_rollcalls as car
+        _throttle(client, op.API_HOST, op.THROTTLE_S)
+        session = car.CURRENT_SESSION
+        parl, sess = car.parse_session(session)
+        known = CA.seed(conn, load_parents("ca", parents_dir), today)
+        if not known:
+            log("  [gap] ca: no {0}; positions wait for the weekly".format(
+                os.path.relpath(parents_path("ca", parents_dir))))
+        rows = op.paged(client, "/votes/", {"session": session, "date__gte": since, "limit": 500},
+                        "brief-votes-" + session)
+        n = 0
+        for v in sorted(rows, key=lambda x: int(x.get("number") or 0)):
+            d = op.division_from_api(v)
+            if (d["parliament"], d["session"]) != (parl, sess) or (d["date"] or "")[:10] < since:
+                continue
+            res = car.classify_division(tax, wl, d["subject"], parl, sess, d["bill_number"])
+            key = car.store_division(conn, d, res, today)
+            conn.execute("UPDATE ca_divisions SET source=? WHERE division_key=?", (op.SOURCE, key))
+            n += 1
+        conn.commit()
+        log("ca: {0} House division(s) since {1} from openparliament.ca ({2} listed)".format(
+            n, since, len(rows)))
+        return n
+
     @staticmethod
     def positions(conn, client, today, log=print, keys=None):
         import ca_rollcalls as car
         watched = _watch("ca")
         todo = [r for r in conn.execute(
-            "SELECT division_key, parliament, session, number, areas, bill_number FROM "
+            "SELECT division_key, parliament, session, number, areas, bill_number, source FROM "
             "ca_divisions WHERE chamber = 'commons' AND positions_fetched = 0").fetchall()
             if _wanted(keys, r[0], r[4], r[5] and "{0}-{1}/{2}".format(r[1], r[2], r[5])
                        in watched)]
         done = 0
-        for key, parl, sess, number, _a, _b in todo:
+        import ca_openparliament as op
+        fallback = [r[:5] for r in todo if r[6] == op.SOURCE]
+        if fallback and not conn.execute("SELECT 1 FROM ca_openparl_politicians LIMIT 1").fetchone():
+            # No map of politicians yet: each ballot would cost a lookup, some
+            # 340 a division a second apart. Left for the weekly instead.
+            log("  [gap] ca: {0} division(s) left without positions until the weekly writes "
+                "ca-parents.json".format(len(fallback)))
+            fallback = []
+        if fallback:
+            got, _gaps = op.fetch_ballots(conn, client, today, fallback, log=log)
+            done += got
+        todo = [r for r in todo if r[6] != op.SOURCE]
+        for key, parl, sess, number, _a, _b, _s in todo:
             try:
                 text = client.get_text(car.DIVISION.format(parl, sess, number), car.FEED,
                                        "brief-division-{0}".format(key))

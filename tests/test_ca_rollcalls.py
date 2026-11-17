@@ -90,7 +90,7 @@ class FakeClient:
         self.detail_calls = []
 
     def get_text(self, url, feed, slug, archive=True):
-        if "parlSession=" in url:
+        if "parlSession=" in url or url == car.DIVISIONS_CURRENT:
             return self.divisions
         if url.endswith("/xml"):
             self.detail_calls.append(url)

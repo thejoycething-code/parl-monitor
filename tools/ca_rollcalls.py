@@ -58,7 +58,15 @@ FEED = "ca-rollcalls"
 CURRENT_SESSION = "45-1"
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
 WATCHLIST = os.path.join(ROOT, "config", "watchlist-ca.yaml")
+# THE DIVISION LIST'S ADDRESS MOVED (17 November 2026). The House's votes page
+# now offers its export at /Members/en/votes/xml with no query, for the
+# current session only, and ?parlSession=P-S answers 302 to its 404 page
+# (/ErrorPage/, which robots.txt disallows) from every network: read from a
+# GitHub runner that day, with this UA. divisions_url() gives the bare export
+# for CURRENT_SESSION and keeps the old form for an earlier session, which
+# the House may no longer serve (a backfill then records a gap).
 DIVISIONS = "https://www.ourcommons.ca/Members/en/votes/xml?parlSession={0}"
+DIVISIONS_CURRENT = "https://www.ourcommons.ca/Members/en/votes/xml"
 DIVISION = "https://www.ourcommons.ca/Members/en/votes/{0}/{1}/{2}/xml"
 BILLS = "https://www.parl.ca/legisinfo/en/bills/json?parlsession={0}"
 # The LIST leaves every sponsor field empty (SponsorPersonName is " " for all
@@ -203,6 +211,11 @@ def _gap(conn, today, detail):
                  "VALUES (?,?,?)", (today, FEED, detail))
 
 
+def divisions_url(session):
+    """The House's division list for `session` (see DIVISIONS_CURRENT)."""
+    return DIVISIONS_CURRENT if session == CURRENT_SESSION else DIVISIONS.format(session)
+
+
 def pull_divisions(conn, client, today, session=CURRENT_SESSION, tax=None,
                    wl=None, log=print, limit=None, budget=None,
                    all_positions=False):
@@ -212,8 +225,11 @@ def pull_divisions(conn, client, today, session=CURRENT_SESSION, tax=None,
     tax = tax if tax is not None else filt.load_taxonomy(TAXONOMY)
     wl = wl if wl is not None else filt.load_watchlist(WATCHLIST)
     parl, sess = parse_session(session)
-    rows = parse_divisions(client.get_text(DIVISIONS.format(session), FEED,
+    rows = parse_divisions(client.get_text(divisions_url(session), FEED,
                                            "divisions-" + session, archive=False))
+    # The bare export is the House's current session; a row of any other is
+    # never stored under this one.
+    rows = [d for d in rows if (d["parliament"], d["session"]) == (parl, sess)]
     ours = 0
     for d in rows:
         res = classify_division(tax, wl, d["subject"], d["parliament"],
@@ -457,7 +473,7 @@ def main():
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"))
     today = datetime.date.today().isoformat()
     if args.dry_run:
-        rows = parse_divisions(client.get_text(DIVISIONS.format(args.session), FEED,
+        rows = parse_divisions(client.get_text(divisions_url(args.session), FEED,
                                                "divisions-" + args.session, archive=False))
         bills = client.get_json(BILLS.format(args.session), FEED,
                                 "bills-" + args.session, archive=False) or []
