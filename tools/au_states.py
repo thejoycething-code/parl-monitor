@@ -312,6 +312,10 @@ def bill_name(title):
 def _gap(conn, today, detail):
     conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)",
                  (today, FEED, detail))
+    # Committed at once: a gap is noted between requests, inside the
+    # collectors' loops, and must not hold the write lock across the next one
+    # (src/write_hold_scan.py; the parallel history backfill shares the store).
+    conn.commit()
     print("  [gap] " + detail)
 
 
@@ -868,6 +872,7 @@ def pull_nsw(conn, client, today, tax, budget, years=None):
         ours += o
         conn.commit()
     unnamed = resolve_nsw_named_votes(conn)
+    conn.commit()    # before the fragments' requests
     if unnamed:
         print("  NSW: {0} vote(s) name a member no sitting day has numbered yet "
               "(kept under the name; resolved as more days are read)".format(unnamed))
@@ -1088,6 +1093,7 @@ def pull_qld(conn, client, today, tax):
     ours = sum(on_our_ground(store_bill(conn, tax, b, today, seed_b)[0]) for b in bills)
     for a in acts:
         store_act(conn, tax, a, today, seed_a)
+    conn.commit()    # before the third-reading prints' requests
     # Bills as passed (the register's third-reading print, published when the
     # Assembly amended a bill): passage dated before the Act appears.
     for y in (year - 1, year):
@@ -1167,6 +1173,7 @@ def pull_sa(conn, client, today, tax):
         _gap(conn, today, "South Australia bills and motions: {0}".format(_cause(e)))
         items, gaps = [], gaps + 1
     ours = sum(on_our_ground(store_bill(conn, tax, b, today, seed)[0]) for b in items)
+    conn.commit()    # before the members' request
     members = 0
     try:
         for m in client.get_json(SA_API + "GetMembersforSession?sessionId={0}".format(
@@ -1284,6 +1291,7 @@ def pull_tas(conn, client, today, tax):
             gaps += 1
     ours = sum(on_our_ground(store_bill(conn, tax, b, today, seed)[0]) for b in bills)
     _read(conn, "tas-bills", today, len(bills), "ok" if bills else "empty")
+    conn.commit()    # before the Acts feed's requests
     n_acts, _o, g = pull_acts_feed(conn, client, today, tax, "tas", TAS_ACTS, parse_tas_acts, "tas-acts")
     gaps += g
     settled = settle_acts(conn, "tas", today)
@@ -1725,6 +1733,7 @@ def pull_tas_votes(conn, client, today, tax, budget):
             if not url:
                 if date < give_up:   # that House did not sit, or never published the day
                     _mark_day(conn, "tas", date, chamber, None, today, 0)
+                    conn.commit()    # before the next House's request
                 continue
             try:
                 divs = votes.parse_tas(votes.docx_body(client.get_bytes(url, FEED, "tas-{0}-{1}".format(
@@ -2170,6 +2179,7 @@ def run(conn, client, today, tax, budget, wanted, nsw_years_=None):
         except RobotsRefused as e:
             _gap(conn, today, "{0}: {1}".format(src, e.reason))
             g = 1
+        conn.commit()    # each source's writes, before the next source's requests
         gaps += g
     return gaps
 
