@@ -771,6 +771,20 @@ def nt_name(raw):
     return got
 
 
+NT_CELL_SPLIT = re.compile(r"(?<=\S)\s*(?=(?:Mrs|Miss|Mr|Ms|Mx|Dr|Prof)(?:\s|[A-Z]))|\s+(?=[A-Z]\s[A-Z][a-z])")
+
+
+def nt_cells(line):
+    """A line of the name grid as names: columns split on wide gaps, then a
+    cell where two names ran together ('Mr Charls Mr Edgington',
+    'Dr Rahman MrYan', 'Mr Brown J Davis') split before each honorific or
+    bare initial."""
+    out = []
+    for cell in re.split(r"\s{2,}", line.strip()):
+        out += [c for c in NT_CELL_SPLIT.split(cell) if c.strip()]
+    return out
+
+
 def _nt_lines(text):
     """The day's lines without the running heads and page numbers."""
     return [ln for ln in (text or "").replace("\f", "\n").split("\n") if not NT_RUNNING.match(ln)]
@@ -784,6 +798,9 @@ def _nt_heading(lines, i):
         if not m:
             continue
         title = m.group(2).strip()
+        letters = re.findall(r"[A-Za-z]", title)
+        if not letters or sum(c.isupper() for c in letters) < 0.8 * len(letters):
+            continue   # a numbered paper or question in a list, not an item of business
         for nxt in lines[j + 1:j + 3]:
             s = nxt.strip()
             letters = re.findall(r"[A-Za-z]", s)
@@ -818,7 +835,7 @@ def parse_nt_minutes(text):
             continue
         d = {"heading": _nt_heading(lines, i), "question": _nt_question(lines, i), "result": None,
              "ayes": None, "noes": None, "pairs": 0, "votes": []}
-        side = None
+        side, carry = None, None
         for ln in lines[i + 1:i + 80]:
             m = NT_SIDE.match(ln)
             if m:
@@ -835,7 +852,12 @@ def parse_nt_minutes(text):
                 continue
             if side is None or NT_DIVIDED.search(ln):
                 break
-            cells = [c for c in re.split(r"\s{2,}", ln.strip()) if c]
+            cells = nt_cells(ln)
+            if carry:
+                cells[0] = carry + " " + cells[0]
+                carry = None
+            if cells and re.fullmatch(r"(?:Mrs|Miss|Mr|Ms|Mx|Dr|Prof)", cells[-1].strip()):
+                carry = cells.pop().strip()   # 'Mr' at a line's end, the name on the next
             names = [nt_name(c) for c in cells]
             if not all(names):
                 if d["votes"]:

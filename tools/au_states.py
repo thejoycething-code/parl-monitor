@@ -247,7 +247,10 @@ NT_TS_SITEMAP = NT_TS + "/sitemap.txt.gz"
 NT_TS_RECORD = NT_TS + "/api/full_record?handle=10070/{0}"
 NT_TS_ITEM = NT_TS + "/10070/{0}"
 NT_TS_FLOOR = 970000           # about the 15th Assembly's first sitting (August 2024)
-NT_TS_PAGES = (3, 40)          # a day's Minutes run 5 to 15 pages; photos have 1, Debates 50+
+NT_TS_PAGES = (2, 60)          # a day's Minutes run 2 to 40 pages; photos have 1
+# 17 November 2026: the first pass (3 to 40 pages) found 53 of the 69
+# meetings' Minutes; short days run 2 pages.
+NT_REREAD_BEFORE = None        # --nt-reread-before: read again Minutes read before this date
 NT_TS_RECORDS_PER_RUN = 400    # full_record calls, newest handles first
 NT_VOTES_PER_RUN = 12          # sitting days' Minutes read
 
@@ -1939,6 +1942,19 @@ def pull_nt_votes(conn, client, today, tax, budget):
     sitting day's Minutes read page by page."""
     chamber = "Legislative Assembly"
     gaps = read = ndiv = ours = 0
+    if NT_REREAD_BEFORE:
+        # A parser fix: forget the days read before then, and their divisions.
+        for (date,) in conn.execute("SELECT date FROM aus_hansard_days WHERE state='nt' AND read_on < ?",
+                                    (NT_REREAD_BEFORE,)).fetchall():
+            keys = "nt:{0}:%".format(date)
+            conn.execute("DELETE FROM aus_votes WHERE division_key LIKE ?", (keys,))
+            conn.execute("DELETE FROM aus_divisions WHERE division_key LIKE ?", (keys,))
+        conn.execute("DELETE FROM aus_hansard_days WHERE state='nt' AND read_on < ?", (NT_REREAD_BEFORE,))
+        conn.execute("UPDATE aus_nt_records SET read_on=NULL WHERE kind='minutes' AND read_on < ?",
+                     (NT_REREAD_BEFORE,))
+        conn.execute("DELETE FROM aus_members WHERE state='nt' AND member_key LIKE 'nt:name:%' AND "
+                     "member_key NOT IN (SELECT member_key FROM aus_votes)")
+        conn.commit()
     seen = {h for (h,) in conn.execute("SELECT handle FROM aus_nt_records")}
     cand = {}
     try:
@@ -2024,8 +2040,36 @@ def pull_nt_votes(conn, client, today, tax, budget):
         read += 1
         ndiv += len(divs)
         conn.commit()
+    mend_nt_names(conn)
     _votes_read(conn, "nt-votes", today, read, gaps)
     return read, ndiv, ours, gaps
+
+
+def mend_nt_names(conn, rare=4, common=10, ratio=0.85):
+    """Fold a name the PDF's text misprints ('J Davjs', 'Ms Ujbo', 'K McNamar')
+    into the member it plainly is: a name with at most `rare` votes, the same
+    honorific and close spelling ('difflib' ratio) to exactly one name with
+    at least `common` votes. Returns the names folded."""
+    import difflib
+    counts = dict(conn.execute("SELECT member_key, COUNT(*) FROM aus_votes WHERE member_key LIKE "
+                               "'nt:name:%' GROUP BY member_key").fetchall())
+    known = [k for k, n in counts.items() if n >= common]
+    folded = 0
+    for key, n in counts.items():
+        if n > rare:
+            continue
+        name = key.split(":", 2)[2]
+        hon = name.split("-", 1)[0]
+        hits = [k for k in known if k.split(":", 2)[2].split("-", 1)[0] == hon
+                and difflib.SequenceMatcher(None, name, k.split(":", 2)[2]).ratio() >= ratio]
+        if len(hits) != 1:
+            continue
+        conn.execute("UPDATE OR IGNORE aus_votes SET member_key=? WHERE member_key=?", (hits[0], key))
+        conn.execute("DELETE FROM aus_votes WHERE member_key=?", (key,))
+        conn.execute("DELETE FROM aus_members WHERE member_key=?", (key,))
+        folded += 1
+    conn.commit()
+    return folded
 
 VOTES_PULL = {"vic-votes": pull_vic_votes, "sa-votes": pull_sa_votes, "tas-votes": pull_tas_votes,
               "act-votes": pull_act_votes, "qld-votes": pull_qld_votes,
@@ -2131,7 +2175,7 @@ def run(conn, client, today, tax, budget, wanted, nsw_years_=None):
 
 
 def main(argv=None):
-    global NT_TS_RECORDS_PER_RUN, NT_VOTES_PER_RUN
+    global NT_TS_RECORDS_PER_RUN, NT_VOTES_PER_RUN, NT_REREAD_BEFORE
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"),
                     help="store path (default: the shared store)")
@@ -2144,6 +2188,7 @@ def main(argv=None):
     ap.add_argument("--nt-records", type=int,
                     help="Territory Stories records to look at this run (default {0}; the "
                          "history backfill asks for more)".format(NT_TS_RECORDS_PER_RUN))
+    ap.add_argument("--nt-reread-before", help="read NT Minutes read before this ISO date again")
     ap.add_argument("--nt-days", type=int,
                     help="NT sitting days' Minutes to read this run (default {0})".format(NT_VOTES_PER_RUN))
     ap.add_argument("--raw-dir", help="raw archive directory (default data/raw)")
@@ -2164,6 +2209,7 @@ def main(argv=None):
     today = args.date or datetime.date.today().isoformat()
     NT_TS_RECORDS_PER_RUN = args.nt_records or NT_TS_RECORDS_PER_RUN
     NT_VOTES_PER_RUN = args.nt_days or NT_VOTES_PER_RUN
+    NT_REREAD_BEFORE = args.nt_reread_before
     gaps = run(conn, make_client(args.raw_dir), today, tax, drain.Budget(args.budget_seconds), wanted,
                args.nsw_years.split(",") if args.nsw_years else None)
     conn.commit()
