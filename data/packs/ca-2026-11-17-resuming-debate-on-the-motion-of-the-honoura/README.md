@@ -1,6 +1,6 @@
 # Resuming debate on the motion of the Honourable Senator Wallin, seconded by the Honourable Senator Quinn, for the secon...
 
-Debate pack for Canada, debate date 2026-11-17, built 2026-11-10 by
+Debate pack for Canada, debate date 2026-11-17, built 2026-11-17 by
 tools/country_debate_pack.py from the store alone (no network, no AI call).
 
   pack.md       for campaigners, in English: the item and its bill, the

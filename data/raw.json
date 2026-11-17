@@ -3903,7 +3903,7 @@
       "sha256": "294962030fcfee10166a1d3121bccf2b12ddbf3b8a2f9df832406c8b8cf5cb0c"
     },
     "2026-11-17": {
-      "bytes": 153201851,
+      "bytes": 154918719,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -3917,7 +3917,16 @@
         "br-rollcalls",
         "ca-agenda",
         "ca-chamber",
+        "ca-committees",
+        "ca-courts",
+        "ca-elections",
+        "ca-govdocs",
+        "ca-house-calendar",
+        "ca-ministers",
+        "ca-parlinfo",
+        "ca-pq-answers",
         "ca-rollcalls",
+        "ca-senate-committees",
         "ch-agenda",
         "ch-rollcalls",
         "cl-rollcalls",
@@ -3961,11 +3970,11 @@
         "us-schedule",
         "us-senate-record"
       ],
-      "files": 15324,
-      "parts": 6,
+      "files": 15390,
+      "parts": 7,
       "published_by": "local",
-      "published_utc": "2026-11-17T08:33:23Z",
-      "sha256": "4f4a4d2071305af0092e5e230e46f655df50650e165dfc9881e8aab8c837b37f"
+      "published_utc": "2026-11-17T11:43:36Z",
+      "sha256": "cf3305f6421d0421687bd76857ca71c5f6ab4923734d1e0cf970e297f0c5dbe6"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
