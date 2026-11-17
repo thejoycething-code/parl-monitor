@@ -3757,7 +3757,7 @@
       "sha256": "982b97f14e514ac79f35bc4b473a4bac557d58a496f05efb1ce895bdd0a47a0c"
     },
     "2026-11-15": {
-      "bytes": 300379003,
+      "bytes": 305186785,
       "feeds": [
         "au-agenda",
         "au-committees",
@@ -3775,6 +3775,7 @@
         "bo-rollcalls",
         "br-chamber",
         "br-rollcalls",
+        "ca-senate-journals",
         "ch-rollcalls",
         "cl-rollcalls",
         "co-gaceta",
@@ -3833,11 +3834,11 @@
         "whatson",
         "wms"
       ],
-      "files": 43674,
-      "parts": 23,
+      "files": 44116,
+      "parts": 24,
       "published_by": "local",
-      "published_utc": "2026-11-15T23:50:50Z",
-      "sha256": "71e149614f7ecff7a507abb513e563afcb81412bdb242dcbd16dcb081e04ac7b"
+      "published_utc": "2026-11-17T18:57:11Z",
+      "sha256": "69ccbbb2ad79917fbb55268735d27ccaa3a0e857c74206ead2d1a9df040582ed"
     },
     "2026-11-16": {
       "bytes": 101174958,
