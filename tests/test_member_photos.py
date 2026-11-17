@@ -111,8 +111,7 @@ def wd_url(cc, chamber=None):
 
 class HeldHostsTests(unittest.TestCase):
     def test_the_hosts_we_must_never_ask(self):
-        for url in ("https://www.noscommunes.ca/x",
-                    "https://www.parl.ca/x", "https://www.aph.gov.au/x",
+        for url in ("https://www.aph.gov.au/x",
                     "https://parlinfo.aph.gov.au/x", "https://www.nrsr.sk/web/x"):
             self.assertTrue(mph.held(url), url)
         # The Italian Senate is asked again (22 October 2026: Chris, Commons for
@@ -125,6 +124,10 @@ class HeldHostsTests(unittest.TestCase):
         self.assertIsNone(mph.held("https://sencanada.ca/media/x.jpg"))
         # 8 November 2026: www.ourcommons.ca answers again; its portraits are asked.
         self.assertIsNone(mph.held("https://www.ourcommons.ca/Content/x.jpg"))
+        # 17 November 2026: the rest of the House answers again too.
+        for url in ("https://www.noscommunes.ca/x", "https://www.parl.ca/x"):
+            self.assertIsNone(mph.held(url), url)
+            self.assertEqual(mph.HOST_STRIKE_LIMIT[url.split("/")[2]], 1)
 
     def test_hcdn_is_the_minis_only(self):
         url = "https://parlamentaria.hcdn.gob.ar/image/1.png"
@@ -135,7 +138,7 @@ class HeldHostsTests(unittest.TestCase):
         client = FakeClient({})
         g = mph._Guarded(client, YesRobots(), __import__("threading").Lock())
         with self.assertRaises(mph.Held):
-            g.get_bytes("https://www.parl.ca/x.jpg", "f", "s")
+            g.get_bytes("https://www.aph.gov.au/x.jpg", "f", "s")
         self.assertEqual(client.calls, [])
 
     def test_no_usable_route_builds_a_url_on_a_held_host(self):

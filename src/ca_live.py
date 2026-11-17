@@ -32,12 +32,11 @@ sitting day for both Houses, between 00:00 and 01:30 London time (20:00 to
     and matched exactly as the weekly does.
   * THE HOUSE OF COMMONS: NOTHING. The Hansard XML the weekly reads is the
     edited Debates of the next day; the unedited same-day "blues" are not
-    published on any public route. And since 21 October 2026 www.ourcommons.ca,
-    www.noscommunes.ca and www.parl.ca answer 403 from the Azure Application
+    published on any public route. (From 21 to 27 October 2026 www.ourcommons.ca,
+    www.noscommunes.ca and www.parl.ca answered 403 from the Azure Application
     Gateway ("System error") to the laptop and to the Mac Mini alike, for
-    every path including robots.txt: the House's Journals, its Status of
-    House Business, the Projected Order of Business and the written-questions
-    site cannot be read at all until that lifts. Never worked around.
+    every path including robots.txt; never worked around. They answer again
+    since then: checked 17 November 2026.)
   * ParlVu (parlvu.parl.gc.ca), the House's video and closed captions:
     robots.txt "Disallow: /" for every agent. Not read.
   * openparliament.ca: a volunteer's mirror of the edited Hansard (next day

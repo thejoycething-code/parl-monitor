@@ -32,9 +32,9 @@ FIELDS, per member key (all optional):
         data/member-photos/<cc>.json ({member_key: path}), else nothing. The
         21 countries' pages also carry src/portraits.py's thumbnails
         (DATA.portraits) and use those first. Nothing is ever hotlinked from a
-        parliament's own server: a host that refuses our IP (the Canadian
-        Commons since 21 October 2026) would break the card for everyone on
-        it, Christopher's browser included.
+        parliament's own server: a host that refuses our IP (as the Canadian
+        Commons did, 21 to 27 October 2026) would break the card for everyone
+        on it, Christopher's browser included.
   phc   the photo's own credit line, for a photo under its own free licence
         (Canada's House of Commons from Wikimedia Commons, 22 October 2026:
         "Jane Roe, CC BY-SA 4.0, via Wikimedia Commons"), shown under it.
