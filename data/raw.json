@@ -3904,7 +3904,7 @@
       "sha256": "294962030fcfee10166a1d3121bccf2b12ddbf3b8a2f9df832406c8b8cf5cb0c"
     },
     "2026-11-17": {
-      "bytes": 155258069,
+      "bytes": 173429598,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -3963,6 +3963,7 @@
         "sk-agenda",
         "sk-govdocs",
         "sk-parlamentsr",
+        "sk-parlamentsr-export",
         "sk-petitions",
         "sk-pq-answers",
         "sk-rollcalls",
@@ -3973,11 +3974,11 @@
         "us-schedule",
         "us-senate-record"
       ],
-      "files": 15399,
-      "parts": 9,
+      "files": 15743,
+      "parts": 10,
       "published_by": "local",
-      "published_utc": "2026-11-17T19:00:10Z",
-      "sha256": "8c0f481f44c132be85121f0229ad03fe1c8de58c26b1ac6452e1ff8e19135d4a"
+      "published_utc": "2026-11-17T20:31:39Z",
+      "sha256": "713c90c9c5c77f59cd6c371622b3345e05d137b491dc9021f6798dec196e0575"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
