@@ -275,8 +275,7 @@ def debate_key(r):
 # senator, whose label prints none) and the store key (person_id), so a
 # page can link the member's profile; a speaker the collector could not
 # resolve is named as printed, with no key. The link is the official
-# record: the House's Hansard for the sitting (www.ourcommons.ca, which
-# refuses our address since 21 October 2026 but serves everyone else), the
+# record: the House's Hansard for the sitting (www.ourcommons.ca), the
 # Senate's Debates page for the sitting as its index gave it, a committee
 # meeting's evidence page.
 

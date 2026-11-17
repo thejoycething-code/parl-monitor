@@ -15,7 +15,7 @@ WHY (Christopher, 22 October 2026). The Canadian member cards (src/member_cards.
 PR #356) lacked "serving since", committees, contact details and
 associations, because every one of them came from the House of Commons'
 own hosts (www.ourcommons.ca, www.noscommunes.ca, www.parl.ca and
-lop.parl.ca), which refuse our address since 21 October 2026
+lop.parl.ca), which refused our address from 21 to 27 October 2026
 (src/http.py's breaker; Parlinfo answered a Cloudflare bot check before
 that). Nothing here asks those hosts anything, and nothing here works round
 the refusal. Two routes instead:
