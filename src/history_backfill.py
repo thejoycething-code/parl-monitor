@@ -30,8 +30,8 @@ environment this module sets for the subprocess:
                           before (the Bundestag, 24 September; the Italian
                           Senate, 21 October) or whose permission names a
                           rate; a plan may add its own
-    PM_BLOCKED_HOSTS      BLOCKED_HOSTS, never requested (the Canadian
-                          House's hosts, aph.gov.au); a plan may add its own
+    PM_BLOCKED_HOSTS      BLOCKED_HOSTS, never requested (aph.gov.au); a
+                          plan may add its own
     PM_HOST_CAP           at most this many requests to one host in a run
     PM_HOST_COUNTS        the count, shared by every period of the run
     PM_REFUSALS_TO_CLOSE  the breaker closes a host at its FIRST refusal for
@@ -88,13 +88,17 @@ SHUTDOWN_GRACE_S = 120           # past the collector's own budget before it is 
 # Never requested by the backfill, whatever a collector asks (23 October
 # 2026). '.' = the domain and every host under it.
 BLOCKED_HOSTS = (
-    ".ourcommons.ca", ".parl.ca", ".noscommunes.ca",       # the Canadian House, 403 since 21 October
     "aph.gov.au", "www.aph.gov.au", "parlinfo.aph.gov.au",  # Australia's WAF (handbookapi is not refused)
 )
 
 # Hosts paced slower than PACE_FLOOR_S, and closed at their first refusal.
 SLOW_HOSTS = {
     ".bundestag.de": 5.0,              # the Bundestag blocked our address on 24 September 2026
+    # The Canadian House refused us 21-27 October 2026; it answers again, and
+    # Chris let the backfill use it again on 17 November 2026.
+    ".ourcommons.ca": 5.0,
+    ".noscommunes.ca": 5.0,
+    ".parl.ca": 5.0,
     "dati.senato.it": 5.0,             # the Italian Senate's rate burst, 21 October 2026
     "www.senato.it": 5.0,
     "www.abgeordnetenwatch.de": 3.0,   # its permission: 1 request a second at most (fair use)

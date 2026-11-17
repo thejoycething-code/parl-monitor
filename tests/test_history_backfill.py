@@ -94,8 +94,9 @@ class PacingTests(unittest.TestCase):
 
     def test_blocked_hosts_are_never_sent_and_suffixes_are_exact(self):
         clock, opener = Clock(), Opener()
+        # a plan's own blocked hosts ride with the module's (".x" = x and under it)
         env = {"PM_PACE_FLOOR": "2",
-               "PM_BLOCKED_HOSTS": ",".join(hb.BLOCKED_HOSTS)}
+               "PM_BLOCKED_HOSTS": ",".join(hb.BLOCKED_HOSTS + (".ourcommons.ca", ".parl.ca"))}
         c = paced_client(env, opener, clock, self.tmp)
         for url in ("https://www.ourcommons.ca/x", "https://lop.parl.ca/x",
                     "https://www.aph.gov.au/x", "https://parlinfo.aph.gov.au/x"):
@@ -321,7 +322,9 @@ class RunTests(unittest.TestCase):
         self.assertEqual(env["PM_PACE_FLOOR"], "2.0")
         self.assertIn("api.sejm.gov.pl=4.0", env["PM_PACE_HOSTS"])
         self.assertIn(".bundestag.de=5.0", env["PM_PACE_HOSTS"])
-        self.assertIn(".ourcommons.ca", env["PM_BLOCKED_HOSTS"])
+        self.assertIn("aph.gov.au", env["PM_BLOCKED_HOSTS"])
+        self.assertNotIn("ourcommons", env["PM_BLOCKED_HOSTS"])   # it answers again (17 Nov 2026)
+        self.assertIn(".ourcommons.ca=5.0", env["PM_PACE_HOSTS"])
         self.assertEqual(env["PM_REFUSALS_TO_CLOSE"], "1")
         self.assertEqual(env["PM_HOST_CAP"], str(hb.HOST_CAP_DEFAULT))
         # one counts file for the whole run, gone afterwards
