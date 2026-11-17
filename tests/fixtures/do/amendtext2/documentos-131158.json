@@ -1,0 +1,40 @@
+{
+ "page": 1,
+ "pageSize": 10,
+ "total": 3,
+ "results": [
+  {
+   "id": 156239,
+   "documento": "Acta 50 del lunes 25 de julio de 2022",
+   "descripcion": "Acta 51 del lunes 25 de julio de 2022",
+   "extension": "pdf",
+   "cargado": "2023-03-27T11:45:40.6611763",
+   "orden": null,
+   "ruta": null,
+   "tagKey": 131158,
+   "tipoAgenda": null
+  },
+  {
+   "id": 159887,
+   "documento": "Votaciones verificadas sesión 51 del lunes 25 de julio de 2022",
+   "descripcion": "Transcripción de las mociones sometidas a votación en la 51 del lunes 25 de julio de 2022",
+   "extension": "pdf",
+   "cargado": "2022-09-20T13:35:24.5124958",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 131158,
+   "tipoAgenda": null
+  },
+  {
+   "id": 156424,
+   "documento": "Sesión 51 del lunes 25 de julio de 2022",
+   "descripcion": "Orden del día conocido por el Pleno en la sesión 51 del lunes 25 de julio de 2022\t",
+   "extension": "pdf",
+   "cargado": "2022-07-27T13:54:18.7049814",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 131158,
+   "tipoAgenda": null
+  }
+ ]
+}

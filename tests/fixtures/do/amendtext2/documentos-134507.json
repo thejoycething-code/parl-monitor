@@ -1,0 +1,51 @@
+{
+ "page": 1,
+ "pageSize": 10,
+ "total": 4,
+ "results": [
+  {
+   "id": 254217,
+   "documento": "Acta 24 del miércoles 03 de junio de 2026",
+   "descripcion": "Acta 24 del miércoles 03 de junio de 2026",
+   "extension": "pdf",
+   "cargado": "2026-11-13T12:57:21.8618083",
+   "orden": null,
+   "ruta": null,
+   "tagKey": 134507,
+   "tipoAgenda": null
+  },
+  {
+   "id": 263506,
+   "documento": "Sesión 24 del miércoles 03 de junio de 2026",
+   "descripcion": "Orden del día conocido por el Pleno en la sesión 24 del miércoles 03 de junio de 2026",
+   "extension": "pdf",
+   "cargado": "2026-09-30T13:41:21.7085385",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 134507,
+   "tipoAgenda": null
+  },
+  {
+   "id": 263505,
+   "documento": "Votaciones verificadas sesión 24 del miércoles 03 de junio de 2026",
+   "descripcion": "Transcripción de las mociones sometidas a votación en la sesión 24 del miércoles 03 de junio de 2026",
+   "extension": "pdf",
+   "cargado": "2026-09-30T13:40:34.8951413",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 134507,
+   "tipoAgenda": null
+  },
+  {
+   "id": 254081,
+   "documento": "SESIÓN ORDINARIA NO.00024, MIÉRCOLES 03 DE JUNIO DE 2026, 10.00 AM",
+   "descripcion": "Orden del día presentado para la sesión correspondiente al miércoles 03 de junio de 2026.",
+   "extension": "pdf",
+   "cargado": "2026-06-01T14:21:18.8363499",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 134507,
+   "tipoAgenda": 1
+  }
+ ]
+}

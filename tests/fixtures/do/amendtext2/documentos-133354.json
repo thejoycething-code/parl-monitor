@@ -1,0 +1,51 @@
+{
+ "page": 1,
+ "pageSize": 10,
+ "total": 4,
+ "results": [
+  {
+   "id": 217355,
+   "documento": "Minuta acta 11 del miércoles 18 de septiembre de 2024",
+   "descripcion": "Minuta acta 11 del miércoles 8 de septiembre de 2024",
+   "extension": "pdf",
+   "cargado": "2024-10-30T16:01:32.9863088",
+   "orden": null,
+   "ruta": null,
+   "tagKey": 133354,
+   "tipoAgenda": null
+  },
+  {
+   "id": 217481,
+   "documento": "Votaciones verificadas sesión 11 del miércoles 18 de septiembre de 2024",
+   "descripcion": "Transcripción de las mociones sometidas a votación en la sesión 11 del miércoles 18 de septiembre de 2024",
+   "extension": "pdf",
+   "cargado": "2024-09-19T15:21:51.6320912",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 133354,
+   "tipoAgenda": null
+  },
+  {
+   "id": 217480,
+   "documento": "Sesion 11 del miércoles 18 de septiembre de 2024",
+   "descripcion": "Orden del día conocido por el Pleno en la sesión 11 del miércoles 18 de septiembre de 2024",
+   "extension": "pdf",
+   "cargado": "2024-09-19T15:20:23.0524053",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 133354,
+   "tipoAgenda": null
+  },
+  {
+   "id": 217345,
+   "documento": "MIÉRCOLES 18 DE SEPTIEMBRE DE 2024, 11.00 AM",
+   "descripcion": "Orden del día presentado para la sesión correspondiente al miércoles 18 de septiembre de 2024.",
+   "extension": "pdf",
+   "cargado": "2024-09-18T12:47:06.9527972",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 133354,
+   "tipoAgenda": null
+  }
+ ]
+}

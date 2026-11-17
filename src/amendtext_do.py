@@ -81,7 +81,10 @@ AGENDA = re.compile(r"(?i)modificaci[oó]n\s+al\s+orden\s+del\s+d[ií]a")     # 
 
 PAGE_MARK = re.compile(r"\f?\[\[page \d+\]\]")
 HEADER = re.compile(r"^\s*(C[ÁA]MARA DE DIPUTADOS|ACTA NO\..*P[ÁA]GINA NO\..*|-\s*\d+\s*-|\|)\s*$")
-HEAD = re.compile(r"^Votaci[óo]n (\d{3})\s*$", re.M)
+# "Votación 034" or, in the 2020-24 actas, "Votación 034 de manos
+# levantadas"; a table-of-contents line ends in dots and a page number, so
+# it never matches.
+HEAD = re.compile(r"^Votaci[óo]n (\d{3})(?:\s+de\s+manos\s+levantadas)?\s*$", re.M | re.I)
 RESULT = re.compile(
     r"(?:result(?:[óo]|aron)\s*)?:\s*(A\s*P\s*R\s*O\s*B\s*A\s*D\s*[OA]\s*S?|R\s*E\s*C\s*H\s*A\s*Z\s*A\s*D\s*[OA]\s*S?"
     r"|V\s*O\s*T\s*A\s*C\s*I\s*[ÓO]\s*N\s+N\s*O\s+V\s*[ÁA]\s*L\s*I\s*D\s*A)[^.]*\.?\s*(.*?)"
@@ -98,9 +101,17 @@ COUNTS = re.compile(_N + r"\s+DIPUTADOS?\s+A\s+FAVOR(?:,\s*" + _N + r"\s+(?:DIPU
 # a full stop at the end of a line or a blank line (actas of June and July
 # 2025: the plural and capital forms were missed, so one block swallowed the
 # next and took its proposer).
-ENMIENDA = re.compile(r"ENMIENDAS?\s*(?:\(\s*S\s*\))?\s*PRESENTADAS?\s*(?:\(\s*S\s*\))?\s*[:.]?(.*?)"
-                      r"Proponentes?\s+de\s+la\s+enmienda\s*:\s*([^”\"]+?)\s*(?=[”\"]|\.\s*\(sic\)|\.[ \t]*\n|\n[ \t]*\n|$)",
+ENMIENDA = re.compile(r"ENMIENDAS?\s*(?:\(\s*S\s*\))?\s*PRESENTADAS?\s*(?:\(\s*S\s*\))?\s*[:.]?(?P<text>.*?)"
+                      r"Proponentes?\s+de\s+la\s+enmienda\s*:\s*(?P<names>[^”\"]+?)\s*(?=[”\"]|\.\s*\(sic\)|\.[ \t]*\n|\n[ \t]*\n|$)",
                       re.S | re.I)
+# A reading without the ENMIENDA(S) form (acta 254217, 3 June 2026): "Por
+# Secretaría se dio lectura a la propuesta de modificación presentada por la
+# diputada X.  A saber: • ... (sic)". Both patterns name their groups text
+# and names.
+LECTURA = re.compile(r"(?=se\s+(?:dio|procedi[óo]\s+a\s+la)\s+lectura\s+a?\s*(?:de\s+)?las?\s+propuestas?\s+de\s+"
+                     r"m\s*o\s*d\s*i\s*f\s*i\s*c\s*a\s*c\s*i\s*[óo]\s*n(?:es)?\s+presentadas?\s+por\s+(?:el|la|los|las)\s+"
+                     r"diputad[oa]s?\s+(?P<names>[^.:“]+?)\.\s*A\s+saber\s*:)"
+                     r"se.*?A\s+saber\s*:\s*(?P<text>.+?)(?:\(sic\)|\n[ \t]*\n|$)", re.S | re.I)
 BILL = re.compile(r"\b(\d{5}-\d{4}-\d{4}-(?:CD|SEN))\b")
 # A single modification's words, quoted in the motion ("que dice: “...”" or
 # "que dice: ‘...’"), up to the result.
@@ -115,6 +126,16 @@ QUOTED = re.compile(r"(?:q\s*u\s*e\s*d\s*i\s*c\s*e\s*:|:(?=\s*[“\"‘]))\s*(.+
 # the vote, followed by its proposer's name ("... ’. Firma el colega Sadoky
 # Duarte", acta 235211 votación 010).
 BY_CHAIR = re.compile(r"(?i)l\s*e\s*[ií]\s*d\s*a\s+p\s*o\s*r\s+el\s+d\s*i\s*p\s*u\s*t\s*a\s*d\s*o\s+p\s*r\s*e\s*s\s*i\s*d\s*e\s*n\s*t\s*e")
+# A show-of-hands vote (2020-24 actas, when the board failed) prints no
+# tally: "..., resultó: APROBADO." Its modification is often described in
+# the motion itself: "la propuesta de modificación ... presentada por el
+# diputado X, para agregar ... después de ‘2 a 5 años’, ‘y el matrimonio
+# será nulo’, resultó" (acta 123453 votación 034, 18 November 2020).
+BARE_RESULT = re.compile(r"(?i)result(?:[óo]|aron)\s*:\s*(A\s*P\s*R\s*O\s*B\s*A\s*D\s*[OA]\s*S?"
+                         r"|R\s*E\s*C\s*H\s*A\s*Z\s*A\s*D\s*[OA]\s*S?)\b")
+INLINE = re.compile(r"(?is)propuestas?\s+de\s+modificaci[óo]n.{0,200}?presentadas?\s+por\s+.{3,200}?,\s*"
+                    r"(para\s+(?:agregar|a[ñn]adir|modificar|sustituir|suprimir|eliminar|incluir|cambiar|"
+                    r"corregir|incorporar)\b.+?)\s*,?\s*result(?:[óo]|aron)\s*:")
 AGAIN = re.compile(r"(?i)por\s+(segunda|tercera|cuarta|quinta)\s+vez")
 
 
@@ -150,14 +171,15 @@ def blocks(text):
     names, bill_refs, group, start, end}] (start/end: offsets in the stretch)."""
     out = []
     text = text or ""
-    for e in ENMIENDA.finditer(text):
-        words = one(e.group(1))
-        proposer = one(e.group(2)).rstrip(".”\" ")
+    for e in list(ENMIENDA.finditer(text)) + [r for r in LECTURA.finditer(text)
+                                               if not re.search(r"(?i)enmiendas?\s*(?:\(\s*s\s*\))?\s*presentad", r.group("text"))]:
+        words = one(e.group("text"))
+        proposer = one(e.group("names")).rstrip(".”\" ")
         out.append({"text": words, "proposer": proposer, "names": names_of(proposer),
                     "bill_refs": sorted(set(BILL.findall(words))),
                     "group": group_of(text[max(0, e.start() - 3000):e.end()]),
                     "start": e.start(), "end": e.end()})
-    return out
+    return sorted(out, key=lambda b: b["start"])
 
 
 _GROUP = re.compile(r"(?i)\b([a-zé]+[ée]simo(?:\s+[a-zé]+)?)\s+grupo")
@@ -285,7 +307,7 @@ def votes(text):
     for i, h in enumerate(heads):
         nxt = heads[i + 1].start() if i + 1 < len(heads) else len(body)
         seg = body[h.end():nxt]
-        r = RESULT.search(seg)
+        r = RESULT.search(seg) or BARE_RESULT.search(seg[:3000])
         motion = seg[:r.end()] if r else seg[:1500]
         before = [b for b in every if b["end"] <= h.start()]
         preamble = [b for b in before if b["start"] >= prev_end]
@@ -324,6 +346,9 @@ def votes(text):
             # same modifications, read out once before the first attempt.
             out_amend, quoted = out[-1]["amendments"], out[-1]["quoted"]
             amend = [dict(a, start=None) for a in out_amend] if out_amend else []
+        if not amend and not quoted and r and r.re is BARE_RESULT:
+            m = INLINE.search(motion)
+            quoted = one(m.group(1)) if m else None
         if not amend and not quoted and BY_CHAIR.search(motion):
             quoted = chair_reading(body[prev_end:h.start()], motion)
         out.append({"number": h.group(1), "motion": one(motion), "result": result_of(r.group(1)) if r else None,
@@ -348,9 +373,15 @@ def close_tally(v, row):
 
 
 def acta_doc(listing):
-    """The acta's documento id from a session's document list, or None."""
-    for d in (listing or {}).get("results") or []:
+    """The acta's documento id from a session's document list, or None. An
+    older session may list only its "Minuta acta 11" / "Minuta sesión 16"
+    (sessions 133354, 132174): the minute is the acta then."""
+    docs = (listing or {}).get("results") or []
+    for d in docs:
         if str(d.get("documento") or "").lower().startswith("acta"):
+            return d.get("id")
+    for d in docs:
+        if str(d.get("documento") or "").lower().startswith("minuta"):
             return d.get("id")
     return None
 
