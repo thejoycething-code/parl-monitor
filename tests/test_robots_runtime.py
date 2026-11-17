@@ -93,7 +93,8 @@ class WrittenPermissionTests(unittest.TestCase):
         "https://data.bka.gv.at/ris/ogd/v2.6/ogdrisservice.asmx", "https://ogd.ris.bka.gv.at/Dokumente/"}
     # Parlament SR (16 November 2026): one keyed function of a base44 app.
     SK_SPEECHES = "https://parlamentny-monitor-d6d7f53f.base44.app/functions/speechesApi"
-    API_WIDE = {AW, SRU, IC_RSS, SK_SPEECHES} | RIS
+    SK_EXPORT = "https://parlamentny-monitor-d6d7f53f.base44.app/functions/speechesExport"
+    API_WIDE = {AW, SRU, IC_RSS, SK_SPEECHES, SK_EXPORT} | RIS
 
     def client(self, permissions=None):
         from tests.robots_fakes import RobotsServing

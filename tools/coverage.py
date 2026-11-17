@@ -1625,6 +1625,11 @@ ON_DEMAND = {
                                "the 9th term's speeches December 2024 to January "
                                "2026 from the Hugging Face dataset "
                                "PiotrSty/nrsr-steno-slovak; a one-off.",
+    "Slovakia export backfill": "run by hand on the Mac Mini "
+                                "(jobs/sk-export-backfill.sh, 17 November 2026): "
+                                "the 9th term's speeches from Parlament SR's "
+                                "export endpoint; a one-off before the weekly's "
+                                "updated_since syncs.",
     "Slovakia documents backfill": "run by hand on the Mac Mini "
                                    "(jobs/sk-docs-backfill.sh, SK6): the term's "
                                    "backlog of bill documents, rerun until no print "

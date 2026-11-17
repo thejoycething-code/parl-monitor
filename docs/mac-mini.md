@@ -1180,6 +1180,13 @@ with the end of its output. Nothing caps the clock here, but give
     cd ~ && SK_STENO_DRY=1 nohup ~/runner/parl-monitor/tools/mini_run.sh sk-steno-backfill \
       >> ~/runner/logs/sk-steno-backfill.log 2>&1 &
 
+    # Slovakia: the 9th term's speeches from Parlament SR's export endpoint
+    # (a one-off, 17 November 2026; SK_EXPORT_FROM/SK_EXPORT_TO for a period,
+    # SK_EXPORT_DRY=1 to count only). A run the budget stops names the day to
+    # resume from (SK_EXPORT_FROM=<that day>).
+    cd ~ && nohup ~/runner/parl-monitor/tools/mini_run.sh sk-export-backfill \
+      >> ~/runner/logs/sk-export-backfill.log 2>&1 &
+
     # Slovakia, P7: every member's position on the term's 4,606 votes (the
     # weekly reads about 440 a week); vote pages only, as long as JOB_TIMEOUT
     # leaves after the publish; rerun until it says no vote is owed.

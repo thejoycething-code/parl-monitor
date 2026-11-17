@@ -336,14 +336,22 @@ PERMISSIONS = (
     # founder of parlamentsr.sk (Civis Actum), answered our request of 15
     # November with a key for his app's speeches function on base44.app. The
     # one endpoint only; the 200-a-week cap is enforced in tools/sk_parlamentsr.py.
+    # On 16 November he added a read-only export function for the whole
+    # archive (date filters, updated_since, no weekly limit), read by
+    # tools/sk_parlamentsr_export.py.
     Permission(
-        ("https://parlamentny-monitor-d6d7f53f.base44.app/functions/speechesApi",),
+        ("https://parlamentny-monitor-d6d7f53f.base44.app/functions/speechesApi",
+         "https://parlamentny-monitor-d6d7f53f.base44.app/functions/speechesExport"),
         "Slovakia Parlament SR: Kristián Zgibor, founder of parlamentsr.sk (Civis Actum)",
         "2026-11-16",
         "\"Regarding your request, you are welcome to reuse the speech transcripts through the "
         "following API, with a limit of 200 records per week\" (key sent by email, kept in "
         "~/runner/env as SK_PARLAMENTSR_KEY). We confirmed the limit and the credit "
-        "\"Parlament SR, Civis Actum\" on every speech the same day (Chris approved).",
+        "\"Parlament SR, Civis Actum\" on every speech the same day (Chris approved). "
+        "Export (16 November 2026): \"I have now implemented a separate read-only export API "
+        "specifically designed for accessing the full historical archive, rather than relying "
+        "on the original API with its 200-record weekly limit\"; he suggested a one-off "
+        "9th-term export then updated_since syncs. Thanked and confirmed 17 November 2026.",
         "docs/robots-runtime.md#written-permissions"),
 )
 
