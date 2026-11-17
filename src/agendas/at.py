@@ -45,6 +45,7 @@ TOP = re.compile(r"^(\d+)\.\)$")
 DB = re.compile(r"(\d+)\s*d\.\s*B\.")
 SLASH = re.compile(r"\b(\d+)/(A|J|BI|PET|AB|M|BA|E)(?:\(E\))?(?![A-Za-z])")
 ROMAN = re.compile(r"\b(III|II)-(\d+)\b")
+GEGENSTAND = re.compile(r"^/gegenstand/([A-Z]+)/([A-Z-]+)/(\d+)/?$")
 
 
 def text_of(fragment):
@@ -101,6 +102,26 @@ def parse_to(page, entry):
     return out
 
 
+def to_paths(entry):
+    """The Tagesordnung's path as the list links it, then the same file under
+    the entry's own Gegenstand when that differs. Measured 17 November 2026:
+    the Bundesrat's Enquete of 23 November (/gegenstand/BR/VER-BR/80) is
+    listed with /dokument/BR/BRSITZ/80/TO_17003728.html, a 404; the document
+    is at /dokument/BR/VER-BR/80/TO_17003728.html, as its Gegenstand page
+    links it."""
+    listed = entry.get("to_path")
+    if not listed:
+        return []
+    out = [listed]
+    g = GEGENSTAND.match(entry.get("path") or "")
+    if g:
+        alt = "/dokument/{0}/{1}/{2}/{3}".format(g.group(1), g.group(2), g.group(3),
+                                                 listed.rsplit("/", 1)[-1])
+        if alt != listed:
+            out.append(alt)
+    return out
+
+
 def robots(client):
     # Redirect hops asked of robots.txt too (13 October 2026).
     from src import robots_guard
@@ -111,6 +132,12 @@ def robots(client):
     except FetchError:
         return None
     return rp
+
+
+def _cause(exc):
+    """The reason a fetch failed (its HTTP status), not the URL it repeats."""
+    m = re.search(r"\(([^()]*)\)\s*$", str(exc))
+    return (m.group(1) if m else str(exc))[:80]
 
 
 def fetch(client, today, days, log=print):
@@ -128,17 +155,28 @@ def fetch(client, today, days, log=print):
     for e in entries:
         if not e["to_path"] or not e["date"] or not (today <= e["date"] <= end):
             continue
-        if rp is not None and not rp.can_fetch(client.user_agent, HOST + e["to_path"]):
+        paths = [p for p in to_paths(e)
+                 if rp is None or rp.can_fetch(client.user_agent, HOST + p)]
+        if not paths:
             log("  robots.txt disallows {0}; skipped".format(e["to_path"]))
             continue
         if read >= MAX_DOCS:
             gaps.append("Tagesordnungen: stopped after {0}".format(MAX_DOCS))
             break
         read += 1
-        try:
-            page = client.get_text(HOST + e["to_path"], FEED, "to-" + e["to_path"])
-        except FetchError as exc:
-            gaps.append("{0} unreadable: {1}".format(e["to_path"], str(exc)[:80]))
+        page, first = None, None
+        for path in paths:
+            try:
+                page = client.get_text(HOST + path, FEED, "to-" + path)
+            except FetchError as exc:
+                first = first or exc
+                continue
+            if path != e["to_path"]:
+                log("  {0} not read; read {1}, its Gegenstand's path".format(e["to_path"], path))
+                e = dict(e, to_path=path)
+            break
+        if page is None:
+            gaps.append("{0} unreadable: {1}".format(e["to_path"], _cause(first)))
             continue
         points += parse_to(page, e)
     no_to = sum(1 for e in entries if not e["to_path"])

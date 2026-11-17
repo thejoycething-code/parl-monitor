@@ -1906,3 +1906,23 @@ src/secondary_leg_sources/ca.REGS_BLOCKED is cleared: the Scrutiny of
 Regulations committee's minutes on www.parl.ca are asked again. The daily
 vote briefs fall back to openparliament.ca (src/vote_brief_sources.CA) only
 if the House refuses the division list, as the weekly does.
+
+## Croatia: an empty "Novi akti" list is not a changed page (17 November 2026)
+
+The day sweep's Croatian reader (src/day_sweep_sources.HR) failed on 13 and
+17 November with "the new-acts page has changed: no rows found". The page had
+not changed: www.sabor.hr/hr/sjednice/novi-akti printed its usual layout with
+the list's container (`<div class="views-listing-items export-items ...">`)
+empty, every act received having gone onto a plenary agenda. That empty
+container now reads as 0 acts; a page with neither rows nor the container
+still fails as a changed page. Fixture: tests/fixtures/day-sweep/hr-novi-akti-empty.html.gz.
+
+## Austria: the Termine list can link a Tagesordnung at the wrong path (17 November 2026)
+
+The Bundesrat's Enquete of 23 November (`/gegenstand/BR/VER-BR/80`) is listed
+in the Termine reply with `/dokument/BR/BRSITZ/80/TO_17003728.html`, which
+answers 404 (asked from the Mini through src/http.py, 17 November). Its
+Gegenstand page links the document at `/dokument/BR/VER-BR/80/TO_17003728.html`,
+which answers 200. src/agendas/at.to_paths now tries the listed path, then the
+same file under the entry's own Gegenstand when that differs; a gap names the
+HTTP status rather than a truncated URL.

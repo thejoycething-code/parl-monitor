@@ -164,6 +164,38 @@ class Parsers(unittest.TestCase):
         self.assertEqual(at.refs_of("Antrag 985/A(E) ... (646 d.B.) III-393", "XXVIII"),
                          ["XXVIII/I/646", "XXVIII/A/985", "XXVIII/III/393"])
 
+    def test_at_tagesordnung_under_its_gegenstand_when_the_listed_path_404s(self):
+        from src.http import FetchError
+        # 17 November 2026: the Bundesrat's Enquete 80/VER-BR was listed with
+        # a BRSITZ path (404); the document is under VER-BR.
+        entry = {"date": "2026-11-23", "time": None, "title": "Enquete", "type": "Parlamentarische Enquete",
+                 "gremium": "Bundesrat", "path": "/gegenstand/BR/VER-BR/80",
+                 "to_path": "/dokument/BR/BRSITZ/80/TO_17003728.html", "gp": "BR"}
+        self.assertEqual(at.to_paths(entry), ["/dokument/BR/BRSITZ/80/TO_17003728.html",
+                                              "/dokument/BR/VER-BR/80/TO_17003728.html"])
+        same = dict(entry, path="/gegenstand/XXVIII/NRSITZ/101",
+                    to_path="/dokument/XXVIII/NRSITZ/101/TO_1.html")
+        self.assertEqual(at.to_paths(same), ["/dokument/XXVIII/NRSITZ/101/TO_1.html"])
+        termine = {"header": [{"label": "Bezeichnung"}],
+                   "rows": [["23.11.2026", "", "..:..", "Enquete", "/gegenstand/BR/VER-BR/80",
+                             "Parlamentarische Enquete", "", '<a href="/dokument/BR/BRSITZ/80/'
+                             'TO_17003728.html">Tagesordnung</a>', None, None, "Bundesrat", "", "",
+                             "", "J", "2026-11-23T00:00:00"]]}
+        page = '<table><tr><td>1.)</td><td>Panel (5 d.B.)</td></tr></table>'
+        client = FakeClient({"robots.txt": "", "Filter/api": termine,
+                             "BRSITZ/80": FetchError("u", at.FEED, "x", 1, "HTTP Error 404: Not Found"),
+                             "VER-BR/80/TO_17003728": page})
+        got = at.fetch(client, "2026-11-17", 14, log=lambda *a: None)
+        self.assertFalse(got.gaps)
+        self.assertEqual([p["item_id"] for p in got.points], ["VER-BR/80 TOP 1"])
+        self.assertTrue(got.points[0]["url"].endswith("/VER-BR/80/TO_17003728.html"))
+        # Both paths unreadable: one gap naming the HTTP status, not a cut-off URL.
+        client.routes["VER-BR/80/TO_17003728"] = FetchError("u", at.FEED, "x", 1,
+                                                            "HTTP Error 404: Not Found")
+        got = at.fetch(client, "2026-11-17", 14, log=lambda *a: None)
+        self.assertEqual(got.gaps, ["/dokument/BR/BRSITZ/80/TO_17003728.html unreadable: "
+                                       "HTTP Error 404: Not Found"])
+
     def test_es_week_page(self):
         pts = es.parse_week(text("es-semana-2026-09-14.html.gz"))
         self.assertTrue(pts)
