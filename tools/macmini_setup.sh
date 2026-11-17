@@ -35,12 +35,17 @@ else todo "clone after logging in: gh repo clone $REPO $DEST"; fi
 
 echo "3. Python packages (user site, as on the laptop)"
 PY=$(command -v python3)
-"$PY" -m pip install --user -q pyyaml "pypdf==6.14.2" cryptography google-auth imageio-ffmpeg yt-dlp faster-whisper \
-  && ok "pyyaml pypdf cryptography google-auth imageio-ffmpeg yt-dlp faster-whisper" \
+# av is pinned below 19: av 19 removed open(metadata_errors=...), which
+# faster-whisper 1.2.1's decode_audio still passes, so every probe failed (17 Nov 2026).
+"$PY" -m pip install --user -q pyyaml "pypdf==6.14.2" cryptography google-auth imageio-ffmpeg yt-dlp \
+  "faster-whisper==1.2.1" "av==18.1.0" \
+  && ok "pyyaml pypdf cryptography google-auth imageio-ffmpeg yt-dlp faster-whisper av" \
   || todo "pip install failed: rerun and read the error"
 "$PY" - <<'PY' && ok "ffmpeg (bundled), yt-dlp and faster-whisper import" || todo "a footage library does not import"
-import imageio_ffmpeg, yt_dlp, faster_whisper
+import imageio_ffmpeg, yt_dlp, faster_whisper, av
 print("    ffmpeg:", imageio_ffmpeg.get_ffmpeg_exe())
+print("    av:", av.__version__, " faster-whisper:", faster_whisper.__version__)
+assert int(av.__version__.split(".")[0]) < 19, "av %s drops metadata_errors; pip install --user av==18.1.0" % av.__version__
 PY
 YT="$HOME/Library/Python/$("$PY" -c 'import sys;print(f"{sys.version_info[0]}.{sys.version_info[1]}")')/bin/yt-dlp"
 if command -v yt-dlp >/dev/null || [ -x "$YT" ]; then ok "yt-dlp command"

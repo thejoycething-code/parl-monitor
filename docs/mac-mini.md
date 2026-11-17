@@ -1420,8 +1420,13 @@ clips, new countries"). It reads the store read-only and writes only into
 - **The footage bundle is not installed** (checked over SSH, 11 October 2026: neither
   `/usr/bin/python3` nor `~/runner/venv` imports `faster_whisper`, and there is no
   `ffmpeg`). Step 3 of `tools/macmini_setup.sh` installs it (`pip install --user
-  imageio-ffmpeg yt-dlp faster-whisper`); the UK's `social_cut.py` and `speech_cut.py`
-  need the same. Run it from a session on the Mini, not over SSH by an agent.
+  imageio-ffmpeg yt-dlp faster-whisper==1.2.1 av==18.1.0`); the UK's `social_cut.py` and
+  `speech_cut.py` need the same. Run it from a session on the Mini, not over SSH by an agent.
+- **av is pinned to 18.1.0.** av 19 removed `open(metadata_errors=...)`, which
+  faster-whisper 1.2.1's `decode_audio` still passes, so every `[align]` probe printed
+  "probe failed: open() got an unexpected keyword argument 'metadata_errors'" and nothing
+  was cut (17 November 2026, Immigration and Asylum Bill pack). Don't upgrade av until a
+  faster-whisper release drops that argument; step 3's import check fails on av 19+.
 - **The multilingual Whisper model** (`small`, about 480 MB) is fetched by faster-whisper
   the first time a cut runs (the UK uses the English-only `small.en`). Run the first cut by
   hand so the download is seen.
