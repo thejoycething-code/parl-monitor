@@ -72,9 +72,8 @@ to 21:30 Ottawa time: the Senate's unrevised Journals for that day's sitting
 item of business taken, whether it was debated, each senator who moved in
 it and every recorded division; the Debates (the words) were not yet out,
 and are read instead whenever they are. Nothing of the House qualifies: no
-same-day transcript is public, ParlVu's robots.txt disallows everything, and
-since 21 October www.ourcommons.ca and www.parl.ca answer 403 to both our
-machines. Because the Senate sits after the 16:45 London read (11:45 in
+same-day transcript is public and ParlVu's robots.txt disallows everything
+(www.ourcommons.ca and www.parl.ca refused us from 21 to 27 October). Because the Senate sits after the 16:45 London read (11:45 in
 Ottawa), --all reads Canada for the PREVIOUS weekday (QUALIFYING['ca']['day']
 'previous', read_date()); src/ca_live.py says the rest.
 
@@ -156,7 +155,7 @@ QUALIFYING = {
            "when": "after the Senate's sitting, the same evening in Ottawa",
            "delay": "21 October's Journals (the Senate rose at 15:25) were in the index by 20:06 "
                     "Ottawa time, its Debates not yet at 21:30; the House publishes nothing the "
-                    "same day and answers 403 since 21 October",
+                    "same day",
            "day": "previous"},
     # 23 October 2026: Chris, 'source the data where we are short'. The US House
     # (src/us_live.py) and Australia's House of Representatives (src/au_live.py).
