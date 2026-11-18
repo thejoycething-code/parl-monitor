@@ -14,7 +14,11 @@
 # runs (jobs/mx-history-backfill.sh), as it does for the weekly.
 #
 #     MX_HISTORY_SECONDS  the run's clock for all legislatures (default 2700)
-#     MX_HISTORY_LEGS     which legislatures, in order (default "65 64")
+#     MX_HISTORY_LEGS     which legislatures, in order (default "65 64"); "63 62
+#                         61" for 2009-18 (18 November 2026: Chris, "Fetch me
+#                         2009-18"), read from the Gaceta's vote tables since
+#                         SITL has none (mx_rollcalls.pull_gaceta_history):
+#                         about 20 requests a vote, so ~130 votes a 45-minute run
 #     MX_HISTORY_SHARD    K/N: read only the votes whose number is K mod N, so
 #                         N runs go side by side (15 November 2026: Chris,
 #                         "Can we run these side by side"). Shard 0 also reads
