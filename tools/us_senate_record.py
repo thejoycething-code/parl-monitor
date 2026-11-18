@@ -127,11 +127,19 @@ SKIP_CLASSES = frozenset({
     "SEXECREPORT", "SCOMMREPORT", "SINTROBILLS", "SSUBMISSION", "SCOSPONSORS", "SSTATEMENTS",
     "SSTATEMENTSIND", "SAMENDMENTSSUB", "SAMENDMENTTEXT", "SAMENDMENTTEXTIND", "SAUTHORITY",
     "SPRIVILEGES", "AUTHORIZEROTUNDA", "SNOMINATIONS", "SCONFIRMATIONS", "SWITHDRAWAL",
-    "SEXECCAL", "SREFERRED", "SDISCHARGED", "VOTEEXPLAIN", "PERSONALEXPLAIN"})
+    "SREFERRED", "SDISCHARGED", "VOTEEXPLAIN", "PERSONALEXPLAIN"})
+# SEXECCAL is READ (18 November 2026): in 2024 the Record files a nomination's
+# roll call as "Vote on the Austin Nomination (Executive Calendar)", class
+# SEXECCAL, and skipping the class lost those votes (24 January 2024: the
+# Digest counted 4, the Record gave 2). The granules on the Digest's vote
+# pages are read whatever their class (granules_to_read).
 
 VOTE_HEAD = re.compile(r"\[Rollcall Vote No\. (\d+) (Leg|Ex)\.\]")
 TALLY = re.compile(r"(?:resulted|announced)--yeas (\d+), nays (\d+)")
-LIST_HEAD = re.compile(r'^\s*(YEAS|NAYS|NOT VOTING|PRESENT|ANSWERED "PRESENT")--(\d+)\s*$')
+# "NAYS--- 47" is printed too (22 March 2024, vote 110).
+LIST_HEAD = re.compile(r'^\s*(YEAS|NAYS|NOT VOTING|PRESENT|ANSWERED "PRESENT")-{2,3}\s*(\d+)\s*$')
+# A page break inside a name list: "[[Page S67]]" (10 January 2024, vote 5).
+PAGE_MARK = re.compile(r"^\s*\[\[Page [A-Z]?\d+\]\]\s*$")
 POSITION = {"YEAS": "Yea", "NAYS": "Nay", "NOT VOTING": "Not Voting",
             "PRESENT": "Present", 'ANSWERED "PRESENT"': "Present"}
 _WORD = r"[A-Z](?:[^\W\d_]|['\-])*"
@@ -191,9 +199,9 @@ def _names(lines, i, want):
     out = []
     while i < len(lines):
         line = lines[i]
-        if not line.strip():
+        if not line.strip() or PAGE_MARK.match(line):
             i += 1
-            if out and len(out) >= want:
+            if out and len(out) >= want and not PAGE_MARK.match(line):
                 break
             continue
         pieces = [p for p in re.split(r"\s{2,}", line.strip()) if p]
@@ -410,7 +418,10 @@ _COUNT = {"no": 0, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 
           "thirteen": 13, "fourteen": 14, "fifteen": 15, "sixteen": 16, "seventeen": 17,
           "eighteen": 18, "nineteen": 19, "twenty": 20}
 RECORD_VOTES = re.compile(r"Record Votes?: (\w+) record votes? (?:was|were) taken today\."
-                          r"(?: \(Total--(\d+)\))?\s*(Pages? [S\d, -]+)?", re.I)
+                          r"(?: \(Total--(\d+)\))?", re.I)
+# The pages follow, sometimes after print junk: "(Total--21) 30Record VPages
+# S232-33, S235-36" (24 January 2024).
+DIGEST_PAGES = re.compile(r"Pages? (S[S\d, -]+)")
 _PAGE_RUN = re.compile(r"S(\d+)(?:-S?(\d+))?")
 
 
@@ -430,14 +441,19 @@ def parse_digest(text):
     """The Daily Digest's Senate chamber line -> (votes, total, pages), or
     None when it has none. 'Record Votes: Four record votes were taken today.
     (Total--256) Pages S5199-S5200, S5241' -> (4, 256, {5199, 5200, 5241})."""
-    hit = RECORD_VOTES.search(flat((text or "").replace("\x00", "")))
+    text = flat((text or "").replace("\x00", ""))
+    hit = RECORD_VOTES.search(text)
     if not hit:
         return None
     word = hit.group(1).lower()
     n = int(word) if word.isdigit() else _COUNT.get(word)
     if n is None:
         return None
-    return n, int(hit.group(2)) if hit.group(2) else None, expand_pages(hit.group(3))
+    pages = DIGEST_PAGES.search(text, hit.end())
+    if pages and pages.start() - hit.end() > 40:
+        pages = None
+    return (n, int(hit.group(2)) if hit.group(2) else None,
+            expand_pages(pages.group(1)) if pages else set())
 
 
 def start_page(granule_id):
@@ -447,18 +463,19 @@ def start_page(granule_id):
 
 def granules_to_read(granules, pages=None):
     """The Senate granules that can hold a roll call; given the Digest's
-    pages, only those starting on one of them or running onto one (the last
-    granule starting before it)."""
-    senate = [g for g in granules if g["granule_class"] == "SENATE"
-              and (g["sub_class"] or "") not in SKIP_CLASSES and start_page(g["granule_id"])]
+    pages, those starting on one of them, whatever their class (the Digest
+    says a roll call is there), and the last granule of a readable class
+    starting before it (it may run onto the page)."""
+    every = [g for g in granules if g["granule_class"] == "SENATE" and start_page(g["granule_id"])]
+    senate = [g for g in every if (g["sub_class"] or "") not in SKIP_CLASSES]
     if not pages:
         return senate
     keep = set()
     for p in pages:
         before = [g["granule_id"] for g in senate if start_page(g["granule_id"]) < p]
-        keep.update(g["granule_id"] for g in senate if start_page(g["granule_id"]) == p)
+        keep.update(g["granule_id"] for g in every if start_page(g["granule_id"]) == p)
         keep.update(before[-1:])
-    return [g for g in senate if g["granule_id"] in keep]
+    return [g for g in every if g["granule_id"] in keep]
 
 
 def read_digest(client, pid, granules):
