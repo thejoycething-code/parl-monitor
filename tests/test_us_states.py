@@ -74,6 +74,36 @@ def refusal(code, body):
     return FetchError("https://v3.openstates.org/bills", ust.FEED, "s", 1, err)
 
 
+class BulkUrlTests(unittest.TestCase):
+    """13 November 2026: a space in California's special-session bulk file
+    name raised http.client.InvalidURL and ended the fifty-state loop."""
+
+    def test_spaces_are_encoded(self):
+        u = ("https://data.openstates.org/csv/latest/"
+             "CA_20252026 Special Session 1_csv_7MZO6v5oD3YhAYnDg3z7pP.zip")
+        self.assertEqual(ust.bulk_url(u), "https://data.openstates.org/csv/latest/"
+                         "CA_20252026%20Special%20Session%201_csv_7MZO6v5oD3YhAYnDg3z7pP.zip")
+
+    def test_plain_and_encoded_urls_unchanged(self):
+        for u in ("https://data.openstates.org/csv/latest/TX_89R_csv_abc.zip",
+                  "https://data.openstates.org/csv/latest/CA_2025%20S1_csv_abc.zip"):
+            self.assertEqual(ust.bulk_url(u), u)
+
+    def test_unrequestable_url_is_a_gap_not_a_crash(self):
+        conn = sqlite3.connect(":memory:")
+        client = mock.Mock()
+        client.get_bytes.side_effect = ValueError("bad url")
+        gaps = []
+        with mock.patch.object(ust, "_gap", lambda c, t, m: gaps.append(m)):
+            ok = ust.bulk_read(conn, client, None, None,
+                               {"state": "ca", "session": "S1", "zip_url": "https://x/a b.zip"},
+                               "2026-11-18", ust.Tally(), log=lambda *a: None)
+        self.assertFalse(ok)
+        self.assertEqual(len(gaps), 1)
+        self.assertIn("CA S1", gaps[0])
+        self.assertEqual(client.get_bytes.call_args[0][0], "https://x/a%20b.zip")
+
+
 class KeyTests(unittest.TestCase):
     def test_readable_key_drops_spaces_never_uses_the_title(self):
         self.assertEqual(uss.bill_key("tx", "89R", "HB 229"), "TX/89R/HB229")
