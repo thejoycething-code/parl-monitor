@@ -79,5 +79,19 @@ class RF4RulesTest(unittest.TestCase):
             self.assertIsNone(re.search(pattern, text, re.I), pattern)
 
 
+
+
+class ItemHouse(unittest.TestCase):
+    """A Lords item's brief takes the Lords 5CA (18 November 2026): items carry
+    their House in items.legislature; before, every item got the Commons sheet."""
+
+    def test_house_from_legislature(self):
+        self.assertEqual(mb._item_house({"legislature": "Lords"}), "Lords")
+        self.assertEqual(mb._item_house({"legislature": "Commons"}), "Commons")
+        self.assertIsNone(mb._item_house({"legislature": "Holyrood"}))
+        self.assertIsNone(mb._item_house({"legislature": None}))
+        self.assertIsNone(mb._item_house({}))
+
+
 if __name__ == "__main__":
     unittest.main()

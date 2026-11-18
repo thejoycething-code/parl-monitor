@@ -25,8 +25,9 @@ when the comparables give a clear median. The TOTAL rows stay the
 template's formulas.
 
 Written to briefs/<slug>.md (readable) and briefs/<slug>.csv (paste-in,
-matching the Brief spreadsheet's row layout). Internal only: never copied
-to partner_site or docs.
+matching the Brief spreadsheet's row layout). Internal: since 18 November
+2026 (Chris) the password-gated staff site shows the UK's briefs at
+/campaign-briefs.html (src/campaign_brief_pages.py); never docs/.
 """
 
 from __future__ import annotations
@@ -377,7 +378,10 @@ def subjects(conn, today=None):
             "kind": r["source_feed"], "slug": r["source_feed"] + "-" + slugify(r["title"]),
             "title": r["title"], "areas": areas,
             "area_labels": [names.get(a) for a in areas],
-            "sponsor": None, "house": None, "stage": None,
+            # The item's own House (18 November 2026): a Lords written question
+            # or Lords business is decided by peers, so its 5CA is the Lords
+            # one. Without this every item fell back to the Commons sheet.
+            "sponsor": None, "house": _item_house(r), "stage": None,
             "next_key_date": r["deadline"], "what_next": None, "status": "open",
             "url": r["url"], "deadline": r["deadline"],
             "why": r["why_it_matters"],
@@ -432,6 +436,16 @@ def subjects(conn, today=None):
             "late_detection": c["late_detection"],
         })
     return out
+
+
+def _item_house(r):
+    """'Lords' or 'Commons' from an item's legislature, else None (the Commons
+    default downstream). A joint committee or a devolved item stays None."""
+    try:
+        leg = (r["legislature"] or "").strip().lower()
+    except (IndexError, KeyError):
+        return None
+    return {"lords": "Lords", "commons": "Commons"}.get(leg)
 
 
 def ledger_context(conn, areas, since_days=180):
