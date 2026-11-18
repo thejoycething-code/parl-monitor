@@ -703,7 +703,25 @@ def fill_amendments(conn, client, today, key, tax=None, wl=None, log=print, budg
             record = (_cg(client, CG_AMENDMENT.format(congress, atype.lower(), anum),
                           "cg-amendment-{0}-{1}".format(atype, anum), key).get("amendment") or {}
                       if atype and anum else {})
-        except (FetchError, ValueError, AttributeError) as exc:
+        except FetchError as exc:
+            if getattr(exc.cause, "code", None) == 404 and "/house-vote/" in str(exc.url):
+                # Congress.gov holds no such House vote: its house-vote
+                # records do not reach back to the older Congresses (the
+                # 111th answers 404, the 118th 200; probed 18 November 2026).
+                # Asking again never helps, and a gap here failed the whole
+                # congress-111 backfill period and held up every Senate year
+                # behind it. Checked, no text: the vote keeps its bill's areas.
+                conn.execute("UPDATE us_divisions SET amendment_checked=? WHERE division_key=?",
+                             (today, dkey))
+                conn.commit()
+                log("  {0} amendment: not in Congress.gov (404); left to its bill".format(dkey))
+                continue
+            # Not marked checked: asked again next run.
+            _gap(conn, today, "{0} amendment: {1}".format(dkey, str(exc)[:120]))
+            log("  [gap] {0} amendment: {1}".format(dkey, str(exc)[:70]))
+            gaps += 1
+            continue
+        except (ValueError, AttributeError) as exc:
             # Not marked checked: asked again next run.
             _gap(conn, today, "{0} amendment: {1}".format(dkey, str(exc)[:120]))
             log("  [gap] {0} amendment: {1}".format(dkey, str(exc)[:70]))
