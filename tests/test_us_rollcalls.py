@@ -8,6 +8,7 @@ import re
 import sqlite3
 import sys
 import unittest
+import urllib.error
 import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -620,6 +621,18 @@ class AmendmentTests(unittest.TestCase):
         usr.fill_amendments(self.conn, self.client("x."), "2026-10-09", "KEY", tax=TAX, wl=WL,
                             log=lambda *a: None)
         self.assertEqual(self.row()[4], "2026-10-09")
+
+    def test_a_vote_congress_gov_does_not_hold_is_checked_not_a_gap(self):
+        # 18 November 2026: house-vote answers 404 for the 111th Congress;
+        # three such gaps failed the congress-111 backfill period.
+        err = urllib.error.HTTPError(self.vote_url, 404, "Not Found", {}, io.BytesIO(b""))
+        client = FakeClient({self.vote_url: FetchError(self.vote_url, usr.FEED, "x", 1, err)})
+        self.assertEqual(usr.fill_amendments(self.conn, client, "2026-11-18", "KEY", tax=TAX,
+                                             wl=WL, log=lambda *a: None), (0, 0, 0))
+        key, text, own, areas, checked = self.row()
+        self.assertEqual((key, text, checked), (None, None, "2026-11-18"))
+        self.assertEqual(json.loads(areas), [1])   # still borrows the bill's areas
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM gaps").fetchone()[0], 0)
 
     def test_reclassify_keeps_the_amendment_rule(self):
         usr.fill_amendments(self.conn, self.client("to prohibit funding for a museum."),
