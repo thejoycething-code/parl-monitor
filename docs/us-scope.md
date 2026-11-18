@@ -1013,3 +1013,25 @@ Chris, 29 October 2026: the US gets the Ministers page Canada got on 28 October 
 - **No shadow cabinet.** The United States has none; each chamber's tab shows the majority and the minority party's leadership as party leadership, a role grouped by the party its title names (Bernie Sanders, an Independent, holds a Senate Democratic post and sits with the Democrats' leadership).
 - **Senate confirmation dates: the hook, waiting for the key.** Congress.gov's `/v3/nomination/{congress}` lists each nomination's description ("Marco Rubio, of Florida, to be Secretary of State.") and latest action ("Confirmed by the Senate by Yea-Nay Vote. 99 - 0."). With `congress_api_key` / `CONGRESS_API_KEY` (read as `tools/us_rollcalls.congress_key` reads it; an X-Api-Key header, never in a URL, a log or a gap row) the step reads this Congress's and the last one's civilian nominations, 250 a page, and `us_ministers.match_confirmations` dates each Cabinet holder where one confirmed nominee has the holder's surname and the holder's title (a "Deputy Attorney General" is not the "Attorney General"). The Mini has no key yet: the step prints one line, records no gap, and the page says the dates will be added. Built and tested against the API's documented reply shape, not a recorded reply: check the first keyed run's log.
 - **Measured from the Mac Mini, 29 October 2026**, into a scratch store: 2 executive, 21 Cabinet, 28 leadership posts, no gap. The page is 48 KB without member photos and 228 KB with the 28 leaders' photos embedded (the deploy's photo pack; Cabinet members outside Congress show initials).
+
+## Congress back to 2010, both chambers (18 November 2026)
+
+Chris, 18 November 2026: "get data on the federal level for all 50 states".
+The store then held the current Congress in full (all 535 seats, every House
+and Senate roll call of the 119th with positions, bills from the 118th) but
+nothing older: House roll calls began in January 2023, Senate roll calls in
+January 2025, floor speeches in July 2025.
+
+- **House votes, 111th to 117th Congresses, and speeches since 2010**: the
+  history plans `us:votes` (periods `congress-<n>`) and `us:speeches` were
+  already built and READY, but the nightly drain had never reached them:
+  `auto_keys` takes AUTO_LIMIT (12) plans a night, votes first and then by
+  country code, and on 15 November it picked `br ch do ec es eu hr hu ie it nl
+  pl`. They run by hand on the Mini (`HB_PLANS="us:votes us:speeches"`).
+- **Senate votes, 2009 to 2024**: new periods `senate-<year>` of the same
+  `us:votes` plan, `tools/us_senate_record.py --history`, from the
+  Congressional Record on www.govinfo.gov (senate.gov refuses the Mini and
+  GitHub). Names are matched against the senators in office on the day
+  (`TermRoster`, from the congress-legislators current and historical files),
+  with the term's party and state; a name that matches none or two is a gap,
+  never a guess.

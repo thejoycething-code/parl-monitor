@@ -219,6 +219,141 @@ class RosterTests(unittest.TestCase):
         self.assertIsNone(roster.find("Nobody"))
 
 
+def legislator(bio, first, last, terms, full=None, lis=None):
+    """A congress-legislators record: terms are (state, party, start, end)."""
+    name = {"first": first, "last": last}
+    if full:
+        name["official_full"] = full
+    return {"id": {"bioguide": bio, "lis": lis},
+            "name": name,
+            "terms": [{"type": "sen", "state": st, "party": party, "start": s, "end": e}
+                      for st, party, s, e in terms]}
+
+
+def term_roster(senators=SENATORS, start="2025-01-03", end="2031-01-03"):
+    """Every senator of SENATORS in office from `start` to `end`."""
+    recs = []
+    for i, (name, state, party) in enumerate(senators):
+        last = name.replace(", Jr.", "").split()[-1]
+        if name in ("Catherine Cortez Masto", "Chris Van Hollen", "Lisa Blunt Rochester",
+                    "Shelley Moore Capito", "Margaret Wood Hassan", "Ben Ray Luján"):
+            last = {"Catherine Cortez Masto": "Cortez Masto", "Chris Van Hollen": "Van Hollen",
+                    "Lisa Blunt Rochester": "Blunt Rochester",
+                    "Shelley Moore Capito": "Capito", "Margaret Wood Hassan": "Hassan",
+                    "Ben Ray Luján": "Luján"}[name]
+        full_party = {"D": "Democrat", "R": "Republican", "I": "Independent"}[party]
+        recs.append(legislator("X{0:06d}".format(i), name.split()[0], last,
+                               [(state, full_party, start, end)], full=name,
+                               lis="S{0:03d}".format(i)))
+    return usrec.TermRoster(usrec.senate_terms(recs))
+
+
+class TermRosterTests(unittest.TestCase):
+    """Past Congresses (18 November 2026): names matched to the senators in
+    office on the day, from the congress-legislators terms."""
+
+    RECORDS = [
+        legislator("B000944", "Sherrod", "Brown",
+                   [("OH", "Democrat", "2007-01-04", "2013-01-03"),
+                    ("OH", "Democrat", "2013-01-03", "2019-01-03")], full="Sherrod Brown"),
+        legislator("B001268", "Scott", "Brown", [("MA", "Republican", "2010-02-04", "2013-01-03")]),
+        legislator("K000384", "Tim", "Kaine", [("VA", "Democrat", "2013-01-03", "2019-01-03")],
+                   full="Timothy M. Kaine"),
+        legislator("W000437", "Roger", "Wicker", [("MS", "Republican", "2007-12-31", "2013-01-03")],
+                   full="Roger F. Wicker"),
+        # A House term never puts anyone on the Senate roster.
+        {"id": {"bioguide": "H000001"}, "name": {"first": "Hugh", "last": "Kaine"},
+         "terms": [{"type": "rep", "state": "VA", "party": "Democrat",
+                    "start": "2011-01-05", "end": "2013-01-03"}]},
+    ]
+
+    def roster(self):
+        return usrec.TermRoster(usrec.senate_terms(self.RECORDS))
+
+    def test_only_senators_in_office_that_day(self):
+        day = self.roster().on("2012-06-12")
+        self.assertIsNone(day.find("Kaine"))              # sworn in 2013; the House Kaine never
+        self.assertEqual(day.find("Wicker")[0], "W000437")
+        self.assertEqual(self.roster().on("2014-03-04").find("Kaine")[0], "K000384")
+        self.assertIsNone(self.roster().on("2014-03-04").find("Wicker"))  # term ended
+
+    def test_two_browns_need_the_state_one_brown_does_not(self):
+        day = self.roster().on("2011-03-01")
+        self.assertIsNone(day.find("Brown"))
+        self.assertEqual(day.find("Brown", "MA")[0], "B001268")
+        self.assertEqual(day.find("Brown", "OH")[0], "B000944")
+        # Before Scott Brown was sworn in, "Brown" is Sherrod Brown alone.
+        self.assertEqual(self.roster().on("2010-01-20").find("Brown")[0], "B000944")
+
+    def test_the_terms_party_and_state_are_stored_not_todays(self):
+        bio, name, state, party, _lis = self.roster().on("2011-03-01").find("Brown", "MA")
+        self.assertEqual((name, state, party), ("Scott Brown", "MA", "R"))
+
+    def test_both_fixture_votes_resolve_on_the_day(self):
+        day = term_roster().on("2026-09-30")
+        for name in (PID + "-pt1-PgS5199", PID + "-pt1-PgS5199-3"):
+            (d,) = usrec.parse_record_votes(text(name))
+            self.assertEqual(usrec.resolve(d, day), [])
+            self.assertEqual(len({p["bioguide"] for p in d["positions"]}), 100)
+
+    def test_nobody_is_in_office_outside_the_terms(self):
+        (d,) = usrec.parse_record_votes(text(PID + "-pt1-PgS5199"))
+        self.assertEqual(len(usrec.resolve(d, term_roster().on("2024-06-01"))), 100)
+
+    def test_a_history_day_is_stored_with_no_senators_in_the_store(self):
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        stored, _ours, _gaps = usrec.read_day(conn, day_client(), {"packageId": PID,
+                                                                    "dateIssued": "2026-09-30"},
+                                              term_roster(), TAX, WL, "2026-10-30",
+                                              log=lambda *a: None)
+        self.assertEqual(stored, 2)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM us_votes WHERE "
+                                      "division_key='senate-119-2-253'").fetchone()[0], 100)
+        row = conn.execute("SELECT m.name, m.chamber, v.party, v.state FROM us_votes v JOIN "
+                           "us_members m USING (bioguide) WHERE v.division_key='senate-119-2-253' "
+                           "AND m.bioguide='X000006'").fetchone()
+        self.assertEqual(row, ("Angus S. King, Jr.", "senate", "I", "ME"))
+
+    def test_history_pull_reads_the_terms_once_and_says_when_the_clock_stops(self):
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        asked, lines = [], []
+
+        class TermsClient(FakeClient):
+            def get_json(self, url, feed, slug, archive=True, **kw):
+                asked.append(url)
+                return []
+
+        class Spent:
+            seconds = 60.0
+
+            def exhausted(self):
+                return True
+
+            def disclose(self, what, done):
+                return "  time budget (60s) reached after {0} {1}; the rest drains".format(
+                    done, what)
+
+        client = TermsClient({})
+        orig = rec.list_days_sitemap
+        rec.list_days_sitemap = lambda c, s, u: [{"packageId": PID, "dateIssued": "2026-09-30"}]
+        try:
+            got = usrec.pull(conn, client, "2026-10-30", since="2010-01-01", until="2010-12-31",
+                             tax=TAX, wl=WL, log=lines.append, budget=Spent(), history=True)
+        finally:
+            rec.list_days_sitemap = orig
+        self.assertEqual(got, (0, 0, 0))
+        self.assertEqual(asked, [usrec.MEMBERS_CURRENT, usrec.MEMBERS_HISTORICAL])
+        self.assertTrue(any("time budget" in x for x in lines))
+
+    def test_the_plan_reads_the_senate_years_before_2025(self):
+        from src import history_plans
+        plan = history_plans.all_plans()[("us", "votes")]
+        senate = [p for p in plan.periods if p.label.startswith("senate-")]
+        self.assertEqual([p.label for p in senate][0], "senate-2024")
+        self.assertEqual([p.label for p in senate][-1], "senate-2009")
+        self.assertIn("--history", senate[0].argv)
+
+
 class PullTests(unittest.TestCase):
     def test_a_day_is_stored_from_the_record_and_marked(self):
         conn, client = store(), day_client()
