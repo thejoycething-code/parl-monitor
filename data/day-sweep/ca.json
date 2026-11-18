@@ -1,11 +1,12 @@
 {
  "cc": "ca",
- "read": "2026-11-17",
+ "read": "2026-11-18",
  "seeded": "2026-10-21",
  "sent": {
   "ca|agenda|45-1/C-34|2026-10-28": "2026-10-28",
   "ca|agenda|45-1/C-34|2026-10-29": "2026-10-29",
   "ca|agenda|45-1/C-34|2026-11-17": "2026-11-13",
+  "ca|agenda|45-1/C-34|2026-11-19": "2026-11-18",
   "ca|agenda|45-1/S-231|2026-10-21": "2026-10-21",
   "ca|agenda|45-1/S-231|2026-10-22": "2026-10-22",
   "ca|agenda|45-1/S-231|2026-10-27": "2026-10-27",
@@ -15,6 +16,7 @@
   "ca|agenda|45-1/S-231|2026-11-04": "2026-11-04",
   "ca|agenda|45-1/S-231|2026-11-05": "2026-11-05",
   "ca|agenda|45-1/S-231|2026-11-17": "2026-11-06",
+  "ca|agenda|45-1/S-231|2026-11-18": "2026-11-18",
   "ca|agenda|45-1/S-240|2026-10-21": "2026-10-21",
   "ca|agenda|45-1/S-240|2026-10-22": "2026-10-22",
   "ca|agenda|45-1/S-240|2026-10-27": "2026-10-27",
@@ -24,6 +26,7 @@
   "ca|agenda|45-1/S-240|2026-11-04": "2026-11-04",
   "ca|agenda|45-1/S-240|2026-11-05": "2026-11-05",
   "ca|agenda|45-1/S-240|2026-11-17": "2026-11-06",
+  "ca|agenda|45-1/S-240|2026-11-18": "2026-11-18",
   "ca|agenda|c-41, medical assistance in dying safeguards act: second reading (first time deb|2026-10-30": "2026-10-30",
   "ca|agenda|c-41, medical assistance in dying safeguards act: second reading (resuming debat|2026-11-02": "2026-10-30",
   "ca|agenda|c-41, medical assistance in dying safeguards act: second reading (resuming debat|2026-11-03": "2026-11-03",
@@ -33,6 +36,7 @@
   "ca|agenda|case of privilege concerning the leak of information relating to the first repor|2026-10-27": "2026-10-21",
   "ca|agenda|case of privilege concerning the leak of information relating to the first repor|2026-11-03": "2026-10-29",
   "ca|agenda|case of privilege concerning the leak of information relating to the first repor|2026-11-17": "2026-11-12",
-  "ca|new|45-1/C-41": "2026-10-27"
+  "ca|new|45-1/C-41": "2026-10-27",
+  "ca|question|45-1/q-1686": "2026-11-18"
  }
 }
