@@ -3990,27 +3990,37 @@
       "sha256": "a048bee16fcf7f269c07b610d5f3b95461b8856bb8144ff3a09e1699284385f3"
     },
     "2026-11-18": {
-      "bytes": 3910906,
+      "bytes": 111767657,
       "feeds": [
         "au-rollcalls",
         "br-chamber",
+        "cl-rollcalls",
         "do-amendment-text",
         "do-chamber",
+        "es-rollcalls",
+        "holyrood",
+        "hr-rollcalls",
         "hu-felicitas",
         "hu-gazette",
         "hu-govdocs",
         "hu-ministers",
         "hu-wapi",
+        "ie-rollcalls",
+        "it-rollcalls",
         "member-intel",
+        "nl-rollcalls",
+        "pl-rollcalls",
+        "sk-rollcalls",
+        "sv-rollcalls",
         "us-division-brief",
         "us-record",
         "us-senate-record"
       ],
-      "files": 1459,
-      "parts": 5,
+      "files": 12521,
+      "parts": 6,
       "published_by": "local",
-      "published_utc": "2026-11-18T03:53:32Z",
-      "sha256": "ee892442ef40be0b005b8e5fa89c6300fae07a1644b57e0befe7da717261e6a0"
+      "published_utc": "2026-11-18T04:45:36Z",
+      "sha256": "2191214dfd74dd9114b500925411ffac249224d3ecaef8e57b763c8d3b38d94f"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
