@@ -4,29 +4,44 @@
     "reported": "2026-11-12",
     "reported_age": 12
   },
-  "feed:hu_members": {
-    "first": "2026-11-05",
-    "reported": "2026-11-12",
-    "reported_age": 19
+  "feed:eu_agenda": {
+    "first": "2026-11-18",
+    "reported": "2026-11-18",
+    "reported_age": 11
   },
-  "feed:hu_sittings": {
-    "first": "2026-11-05",
-    "reported": "2026-11-12",
-    "reported_age": 19
+  "feed:eu_cmte_docs": {
+    "first": "2026-11-18",
+    "reported": "2026-11-18",
+    "reported_age": 11
+  },
+  "feed:eu_cmte_meetings": {
+    "first": "2026-11-18",
+    "reported": "2026-11-18",
+    "reported_age": 11
+  },
+  "feed:eu_consultations": {
+    "first": "2026-11-18",
+    "reported": "2026-11-18",
+    "reported_age": 11
+  },
+  "feed:eu_ecis": {
+    "first": "2026-11-18",
+    "reported": "2026-11-18",
+    "reported_age": 11
+  },
+  "feed:eu_pqs": {
+    "first": "2026-11-18",
+    "reported": "2026-11-18",
+    "reported_age": 11
   },
   "lost:Argentina weekly:ar_bills": {
     "first": "2026-11-15",
     "reported": "2026-11-15",
     "reported_age": 15
   },
-  "lost:Hungary weekly:hu_members": {
-    "first": "2026-11-15",
-    "reported": "2026-11-15",
-    "reported_age": 22
-  },
-  "lost:Hungary weekly:hu_sittings": {
-    "first": "2026-11-15",
-    "reported": "2026-11-15",
-    "reported_age": 22
+  "pipeline:EU weekly": {
+    "first": "2026-11-18",
+    "reported": "2026-11-18",
+    "reported_age": 11
   }
 }
