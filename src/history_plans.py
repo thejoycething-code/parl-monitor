@@ -251,15 +251,20 @@ VOTES = [
     Plan("us", "votes", "ready",
          "House Clerk roll calls by Congress, with GovInfo BILLSTATUS and the legislators files",
          "1990",
-         "House roll calls with every position; the Senate's votes (senate.gov refuses the "
-         "Mini) stay with the GitHub half, so --no-senate. BILLSTATUS before the 113th "
-         "Congress: the first run says.",
+         "House roll calls with every position, by Congress (senate.gov refuses the Mini "
+         "and GitHub, so --no-senate); then the Senate's, a year at a time, from the "
+         "Congressional Record (tools/us_senate_record.py --history: names matched to the "
+         "senators in office that day; 18 November 2026). The store's Senate votes begin "
+         "in January 2025. BILLSTATUS before the 113th Congress: the first run says.",
          periods=terms("us_rollcalls.py", "--congress",
                        [(118, "2023-01-03", "2025-01-03", 1500), (117, "2021-01-03", "2023-01-03", 1500),
                         (116, "2019-01-03", "2021-01-03", 1500), (115, "2017-01-03", "2019-01-03", 1500),
                         (114, "2015-01-06", "2017-01-03", 1400), (113, "2013-01-03", "2015-01-03", 1400),
                         (112, "2011-01-05", "2013-01-03", 1700), (111, "2009-01-06", "2011-01-03", 1700)],
-                       extra=("--no-senate",)),
+                       extra=("--no-senate",))
+         + years("us_senate_record.py", lambda y, s0, e0: ["--history", "--since", s0,
+                                                           "--until", e0, "--budget-seconds", B],
+                 first=2009, last=2024, per=900, prefix="senate-"),
          hosts=("clerk.house.gov", "www.govinfo.gov", "unitedstates.github.io")),
     Plan("ca", "votes", "ready",
          "openparliament.ca API (documented; the House's own hosts refuse us): divisions by session",

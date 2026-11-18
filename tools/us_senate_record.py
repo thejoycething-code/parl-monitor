@@ -4,6 +4,7 @@
     python3 tools/us_senate_record.py                  # every day since the last stored vote
     python3 tools/us_senate_record.py --since 2026-09-30 --until 2026-10-02
     python3 tools/us_senate_record.py --db /tmp/us.db  # anywhere but the store
+    python3 tools/us_senate_record.py --history --since 2012-01-01 --until 2012-12-31
 
 WHY (30 October 2026). senate.gov's vote files are the Senate's own record
 and stay the first source (tools/us_rollcalls.py pull_senate). They refuse
@@ -72,6 +73,22 @@ call and senate.gov replaces either fallback. watch.vote's terms (section 4)
 bar systematic scraping and redistribution: this reads a handful of roll
 calls a week through the API it documents for programs, and only when both
 official routes failed. --no-watch-vote reads the Record only.
+
+PAST CONGRESSES (18 November 2026, Chris: "get data on the federal level
+for all 50 states"). The store's Senate votes began in January 2025:
+senate.gov's own files refuse both the Mini and GitHub, so the history
+backfill (src/history_plans.py, us votes, periods 'senate-<year>') reads
+the Record a year at a time with --history. The roster the names are
+matched against is then the senators IN OFFICE ON THE DAY (TermRoster),
+from the congress-legislators current and historical files (the same host
+the crosswalk comes from): every Senate term with its state, party, start
+and end. Nobody outside office that day can be matched, so two Senators
+Brown, or a senator who has since left, are never confused; the party and
+state stored with a position are the term's, not today's. Matching is the
+same: the surname (the term holder's last name, or the end of the official
+name) and the state when printed; none or more than one is a gap. Without
+--history nothing changes. A history run never asks watch.vote, exits 3
+on gaps (the backfill's 'partial', kept) and says when its clock stopped it.
 
 Separation guarantee: writes us_divisions, us_votes, us_members (via
 us_rollcalls.store_division) and the shared gaps table. ONE WRITER AT A
@@ -277,6 +294,67 @@ class Roster:
         return None
 
 
+MEMBERS_CURRENT = "https://unitedstates.github.io/congress-legislators/legislators-current.json"
+MEMBERS_HISTORICAL = usr.MEMBERS_HISTORICAL
+
+
+def senate_terms(records):
+    """congress-legislators records -> [(bioguide, full name, last name, state,
+    party initial, lis, start, end)], one per Senate term."""
+    out = []
+    for r in records or []:
+        ids, name = r.get("id") or {}, r.get("name") or {}
+        if not ids.get("bioguide"):
+            continue
+        full = name.get("official_full") or " ".join(
+            x for x in (name.get("first"), name.get("last")) if x)
+        for t in r.get("terms") or []:
+            if t.get("type") != "sen" or not t.get("start"):
+                continue
+            out.append((ids["bioguide"], full, name.get("last") or "", t.get("state"),
+                        (t.get("party") or "")[:1] or None, ids.get("lis"), t["start"],
+                        t.get("end") or "9999-12-31"))
+    return out
+
+
+class TermRoster:
+    """Printed surname (and state) -> the one senator IN OFFICE ON THE DAY.
+    Built once from every Senate term; .on(date) gives a Roster-like
+    object for one day. A term's end day counts as in office (terms end
+    and begin on 3 January at noon; the Senate seldom votes that day, and
+    a successor who shares the surname and state does not exist)."""
+
+    def __init__(self, terms):
+        self.terms = list(terms)
+
+    @classmethod
+    def fetch(cls, client):
+        records = []
+        for url, what in ((MEMBERS_CURRENT, "legislators-current"),
+                          (MEMBERS_HISTORICAL, "legislators-historical")):
+            records += client.get_json(url, FEED, what, archive=False) or []
+        return cls(senate_terms(records))
+
+    def on(self, date):
+        return _DayRoster([t for t in self.terms if t[6] <= date <= t[7]])
+
+
+class _DayRoster:
+    def __init__(self, terms):
+        self.terms = terms
+
+    def find(self, surname, state=None):
+        want = fold(surname)
+        hits = {t[0]: t for t in self.terms
+                if (fold(t[2]) == want or bare_name(t[1]) == want
+                    or bare_name(t[1]).endswith(" " + want))
+                and (state is None or t[3] == state)}
+        if len(hits) != 1:
+            return None
+        b, full, _last, st, party, lis, _s, _e = next(iter(hits.values()))
+        return (b, full, st, party, lis)
+
+
 def resolve(d, roster):
     """Fill d['positions'] from the printed lists. Returns the names nobody
     (or more than one senator) answers to: those are left out."""
@@ -414,6 +492,8 @@ def read_day(conn, client, pkg, roster, tax, wl, today, log=print, budget=None):
     read. Without a Digest line, or when those pages do not give every vote
     it counts, every Senate granule that can hold a roll call is read."""
     pid, date = pkg["packageId"], pkg["dateIssued"]
+    if isinstance(roster, TermRoster):
+        roster = roster.on(date)
     try:
         granules = rec.parse_mods(client.get_bytes(rec.MODS.format(pid), FEED,
                                                    "mods-{0}".format(pid)))
@@ -477,7 +557,7 @@ def _read_granules(conn, client, pid, date, todo, roster, tax, wl, today, log, b
 
 
 def pull(conn, client, today, since=None, until=None, tax=None, wl=None, log=print,
-         budget=None):
+         budget=None, history=False, roster=None):
     tax = tax if tax is not None else filt.load_taxonomy(usr.TAXONOMY)
     wl = wl if wl is not None else usr.empty_watchlist()
     try:
@@ -487,13 +567,23 @@ def pull(conn, client, today, since=None, until=None, tax=None, wl=None, log=pri
         conn.commit()
         log("  [gap] the Record's sitemap did not answer: {0}".format(str(exc)[:80]))
         return 0, 0, 1
-    roster = Roster(conn, us_store.congress_on(today))
+    if roster is None and history:
+        try:
+            roster = TermRoster.fetch(client)
+        except (FetchError, ValueError) as exc:
+            _gap(conn, today, "congress-legislators: {0}".format(exc))
+            conn.commit()
+            log("  [gap] the senators' terms did not answer: {0}".format(str(exc)[:80]))
+            return 0, 0, 1
+    if roster is None:
+        roster = Roster(conn, us_store.congress_on(today))
     stored = ours = gaps = 0
-    for pkg in days:
+    for n, pkg in enumerate(days):
+        if budget is not None and budget.exhausted():
+            log(budget.disclose("Record days", n))
+            break
         s, o, g = read_day(conn, client, pkg, roster, tax, wl, today, log=log, budget=budget)
         stored, ours, gaps = stored + s, ours + o, gaps + g
-        if budget is not None and budget.exhausted():
-            break
     return stored, ours, gaps
 
 
@@ -615,7 +705,12 @@ def main():
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
     ap.add_argument("--no-watch-vote", action="store_true",
                     help="read the Record only, not watch.vote after it")
+    ap.add_argument("--history", action="store_true",
+                    help="a past period (the history backfill): match names against the "
+                         "senators in office on each day; no watch.vote; exit 3 on gaps")
     args = ap.parse_args()
+    if args.history and not args.since:
+        ap.error("--history needs --since")
     today = datetime.date.today().isoformat()
     http = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"))
     http.set_host_throttle(WV_HOST, WV_PACE_S)
@@ -623,9 +718,12 @@ def main():
     conn = db.init_db(db.connect(args.db))
     budget = drain.Budget(args.budget_seconds)
     stored, ours, gaps = pull(conn, client, today, since=args.since, until=args.until,
-                              budget=budget)
+                              budget=budget, history=args.history)
     print("us-senate-record: {0} new Senate vote(s) from the Congressional Record, "
           "{1} on our ground, {2} gap(s)".format(stored, ours, gaps))
+    if args.history:
+        conn.close()
+        return 3 if gaps else 0
     if not args.no_watch_vote and not budget.exhausted():
         s, o, g = fill_from_watch_vote(conn, client, today, budget=budget)
         print("us-senate-record: {0} more from watch.vote, {1} on our ground, "
