@@ -15,7 +15,7 @@ _Weekly, after the Provinces weekly collection; to Christopher by DM._
 
 ## Alberta
 
-_Legislative Assembly of Alberta. 1 bill moved, 7 speaker-debates in Hansard. Latest division in the store 5 Nov; latest Hansard day read 5 Nov._
+_Legislative Assembly of Alberta. 1 bill moved, 7 speaker-debates in Hansard. Latest division in the store 17 Nov; latest Hansard day read 17 Nov._
 
 **Bills (1)**
 
@@ -42,17 +42,17 @@ _Legislative Assembly of Alberta. 1 bill moved, 7 speaker-debates in Hansard. La
 
 **5CA, signed readings only:** 32 confirmed division reading(s).
 - Abortion: ++ 0 · + 46 · 0 (not placed) 15 · - 0 · -- 25 (of 86 sitting)
-- Assisted dying: ++ 42 · + 1 · 0 (not placed) 21 · - 7 · -- 15 (of 86 sitting)
-- Gender medicine children: ++ 41 · + 5 · 0 (not placed) 1 · - 2 · -- 37 (of 86 sitting)
-- Sex based rights: ++ 41 · + 5 · 0 (not placed) 1 · - 2 · -- 37 (of 86 sitting)
-- Parental rights education: ++ 41 · + 5 · 0 (not placed) 1 · - 2 · -- 37 (of 86 sitting)
-- Free speech, privacy and civil liberties: ++ 42 · + 4 · 0 (not placed) 3 · - 3 · -- 34 (of 86 sitting)
+- Assisted dying: ++ 0 · + 43 · 0 (not placed) 21 · - 7 · -- 15 (of 86 sitting)
+- Gender medicine children: ++ 0 · + 47 · 0 (not placed) 1 · - 2 · -- 36 (of 86 sitting)
+- Sex based rights: ++ 0 · + 47 · 0 (not placed) 1 · - 2 · -- 36 (of 86 sitting)
+- Parental rights education: ++ 0 · + 47 · 0 (not placed) 1 · - 2 · -- 36 (of 86 sitting)
+- Free speech, privacy and civil liberties: ++ 0 · + 45 · 0 (not placed) 5 · - 3 · -- 33 (of 86 sitting)
 - Freedom of religion: ++ 0 · + 19 · 0 (not placed) 57 · - 10 · -- 0 (of 86 sitting)
 - Marriage family: ++ 0 · + 3 · 0 (not placed) 75 · - 8 · -- 0 (of 86 sitting)
 
 ## Saskatchewan
 
-_Legislative Assembly of Saskatchewan. 1 new bill, 3 speaker-debates in Hansard. Latest division in the store 5 Nov; latest Hansard day read 10 Nov._
+_Legislative Assembly of Saskatchewan. 1 new bill, 3 speaker-debates in Hansard. Latest division in the store 5 Nov; latest Hansard day read 17 Nov._
 
 **Bills (1)**
 
@@ -70,11 +70,11 @@ _Legislative Assembly of Saskatchewan. 1 new bill, 3 speaker-debates in Hansard.
   _The government introduced a new assisted dying bill in Saskatchewan. First reading is routine, but it starts the clock for scrutiny of the text and belongs in the weekly edition._
 
 **5CA, signed readings only:** 4 confirmed division reading(s).
-- Parental rights education: ++ 16 · + 1 · 0 (not placed) 32 · - 1 · -- 11 (of 61 sitting)
+- Parental rights education: ++ 0 · + 17 · 0 (not placed) 32 · - 1 · -- 11 (of 61 sitting)
 
 ## Yukon
 
-_Yukon Legislative Assembly. 10 speaker-debates in Hansard. Latest division in the store 5 Nov; latest Hansard day read 4 Nov._
+_Yukon Legislative Assembly. 10 speaker-debates in Hansard. Latest division in the store 5 Nov; latest Hansard day read 5 Nov._
 
 **Hansard on our ground (10 speaker-debate(s); one line each, never the speech)**
 
@@ -99,7 +99,8 @@ _Yukon Legislative Assembly. 10 speaker-debates in Hansard. Latest division in t
 - **[0]** **Brent McDonald** (New Democratic Party) · 14 Oct · Government Bills: “The potential of those people leaving our community is going to change the whole fabric of our existence there. At the moment, it seems like it’s a case of ten…” (Free speech, privacy and civil liberties) [Hansard](https://yukonassembly.ca/sites/default/files/hansard/36-1-43.pdf) _(collected late)_
   _A tenancy debate on no-cause evictions. Nothing here touches a CitizenGO campaign area, so it needs no attention._
 
-**5CA:** no signed reading for Yukon yet, so nobody is placed; the sheets (data/5ca/prov-5ca-yt-*.csv) are evidence lists.
+**5CA, AUTOMATIC VERDICTS, NOT SIGNED OFF:** no signed reading for Yukon yet; members are placed only by the Mac Mini's automatic verdicts, at + or - only (rows marked [AUTOMATIC] in data/5ca/prov-5ca-yt-*.csv).
+- Abortion: ++ 0 · + 0 · 0 (not placed) 13 · - 8 · -- 0 (of 21 sitting)
 
 ## Northwest Territories
 
@@ -120,23 +121,23 @@ _Legislative Assembly of the Northwest Territories. 4 speaker-debates in Hansard
 
 ## Coverage
 
-- **Alberta:** store last read 11 November 2026; latest division 5 November 2026, latest Hansard day 5 November 2026.
-- **Saskatchewan:** store last read 11 November 2026; latest division 5 November 2026, latest Hansard day 10 November 2026.
-- **British Columbia:** store last read 11 November 2026; latest division 28 May 2026, latest Hansard day 28 May 2026.
-- **Manitoba:** store last read 11 November 2026; latest division 29 October 2026, latest Hansard day 29 October 2026.
-- **Ontario:** store last read 11 November 2026; latest division 5 November 2026, latest Hansard day 5 November 2026.
-- **Quebec:** store last read 11 November 2026; latest division 12 June 2026, latest Hansard day 12 June 2026.
-- **New Brunswick:** store last read 11 November 2026; latest division 29 October 2026, latest Hansard day 20 October 2026.
-- **Newfoundland and Labrador:** store last read 11 November 2026; latest division 29 October 2026, latest Hansard day 5 November 2026.
-- **Nova Scotia:** store last read 11 November 2026; latest division 18 September 2026, latest Hansard day 18 September 2026.
-- **Yukon:** store last read 11 November 2026; latest division 5 November 2026, latest Hansard day 4 November 2026.
-- **Northwest Territories:** store last read 11 November 2026; latest division 6 November 2026, latest Hansard day 6 November 2026.
-- **Nunavut:** store last read 11 November 2026; latest division none, latest Hansard day 5 November 2026.
+- **Alberta:** store last read 18 November 2026; latest division 17 November 2026, latest Hansard day 17 November 2026.
+- **Saskatchewan:** store last read 18 November 2026; latest division 5 November 2026, latest Hansard day 17 November 2026.
+- **British Columbia:** store last read 18 November 2026; latest division 28 May 2026, latest Hansard day 28 May 2026.
+- **Manitoba:** store last read 18 November 2026; latest division 29 October 2026, latest Hansard day 29 October 2026.
+- **Ontario:** store last read 18 November 2026; latest division 17 November 2026, latest Hansard day 17 November 2026.
+- **Quebec:** store last read 18 November 2026; latest division 12 June 2026, latest Hansard day 12 June 2026.
+- **New Brunswick:** store last read 18 November 2026; latest division 29 October 2026, latest Hansard day 22 October 2026.
+- **Newfoundland and Labrador:** store last read 18 November 2026; latest division 16 November 2026, latest Hansard day 17 November 2026.
+- **Nova Scotia:** store last read 18 November 2026; latest division 18 September 2026, latest Hansard day 18 September 2026.
+- **Yukon:** store last read 18 November 2026; latest division 5 November 2026, latest Hansard day 5 November 2026.
+- **Northwest Territories:** store last read 18 November 2026; latest division 6 November 2026, latest Hansard day 6 November 2026.
+- **Nunavut:** store last read 15 November 2026; latest division 26 October 2023, latest Hansard day 5 November 2026.
 - **Prince Edward Island:** not collected (Radware CAPTCHA on every inner page, from CI too). The Northwest Territories and Nunavut are not collected.
 - **Bill stages:** Manitoba, Ontario and Saskatchewan bill pages give the store no dated stages, so their bills show here only through a division; Nova Scotia's are dated for the bills read since its build.
 - **Yukon** (from 9 November 2026) has its roster and divisions; no bills or Hansard speeches yet.
 - **Fallen bills** are shown the week a province's next session first appears in the store; a dissolution with no new session yet (Quebec's, for the 5 October 2026 election) shows when the new legislature's first session is collected.
-- **Judge:** 442 item(s) scored so far (tools/prov_triage.py; the session judge, jobs/prov-session-judge.sh, is the free default).
+- **Judge:** 450 item(s) scored so far (tools/prov_triage.py; the session judge, jobs/prov-session-judge.sh, is the free default).
 - **Noise filter** (config/prov-noise.yaml): 3 item(s) on our ground muted from this edition (Alberta 1 bill, 2 divisions); 1 item(s) shown with a noise area taken off. Muted items stay in the store; a watched item, or one a signed reading covers, is never muted.
 - **5CA sheets** are rebuilt every week (data/5ca/prov-5ca-*.csv); only confirmed readings in config/prov_stance.yaml place anyone.
 - **Migration** is matched and stored but not shown, as in every edition here.
