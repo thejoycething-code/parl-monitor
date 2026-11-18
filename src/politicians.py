@@ -53,7 +53,11 @@ CHAMBERS = (
 VOTE_PAGE = {"uk": "/uk-votes.html", "sp": "/sp-votes.html", "sd": "/sd-votes.html", "ni": "/ni-votes.html",
              "ca": "/ca-votes.html"}       # Canada: src/country_politicians.py (8 November 2026)
 COLUMN = {0: "++", 1: "+", 2: "0", 3: "-", 4: "--"}
-EVENT_KINDS = (("debate", "Debates"), ("pq", "Questions"), ("edm", "EDMs"))
+EVENT_KINDS = (("debate", "Debates"), ("pq", "Questions"), ("edm", "EDMs"), ("bill", "Bills"))
+# One word per kind for a row's tag. "bill" (sponsored and cosponsored bills,
+# the US Congress, 18 November 2026) shows only where a chamber lists it in its kinds.
+EVENT_WORD = {"debate": "Debate", "pq": "Question", "edm": "EDM", "bill": "Bill"}
+OPT_IN_KINDS = ("bill",)
 BIOS = os.path.join(ROOT, "data", "bios.json")          # tools/fetch_bios.py: Wikidata facts and Wikipedia's lead
 EVENT_CAP = 300
 HIDDEN = {11}                                       # migration: matched, never shown
@@ -556,7 +560,7 @@ PAGE_CSS = """
 .pp-ev div:last-child { border-bottom:0; }
 .pp-ev .d { font:700 .72rem "Roboto Mono", ui-monospace, monospace; color:#8A9097; }
 .pp-k { font:700 .62rem/1 Roboto, sans-serif; letter-spacing:.06em; text-transform:uppercase; padding:.3rem .4rem; border-radius:5px; background:#EEF1F6; color:#5F6670; text-align:center; }
-.pp-k.vote { background:#E8F0FE; color:#2F6FE0; } .pp-k.debate { background:#EFE7FB; color:#6A3FC1; } .pp-k.pq { background:#FFF3CD; color:#7A5B00; } .pp-k.edm { background:#E3F4F2; color:#0B6E63; }
+.pp-k.vote { background:#E8F0FE; color:#2F6FE0; } .pp-k.debate { background:#EFE7FB; color:#6A3FC1; } .pp-k.pq { background:#FFF3CD; color:#7A5B00; } .pp-k.edm { background:#E3F4F2; color:#0B6E63; } .pp-k.bill { background:#FDECEA; color:#A03A2C; }
 .pp-q { border-left:3px solid #4285f4; padding:.1rem 0 .1rem .8rem; font-size:.9rem; line-height:1.45; margin:.6rem 0; }
 .pp-q small { display:block; color:#8A9097; font-size:.76rem; margin-top:.2rem; }
 .pp-live { background:#20242a; color:#fff; border-radius:16px; padding:.9rem 1rem; display:grid; gap:.55rem; margin-bottom:1rem; }
@@ -738,7 +742,7 @@ def _event_tab(person, kind, label):
                 'votes only.</p></div></section>').format(kind)
     rows = ev.get(kind) or []
     lis = "".join('<div><span class="d">{0}</span><span class="pp-k {1}">{2}</span><span>{3}</span></div>'.format(
-        e(_day(d)), kind, {"debate": "Debate", "pq": "Question", "edm": "EDM"}[kind],
+        e(_day(d)), kind, EVENT_WORD[kind],
         '<a href="{0}" target="_blank" rel="noopener">{1}</a>'.format(e(u), e(line)) if u else e(line)) for d, line, u in rows)
     return ('<section data-pane="{0}"><div class="pp-panel"><h3>{1} on our issues · {2}</h3>{3}</div></section>'.format(
         kind, label, len(rows), '<div class="pp-ev">' + lis + '</div>' if lis else '<p class="pp-empty">None on our issues.</p>'))
@@ -767,8 +771,9 @@ def _history_panel(person):
         "Seat" if i == 0 else "", e(span(a, b) + (" · " + seat if seat else ""))) for i, (a, b, seat) in enumerate(reversed(served)))
     rows += "".join('<div><span class="d">{0}</span><span>{1}</span></div>'.format(
         "Party" if i == 0 else "", e(party + " · " + span(a, b))) for i, (party, a, b) in enumerate(reversed(parties)))
-    return ('<div class="pp-panel" style="margin-top:1rem"><h3>In Parliament</h3><div class="pp-facts">{0}</div>'
-            '<p class="pp-note">From the UK Parliament Members API.</p></div>').format(rows)
+    head, src = f.get("history_words") or ("In Parliament", "From the UK Parliament Members API.")
+    return ('<div class="pp-panel" style="margin-top:1rem"><h3>{1}</h3><div class="pp-facts">{0}</div>'
+            '<p class="pp-note">{2}</p></div>').format(rows, e(head), e(src))
 
 
 def _bio_tab(person):
@@ -849,8 +854,14 @@ def timeline(person, ch, votes=True):
     for v in person["votes"] if votes else ():
         out.append((v["d"] or "", "vote", "Vote", "{0}, {1}: {2}{3}".format(v["bill"], v["stage"], v["word"],
                     " · with us" if v["v"] == "good" else " · against us" if v["v"] == "bad" else ""), v.get("u")))
-    for kind, label in (("debate", "Speech"), ("pq", "Question"), ("edm", "EDM")):
+    # A chamber may keep its long lists to their own tab (the US: every
+    # cosponsorship is on the Bills tab, the Timeline has the bills they
+    # sponsored and the cosponsorships they withdrew), for the site's size.
+    skip = tuple((ch or {}).get("timeline_skip") or ())
+    for kind, label in (("debate", "Speech"), ("pq", "Question"), ("edm", "EDM"), ("bill", "Bill")):
         for d, line, u in ((person.get("events") or {}).get(kind) or []):
+            if skip and line.startswith(skip):
+                continue
             out.append((d or "", kind, label, line, u))
     f = person.get("facts") or {}
     for kind, name, started, ended in f.get("posts") or []:
@@ -879,12 +890,12 @@ def _tl_rows(items):
 def _timeline_tab(person, ch):
     items = timeline(person, ch)
     kinds = [("all", "All"), ("vote", "Votes"), ("debate", "Speeches"), ("pq", "Questions"), ("edm", "EDMs"),
-             ("post", "Committees and posts"), ("election", "Elections")]
+             ("bill", "Bills"), ("post", "Committees and posts"), ("election", "Elections")]
     have = {k for _d, k, *_r in items}
     chips = "".join('<button data-tl="{0}" class="{1}">{2}</button>'.format(k, "on" if k == "all" else "", e(l)) for k, l in kinds if k == "all" or k in have)
     return ('<section data-pane="timeline"><div class="pp-panel"><div class="pp-filt" id="pp-tlf">' + chips + '</div>' + TIMELINE_SLOT +
-            '<p class="pp-note">Everything the monitor has tracked for this member on our issues, newest first: votes, speeches, questions, '
-            'EDMs, committee seats, posts and elections.</p></div></section>')
+            '<p class="pp-note">Everything the monitor has tracked for this member on our issues, newest first: ' +
+            e(ch.get("timeline_what") or "votes, speeches, questions, EDMs, committee seats, posts and elections") + '.</p></div></section>')
 
 
 # ------------------------------------------------- one vote list per chamber
@@ -1055,15 +1066,16 @@ def _loyalty_card(person, ch):
         cls, e(head), e(line), '<div class="pp-ev">' + rows + '</div>' if rows else "", WHIP_SHARE)
 
 
-def _committees_card(person):
+def _committees_card(person, ch=None):
     f = person.get("facts") or {}
     now = f.get("com") or []
     past = [(n, a, b) for k, n, a, b in f.get("posts") or [] if k == "committee" and b]
     grp = f.get("grp") or []
     if not (now or past or grp):
         return ""
-    return ('<div class="pp-panel"><h3>Committees and APPGs</h3>' +
-            ('<p><b>Now:</b> ' + e(" · ".join(now)) + '</p>' if now else "") + ('<p><b>APPGs:</b> ' + e(" · ".join(grp)) + '</p>' if grp else "") +
+    word = (ch or {}).get("groups_word") or "APPGs"     # the US: caucus officer seats
+    return ('<div class="pp-panel"><h3>Committees and ' + e(word) + '</h3>' +
+            ('<p><b>Now:</b> ' + e(" · ".join(now)) + '</p>' if now else "") + ('<p><b>' + e(word[:1].upper() + word[1:]) + ':</b> ' + e(" · ".join(grp)) + '</p>' if grp else "") +
             ('<details><summary>Past ({0})</summary><ul>{1}</ul></details>'.format(len(past), "".join(
                 '<li>{0} <span class="pp-note">{1} to {2}</span></li>'.format(e(n), e(_day(a)), e(_day(b))) for n, a, b in past)) if past else "") +
             '</div>')
@@ -1075,7 +1087,8 @@ def _interests_card(person, ch):
     if not i:
         return ""
     return ('<div class="pp-panel pp-low"><h3>Interests and money <a href="{1}" target="_blank" rel="noopener">Register ↗</a></h3>'
-            '<p>{0} entr{2} on the Register of Members\' Financial Interests.</p></div>').format(i[0], e(i[1]), "y" if i[0] == 1 else "ies")
+            '<p>{0} entr{2} {3}.</p></div>').format(i[0], e(i[1]), "y" if i[0] == 1 else "ies",
+                                                   e(ch.get("interests_where") or "on the Register of Members' Financial Interests"))
 
 
 
@@ -1088,7 +1101,7 @@ def profile_page(person, ch, vdb=None):
                " · with us" if v["v"] == "good" else " · against us" if v["v"] == "bad" else ""), None) for v in person["votes"][:8]]
     for kind, _label in EVENT_KINDS:
         for d, line, u in ((person["events"] or {}).get(kind) or [])[:8]:
-            latest.append((d, kind, {"debate": "Debate", "pq": "Question", "edm": "EDM"}[kind], line, u))
+            latest.append((d, kind, EVENT_WORD[kind], line, u))
     latest.sort(key=lambda r: r[0] or "", reverse=True)
     ev_html = "".join('<div><span class="d">{0}</span><span class="pp-k {1}">{2}</span><span>{3}</span></div>'.format(
         e(_day(d)), k, lab, '<a href="{0}" target="_blank" rel="noopener">{1}</a>'.format(e(u), e(t)) if u else e(t))
@@ -1111,11 +1124,12 @@ def profile_page(person, ch, vdb=None):
         '<div class="pp-ev">' + recent + '</div>' if recent else '<p class="pp-empty">Nothing on our issues recorded yet.</p>',
         " · {0}".format(len(person["said"])) if person["said"] else "",
         said or '<p class="pp-empty">No quote from a debate pack yet.</p>',
-        _loyalty_card(person, ch), _committees_card(person), _interests_card(person, ch))
+        _loyalty_card(person, ch), _committees_card(person, ch), _interests_card(person, ch))
     counts = {k: len((person["events"] or {}).get(k) or []) for k, _l in EVENT_KINDS}
-    kinds = [(k, label) for k, label in EVENT_KINDS if not (k == "edm" and ch["slug"] != "mps")]      # EDMs are the Commons' alone
+    kinds = [(k, label) for k, label in EVENT_KINDS
+             if not (k == "edm" and ch["slug"] != "mps") and k not in OPT_IN_KINDS]      # EDMs are the Commons' alone
     if ch.get("kinds") is not None:                     # a parliament with its own set (Canada: debates only)
-        kinds = [(k, label) for k, label in EVENT_KINDS if k in ch["kinds"]]
+        kinds = [(k, (ch.get("labels") or {}).get(k, label)) for k, label in EVENT_KINDS if k in ch["kinds"]]
     tabs = [("overview", "Overview", ""), ("timeline", "Timeline", "")] + [("votes", "Votes", len(person["votes"]))] + [
         (k, label, counts[k] if person["events"] is not None else "") for k, label in kinds] + [("bio", "Biography", "")]
     bar = '<nav class="pp-tabs" role="tablist">' + "".join(
