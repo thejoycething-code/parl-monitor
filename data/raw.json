@@ -3991,7 +3991,7 @@
       "sha256": "064300848d89f545c2caa1b4b04639bdd723991c10fd9fd5cc4509255523f15a"
     },
     "2026-11-18": {
-      "bytes": 130033203,
+      "bytes": 130830311,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -4063,11 +4063,11 @@
         "us-senate-record",
         "whatson"
       ],
-      "files": 13295,
-      "parts": 8,
+      "files": 13829,
+      "parts": 9,
       "published_by": "local",
-      "published_utc": "2026-11-18T12:58:17Z",
-      "sha256": "30f804dcdce3a9b58ab1c74be762d6e973434d0c690b26bd5b4ad69d7124be21"
+      "published_utc": "2026-11-18T12:59:55Z",
+      "sha256": "bf38bd1b91265e3882b2ddd03a43d5809fa9d7c1f7e839d05e4b832db5f81f7a"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
