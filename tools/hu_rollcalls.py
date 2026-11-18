@@ -651,28 +651,6 @@ def run(conn, api, today, budget, tax, wl, since=None, log=print, limit=None, te
                 store_paper_row(conn, p, tax, wl, today)
                 s["papers"] += 1
             conn.commit()
-    # 4b. The committees, their seats and their next meetings (every run).
-    if not s["blocked"]:
-        root = ask("bizottsagok")
-        if root is not None:
-            listed_bodies, bodies = hu_wapi.parse_committees(root), []
-            for c in listed_bodies:
-                if s["blocked"] or budget.exhausted():
-                    break
-                got = ask("bizottsag", p_biz=c["committee_id"])
-                b = hu_wapi.parse_committee(got, c["committee_id"]) if got is not None else None
-                if b is None:
-                    if got is not None:
-                        gap("bizottsag {0}: the reply holds no committee".format(c["committee_id"]))
-                    continue
-                b["parent_id"] = b["parent_id"] or c["parent_id"]
-                bodies.append(b)
-            complete = bool(listed_bodies) and len(bodies) == len(listed_bodies)
-            n, seats, meetings = store_committees(conn, bodies, today, complete=complete)
-            s["committees"], s["committee_seats"], s["meetings"] = n, seats, meetings
-            if not complete:
-                gap("bizottsag: {0} of {1} committee(s) read; last run's seats kept".format(
-                    n, len(listed_bodies)))
     izon = by_izon(conn)
     floor, until = term_span(term) if term else (TERM_START, None)
     for day in ([] if s["blocked"] else days_to_read(conn, today, since, sittings, floor, until)):
@@ -740,9 +718,37 @@ def run(conn, api, today, budget, tax, wl, since=None, log=print, limit=None, te
                 conn.commit()
         return True
 
+    # 4b. The committees, their seats and their next meetings (every run),
+    # read after the positions on our ground and the first papers: on 18
+    # November 2026 the budget ran out in this step (36 of 40 read), before
+    # any of 16 November's ten votes had their positions read.
+    def read_committees():
+        if not s["blocked"]:
+            root = ask("bizottsagok")
+            if root is not None:
+                listed_bodies, bodies = hu_wapi.parse_committees(root), []
+                for c in listed_bodies:
+                    if s["blocked"] or budget.exhausted():
+                        break
+                    got = ask("bizottsag", p_biz=c["committee_id"])
+                    b = hu_wapi.parse_committee(got, c["committee_id"]) if got is not None else None
+                    if b is None:
+                        if got is not None:
+                            gap("bizottsag {0}: the reply holds no committee".format(c["committee_id"]))
+                        continue
+                    b["parent_id"] = b["parent_id"] or c["parent_id"]
+                    bodies.append(b)
+                complete = bool(listed_bodies) and len(bodies) == len(listed_bodies)
+                n, seats, meetings = store_committees(conn, bodies, today, complete=complete)
+                s["committees"], s["committee_seats"], s["meetings"] = n, seats, meetings
+                if not complete:
+                    gap("bizottsag: {0} of {1} committee(s) read; last run's seats kept".format(
+                        n, len(listed_bodies)))
+
     drain_positions(only_ours=True)
     drain_details(ranks_first=True)
     drain_positions(only_ours=False)
+    read_committees()
     drain_details(ranks_first=False)
     conn.commit()
     link_divisions(conn, tax, wl)
