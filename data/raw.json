@@ -3991,7 +3991,7 @@
       "sha256": "064300848d89f545c2caa1b4b04639bdd723991c10fd9fd5cc4509255523f15a"
     },
     "2026-11-18": {
-      "bytes": 142962645,
+      "bytes": 143065621,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -4010,6 +4010,7 @@
         "ch-agenda",
         "ch-rollcalls",
         "cl-rollcalls",
+        "co-rollcalls",
         "de-agenda",
         "division",
         "do-amendment-text",
@@ -4064,11 +4065,11 @@
         "us-senate-record",
         "whatson"
       ],
-      "files": 14949,
-      "parts": 3,
+      "files": 14950,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-11-18T20:47:57Z",
-      "sha256": "e046b910534cf3feb4ae59bfe2aa6d28e44dd545088dd71505ee703fb2ce6124"
+      "published_utc": "2026-11-18T20:51:59Z",
+      "sha256": "3ce6125d071effda0392c2a10e72b9f74ed5787d0fe67a7f06e8ea2156ad00bf"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
