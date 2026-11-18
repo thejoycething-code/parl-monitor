@@ -61,7 +61,9 @@ from src.robots_guard import guard  # noqa: E402
 
 FEED = "mx-rollcalls"
 LEGISLATURE = 66
-ROMAN = {64: "LXIV", 65: "LXV", 66: "LXVI", 67: "LXVII"}
+# 61-63 (2009-18) added 18 November 2026 (Chris, "Fetch me 2009-18"): the
+# same SITL pages under /LXI_leg/ ... /LXIII_leg/, unread until a trial run.
+ROMAN = {61: "LXI", 62: "LXII", 63: "LXIII", 64: "LXIV", 65: "LXV", 66: "LXVI", 67: "LXVII"}
 TAXONOMY_ES = os.path.join(ROOT, "config", "taxonomy-es.yaml")
 # The country this collector matches for: a shared language list
 # (taxonomy-es, -pt, -nl, -it, -fr, -atch) tags a country's own terms
