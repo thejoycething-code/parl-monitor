@@ -51,9 +51,30 @@ class Parse(unittest.TestCase):
 class Render(unittest.TestCase):
     def setUp(self):
         self.dir = tempfile.mkdtemp()
+        # The Campaign briefs card reads briefs/: keep the repo's own briefs
+        # (which change every Monday) out of these pages.
+        from src import campaign_brief_pages
+        self._briefs_dir = campaign_brief_pages.BRIEFS_DIR
+        campaign_brief_pages.BRIEFS_DIR = os.path.join(self.dir, "no-briefs")
 
     def tearDown(self):
+        from src import campaign_brief_pages
+        campaign_brief_pages.BRIEFS_DIR = self._briefs_dir
         shutil.rmtree(self.dir)
+
+    def test_campaign_briefs_card(self):
+        """The UK Home carries the RF4 campaign briefs card when there are briefs
+        (Chris, 18 November 2026), and no card when there are none."""
+        self.assertNotIn("/campaign-briefs.html\">All", self._page("2026-10-19"))
+        from src import campaign_brief_pages
+        d = campaign_brief_pages.BRIEFS_DIR
+        os.makedirs(d)
+        with open(os.path.join(d, "bill-x.md"), "w", encoding="utf-8") as handle:
+            handle.write("# Campaigns Brief (DRAFT): Tell MPs: Test\n\n| Field | Value |\n|---|---|\n"
+                         "| List | EN GB |\n| Date of Submission | 2026-11-16 |\n")
+        page = self._page("2026-10-19")
+        self.assertIn('data-sec="x-campaign-briefs"', page)
+        self.assertIn("Tell MPs: Test", page)
 
     def _page(self, week, counts=None):
         path = home_page.build(self.dir, partner.redact(_edition(week)), counts or {"tracked": 456, "archive": 14}, "Mon 19 Oct 2026")

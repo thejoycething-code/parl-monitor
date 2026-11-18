@@ -68,6 +68,7 @@ TOOLS = (
     ("✎", "Petitions", "/petitions.html", "petitions", False),
     ("?", "Questions and answers", "/questions.html", None, False),
     ("⚑", "Vote briefs", "/vote-briefs.html", None, False),        # the division briefs (src/vote_brief_pages.py, 22 October 2026)
+    ("✪", "Campaign briefs", "/campaign-briefs.html", None, False),  # RF4 briefs with their 5CA (src/campaign_brief_pages.py, 18 November 2026)
     ("✦", "Debate packs", "/debate-packs.html", None, False),     # UK library (src/debate_packs.py, 20 October 2026)
 )
 
@@ -272,6 +273,7 @@ ACTIVE = (
     (r"^(home|index)\.html$", "home"), (r"^politicians(/.*)?\.html$", "/politicians.html"),
     (r"^(uk|sp|sd|ni)-votes\.html$", "/politicians.html"), (r"^(constituencies|councils)(/.*)?\.html$", "/constituencies.html"), (r"^bills(/.*)?\.html$", "/bills.html"), (r"^elections\.html$", "/elections.html"), (r"^committees\.html$", "/committees.html"), (r"^consultations\.html$", "/consultations.html"), (r"^edms\.html$", "/edms.html"), (r"^statements\.html$", "/statements.html"), (r"^ministers\.html$", "/ministers.html"), (r"^courts\.html$", "/courts.html"), (r"^sittings\.html$", "/sittings.html"), (r"^petitions\.html$", "/petitions.html"), (r"^debate-packs(/.*)?\.html$", "/debate-packs.html"), (r"^questions\.html$", "/questions.html"),
     (r"^vote-briefs(/.*)?\.html$", "/vote-briefs.html"),
+    (r"^campaign-briefs(/.*)?\.html$", "/campaign-briefs.html"),
 
 )
 WRAP_CSS = """
@@ -1768,7 +1770,10 @@ def render(doc, counts=None, built=None, extra=None):
         # column, the calendar and what changed lead the right.
         "THIS_WEEK": "",
         "MAIN": week + "".join(h for _, h in main),
-        "SIDE": cal + changed + "".join(h for _, h in side),
+        # The UK's RF4 campaign briefs with their 5CA (Chris, 18 November 2026:
+        # "viewable from the UK dashboard"), under what changed.
+        "SIDE": cal + changed + (extra.get("campaign_briefs_card") or "")
+                + "".join(h for _, h in side),
         "BOTTOM": home_template.tag(_bills(bills, uk=ed.get("code") == home_template.UK), "bills") if bills else empty_card("bills", gap("bills")),
         "COVERAGE": '<ul class="cov"><li><b>Coverage notes:</b> {0}</li></ul>'.format(
             "; ".join(md(c) for c in coverage)) if coverage else "",
@@ -1780,6 +1785,16 @@ def render(doc, counts=None, built=None, extra=None):
     return page.replace("</body>", live + LIVE_JS + "</body>", 1)
 
 
+def _campaign_briefs_card():
+    """The UK Home's Campaign briefs card (src/campaign_brief_pages.py); never fatal."""
+    try:
+        from src import campaign_brief_pages
+        return home_template.tag(campaign_brief_pages.home_card(campaign_brief_pages.briefs()),
+                                 "x-campaign-briefs")
+    except Exception:                                   # noqa: BLE001
+        return ""
+
+
 def build(site_dir, markdown, counts=None, built=None, db=None):
     """Write site_dir/home.html from the week's edition, enriched from the
     store at db when given. Returns its path."""
@@ -1788,5 +1803,8 @@ def build(site_dir, markdown, counts=None, built=None, db=None):
     site_search.write(site_dir, db)
     path = os.path.join(site_dir, "home.html")
     with open(path, "w", encoding="utf-8") as handle:
-        handle.write(render(doc, counts, built, enrich(db, doc)))
+        extra = enrich(db, doc)
+        if (extra.get("edition") or home_template.edition_words()).get("code") == home_template.UK:
+            extra = dict(extra, campaign_briefs_card=_campaign_briefs_card())
+        handle.write(render(doc, counts, built, extra))
     return path
