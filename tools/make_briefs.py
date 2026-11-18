@@ -1491,11 +1491,29 @@ def write_eu_5ca_csv(path, rows):
     return True
 
 
+# The 5CA Target rule of Chris's brief-filling instructions: the persuadable
+# middle is targeted, the firm ends are not.
+TARGET_COLUMNS = ("0", "+", "-")
+DRAFT_NOTE = ("Scores are drafts while the scoring is being reworked. Target = Y for 0, + and -, "
+              "N for ++ and --: a suggestion for the campaigner to change.")
+
+
+def target_of(column):
+    return "Y" if column in TARGET_COLUMNS else "N"
+
+
 def write_5ca_csv(path, conn, subject, cfg):
     """The Five Columns Analysis tab, auto-filled, in the template's exact
     columns: Decision-Maker, # Seats, gradient, Target, Comments, then the
-    empty Evaluate pair. Target stays blank (the campaigner's call), and the
-    Vote columns stay blank until the Evaluate phase."""
+    empty Evaluate pair. The Vote columns stay blank until the Evaluate phase.
+
+    Target and # Seats follow Chris's brief-filling instructions
+    (/mnt/project-files/briefs-style/brief-sheet-house-style-agent-instructions.md,
+    "Five Column Analysis"; Chris, 18 November 2026: "incorporate elements of
+    my brief filling skill"): Target = Y for 0, + and - (the persuadables,
+    no-record members sit at 0), N for ++ and --; # Seats is 1 per member.
+    A Target is a suggestion: the campaigner can change it in the sheet.
+    The closing line says the scores are drafts."""
     if not subject["areas"]:
         return False
     area = subject["areas"][0]
@@ -1515,10 +1533,11 @@ def write_5ca_csv(path, conn, subject, cfg):
         for r in rows:
             marks = ["1" if c == r["column"] else "0" for c in stance.COLUMNS]
             tally[r["column"]] += 1
-            w.writerow([r["decision_maker"], ""] + marks
-                       + ["", r["comments"], "", ""])
-        w.writerow(["TOTAL", ""] + [tally[c] for c in stance.COLUMNS]
-                   + ["", "", "", ""])
+            w.writerow([r["decision_maker"], "1"] + marks
+                       + [target_of(r["column"]), r["comments"], "", ""])
+        w.writerow(["TOTAL", str(len(rows))] + [tally[c] for c in stance.COLUMNS]
+                   + ["{0} targets".format(sum(tally[c] for c in TARGET_COLUMNS)), "", "", ""])
+        w.writerow([DRAFT_NOTE])
     return True
 
 

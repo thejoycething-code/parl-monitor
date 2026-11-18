@@ -93,5 +93,14 @@ class ItemHouse(unittest.TestCase):
         self.assertIsNone(mb._item_house({}))
 
 
+class FiveColumnTargets(unittest.TestCase):
+    """The 5CA sheet's Target column follows Chris's brief-filling instructions
+    (18 November 2026): Y for 0, + and -, N for ++ and --."""
+
+    def test_target_rule(self):
+        self.assertEqual([mb.target_of(c) for c in ("++", "+", "0", "-", "--")], ["N", "Y", "Y", "Y", "N"])
+        self.assertIn("drafts", mb.DRAFT_NOTE)
+
+
 if __name__ == "__main__":
     unittest.main()

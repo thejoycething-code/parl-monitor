@@ -88,7 +88,9 @@ class CampaignBriefPages(unittest.TestCase):
         index = open(os.path.join(site, cbp.PAGE), encoding="utf-8").read()
         self.assertIn("/campaign-briefs/bill-health-bill.html", index)
         page = open(os.path.join(site, "campaign-briefs", "bill-health-bill.html"), encoding="utf-8").read()
-        self.assertIn("The 5CA sheet (3 members, 1 marked as targets)", page)
+        self.assertIn("The 5CA sheet (3 members, 1 target)", page)
+        self.assertIn("Segment split", page)
+        self.assertIn("Still to fill", page)
         self.assertIn("LEADING OPPONENT", page)
         # the sheet sits inside the Five Column Analysis section, before Evaluate
         self.assertLess(page.index("The 5CA sheet"), page.index("Evaluate (fill after"))
@@ -97,6 +99,26 @@ class CampaignBriefPages(unittest.TestCase):
         self.assertIn("Campaign briefs", card)
         self.assertIn("/campaign-briefs.html", card)
         self.assertEqual(cbp.home_card([]), "")
+
+    def test_house_rule_targets_when_the_sheet_marks_none(self):
+        """Chris's brief-filling instructions: Target = Y for 0, + and -, N for ++ and --."""
+        path = os.path.join(self.dir, "bill-health-bill-5ca.csv")
+        with open(path, "w", encoding="utf-8") as h:
+            h.write(SHEET.replace(",Y,", ",,"))
+        sheet = cbp.read_sheet(path)
+        self.assertTrue(sheet["suggested"])
+        self.assertEqual({m["name"].split()[1]: m["target"] for m in sheet["members"]},
+                         {"A": False, "B": True, "C": False})
+
+    def test_open_fields_and_style_check(self):
+        text = BRIEF.format(list="EN GB")
+        self.assertEqual(cbp.open_fields(text), ["Type of Campaign", "RF#1", "RF#2"])
+        copy = "## Background / Context\n\nThe Bill \u2014 on assisted dying \u2014 per the monitor.\n"
+        self.assertEqual([k for k, _n in cbp.style_issues(text + copy)],
+                         ["em dash", '"assisted dying" (say "assisted suicide")',
+                          'tool jargon ("the monitor", "the store", "the ledger")'])
+        self.assertEqual(cbp.style_issues(text), [])          # the generator's notes are not copy
+        self.assertIn("persuadables (0/+/-): 1 members", cbp.segments({"++": 1, "+": 0, "0": 1, "-": 0, "--": 1}))
 
     def test_rejected_briefs_are_left_out(self):
         class Conn:
