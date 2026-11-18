@@ -3990,20 +3990,21 @@
       "sha256": "a048bee16fcf7f269c07b610d5f3b95461b8856bb8144ff3a09e1699284385f3"
     },
     "2026-11-18": {
-      "bytes": 2952384,
+      "bytes": 3016075,
       "feeds": [
         "au-rollcalls",
         "br-chamber",
+        "do-amendment-text",
         "do-chamber",
         "us-division-brief",
         "us-record",
         "us-senate-record"
       ],
-      "files": 1239,
-      "parts": 3,
+      "files": 1383,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-11-18T02:20:41Z",
-      "sha256": "d7c0fa32e900fed4ba06a61ae1bcf6a37dbe3ccd95099e616b95f1be57babb1e"
+      "published_utc": "2026-11-18T03:05:07Z",
+      "sha256": "59a0dd4b731e8945f01d69ca7a8cbbac4faf8e2a03ab4bfbbbb2807b85318fc7"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
