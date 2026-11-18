@@ -14,3 +14,14 @@ tools/us_senate_record.py and tests/test_us_senate_record.py.
 The probe prints each line with its whitespace collapsed, so the words,
 names and line breaks are the Record's, and the indentation is rebuilt in the
 Record's usual layout. The parser never relies on indentation.
+
+Added 18 November 2026, from the senate-2024 history backfill's raw archive
+on the Mac Mini (the HTML as GovInfo served it, cut to one roll call):
+
+- `CREC-2024-01-10-pt1-PgS66-3.htm.gz`: roll call 5 (the S.J. Res. 32 veto
+  override), 54-45, with a "[[Page S67]]" marker inside the NAYS list.
+- `CREC-2024-03-22-pt1-PgS2578-2.htm.gz`: roll call 110 (motion to table),
+  51-47, its NAYS heading printed "NAYS--- 47".
+- `CREC-2024-01-24-pt1-PgD69.htm.gz`: the Daily Digest's Senate chamber
+  section to the "Record Votes" line, whose pages follow print junk
+  ("30Record VPages S232-33, S235-36").

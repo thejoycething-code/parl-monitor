@@ -201,6 +201,48 @@ class ParseTests(unittest.TestCase):
         self.assertEqual(len(every), 5)   # no prayer, no tribute, no digest
 
 
+class Record2024Tests(unittest.TestCase):
+    """The first senate-2024 backfill run (18 November 2026): name lists broken
+    by a page marker or a three-dash heading, a Digest whose page list sits
+    behind print junk, and nomination votes in SEXECCAL granules."""
+
+    def test_a_page_marker_inside_a_name_list(self):
+        (d,) = usrec.parse_record_votes(text("CREC-2024-01-10-pt1-PgS66-3"))
+        self.assertIsNone(d["error"])
+        self.assertEqual((d["roll"], d["yeas"], d["nays"]), (5, 54, 45))
+        names = [n for n, _ in d["lists"]["NAYS"]]
+        self.assertEqual((names[14], names[15], names[-1]), ("Gillibrand", "Hassan", "Wyden"))
+        self.assertEqual(d["lists"]["NOT VOTING"], [("Cantwell", None)])
+
+    def test_a_three_dash_heading(self):
+        (d,) = usrec.parse_record_votes(text("CREC-2024-03-22-pt1-PgS2578-2"))
+        self.assertIsNone(d["error"])
+        self.assertEqual((d["roll"], d["yeas"], d["nays"]), (110, 51, 47))
+        self.assertIn(("Scott", "SC"), d["lists"]["NAYS"])
+
+    def test_digest_pages_behind_print_junk(self):
+        self.assertEqual(usrec.parse_digest(text("CREC-2024-01-24-pt1-PgD69")),
+                         (4, 21, {232, 233, 235, 236}))
+
+    def test_digest_with_no_pages_and_a_later_page_far_off(self):
+        line = ("Record Votes: Two record votes were taken today. (Total--40) 30Recess: Senate "
+                "convened at 12 noon and recessed at 7:17 p.m. (For Senate's program, see the "
+                "remarks of the Majority Leader in today's Record on page S701.) Page S700")
+        self.assertEqual(usrec.parse_digest(line), (2, 40, set()))
+
+    def test_a_vote_page_is_read_whatever_its_class(self):
+        g = [{"granule_class": "SENATE", "sub_class": c, "granule_id": "CREC-2024-01-24-pt1-" + i}
+             for i, c in [("PgS233-2", "SEXECCAL"), ("PgS235-2", "SNOMINATIONS"),
+                          ("PgS235-3", "SEXECCAL"), ("PgS237", "SEXECCAL"),
+                          ("PgS240", "SNOMINATIONS")]]
+        got = [x["granule_id"].split("-pt1-")[1] for x in usrec.granules_to_read(g, {235})]
+        # Both on S235, and the readable granule before it.
+        self.assertEqual(got, ["PgS233-2", "PgS235-2", "PgS235-3"])
+        # Without pages: every readable class; nominations text still skipped.
+        self.assertEqual([x["granule_id"].split("-pt1-")[1] for x in usrec.granules_to_read(g)],
+                         ["PgS233-2", "PgS235-3", "PgS237"])
+
+
 class RosterTests(unittest.TestCase):
     def test_every_name_on_both_votes_resolves_to_one_senator(self):
         roster = usrec.Roster(store(), 119)
