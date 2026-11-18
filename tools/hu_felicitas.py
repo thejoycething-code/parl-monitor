@@ -588,6 +588,13 @@ def record_source(conn, today):
     return counts
 
 
+def wapi_answered(conn, today):
+    """Did this run's W-API collector read the members list today? It reads
+    it first, every run, and only when the W-API answers."""
+    row = conn.execute("SELECT MAX(last_seen) FROM hu_members WHERE source = 'wapi'").fetchone()
+    return bool(row and row[0] == today)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -598,10 +605,19 @@ def main(argv=None):
     ap.add_argument("--until", help="read votes up to this ISO date (default today)")
     ap.add_argument("--term", type=int, choices=sorted(hu_felicitas.TERMS),
                     help="an earlier term's votes and positions only (the history drain)")
+    ap.add_argument("--even-if-wapi", action="store_true",
+                    help="read the public pages even when the W-API answered today")
     args = ap.parse_args(argv)
     conn = db.connect(args.db)
     hu_store.ensure_schema(conn)
     today = datetime.date.today().isoformat()
+    if not args.term and not args.even_if_wapi and wapi_answered(conn, today):
+        # 18 November 2026: with the W-API back, the public pages timed out on
+        # every request and took the ten minutes the speeches step needed.
+        print("hu-felicitas: the W-API answered today (members read {0}); the public pages are "
+              "not read".format(today))
+        conn.close()
+        return 0
     tax, wl = hu_store.load_taxonomy(), hu_store.watchlist()
     from src.http import HttpClient
     from src.robots_guard import guard

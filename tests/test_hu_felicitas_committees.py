@@ -213,10 +213,6 @@ class Store(unittest.TestCase):
         self.assertEqual(hu_rollcalls.committee_kind("állandó"), "committee")
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 # --- meeting invitations (fixtures from branch claude/hu-felicitas-fixtures-4) ---------
 
 INV_9 = "f05f509b-6e4c-4b2b-8904-afbbfb569103"
@@ -333,3 +329,25 @@ class Invitations(unittest.TestCase):
         from src.agendas import hu as hu_agenda
         got = hu_agenda.read_store(self.conn, "2026-11-15", 14, log=lambda *a: None)
         self.assertEqual([x["refs"] for x in got.points if x["kind"] == "committee"], [["T/961"]])
+
+
+class SkipWhenWapiAnswers(unittest.TestCase):
+    def test_public_pages_not_read_when_the_wapi_read_members_today(self):
+        path = os.path.join(tempfile.mkdtemp(), "t.db")
+        conn = db.connect(path)
+        db.init_db(conn)
+        hu_store.ensure_schema(conn)
+        import datetime
+        today = datetime.date.today().isoformat()
+        self.assertFalse(tool.wapi_answered(conn, today))
+        conn.execute("INSERT INTO hu_members (member_id, name, current, source, last_seen) VALUES "
+                     "('0032', 'Árvay Nikolett', 1, 'wapi', ?)", (today,))
+        conn.commit()
+        self.assertTrue(tool.wapi_answered(conn, today))
+        conn.close()
+        # no client is built: nothing is asked
+        self.assertEqual(tool.main(["--db", path, "--raw-dir", tempfile.mkdtemp()]), 0)
+
+
+if __name__ == "__main__":
+    unittest.main()
