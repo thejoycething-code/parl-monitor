@@ -52,6 +52,7 @@ FOLDER = "campaign-briefs"
 SEARCH_KIND = "Campaign brief"
 LIST = "EN GB"
 COLUMNS = ("++", "+", "0", "-", "--")
+TARGET_COLUMNS = ("0", "+", "-")          # the brief-filling instructions' Target rule
 
 # The subject's kind, from the slug's first word (tools/make_briefs.py subjects).
 KINDS = (
@@ -158,7 +159,14 @@ def read_sheet(path):
     for m in members:
         if m["name"] in targets:
             m["target"] = True
-    return {"members": members, "notes": notes}
+    suggested = bool(members) and not any(m["target"] for m in members)
+    if suggested:
+        # Chris's brief-filling instructions (briefs-style/brief-sheet-house-style-
+        # agent-instructions.md, "Five Column Analysis"): Target = Y for 0, + and -,
+        # N for ++ and --. A sheet that marks nobody gets that rule, shown as a suggestion.
+        for m in members:
+            m["target"] = m["column"] in TARGET_COLUMNS
+    return {"members": members, "notes": notes, "suggested": suggested}
 
 
 def tally(sheet):
@@ -346,6 +354,64 @@ def index_html(rows):
     return page.replace("<p>{0}</p>".format(_TOKEN), CSS + bar + "".join(table) + FILTER_JS, 1)
 
 
+def segments(counts):
+    """The brief-filling instructions' optional petition split by 5CA segment."""
+    persuadable = sum(counts.get(c, 0) for c in TARGET_COLUMNS)
+    return ("persuadables (0/+/-): {0} members, ask = their vote; allies (++): {1}, ask = speak up or "
+            "amend; firm opponents (--): {2}, no petition.".format(persuadable, counts.get("++", 0),
+                                                                     counts.get("--", 0)))
+
+
+_CELL_LABEL = re.compile(r"^\|\s*([^|]+?)\s*\|")
+_HEAD = re.compile(r"^#{2,3} (.+)$")
+_PROMPT = re.compile(r"^\*\*([^*]+\?)\*\*\s*$")          # a Plan/Prepare prompt's own line
+
+
+def open_fields(text):
+    """The fields still marked [CAMPAIGNER], in brief order: the table row's
+    label, else the section heading (the instructions' hand-back list)."""
+    out, head = [], ""
+    for line in text.splitlines():
+        h = _HEAD.match(line) or _PROMPT.match(line)
+        if h:
+            head = h.group(1).strip().rstrip("?")
+            continue
+        if "[CAMPAIGNER" not in line:
+            continue
+        m = _CELL_LABEL.match(line)
+        label = m.group(1) if m and m.group(1) not in ("Field", "---") and "[CAMPAIGNER" not in m.group(1) else head
+        label = re.sub(r"^(RF#[0-9/]+) .*", r"\1", label or "Header")
+        if label not in out:
+            out.append(label)
+    return out
+
+
+# The instructions' read-through: no em dashes, CitizenGO framing, no tool jargon.
+STYLE = (("em dash", re.compile("\u2014")),
+         ('"assisted dying" (say "assisted suicide")', re.compile(r"assisted dying", re.I)),
+         ('tool jargon ("the monitor", "the store", "the ledger")',
+          re.compile(r"\bthe (?:monitor|store|ledger)\b", re.I)))
+
+
+# The sections that are campaign copy (they feed the copy generator); the
+# rest of a brief is the generator's evidence and notes for the campaigner.
+COPY_SECTIONS = ("Background", "Plan phase prompts", "Prepare phase prompts")
+
+
+def style_issues(text):
+    """[(issue, count)] in the brief's campaign copy (COPY_SECTIONS). A direct
+    quote from a source may still trip it: the check flags, never rewrites."""
+    lines, keep = [], False
+    for ln in text.splitlines():
+        if ln.startswith("## "):
+            keep = ln[3:].strip().startswith(COPY_SECTIONS)
+            continue
+        if keep and not ln.startswith(">"):
+            lines.append(ln)
+    body = "\n".join(lines)
+    return [(label, len(rx.findall(body))) for label, rx in STYLE if rx.search(body)]
+
+
 def sheet_html(r):
     """The 5CA sheet as five columns, targets first in each."""
     e = html.escape
@@ -354,25 +420,31 @@ def sheet_html(r):
         return ""
     counts = tally(sheet)
     n_target = sum(1 for m in sheet["members"] if m["target"])
-    head = ('<div class="cb-sheet"><h3>The 5CA sheet ({0} members{1})</h3><p>{2} {3}</p>'.format(
-        len(sheet["members"]),
-        ", {0} marked as targets".format(n_target) if n_target else "",
+    suggested = sheet.get("suggested")
+    head = ('<div class="cb-sheet"><h3>The 5CA sheet ({0} members, {1} target{2})</h3><p>{3} {4}</p>{5}'.format(
+        len(sheet["members"]), n_target, "" if n_target == 1 else "s",
         tally_html(counts),
         "From the filled sheet beside the brief ({0}-5ca.csv, the Brief template's Five Columns Analysis tab). "
-        "Each member shows their flags and first piece of evidence; the full evidence is in the sheet.".format(
-            e(r["slug"]))
-        + ("" if n_target else " No member is marked as a target yet: the Target column is the campaigner's.")))
+        "Each member shows their flags and first piece of evidence; the full evidence is in the sheet. "
+        "Scores are drafts while the scoring is being reworked.".format(e(r["slug"]))
+        + (" The sheet marks no targets, so the house rule is shown: Target = Y for 0, + and -, N for ++ "
+           "and --." if suggested else ""),
+        "<p><b>Segment split (if the petition is split):</b> {0}</p>".format(e(segments(counts)))))
     cols = []
     for c in COLUMNS:
         ms = sorted((m for m in sheet["members"] if m["column"] == c), key=lambda m: (not m["target"], m["name"]))
         items = "".join(
             "<li>{0}{1}{2}{3}</li>".format(
-                '<span class="cb-tg" title="Target">&#9673; </span>' if m["target"] else "", e(m["name"]),
+                '<span class="cb-tg" title="Target">&#9673; </span>' if m["target"] and not suggested else "",
+                e(m["name"]),
                 "".join('<br><span class="cb-flag">{0}</span>'.format(e(f)) for f in m["flags"][:2]),
                 "<small>{0}</small>".format(e(m["note"])) if m["note"] else "")
             for m in ms)
-        cols.append('<div class="cb-col"><h4><span class="cb-t"><span class="{0}">{1}</span></span> {2}</h4>'
-                    '<ul>{3}</ul></div>'.format(_CLASS[c], e(c), len(ms), items or '<li class="cb-none">nobody</li>'))
+        cols.append('<div class="cb-col"><h4><span class="cb-t"><span class="{0}">{1}</span></span> {2}{3}</h4>'
+                    '<ul>{4}</ul></div>'.format(
+                        _CLASS[c], e(c), len(ms),
+                        ' <span class="cb-flag">targets</span>' if suggested and c in TARGET_COLUMNS else "",
+                        items or '<li class="cb-none">nobody</li>'))
     notes = "".join("<p><small>{0}</small></p>".format(e(_clip(n, 400))) for n in sheet["notes"])
     return head + '<div class="cb-cols">' + "".join(cols) + "</div>" + notes + "</div>"
 
@@ -403,6 +475,11 @@ def brief_html(r):
         facts.append(("5CA", "{0}, {1} decision-makers, on {2}".format(r["fca_house"], r["fca_n"], r["fca_issue"])))
     for code, _q, score in r["rf4"]:
         facts.append((code, score or "not scored yet"))
+    fields = open_fields(r["text"])
+    facts.append(("Still to fill", "; ".join(fields) if fields else "nothing: every [CAMPAIGNER] field is filled"))
+    issues = style_issues(r["text"])
+    facts.append(("Style check", "; ".join("{0} x{1}".format(k, n) for k, n in issues) if issues
+                  else "no em dashes, no \"assisted dying\", no tool jargon"))
     panel = ('{0}<p><a href="/{1}">All UK campaign briefs</a></p><div class="cb-panel"><dl>{2}</dl>'
              '<p style="margin:.5rem 0 0">{3}</p></div>'.format(
                  CSS, PAGE, "".join("<dt>{0}</dt><dd>{1}</dd>".format(e(k), e(v)) for k, v in facts),
