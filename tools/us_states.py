@@ -77,13 +77,14 @@ import argparse
 import ast
 import csv
 import datetime
+import http.client
 import io
 import json
 import os
 import sys
 import time
 import zipfile
-from urllib.parse import urlencode
+from urllib.parse import quote, urlsplit, urlunsplit, urlencode
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -801,13 +802,30 @@ def zip_through(stamp):
     return (datetime.date.fromisoformat(day) - datetime.timedelta(days=ZIP_LAG_DAYS)).isoformat()
 
 
+def bulk_url(url):
+    """A bulk file's URL made safe to request. Open States names some
+    files after the session's display name, spaces and all ('CA_20252026
+    Special Session 1_csv_...zip', 13 November 2026), and http.client
+    refuses a URL with a space in it: that one file ended the whole
+    fifty-state loop at California. Percent-encode the path; a path
+    already encoded is left as it is."""
+    parts = urlsplit(url)
+    return urlunsplit(parts._replace(path=quote(parts.path, safe="/%:@!$&'()*+,;=-._~")))
+
+
 def bulk_read(conn, client, tax, wl, s, today, tally, since=None, log=print):
     """Read one session's bulk file: whole (first read, --full) or only bills
     with an action since `since`. Returns True when read."""
     st = s["state"]
     try:
-        raw = client.get_bytes(s["zip_url"], FEED, "bulk-{0}-{1}".format(st, s["session"]),
+        raw = client.get_bytes(bulk_url(s["zip_url"]), FEED, "bulk-{0}-{1}".format(st, s["session"]),
                                timeout=BULK_TIMEOUT, archive=False)
+    except (ValueError, http.client.InvalidURL) as exc:
+        # One state's odd URL is that state's gap, never the end of the run.
+        _gap(conn, today, "{0} {1}: bulk file URL not requestable ({2})".format(
+            st.upper(), s["session"], type(exc).__name__))
+        log("  [gap] {0} {1}: bulk file URL not requestable".format(st.upper(), s["session"]))
+        return False
     except FetchError as exc:
         _gap(conn, today, "{0} {1}: bulk file refused ({2})".format(
             st.upper(), s["session"], getattr(exc.cause, "code", exc.cause)))
