@@ -338,12 +338,8 @@ PROFILES_DIR = os.path.join(ROOT, "profiles")
 _OLD = {}
 
 
-def old_profile(cc, member, directory=None):
-    """(stem, Markdown) of the member's old profile in profiles/<cc>/, found by
-    the "Source id" line the weekly writes (the file's name as a fallback), or None."""
-    from src import member_profiles as mp
-    if member is None or getattr(member, "stub", False):
-        return None
+def _old_index(cc, directory=None):
+    """{source id: stem} of the old profiles in profiles/<cc>/."""
     folder = os.path.join(directory or PROFILES_DIR, cc)
     if folder not in _OLD:
         found = {}
@@ -354,7 +350,17 @@ def old_profile(cc, member, directory=None):
                 if m:
                     found.setdefault(m.group(1), name[:-3])
         _OLD[folder] = found
-    stem = _OLD[folder].get(str(getattr(member, "key", "")))
+    return _OLD[folder]
+
+
+def old_profile(cc, member, directory=None):
+    """(stem, Markdown) of the member's old profile in profiles/<cc>/, found by
+    the "Source id" line the weekly writes (the file's name as a fallback), or None."""
+    from src import member_profiles as mp
+    if member is None or getattr(member, "stub", False):
+        return None
+    folder = os.path.join(directory or PROFILES_DIR, cc)
+    stem = _old_index(cc, directory).get(str(getattr(member, "key", "")))
     if stem is None:
         try:
             stem = mp.filename(member)[:-3]
@@ -367,13 +373,20 @@ def old_profile(cc, member, directory=None):
         return None
 
 
-def record_html(markdown):
-    """The old profile's RECORD_SECTIONS as HTML, in their order; "" when it has none."""
+_REL_LINK = re.compile(r"\[([^\]]+)\]\((?![a-z]+:|/)[^)]*\)")
+
+
+def record_html(markdown, sections=RECORD_SECTIONS):
+    """The old profile's sections (RECORD_SECTIONS, or every one when
+    sections is None) as HTML, in their order; "" when it has none. A link
+    to another of the old Markdown files is left as its text: those pages
+    are gone."""
     from src import partner
     keep, part = [], None
-    for line in markdown.splitlines():
+    for line in _REL_LINK.sub(r"\1", markdown).splitlines():
         if line.startswith("## "):
-            part = line[3:].strip() if line[3:].strip() in RECORD_SECTIONS else None
+            title = line[3:].strip()
+            part = title if sections is None or title in sections else None
             if part:
                 keep.append("### " + part)
             continue
@@ -520,6 +533,31 @@ def gather(conn, cc, today, site_dir, prefix=False):
                 "events": _events(key, debates, questions, us), "said": [],
                 "photo": pol._devolved_photo(cc, key), "bio": bios.get("{0}:{1}".format(cc, key)),
                 "whip": pol.whip_record(i, rows_of.get(i, []), lines, words, groups, side_of) if i is not None else {"n": 0, "defied": []},
+            })
+        # FORMER MEMBERS (19 November 2026, Chris: "do all four"): a member
+        # with an old Markdown profile whom no vote page shows lost their page
+        # when the old pages retired. Each gets a page here: the card, and
+        # their whole record as the weekly wrote it (votes, debates, service,
+        # placement) on the Overview. Never on the index, which lists the
+        # sitting members.
+        have = {p["key"] for p in people}
+        for key, stem in sorted(_old_index(cc).items()):
+            r = by_key.get(key)
+            if key in have or r is None or getattr(r, "stub", False) or (r.chamber or chambers[0]) != chamber:
+                continue
+            old = old_profile(cc, r)
+            if not old:
+                continue
+            party = r.party or ""
+            people.append({
+                "old": "{0}{1}.html".format(members_base(ed, cc), old[0]), "record": "",
+                "archive": record_html(old[1], None),
+                "key": key, "slug": slug, "sitting": False, "name": r.shown or key, "party": party, "seat": r.region or "",
+                "colour": parties.info(party)[0] if party else None,
+                "votes": [], "own": own, "took": 0, "good": 0, "bad": 0, "rebels": 0, "auto": False,
+                "facts": {}, "chips": [], "fca_url": None, "events": _events(key, debates, questions, us), "said": [],
+                "photo": pol._devolved_photo(cc, key), "bio": bios.get("{0}:{1}".format(cc, key)),
+                "whip": {"n": 0, "defied": []},
             })
         if not people:
             continue
