@@ -494,3 +494,20 @@ class SharedAssets(unittest.TestCase):
         self.assertNotIn("data-cgo-nav", again)
         self.assertEqual(again.count('class="cgo-app"'), 1)
         self.assertGreater(len(nav), 1000)
+
+    def test_a_vote_pages_data_moves_out_and_comes_back_whole(self):
+        import tempfile
+        from tools import wrap_site
+        site = tempfile.mkdtemp()
+        self.addCleanup(__import__("shutil").rmtree, site, True)
+        data = "const DATA = {" + '"x":"' + "y" * 300000 + '"};render();'
+        page = "<html><body><script>var small=1;</script><script>" + data + "</script></body></html>"
+        with open(os.path.join(site, "us-votes.html"), "w", encoding="utf-8") as h:
+            h.write(page)
+        self.assertEqual(wrap_site.share_data(site)[0], 1)
+        out = open(os.path.join(site, "us-votes.html"), encoding="utf-8").read()
+        self.assertLess(len(out), 1000)
+        self.assertIn("<script>var small=1;</script>", out)
+        self.assertIn("data-cgo-data", out)
+        self.assertEqual(wrap_site.inline_data(site), 1)
+        self.assertEqual(open(os.path.join(site, "us-votes.html"), encoding="utf-8").read(), page)

@@ -225,6 +225,82 @@ def share_nav(site_dir, keep_inline, at_least=5):
     return changed, len(written)
 
 
+# THE VOTE PAGES' DATA (19 November 2026, Chris: "do all four"). A vote page
+# carries its whole record in one inline script: us-votes.html 12 MB, br 3.5,
+# eu 2.6, pl 2.4. Every inline <script> of at least DATA_BYTES moves, in the
+# deploy's copy, to /assets/<hash>.js (a classic script, so it runs exactly
+# as inline), and the browser can cache it. Committed pages included: after
+# the upload, jobs/deploy-tracker.sh runs `wrap_site.py --inline-data`, which
+# puts each block back (inline_data), so what the deploy commits is the page
+# as built, whole, and a fresh clone still works on its own.
+DATA_BYTES = 200 * 1000
+_DATA_TAG = re.compile(r'<script src="/{0}/([0-9a-f]{{12}})\.js" data-cgo-data></script>'.format(ASSETS))
+_BIG = re.compile(r"<script>(.*?)</script>", re.S)
+
+
+def inline_data(site_dir, paths=None):
+    """Put every block share_data moved back into its page; pages changed."""
+    changed = 0
+    for path in paths or _all_pages(site_dir):
+        with open(path, encoding="utf-8") as handle:
+            page = handle.read()
+        if "data-cgo-data" not in page:
+            continue
+
+        def back(m):
+            try:
+                with open(os.path.join(site_dir, ASSETS, m.group(1) + ".js"), encoding="utf-8") as h:
+                    return "<script>" + h.read() + "</script>"
+            except OSError:
+                return m.group(0)
+        out = _DATA_TAG.sub(back, page)
+        if out != page:
+            with open(path, "w", encoding="utf-8") as handle:
+                handle.write(out)
+            changed += 1
+    return changed
+
+
+def share_data(site_dir, at_least=DATA_BYTES):
+    """Each inline script of at least at_least bytes to /assets/<hash>.js;
+    (pages changed, bytes moved)."""
+    os.makedirs(os.path.join(site_dir, ASSETS), exist_ok=True)
+    changed = moved = 0
+    for path in _all_pages(site_dir):
+        if os.path.getsize(path) < at_least:
+            continue
+        with open(path, encoding="utf-8") as handle:
+            page = handle.read()
+        count = [0]
+
+        def swap(m):
+            body = m.group(1)
+            if len(body.encode("utf-8")) < at_least:
+                return m.group(0)
+            h = _digest(body)
+            target = os.path.join(site_dir, ASSETS, h + ".js")
+            if not os.path.exists(target):
+                with open(target, "w", encoding="utf-8") as out:
+                    out.write(body)
+            count[0] += len(body.encode("utf-8"))
+            return '<script src="/{0}/{1}.js" data-cgo-data></script>'.format(ASSETS, h)
+        out = _BIG.sub(swap, page)
+        if out != page:
+            with open(path, "w", encoding="utf-8") as handle:
+                handle.write(out)
+            changed += 1
+            moved += count[0]
+    return changed, moved
+
+
+def _all_pages(site_dir):
+    out = []
+    for base, dirs, names in os.walk(site_dir):
+        dirs[:] = [d for d in dirs if d not in _IGNORED and d != ASSETS]
+        out += [os.path.join(base, n) for n in sorted(names) if n.endswith(".html")]
+    return out
+
+
 # THE OLD MEMBER PAGES' LINKS (19 November 2026, Chris: "remove old pages
 # entirely and fix all links"). make_politicians retires the old
 # /<edition>/members/ page of every member with a Politician Profile and
@@ -332,10 +408,15 @@ def biggest_folders(site_dir, n=5):
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
+    if argv and argv[0] == "--inline-data":
+        site = argv[1] if len(argv) > 1 else os.path.join(ROOT, "partner_site")
+        print("wrap-site: {0} page(s) have their data inline again".format(inline_data(site)))
+        return 0
     site = argv[0] if argv else os.path.join(ROOT, "partner_site")
     fixed = fix_member_links(site)
     if fixed:
         print("wrap-site: {0} page(s) had links to retired member pages pointed at the Politician Profiles".format(fixed))
+    inline_data(site)                   # a page left from an earlier run, whole again before it is wrapped
     wrapped, already = wrap_site(site)
     print("wrap-site: {0} page(s) given the sidebar, {1} already had it".format(wrapped, already))
     keep = tracked(site)
@@ -347,6 +428,8 @@ def main(argv=None):
         changed, navs = share_nav(site, keep)
         print("wrap-site: {0} generated page(s) load the sidebar's menu from {1} shared file(s) in /{2}/".format(
             changed, navs, ASSETS))
+    pages, moved = share_data(site)
+    print("wrap-site: {0} page(s) load their data from /{1}/ ({2:.1f} MB)".format(pages, ASSETS, moved / 1e6))
     print(size_line(site))
     return 0
 
