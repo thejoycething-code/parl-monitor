@@ -3763,7 +3763,7 @@
       "sha256": "982b97f14e514ac79f35bc4b473a4bac557d58a496f05efb1ce895bdd0a47a0c"
     },
     "2026-11-15": {
-      "bytes": 305180645,
+      "bytes": 305186785,
       "feeds": [
         "au-agenda",
         "au-committees",
@@ -3841,9 +3841,10 @@
         "wms"
       ],
       "files": 44116,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-19T19:20:39Z",
-      "sha256": "32a6b66ada699ee8561bfa76f61ea0d784752b948c86d2bbef3569b8412e321e"
+      "published_utc": "2026-11-19T20:11:36Z",
+      "sha256": "69ccbbb2ad79917fbb55268735d27ccaa3a0e857c74206ead2d1a9df040582ed"
     },
     "2026-11-16": {
       "bytes": 101174958,
@@ -3909,7 +3910,7 @@
       "sha256": "294962030fcfee10166a1d3121bccf2b12ddbf3b8a2f9df832406c8b8cf5cb0c"
     },
     "2026-11-17": {
-      "bytes": 234839563,
+      "bytes": 234839573,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -3984,12 +3985,13 @@
         "whatson"
       ],
       "files": 25556,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-19T19:20:39Z",
-      "sha256": "910dd06415813d0225c9cff0aba2cb0ceed35c24415e6fcaff573bf3037c4d09"
+      "published_utc": "2026-11-19T20:11:36Z",
+      "sha256": "064300848d89f545c2caa1b4b04639bdd723991c10fd9fd5cc4509255523f15a"
     },
     "2026-11-18": {
-      "bytes": 187769089,
+      "bytes": 187827460,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -4064,12 +4066,13 @@
         "whatson"
       ],
       "files": 19436,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-19T19:20:39Z",
-      "sha256": "37be0ea9530c4209170220ada15632d4aaba4f5e113b6d79203097111b554987"
+      "published_utc": "2026-11-19T20:11:36Z",
+      "sha256": "7cb4713d498bc539d4f9193cfce01c202ba52dffed74f21b9a8657de4be0e4be"
     },
     "2026-11-19": {
-      "bytes": 240457536,
+      "bytes": 240437202,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -4148,9 +4151,10 @@
         "whatson"
       ],
       "files": 26554,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-19T19:20:39Z",
-      "sha256": "c970a4d6c50ef32653721d303f23bf79df8805dbed2967b847a2fca4bf9337c5"
+      "published_utc": "2026-11-19T20:11:36Z",
+      "sha256": "2fc0185603d8336774f9940befd05b4804a1132db77c754747ee4d88d4702736"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
