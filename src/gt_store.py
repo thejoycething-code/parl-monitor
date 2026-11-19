@@ -40,6 +40,25 @@ import os
 import re
 import unicodedata
 
+# The votes the Diario de Sesiones prints, with the text voted on
+# (tools/gt_chamber.py, 19 November 2026).
+DIARIO_VOTES_SCHEMA = """CREATE TABLE IF NOT EXISTS gt_diario_votes (
+    doc_id       TEXT NOT NULL,       -- gt/diario/so-44-2025-11-11
+    seq          INTEGER NOT NULL,    -- the vote's place in the Diario
+    date         TEXT,
+    yes          INTEGER,
+    no           INTEGER,
+    absent       INTEGER,             -- 'Diputados ausentes', as printed
+    outcome      TEXT,                -- 'queda aprobado el artículo 2'
+    debate       TEXT,
+    iniciativas  TEXT,                -- JSON list
+    text         TEXT,                -- read and said since the last vote
+    division_key TEXT,                -- gt_divisions, by order and tallies; NULL = no partner
+    linked_by    TEXT,                -- 'order+tallies'
+    reader       TEXT,
+    PRIMARY KEY (doc_id, seq)
+) WITHOUT ROWID"""
+
 SCHEMA = (
     """CREATE TABLE IF NOT EXISTS gt_members (
         member_id    TEXT PRIMARY KEY,    -- perfil_diputado/<id>
@@ -103,11 +122,13 @@ SCHEMA = (
         position     TEXT,                -- 'A FAVOR' / 'CONTRA' / 'AUSENTE' / 'LICENCIA'
         PRIMARY KEY (division_key, name)
     ) WITHOUT ROWID""",
+    DIARIO_VOTES_SCHEMA,
     "CREATE INDEX IF NOT EXISTS gt_divisions_iniciativa ON gt_divisions (iniciativa)",
     "CREATE INDEX IF NOT EXISTS gt_votes_member ON gt_votes (name_key)",
 )
 
-TABLES = ("gt_members", "gt_initiatives", "gt_sessions", "gt_divisions", "gt_votes")
+TABLES = ("gt_members", "gt_initiatives", "gt_sessions", "gt_divisions", "gt_votes",
+          "gt_diario_votes")
 
 
 def ensure_schema(conn):

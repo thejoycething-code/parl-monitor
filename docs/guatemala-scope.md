@@ -483,8 +483,21 @@ amendment read out in full ("ENMIENDA POR SUSTITUCIÓN TOTAL ... del artículo
 never the names and never the electronic vote's number. So the speeches are
 stored; the positions stay those of the vote pages.
 
-Not built yet: the amendment texts (the original purpose of the request,
-src/amendtext.py). A Diario vote carries no electronic vote number, so linking
-an amendment to its gt_divisions row would rest on the session date, the
-order of the votes and the tallies agreeing; that rule needs Chris's sign-off
-before it is written.
+The texts voted on (built 19 November 2026; Chris: "Do what's best and we
+can always rework"). Every vote the Diario prints is a row of
+`gt_diario_votes`: its tally, the chair's outcome ("queda aprobado el
+artículo 2"), the debate, and everything read and said since the previous
+vote (the article, the enmienda or the motion in full; the roll-call
+boilerplate dropped; at most 20,000 characters, the end kept). A Diario vote
+carries no electronic vote number, so it is linked to its `gt_divisions` row
+by ORDER AND TALLIES: the day's divisions in session and question order,
+aligned with the Diario's votes as the longest common sequence on equal yes
+and no counts. A vote with no partner keeps `division_key` NULL; nothing in
+`gt_divisions` or `gt_votes` changes. If the rule proves wrong, it is one
+function (`tools/gt_chamber.align`) and a re-read.
+
+Passing mentions: a law named in a list of two or more ("como la Ley de
+atención integral del cáncer y la Ley de trasplante de órganos") is blanked
+before classifying, so a speech that only lists our law is not on our ground
+(22 October 2024, the Junta Directiva election). A speech that falls off our
+ground on a re-read is kept with empty areas, never deleted.

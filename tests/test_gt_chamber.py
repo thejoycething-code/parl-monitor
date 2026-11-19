@@ -207,6 +207,67 @@ class ResolveTests(unittest.TestCase):
         self.assertIsNone(gc.resolve("REYES", mem))
 
 
+def read_fixture(name):
+    with open(os.path.join(FIX, name), encoding="utf-8") as fh:
+        return fh.read()
+
+
+class ListedLawTests(unittest.TestCase):
+    def test_a_law_named_in_a_list_is_masked(self):
+        text = ("Este año se han aprobado importantes decretos en materia de salud, como la Ley "
+                "de atención integral del cáncer y la Ley de trasplante de órganos.")
+        self.assertNotIn("trasplante", gc.mask_listed_laws(text))
+        self.assertEqual(len(gc.mask_listed_laws(text)), len(text))
+
+    def test_a_law_named_on_its_own_counts(self):
+        text = "Apoyo la Ley de trasplante de órganos, porque salva vidas."
+        self.assertEqual(gc.mask_listed_laws(text), text)
+
+    def test_the_passing_mention_is_not_on_our_ground(self):
+        taxes = cs.load_taxonomies("gt")
+        text = ("Quiero presentar una propuesta de planilla para la Junta Directiva. Este año se han "
+                "aprobado importantes decretos en materia de salud, como la Ley de atención integral "
+                "del cáncer y la Ley de trasplante de órganos. Muchas gracias.")
+        title = cs.classify_title(taxes, "Elección de la Junta Directiva del Congreso de la República")
+        self.assertTrue(cs.classify_speech(taxes, text, title))
+        self.assertFalse(cs.classify_speech(taxes, gc.mask_listed_laws(text), title))
+
+
+class VoteTests(unittest.TestCase):
+    def test_every_tally_is_read_with_its_outcome(self):
+        v = gc.votes(gc.turns(read_fixture("so_44_2025-11-11_d12-2025.txt")))
+        self.assertEqual(len(v), 59)
+        self.assertEqual([x["seq"] for x in v], list(range(1, 60)))
+        first = v[0]
+        self.assertEqual((first["yes"], first["no"], first["absent"]), (53, 21, 86))
+        self.assertEqual(first["outcome"], "queda aprobado el orden del día")
+        # A tally split by a page break is still read.
+        self.assertEqual((v[1]["yes"], v[1]["no"], v[1]["absent"]), (50, 28, 82))
+
+    def test_the_text_voted_on_is_kept(self):
+        v = gc.votes(gc.turns(read_fixture("so_44_2025-11-11_d12-2025.txt")))
+        veto = v[3]
+        self.assertEqual((veto["yes"], veto["no"]), (94, 32))
+        self.assertIn("aceptación de dicho veto", veto["text"])
+        self.assertIn("Godoy Palala:", veto["text"])
+        self.assertNotIn("Se abre a votación", veto["text"])
+        art2 = next(x for x in v if x["outcome"] == "queda aprobado el artículo 2")
+        self.assertIn("Utilidad y necesidad pública", art2["text"])
+
+    def test_an_election_keeps_whom_it_elects(self):
+        v = gc.votes(gc.turns(read_fixture("so_23_2025-08-12_d5-2025.txt")))
+        self.assertEqual(len(v), 55)
+        self.assertTrue(any("elección de Juan Carlos Rodil Quintana" in x["text"] for x in v))
+
+    def test_alignment_by_order_and_tallies(self):
+        dv = [{"seq": 1, "yes": 53, "no": 21}, {"seq": 2, "yes": 50, "no": 28},
+              {"seq": 3, "yes": 99, "no": 33}, {"seq": 4, "yes": 99, "no": 33}]
+        # The vote pages miss the second vote and hold one the Diario lacks.
+        div = [("gt-1", 53, 21), ("gt-9", 7, 7), ("gt-3", 99, 33), ("gt-4", 99, 33)]
+        self.assertEqual(gc.align(dv, div), {1: "gt-1", 3: "gt-3", 4: "gt-4"})
+        self.assertEqual(gc.align(dv, []), {})
+
+
 class RunTests(unittest.TestCase):
     def setUp(self):
         self.conn = db.init_db(sqlite3.connect(":memory:"))
@@ -239,10 +300,34 @@ class RunTests(unittest.TestCase):
                                                       "member", "2026-04-28"))
         self.assertNotEqual(areas, "[]")
         read = self.conn.execute("SELECT doc_id, status, version, segments FROM gt_record_reads").fetchall()
-        self.assertEqual(read, [("gt/diario/so-27-2026-04-28", "read", "diario-gt-2", 3)])
+        self.assertEqual(read, [("gt/diario/so-27-2026-04-28", "read", "diario-gt-3", 3)])
         # A session read by this reader is not read again.
         again = self.run_once()
         self.assertEqual(again.docs, 0)
+
+    def test_votes_are_stored_and_linked(self):
+        self.conn.execute("INSERT INTO gt_divisions (division_key, session_id, question_id, number, "
+                          "date, yes, no) VALUES ('gt-1', '900', '1', 1, '2026-04-28', 104, 0)")
+        with open(os.path.join(self.tmp, "Diario Final so_27_28-04-2026.txt"), "a",
+                  encoding="utf-8") as fh:
+            fh.write("\n EL R. SECRETARIO GÁLVEZ MUÑÓZ:  El resultado de la votación es el "
+                     "siguiente:\n VOTOS\n- A favor: 104\n- En contra: 0\n- Diputados ausentes: 56\n"
+                     " Por lo tanto, habiendo mayoría queda aprobado el artículo 1.\n")
+        self.run_once()
+        rows = self.conn.execute("SELECT seq, yes, no, absent, outcome, division_key, linked_by "
+                                 "FROM gt_diario_votes").fetchall()
+        self.assertEqual(rows, [(1, 104, 0, 56, "queda aprobado el artículo 1", "gt-1",
+                                 "order+tallies")])
+
+    def test_a_speech_off_our_ground_is_kept_not_deleted(self):
+        self.run_once()
+        self.conn.execute("UPDATE gt_record_reads SET version='diario-gt-0'")
+        sid = self.conn.execute("SELECT speech_id FROM gt_speeches").fetchone()[0]
+        self.conn.execute("UPDATE gt_speeches SET speech_id='gt/diario/so-27-2026-04-28#999'")
+        self.run_once()
+        rows = dict(self.conn.execute("SELECT speech_id, areas FROM gt_speeches").fetchall())
+        self.assertEqual(rows["gt/diario/so-27-2026-04-28#999"], "[]")
+        self.assertNotEqual(rows[sid], "[]")
 
     def test_a_missing_folder_is_a_gap(self):
         shutil.rmtree(self.tmp)

@@ -2837,6 +2837,7 @@ TABLES = (
     # 2026, tools/gt_chamber.py).
     "gt_speeches",
     "gt_record_reads",
+    "gt_diario_votes",       # the votes the Diario prints, with their texts (tools/gt_chamber.py)
     "ar_speeches",
     "ar_questions",
     "ar_record_reads",
