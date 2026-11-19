@@ -462,3 +462,29 @@ Neither gap closed; nothing was worked around.
   legal.dca.gob.gt/robots.txt, legal.dca.gob.gt/, dca.gob.gt/wp-sitemap.xml
   and dca.gob.gt/sitemap_index.xml) must come first: only Chris dispatches
   workflows. No reader is built blind.
+
+## Plenary speeches from the Diario de Sesiones (19 November 2026)
+
+The Diario de Sesiones is PDF only, which robots.txt disallows, so the store
+held no Guatemalan speech. Information request 727-2026 (asking for the
+amendments voted in plenary) was answered on 18 November 2026 (Resolución
+756-2026) with links to the "Diario Final" of the sessions since February
+2024. 59 of the 68 PDFs downloaded on the Mac Mini (43 distinct sessions; 9
+links need a Microsoft sign-in). `tools/gt_chamber.py` reads them from a
+folder into `gt_speeches` (Chris: "Yes please"); see docs/mac-mini.md,
+"Guatemala's Diario de Sesiones".
+
+What the Diario holds, measured on three whole Diarios
+(`tests/fixtures/gt/diario/`): every contribution under a capitals heading
+with the deputy's surnames ("EL R. CHIC CARDONA:"); the agenda points
+("PUNTO SEXTO:") and their items with initiative numbers ("(6 416)"); every
+amendment read out in full ("ENMIENDA POR SUSTITUCIÓN TOTAL ... del artículo
+4 de la iniciativa de ley 6 394"); each vote's tally ("A favor: 104"), but
+never the names and never the electronic vote's number. So the speeches are
+stored; the positions stay those of the vote pages.
+
+Not built yet: the amendment texts (the original purpose of the request,
+src/amendtext.py). A Diario vote carries no electronic vote number, so linking
+an amendment to its gt_divisions row would rest on the session date, the
+order of the votes and the tallies agreeing; that rule needs Chris's sign-off
+before it is written.
