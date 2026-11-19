@@ -42,7 +42,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import actionable, db, intel, stance
+from src import actionable, db, fca_cells, intel, stance
 
 BRIEFS_DIR = os.path.join(ROOT, "briefs")
 EXCLUDED_AREAS = {11}  # migration: collated, never campaigned
@@ -1534,7 +1534,7 @@ def write_5ca_csv(path, conn, subject, cfg):
             marks = ["1" if c == r["column"] else "0" for c in stance.COLUMNS]
             tally[r["column"]] += 1
             w.writerow([r["decision_maker"], "1"] + marks
-                       + [target_of(r["column"]), r["comments"], "", ""])
+                       + [target_of(r["column"]), fca_cells.cap(r["comments"]), "", ""])
         w.writerow(["TOTAL", str(len(rows))] + [tally[c] for c in stance.COLUMNS]
                    + ["{0} targets".format(sum(tally[c] for c in TARGET_COLUMNS)), "", "", ""])
         w.writerow([DRAFT_NOTE])
