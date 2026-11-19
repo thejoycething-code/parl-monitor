@@ -1704,6 +1704,9 @@ ON_DEMAND = {
                                 "found missing (US 118th House, AU Senate 46th and "
                                 "47th, NL since 2021, FR Senat 2023-24, AT XXVII, "
                                 "CL Camara since July 2024); no cadence is expected.",
+    "US Arkansas votes backfill": "Mac Mini only, by hand (jobs/us-states-ar-backfill.sh, "
+                                  "19 November 2026): every roll call of the Arkansas bills "
+                                  "on our ground stored for 2025-2026; no cadence is expected.",
     "US Senate repair": "Mac Mini only, by hand (jobs/us-senate-repair.sh, 19 November "
                         "2026): adds the positions the Record copies of 2021-2022 left "
                         "out when GPO cut a list's last name short; no cadence is expected.",
