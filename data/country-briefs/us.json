@@ -87,6 +87,17 @@
   "sha": "20048995fa1016083c7a33376b757aa4b56b272ad288e29805f2629b343d9708",
   "title": "H.R. 10884: To provide additional options on certain federal application forms to allow an individual to elect to be an organ donor and for other purposes."
  },
+ "us-h-r-10924-medicare-for-america-act-of-2026-119-hr-10924": {
+  "changelog": [
+   "2026-11-19 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "2939ef928aeff15b24ef586d49008538c66443b6ad41c8f13627bf078c85bac4",
+  "generated": "2026-11-19",
+  "key": "119/hr/10924",
+  "ready": false,
+  "sha": "88c5511f3bd4896eccf49afbb080ca1271a8e1a2ff128ae656b483f25c18ac3d",
+  "title": "H.R. 10924: Medicare for America Act of 2026"
+ },
  "us-h-r-10954-don-t-flush-babies-act-119-hr-10954": {
   "changelog": [
    "2026-11-13 tools/country_briefs.py drafted every cell"
@@ -109,6 +120,28 @@
   "sha": "2149a88c8a1cb6e5390ebaeb2182f54307d20cdc2de3f1c53310eddd644e0522",
   "title": "H.R. 10982: Protecting Vulnerable Patients, Seniors, and Families Act"
  },
+ "us-h-r-11050-support-through-loss-act-119-hr-11050": {
+  "changelog": [
+   "2026-11-19 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "fa162e435f742d6ab4bd4643beef4f76cd0495914b07117f1b9dc44bc6b4aa5c",
+  "generated": "2026-11-19",
+  "key": "119/hr/11050",
+  "ready": false,
+  "sha": "bf4612b919dd63378c7502211f583d73855d6536717b47c83068f3f7463d73af",
+  "title": "H.R. 11050: Support Through Loss Act"
+ },
+ "us-h-r-8705-charlie-act-119-hr-8705": {
+  "changelog": [
+   "2026-11-19 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "1eb9b2434ebf9fac73cab4d17b4b05fbe4e53bccf724bfca3f30af22e6b39f63",
+  "generated": "2026-11-19",
+  "key": "119/hr/8705",
+  "ready": false,
+  "sha": "9bdf18828d16cf206a5ae5726c8174e98bc05fc677c05e25be80d17e606103b9",
+  "title": "H.R. 8705: CHARLIE Act"
+ },
  "us-h-r-8781-title-ix-clarification-act-of-2026-119-hr-8781": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell"
@@ -130,6 +163,17 @@
   "ready": false,
   "sha": "9792414a021d4a7094c927f07f37e0fad2dee113c657056b93653b79e48d5fdb",
   "title": "H.Res. 1584: Recognizing the 50th anniversary of the Hyde Amendment and its enduring legacy of saving the lives of more than 2,600,000 unborn children and respecting the conscience rights of the American people."
+ },
+ "us-h-res-1663-expressing-opposition-to-the-use-of-s-119-hres-1663": {
+  "changelog": [
+   "2026-11-19 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "f85c9afd7b8f70092117090525d2e2e7913eb8d1baa62f4f637797fa83d870dc",
+  "generated": "2026-11-19",
+  "key": "119/hres/1663",
+  "ready": false,
+  "sha": "7f1be4d4c4b9a8c02b1c4b95c73a0464611dfc8255c7b87c4d820f698ded8ce2",
+  "title": "H.Res. 1663: Expressing opposition to the use of State power against people in the United States seeking essential health care, including criminalization of the full range of sexual and reproductive health care such as abortion, gender-affirming care, and contraceptive care, and disapproving of State punishment of people for their pregnancy outcomes."
  },
  "us-s-1748-kids-online-safety-act-119-s-1748": {
   "changelog": [
@@ -218,6 +262,17 @@
   "ready": false,
   "sha": "42d203bc009c12a9c51f102aac4ae4b9bf5d4178fd80bb7a1b630cb2941aff2b",
   "title": "S. 5573: Religious Education Fairness Act"
+ },
+ "us-s-5735-a-bill-to-allow-americans-to-receive-paid-119-s-5735": {
+  "changelog": [
+   "2026-11-19 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "2985e94f7d5a353dba4870e4c8003aa1a35c6ea31db067b2df70c23e72ef2e2c",
+  "generated": "2026-11-19",
+  "key": "119/s/5735",
+  "ready": false,
+  "sha": "4e7fe358c19192e18519a44024056b333f0baf59daa11afa34963488727bb8ab",
+  "title": "S. 5735: A bill to allow Americans to receive paid leave time to process and address their own health needs and the health needs of their partners during the period following a pregnancy loss, an intrauterine insemination or an assisted reproductive technology procedure that did not result in a live birth, a stillbirth, a failed adoption arrangement, a failed surrogacy arrangement, or a diagnosis or event that impacts pregnancy or fertility, to support related research and education, and for other purposes."
  },
  "us-s-res-912-a-resolution-recognizing-the-50th-anni-119-sres-912": {
   "changelog": [

@@ -4072,7 +4072,7 @@
       "sha256": "7cb4713d498bc539d4f9193cfce01c202ba52dffed74f21b9a8657de4be0e4be"
     },
     "2026-11-19": {
-      "bytes": 229111126,
+      "bytes": 232468611,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -4138,18 +4138,22 @@
         "uncal",
         "us-courts",
         "us-division-brief",
+        "us-elections",
         "us-federal-register",
+        "us-ministers",
         "us-record",
+        "us-regional-agenda",
         "us-schedule",
+        "us-seats",
         "us-senate-record",
         "us-states",
         "whatson"
       ],
-      "files": 25726,
-      "parts": 7,
+      "files": 25884,
+      "parts": 8,
       "published_by": "local",
-      "published_utc": "2026-11-19T16:55:58Z",
-      "sha256": "a98bf7687becba80025acfb3e65321a8080b6e18010e8ea17251430b2b0aaa01"
+      "published_utc": "2026-11-19T16:59:08Z",
+      "sha256": "b632c898e83293eb500bfd91c155981ccee61cfac40c3d940e93f2fc330498c6"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
