@@ -165,6 +165,13 @@ trap restore EXIT
 # "Apply all these fixes"). Unset on the Mac Mini, which keeps the archive
 # and pulls it all.
 t python3 tools/raw_state.py --pull ${RAW_PULL_ARGS:-} || exit 1
+# The build's own raw files (a division payload fetched for a newly configured
+# id) are the only thing this job ever adds to the archive. Mark the moment the
+# pull ended, so the push at the end runs only when the build wrote something
+# (19 November 2026: every deploy re-sent the same four day folders whole,
+# about 1 GB and 9 minutes, though no file in them had changed).
+RAW_MARK="$WORK/raw-pulled"
+touch "$RAW_MARK"
 
 # Build the tracker, the country pages (the what-changed snapshots stay with
 # the Monday publish: --no-snapshot) and the countries' vote pages, so the
@@ -346,13 +353,24 @@ case "${VERCEL_API_DEPLOY:-0}" in
     fi ;;
   preview)
     archive_deploy
-    t python3 tools/vercel_deploy.py partner_site 2>&1 | tee "$WORK/preview.log" \
-      || echo "  [gap] the file-by-file preview deploy did not finish (see above); the site is live from the archive" ;;
+    # Vercel refuses a file-by-file deploy of more than 15,000 files; the site
+    # is over 45,000, so the preview only failed every run (19 November 2026).
+    n_files=$(find partner_site -type f | wc -l | tr -d ' ')
+    if [ "$n_files" -gt 15000 ]; then
+      echo "  file-by-file preview skipped: $n_files files, Vercel takes at most 15,000; the site is live from the archive"
+    else
+      t python3 tools/vercel_deploy.py partner_site 2>&1 | tee "$WORK/preview.log" \
+        || echo "  [gap] the file-by-file preview deploy did not finish (see above); the site is live from the archive"
+    fi ;;
   *)
     archive_deploy ;;
 esac
 grep -E "Production" "$WORK/deploy.log" | tail -1 || echo "deployed (see log)"
 
 # A division payload fetched for a newly configured id lands here.
-t python3 tools/raw_state.py --push || exit 1
+if [ -n "$(find data/raw -type f -newer "$RAW_MARK" -print -quit 2>/dev/null)" ]; then
+  t python3 tools/raw_state.py --push || exit 1
+else
+  echo "raw archive: the build added no raw files; nothing to publish"
+fi
 slowest
