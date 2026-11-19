@@ -829,6 +829,7 @@ FEEDS = [
     ("ar_members", "last_seen", 7, 4, "Congress members, both chambers (Argentina weekly)"),
     ("ar_bills", "last_seen", 7, 4, "Diputados register and Senate expedientes (Argentina weekly)"),
     ("ar_divisions", "last_seen", 31, 31, "Senate roll calls (Argentina weekly)"),
+    ("ar_news", "last_seen", 7, 4, "Congress headlines from Parlamentario.com (Argentina weekly)"),
     # Argentina's provincial layer (tools/ar_regions.py, 13 October 2026), a
     # step of the Argentina weekly. MEASURED which re-stamp: arp_reads is
     # stamped for every source on every run (failures included, with their

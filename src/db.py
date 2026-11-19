@@ -2722,6 +2722,7 @@ TABLES = (
     "ar_divisions",
     "ar_votes",
     "ar_reads",                     # Orden del Día links, finished Senate years (21 October 2026)
+    "ar_news",                      # Parlamentario.com headlines (tools/ar_news.py, 19 November 2026)
     # Argentina's provincial layer (tools/ar_regions.py, 13 October 2026):
     # the 24 jurisdictions' laws (SAIJ) and four legislatures' bills,
     # created by src/ar_regions_store.ensure_schema.

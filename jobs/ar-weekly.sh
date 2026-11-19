@@ -57,6 +57,7 @@ if [ "${AR_RECLASSIFY:-}" = "true" ]; then
   python3 tools/ar_rollcalls.py --reclassify
   python3 tools/ar_regions.py --reclassify
   python3 tools/ar_chamber.py --reclassify
+  python3 tools/ar_news.py --reclassify
 fi
 # THE GITHUB HALF (13 November 2026: the all-countries audit, "Argentina bills
 # 13 days stale"). Two Argentine hosts answer GitHub's runners and not the Mini:
@@ -155,6 +156,12 @@ if [ "${GITHUB_ACTIONS:-}" != "true" ]; then
   python3 tools/ar_jgm_informes.py --budget-seconds "$(bash tools/collector_budget.sh 420 "$SECONDS" 600)" \
     || echo "  [gap] ar-jgm-informes recorded gaps or failed; the next weekly asks once more"
 fi
+# CONGRESS IN THE NEWS (19 November 2026, Chris: "News watch", tools/ar_news.py):
+# Parlamentario.com's RSS back to the newest stored headline, at most twelve
+# pages, robots.txt asked, 3 s apart; headline, link, date, categories and the
+# feed's short summary only (the site's terms). Before the edition, which lists
+# the headlines on our ground. A gap never costs the run.
+python3 tools/ar_news.py || echo "  [gap] ar-news recorded gaps or failed; the next weekly reads back further"
 # What a Senate vote "en particular" is ON (21 October 2026, tools/amendment_text.py,
 # src/amendtext_ar.py): the article or title of the dictamen in the acta's Orden
 # del Día (the Senate's own PDF, never HCDN), matched with the Spanish terms; a
