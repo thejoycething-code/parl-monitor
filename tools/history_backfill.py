@@ -139,6 +139,8 @@ def main(argv=None):
     ap.add_argument("--host-cap", type=int, default=hb.HOST_CAP_DEFAULT,
                     help="requests to one host in this run, at most")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
+    ap.add_argument("--periods", help="only these periods, comma-separated (HB_PERIODS): "
+                    "'2024,2023'; the rest are left to another run")
     ap.add_argument("--dry-run", action="store_true", help="print the periods it would run")
     ap.add_argument("--force-hours", action="store_true",
                     help="run a plan with quiet hours outside them")
@@ -156,6 +158,8 @@ def main(argv=None):
     ap.add_argument("--workers", type=int, default=backfill_pool.WORKERS_DEFAULT,
                     help="--plans: how many at once (HB_WORKERS)")
     args = ap.parse_args(argv)
+    if args.periods:
+        os.environ[hb.PERIODS_ENV] = args.periods
     plans = history_plans.all_plans()
 
     if args.plans and args.plans.strip().lower() == "auto":

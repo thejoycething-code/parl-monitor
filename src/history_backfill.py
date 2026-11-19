@@ -286,6 +286,21 @@ def due(plan, since, done_rows):
     return out
 
 
+PERIODS_ENV = "HB_PERIODS"
+
+
+def only_periods(periods, env=None):
+    """Only the periods HB_PERIODS names ("2024,2023,..."; unset: all). Lets a
+    second machine take some of a plan's periods and leave the rest to the Mini
+    (19 November 2026, Chris: "run concurrent collectors on my Air"): the two
+    never read the same period."""
+    want = (os.environ if env is None else env).get(PERIODS_ENV, "").strip()
+    if not want:
+        return periods
+    names = {w.strip() for w in want.split(",") if w.strip()}
+    return [p for p in periods if p.label in names]
+
+
 # --- the run ---------------------------------------------------------------------------
 
 def pacing_env(plan, counts_file, cap=HOST_CAP_DEFAULT, base=None):
@@ -399,7 +414,7 @@ def run(conn, plan, since=SINCE_DEFAULT, minutes=MINUTES_DEFAULT, runner=None, c
             "HB_FORCE_HOURS=1 overrides.".format(plan.cc, plan.kind, plan.quiet_hours[0],
                                                  plan.quiet_hours[1], plan.note))
         return EXIT_OK
-    todo = due(plan, since, progress(conn, plan.cc, plan.kind))
+    todo = only_periods(due(plan, since, progress(conn, plan.cc, plan.kind)))
     log("{0} {1}: {2} period(s) due back to {3} ({4}); {5} min, {6:.1f} s between requests "
         "to a host at least".format(plan.cc, plan.kind, len(todo), since, plan.source, minutes,
                                     plan.interval()))

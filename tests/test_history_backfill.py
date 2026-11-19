@@ -186,6 +186,16 @@ class RunTests(unittest.TestCase):
         self.assertEqual(r2.calls, [])
         self.assertIn("done back to its earliest period", self.out[-1])
 
+    def test_hb_periods_runs_only_the_periods_named(self):
+        # 19 November 2026: the Air takes some of a plan's periods, the Mini the rest.
+        from unittest import mock
+        r = Runner([(0, "ok\n")] * 4)
+        with mock.patch.dict(os.environ, {hb.PERIODS_ENV: "t8, t6"}):
+            self.assertEqual(self.run_(r), hb.EXIT_OK)
+        self.assertEqual([c[0][2] for c in r.calls], ["8", "6"])
+        self.assertEqual(sorted(k[2] for k in hb.progress(self.conn)), ["t6", "t8"])
+        self.assertEqual(list(hb.only_periods(self.p.periods, env={})), list(self.p.periods))
+
     def test_a_waiting_scheduled_job_stops_the_run_between_periods(self):
         # 14 November 2026: Brazil 2019 ended and the run went on to 2015
         # while the edition publish waited. The run asks before each period.
