@@ -141,7 +141,8 @@ SCHEMA = (
         summary      TEXT,               -- the feed's description, at most 400 characters
         categories   TEXT,               -- JSON list, the site's own ('Diputados', 'Comisiones')
         source       TEXT,               -- 'Parlamentario.com'
-        areas        TEXT,               -- JSON list
+        areas        TEXT,               -- JSON list, headline and summary
+        title_areas  TEXT,               -- JSON list, the headline alone: what the edition shows
         matched_terms TEXT,              -- JSON list
         tier         INTEGER,
         first_seen   TEXT,
@@ -162,6 +163,10 @@ TABLES = ("ar_members", "ar_bills", "ar_divisions", "ar_votes", "ar_reads", "ar_
 def ensure_schema(conn):
     for stmt in SCHEMA:
         conn.execute(stmt)
+    # A store that made ar_news from #782's first CREATE (19 November 2026).
+    have = {r[1] for r in conn.execute("PRAGMA table_info(ar_news)")}
+    if "title_areas" not in have:
+        conn.execute("ALTER TABLE ar_news ADD COLUMN title_areas TEXT")
     conn.commit()
     return conn
 

@@ -11,7 +11,7 @@ Diputados bills, committee meetings and votes on our ground as a parliamentary
 news site reports them, until the Cámara's own register, agenda and actas
 answer again (tools/ar_rollcalls.py, tools/ar_hcdn_actas.py).
 
-Read: www.parlamentario.com/feed/?paged=N, the site's WordPress RSS (robots.txt
+Read: www.parlamentario.com/feed/, then /feed/?paged=N, the site's WordPress RSS (robots.txt
 allows everything; keyless; about two days an RSS page), newest first, until a
 page's oldest item is older than the cutoff. Every response goes through
 src/http.py and src/robots_guard: the CitizenGO User-Agent, throttled,
@@ -24,9 +24,9 @@ summary, clipped to SUMMARY_CHARS. The article itself (content:encoded) is
 never stored or published; the edition shows a headline and a link.
 
 Classification is the shared taxonomy-es loaded for code `ar` (accent-folded,
-guards and vetoes applied), on the headline and the summary. Nothing here is
-published raw: the edition (src/editions/ar.py) lists only rows the filter
-matched.
+guards and vetoes applied), on the headline and the summary (areas) and on
+the headline alone (title_areas). Nothing here is published raw: the edition
+(src/editions/ar.py) lists only headlines that matched on their own words.
 """
 
 from __future__ import annotations
@@ -49,7 +49,8 @@ from src import ar_store, db, filter as filt  # noqa: E402
 
 FEED = "ar-news"
 SOURCE = "Parlamentario.com"
-LIST = "https://www.parlamentario.com/feed/?paged={0}"
+FIRST = "https://www.parlamentario.com/feed/"
+LIST = FIRST + "?paged={0}"     # page 2 on; ?paged=1 is a 301 to FIRST (measured 19 November 2026)
 TAXONOMY_ES = os.path.join(ROOT, "config", "taxonomy-es.yaml")
 THROTTLE_S = 3.0
 MAX_PAGES = 12          # about 24 days; a week is about four pages
@@ -121,16 +122,25 @@ def _dumps(v):
     return None if v is None else json.dumps(v, ensure_ascii=False)
 
 
+def title_areas(tax, title):
+    """The headline's own areas. The edition lists only these: the first live
+    read (19 November 2026, 279 headlines) matched opinion pieces on the Pope
+    through 'Iglesia' in their summaries, while every clear hit (the 'Latidos'
+    abortion bill, ESI, suicide prevention) matched on its headline."""
+    return classify(tax, title, "")[0]
+
+
 def store(conn, it, tax, today):
     areas, terms, tier = classify(tax, it["title"], it["summary"])
     conn.execute(
-        "INSERT INTO ar_news (url, date, title, summary, categories, source, areas, "
-        "matched_terms, tier, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?,?) "
+        "INSERT INTO ar_news (url, date, title, summary, categories, source, areas, title_areas, "
+        "matched_terms, tier, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?,?,?) "
         "ON CONFLICT(url) DO UPDATE SET date=excluded.date, title=excluded.title, "
         "summary=excluded.summary, categories=excluded.categories, areas=excluded.areas, "
-        "matched_terms=excluded.matched_terms, tier=excluded.tier, last_seen=excluded.last_seen",
+        "title_areas=excluded.title_areas, matched_terms=excluded.matched_terms, "
+        "tier=excluded.tier, last_seen=excluded.last_seen",
         (it["url"], it["date"], it["title"], it["summary"], _dumps(it["categories"]), SOURCE,
-         _dumps(areas), _dumps(terms), tier, today, today))
+         _dumps(areas), _dumps(title_areas(tax, it["title"])), _dumps(terms), tier, today, today))
     return areas
 
 
@@ -138,11 +148,16 @@ def reclassify(conn, tax):
     n = 0
     for url, title, summary in conn.execute("SELECT url, title, summary FROM ar_news").fetchall():
         areas, terms, tier = classify(tax, title, summary)
-        conn.execute("UPDATE ar_news SET areas=?, matched_terms=?, tier=? WHERE url=?",
-                     (_dumps(areas), _dumps(terms), tier, url))
+        conn.execute("UPDATE ar_news SET areas=?, title_areas=?, matched_terms=?, tier=? "
+                     "WHERE url=?", (_dumps(areas), _dumps(title_areas(tax, title)), _dumps(terms),
+                                     tier, url))
         n += 1
     conn.commit()
     return n
+
+
+def page_url(page):
+    return FIRST if page == 1 else LIST.format(page)
 
 
 def collect(conn, client, since, today, tax, max_pages=MAX_PAGES):
@@ -150,7 +165,7 @@ def collect(conn, client, since, today, tax, max_pages=MAX_PAGES):
     listed = new = on = 0
     known = {r[0] for r in conn.execute("SELECT url FROM ar_news")}
     for page in range(1, max_pages + 1):
-        items = parse_feed(client.get_text(LIST.format(page), FEED, "feed-p{0}".format(page)))
+        items = parse_feed(client.get_text(page_url(page), FEED, "feed-p{0}".format(page)))
         if not items:
             break
         for it in items:
