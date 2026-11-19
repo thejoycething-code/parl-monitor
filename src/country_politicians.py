@@ -647,6 +647,8 @@ def index_spec(ed, site_dir):
         "who": False, "postcode": False, "groups_page": None,
         "foot": "Sitting members only. Each profile carries the member card, their votes on our issues{0}.".format(debates),
         "more": ("State legislators", "/us/state-legislators.html") if ed == "us" else
+        ("Provincial and territorial members", "/ca/provincial-politicians.html")
+        if ed == "ca" and os.path.exists(os.path.join(site_dir, "ca", "provincial-politicians.html")) else
         ("Provincial and territorial members", "/ca/members/provinces.html")
         if ed == "ca" and os.path.exists(os.path.join(site_dir, "ca", "members", "provinces.html")) else None,
     }

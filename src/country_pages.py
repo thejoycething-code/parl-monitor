@@ -1873,7 +1873,7 @@ def profile_pages(code, directory=None, fca=None):
 MOVED_FILE = "assets/members-moved.json"     # read by tools/wrap_site.py to fix the links
 
 
-def retire_member_pages(site_dir, moved, built, directory=None):
+def retire_member_pages(site_dir, moved, built, directory=None, also=()):
     """Remove the old member pages of the countries whose Politician
     Profiles were built (src/country_politicians.py, RECORD_SECTIONS: 19
     November 2026, Chris), and say where each went; (removed, moved).
@@ -1916,6 +1916,16 @@ def retire_member_pages(site_dir, moved, built, directory=None):
         if os.path.exists(shell) and not any(n.endswith(".html") for _b, _d, names in os.walk(os.path.dirname(shell))
                                              for n in names):
             os.remove(shell)
+    # also: whole folders (or single pages) of old pages to retire, Canada's
+    # provincial profiles once src/prov_politicians.py built theirs.
+    for prefix in also:
+        target = os.path.join(site_dir, prefix.strip("/"))
+        paths = [target] if prefix.endswith(".html") else [
+            os.path.join(b, n) for b, _d, names in os.walk(target) for n in names if n.endswith(".html")]
+        for path in paths:
+            if os.path.isfile(path):
+                os.remove(path)
+                gone.append("/" + os.path.relpath(path, site_dir).replace(os.sep, "/"))
     gone_set = set(gone)
     moved = {k: v for k, v in moved.items() if k in gone_set or k.endswith("/index.html")}
     out = os.path.join(site_dir, MOVED_FILE)
