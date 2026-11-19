@@ -358,6 +358,7 @@ def gather(conn, cc, today, site_dir, prefix=False):
             print("  [gap] {0} politicians: no debates ({1})".format(cc, exc))
         finally:
             conn.row_factory = sqlite3.Row
+    us = us_extras(conn, today) if cc == "us" else None
     keys = [str(k) for k in data.get("_keys") or []]
     index_of = {k: i for i, k in enumerate(keys)}
     cards = data.get("cards") or {}
@@ -411,6 +412,8 @@ def gather(conn, cc, today, site_dir, prefix=False):
               "votes_page": "/votes-countries.html" if cc in ROSTER_ONLY else None,
               "votes_empty": NO_ROLL_CALLS.get(cc),
               "live": _live(cc, ed, site_dir, LIVE_WORDS.get((cc, slug.split("-", 1)[-1] if prefix else slug)), today)}
+        if us is not None:
+            ch.update(US_WORDS)
         people = []
         # Every member the vote page shows gets a page (its cards link them,
         # src/country_votes._cards); the index lists the sitting members only.
@@ -440,9 +443,10 @@ def gather(conn, cc, today, site_dir, prefix=False):
                 "votes": votes, "own": own, "took": len(votes),
                 "good": sum(1 for v in votes if v["v"] == "good"), "bad": sum(1 for v in votes if v["v"] == "bad"),
                 "rebels": sum(1 for v in votes if v["reb"]), "auto": any(v["auto"] for v in votes),
-                "facts": _facts(card, posts.get(key), _since(m[6] if m and len(m) > 6 else None)),
+                "facts": dict(_facts(card, posts.get(key), _since(m[6] if m and len(m) > 6 else None)),
+                              **((us["history"].get(key) or {}) if us is not None else {})),
                 "chips": card.get("fca") or [], "fca_url": card.get("fcau"),
-                "events": {"debate": debates.get(key, []), "pq": questions.get(key, [])}, "said": [],
+                "events": _events(key, debates, questions, us), "said": [],
                 "photo": pol._devolved_photo(cc, key), "bio": bios.get("{0}:{1}".format(cc, key)),
                 "whip": pol.whip_record(i, rows_of.get(i, []), lines, words, groups, side_of) if i is not None else {"n": 0, "defied": []},
             })
@@ -452,6 +456,50 @@ def gather(conn, cc, today, site_dir, prefix=False):
         ch["people"] = people
         out.append(ch)
     return drop_shadow_chambers(out)
+
+
+# The US Congress (18 November 2026, Chris: "build the politician profile
+# pages for the US"): bills and floor speeches on our ground, and every spell
+# in Congress, from src/us_politicians.py; the words the UK's design uses for
+# its own parliament, in the US's terms.
+US_WORDS = {
+    "kinds": ("debate", "bill"),
+    "labels": {"debate": "Speeches"},
+    "groups_word": "caucus offices",
+    "interests_where": "in the Member's latest annual financial disclosure to the Clerk of the House",
+    "timeline_what": "votes, floor speeches, bills sponsored (cosponsorships are on the Bills tab) and elections",
+    "timeline_skip": ("Cosponsored ",),
+}
+US_HISTORY = ("In Congress", "Every term in the House and the Senate, from congress-legislators (public domain).")
+
+
+def us_extras(conn, today):
+    """{"debate", "bill": {bioguide: rows}, "history": {bioguide: facts}} (src/us_politicians.py)."""
+    import sqlite3
+    from src import readings5ca as r5, us_politicians as up
+    try:
+        read = r5.load_stance(os.path.join(ROOT, "config", "us_stance.yaml"), "bills")
+    except Exception:                                       # noqa: BLE001
+        read = {}
+    conn.row_factory = None
+    try:
+        got = up.events(conn, bill_keys=read)
+        hist = up.history(conn, today)
+    finally:
+        conn.row_factory = sqlite3.Row
+    for h in hist.values():
+        h["history_words"] = US_HISTORY
+    print("  us politicians: bills on our ground for {0} member(s), floor speeches for {1}, service for {2}".format(
+        len(got["bill"]), len(got["debate"]), len(hist)))
+    return {"debate": got["debate"], "bill": got["bill"], "history": hist}
+
+
+def _events(key, debates, questions, us):
+    ev = {"debate": debates.get(key, []), "pq": questions.get(key, [])}
+    if us is not None:
+        ev["debate"] = us["debate"].get(key, [])[:pol.EVENT_CAP]
+        ev["bill"] = us["bill"].get(key, [])[:pol.EVENT_CAP]
+    return ev
 
 
 def drop_shadow_chambers(chambers):
