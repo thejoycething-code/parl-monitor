@@ -219,6 +219,60 @@ def share_nav(site_dir, keep_inline, at_least=5):
     return changed, len(written)
 
 
+# THE OLD MEMBER PAGES' LINKS (19 November 2026, Chris: "remove old pages
+# entirely and fix all links"). make_politicians retires the old
+# /<edition>/members/ page of every member with a Politician Profile and
+# writes where each went (src/country_pages.MOVED_FILE). Every page of the
+# site, committed ones too, then has each link to a retired page pointed at
+# the profile; a link to one with no profile (a member the vote pages never
+# recorded) becomes plain text, and the same address inside a page's data
+# (a vote card's profile link) is pointed there or emptied.
+_MEMBER_URL = re.compile(r"/[a-z]{2,6}/members/[\w.%/-]+?\.html")
+_MEMBER_A = re.compile(r'<a\b[^>]*?href="(/[a-z]{2,6}/members/[\w.%/-]+?\.html)(#[^"]*)?"[^>]*>(.*?)</a>', re.S)
+
+
+def fix_member_links(site_dir):
+    """Pages changed (see above); 0 when nothing was retired."""
+    from src import country_pages
+    try:
+        with open(os.path.join(site_dir, country_pages.MOVED_FILE), encoding="utf-8") as handle:
+            got = json.load(handle)
+    except (OSError, ValueError):
+        return 0
+    moved, gone = got.get("moved") or {}, set(got.get("gone") or ())
+    if not gone:
+        return 0
+
+    def anchor(m):
+        url = m.group(1)
+        if url not in gone:
+            return m.group(0)
+        if url in moved:
+            return m.group(0).replace(url + (m.group(2) or ""), moved[url], 1)
+        return m.group(3)
+
+    def bare(m):
+        url = m.group(0)
+        return moved.get(url, "") if url in gone else url
+    changed = 0
+    for base, dirs, names in os.walk(site_dir):
+        dirs[:] = [d for d in dirs if d not in _IGNORED and d != ASSETS]
+        for name in names:
+            if not name.endswith(".html"):
+                continue
+            path = os.path.join(base, name)
+            with open(path, encoding="utf-8") as handle:
+                page = handle.read()
+            if "/members/" not in page:
+                continue
+            out = _MEMBER_URL.sub(bare, _MEMBER_A.sub(anchor, page))
+            if out != page:
+                with open(path, "w", encoding="utf-8") as handle:
+                    handle.write(out)
+                changed += 1
+    return changed
+
+
 # What the deploy uploads (21 October 2026, member profiles for every country):
 # Vercel's documented limits for a CLI deployment are 15,000 source files and
 # 1 GB of source on Pro (100 MB on Hobby). The member profile pages added some
@@ -273,6 +327,9 @@ def biggest_folders(site_dir, n=5):
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
     site = argv[0] if argv else os.path.join(ROOT, "partner_site")
+    fixed = fix_member_links(site)
+    if fixed:
+        print("wrap-site: {0} page(s) had links to retired member pages pointed at the Politician Profiles".format(fixed))
     wrapped, already = wrap_site(site)
     print("wrap-site: {0} page(s) given the sidebar, {1} already had it".format(wrapped, already))
     keep = tracked(site)

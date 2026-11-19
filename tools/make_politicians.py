@@ -30,8 +30,17 @@ def main(argv=None):
     # 8 November 2026: every country with a shared vote page). Never fatal: an
     # edition without them keeps linking its older Member profiles.
     try:
-        done = country_politicians.write(site, conn, datetime.date.today())
+        moved = {}
+        done = country_politicians.write(site, conn, datetime.date.today(), moved=moved)
         print("country politicians: " + ", ".join("{0} {1}".format(n, k) for k, n in done.items()))
+        # The old Member profile pages of those countries go, and every link to
+        # them is pointed here (19 November 2026, Chris: "remove old pages
+        # entirely and fix all links"; src/country_pages.retire_member_pages,
+        # tools/wrap_site.fix_member_links). A country whose profiles failed
+        # keeps its old pages.
+        from src import country_pages
+        removed, mapped = country_pages.retire_member_pages(site, moved, {k.split("/")[0] for k in done})
+        print("old member pages: {0} removed, {1} pointed at a Politician Profile".format(removed, mapped))
     except Exception as exc:                                # noqa: BLE001
         print("[gap] country politicians not built ({0}); the editions keep their Member profiles".format(exc))
     # The fifty state legislatures, a page per state (src/us_state_legislators.py,

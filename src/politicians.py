@@ -595,6 +595,7 @@ PAGE_CSS = """
 .pp-facts div { display:grid; grid-template-columns:7.5rem minmax(0,1fr); gap:.7rem; font-size:.88rem; border-bottom:1px solid #EEF1F6; padding:.45rem 0; }
 .pp-facts .d { font:700 .7rem Roboto, sans-serif; letter-spacing:.06em; text-transform:uppercase; color:#8A9097; }
 .pp-note { color:#8A9097; font-size:.78rem; margin-top:.6rem; }
+.pp-rec h3 { margin:.9rem 0 .4rem; } .pp-rec ul { padding-left:1.2rem; margin:.3rem 0; } .pp-rec li, .pp-rec p { font-size:.88rem; line-height:1.5; margin:.25rem 0; }
 @media (max-width: 900px) { .pp-two { grid-template-columns:1fr; } .pp-st { grid-template-columns:5.5rem minmax(0,1fr); } .pp-st .pp-v { grid-column:2; justify-self:start; } }
 """
 
@@ -776,12 +777,22 @@ def _history_panel(person):
             '<p class="pp-note">{2}</p></div>').format(rows, e(head), e(src))
 
 
+def _record_panel(person):
+    """From the member's record: the old Markdown profile's length of
+    service, party history and attendance (src/country_politicians.py,
+    19 November 2026), already escaped HTML."""
+    if not person.get("record"):
+        return ""
+    return ('<div class="pp-panel pp-rec" style="margin-top:1rem"><h3>From the member\'s record</h3>{0}'
+            '<p class="pp-note">Written by the weekly from the store and the parliament\'s own lists.</p></div>').format(person["record"])
+
+
 def _bio_tab(person):
     """Biography (Christopher, 23 October 2026: "Wikipedia and other sources can
     help greatly"): Wikidata's facts and the lead of the English Wikipedia
     article, credited under its licence wherever it shows."""
     b = person.get("bio")
-    hist = _history_panel(person)
+    hist = _history_panel(person) + _record_panel(person)
     if not b:
         return ('<section data-pane="bio"><div class="pp-panel"><p class="pp-empty">No Wikidata entry is matched to this member yet, '
                 'so there is no biography to show.</p></div>' + hist + '</section>')

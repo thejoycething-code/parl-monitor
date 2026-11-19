@@ -1869,6 +1869,97 @@ def profile_pages(code, directory=None, fca=None):
     return pages, search
 
 
+
+MOVED_FILE = "assets/members-moved.json"     # read by tools/wrap_site.py to fix the links
+
+
+def retire_member_pages(site_dir, moved, built, directory=None):
+    """Remove the old member pages of the countries whose Politician
+    Profiles were built (src/country_politicians.py, RECORD_SECTIONS: 19
+    November 2026, Chris), and say where each went; (removed, moved).
+
+    built: the country codes with profiles this deploy. moved: {old url: new
+    url} from country_politicians.write. Only pages this build generated from
+    profiles/<cc>/ are removed (each profile's page and the country's index);
+    Canada's provincial pages (/ca/members/provinces.html, /ca/members/<prov>/)
+    stay. Writes MOVED_FILE: {"moved": {old: new}, "gone": [old, ...]}; an
+    index goes to the edition's Politician Profiles. Never touches the
+    profiles' Markdown, the store or any record."""
+    from src import country_politicians as cpol, country_site
+    gone, moved = [], dict(moved or {})
+    eds = {}
+    for cc in built:
+        eds.setdefault(cpol.edition_of(cc), set()).add(cc)
+    for ed, ccs in sorted(eds.items()):
+        members = country_site.members(ed)
+        for cc, index, files in profile_files(ed, directory):
+            if cc not in ccs:
+                continue
+            base = members_base(ed, cc)
+            folder = os.path.join(site_dir, base.strip("/"))
+            for path in files + [index]:
+                url = base + os.path.basename(path)[:-3] + ".html"
+                target = os.path.join(folder, os.path.basename(path)[:-3] + ".html")
+                if os.path.exists(target):
+                    os.remove(target)
+                    gone.append(url)
+                if path == index:
+                    moved[url] = "/{0}/politicians.html".format(ed)
+        if len(members) > 1 and all(cc in ccs for cc in members):
+            top = "/{0}/members/index.html".format(ed)
+            target = os.path.join(site_dir, top.strip("/"))
+            if os.path.exists(target):
+                os.remove(target)
+                gone.append(top)
+            moved[top] = "/{0}/politicians.html".format(ed)
+        shell = os.path.join(site_dir, ed, "members", "shell.js")
+        if os.path.exists(shell) and not any(n.endswith(".html") for _b, _d, names in os.walk(os.path.dirname(shell))
+                                             for n in names):
+            os.remove(shell)
+    gone_set = set(gone)
+    moved = {k: v for k, v in moved.items() if k in gone_set or k.endswith("/index.html")}
+    out = os.path.join(site_dir, MOVED_FILE)
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    with open(out, "w", encoding="utf-8") as handle:
+        json.dump({"moved": moved, "gone": sorted(gone_set | set(moved))}, handle, ensure_ascii=False, sort_keys=True)
+    _retire_search(site_dir, moved, gone_set | set(moved))
+    return len(gone), len(moved)
+
+
+def _retire_search(site_dir, moved, gone):
+    """Each search index's rows for a retired page: pointed at the profile,
+    or left out when the member has none."""
+    for base, dirs, names in os.walk(site_dir):
+        dirs[:] = [d for d in dirs if d not in (".vercel", ".git", "assets", "politicians", "members")]
+        if "search.json" not in names:
+            continue
+        path = os.path.join(base, "search.json")
+        try:
+            with open(path, encoding="utf-8") as handle:
+                data = json.load(handle)
+        except (OSError, ValueError):
+            continue
+        rows = data.get("rows") if isinstance(data, dict) else data
+        if not isinstance(rows, list):
+            continue
+        kept, changed = [], False
+        for row in rows:
+            u = row.get("u") if isinstance(row, dict) else None
+            if u in gone:
+                changed = True
+                if u in moved and not u.endswith("/index.html"):
+                    kept.append(dict(row, u=moved[u]))
+                continue
+            kept.append(row)
+        if changed:
+            if isinstance(data, dict):
+                data["rows"] = kept
+            else:
+                data = kept
+            with open(path, "w", encoding="utf-8") as handle:
+                json.dump(data, handle, ensure_ascii=False, separators=(",", ":"))
+
+
 PROV_PROFILES = "ca-prov"                     # tools/prov_profiles.py's folder under profiles/
 
 
