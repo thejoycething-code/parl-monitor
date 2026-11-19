@@ -1,0 +1,251 @@
+{
+ "id": "7261c729-27d4-4fa3-85e7-84c42edf21f6",
+ "uuid": "7261c729-27d4-4fa3-85e7-84c42edf21f6",
+ "name": "Acta núm. 0059 de la sesión ordinaria del Senado de la República Dominicana, jueves 10 de julio de 2025",
+ "handle": "123456789/69855",
+ "metadata": {
+  "dc.contributor.author": [
+   {
+    "value": "República Dominicana. Congreso Nacional. Senado",
+    "language": null,
+    "authority": null,
+    "confidence": 0,
+    "place": 0
+   }
+  ],
+  "dc.date": [
+   {
+    "value": "2025-07-10",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.date.accessioned": [
+   {
+    "value": "2026-03-09T15:23:52Z",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.date.available": [
+   {
+    "value": "2026-03-09T15:23:52Z",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.date.quadrennium": [
+   {
+    "value": "2024-2025",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.format.extent": [
+   {
+    "value": "206 págs.",
+    "language": null,
+    "authority": null,
+    "confidence": 0,
+    "place": 0
+   }
+  ],
+  "dc.identifier.govdoc": [
+   {
+    "value": "0059",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.identifier.uri": [
+   {
+    "value": "https://memoriahistorica.senadord.gob.do/handle/123456789/69855",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.language": [
+   {
+    "value": "Español",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.title": [
+   {
+    "value": "Acta núm. 0059 de la sesión ordinaria del Senado de la República Dominicana, jueves 10 de julio de 2025",
+    "language": null,
+    "authority": null,
+    "confidence": 0,
+    "place": 0
+   }
+  ],
+  "local.type.session": [
+   {
+    "value": "Sesión Ordinaria",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ]
+ },
+ "inArchive": true,
+ "discoverable": true,
+ "withdrawn": false,
+ "lastModified": "2026-11-17T16:00:21.540+00:00",
+ "entityType": null,
+ "type": "item",
+ "_links": {
+  "bundles": {
+   "href": "https://memoriahistorica.senadord.gob.do/server/api/core/items/7261c729-27d4-4fa3-85e7-84c42edf21f6/bundles"
+  },
+  "mappedCollections": {
+   "href": "https://memoriahistorica.senadord.gob.do/server/api/core/items/7261c729-27d4-4fa3-85e7-84c42edf21f6/mappedCollections"
+  },
+  "owningCollection": {
+   "href": "https://memoriahistorica.senadord.gob.do/server/api/core/items/7261c729-27d4-4fa3-85e7-84c42edf21f6/owningCollection"
+  },
+  "relationships": {
+   "href": "https://memoriahistorica.senadord.gob.do/server/api/core/items/7261c729-27d4-4fa3-85e7-84c42edf21f6/relationships"
+  },
+  "version": {
+   "href": "https://memoriahistorica.senadord.gob.do/server/api/core/items/7261c729-27d4-4fa3-85e7-84c42edf21f6/version"
+  },
+  "templateItemOf": {
+   "href": "https://memoriahistorica.senadord.gob.do/server/api/core/items/7261c729-27d4-4fa3-85e7-84c42edf21f6/templateItemOf"
+  },
+  "thumbnail": {
+   "href": "https://memoriahistorica.senadord.gob.do/server/api/core/items/7261c729-27d4-4fa3-85e7-84c42edf21f6/thumbnail"
+  },
+  "self": {
+   "href": "https://memoriahistorica.senadord.gob.do/server/api/core/items/7261c729-27d4-4fa3-85e7-84c42edf21f6"
+  }
+ },
+ "_embedded": {
+  "bundles": {
+   "_embedded": {
+    "bundles": [
+     {
+      "uuid": "03f77517-1414-48df-8d12-648b6ddd06a5",
+      "name": "ORIGINAL",
+      "handle": null,
+      "metadata": {
+       "dc.title": [
+        {
+         "value": "ORIGINAL",
+         "language": null,
+         "authority": null,
+         "confidence": -1,
+         "place": 0
+        }
+       ]
+      },
+      "type": "bundle",
+      "_links": {
+       "item": {
+        "href": "https://memoriahistorica.senadord.gob.do/server/api/core/bundles/03f77517-1414-48df-8d12-648b6ddd06a5/item"
+       },
+       "bitstreams": {
+        "href": "https://memoriahistorica.senadord.gob.do/server/api/core/bundles/03f77517-1414-48df-8d12-648b6ddd06a5/bitstreams"
+       },
+       "primaryBitstream": {
+        "href": "https://memoriahistorica.senadord.gob.do/server/api/core/bundles/03f77517-1414-48df-8d12-648b6ddd06a5/primaryBitstream"
+       },
+       "self": {
+        "href": "https://memoriahistorica.senadord.gob.do/server/api/core/bundles/03f77517-1414-48df-8d12-648b6ddd06a5"
+       }
+      }
+     },
+     {
+      "uuid": "c385b5ee-2f65-4bdc-a1ee-b4296070694c",
+      "name": "TEXT",
+      "handle": null,
+      "metadata": {
+       "dc.title": [
+        {
+         "value": "TEXT",
+         "language": null,
+         "authority": null,
+         "confidence": -1,
+         "place": 0
+        }
+       ]
+      },
+      "type": "bundle",
+      "_links": {
+       "item": {
+        "href": "https://memoriahistorica.senadord.gob.do/server/api/core/bundles/c385b5ee-2f65-4bdc-a1ee-b4296070694c/item"
+       },
+       "bitstreams": {
+        "href": "https://memoriahistorica.senadord.gob.do/server/api/core/bundles/c385b5ee-2f65-4bdc-a1ee-b4296070694c/bitstreams"
+       },
+       "primaryBitstream": {
+        "href": "https://memoriahistorica.senadord.gob.do/server/api/core/bundles/c385b5ee-2f65-4bdc-a1ee-b4296070694c/primaryBitstream"
+       },
+       "self": {
+        "href": "https://memoriahistorica.senadord.gob.do/server/api/core/bundles/c385b5ee-2f65-4bdc-a1ee-b4296070694c"
+       }
+      }
+     },
+     {
+      "uuid": "46e33e57-9426-425e-ba1b-a7cd4f169d1a",
+      "name": "THUMBNAIL",
+      "handle": null,
+      "metadata": {
+       "dc.title": [
+        {
+         "value": "THUMBNAIL",
+         "language": null,
+         "authority": null,
+         "confidence": -1,
+         "place": 0
+        }
+       ]
+      },
+      "type": "bundle",
+      "_links": {
+       "item": {
+        "href": "https://memoriahistorica.senadord.gob.do/server/api/core/bundles/46e33e57-9426-425e-ba1b-a7cd4f169d1a/item"
+       },
+       "bitstreams": {
+        "href": "https://memoriahistorica.senadord.gob.do/server/api/core/bundles/46e33e57-9426-425e-ba1b-a7cd4f169d1a/bitstreams"
+       },
+       "primaryBitstream": {
+        "href": "https://memoriahistorica.senadord.gob.do/server/api/core/bundles/46e33e57-9426-425e-ba1b-a7cd4f169d1a/primaryBitstream"
+       },
+       "self": {
+        "href": "https://memoriahistorica.senadord.gob.do/server/api/core/bundles/46e33e57-9426-425e-ba1b-a7cd4f169d1a"
+       }
+      }
+     }
+    ]
+   },
+   "page": {
+    "number": 0,
+    "size": 20,
+    "totalPages": 1,
+    "totalElements": 3
+   },
+   "_links": {
+    "self": {
+     "href": "https://memoriahistorica.senadord.gob.do/server/api/core/items/7261c729-27d4-4fa3-85e7-84c42edf21f6/bundles"
+    }
+   }
+  }
+ }
+}
