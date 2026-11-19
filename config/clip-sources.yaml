@@ -319,3 +319,10 @@ do:
     Cámara de Diputados speeches are collected from 13 November 2026 from the
     SIL's Debates and Actas (tools/do_chamber.py); the video's reuse terms
     were not looked for. Not built.
+gt:
+  status: not-built
+  source: "Congreso de la República de Guatemala (its plenary broadcast)"
+  terms: >-
+    Congreso plenary speeches are read from the Diario de Sesiones PDFs the
+    Congreso sent under information request 727-2026 (tools/gt_chamber.py,
+    19 November 2026); the video's reuse terms were not looked for. Not built.

@@ -1229,6 +1229,12 @@ with the end of its output. Nothing caps the clock here, but give
       nohup ~/runner/parl-monitor/tools/mini_run.sh prov-backfill \
       >> ~/runner/logs/prov-backfill.log 2>&1 &
 
+    # Guatemala's Diario de Sesiones from the Congreso's emailed PDFs (19
+    # November 2026; see "Guatemala's Diario de Sesiones" below). A few minutes
+    # for the 43 sessions; sessions read cleanly are skipped.
+    cd ~ && nohup ~/runner/parl-monitor/tools/mini_run.sh gt-diario-backfill \
+      >> ~/runner/logs/gt-diario-backfill.log 2>&1 &
+
     # The puberty blocker vote audit's backfills (13 October 2026, PR #192),
     # ONE AT A TIME: ONE_OFF= us-118 | au-46 | au-47 | nl-2021 | fr-senat |
     # at-xxvii | cl-2024 (jobs/pb-backfill.sh says what each reads).
@@ -1280,6 +1286,33 @@ and running it again. The reader (`src/ingest/prov_nb_library.py`) keeps
 each turn in the language it was spoken: 15,372 of the 71,375 turns are
 French, stored as `fr` and matched against the French layer. On the full
 set 63,562 of the 63,600 member turns (99.9%) resolve to a member.
+
+### Guatemala's Diario de Sesiones (19 November 2026)
+
+congreso.gob.gt's robots.txt disallows `*.pdf`, and the Diario de Sesiones
+(the plenary's verbatim record) is published only as PDF. The Congreso's
+Unidad de Acceso a la Información Pública answered information request
+727-2026 (Resolución 756-2026, 18 November 2026) with 68 SharePoint links to
+"Diario Final" PDFs, February 2024 to September 2026. The cloud proxy refuses
+SharePoint, so they were downloaded on the Mini on 19 November: 59 PDFs,
+about 67 MB, 43 distinct sessions (a session that passed several decrees was
+sent once per decree, byte for byte the same file). The 9 links to the
+unit's own Documents folder answer with a sign-in page and are not
+downloaded: so_46 and so_48 of November 2025, and so_33, so_42, so_45, so_47
+and ss_04 of 2026; they need fresh share links from the Congreso.
+
+The PDFs live on the SSD in `~/runner/gt-diarios` (a top-level `~/runner`
+folder symlinked to `/Volumes/M6 Mini SSD/runner/gt-diarios`; `links.tsv`
+and `results.tsv` beside them), never in `data/raw` and never in the repo.
+`jobs/gt-diario-backfill.sh` runs `tools/gt_chamber.py --dir
+~/runner/gt-diarios` (`GT_DIARIO_DIR` to point elsewhere) into `gt_speeches`
+and `gt_record_reads` (the shared chamber layer, `src/chamber_store.py`), then
+publishes the store. Its heartbeat is "Guatemala Diario backfill"
+(`ON_DEMAND`). A session is keyed by its file name
+(`gt/diario/so-44-2025-11-11`), so a copy is read once and a later batch is
+added by copying the PDFs in and running the job again. The Diario prints
+each vote's tally only, never the positions, so nothing is stored from the
+votes; the positions stay those `tools/gt_rollcalls.py` reads.
 
 ### New Brunswick 56-4 (13 October 2026, branch `nb-56-4-gaps`)
 

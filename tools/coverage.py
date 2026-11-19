@@ -1291,6 +1291,7 @@ AWAITING_FIRST_RUN.update({
                                      else "21 October 2026" if cc in ("it", "ar", "hu")
                                      else "23 October 2026" if cc == "mx"
                                      else "13 November 2026" if cc == "do"
+                                     else "19 November 2026" if cc == "gt"
                                      else "10 October 2026"))
     for cc in _chamber.COUNTRIES})
 
@@ -1670,6 +1671,11 @@ ON_DEMAND = {
                         "October 2026: Chris, 'backfill everyone back to 2010'): the "
                         "existing collectors period by period, paced; no cadence is "
                         "expected.",
+    "Guatemala Diario backfill": "run by hand on the Mac Mini "
+                                 "(jobs/gt-diario-backfill.sh, 19 November 2026): the "
+                                 "Congreso's Diario de Sesiones PDFs sent under LAIP "
+                                 "request 727-2026, read from ~/runner/gt-diarios; a "
+                                 "static batch, never a feed.",
     "Hungary karzat backfill": "run by hand on the Mac Mini, once "
                                "(jobs/hu-karzat-backfill.sh): the 43rd term's "
                                "papers and votes to 28 August 2026 from karzat's "

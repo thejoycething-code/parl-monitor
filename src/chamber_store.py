@@ -108,9 +108,15 @@ COUNTRIES["mx"] = ("questions", "speeches")
 # The Dominican Republic (13 November 2026: Chris, "proceed filling other
 # gaps"): the Cámara de Diputados' Debates and Actas (tools/do_chamber.py).
 COUNTRIES["do"] = ("speeches",)
+# Guatemala (19 November 2026: Chris, "Yes please"): the Congreso's Diario de
+# Sesiones, February 2024 to September 2026, sent as PDFs in answer to
+# information request 727-2026 and read from a folder on the Mac Mini
+# (tools/gt_chamber.py --dir; congreso.gob.gt's robots.txt disallows *.pdf).
+COUNTRIES["gt"] = ("speeches",)
 # Countries with no src/editions/<cc>.py: the taxonomy files their chamber
 # collector reads (as their vote collector does).
-NO_EDITION_TAXONOMIES = {"do": (("taxonomy-es.yaml", "do"),)}
+NO_EDITION_TAXONOMIES = {"do": (("taxonomy-es.yaml", "do"),),
+                         "gt": (("taxonomy-es.yaml", "gt"),)}
 
 
 def heartbeat(cc):
