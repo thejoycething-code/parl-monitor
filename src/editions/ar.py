@@ -435,11 +435,13 @@ MAX_NEWS = 15
 
 def news_section(conn, since, until):
     """Congress in the news (19 November 2026, tools/ar_news.py): the
-    Parlamentario.com headlines the filter matched, newest first, as a
+    Parlamentario.com headlines the filter matched on their own words
+    (title_areas; a summary-only match stays in the store), newest first, as a
     headline and a link only (the site's terms). [] when there are none, so a
     quiet week adds nothing."""
-    got = ce.rows(conn, "SELECT url, date, title, categories, areas FROM ar_news "
-                        "WHERE date > ? AND date <= ? AND areas IS NOT NULL AND areas <> '[]' "
+    got = ce.rows(conn, "SELECT url, date, title, categories, title_areas AS areas FROM ar_news "
+                        "WHERE date > ? AND date <= ? AND title_areas IS NOT NULL "
+                        "AND title_areas <> '[]' "
                         "ORDER BY date DESC, title", (since, until))
     if not got:
         return []

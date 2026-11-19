@@ -141,7 +141,8 @@ SCHEMA = (
         summary      TEXT,               -- the feed's description, at most 400 characters
         categories   TEXT,               -- JSON list, the site's own ('Diputados', 'Comisiones')
         source       TEXT,               -- 'Parlamentario.com'
-        areas        TEXT,               -- JSON list
+        areas        TEXT,               -- JSON list, headline and summary
+        title_areas  TEXT,               -- JSON list, the headline alone: what the edition shows
         matched_terms TEXT,              -- JSON list
         tier         INTEGER,
         first_seen   TEXT,

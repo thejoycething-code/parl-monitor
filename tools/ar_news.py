@@ -24,9 +24,9 @@ summary, clipped to SUMMARY_CHARS. The article itself (content:encoded) is
 never stored or published; the edition shows a headline and a link.
 
 Classification is the shared taxonomy-es loaded for code `ar` (accent-folded,
-guards and vetoes applied), on the headline and the summary. Nothing here is
-published raw: the edition (src/editions/ar.py) lists only rows the filter
-matched.
+guards and vetoes applied), on the headline and the summary (areas) and on
+the headline alone (title_areas). Nothing here is published raw: the edition
+(src/editions/ar.py) lists only headlines that matched on their own words.
 """
 
 from __future__ import annotations
@@ -122,16 +122,25 @@ def _dumps(v):
     return None if v is None else json.dumps(v, ensure_ascii=False)
 
 
+def title_areas(tax, title):
+    """The headline's own areas. The edition lists only these: the first live
+    read (19 November 2026, 279 headlines) matched opinion pieces on the Pope
+    through 'Iglesia' in their summaries, while every clear hit (the 'Latidos'
+    abortion bill, ESI, suicide prevention) matched on its headline."""
+    return classify(tax, title, "")[0]
+
+
 def store(conn, it, tax, today):
     areas, terms, tier = classify(tax, it["title"], it["summary"])
     conn.execute(
-        "INSERT INTO ar_news (url, date, title, summary, categories, source, areas, "
-        "matched_terms, tier, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?,?) "
+        "INSERT INTO ar_news (url, date, title, summary, categories, source, areas, title_areas, "
+        "matched_terms, tier, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?,?,?) "
         "ON CONFLICT(url) DO UPDATE SET date=excluded.date, title=excluded.title, "
         "summary=excluded.summary, categories=excluded.categories, areas=excluded.areas, "
-        "matched_terms=excluded.matched_terms, tier=excluded.tier, last_seen=excluded.last_seen",
+        "title_areas=excluded.title_areas, matched_terms=excluded.matched_terms, "
+        "tier=excluded.tier, last_seen=excluded.last_seen",
         (it["url"], it["date"], it["title"], it["summary"], _dumps(it["categories"]), SOURCE,
-         _dumps(areas), _dumps(terms), tier, today, today))
+         _dumps(areas), _dumps(title_areas(tax, it["title"])), _dumps(terms), tier, today, today))
     return areas
 
 
@@ -139,8 +148,9 @@ def reclassify(conn, tax):
     n = 0
     for url, title, summary in conn.execute("SELECT url, title, summary FROM ar_news").fetchall():
         areas, terms, tier = classify(tax, title, summary)
-        conn.execute("UPDATE ar_news SET areas=?, matched_terms=?, tier=? WHERE url=?",
-                     (_dumps(areas), _dumps(terms), tier, url))
+        conn.execute("UPDATE ar_news SET areas=?, title_areas=?, matched_terms=?, tier=? "
+                     "WHERE url=?", (_dumps(areas), _dumps(title_areas(tax, title)), _dumps(terms),
+                                     tier, url))
         n += 1
     conn.commit()
     return n

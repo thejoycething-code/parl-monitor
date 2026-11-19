@@ -41,6 +41,10 @@ PAGE2 = feed(
     item(10, "Eutanasia: nuevo proyecto en Diputados", "Un diputado presentó un proyecto de eutanasia.",
          "Tue, 10 Nov 2026 15:00:00 +0000", ("Proyectos",)),
     item(1, "Viejo", "Nada.", "Sun, 01 Nov 2026 15:00:00 +0000"))
+PAGE_POPE = feed(
+    item(15, "Lo que León XIV dijo y lo que la política escuchó",
+         "La doctrina social de la Iglesia católica y el gobierno.", "Sun, 15 Nov 2026 12:00:00 +0000",
+         ("Opinión",)))
 
 
 class FakeClient:
@@ -104,6 +108,14 @@ class CollectTests(unittest.TestCase):
         self.assertNotIn("Eutanasia", text)                    # outside the window
         self.assertNotIn("—", text)
         self.assertEqual(edition.news_section(self.conn, "2026-10-01", "2026-10-08"), [])
+
+    def test_summary_only_match_stays_out_of_the_edition(self):
+        ar_news.collect(self.conn, FakeClient([PAGE_POPE]), "2026-11-05", "2026-11-19", self.tax)
+        areas, title = self.conn.execute("SELECT areas, title_areas FROM ar_news").fetchone()
+        self.assertTrue(json.loads(areas))                     # in the store, on our ground
+        self.assertEqual(json.loads(title), [])
+        self.conn.row_factory = sqlite3.Row
+        self.assertEqual(edition.news_section(self.conn, "2026-11-12", "2026-11-19"), [])
 
 
 class WiringTests(unittest.TestCase):
