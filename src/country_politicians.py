@@ -321,6 +321,74 @@ def questions_of(conn, cc, roster):
 OWN_SIDE = {"Ja": "aye", "Tá": "aye", "Nein": "no", "Níl": "no"}
 
 
+# THE OLD MEMBER PAGES RETIRE (19 November 2026, Chris: "remove old pages
+# entirely and fix all links", then "Port 3 sections, then remove"). The
+# Markdown profiles (src/member_profiles.py, profiles/<cc>/, still written by
+# each weekly and committed) carried three sections these pages did not:
+# length of service, party history and attendance. Each profile here now
+# shows them, as the weekly wrote them, in the Biography tab's "From the
+# member's record" panel; the deploy then removes the old /<edition>/members/
+# page and points every link to it here (tools/make_politicians.py,
+# src/country_pages.retire_member_pages, tools/wrap_site.py). Canada's
+# provincial legislators have no profile here yet and keep theirs.
+RECORD_SECTIONS = ("Length of service", "Party history", "Attendance")
+PROFILES_DIR = os.path.join(ROOT, "profiles")
+
+
+_OLD = {}
+
+
+def old_profile(cc, member, directory=None):
+    """(stem, Markdown) of the member's old profile in profiles/<cc>/, found by
+    the "Source id" line the weekly writes (the file's name as a fallback), or None."""
+    from src import member_profiles as mp
+    if member is None or getattr(member, "stub", False):
+        return None
+    folder = os.path.join(directory or PROFILES_DIR, cc)
+    if folder not in _OLD:
+        found = {}
+        for name in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
+            if name.endswith(".md") and name != "index.md":
+                with open(os.path.join(folder, name), encoding="utf-8") as handle:
+                    m = re.search(r"^- \*\*Source id:\*\* `([^`]+)`", handle.read(4000), re.M)
+                if m:
+                    found.setdefault(m.group(1), name[:-3])
+        _OLD[folder] = found
+    stem = _OLD[folder].get(str(getattr(member, "key", "")))
+    if stem is None:
+        try:
+            stem = mp.filename(member)[:-3]
+        except Exception:                                   # noqa: BLE001
+            return None
+    try:
+        with open(os.path.join(folder, stem + ".md"), encoding="utf-8") as handle:
+            return stem, handle.read()
+    except OSError:
+        return None
+
+
+def record_html(markdown):
+    """The old profile's RECORD_SECTIONS as HTML, in their order; "" when it has none."""
+    from src import partner
+    keep, part = [], None
+    for line in markdown.splitlines():
+        if line.startswith("## "):
+            part = line[3:].strip() if line[3:].strip() in RECORD_SECTIONS else None
+            if part:
+                keep.append("### " + part)
+            continue
+        if line.startswith("# "):
+            part = None
+        if part:
+            keep.append(line)
+    if not keep:
+        return ""
+    full = partner.to_html("# x\n\n" + "\n".join(keep), "x")
+    body = full[full.index("<body>") + len("<body>"):full.rindex("</body>")]
+    body = re.sub(r'\s*<div class="masthead">.*?</div>\n?', "", body, count=1, flags=re.S)
+    return re.sub(r"<h1>.*?</h1>\n?", "", body, count=1, flags=re.S).strip()
+
+
 def gather(conn, cc, today, site_dir, prefix=False):
     """[{chamber row, people: [person]}] for one country's chambers."""
     import sqlite3
@@ -437,7 +505,10 @@ def gather(conn, cc, today, site_dir, prefix=False):
             shown = (m[0] if m else None) or (r.shown if r else key)
             party = (m[1] if m else None) or (r.party if r else "") or ""
             seat = (m[3] if m else None) or (r.region if r else "") or ""
+            old = old_profile(cc, r)
             people.append({
+                "old": "{0}{1}.html".format(members_base(ed, cc), old[0]) if old else None,
+                "record": record_html(old[1]) if old else "",
                 "key": key, "slug": slug, "sitting": key in sitting_of[chamber], "name": shown, "party": party, "seat": seat,
                 "colour": parties.info(party)[0] if party else None,
                 "votes": votes, "own": own, "took": len(votes),
@@ -537,14 +608,22 @@ def index_spec(ed, site_dir):
         "votes": "/{0}-votes.html".format(ccs[0]) if len(ccs) == 1 else "/votes-countries.html",
         "who": False, "postcode": False, "groups_page": None,
         "foot": "Sitting members only. Each profile carries the member card, their votes on our issues{0}.".format(debates),
-        "more": ("State legislators", "/us/state-legislators.html") if ed == "us" else None,
+        "more": ("State legislators", "/us/state-legislators.html") if ed == "us" else
+        ("Provincial and territorial members", "/ca/members/provinces.html")
+        if ed == "ca" and os.path.exists(os.path.join(site_dir, "ca", "members", "provinces.html")) else None,
     }
 
 
-def write(site_dir, conn, today=None, only=None):
+def members_base(ed, cc):
+    from src import country_pages
+    return country_pages.members_base(ed, cc)
+
+
+def write(site_dir, conn, today=None, only=None, moved=None):
     """Every sitting member's profile and the index, per edition;
     {"<cc>/<chamber>": pages}. A country that fails is left out (its edition
-    keeps its Member profiles link), never the rest."""
+    keeps its Member profiles link), never the rest. moved, when given, gets
+    {old member page: this profile} for each member who had one."""
     from src import home_page, member_cards
     today = today or datetime.date.today()
     done, by_ed = {}, {}
@@ -565,6 +644,8 @@ def write(site_dir, conn, today=None, only=None):
             vdb = {}                                        # the chamber's one vote list (src/politicians.py VOTES_JS)
             for person in ch["people"]:
                 rel = "{0}/politicians/{1}/{2}.html".format(ed, ch["slug"], page_name(person["key"]))
+                if moved is not None and person.get("old"):
+                    moved.setdefault(person["old"], "/" + rel)
                 page = member_cards.inject(pol.profile_page(person, ch, vdb))
                 with open(os.path.join(site_dir, rel), "w", encoding="utf-8") as handle:
                     handle.write(home_page.wrap(page, rel))

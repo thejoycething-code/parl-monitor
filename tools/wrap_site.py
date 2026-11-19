@@ -15,6 +15,7 @@ Wrapping is idempotent: a page that has the sidebar is left alone.
 from __future__ import annotations
 
 import hashlib
+import json
 import os
 import re
 import sys
@@ -40,7 +41,7 @@ def wrap_site(site_dir):
             rel = os.path.relpath(path, site_dir).replace(os.sep, "/")
             with open(path, encoding="utf-8") as handle:
                 page = handle.read()
-            out = home_page.wrap(page, rel)
+            out = home_page.wrap(expand_nav(page, site_dir), rel)
             if out == page:
                 already += 1
                 continue
@@ -71,15 +72,53 @@ def _digest(text):
     return hashlib.sha1(text.encode("utf-8")).hexdigest()[:12]
 
 
-def externalise(site_dir, dirs=SHARED_DIRS, at_least=SHARED_MIN):
-    """Move the blocks shared by the pages under dirs into /assets/;
-    (pages changed, assets written)."""
+# THE WHOLE SITE (19 November 2026, Chris: "Find ways of slimming the whole
+# thing down if possible"). The same sidebar, search-bar and page styles and
+# scripts were still inline in every other generated page: about 165 MB of
+# the 925 MB deploy (the sidebar's styles in 5,367 pages, its script in 5,404,
+# the profile sheet in 3,171 more). Every page the deploy GENERATES now
+# shares them too. A page committed to git keeps its blocks inline: it can be
+# deployed from a fresh clone (GitHub's fallback) where /assets/ is not
+# there yet, and a committed link to an asset nobody rebuilds would break it.
+# /assets/ is never emptied, so a generated page left from an earlier deploy
+# keeps the asset it links.
+def tracked(site_dir):
+    """The set of absolute paths under site_dir that git tracks, or None when
+    git cannot say (then only the profile folders are shared, as before)."""
+    import subprocess
+    try:
+        top = subprocess.run(["git", "-C", site_dir, "rev-parse", "--show-toplevel"], capture_output=True,
+                             text=True, timeout=60, check=True).stdout.strip()
+        out = subprocess.run(["git", "-C", top, "ls-files", "-z", "--", os.path.relpath(site_dir, top)],
+                             capture_output=True, text=True, timeout=120, check=True).stdout
+    except Exception:                                       # noqa: BLE001
+        return None
+    return {os.path.normpath(os.path.join(top, p)) for p in out.split("\0") if p}
+
+
+def _pages(site_dir, dirs=SHARED_DIRS, keep_inline=None):
+    """The pages whose shared blocks may move: every page but keep_inline's,
+    or with keep_inline None the pages under dirs."""
     pages = []
+    whole = keep_inline is not None
     for base, _dirs, files in os.walk(site_dir):
         rel_base = os.path.relpath(base, site_dir).replace(os.sep, "/")
-        if not dirs.search(rel_base + "/"):
+        if rel_base.split("/")[0] in _IGNORED or rel_base.startswith(ASSETS):
             continue
-        pages += [os.path.join(base, n) for n in sorted(files) if n.endswith(".html")]
+        if not whole and not dirs.search(rel_base + "/"):
+            continue
+        for n in sorted(files):
+            path = os.path.join(base, n)
+            if n.endswith(".html") and not (whole and os.path.normpath(os.path.abspath(path)) in keep_inline):
+                pages.append(path)
+    return pages
+
+
+def externalise(site_dir, dirs=SHARED_DIRS, at_least=SHARED_MIN, keep_inline=None):
+    """Move the blocks shared by the site's pages into /assets/; (pages
+    changed, assets written). keep_inline: the paths whose blocks stay inline
+    (git's tracked pages; None: share only the pages under dirs)."""
+    pages = _pages(site_dir, dirs, keep_inline)
     seen = {}
     for path in pages:
         with open(path, encoding="utf-8") as handle:
@@ -116,6 +155,122 @@ def externalise(site_dir, dirs=SHARED_DIRS, at_least=SHARED_MIN):
                 handle.write(out)
             changed += 1
     return changed, len(written)
+
+
+# THE SIDEBAR'S MENU (19 November 2026, Chris chose it on the slimming card).
+# After the shared styles and scripts, the biggest repeat left was the
+# sidebar's own markup: about 5 kB of links in some 23,000 pages, 118 MB. On
+# every generated page the <nav> becomes one line that loads it,
+# <script src="/assets/<hash>.js" data-cgo-nav>, a file that writes the same
+# <nav> in place as the page parses (document.write from a same-origin,
+# parser-blocking script: the old member profiles' members/shell.js has drawn
+# their sidebar this way since 21 October 2026, with no flash). The menu
+# differs only by edition and by which link is lit, so a few hundred files
+# serve every page, and the browser caches each. Committed pages keep theirs
+# inline, as with the styles. The next wrap puts the <nav> back first
+# (expand_nav), so the sidebar is refreshed as before, then shares it again.
+_NAV_TAG = re.compile(r'<script src="/{0}/([0-9a-f]{{12}})\.js" data-cgo-nav></script>'.format(ASSETS))
+_NAV_JS = "document.write({0});\n"
+
+
+def expand_nav(page, site_dir):
+    """A page whose <nav> was shared (share_nav) with the <nav> back inline;
+    other pages as they are."""
+    def back(m):
+        try:
+            with open(os.path.join(site_dir, ASSETS, m.group(1) + ".js"), encoding="utf-8") as handle:
+                js = handle.read()
+            return json.loads(js[len("document.write("):js.rindex(")")])
+        except (OSError, ValueError):
+            return m.group(0)
+    return _NAV_TAG.sub(back, page) if "data-cgo-nav" in page else page
+
+
+def share_nav(site_dir, keep_inline, at_least=5):
+    """Each generated page's sidebar <nav> to a shared /assets/<hash>.js;
+    (pages changed, files written). A <nav> on fewer than at_least pages stays."""
+    from src import home_page
+    pages, seen = _pages(site_dir, keep_inline=keep_inline), {}
+    for path in pages:
+        with open(path, encoding="utf-8") as handle:
+            m = home_page._NAV.search(handle.read())
+        if m:
+            seen[_digest(m.group(0))] = seen.get(_digest(m.group(0)), 0) + 1
+    shared = {h for h, n in seen.items() if n >= at_least}
+    if not shared:
+        return 0, 0
+    os.makedirs(os.path.join(site_dir, ASSETS), exist_ok=True)
+    written, changed = set(), 0
+    for path in pages:
+        with open(path, encoding="utf-8") as handle:
+            page = handle.read()
+        m = home_page._NAV.search(page)
+        h = _digest(m.group(0)) if m else None
+        if h not in shared:
+            continue
+        if h not in written:
+            with open(os.path.join(site_dir, ASSETS, h + ".js"), "w", encoding="utf-8") as handle:
+                handle.write(_NAV_JS.format(json.dumps(m.group(0), ensure_ascii=False)))
+            written.add(h)
+        with open(path, "w", encoding="utf-8") as handle:
+            handle.write(page[:m.start()] + '<script src="/{0}/{1}.js" data-cgo-nav></script>'.format(ASSETS, h)
+                         + page[m.end():])
+        changed += 1
+    return changed, len(written)
+
+
+# THE OLD MEMBER PAGES' LINKS (19 November 2026, Chris: "remove old pages
+# entirely and fix all links"). make_politicians retires the old
+# /<edition>/members/ page of every member with a Politician Profile and
+# writes where each went (src/country_pages.MOVED_FILE). Every page of the
+# site, committed ones too, then has each link to a retired page pointed at
+# the profile; a link to one with no profile (a member the vote pages never
+# recorded) becomes plain text, and the same address inside a page's data
+# (a vote card's profile link) is pointed there or emptied.
+_MEMBER_URL = re.compile(r"/[a-z]{2,6}/members/[\w.%/-]+?\.html")
+_MEMBER_A = re.compile(r'<a\b[^>]*?href="(/[a-z]{2,6}/members/[\w.%/-]+?\.html)(#[^"]*)?"[^>]*>(.*?)</a>', re.S)
+
+
+def fix_member_links(site_dir):
+    """Pages changed (see above); 0 when nothing was retired."""
+    from src import country_pages
+    try:
+        with open(os.path.join(site_dir, country_pages.MOVED_FILE), encoding="utf-8") as handle:
+            got = json.load(handle)
+    except (OSError, ValueError):
+        return 0
+    moved, gone = got.get("moved") or {}, set(got.get("gone") or ())
+    if not gone:
+        return 0
+
+    def anchor(m):
+        url = m.group(1)
+        if url not in gone:
+            return m.group(0)
+        if url in moved:
+            return m.group(0).replace(url + (m.group(2) or ""), moved[url], 1)
+        return m.group(3)
+
+    def bare(m):
+        url = m.group(0)
+        return moved.get(url, "") if url in gone else url
+    changed = 0
+    for base, dirs, names in os.walk(site_dir):
+        dirs[:] = [d for d in dirs if d not in _IGNORED and d != ASSETS]
+        for name in names:
+            if not name.endswith(".html"):
+                continue
+            path = os.path.join(base, name)
+            with open(path, encoding="utf-8") as handle:
+                page = handle.read()
+            if "/members/" not in page:
+                continue
+            out = _MEMBER_URL.sub(bare, _MEMBER_A.sub(anchor, page))
+            if out != page:
+                with open(path, "w", encoding="utf-8") as handle:
+                    handle.write(out)
+                changed += 1
+    return changed
 
 
 # What the deploy uploads (21 October 2026, member profiles for every country):
@@ -172,10 +327,20 @@ def biggest_folders(site_dir, n=5):
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
     site = argv[0] if argv else os.path.join(ROOT, "partner_site")
+    fixed = fix_member_links(site)
+    if fixed:
+        print("wrap-site: {0} page(s) had links to retired member pages pointed at the Politician Profiles".format(fixed))
     wrapped, already = wrap_site(site)
     print("wrap-site: {0} page(s) given the sidebar, {1} already had it".format(wrapped, already))
-    changed, assets = externalise(site)
-    print("wrap-site: {0} profile page(s) link {1} shared style and script file(s) in /{2}/".format(changed, assets, ASSETS))
+    keep = tracked(site)
+    changed, assets = externalise(site, keep_inline=keep)
+    print("wrap-site: {0} {1} page(s) link {2} shared style and script file(s) in /{3}/{4}".format(
+        changed, "generated" if keep is not None else "profile", assets, ASSETS,
+        " (pages committed to git keep theirs inline)" if keep is not None else ""))
+    if keep is not None:
+        changed, navs = share_nav(site, keep)
+        print("wrap-site: {0} generated page(s) load the sidebar's menu from {1} shared file(s) in /{2}/".format(
+            changed, navs, ASSETS))
     print(size_line(site))
     return 0
 
