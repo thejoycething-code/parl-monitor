@@ -2833,6 +2833,10 @@ TABLES = (
     # tools/do_chamber.py).
     "do_speeches",
     "do_record_reads",
+    # Guatemala's plenary speeches from the Diario de Sesiones (19 November
+    # 2026, tools/gt_chamber.py).
+    "gt_speeches",
+    "gt_record_reads",
     "ar_speeches",
     "ar_questions",
     "ar_record_reads",
