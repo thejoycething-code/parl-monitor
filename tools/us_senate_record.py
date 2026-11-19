@@ -136,14 +136,19 @@ SKIP_CLASSES = frozenset({
 
 # "Imp." is a court of impeachment's roll call (17 April 2024: the twelve
 # votes of the Mayorkas trial, 129 to 140).
-VOTE_HEAD = re.compile(r"\[Rollcall Vote No\. (\d+) (Leg|Ex|Imp)\.\]")
+# Printed variants (2021-2022): "[Rolllcall Vote No. 109 Leg.]", "[Rollcall Vote
+# No. 307 Legislative]", "[Rollcall Vote 416 Leg.]". Each merged two roll calls.
+VOTE_HEAD = re.compile(r"\[Rol+call Vote (?:No\. ?)?(\d+) (Leg|Ex|Imp)[a-z]*\.?\]")
 # GPO's correction notes repeat a heading inside the vote ("the following
 # appears: [Rollcall Vote No. 286 Ex.]", 19 November 2024); they are dropped.
 NOTE_BLOCK = re.compile(r"=+ NOTE =+.*?=+ END NOTE =+", re.S)
 TALLY = re.compile(r"(?:resulted|announced)--yeas (\d+), nays (\d+)")
 # "NAYS--- 47" is printed too (22 March 2024, vote 110).
 # "YEA--73" is printed too (29 July 2024, vote 220).
-LIST_HEAD = re.compile(r'^\s*(YEAS?|NAYS?|NOT VOTING|PRESENT|ANSWERED "PRESENT")-{2,3}\s*(\d+)\s*$')
+# "Yeas--10" in mixed case (22 December 2022) and "YEAS--50 -" with a stray
+# dash (22 March 2022) are printed too.
+LIST_HEAD = re.compile(r'^\s*(YEAS?|NAYS?|NOT VOTING|PRESENT|ANSWERED "PRESENT")-{2,3}\s*(\d+)'
+                       r'\s*-?\s*$', re.I)
 # A page break inside a name list: "[[Page S67]]" (10 January 2024, vote 5).
 PAGE_MARK = re.compile(r"^\s*\[\[Page [A-Z]?\d+\]\]\s*$")
 POSITION = {"YEAS": "Yea", "NAYS": "Nay", "NOT VOTING": "Not Voting",
@@ -242,7 +247,8 @@ def parse_record_votes(text):
             if not m:
                 i += 1
                 continue
-            label, want = {"YEA": "YEAS", "NAY": "NAYS"}.get(m.group(1), m.group(1)), int(m.group(2))
+            label = m.group(1).upper()
+            label, want = {"YEA": "YEAS", "NAY": "NAYS"}.get(label, label), int(m.group(2))
             names, i = _names(lines, i + 1, want)
             if len(names) != want:
                 d["error"] = "{0} lists {1} name(s), heading says {2}".format(
@@ -370,14 +376,38 @@ class _DayRoster:
         b, full, _last, st, party, lis, _s, _e = next(iter(hits.values()))
         return (b, full, st, party, lis)
 
+    def find_cut(self, surname, state=None):
+        """A list's LAST name with its last letter cut off by GPO's text
+        ("Wyde" for Wyden, "Tilli" for Tillis: the list runs straight into
+        the next paragraph, 2021-2022). Matched only when exactly one
+        senator in office that day has a surname one letter longer that
+        starts with it; resolve() asks only for a list's last name, and only
+        a list whose count matched its heading reaches resolve()."""
+        want = fold(surname)
+        if len(want) < 3:
+            return None
+        hits = {}
+        for t in self.terms:
+            if state is not None and t[3] != state:
+                continue
+            for last in (fold(t[2]), bare_name(t[1]).split(" ")[-1]):
+                if len(last) == len(want) + 1 and last.startswith(want):
+                    hits[t[0]] = t
+        if len(hits) != 1:
+            return None
+        b, full, _last, st, party, lis, _s, _e = next(iter(hits.values()))
+        return (b, full, st, party, lis)
+
 
 def resolve(d, roster):
     """Fill d['positions'] from the printed lists. Returns the names nobody
     (or more than one senator) answers to: those are left out."""
     d["positions"], unknown = [], []
     for label, names in d["lists"].items():
-        for surname, state in names:
+        for k, (surname, state) in enumerate(names):
             row = roster.find(surname, state)
+            if row is None and k == len(names) - 1 and hasattr(roster, "find_cut"):
+                row = roster.find_cut(surname, state)
             if row is None:
                 unknown.append(surname + (" ({0})".format(state) if state else ""))
                 continue

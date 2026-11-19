@@ -36,3 +36,15 @@ Added 19 November 2026, from the second senate-2024 run's raw archive:
   VOTING list ends "Warnock.".
 - `CREC-2024-11-19-pt1-PgS6622-5.htm.gz`: roll call 286, 50-45, with a GPO
   correction note that repeats the heading inside the vote.
+
+Added 19 November 2026, from the senate-2021 and senate-2022 runs' raw archive:
+
+- `CREC-2021-02-04-pt1-PgS413-7.htm.gz`: roll calls 23 to 25; 23's NAYS list
+  ends "Wyde" (Wyden), its last letter cut where the list runs into the next
+  paragraph.
+- `CREC-2021-03-05-pt1-PgS1219-2.htm.gz`: roll calls 108 and 109, the second
+  headed "[Rolllcall Vote No. 109 Leg.]".
+- `CREC-2022-03-22-pt1-PgS1288.htm.gz`: roll call 99, its list headed
+  "YEAS--50 -".
+- `CREC-2022-12-22-pt1-PgS10065-2.htm.gz`: roll calls 412 to 415, headed
+  "Yeas--10" / "Nays--87" in mixed case.

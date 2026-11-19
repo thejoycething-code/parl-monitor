@@ -270,6 +270,68 @@ class Record2024MoreTests(unittest.TestCase):
         self.assertEqual((d["roll"], d["yeas"], d["nays"]), (286, 50, 45))
 
 
+class Record2021Tests(unittest.TestCase):
+    """The senate-2021 and senate-2022 runs (19 November 2026): headings
+    printed four more ways, and a list's last name cut short by GPO's text."""
+
+    def test_a_misspelt_heading_no_longer_merges_two_roll_calls(self):
+        # "[Rolllcall Vote No. 109 Leg.]": 108 took 109's lists (93-6).
+        got = [(d["roll"], d["yeas"], d["nays"], d["error"])
+               for d in usrec.parse_record_votes(text("CREC-2021-03-05-pt1-PgS1219-2"))]
+        self.assertEqual(got, [(108, 49, 50, None), (109, 93, 6, None)])
+
+    def test_heading_spellings(self):
+        for raw in ("[Rollcall Vote No. 307 Legislative]", "[Rollcall Vote 416 Leg.]",
+                    "[Rolllcall Vote No. 109 Leg.]", "[Rollcall Vote No. 99 Ex.]"):
+            m = usrec.VOTE_HEAD.search(raw)
+            self.assertIsNotNone(m, raw)
+        self.assertEqual(usrec.VOTE_HEAD.search("[Rollcall Vote No. 307 Legislative]").group(2),
+                         "Leg")
+
+    def test_a_stray_dash_after_the_count(self):
+        (d,) = usrec.parse_record_votes(text("CREC-2022-03-22-pt1-PgS1288"))
+        self.assertEqual((d["roll"], d["yeas"], d["nays"], d["error"]), (99, 50, 46, None))
+
+    def test_mixed_case_headings(self):
+        d = usrec.parse_record_votes(text("CREC-2022-12-22-pt1-PgS10065-2"))[0]
+        self.assertEqual((d["roll"], d["yeas"], d["nays"], d["error"]), (412, 10, 87, None))
+        self.assertEqual(sorted(d["lists"]), ["NAYS", "NOT VOTING", "YEAS"])
+
+    def test_the_last_name_cut_short_is_printed_so(self):
+        d = usrec.parse_record_votes(text("CREC-2021-02-04-pt1-PgS413-7"))[0]
+        self.assertEqual((d["roll"], d["error"]), (23, None))
+        self.assertEqual(d["lists"]["NAYS"][-1], ("Wyde", None))
+
+    def roster(self):
+        recs = [legislator("W000779", "Ron", "Wyden", [("OR", "Democrat", "2017-01-03", "2023-01-03")],
+                           full="Ron Wyden"),
+                legislator("S001194", "Brian", "Schatz", [("HI", "Democrat", "2017-01-03", "2023-01-03")]),
+                legislator("T000476", "Thom", "Tillis", [("NC", "Republican", "2021-01-03", "2027-01-03")]),
+                legislator("P000603", "Rand", "Paul", [("KY", "Republican", "2017-01-03", "2023-01-03")]),
+                legislator("P000449", "Rob", "Portman", [("OH", "Republican", "2017-01-03", "2023-01-03")]),
+                legislator("S001203", "Tina", "Smith", [("MN", "Democrat", "2021-01-03", "2027-01-03")]),
+                legislator("X000001", "Ann", "Smitz", [("ZZ", "Democrat", "2021-01-03", "2027-01-03")])]
+        return usrec.TermRoster(usrec.senate_terms(recs)).on("2021-02-04")
+
+    def test_a_cut_name_matches_only_one_senator_one_letter_longer(self):
+        day = self.roster()
+        self.assertEqual(day.find_cut("Wyde")[0], "W000779")
+        self.assertEqual(day.find_cut("Tilli")[0], "T000476")
+        self.assertEqual(day.find_cut("Pau")[0], "P000603")
+        self.assertIsNone(day.find_cut("Smit"))      # Smith and Smitz: never a guess
+        self.assertIsNone(day.find_cut("Wy"))        # too short
+        self.assertIsNone(day.find_cut("Wyd"))       # two letters short
+        self.assertIsNone(day.find_cut("Wyde", "OH"))
+
+    def test_only_a_lists_last_name_may_be_a_cut_one(self):
+        day = self.roster()
+        d = {"lists": {"NAYS": [("Wyde", None), ("Paul", None)], "YEAS": [("Tillis", None), ("Wyde", None)]}}
+        unknown = usrec.resolve(d, day)
+        self.assertEqual(unknown, ["Wyde"])           # first of NAYS: left out
+        self.assertEqual(sorted(p["bioguide"] for p in d["positions"]),
+                         ["P000603", "T000476", "W000779"])
+
+
 class RosterTests(unittest.TestCase):
     def test_every_name_on_both_votes_resolves_to_one_senator(self):
         roster = usrec.Roster(store(), 119)
