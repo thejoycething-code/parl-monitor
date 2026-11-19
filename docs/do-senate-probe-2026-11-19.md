@@ -156,6 +156,29 @@ on YouTube, or a request to the Senate's Departamento Elaboración de Actas for
 the "votaciones electrónicas" annexes (Tel. 809-532-5561 ext. 5100, as printed
 on every acta). The annexes would answer the name question directly.
 
+## Follow-up: other routes tried ("try all routes", same evening)
+
+Every route below was checked against its host's robots.txt first.
+
+| Route | Result |
+|---|---|
+| YouTube channel search, `/@SenadoRD/search?query=0126` (robots allows it; only `/results` is disallowed) | **Found the stream: `WPAKY8C2yNg`**, "Transmision en vivo de la sesión No. 0126, Miércoles 22 de julio del 2026". It runs 19:23:06 to 23:42:42 UTC (15:23 to 19:42 local), 15,545 s, so it covers both 0126 and the extraordinaria 0127, which closed at "7:42 p. m.". The same search gives `RFP2rm0GEKM` = sesión 0064, 22 Jul 2025. This is the way to map acta number to video without `/youtubei/`. |
+| Watch page `/watch?v=WPAKY8C2yNg` (allowed) | Metadata only. `streamingData` lists every format with neither `url` nor `signatureCipher`, so there is no direct media URL. Every download path goes through `/youtubei/` (disallowed). No video fetched. |
+| Storyboard sprites (`i.ytimg.com/sb/`) | Disallowed by i.ytimg.com robots.txt (`Disallow: /sb/`). Not fetched. |
+| Thumbnail `i.ytimg.com/vi/WPAKY8C2yNg/maxresdefault.jpg` (allowed) | A "Convocatoria, Sesión Ordinaria, 2:00 p.m." title card, not a frame of the chamber. Useless. |
+| Captions (`/api/timedtext`) | Disallowed (`/api/`). |
+| Facebook, X (the Senate posts its streams there too) | Both robots.txt files have `User-agent: * / Disallow: /`. Not fetched. |
+| Other Senate hosts (`www.senado.gob.do`, `transparencia.senadord.gob.do`) | Redirect to `www.senadord.gob.do`, which is off limits. `sil.senadord.gob.do` returns 403. |
+| Press photos (imparcialrd.com report of 22 Jul 2026; robots allows it) | The photo shows the Bufete Directivo celebrating, with no vote board in shot. The text says only that the Fuerza del Pueblo bloc's and Antonio Taveras's amendments were rejected. No names of the three non-supporters. |
+| DSpace full-text search, `/server/api/discover/search/objects?query=...` | Works and is useful: `query=01717-2026` returns 0126 and 0127 (plus noise). There is a second series, the per-iniciativa "Extracto de Acta" PDFs ("00969-2021 Segunda Lectura" etc.; 4,911 hits for "Primera/Segunda Lectura", with `dc.identifier.govdoc` = `00969-2021-SLO-SE`). It has the same vote wording ("Votación 021. ... 25 votos a favor, 25 senadores presentes para esta votación. Aprobado a unanimidad en segunda lectura.") and no annex or names. It looks like a 2017 to 2021 series. |
+| Web search for the 22 Jul video | Hits for "Plenaria del Senado de la República, 22 de julio de 2026" are Colombia's Canal Congreso (`GZ7fby8xMPE`), and "Sesión 16-07-26" is Senado Argentina. Beware false positives when matching by date. |
+
+Outcome: the recording is identified (`https://www.youtube.com/watch?v=WPAKY8C2yNg`).
+The vote-board question still cannot be answered without either an owner-approved exception
+to YouTube's robots.txt for this one video (yt-dlp is on the Mini; 0127 opened at 7:31 p.m., so its
+votes 001 and 002 are in the stream's final 11 minutes, and 0126 vote 012 comes shortly before) or the
+Senate's "votaciones electrónicas" annexes on request.
+
 ## Verdict
 
 From actas we get per-iniciativa totals (in favour and present), named
