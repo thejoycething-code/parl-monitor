@@ -49,7 +49,8 @@ class FakeClient:
 
     def get_text(self, url, feed_name, slug):
         self.asked.append(url)
-        n = int(url.rsplit("=", 1)[1])
+        assert not url.endswith("paged=1"), url               # a 301 on the real site
+        n = int(url.rsplit("=", 1)[1]) if "paged=" in url else 1
         return self.pages[n - 1] if n <= len(self.pages) else feed()
 
 

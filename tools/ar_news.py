@@ -11,7 +11,7 @@ Diputados bills, committee meetings and votes on our ground as a parliamentary
 news site reports them, until the Cámara's own register, agenda and actas
 answer again (tools/ar_rollcalls.py, tools/ar_hcdn_actas.py).
 
-Read: www.parlamentario.com/feed/?paged=N, the site's WordPress RSS (robots.txt
+Read: www.parlamentario.com/feed/, then /feed/?paged=N, the site's WordPress RSS (robots.txt
 allows everything; keyless; about two days an RSS page), newest first, until a
 page's oldest item is older than the cutoff. Every response goes through
 src/http.py and src/robots_guard: the CitizenGO User-Agent, throttled,
@@ -49,7 +49,8 @@ from src import ar_store, db, filter as filt  # noqa: E402
 
 FEED = "ar-news"
 SOURCE = "Parlamentario.com"
-LIST = "https://www.parlamentario.com/feed/?paged={0}"
+FIRST = "https://www.parlamentario.com/feed/"
+LIST = FIRST + "?paged={0}"     # page 2 on; ?paged=1 is a 301 to FIRST (measured 19 November 2026)
 TAXONOMY_ES = os.path.join(ROOT, "config", "taxonomy-es.yaml")
 THROTTLE_S = 3.0
 MAX_PAGES = 12          # about 24 days; a week is about four pages
@@ -145,12 +146,16 @@ def reclassify(conn, tax):
     return n
 
 
+def page_url(page):
+    return FIRST if page == 1 else LIST.format(page)
+
+
 def collect(conn, client, since, today, tax, max_pages=MAX_PAGES):
     """Walk the feed back to `since`. Returns (listed, new, on our ground among the new)."""
     listed = new = on = 0
     known = {r[0] for r in conn.execute("SELECT url FROM ar_news")}
     for page in range(1, max_pages + 1):
-        items = parse_feed(client.get_text(LIST.format(page), FEED, "feed-p{0}".format(page)))
+        items = parse_feed(client.get_text(page_url(page), FEED, "feed-p{0}".format(page)))
         if not items:
             break
         for it in items:
