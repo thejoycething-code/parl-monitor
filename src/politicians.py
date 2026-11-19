@@ -1275,7 +1275,8 @@ def index_page(chambers, site_dir, country=None):
             "<link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap\" rel=\"stylesheet\">"
             "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*//*__PARTY_CSS__*/" + INDEX_CSS + "</style></head><body>" +
             brand.header(e(c["eyebrow"]), e(c["title"])) + tabs + bar + '<div class="pi-grid" id="pi-grid"></div>'
-            '<p class="pi-foot">' + e(c["foot"]) + ' <a id="pi-votes" href="' + e(c["votes"]) + '">Every division on our issues →</a></p>'
+            '<p class="pi-foot">' + e(c["foot"]) + ' <a id="pi-votes" href="' + e(c["votes"]) + '">Every division on our issues →</a>' +
+            (' · <a href="' + e(c["more"][1]) + '">' + e(c["more"][0]) + ' →</a>' if c.get("more") else "") + '</p>'
             "<script>/*__PARTY_JS__*/\nwindow.PI_DATA = " + js(data, ensure_ascii=False, separators=(",", ":")) +
             ";\nwindow.PI_GROUPS = " + js(groups, separators=(",", ":")) + ";" + flags + INDEX_JS + "</script></body></html>")
     return parties.inject(brand.inject(page))
