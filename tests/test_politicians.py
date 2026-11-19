@@ -438,3 +438,25 @@ class SharedAssets(unittest.TestCase):
                          sorted([wrap_site._digest(css) + ".css", wrap_site._digest(js) + ".js"]))
         self.assertIn(css, open(os.path.join(site, "other.html"), encoding="utf-8").read())   # other pages untouched
         self.assertEqual(wrap_site.externalise(site), (0, 0))           # a second run changes nothing
+
+    def test_the_whole_site_shares_but_committed_pages_keep_theirs(self):
+        import subprocess
+        import tempfile
+        from tools import wrap_site
+        top = tempfile.mkdtemp()
+        self.addCleanup(__import__("shutil").rmtree, top, True)
+        site = os.path.join(top, "partner_site")
+        css = "body{color:red}" + " " * 500
+        for folder in ("us/state-legislators", "ca/members", "committed"):
+            os.makedirs(os.path.join(site, folder))
+            for i in range(12):
+                with open(os.path.join(site, folder, "{0}.html".format(i)), "w", encoding="utf-8") as handle:
+                    handle.write("<html><head><style>{0}</style></head><body>{1}</body></html>".format(css, i))
+        subprocess.run(["git", "init", "-q", top], check=True)
+        subprocess.run(["git", "-C", top, "add", "partner_site/committed"], check=True)
+        keep = wrap_site.tracked(site)
+        self.assertEqual(len(keep), 12)
+        self.assertEqual(wrap_site.externalise(site, keep_inline=keep), (24, 1))
+        self.assertNotIn(css, open(os.path.join(site, "us", "state-legislators", "3.html"), encoding="utf-8").read())
+        self.assertIn(css, open(os.path.join(site, "committed", "3.html"), encoding="utf-8").read())
+        self.assertIsNone(wrap_site.tracked(tempfile.gettempdir() + "/no-such-folder"))

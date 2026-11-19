@@ -71,15 +71,46 @@ def _digest(text):
     return hashlib.sha1(text.encode("utf-8")).hexdigest()[:12]
 
 
-def externalise(site_dir, dirs=SHARED_DIRS, at_least=SHARED_MIN):
-    """Move the blocks shared by the pages under dirs into /assets/;
-    (pages changed, assets written)."""
+# THE WHOLE SITE (19 November 2026, Chris: "Find ways of slimming the whole
+# thing down if possible"). The same sidebar, search-bar and page styles and
+# scripts were still inline in every other generated page: about 165 MB of
+# the 925 MB deploy (the sidebar's styles in 5,367 pages, its script in 5,404,
+# the profile sheet in 3,171 more). Every page the deploy GENERATES now
+# shares them too. A page committed to git keeps its blocks inline: it can be
+# deployed from a fresh clone (GitHub's fallback) where /assets/ is not
+# there yet, and a committed link to an asset nobody rebuilds would break it.
+# /assets/ is never emptied, so a generated page left from an earlier deploy
+# keeps the asset it links.
+def tracked(site_dir):
+    """The set of absolute paths under site_dir that git tracks, or None when
+    git cannot say (then only the profile folders are shared, as before)."""
+    import subprocess
+    try:
+        top = subprocess.run(["git", "-C", site_dir, "rev-parse", "--show-toplevel"], capture_output=True,
+                             text=True, timeout=60, check=True).stdout.strip()
+        out = subprocess.run(["git", "-C", top, "ls-files", "-z", "--", os.path.relpath(site_dir, top)],
+                             capture_output=True, text=True, timeout=120, check=True).stdout
+    except Exception:                                       # noqa: BLE001
+        return None
+    return {os.path.normpath(os.path.join(top, p)) for p in out.split("\0") if p}
+
+
+def externalise(site_dir, dirs=SHARED_DIRS, at_least=SHARED_MIN, keep_inline=None):
+    """Move the blocks shared by the site's pages into /assets/; (pages
+    changed, assets written). keep_inline: the paths whose blocks stay inline
+    (git's tracked pages; None: share only the pages under dirs)."""
     pages = []
     for base, _dirs, files in os.walk(site_dir):
         rel_base = os.path.relpath(base, site_dir).replace(os.sep, "/")
-        if not dirs.search(rel_base + "/"):
+        if rel_base.split("/")[0] in _IGNORED or rel_base.startswith(ASSETS):
             continue
-        pages += [os.path.join(base, n) for n in sorted(files) if n.endswith(".html")]
+        whole = keep_inline is not None
+        if not whole and not dirs.search(rel_base + "/"):
+            continue
+        for n in sorted(files):
+            path = os.path.join(base, n)
+            if n.endswith(".html") and not (whole and os.path.normpath(os.path.abspath(path)) in keep_inline):
+                pages.append(path)
     seen = {}
     for path in pages:
         with open(path, encoding="utf-8") as handle:
@@ -174,8 +205,11 @@ def main(argv=None):
     site = argv[0] if argv else os.path.join(ROOT, "partner_site")
     wrapped, already = wrap_site(site)
     print("wrap-site: {0} page(s) given the sidebar, {1} already had it".format(wrapped, already))
-    changed, assets = externalise(site)
-    print("wrap-site: {0} profile page(s) link {1} shared style and script file(s) in /{2}/".format(changed, assets, ASSETS))
+    keep = tracked(site)
+    changed, assets = externalise(site, keep_inline=keep)
+    print("wrap-site: {0} {1} page(s) link {2} shared style and script file(s) in /{3}/{4}".format(
+        changed, "generated" if keep is not None else "profile", assets, ASSETS,
+        " (pages committed to git keep theirs inline)" if keep is not None else ""))
     print(size_line(site))
     return 0
 
