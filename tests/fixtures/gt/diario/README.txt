@@ -13,6 +13,8 @@ Fixtures here (whole texts, as extracted, renamed):
   so_12_2024-02-27_d4-2024.txt   <- Diario Final so_12_27-02-2024 Decreto 4-2024.pdf
   so_44_2025-11-11_d12-2025.txt  <- Diario Final so_44_11-11-2025 Decreto 12-2025.pdf
   so_27_2026-04-28.txt           <- Diario Final so_27_28-04-2026.pdf
+  so_23_2025-08-12_d5-2025.txt   <- Diario Final so_23_12-08-2025 Decreto 5-2025.pdf
+  se_02_2024-06-20.txt           <- Diario Final se_02_20-06-2024.pdf
 
 File names: so = sesion ordinaria, se = sesion extraordinaria, ss = sesion
 solemne (presumably); then session number and date DD-MM-YYYY.
