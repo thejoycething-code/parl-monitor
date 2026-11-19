@@ -460,3 +460,37 @@ class SharedAssets(unittest.TestCase):
         self.assertNotIn(css, open(os.path.join(site, "us", "state-legislators", "3.html"), encoding="utf-8").read())
         self.assertIn(css, open(os.path.join(site, "committed", "3.html"), encoding="utf-8").read())
         self.assertIsNone(wrap_site.tracked(tempfile.gettempdir() + "/no-such-folder"))
+
+    def test_the_sidebar_menu_is_shared_and_comes_back_for_the_next_wrap(self):
+        import subprocess
+        import tempfile
+        from src import home_page, partner
+        from tools import wrap_site
+        top = tempfile.mkdtemp()
+        self.addCleanup(__import__("shutil").rmtree, top, True)
+        site = os.path.join(top, "partner_site")
+        os.makedirs(os.path.join(site, "fr"))
+        for i in range(6):
+            with open(os.path.join(site, "fr", "p{0}.html".format(i)), "w", encoding="utf-8") as handle:
+                handle.write(partner.to_html("# Page {0}\n\ntext".format(i), "x"))
+        with open(os.path.join(site, "fr", "kept.html"), "w", encoding="utf-8") as handle:
+            handle.write(partner.to_html("# Kept\n\ntext", "x"))
+        subprocess.run(["git", "init", "-q", top], check=True)
+        subprocess.run(["git", "-C", top, "add", "partner_site/fr/kept.html"], check=True)
+        wrap_site.wrap_site(site)
+        keep = wrap_site.tracked(site)
+        wrap_site.externalise(site, keep_inline=keep)
+        before = open(os.path.join(site, "fr", "p2.html"), encoding="utf-8").read()
+        nav = home_page._NAV.search(before).group(0)
+        self.assertEqual(wrap_site.share_nav(site, keep), (6, 1))
+        page = open(os.path.join(site, "fr", "p2.html"), encoding="utf-8").read()
+        self.assertIsNone(home_page._NAV.search(page))
+        self.assertIn("data-cgo-nav", page)
+        self.assertIsNotNone(home_page._NAV.search(open(os.path.join(site, "fr", "kept.html"), encoding="utf-8").read()))
+        self.assertEqual(wrap_site.expand_nav(page, site), before)          # the file writes the same <nav>
+        wrap_site.wrap_site(site)                                           # the next deploy's wrap
+        again = open(os.path.join(site, "fr", "p2.html"), encoding="utf-8").read()
+        self.assertEqual(again.count('id="side"'), 1)                       # back inline, once, not doubled
+        self.assertNotIn("data-cgo-nav", again)
+        self.assertEqual(again.count('class="cgo-app"'), 1)
+        self.assertGreater(len(nav), 1000)
