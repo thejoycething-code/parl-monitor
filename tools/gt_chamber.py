@@ -56,8 +56,24 @@ Secretaría are never stored: they call speakers and read texts aloud. A
 vicepresidente speaking from the floor is a member. A speaker is joined to
 gt_members (the sitting roster, which carries the profile id) or, failing
 that, to the names gt_votes prints, by the heading's surnames as a run of
-whole words in the deputy's name; a heading two deputies share
-("CIFUENTES BARRAGÁN") keeps its own label and no member is guessed. The
+whole words in the deputy's name; then squashed (pypdf splits words) and
+with one letter off (the Diario's own typos: "MOTTA KOLEFF"). A single
+sitting member wins over the names the votes print (they spell the same
+deputy several ways, and name earlier deputies with the same surnames:
+Rivera Estévez Manuel de Jesús). A heading two sitting deputies share
+("CIFUENTES BARRAGÁN") keeps its own label and no member is guessed, unless
+the Diario adds the forenames after a comma or a full stop. Measured on the
+Mini on 19 November 2026: 1,822 of 1,879 member turns (97%) resolved before
+these rules for typos, single surnames and the votes' spellings.
+
+THE DEBATE is the open agenda item, except that an item whose reading
+broke off ("PUNTO PRIMERO:  Aprobación del acta de la…") opens nothing (the
+chair "enmienda el trámite" for members to explain a vote), and a moción
+privilegiada the chair puts to the plenary ("... entrar a conocer ... la
+iniciativa 6 607, que dispone ...", or "a discusión la moción privilegiada
+presentada por el diputado X que consiste en ...") becomes the debate until
+the next agenda item. Before the first point, the debate is the session's
+orden del día and motions. The
 party is left empty: gt_members.bloque is the latest bloc, not the bloc on
 the day (deputies change bloc often in Guatemala; src/gt_store.py).
 
@@ -81,7 +97,7 @@ from src import chamber_store as cs  # noqa: E402
 
 CC = "gt"
 CHAMBER = "Congreso de la República"
-READER = "gt-1"
+READER = "gt-2"     # 19 November 2026: motions, interrupted items, name variants
 DIR = os.environ.get("GT_DIARIO_DIR") or os.path.expanduser("~/runner/gt-diarios")
 TIPOS = {"so": "Ordinaria", "se": "Extraordinaria", "ss": "Solemne"}
 
@@ -233,6 +249,12 @@ def turns(text):
             ln = ln.rstrip() + " " + lines[k + 1].strip()
             k += 1
         m = _PUNTO.match(ln)
+        if m and _interrupted(lines, k, m.group(1)):
+            # "PUNTO PRIMERO:  Aprobación del acta de la…": the Secretaría was
+            # cut off ("Se enmienda el trámite") to let members explain the
+            # vote just taken; the open item stands.
+            k += 1
+            continue
         if m and re.search(r"[A-Za-zÁÉÍÓÚáéíóúñ]{3}", m.group(1)):
             punto = _agenda_title(lines, k, m.group(1))
             item = None
@@ -245,7 +267,7 @@ def turns(text):
             k += 1
             continue
         m = _ITEM.match(ln) if punto else None
-        if m and (cur is None or is_chair(cur["office"])):
+        if m and (cur is None or is_chair(cur["office"])) and not _interrupted(lines, k, m.group(1)):
             item = _agenda_title(lines, k, m.group(1))
             inic = ["".join(x) for x in _INIC.findall(item)] or inic
         h = _HEADING.match(ln)
@@ -263,6 +285,64 @@ def turns(text):
         k += 1
     for t in out:
         t["text"] = " ".join(" ".join(t.pop("words")).split())
+    return _motions(out)
+
+
+def _interrupted(lines, k, first):
+    """An agenda line the reading broke off ('... de la…'), never finished."""
+    return _agenda_title(lines, k, first).rstrip(" .").endswith(("…", "..."))
+
+
+# The chair putting a moción privilegiada to the vote, or the plenary agreeing
+# to it: "... de entrar a conocer en este momento la iniciativa 6 607.
+# Amplío:  iniciativa 6 607, que dispone aprobar Ley que declara ...". The
+# agenda is altered without a PUNTO heading, so the debate that follows is
+# that initiative's.
+_MOTION = re.compile(r"(?i)\bentr(?:ar|e|a|ara)\s+a\s+conocer\b[^.]{0,160}?\biniciativa"
+                     r"(?:\s+de\s+ley)?(?:\s+n[úu]mero)?\s+(\d)\s?(\d{3})\b"
+                     r"(?:[.,:;\s]+(?:ampl[íi]o:?\s*iniciativa\s+\d\s?\d{3},?\s*)?)?"
+                     r"((?:que|la cual)\s+dispone\s+[^.]{5,220})?")
+
+
+# "A discusión la moción privilegiada presentada por el diputado Adim
+# Maldonado que consiste en la prórroga para el pago del impuesto ...", or
+# "... la moción privilegiada presentada por la diputada Lucrecia Marroquín,
+# para alterar el orden del día": a motion with no initiative number.
+_MOTION_PUT = re.compile(r"(?i)\bdiscusi[óo]n\s+la\s+moci[óo]n\s+privilegiada\b"
+                         r"(?:\s+(?:presentada|planteada|le[íi]da)\s+por\s+(?:el|la)\s+"
+                         r"diputad[oa]\s+([^,.;]{3,60}?))?"
+                         r"(?:\s*,?\s*(?:que\s+consiste\s+en|para)\s+([^.;]{5,200}))?(?=[.;]|$)")
+
+
+_MOTION_OWN = re.compile(r"(?i)\b(?:presentar|presento|plantear|planteo|hacer|hago|pedir|pido|"
+                         r"solicitar|solicito)\b[^.]{0,80}?\bmoci[óo]n\s+privilegiada\b")
+
+
+def _motions(out):
+    moved, base = None, None
+    for t in out:
+        if t["debate"] != base:
+            base, moved = t["debate"], None
+        if moved:
+            t["debate"], t["iniciativas"] = moved
+        if not is_chair(t["office"]) and _MOTION_OWN.search(t["text"][:600]):
+            # A member presenting a motion speaks to it, not to the item open.
+            t["debate"], t["iniciativas"] = "Moción privilegiada de {0}".format(t["name"].title()), []
+        if is_chair(t["office"]):
+            m = None
+            for m in _MOTION.finditer(t["text"]):
+                pass
+            if m is None:
+                for put in _MOTION_PUT.finditer(t["text"]):
+                    who = (put.group(1) or "").strip()
+                    what = (put.group(2) or "").strip(" ,")
+                    moved = ("Moción privilegiada{0}{1}".format(
+                        " de " + who if who else "", ": " + what if what else ""), [])
+            if m:
+                what = (m.group(3) or "").strip(" ,")
+                moved = ("Iniciativa {0}{1}{2}".format(m.group(1), m.group(2),
+                                                       ", " + what if what else ""),
+                         [m.group(1) + m.group(2)])
     return out
 
 
@@ -292,26 +372,82 @@ def _run_in(needle, hay):
     return any(hay[i:i + n] == needle for i in range(len(hay) - n + 1))
 
 
+def _near(a, b):
+    """True when two words differ by at most one letter (an edit), both long
+    enough that one letter cannot make another surname ('Koleff', 'Kolleff')."""
+    if a == b:
+        return True
+    if min(len(a), len(b)) < 5 or abs(len(a) - len(b)) > 1:
+        return False
+    if len(a) == len(b):
+        return sum(x != y for x, y in zip(a, b)) == 1
+    short, long_ = (a, b) if len(a) < len(b) else (b, a)
+    return any(long_[:i] + long_[i + 1:] == short for i in range(len(long_)))
+
+
+def _run_near(needle, hay):
+    """The needle as a run of words in hay with at most ONE word one letter off."""
+    n = len(needle)
+    for i in range(len(hay) - n + 1):
+        off = [w != h for w, h in zip(needle, hay[i:i + n])]
+        if sum(off) <= 1 and all(_near(w, h) for w, h in zip(needle, hay[i:i + n])):
+            return True
+    return False
+
+
+def _pick(hits):
+    """The one person the hits are: a single sitting member (gt_members, the
+    roster of this legislature, which every Diario here belongs to) wins over
+    the names the votes print, which may spell the same deputy another way;
+    otherwise every hit must be the same name."""
+    ids = {m[0] for m in hits if m[0]}
+    if len(ids) == 1:
+        best = next(m for m in hits if m[0])
+        return best[0], best[1]
+    if ids:
+        return None
+    people = {tuple(sorted(m[2])) for m in hits}
+    return (hits[0][0], hits[0][1]) if len(people) == 1 else None
+
+
 def resolve(label, members):
     """(person_id, name) of the one deputy whose name holds the heading's
-    surnames as a run of whole words, or None."""
-    if "," in label:
-        # "CIFUENTES BARRAGÁN, GLADIS CAROLINA": two deputies share the
-        # surnames, so the Diario adds the forenames after a comma.
-        sur, _, fore = label.partition(",")
-        label = fore + " " + sur
+    surnames as a run of whole words (and its forenames, when the Diario adds
+    them), or None. Then, only if nobody matched, the surnames squashed (pypdf
+    splits words) and with one letter off ('MOTTA KOLEFF', 'SANABRA ARIAS')."""
+    fore = []
+    m = re.match(r"^([^,.]+)[,.]\s*(.+)$", label.strip())
+    if m:
+        # "CIFUENTES BARRAGÁN, GLADIS CAROLINA" / "RODRÍGUEZ REYES. ALLAN
+        # ESTUARDO": two deputies share the surnames, so the Diario adds the
+        # forenames.
+        label, fore = m.group(1), words(m.group(2))
     want = words(label)
-    if len(want) < 2:
+    if not want:
         return None
-    hits = [m for m in members if _run_in(want, m[2])]
-    if not hits:
-        squashed = "".join(want)
-        hits = [m for m in members if squashed in "".join(m[2])]
-    people = {tuple(sorted(m[2])) for m in hits}
-    if len(people) != 1:
-        return None
-    best = next((m for m in hits if m[0]), hits[0])
-    return best[0], best[1]
+    if len(want) == 1:
+        # "EL R. SOLANO:" (José Carlo Solano has one surname): only when one
+        # sitting member's name holds the surname, and every other name the
+        # store holds with it (the votes' spellings) is that same deputy.
+        hits = [h for h in members if want[0] in h[2]] if len(want[0]) >= 5 else []
+        sitting = [h for h in hits if h[0]]
+        if len({h[0] for h in sitting}) != 1:
+            return None
+        core = {w for w in sitting[0][2] if len(w) > 2}
+        if any(not h[0] and not core <= set(h[2]) for h in hits):
+            return None
+        return sitting[0][0], sitting[0][1]
+
+    def keep(hits):
+        return [h for h in hits if all(f in h[2] for f in fore)]
+
+    for test in (lambda h: _run_in(want, h[2]),
+                 lambda h: "".join(want) in "".join(h[2]),
+                 lambda h: _run_near(want, h[2])):
+        hits = keep([h for h in members if test(h)])
+        if hits:
+            return _pick(hits)
+    return None
 
 
 # --- the run -----------------------------------------------------------------------
@@ -323,7 +459,8 @@ def due(conn, did):
 
 def process(run, f, text, members):
     did, date = f["doc_id"], f["date"]
-    debate_name = "Diario de Sesiones, sesión {0} número {1}, {2}".format(
+    # Before the first agenda point: the orden del día and the motions to alter it.
+    debate_name = "Sesión {0} número {1}, {2}: orden del día y mociones".format(
         TIPOS.get(f["tipo"], f["tipo"]).lower(), f["number"], date)
     all_turns = turns(text)
     matched, chars, said, keep = 0, 0, 0, []

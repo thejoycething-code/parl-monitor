@@ -136,11 +136,38 @@ class TurnTests(unittest.TestCase):
         self.assertEqual(estrada["iniciativas"], ["6616"])
 
 
+class DebateTests(unittest.TestCase):
+    """The debate a speech is filed under, on the two Diarios whose headings the
+    trial run on the Mini got wrong (19 November 2026)."""
+
+    def by_name(self, fixture):
+        return [x for x in gc.turns(text(fixture)) if not gc.is_chair(x["office"])]
+
+    def test_motions_alter_the_agenda_without_a_punto(self):
+        turns = self.by_name("so_23_2025-08-12_d5-2025.txt")
+        debates = {x["debate"] for x in turns}
+        # "PUNTO PRIMERO:  Aprobación del acta de la…", read and cut off, is no debate.
+        self.assertFalse(any(d and d.startswith("Aprobación del acta") for d in debates), debates)
+        biblia = [x for x in turns if x["iniciativas"] == ["6607"]]
+        self.assertGreaterEqual(len(biblia), 15)
+        self.assertIn("día de la Biblia", biblia[0]["debate"])
+        self.assertTrue(any(x["iniciativas"] == ["6511"] and "Bomberos" in x["debate"] for x in turns))
+
+    def test_an_interrupted_item_is_not_the_debate(self):
+        turns = self.by_name("se_02_2024-06-20.txt")
+        self.assertFalse(any("dragados" in (x["debate"] or "") for x in turns))
+        aldana = next(x for x in turns if x["name"] == "ALDANA REYES")
+        self.assertEqual(aldana["debate"], "Moción privilegiada de Lucrecia Marroquín: alterar el orden del día")
+        vehiculos = [x for x in turns if "circulación de vehículos" in (x["debate"] or "")]
+        self.assertGreaterEqual(len(vehiculos), 5)
+
+
 class ResolveTests(unittest.TestCase):
     MEMBERS = [("101", "José Alberto Chic Cardona", None), ("102", "Gladis Carolina Cifuentes Barragán", None),
                ("103", "Guillermo Alberto Cifuentes Barragán", None),
                ("104", "Ana Lucrecia Marroquín Godoy de Palomo", None),
-               (None, "Palencia Reyes Elmer Josué", None)]
+               (None, "Palencia Reyes Elmer Josué", None),
+               ("105", "Karla Betzaida Cardona Arreaga", None)]
 
     def members(self):
         return [(m[0], m[1], gc.words(m[1])) for m in self.MEMBERS]
@@ -155,6 +182,29 @@ class ResolveTests(unittest.TestCase):
         self.assertIsNone(gc.resolve("CIFUENTES BARRAGÁN", mem))
         self.assertEqual(gc.resolve("CIFUENTES BARRAGÁN, GLADIS CAROLINA", mem)[0], "102")
         self.assertIsNone(gc.resolve("CARDONA", mem))
+
+    def test_spelling_variants_and_forenames(self):
+        mem = [(m[0], m[1], gc.words(m[1])) for m in (
+            ("1", "Elena Sofia Motta Kolleff"), ("2", "Allan Estuardo Rodríguez Reyes"),
+            ("3", "Luis Alberto Rodríguez Reyes"), ("4", "José Carlos Sanabria Arias"),
+            ("5", "Edgar Raúl Reyes Lee"), ("6", "Fidel Reyes Lee"),
+            ("8", "Erick Geovany Martínez Hernández"), (None, "Martinez Hernandez Erick Geovanny"),
+            (None, "Martínez Hernández Karla Andrea"), ("9", "José Carlo Solano"))]
+        # One letter off, only when nobody matches exactly (measured on the Mini, 19 November 2026).
+        self.assertEqual(gc.resolve("MOTTA KOLEFF", mem)[0], "1")
+        self.assertEqual(gc.resolve("SANABRA ARIAS", mem)[0], "4")
+        # Forenames after a comma or a full stop, even a partial one.
+        self.assertEqual(gc.resolve("RODÍGUEZ REYES, ALLAN ESTUARDO", mem)[0], "2")
+        self.assertEqual(gc.resolve("RODRÍGUEZ REYES. ALLAN ESTUARDO", mem)[0], "2")
+        self.assertEqual(gc.resolve("REYES LEE, EDGAR", mem)[0], "5")
+        self.assertIsNone(gc.resolve("RODRÍGUEZ REYES", mem))
+        self.assertIsNone(gc.resolve("REYES LEE", mem))
+        # The sitting member wins over the votes' spelling of the same deputy.
+        # Karla Andrea Martínez Hernández sat before: the votes print her too.
+        self.assertEqual(gc.resolve("MARTÍNEZ HERNÁNDEZ", mem)[0], "8")
+        # One surname, one sitting member.
+        self.assertEqual(gc.resolve("SOLANO", mem)[0], "9")
+        self.assertIsNone(gc.resolve("REYES", mem))
 
 
 class RunTests(unittest.TestCase):
@@ -189,7 +239,7 @@ class RunTests(unittest.TestCase):
                                                       "member", "2026-04-28"))
         self.assertNotEqual(areas, "[]")
         read = self.conn.execute("SELECT doc_id, status, version, segments FROM gt_record_reads").fetchall()
-        self.assertEqual(read, [("gt/diario/so-27-2026-04-28", "read", "diario-gt-1", 3)])
+        self.assertEqual(read, [("gt/diario/so-27-2026-04-28", "read", "diario-gt-2", 3)])
         # A session read by this reader is not read again.
         again = self.run_once()
         self.assertEqual(again.docs, 0)
