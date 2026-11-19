@@ -81,6 +81,7 @@ import sqlite3
 import yaml
 
 from src import brief_phrases
+from src import fca_cells
 from src import country5ca as c5
 from src import readings5ca as r5
 
@@ -1045,7 +1046,8 @@ def render_5ca_csv(b):
 
     def row(r):
         marks = ["1" if c == r["column"] else "0" for c in r5.COLUMNS]
-        comment = " | ".join(r["comments"]) if r["n_events"] else "No recorded position"
+        # One cell a sheet can hold (src/fca_cells.py, 19 November 2026).
+        comment = fca_cells.cap(" | ".join(r["comments"])) if r["n_events"] else "No recorded position"
         return [r["decision_maker"], "1"] + marks + [r["target"], comment, "", ""]
 
     rows = sorted((r for r in fca["rows"] if r["sitting"]), key=lambda r: r["decision_maker"])
