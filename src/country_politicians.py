@@ -537,6 +537,7 @@ def index_spec(ed, site_dir):
         "votes": "/{0}-votes.html".format(ccs[0]) if len(ccs) == 1 else "/votes-countries.html",
         "who": False, "postcode": False, "groups_page": None,
         "foot": "Sitting members only. Each profile carries the member card, their votes on our issues{0}.".format(debates),
+        "more": ("State legislators", "/us/state-legislators.html") if ed == "us" else None,
     }
 
 

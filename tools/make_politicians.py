@@ -34,6 +34,14 @@ def main(argv=None):
         print("country politicians: " + ", ".join("{0} {1}".format(n, k) for k, n in done.items()))
     except Exception as exc:                                # noqa: BLE001
         print("[gap] country politicians not built ({0}); the editions keep their Member profiles".format(exc))
+    # The fifty state legislatures, a page per state (src/us_state_legislators.py,
+    # 19 November 2026). Never fatal.
+    try:
+        from src import us_state_legislators
+        done = us_state_legislators.write(site, conn, datetime.date.today())
+        print("us state legislators: {0} state page(s), {1} legislators".format(len(done), sum(done.values())))
+    except Exception as exc:                                # noqa: BLE001
+        print("[gap] us state legislators not built ({0})".format(exc))
     return 0
 
 
