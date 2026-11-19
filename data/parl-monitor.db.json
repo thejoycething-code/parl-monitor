@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 4043546624,
+  "bytes": 4043595776,
   "form": "shards",
   "gz_bytes": 132478787,
-  "gz_total_bytes": 918275825,
-  "manifest_sha256": "0e45131d3156576979f491d86ded629ecdd57ad24380ded9f30070da876130cb",
+  "gz_total_bytes": 918286342,
+  "manifest_sha256": "7658517b33d37d1a2c651b7eb754561749d42c1d6b6321af2705820952811968",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-11-19T09:39:27Z",
-  "sha256": "99592977362842fb1f4e237ee6212f2d1e0a7f9a997922825698c39c06d8306b",
+  "published_utc": "2026-11-19T09:41:08Z",
+  "sha256": "0e6b4b30dc4781c84e652b1bea0ef3d9bc0205b80f907a5a0c630f9798ec83f8",
   "shards": {
     "ar": {
       "asset": "store-ar-e33e3caad647764d.db.gz",
@@ -110,11 +110,11 @@
       "sha256": "12e22d8aa76b17fdca725adffae4524cfb7cd7cd9f8bc3bfc5bc2201b76680df"
     },
     "co": {
-      "asset": "store-co-863920e5d776026d.db.gz",
-      "bytes": 18440192,
-      "gz_bytes": 2999644,
-      "gz_sha256": "863920e5d776026d907dc8523b09a7f1b4ee71480e354fc6ccb7927ded7e8fcc",
-      "sha256": "bc86adf05c2c1351ca8dec53487e56c61a611cf22256ad90667838624bc61cb9"
+      "asset": "store-co-3b3450b12ab3d12f.db.gz",
+      "bytes": 18481152,
+      "gz_bytes": 3010112,
+      "gz_sha256": "3b3450b12ab3d12f575967fcd78ebee7a8837d73faa0f54567622872bcaaf981",
+      "sha256": "a7e3d57bd0123239b4d49778084636d9aacffc03d62fb948e8dc802c062f6bff"
     },
     "core": {
       "asset": "store-core-2d125689019bb0f3.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "c25d25a21f7d72a8bbfaeeb2868eadcd483719a922716595d42ce5c4c23ae940"
     },
     "runs": {
-      "asset": "store-runs-3be30500449cb168.db.gz",
+      "asset": "store-runs-fb8fc175717788e8.db.gz",
       "bytes": 36864,
-      "gz_bytes": 6885,
-      "gz_sha256": "3be30500449cb168af32ab03fd354b4d34447064db23174d8837daf5470ac2c0",
-      "sha256": "6fcaa6cf2b90e6e48abc462248eae159a083db0618e6eef2b486ad07a77c136a"
+      "gz_bytes": 6934,
+      "gz_sha256": "fb8fc175717788e8ee6a5a2c8f8d9d3e0df8fd7e5dd7f8684894f0bd309dab92",
+      "sha256": "a2f1c04edd21cff7519a83a176ea70c9dc22639da8bb116804cec3d29e36a452"
     },
     "sk": {
       "asset": "store-sk-d8969a15a33a1126.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "ca8f99289072c7c36cf754d3e8c115017f63f875e8a1db6a13d6fdb2d7ac2212"
     }
   },
-  "store_sha": "bbf862ecb685766a9bd701d42993b3371a4a2a1fafc893f32b03c7a3feb94b9d",
+  "store_sha": "5d02b6df08e3d301a2e70b3835b4a63736f16061f5a91a684ebde6508a669d91",
   "tables": {
-    "_delta_applied": 70,
+    "_delta_applied": 71,
     "amendment_text": 64259,
     "api_spend": 5416,
     "appg_officers": 24,
@@ -534,7 +534,7 @@
     "cl_votes_n": 1735920,
     "clause_text": 15,
     "co_attendance": 1629,
-    "co_bills": 1802,
+    "co_bills": 1814,
     "co_divisions": 785,
     "co_gacetas": 5027,
     "co_members": 669,
@@ -553,11 +553,11 @@
     "council_history": 4043,
     "council_wards": 8405,
     "councillors": 19273,
-    "country_agenda": 12183,
-    "country_agenda_runs": 155,
-    "country_petition_runs": 153,
+    "country_agenda": 12186,
+    "country_agenda_runs": 156,
+    "country_petition_runs": 154,
     "country_petition_snapshots": 22882,
-    "country_petitions": 4202,
+    "country_petitions": 4215,
     "country_whylines": 461,
     "cv_divisions": 636,
     "cv_votes": 413205,
@@ -662,7 +662,7 @@
     "fundraising_series": 15,
     "gaps": 31042,
     "gov_departments": 27,
-    "gov_doc_runs": 504,
+    "gov_doc_runs": 505,
     "gov_doc_text_reads": 3211,
     "gov_docs": 512,
     "gov_posts": 149,
@@ -767,7 +767,7 @@
     "members": 2840,
     "mi_contacts": 429,
     "mi_downloads": 289,
-    "mi_groups": 72010,
+    "mi_groups": 72026,
     "mi_interests": 41376,
     "mi_runs": 58,
     "mp_alignment": 656,
@@ -887,7 +887,7 @@
     "seat_info": 650,
     "seat_results": 46570,
     "sec_leg": 219,
-    "sec_leg_runs": 217,
+    "sec_leg_runs": 218,
     "sec_leg_steps": 468,
     "session_scores": 12893,
     "sitting_calendar": 61,
