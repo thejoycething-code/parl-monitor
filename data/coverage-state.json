@@ -1,7 +1,47 @@
 {
   "feed:ar_bills": {
     "first": "2026-11-12",
-    "reported": "2026-11-12",
+    "reported": "2026-11-19",
+    "reported_age": 19
+  },
+  "feed:br_rulings": {
+    "first": "2026-11-19",
+    "reported": "2026-11-19",
+    "reported_age": 12
+  },
+  "feed:brs_bills": {
+    "first": "2026-11-19",
+    "reported": "2026-11-19",
+    "reported_age": 12
+  },
+  "feed:brs_reads": {
+    "first": "2026-11-19",
+    "reported": "2026-11-19",
+    "reported_age": 12
+  },
+  "feed:ch_canton_acts": {
+    "first": "2026-11-19",
+    "reported": "2026-11-19",
+    "reported_age": 12
+  },
+  "feed:ch_canton_divisions": {
+    "first": "2026-11-19",
+    "reported": "2026-11-19",
+    "reported_age": 12
+  },
+  "feed:ch_rulings": {
+    "first": "2026-11-19",
+    "reported": "2026-11-19",
+    "reported_age": 12
+  },
+  "feed:esr_bills": {
+    "first": "2026-11-19",
+    "reported": "2026-11-19",
+    "reported_age": 12
+  },
+  "feed:esr_reads": {
+    "first": "2026-11-19",
+    "reported": "2026-11-19",
     "reported_age": 12
   },
   "feed:eu_agenda": {
@@ -34,14 +74,49 @@
     "reported": "2026-11-18",
     "reported_age": 11
   },
+  "feed:gt_initiatives": {
+    "first": "2026-11-19",
+    "reported": "2026-11-19",
+    "reported_age": 19
+  },
+  "feed:gt_members": {
+    "first": "2026-11-19",
+    "reported": "2026-11-19",
+    "reported_age": 19
+  },
+  "feed:gt_sessions": {
+    "first": "2026-11-19",
+    "reported": "2026-11-19",
+    "reported_age": 19
+  },
   "lost:Argentina weekly:ar_bills": {
     "first": "2026-11-15",
     "reported": "2026-11-15",
     "reported_age": 15
   },
+  "pipeline:Brazil weekly": {
+    "first": "2026-11-19",
+    "reported": "2026-11-19",
+    "reported_age": 12
+  },
   "pipeline:EU weekly": {
     "first": "2026-11-18",
     "reported": "2026-11-18",
     "reported_age": 11
+  },
+  "pipeline:Guatemala weekly": {
+    "first": "2026-11-19",
+    "reported": "2026-11-19",
+    "reported_age": 19
+  },
+  "pipeline:Spain weekly": {
+    "first": "2026-11-19",
+    "reported": "2026-11-19",
+    "reported_age": 12
+  },
+  "pipeline:Switzerland weekly": {
+    "first": "2026-11-19",
+    "reported": "2026-11-19",
+    "reported_age": 12
   }
 }
