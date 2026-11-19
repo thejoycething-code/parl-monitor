@@ -134,16 +134,23 @@ SKIP_CLASSES = frozenset({
 # Digest counted 4, the Record gave 2). The granules on the Digest's vote
 # pages are read whatever their class (granules_to_read).
 
-VOTE_HEAD = re.compile(r"\[Rollcall Vote No\. (\d+) (Leg|Ex)\.\]")
+# "Imp." is a court of impeachment's roll call (17 April 2024: the twelve
+# votes of the Mayorkas trial, 129 to 140).
+VOTE_HEAD = re.compile(r"\[Rollcall Vote No\. (\d+) (Leg|Ex|Imp)\.\]")
+# GPO's correction notes repeat a heading inside the vote ("the following
+# appears: [Rollcall Vote No. 286 Ex.]", 19 November 2024); they are dropped.
+NOTE_BLOCK = re.compile(r"=+ NOTE =+.*?=+ END NOTE =+", re.S)
 TALLY = re.compile(r"(?:resulted|announced)--yeas (\d+), nays (\d+)")
 # "NAYS--- 47" is printed too (22 March 2024, vote 110).
-LIST_HEAD = re.compile(r'^\s*(YEAS|NAYS|NOT VOTING|PRESENT|ANSWERED "PRESENT")-{2,3}\s*(\d+)\s*$')
+# "YEA--73" is printed too (29 July 2024, vote 220).
+LIST_HEAD = re.compile(r'^\s*(YEAS?|NAYS?|NOT VOTING|PRESENT|ANSWERED "PRESENT")-{2,3}\s*(\d+)\s*$')
 # A page break inside a name list: "[[Page S67]]" (10 January 2024, vote 5).
 PAGE_MARK = re.compile(r"^\s*\[\[Page [A-Z]?\d+\]\]\s*$")
 POSITION = {"YEAS": "Yea", "NAYS": "Nay", "NOT VOTING": "Not Voting",
             "PRESENT": "Present", 'ANSWERED "PRESENT"': "Present"}
 _WORD = r"[A-Z](?:[^\W\d_]|['\-])*"
-NAME = re.compile(r"^({0}(?: {0})?)(?: \(([A-Z]{{2}})\))?$".format(_WORD))
+# A list's last name may end in a full stop: "Warnock." (19 November 2024, vote 283).
+NAME = re.compile(r"^({0}(?: {0})?)(?: \(([A-Z]{{2}})\))?\.?$".format(_WORD))
 QUESTION = re.compile(r"The question is,?\s+(.*?)(?=\s+The (?:yeas and nays|clerk will|result|"
                       r"PRESIDING|ACTING PRESIDENT)|\s+Is there a sufficient second|$)", re.S)
 OUTCOME = re.compile(r"(The [^.]{0,200}? (?:was|is|were|are) (?:not )?(?:agreed to|rejected|"
@@ -219,6 +226,7 @@ def parse_record_votes(text):
     positions. The dict has us_rollcalls.parse_senate_vote's keys, positions
     holding printed names (name, state) to resolve."""
     out = []
+    text = NOTE_BLOCK.sub("", text)
     heads = list(VOTE_HEAD.finditer(text))
     for k, head in enumerate(heads):
         start = heads[k - 1].end() if k else 0
@@ -234,7 +242,7 @@ def parse_record_votes(text):
             if not m:
                 i += 1
                 continue
-            label, want = m.group(1), int(m.group(2))
+            label, want = {"YEA": "YEAS", "NAY": "NAYS"}.get(m.group(1), m.group(1)), int(m.group(2))
             names, i = _names(lines, i + 1, want)
             if len(names) != want:
                 d["error"] = "{0} lists {1} name(s), heading says {2}".format(

@@ -25,3 +25,14 @@ on the Mac Mini (the HTML as GovInfo served it, cut to one roll call):
 - `CREC-2024-01-24-pt1-PgD69.htm.gz`: the Daily Digest's Senate chamber
   section to the "Record Votes" line, whose pages follow print junk
   ("30Record VPages S232-33, S235-36").
+
+Added 19 November 2026, from the second senate-2024 run's raw archive:
+
+- `CREC-2024-04-17-pt1-PgS2802-2.htm.gz`: roll call 129 of the Mayorkas
+  impeachment trial, headed "[Rollcall Vote No. 129 Imp.]", 49-51.
+- `CREC-2024-07-29-pt1-PgS5540.htm.gz`: roll call 220, 73-13, its list headed
+  "YEA--73".
+- `CREC-2024-11-19-pt1-PgS6621-3.htm.gz`: roll calls 283 and 284; 283's NOT
+  VOTING list ends "Warnock.".
+- `CREC-2024-11-19-pt1-PgS6622-5.htm.gz`: roll call 286, 50-45, with a GPO
+  correction note that repeats the heading inside the vote.

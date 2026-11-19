@@ -243,6 +243,33 @@ class Record2024Tests(unittest.TestCase):
                          ["PgS233-2", "PgS235-3", "PgS237"])
 
 
+class Record2024MoreTests(unittest.TestCase):
+    """The second senate-2024 run (19 November 2026): 319 stored, four gaps."""
+
+    def test_a_court_of_impeachment_roll_call(self):
+        (d,) = usrec.parse_record_votes(text("CREC-2024-04-17-pt1-PgS2802-2"))
+        self.assertIsNone(d["error"])
+        self.assertEqual((d["roll"], d["yeas"], d["nays"], d["executive"]), (129, 49, 51, False))
+
+    def test_a_singular_yea_heading(self):
+        (d,) = usrec.parse_record_votes(text("CREC-2024-07-29-pt1-PgS5540"))
+        self.assertIsNone(d["error"])
+        self.assertEqual((d["roll"], d["yeas"], d["nays"]), (220, 73, 13))
+        self.assertIn("YEAS", d["lists"])
+        self.assertNotIn("YEA", d["lists"])
+
+    def test_a_full_stop_after_the_last_name(self):
+        d = usrec.parse_record_votes(text("CREC-2024-11-19-pt1-PgS6621-3"))[0]
+        self.assertIsNone(d["error"])
+        self.assertEqual((d["roll"], len(d["lists"]["NOT VOTING"])), (283, 33))
+        self.assertEqual(d["lists"]["NOT VOTING"][-1], ("Warnock", None))
+
+    def test_a_correction_note_repeating_the_heading(self):
+        (d,) = usrec.parse_record_votes(text("CREC-2024-11-19-pt1-PgS6622-5"))
+        self.assertIsNone(d["error"])
+        self.assertEqual((d["roll"], d["yeas"], d["nays"]), (286, 50, 45))
+
+
 class RosterTests(unittest.TestCase):
     def test_every_name_on_both_votes_resolves_to_one_senator(self):
         roster = usrec.Roster(store(), 119)
