@@ -179,6 +179,17 @@
   "sha": "37510f28d5a668ec273210f41b31bf18f08f1b087d5cfae79f396ec4876935cd",
   "title": "Kabinetsreactie advies Gezondheidsraad Transgenderzorg voor Jongeren"
  },
+ "nl-kabinetsreactie-advies-gezondheidsraad-transgend-2026p17580": {
+  "changelog": [
+   "2026-11-19 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "5971ae6d9317a65b8b7056d0eee5cc2b37f9d588844a373be2207b067bf2fd99",
+  "generated": "2026-11-19",
+  "key": "2026P17580",
+  "ready": false,
+  "sha": "eb7608f371f4862b6b921103e3d75941142a834e358e40544115decfebcb3e81",
+  "title": "Kabinetsreactie advies Gezondheidsraad Transgenderzorg voor Jongeren"
+ },
  "nl-kabinetsreactie-op-onderzoeksresultaten-rise-ond-2026p16107": {
   "changelog": [
    "2026-10-15 tools/country_briefs.py drafted every cell"
@@ -216,13 +227,14 @@
  },
  "nl-onderzoeksrapport-een-onmenselijke-wet-getuigeni-2026p18197": {
   "changelog": [
-   "2026-11-12 tools/country_briefs.py drafted every cell"
+   "2026-11-12 tools/country_briefs.py drafted every cell",
+   "2026-11-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "0a28d8bd64d1cc91a36f8c1fb140163a15a474eb4c3dda79ad4399e652c89565",
+  "content": "adc5b025169630367a2246de0aa86f5662d1da7be4ef51034ae2a531534e9ffe",
   "generated": "2026-11-12",
   "key": "2026P18197",
   "ready": false,
-  "sha": "efb84d5becb571f473064d3c2a041888f459d6a6e5b233a4d1fc3cacb31b72c2",
+  "sha": "3b65d69333fc267867c9f9a631c89f4581da504a21b8c9d6bd66f4cc28cf69ea",
   "title": "Onderzoeksrapport “Een Onmenselijke Wet: Getuigenissen van schade en leed veroorzaakt door de voorwaarden in de wet op de wijziging van geslachtsregistratie in Nederland 1985-2014”"
  },
  "nl-ontwikkelingen-op-het-gebied-van-lichaamsmateria-2025p12811": {

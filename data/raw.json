@@ -4072,18 +4072,29 @@
       "sha256": "7cb4713d498bc539d4f9193cfce01c202ba52dffed74f21b9a8657de4be0e4be"
     },
     "2026-11-19": {
-      "bytes": 12965002,
+      "bytes": 16508264,
       "feeds": [
+        "attendance",
         "au-rollcalls",
+        "member-intel",
+        "member-service",
+        "nl-agenda",
+        "nl-chamber",
+        "nl-courts",
+        "nl-eerstekamer",
+        "nl-govdocs",
+        "nl-ministers",
+        "nl-petitions",
+        "nl-rollcalls",
         "us-division-brief",
         "us-record",
         "us-senate-record"
       ],
-      "files": 1549,
-      "parts": 2,
+      "files": 1599,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-11-19T01:36:15Z",
-      "sha256": "d25b884d1f57ea68f6b1311dd433e7823fd98c73979799b65a01379e85ec8fe3"
+      "published_utc": "2026-11-19T03:23:47Z",
+      "sha256": "eb93f1e8297b7daf6fa5f1b4220538932a626bd3cbe64e3c21e071bccadd4652"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
