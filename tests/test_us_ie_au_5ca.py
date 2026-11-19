@@ -149,6 +149,15 @@ class USTests(unittest.TestCase):
                                                  today="2026-10-09")
         return {r["person_id"]: r for r in rows}, divisions, latest
 
+    def test_a_roll_call_on_no_bill(self):
+        # 19 November 2026: a backfilled vote with no bill_key and no
+        # amendment author crashed the US profiles and vote page at deploy.
+        self.assertEqual(us5.bill_label(None), "")
+        conn = us_conn()
+        conn.execute("UPDATE us_divisions SET bill_key = NULL, amendment_author = NULL")
+        rows, divisions, _ = us5.build_rows(conn, 1, "house", US_ENTRIES, US_BILLS, today="2026-10-09")
+        self.assertTrue(rows)
+
     def test_drafts_place_nobody(self):
         rows, _, latest = self.rows()
         self.assertTrue(all(r["column"] == "0" for r in rows.values()))

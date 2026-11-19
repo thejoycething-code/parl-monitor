@@ -101,8 +101,8 @@ def listed(d, area, entries, bill_entries=None, automatic=None):
 def bill_label(key):
     """'119/hr/21' -> 'H.R. 21'."""
     try:
-        _c, kind, num = key.split("/")
-    except ValueError:
+        _c, kind, num = (key or "").split("/")
+    except ValueError:          # no bill (a quorum call, a nomination): no label
         return key or ""
     names = {"hr": "H.R.", "s": "S.", "hres": "H.Res.", "sres": "S.Res.", "hjres": "H.J.Res.",
              "sjres": "S.J.Res.", "hconres": "H.Con.Res.", "sconres": "S.Con.Res."}
@@ -143,7 +143,7 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
 
     for d in divisions:
         entry = entries.get(d["division_key"])
-        what = d["amendment_author"] or bill_label(d["bill_key"])
+        what = d["amendment_author"] or bill_label(d["bill_key"]) or d.get("legis_num") or "roll call {0}".format(d["roll"])
         base = "{0} {1} {2}: {3} ({4} {5}-{6})".format(
             (d["date"] or "?")[:10], what, r5.clip(d["question"], 50),
             r5.clip(d["amendment_text"] or d["description"], 90), r5.clip(d["result"], 30),
