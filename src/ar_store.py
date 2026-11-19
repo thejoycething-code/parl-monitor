@@ -131,6 +131,22 @@ SCHEMA = (
         payload      TEXT,               -- JSON
         read_on      TEXT
     )""",
+    # Congress in the news (19 November 2026, tools/ar_news.py): Parlamentario.com's
+    # RSS while the Cámara's hosts are down. Headline, link, date, categories and
+    # the feed's short summary only (the site's terms, clause 12(b)).
+    """CREATE TABLE IF NOT EXISTS ar_news (
+        url          TEXT PRIMARY KEY,
+        date         TEXT,               -- ISO date in Buenos Aires
+        title        TEXT,
+        summary      TEXT,               -- the feed's description, at most 400 characters
+        categories   TEXT,               -- JSON list, the site's own ('Diputados', 'Comisiones')
+        source       TEXT,               -- 'Parlamentario.com'
+        areas        TEXT,               -- JSON list
+        matched_terms TEXT,              -- JSON list
+        tier         INTEGER,
+        first_seen   TEXT,
+        last_seen    TEXT
+    )""",
 )
 
 # Parity package 6 (21 October 2026): the top court's rulings on our ground,
@@ -139,7 +155,8 @@ from src import courts as _courts  # noqa: E402
 
 SCHEMA = SCHEMA + _courts.schema("ar")
 
-TABLES = ("ar_members", "ar_bills", "ar_divisions", "ar_votes", "ar_reads", "ar_rulings")
+TABLES = ("ar_members", "ar_bills", "ar_divisions", "ar_votes", "ar_reads", "ar_rulings",
+          "ar_news")
 
 
 def ensure_schema(conn):

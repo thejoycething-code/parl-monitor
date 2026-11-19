@@ -430,6 +430,34 @@ def provincial_section(conn, since, until, wl, config_dir=None):
     return out
 
 
+MAX_NEWS = 15
+
+
+def news_section(conn, since, until):
+    """Congress in the news (19 November 2026, tools/ar_news.py): the
+    Parlamentario.com headlines the filter matched, newest first, as a
+    headline and a link only (the site's terms). [] when there are none, so a
+    quiet week adds nothing."""
+    got = ce.rows(conn, "SELECT url, date, title, categories, areas FROM ar_news "
+                        "WHERE date > ? AND date <= ? AND areas IS NOT NULL AND areas <> '[]' "
+                        "ORDER BY date DESC, title", (since, until))
+    if not got:
+        return []
+    out = ["## Congress in the news", "",
+           "Headlines on our ground from Parlamentario.com, a parliamentary news site, while "
+           "the Cámara de Diputados' own sites are down; the article is the source, not this "
+           "line.", ""]
+    for r in got[:MAX_NEWS]:
+        cats = ", ".join(json.loads(r["categories"] or "[]")[:3])
+        out.append("- {0} · {1}{2} · [{3}]({4})".format(
+            ce.short_date(r["date"]), ce.area_text(json.loads(r["areas"])),
+            " · " + cats if cats else "", ce.clip(ce.clean(r["title"]), 200), r["url"]))
+    if len(got) > MAX_NEWS:
+        out.append("- _And {0} more; in the store._".format(len(got) - MAX_NEWS))
+    out.append("")
+    return out
+
+
 def _window(today, text=None, directory=None):
     """The edition's window, read back off its subtitle ('covering 3 October
     2026 to 9 October 2026') so the section matches the national sections;
@@ -450,8 +478,11 @@ def post_render(conn, country, today, text, wl):
     2026), before the Watchlist (or at the end of a quiet week). The
     provincial section is left out while the store has no provincial table."""
     parts = ["\n".join(lapse_section(conn, today, wl))]
+    since, until = _window(today, text)
+    news = news_section(conn, since, until)
+    if news:
+        parts.append("\n".join(news))
     if ce.rows(conn, "SELECT 1 FROM sqlite_master WHERE name='arp_reads'"):
-        since, until = _window(today, text)
         parts.append("\n".join(provincial_section(conn, since, until, wl)))
     section = "\n".join(parts)
     marker = "\n## Watchlist\n"
