@@ -86,6 +86,11 @@ def tracked(site_dir):
     """The set of absolute paths under site_dir that git tracks, or None when
     git cannot say (then only the profile folders are shared, as before)."""
     import subprocess
+    # Real paths on both sides (19 November 2026): on the Mini the runner's
+    # folders are symlinks to the SSD, and macOS's temporary folder is
+    # /var -> /private/var, so git's top level and the site's own path
+    # differed, ls-files refused the path, and nothing was shared.
+    site_dir = os.path.realpath(site_dir)
     try:
         top = subprocess.run(["git", "-C", site_dir, "rev-parse", "--show-toplevel"], capture_output=True,
                              text=True, timeout=60, check=True).stdout.strip()
@@ -93,6 +98,7 @@ def tracked(site_dir):
                              capture_output=True, text=True, timeout=120, check=True).stdout
     except Exception:                                       # noqa: BLE001
         return None
+    top = os.path.realpath(top)
     return {os.path.normpath(os.path.join(top, p)) for p in out.split("\0") if p}
 
 
@@ -109,7 +115,7 @@ def _pages(site_dir, dirs=SHARED_DIRS, keep_inline=None):
             continue
         for n in sorted(files):
             path = os.path.join(base, n)
-            if n.endswith(".html") and not (whole and os.path.normpath(os.path.abspath(path)) in keep_inline):
+            if n.endswith(".html") and not (whole and os.path.realpath(path) in keep_inline):
                 pages.append(path)
     return pages
 
