@@ -414,3 +414,35 @@ class RawPushNeverSkipsStoreTests(unittest.TestCase):
                         and "tools/db_state.py --push" in lines[i + 1]):
                     bad.append("{0}:{1}".format(os.path.basename(path), i + 1))
         self.assertEqual(bad, [])
+
+
+class DeployRawPushTests(unittest.TestCase):
+    """The deploy publishes the raw archive only when its build wrote raw files
+    (19 November 2026: it re-sent four unchanged day folders, about 1 GB, every run)."""
+
+    def _run(self, write):
+        import subprocess
+        import tempfile
+        src = open(os.path.join(ROOT, "jobs", "deploy-tracker.sh"), encoding="utf-8").read()
+        mark = src[src.index('RAW_MARK="$WORK/raw-pulled"'):src.index("\n", src.index('touch "$RAW_MARK"')) + 1]
+        push = src[src.index('if [ -n "$(find data/raw'):src.index("\nfi\n", src.index('if [ -n "$(find data/raw')) + 4]
+        push = push.replace("t python3 tools/raw_state.py --push || exit 1", "echo PUSHED")
+        with tempfile.TemporaryDirectory() as d:
+            os.makedirs(os.path.join(d, "data", "raw", "2026-11-19"))
+            old = os.path.join(d, "data", "raw", "2026-11-19", "old.json.gz")
+            open(old, "w").close()
+            os.utime(old, (1, 1))
+            script = os.path.join(d, "s.sh")
+            body = 'WORK="{0}"\ncd "{0}"\n{1}sleep 1\n{2}{3}'.format(
+                d, mark, "touch data/raw/2026-11-19/new.json.gz\n" if write else "", push)
+            with open(script, "w", encoding="utf-8") as h:
+                h.write(body)
+            return subprocess.run(["bash", script], capture_output=True, text=True).stdout
+
+    def test_no_raw_files_written_no_push(self):
+        out = self._run(False)
+        self.assertNotIn("PUSHED", out)
+        self.assertIn("nothing to publish", out)
+
+    def test_a_raw_file_written_is_pushed(self):
+        self.assertIn("PUSHED", self._run(True))
