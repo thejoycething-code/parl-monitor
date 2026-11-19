@@ -118,6 +118,17 @@ class CollectTests(unittest.TestCase):
         self.assertEqual(edition.news_section(self.conn, "2026-11-12", "2026-11-19"), [])
 
 
+class SchemaTests(unittest.TestCase):
+    def test_a_store_from_the_first_create_gains_title_areas(self):
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE ar_news (url TEXT PRIMARY KEY, date TEXT, title TEXT, summary TEXT, "
+                     "categories TEXT, source TEXT, areas TEXT, matched_terms TEXT, tier INTEGER, "
+                     "first_seen TEXT, last_seen TEXT)")
+        ar_store.ensure_schema(conn)
+        ar_store.ensure_schema(conn)
+        self.assertIn("title_areas", {r[1] for r in conn.execute("PRAGMA table_info(ar_news)")})
+
+
 class WiringTests(unittest.TestCase):
     def test_in_the_weekly_and_the_store(self):
         job = open(os.path.join(ROOT, "jobs", "ar-weekly.sh"), encoding="utf-8").read()

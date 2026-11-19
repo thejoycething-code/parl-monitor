@@ -163,6 +163,10 @@ TABLES = ("ar_members", "ar_bills", "ar_divisions", "ar_votes", "ar_reads", "ar_
 def ensure_schema(conn):
     for stmt in SCHEMA:
         conn.execute(stmt)
+    # A store that made ar_news from #782's first CREATE (19 November 2026).
+    have = {r[1] for r in conn.execute("PRAGMA table_info(ar_news)")}
+    if "title_areas" not in have:
+        conn.execute("ALTER TABLE ar_news ADD COLUMN title_areas TEXT")
     conn.commit()
     return conn
 
