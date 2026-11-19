@@ -86,6 +86,17 @@ class HalfStageTests(unittest.TestCase):
         self.assertIn("python3 tools/db_state.py --pull", calls)
         self.assertEqual(os.listdir(self.stage), [])
 
+    def test_failed_looks_are_logged_and_the_wait_ends_before_the_job_clock(self):
+        """19 November 2026: every status look failed silently until the job's
+        6,000 s timeout killed it, 51 minutes after GitHub's run had ended,
+        and the staged change was never fetched."""
+        r, calls = self.half(COLLECT_PHASE="collect", COLLECT_STAGE=self.stage,
+                             GH_FAIL_VIEWS="1000", JOB_TIMEOUT="600")
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertIn("status look 1 failed: HTTP 403", r.stdout)
+        self.assertIn("of the job's clock left; fetching what it staged", r.stdout)
+        self.assertIn("20261114T010000Z-ab12.json", os.listdir(self.stage))
+
 
 if __name__ == "__main__":
     unittest.main()
