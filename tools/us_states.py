@@ -665,11 +665,17 @@ def merge_into(conn, bill_id, b, res, today):
                  "url=COALESCE(url, ?), last_seen=? WHERE bill_id=?",
                  (intro, latest, latest_at, lower, upper, law, veto, uss.dumps(areas), b.get("url"),
                   today, bill_id))
-    stored = {(d, ch) for d, ch in conn.execute(
-        "SELECT date, chamber FROM uss_votes WHERE bill_id=?", (bill_id,))}
+    # A vote another source already holds (same day, same chamber) is not
+    # stored twice. Two roll calls of the SAME source on one day (an
+    # amendment and the passage: Arkansas, 19 November 2026) are both kept.
+    stored = conn.execute("SELECT date, chamber, vote_id FROM uss_votes WHERE bill_id=?",
+                          (bill_id,)).fetchall()
     host = dict(b, id=bill_id)
     for v in b["votes"]:
-        if (v["date"], v["chamber"]) in stored and not conn.execute(
+        mine = v["id"].split(":")[0] + ":" if ":" in v["id"] else v["id"]
+        other = any(d == v["date"] and ch == v["chamber"] and not vid.startswith(mine)
+                    for d, ch, vid in stored)
+        if other and not conn.execute(
                 "SELECT 1 FROM uss_votes WHERE vote_id=?", (v["id"],)).fetchone():
             continue
         store_vote(conn, host, v, today)
