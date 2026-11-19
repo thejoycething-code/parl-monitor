@@ -22,9 +22,12 @@ is "tangential, background only") or a human put it on
 config/watchlist-us-states.yaml. Never a raw keyword hit (CLAUDE.md), so the
 pages fill in as the free judge reaches the state bills.
 
-NO VERDICT. No state bill has a signed reading of which side a Yes was on,
-so a vote is shown as cast (Yes, No, Abstain), never "with us" or "against
-us", and nobody is placed. Read-only on the store. No fetch, no AI call.
+VERDICTS (19 November 2026, Chris: "do all four"). A vote is shown as cast
+(Yes, No, Abstain) until its side is read: src/vote_verdicts' "uss" source
+puts the state roll calls on the judge's queue, and a verdict, signed
+(config/uss_stance.yaml) or automatic (marked *), marks each legislator's
+vote with us or against us. Nobody is placed on a 5CA sheet yet. Read-only
+on the store. No fetch, no AI call.
 """
 
 from __future__ import annotations
@@ -79,15 +82,30 @@ def ours(conn, watch=None):
     return out
 
 
+LOBBY = {"yes": "yea", "no": "nay"}
+
+
+def verdicts(conn):
+    """{vote_id: verdict} from src/vote_verdicts ("uss", 19 November 2026):
+    a signed reading in config/uss_stance.yaml, else the judge's automatic
+    verdict; {} on any failure, so the page never fails on it."""
+    try:
+        from src import vote_verdicts as vv
+        return vv.combined(conn, "uss")
+    except Exception:                                       # noqa: BLE001
+        return {}
+
+
 def gather(conn, watch=None):
     """{state: [legislator]} with each legislator's votes and bills on our ground."""
     bills = ours(conn, watch)
+    read = verdicts(conn)
     people = {}
     for pid, state, name, party, chamber, district in conn.execute(
             "SELECT person_id, state, name, party, chamber, district FROM uss_people"):
         people[pid] = {"id": pid, "state": state, "name": name or pid, "party": party or "",
                        "chamber": CHAMBER.get(chamber, chamber or ""), "district": district or "",
-                       "votes": [], "bills": []}
+                       "votes": [], "bills": [], "with": 0, "against": 0}
     for vote_id, bill_id, date, motion, chamber, result in conn.execute(
             "SELECT vote_id, bill_id, date, motion, chamber, result FROM uss_votes"):
         b = bills.get(bill_id)
@@ -97,8 +115,14 @@ def gather(conn, watch=None):
                 "SELECT person_id, option FROM uss_vote_people WHERE vote_id = ? AND person_id IS NOT NULL", (vote_id,)):
             p = people.get(pid)
             if p is not None:
+                v = read.get(vote_id)
+                side = None
+                if v and LOBBY.get(option):
+                    side = "with" if LOBBY[option] == ("yea" if v["side"] == "yes" else "nay") else "against"
+                    side += "*" if v.get("automatic") else ""
+                    p["with" if side.startswith("with") else "against"] += 1
                 p["votes"].append(((date or "")[:10], OPTION.get(option, option or ""), b,
-                                   _clip(motion, 80), CHAMBER.get(chamber, chamber or ""), result or ""))
+                                   _clip(motion, 80), CHAMBER.get(chamber, chamber or ""), result or "", side))
     for bill_id, pid, primary, kind in conn.execute(
             "SELECT bill_id, person_id, is_primary, classification FROM uss_sponsors WHERE person_id IS NOT NULL"):
         b, p = bills.get(bill_id), people.get(pid)
@@ -123,7 +147,7 @@ CSS = """
 .sl details{border-bottom:1px solid #eef1f5;padding:8px 0}.sl summary{cursor:pointer;display:flex;gap:12px;flex-wrap:wrap;align-items:baseline}
 .sl summary b{min-width:220px}.sl summary span{color:#5b6270;font-size:14px}.sl .n{font:500 12px 'Roboto Mono',monospace;color:#2F6FE0}
 .sl .none summary{cursor:default}.sl ul{margin:8px 0 4px 0;padding-left:18px;font-size:14px;line-height:1.55}
-.sl li small{color:#5b6270}.sl .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px;margin:16px 0}
+.sl li small{color:#5b6270}.sl li .w{color:#1a7f37;font-weight:600}.sl li .a{color:#c62828;font-weight:600}.sl .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px;margin:16px 0}
 .sl .grid a{display:block;padding:10px 12px;border:1px solid #e3e7ee;border-radius:8px;text-decoration:none;color:#20242a}
 .sl .grid a small{display:block;color:#5b6270}.sl .grid span{display:block;padding:10px 12px;color:#9aa1ad}
 """
@@ -146,15 +170,21 @@ def _person(p):
         counts.append("{0} vote{1}".format(len(p["votes"]), "" if len(p["votes"]) == 1 else "s"))
     if p["bills"]:
         counts.append("{0} bill{1}".format(len(p["bills"]), "" if len(p["bills"]) == 1 else "s"))
+    if p.get("with") or p.get("against"):
+        counts.append("{0} with us · {1} against".format(p["with"], p["against"]))
     head = "<summary><b>{0}</b><span>{1}</span><span class=\"n\">{2}</span></summary>".format(
         e(p["name"]), e(" · ".join(bits)), e(" · ".join(counts) or "nothing on our issues yet"))
     if not counts:
         return '<details class="none">' + head + "</details>"
     lis = ""
-    for date, word, b, motion, chamber, result in p["votes"][:SHOWN]:
-        lis += '<li>{0}: <b>{1}</b> on <a href="{2}" target="_blank" rel="noopener">{3}</a> · {4} <small>({5}{6})</small></li>'.format(
+    for date, word, b, motion, chamber, result, side in p["votes"][:SHOWN]:
+        mark = ""
+        if side:
+            mark = ' <span class="{0}">{1}</span>'.format("w" if side.startswith("with") else "a",
+                                                         e(("with us" if side.startswith("with") else "against us") + ("*" if side.endswith("*") else "")))
+        lis += '<li>{0}: <b>{1}</b>{7} on <a href="{2}" target="_blank" rel="noopener">{3}</a> · {4} <small>({5}{6})</small></li>'.format(
             e(_day(date)), e(word), e(b["url"] or "#"), e(b["id"]), e(b["title"]), e(motion),
-            ", " + e(result) if result and result.lower()[:4] not in (motion or "").lower() else "")
+            ", " + e(result) if result and result.lower()[:4] not in (motion or "").lower() else "", mark)
     for kind, b in p["bills"][:SHOWN]:
         lis += '<li>{0} <a href="{1}" target="_blank" rel="noopener">{2}</a> · {3}</li>'.format(
             e(kind), e(b["url"] or "#"), e(b["id"]), e(b["title"]))
@@ -165,8 +195,9 @@ def _person(p):
 
 
 NOTE = ("Votes and bills on bills our judge scored as squarely on our issues (or that we watch by hand), from Open "
-        "States. A vote is shown as cast: no state bill has a signed reading of which side was ours yet, so there "
-        "is no with-us or against-us verdict and nobody is placed on a 5CA sheet.")
+        "States. A vote carries a with-us or against-us mark only once its side has been read: marked * where the "
+        "judge read it (automatic, not signed off), plain where a reading is signed; the rest are shown as cast. "
+        "Nobody is placed on a 5CA sheet yet.")
 
 
 def state_page(st, name, people, today):
@@ -194,9 +225,57 @@ def index_page(by_state, today):
             cells += "<span>{0}<small>not in the store yet</small></span>".format(e(name))
     body = ('<div class="eb">United States · State legislators</div><h1>State legislators</h1>'
             '<p class="note">{0} of 50 legislatures in the store, read {1}. {2}</p>'
-            '<p class="note"><a href="/us/politicians.html">Members of Congress</a></p><div class="grid">{3}</div>').format(
+            '<p class="note"><a href="/us/politicians.html">Members of Congress</a> · <a href="/us/state-readings.html">State vote readings</a></p><div class="grid">{3}</div>').format(
         sum(1 for st in uss.STATES if by_state.get(st)), e(_day(str(today))), e(NOTE), cells)
     return _shell("State legislators · United States · CitizenGO staff", body)
+
+
+READINGS = "us/state-readings.html"
+
+
+def readings_page(conn, today, watch=None):
+    """The state roll calls whose side has been read, in plain English, for
+    Chris to sign or change (19 November 2026: he signs on a plain page, not
+    in YAML). An automatic verdict counts on the state pages, marked *, until
+    he signs or amends it; a signed one goes in config/uss_stance.yaml."""
+    from src import us_states_store as uss
+    bills, read = ours(conn, watch), verdicts(conn)
+    rows = []
+    for vote_id, bill_id, state, date, motion, chamber, result, yes, no in conn.execute(
+            "SELECT vote_id, bill_id, state, date, motion, chamber, result, yes, no FROM uss_votes"):
+        v, b = read.get(vote_id), bills.get(bill_id)
+        if v and b:
+            rows.append((uss.STATES.get(state, state.upper()), (date or "")[:10], b, motion, chamber, result, yes, no, v, vote_id))
+    rows.sort(key=lambda r: (r[0], r[1]), reverse=False)
+    pending = 0
+    try:
+        from src import vote_verdicts as vv
+        pending = len(vv.pending(conn, ["uss"]))
+    except Exception:                                       # noqa: BLE001
+        pending = 0
+    body = ('<div class="eb">United States · State legislators</div><h1>State vote readings</h1>'
+            '<p class="note">Each state roll call on our issues whose side has been read, {0} in all, read {1}. '
+            '"Ours" is the side CitizenGO was on. A reading marked <b>automatic</b> is the judge\'s, counted on the '
+            'state pages with a *, until it is signed or changed; tell Claude in the project which to sign or change '
+            '(by the code at the end of the row). {2} more on our ground wait for the judge.</p>'
+            '<p class="note"><a href="/us/{3}.html">State legislators</a></p>').format(
+        len(rows), e(_day(str(today))), pending, FOLDER)
+    last = None
+    for state, date, b, motion, chamber, result, yes, no, v, vote_id in rows:
+        if state != last:
+            body += "<h2>{0}</h2>".format(e(state))
+            last = state
+        ours_word = "Yes" if v["side"] == "yes" else "No"
+        body += ('<details><summary><b>{0} · {1}</b><span>{2} · {3}, {4} ({5}-{6})</span><span class="n">ours: {7} · {8}</span></summary>'
+                 '<ul><li>{9}</li><li>Why: {10}</li><li><small>Code {11}</small></li></ul></details>').format(
+            e(b["id"]), e(b["title"]), e(_day(date)), e(CHAMBER.get(chamber, chamber or "")), e(motion or "vote"),
+            e(yes if yes is not None else "?"), e(no if no is not None else "?"), ours_word,
+            "automatic, {0}".format(e(v.get("confidence") or "")) if v.get("automatic") else "signed",
+            '<a href="{0}" target="_blank" rel="noopener">The bill</a>'.format(e(b["url"])) if b.get("url") else "No link to the bill",
+            e(v.get("reason") or ""), e(vote_id))
+    if not rows:
+        body += '<p class="note">No state roll call has been read yet.</p>'
+    return _shell("State vote readings · United States · CitizenGO staff", body)
 
 
 def write(site_dir, conn, today):
@@ -216,4 +295,6 @@ def write(site_dir, conn, today):
     rel = "us/{0}.html".format(FOLDER)
     with open(os.path.join(site_dir, rel), "w", encoding="utf-8") as h:
         h.write(home_page.wrap(index_page(by_state, today), rel))
+    with open(os.path.join(site_dir, READINGS), "w", encoding="utf-8") as h:
+        h.write(home_page.wrap(readings_page(conn, today), READINGS))
     return done

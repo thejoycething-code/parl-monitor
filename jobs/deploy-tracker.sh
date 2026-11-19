@@ -366,6 +366,9 @@ case "${VERCEL_API_DEPLOY:-0}" in
     archive_deploy ;;
 esac
 grep -E "Production" "$WORK/deploy.log" | tail -1 || echo "deployed (see log)"
+# The vote pages' data back inline (tools/wrap_site.py share_data, 19 November
+# 2026): what this job commits is each page whole, as built.
+t python3 tools/wrap_site.py --inline-data partner_site || exit 1
 
 # A division payload fetched for a newly configured id lands here.
 if [ -n "$(find data/raw -type f -newer "$RAW_MARK" -print -quit 2>/dev/null)" ]; then

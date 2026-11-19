@@ -38,8 +38,18 @@ def main(argv=None):
         # entirely and fix all links"; src/country_pages.retire_member_pages,
         # tools/wrap_site.fix_member_links). A country whose profiles failed
         # keeps its old pages.
+        # Canada's provincial and territorial legislators on the same design
+        # (src/prov_politicians.py, 19 November 2026); their old pages go too.
+        also = ()
+        try:
+            from src import prov_politicians
+            provs = prov_politicians.write(site, conn, datetime.date.today(), moved=moved)
+            print("provincial politicians: " + ", ".join("{0} {1}".format(n, k) for k, n in provs.items()))
+            also = tuple("/ca/members/{0}/".format(p) for p in provs) + (("/ca/members/provinces.html",) if provs else ())
+        except Exception as exc:                            # noqa: BLE001
+            print("[gap] provincial politicians not built ({0}); their old pages stay".format(exc))
         from src import country_pages
-        removed, mapped = country_pages.retire_member_pages(site, moved, {k.split("/")[0] for k in done})
+        removed, mapped = country_pages.retire_member_pages(site, moved, {k.split("/")[0] for k in done}, also=also)
         print("old member pages: {0} removed, {1} pointed at a Politician Profile".format(removed, mapped))
     except Exception as exc:                                # noqa: BLE001
         print("[gap] country politicians not built ({0}); the editions keep their Member profiles".format(exc))

@@ -72,5 +72,31 @@ class Pages(unittest.TestCase):
         self.assertIn("1 of 50 legislatures", index)
 
 
+class Verdicts(unittest.TestCase):
+    def test_a_judged_vote_is_marked_and_counted(self):
+        from src import vote_verdicts as vv
+        conn = store()
+        conn.execute("UPDATE uss_votes SET positions_ok = 1, yes = 0, no = 1")
+        vv.ensure_table(conn)
+        vv.write_judged(conn, "uss", "v1", "no", "high", 3, "A No kept the ban on gender transition for minors.", TODAY, 1)
+        got = {p["id"]: p for p in sl.gather(conn, WATCH)["az"]}
+        self.assertEqual((got["p1"]["with"], got["p1"]["against"]), (1, 0))
+        self.assertEqual(got["p1"]["votes"][0][6], "with*")
+        page = sl.state_page("az", "Arizona", sl.gather(conn, WATCH)["az"], TODAY)
+        self.assertIn('<b>No</b> <span class="w">with us*</span> on', page)
+        self.assertIn("1 with us · 0 against", page)
+        readings = sl.readings_page(conn, TODAY, WATCH)
+        self.assertIn("SB 1095", readings)
+        self.assertIn("ours: No · automatic, high", readings)
+        self.assertIn("A No kept the ban", readings)
+        self.assertIn("Code v1", readings)
+
+    def test_only_judged_bills_reach_the_queue(self):
+        from src import vote_verdicts as vv
+        conn = store()
+        conn.execute("UPDATE uss_votes SET positions_ok = 1, yes = 0, no = 1")
+        self.assertEqual([i["row"]["key"] for i in vv.pending(conn, ["uss"])], ["v1"])
+
+
 if __name__ == "__main__":
     unittest.main()

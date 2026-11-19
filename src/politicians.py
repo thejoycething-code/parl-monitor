@@ -1136,6 +1136,17 @@ def profile_page(person, ch, vdb=None):
         " · {0}".format(len(person["said"])) if person["said"] else "",
         said or '<p class="pp-empty">No quote from a debate pack yet.</p>',
         _loyalty_card(person, ch), _committees_card(person, ch), _interests_card(person, ch))
+    if person.get("archive"):
+        # A former member no vote page shows (src/country_politicians.py,
+        # 19 November 2026): their record as the weekly wrote it.
+        overview = ('<section data-pane="overview"><div class="pp-two"><div><div class="pp-panel pp-rec"><h3>Their record on our issues</h3>{0}'
+                    '<p class="pp-note">A former member: written by the weekly from the store and the parliament\'s own lists. '
+                    'Their votes are not on the chamber\'s vote page, so the Votes tab is empty.</p></div></div>'
+                    '<div>{1}{2}</div></div></section>').format(person["archive"], _committees_card(person, ch), _interests_card(person, ch))
+    if person.get("placement"):
+        # The provincial sheets' placements as the weekly wrote them (src/prov_politicians.py).
+        overview = overview.replace('<div class="pp-two"><div>', '<div class="pp-two"><div><div class="pp-panel pp-rec"><h3>5CA placement</h3>{0}'
+                                    '<p class="pp-note">From the provincial 5CA sheets.</p></div>'.format(person["placement"]), 1)
     counts = {k: len((person["events"] or {}).get(k) or []) for k, _l in EVENT_KINDS}
     kinds = [(k, label) for k, label in EVENT_KINDS
              if not (k == "edm" and ch["slug"] != "mps") and k not in OPT_IN_KINDS]      # EDMs are the Commons' alone

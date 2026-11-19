@@ -3,6 +3,7 @@ entirely and fix all links", "Port 3 sections, then remove"):
 src/country_politicians.record_html, src/country_pages.retire_member_pages,
 tools/wrap_site.fix_member_links. No store, no network."""
 
+import datetime
 import json
 import os
 import shutil
@@ -113,6 +114,34 @@ class Retire(unittest.TestCase):
         self.assertEqual(country_pages.retire_member_pages(self.site, {}, set(), directory=os.path.dirname(self.profiles))[0], 0)
         self.assertEqual(len(os.listdir(os.path.join(self.site, "fr", "members"))), 3)
         self.assertEqual(wrap_site.fix_member_links(self.site), 0)
+
+
+class FormerMembers(unittest.TestCase):
+    """A member with an old profile whom no vote page shows still gets a page
+    (19 November 2026, Chris: "do all four")."""
+
+    def test_a_former_member_gets_a_page_with_their_record(self):
+        from unittest import mock
+        from tests.test_country_politicians import store
+        top = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, top, True)
+        os.makedirs(os.path.join(top, "profiles", "ca"))
+        with open(os.path.join(top, "profiles", "ca", "gone-member-1.md"), "w", encoding="utf-8") as h:
+            h.write("# Gone Member\n\n- **Source id:** `1`\n\n## Votes on our ground (2)\n\n- 7 Oct 2026: C-218, Yea, with us. "
+                    "See [the index](index.md).\n\n## Party history\n\n- Liberal: 2015 to 2025\n")
+        site = os.path.join(top, "site")
+        os.makedirs(site)
+        cpol._OLD.clear()
+        self.addCleanup(cpol._OLD.clear)
+        moved = {}
+        with mock.patch.object(cpol, "PROFILES_DIR", os.path.join(top, "profiles")):
+            cpol.write(site, store(), datetime.date(2026, 11, 8), only=("ca",), moved=moved)
+        self.assertIn("/ca/members/gone-member-1.html", moved)
+        page = politicians.read_page(os.path.join(site, moved["/ca/members/gone-member-1.html"].lstrip("/")))
+        self.assertIn("Their record on our issues", page)
+        self.assertIn("C-218, Yea, with us", page)
+        self.assertIn("See the index.", page)                           # the old relative link is text now
+        self.assertNotIn("Gone Member", open(os.path.join(site, "ca", "politicians.html"), encoding="utf-8").read())
 
 
 if __name__ == "__main__":
