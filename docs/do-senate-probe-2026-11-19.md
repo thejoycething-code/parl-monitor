@@ -6,7 +6,7 @@ UA `parl-monitor/1.0 (CitizenGO parliamentary monitor)`, 2 s between requests.
 `www.senadord.gob.do` was not contacted at all (it blocks AI crawlers and asks
 for a 120 s crawl delay).
 
-Fixtures: `tests/fixtures/do/senate/` (PDF, `pdftotext -layout` .txt, DSpace
+Fixtures: `tests/fixtures/do/senate/` (`pdftotext -layout` .txt; the PDFs were dropped from the PR to keep the repo small, DSpace
 item JSON and bitstream JSON for each acta, plus the list of acta collections).
 
 | File stem | Acta | Sitting | Why it is here |

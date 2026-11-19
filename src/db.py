@@ -2659,6 +2659,7 @@ TABLES = (
     "do_sessions",
     "do_divisions",
     "do_votes",
+    "do_senate_actas",           # 19 November 2026: Senate actas read (tools/do_senate_actas.py)
     # El Salvador's Asamblea Legislativa (tools/sv_rollcalls.py), created by
     # src/sv_store.ensure_schema -- declared from day one.
     "sv_members",
