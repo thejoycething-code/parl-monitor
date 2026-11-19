@@ -3991,7 +3991,7 @@
       "sha256": "064300848d89f545c2caa1b4b04639bdd723991c10fd9fd5cc4509255523f15a"
     },
     "2026-11-18": {
-      "bytes": 143316086,
+      "bytes": 187827460,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -4065,11 +4065,22 @@
         "us-senate-record",
         "whatson"
       ],
-      "files": 14969,
-      "parts": 5,
+      "files": 19436,
+      "parts": 6,
       "published_by": "local",
-      "published_utc": "2026-11-18T22:23:22Z",
-      "sha256": "1fb3d4a44953a4409709de6f25bfe0be4b1459487530fb5c9c4b51688f5c98d0"
+      "published_utc": "2026-11-19T00:55:28Z",
+      "sha256": "7cb4713d498bc539d4f9193cfce01c202ba52dffed74f21b9a8657de4be0e4be"
+    },
+    "2026-11-19": {
+      "bytes": 12095128,
+      "feeds": [
+        "us-record",
+        "us-senate-record"
+      ],
+      "files": 1520,
+      "published_by": "local",
+      "published_utc": "2026-11-19T00:55:28Z",
+      "sha256": "8e07162a6a86cf7d8f8ee6f564a5107c72e1a7c390fc63b8aeed9e607ea30ba4"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
