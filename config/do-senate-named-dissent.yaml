@@ -1,0 +1,22 @@
+# Dominican Senate: the not-yes voters of a PROVEN acta vote, named by
+# another source (tools/do_senate_actas.py, 19 November 2026). The acta
+# gives only "X votos a favor, Y senadores presentes"; when a source names
+# exactly the Y - X others, everyone else present voted yes.
+#
+# position: "NO" (quoted: YAML reads a bare NO as false) when the source says they voted against; NOT_YES when it
+# only says they did not vote yes. A row whose names do not fit the count
+# or the senators present is ignored and recorded as a gap.
+#
+# Every row needs Chris's sign-off and a source. Party-bloc rows (the
+# source names a party, and exactly that party's senators were present)
+# say so in `basis`.
+
+- acta: 127
+  vote: 2
+  date: 2026-07-22
+  iniciativa: 01717-2026
+  subject: Código Penal (Ley 74-25) modifications, second discussion (final)
+  names: [Omar Leonel Fernández Domínguez, Félix Ramón Bautista Rosario, Eduard Alexis Espiritusanto Castillo]
+  position: "NO"
+  basis: "party bloc: Acento says the three against were Fuerza del Pueblo; FP's three senators were all present"
+  source: https://acento.com.do/actualidad/senado-aprueba-sin-nuevas-reformas-el-codigo-penal-y-lo-envia-al-ejecutivo-9724251.html

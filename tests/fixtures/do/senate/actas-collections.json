@@ -1,0 +1,386 @@
+[
+ {
+  "uuid": "4af5c289-7f1c-4999-af08-262bff3ad697",
+  "name": "1844-1861 Libros de Actas"
+ },
+ {
+  "uuid": "411de52a-1bf5-4ef6-9178-65f30123645a",
+  "name": "1924-1988 Libros de Actas"
+ },
+ {
+  "uuid": "b48e8d15-c6af-4f8c-91da-43963e8c6e51",
+  "name": "1992 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "9949aa44-26f2-4b82-b7fd-65ca259a56ee",
+  "name": "1993 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "e6072906-4f8b-4110-ade9-8adaa53169cb",
+  "name": "1994 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "7996f838-23da-493b-bcbc-f8bf752b1c12",
+  "name": "1995 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "e9290475-e955-4bd5-b73b-bdc8f8812c09",
+  "name": "1996 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "15c60319-dc64-4af8-a85c-8bdfed538ddc",
+  "name": "1996 Segunda Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "51b5abd1-ee2d-4bf3-8a0c-449fca41e44b",
+  "name": "1996 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "c7359ccd-0d4b-431e-b35a-99e781918c6e",
+  "name": "1997 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "3a02b61c-ec78-44b8-9e06-8a856605def7",
+  "name": "1997 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "701e3b56-3978-44e9-baa3-fedeade44412",
+  "name": "1998 Primera Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "0f0a748a-13ea-488b-b681-d77181f8de3c",
+  "name": "1998 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "dfb1fe99-7590-440d-b00f-a65fda4819e3",
+  "name": "1998 Segunda Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "27f833f2-1f76-4ddb-b7cb-ea6f7c520bd6",
+  "name": "1998 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "4e7c3eed-1778-49e0-92af-3290e24378d1",
+  "name": "1999 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "0c6ea8aa-6820-4ef7-9bd2-aa2019120cb8",
+  "name": "1999 Segunda Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "5575ba7a-1dbc-42ab-acc0-811318dad205",
+  "name": "1999 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "d69e5c2a-7ad1-4652-ae4b-1d53594342ec",
+  "name": "2000 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "da946555-5c37-4673-9732-1453fac8ab49",
+  "name": "2000 Segunda Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "4ff1f45f-a254-4cb6-9af5-0f1f71eb3eb6",
+  "name": "2000 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "a6c3bae8-8acd-4d33-8b02-895c0d167fa8",
+  "name": "2001 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "5e5762fa-7895-48b8-be39-6c7017a477ff",
+  "name": "2001 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "e6be9f22-f47f-4410-9d45-80c4b910b911",
+  "name": "2002 Primera Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "2a6cec53-335a-46d1-a0d4-c2052b5341bb",
+  "name": "2002 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "e7993ea0-32c3-4433-89c2-d59b7772990d",
+  "name": "2002 Segunda Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "802e58d3-2a69-4ad3-8793-9ab83117dc47",
+  "name": "2002 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "52f5b629-c8e9-4703-ae1b-736a6855917d",
+  "name": "2003 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "c1e5052a-8c67-4a42-9355-b32b50a306cf",
+  "name": "2003 Segunda Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "ccd0873c-2e14-4404-a755-5102052d153e",
+  "name": "2003 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "dc3df267-e203-4fd9-bc78-948323d4939b",
+  "name": "2004 Primera Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "09dc9fc4-7a20-430f-a6d1-c498829dcd36",
+  "name": "2004 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "b1b2890f-20a9-4659-94e0-22372d4ee16a",
+  "name": "2004 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "43525300-0203-4312-ae40-fd2aa0bafa60",
+  "name": "2005 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "2dfb3970-bbc2-434e-907c-d295fbbfc003",
+  "name": "2005 Segunda Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "4aa298e9-9bd6-4392-a0f2-c8096c3ad117",
+  "name": "2005 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "ec5ca221-8978-4081-b6aa-7cdbcd2544b9",
+  "name": "2006 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "d3d953c4-c08b-456a-9cc5-e250720597f1",
+  "name": "2006 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "7f6c91d1-358c-4a00-a3d9-1ff91d520c2e",
+  "name": "2007 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "c565f2ab-96b3-42b3-8ad9-2394b5887870",
+  "name": "2007 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "9140c9ca-0d02-4d6a-986b-3047731c1bc5",
+  "name": "2008 Primera Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "325727ce-d30e-485b-ac91-df074103ef57",
+  "name": "2008 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "f076579b-8e48-4b73-a8d8-1b98d1949423",
+  "name": "2008 Segunda Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "8e3a65c7-b0be-4dff-815d-6674480ab8e1",
+  "name": "2008 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "d6c49c45-92f5-4ad5-b30d-2175496d772c",
+  "name": "2009 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "c05ac8f6-ede6-4e9e-a110-2595076e5b2d",
+  "name": "2009 Segunda Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "672d7701-51c4-4fdf-86bc-5bbff3bdfe80",
+  "name": "2009 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "4e4b8a25-3faf-4328-9792-35bed24f2cf7",
+  "name": "2010 Primera Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "0bcf4bc3-2adb-48ee-8a19-03199b0f6ac3",
+  "name": "2010 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "1944a884-82d3-428b-836e-6cd8989cf2fc",
+  "name": "2010 Segunda Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "2379ef72-3e56-4dc1-89bd-1b438278def0",
+  "name": "2010 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "d45889f9-ff98-4bac-829c-6b55599107e0",
+  "name": "2011 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "5b5ee996-6281-4147-a2fd-081ff5dc7532",
+  "name": "2011 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "a7cbf040-a824-47c8-a5a9-f67302c0ae1e",
+  "name": "2012 Primera Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "d25bf90a-3690-4687-8544-3b64176ede49",
+  "name": "2012 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "539144ff-caaf-4405-a11e-4ab1398448dc",
+  "name": "2012 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "f8eec3c4-fa6c-4c37-9afd-35e792ed1268",
+  "name": "2013 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "f9d91224-4280-43ca-ad73-ed3e2c199642",
+  "name": "2013 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "7611260c-079d-40e6-a209-d3b5e08024ef",
+  "name": "2014 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "9cce2d8c-7e2d-4fbf-be43-bfb0adf44d41",
+  "name": "2014 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "df4286f1-3a23-4c04-be31-9f4e9037460c",
+  "name": "2015 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "b2896265-a24b-496d-8e12-f1fd29f16cba",
+  "name": "2015 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "4f41a405-bde5-48c1-90ad-0c5dc44d7470",
+  "name": "2016 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "1340ce11-29e9-44fc-8a6a-aa12f19ce62c",
+  "name": "2016 Segunda Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "dbcd6d6d-8470-4bf9-9f6c-da731911a5d7",
+  "name": "2016 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "b5c5fd50-7d57-45e9-98a4-71622bd9743d",
+  "name": "2017 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "18e6bd47-1501-4f3e-a86e-7c7364e2e8f4",
+  "name": "2017 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "5b7d5f59-c461-476f-a0b7-c746831cfcf9",
+  "name": "2018 Primera Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "eb37bd91-4f62-4128-8026-fe79e128e15b",
+  "name": "2018 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "a3884aea-ab08-4ff8-8486-8fc4be3f2477",
+  "name": "2018 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "868f183c-0850-4f6c-83b2-26c92f888981",
+  "name": "2019 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "d5cef2e3-a89a-4adc-972e-02ea55962812",
+  "name": "2019 Segunda Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "c8f08880-688d-44f4-a73d-5465fb010e63",
+  "name": "2019 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "7d15b5b7-7263-4859-93ae-c45a7261c2d7",
+  "name": "2020 Primera Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "dd969a20-d269-4e0e-8590-f303d15b687c",
+  "name": "2020 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "c1ae8694-1ca4-416f-88d7-57810de9245c",
+  "name": "2020 Segunda Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "4373ad9e-1aad-47ad-b6da-c8ffe599ec28",
+  "name": "2020 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "21ee8959-3640-4381-a334-36e2914a932a",
+  "name": "2021 Primera Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "da8fb4cb-c088-480f-b1c2-857894ef8cb1",
+  "name": "2021 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "bb31c82d-475a-4a4f-8add-e5a0cdc3dcb2",
+  "name": "2021 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "01acc8c6-f99d-4cb3-b0a8-e67d07c98728",
+  "name": "2022 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "268dc284-3b94-4ae9-9314-76556c987f07",
+  "name": "2022 Segunda Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "5db7622a-abac-4dbf-bda0-51a920477071",
+  "name": "2022 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "fc8ef812-7c04-4499-a4d6-8a7701142251",
+  "name": "2023 Primera Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "e7266402-bb77-4421-8791-d79e4c5ef597",
+  "name": "2023 Primera Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "6b96039d-0258-47fc-a5c2-0d8a9dfea46b",
+  "name": "2023 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "e51b8c3e-11ef-4e89-b9bb-63a998d2ca16",
+  "name": "2023 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "ae1a6542-a3ec-4fa8-b096-ab3b85aaac16",
+  "name": "2023 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "ae3aa13b-b03d-45d6-9447-4dd55aa0c527",
+  "name": "2023 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "b5b5fec7-dbde-4882-ae25-4302ec90ed4e",
+  "name": "2024 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "aaad18dc-e89b-4615-aa67-2c205dcfbce6",
+  "name": "2024 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "a438f911-ee1e-4b6b-adc4-42d721d78d03",
+  "name": "2025 Primera Legislatura Extraordinaria"
+ },
+ {
+  "uuid": "4b2a6f64-0ff4-476e-9063-8f86104ee996",
+  "name": "2025 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "c381c424-947a-4651-9d34-cbbf2b8a9ed0",
+  "name": "2025 Segunda Legislatura Ordinaria"
+ },
+ {
+  "uuid": "dad1a737-0941-4a90-87a7-6c4eef725a2b",
+  "name": "2026 Primera Legislatura Ordinaria"
+ },
+ {
+  "uuid": "99c91dc7-9f6e-4333-8dad-6720576434cf",
+  "name": "2026 Segunda Legislatura Ordinaria"
+ }
+]

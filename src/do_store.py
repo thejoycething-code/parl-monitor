@@ -122,11 +122,25 @@ SCHEMA = (
         label        TEXT,               -- voto: 'SI', 'No Voto', ...
         PRIMARY KEY (division_key, member_key)
     ) WITHOUT ROWID""",
+    # The Senate's plenary actas read (tools/do_senate_actas.py, 19 November
+    # 2026): one row per DSpace item, with the parsed roll calls and vote
+    # boxes as JSON so a parser change re-resolves offline (--reresolve).
+    """CREATE TABLE IF NOT EXISTS do_senate_actas (
+        item_uuid    TEXT PRIMARY KEY,   -- DSpace item uuid on memoriahistorica.senadord.gob.do
+        acta         TEXT,               -- '127' (number without leading zeros)
+        date         TEXT,               -- ISO date of the sitting
+        name         TEXT,               -- the item's title
+        read_on      TEXT,
+        votes        INTEGER,            -- electronic votes in the acta
+        proven       INTEGER,            -- of which the voters are proven
+        complete     INTEGER,            -- 1: every roll call parsed to its printed count
+        parsed       TEXT                -- JSON: src/do_senate_actas.parse()
+    )""",
     "CREATE INDEX IF NOT EXISTS do_votes_member ON do_votes (member_key)",
     "CREATE INDEX IF NOT EXISTS do_divisions_session ON do_divisions (session_id)",
 )
 
-TABLES = ("do_members", "do_bills", "do_sessions", "do_divisions", "do_votes")
+TABLES = ("do_members", "do_bills", "do_sessions", "do_divisions", "do_votes", "do_senate_actas")
 
 
 def ensure_schema(conn):
