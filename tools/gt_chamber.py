@@ -49,7 +49,11 @@ THE LAYOUT (pypdf text, src/pq_scan.pdf_text; every PDF has a text layer):
 VOTES. The Diario prints each vote's tally only ("- A favor: 104 / - En
 contra: 0 / - Diputados ausentes: 56"), never who voted how and never the
 electronic vote's number: the positions stay those tools/gt_rollcalls.py
-reads from the Congreso's vote pages. Nothing is stored from the tallies.
+reads from the Congreso's vote pages. What the Diario adds is the TEXT voted
+on (the article, the enmienda, the motion, read in full): each vote is a row
+of gt_diario_votes, linked to its gt_divisions row by order and tallies
+(see "the votes" below). Chris, 19 November 2026: "Do what's best and we can
+always rework".
 
 The chair (the presidente, or anyone "en funciones de presidente") and the
 Secretaría are never stored: they call speakers and read texts aloud. A
@@ -85,6 +89,7 @@ from __future__ import annotations
 import argparse
 import glob
 import hashlib
+import json
 import os
 import re
 import sys
@@ -97,7 +102,7 @@ from src import chamber_store as cs  # noqa: E402
 
 CC = "gt"
 CHAMBER = "Congreso de la República"
-READER = "gt-2"     # 19 November 2026: motions, interrupted items, name variants
+READER = "gt-3"     # 19 November 2026: votes and their texts; laws named in a list
 DIR = os.environ.get("GT_DIARIO_DIR") or os.path.expanduser("~/runner/gt-diarios")
 TIPOS = {"so": "Ordinaria", "se": "Extraordinaria", "ss": "Solemne"}
 
@@ -346,6 +351,165 @@ def _motions(out):
     return out
 
 
+# --- laws named in a list ------------------------------------------------------
+# "Este año se han aprobado importantes decretos en materia de salud, como la
+# Ley de atención integral del cáncer y la Ley de trasplante de órganos": a
+# speech on electing the Junta Directiva (22 October 2024) that only NAMES our
+# law among others is not a speech on our ground. A law or decree name in a
+# sentence that names two or more is blanked before classifying (the stored
+# text is untouched); a law named on its own, or the debate on it (its title
+# matches), still counts. Chris, 19 November 2026: "Do what's best and we can
+# always rework".
+_LAW = re.compile(r"\b(?:[Ll]ey|[Dd]ecreto|[Cc][óo]digo)\s+(?:de|del|para|sobre|contra|que|marco|"
+                  r"org[áa]nica|n[úu]mero)\b[^,.;:()]*?(?=\s*,|\s+[ye]\s+(?:la\s+|el\s+)?"
+                  r"(?:[Ll]ey|[Dd]ecreto|[Cc][óo]digo)\b|\.|;|:|\(|$)")
+_SENTENCE = re.compile(r"[^.;]+[.;]?")
+
+
+def mask_listed_laws(text):
+    """`text` with each law named in a list of two or more blanked out."""
+    out = []
+    for sent in _SENTENCE.findall(text or ""):
+        laws = list(_LAW.finditer(sent))
+        if len(laws) >= 2:
+            for m in reversed(laws):
+                sent = sent[:m.start()] + " " * (m.end() - m.start()) + sent[m.end():]
+        out.append(sent)
+    return "".join(out)
+
+
+_TAXES = []
+
+
+def route(text):
+    """cs.reclassify's hook: the same taxonomy, on the masked text."""
+    if not _TAXES:
+        _TAXES.append(cs.load_taxonomies(CC))
+    return _TAXES[0], mask_listed_laws(text)
+
+
+# --- the votes -------------------------------------------------------------------
+# The Secretaría reads each result: "El resultado de la votación es el
+# siguiente: VOTOS - A favor: 99 - En contra: 34 - Diputados ausentes: 27",
+# then the chair "Por lo tanto, habiendo mayoría queda aprobado el artículo 2."
+# What was read and said since the last vote (the article, the enmienda, the
+# motion, in full) is the question's text: the Congreso's vote pages print a
+# one-line title only. Stored in gt_diario_votes, one row per vote in the
+# Diario's order, and linked to gt_divisions by THE ORDER AND THE TALLIES:
+# the session's divisions that day (vote pages, in session and question
+# order) aligned with the Diario's votes as the longest common sequence on
+# equal yes and no counts. A vote with no partner keeps division_key NULL.
+_TALLY = re.compile(
+    r"(?i)resultado\s+de\s+la\s+votaci[óo]n\s+es\s+el\s+siguiente\s*:?\s*(?:VOTOS)?\s*"
+    r"-?\s*A\s+favor\s*:?\s*(\d+)\s*-?\s*En\s+contra\s*:?\s*(\d+)"
+    r"(?:\s*-?\s*(?:Diputad[oa]s\s+)?ausentes\s*:?\s*(\d+))?")
+_OUTCOME = re.compile(r"(?i)\b(?:queda(?:n)?|ha\s+sido|fue)\s+(?:aprobad|rechazad|improbad)[oa]s?\b"
+                      r"[^.]{0,240}|\bno\s+(?:habiendo|alcanz|obtuv)[^.]{0,240}")
+_BOILER = re.compile(
+    r"(?i)[^.]*\b(?:se\s+abre\s+a\s+votaci|[úu]ltimo\s+llamado|se\s+cierra\s+la\s+votaci|"
+    r"llamado\s+a\s+votaci|se\s+entrar[áa]\s+a\s+votar|no\s+habiendo\s+(?:m[áa]s\s+)?discusi|"
+    r"enmienda\s+el\s+tr[áa]mite|continuar\s+con\s+el\s+tr[áa]mite)[^.]*\.?")
+VOTE_TEXT = 20000      # characters kept, from the END (the text just read is nearest)
+
+
+def votes(all_turns):
+    """[{'seq', 'yes', 'no', 'absent', 'outcome', 'debate', 'iniciativas', 'text'}]
+    in the Diario's order."""
+    out, buf = [], []
+    for t in all_turns:
+        label = " ".join(x for x in (t["office"], t["name"]) if x).title()
+        text, at = t["text"], 0
+        for m in _TALLY.finditer(text):
+            _piece(buf, label, text[at:m.start()])
+            after = text[m.end():m.end() + 400]
+            nxt = _TALLY.search(after)
+            o = _OUTCOME.search(after[:nxt.start()] if nxt else after)
+            said = " ".join(buf)
+            if len(said) > VOTE_TEXT:
+                said = "..." + said[-VOTE_TEXT:]
+            out.append({"seq": len(out) + 1, "yes": int(m.group(1)), "no": int(m.group(2)),
+                        "absent": int(m.group(3)) if m.group(3) else None,
+                        "outcome": o.group(0).strip() if o else None, "debate": t["debate"],
+                        "iniciativas": list(t["iniciativas"]), "text": said})
+            at = m.end() + (o.end() if o else 0)
+            buf = []
+        _piece(buf, label, text[at:])
+    return out
+
+
+def _boiler(m):
+    """A short procedural sentence goes; one naming what is voted ("se entrará a
+    votar para la elección de Juan Carlos Rodil Quintana") stays."""
+    sent = m.group(0)
+    if len(sent) > 90 or re.search(r"(?i)\b(?:por\s+el|por\s+la|para\s+la|para\s+el)\b", sent):
+        return sent
+    return " "
+
+
+def _piece(buf, label, words):
+    words = " ".join(_BOILER.sub(_boiler, words).split())
+    if re.search(r"\w{3}", words):
+        buf.append("{0}: {1}".format(label, words))
+
+
+from src.gt_store import DIARIO_VOTES_SCHEMA as VOTE_SCHEMA  # noqa: E402
+
+
+
+def divisions_on(conn, date):
+    """[(division_key, yes, no)] of the day, in session and question order."""
+    try:
+        rows = conn.execute(
+            "SELECT d.division_key, d.yes, d.no, d.session_id, d.number, d.question_id "
+            "FROM gt_divisions d WHERE d.date=?", (date,)).fetchall()
+    except Exception:                                # noqa: BLE001 - no vote tables yet
+        return []
+
+    def num(x):
+        return int(x) if str(x or "").isdigit() else 0
+    rows.sort(key=lambda r: (num(r[3]), r[4] if r[4] is not None else 10 ** 6, num(r[5])))
+    return [(r[0], r[1], r[2]) for r in rows]
+
+
+def align(dvotes, divisions):
+    """{seq: division_key}: the longest common sequence on equal (yes, no)."""
+    a = [(v["yes"], v["no"]) for v in dvotes]
+    b = [(d[1], d[2]) for d in divisions]
+    n, m = len(a), len(b)
+    best = [[0] * (m + 1) for _ in range(n + 1)]
+    for i in range(n - 1, -1, -1):
+        for j in range(m - 1, -1, -1):
+            best[i][j] = (best[i + 1][j + 1] + 1 if a[i] == b[j]
+                          else max(best[i + 1][j], best[i][j + 1]))
+    out, i, j = {}, 0, 0
+    while i < n and j < m:
+        if a[i] == b[j] and best[i][j] == best[i + 1][j + 1] + 1:
+            out[dvotes[i]["seq"]] = divisions[j][0]
+            i, j = i + 1, j + 1
+        elif best[i + 1][j] >= best[i][j + 1]:
+            i += 1
+        else:
+            j += 1
+    return out
+
+
+def store_votes(conn, did, date, dvotes):
+    """Replace the document's Diario votes (rows of THIS reading; the votes
+    proper, gt_votes, are never touched). Returns how many were linked."""
+    conn.execute(VOTE_SCHEMA)
+    links = align(dvotes, divisions_on(conn, date))
+    for v in dvotes:
+        key = links.get(v["seq"])
+        conn.execute(
+            "INSERT OR REPLACE INTO gt_diario_votes (doc_id, seq, date, yes, no, absent, outcome, "
+            "debate, iniciativas, text, division_key, linked_by, reader) "
+            "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+            (did, v["seq"], date, v["yes"], v["no"], v["absent"], v["outcome"], v["debate"],
+             json.dumps(v["iniciativas"]), v["text"], key, "order+tallies" if key else None,
+             READER))
+    return len(links)
+
+
 # --- the speaker ------------------------------------------------------------------
 
 def roster(conn):
@@ -473,7 +637,7 @@ def process(run, f, text, members):
         debate = t["debate"] or debate_name
         if debate not in titles:
             titles[debate] = cs.classify_title(run.taxes, debate)
-        m = cs.classify_speech(run.taxes, t["text"], titles[debate])
+        m = cs.classify_speech(run.taxes, mask_listed_laws(t["text"]), titles[debate])
         if not m:
             continue
         matched += 1
@@ -485,14 +649,24 @@ def process(run, f, text, members):
                     "speaker": who[1] if who else t["name"].title(), "party": None,
                     "role": "member", "person_id": who[0] if who else None,
                     "text": t["text"], "url": None, "title_areas": titles[debate].areas}, m)
+    dvotes = votes(all_turns)
+    linked = 0
     if not run.dry_run:
-        cs.forget_speeches(run.conn, CC, did, keep)
+        # A speech that no longer matches is kept with empty areas, never
+        # deleted (as cs.reclassify does; the edition skips it).
+        for (sid,) in run.conn.execute("SELECT speech_id FROM gt_speeches WHERE doc_id=?",
+                                       (did,)).fetchall():
+            if sid not in keep:
+                run.conn.execute("UPDATE gt_speeches SET areas='[]', matched_terms='[]', "
+                                 "tier=NULL WHERE speech_id=?", (sid,))
+        linked = store_votes(run.conn, did, date, dvotes)
     run.read(did, "speeches", date, "diario-{0}".format(READER), said, matched, chars,
              "read" if all_turns else "partial")
     if not all_turns:
         run.gap("{0} ({1}): no speaker heading found".format(did, os.path.basename(f["path"])),
                 permanent=True)
-    run.log("  [diario] {0}: {1} contribution(s), {2} on our ground".format(did, said, matched))
+    run.log("  [diario] {0}: {1} contribution(s), {2} on our ground; {3} vote(s), {4} linked "
+            "to a division".format(did, said, matched, len(dvotes), linked))
 
 
 def speeches(run):
@@ -538,7 +712,8 @@ def main(argv=None):
     # The whole folder, whatever its dates: a one-off read, never the window.
     if "--since" not in rest and "--reclassify" not in rest:
         rest += ["--since", "2000-01-01"]
-    return cs.main(CC, {"speeches": step}, argv=rest, doc=__doc__, budget_seconds=3600.0)
+    return cs.main(CC, {"speeches": step}, argv=rest, doc=__doc__, budget_seconds=3600.0,
+                   route=route)
 
 
 if __name__ == "__main__":

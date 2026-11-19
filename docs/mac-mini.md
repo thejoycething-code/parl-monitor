@@ -1311,8 +1311,10 @@ publishes the store. Its heartbeat is "Guatemala Diario backfill"
 (`ON_DEMAND`). A session is keyed by its file name
 (`gt/diario/so-44-2025-11-11`), so a copy is read once and a later batch is
 added by copying the PDFs in and running the job again. The Diario prints
-each vote's tally only, never the positions, so nothing is stored from the
-votes; the positions stay those `tools/gt_rollcalls.py` reads.
+each vote's tally only, never the positions (they stay those
+`tools/gt_rollcalls.py` reads), but it prints the text voted on: each vote
+goes to `gt_diario_votes`, linked to `gt_divisions` by order and tallies
+(docs/guatemala-scope.md).
 
 ### New Brunswick 56-4 (13 October 2026, branch `nb-56-4-gaps`)
 
