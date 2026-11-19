@@ -74,13 +74,32 @@ github_half() {
     # Mexico history shards side by side, each `gh run watch` asking every
     # 3 s, spent the account's 5,000 API calls an hour; all three halves
     # read "staged nothing" while their runs were still working).
-    local status= polls=0
+    # SAY WHAT GOES WRONG, AND STOP BEFORE THE JOB'S CLOCK (19 November 2026:
+    # the first Guatemala history run finished on GitHub at 14:49, but every
+    # status look here failed silently until the 6,000 s JOB_TIMEOUT killed
+    # the job at 15:40, so its staged change was never fetched). A failed
+    # look is logged (the first and every tenth), and the wait ends while
+    # there is still time to fetch the artifact: GITHUB_HALF_RESERVE seconds
+    # (default 600) before JOB_TIMEOUT, counted on this shell's SECONDS.
+    local status= polls=0 err= reserve="${GITHUB_HALF_RESERVE:-600}"
+    echo "  github-half: waiting for run $run_id of $workflow"
     while :; do
-      status=$(gh run view "$run_id" -R "$repo" --json status --jq .status 2>/dev/null) || status=
+      err=$(mktemp)
+      status=$(gh run view "$run_id" -R "$repo" --json status --jq .status 2>"$err") || {
+        status=
+        if [ $((polls % 10)) -eq 0 ]; then
+          echo "  github-half: status look $((polls + 1)) failed: $(head -c 200 "$err" | tr '\n' ' ')"
+        fi
+      }
+      rm -f "$err"
       [ "$status" = completed ] && break
       polls=$((polls + 1))
       if [ "$polls" -ge "${GITHUB_HALF_MAX_POLLS:-240}" ]; then
         echo "  github-half: run $run_id still '${status:-unknown}' after $polls look(s); giving up the wait"
+        break
+      fi
+      if [ -n "${JOB_TIMEOUT:-}" ] && [ $((SECONDS + reserve)) -ge "$JOB_TIMEOUT" ]; then
+        echo "  github-half: run $run_id still '${status:-unknown}' with ${reserve}s of the job's clock left; fetching what it staged"
         break
       fi
       sleep "${GITHUB_HALF_POLL:-60}"
@@ -98,8 +117,10 @@ github_half() {
       local fetched=
       for tries in 1 2 3 4 5; do
         rm -rf "$got"
-        gh run download "$run_id" -R "$repo" -n half-stage -D "$got" >/dev/null 2>&1 \
-          && { fetched=1; break; }
+        gh run download "$run_id" -R "$repo" -n half-stage -D "$got" >/dev/null 2>"$got.err" \
+          && { fetched=1; rm -f "$got.err"; break; }
+        echo "  github-half: artifact fetch $tries failed: $(head -c 200 "$got.err" 2>/dev/null | tr '\n' ' ')"
+        rm -f "$got.err"
         [ "$pulled" = missing ] && break   # no pull job: nothing was staged
         sleep "${GITHUB_HALF_POLL:-60}"
       done
