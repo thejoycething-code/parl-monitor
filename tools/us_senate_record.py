@@ -642,6 +642,89 @@ def pull(conn, client, today, since=None, until=None, tax=None, wl=None, log=pri
     return stored, ours, gaps
 
 
+CUT_GAP = re.compile(r"^(senate-\d+-\d+-\d+): no senator for ")
+
+
+def repair_cut(conn, client, today, roster, log=print, budget=None):
+    """Add the positions a Record copy left out because GPO's text cut a
+    list's last name short (19 November 2026: 37 roll calls of 2021-2022
+    stored before find_cut). Only a vote the Record gave ('crec') and a
+    'no senator for' gap named; its day is read again, and the vote is
+    repaired only when its lists still match their headings, every printed
+    name now resolves, and the stored positions plus the missing ones are
+    exactly the printed names. Positions are only ADDED: no stored row is
+    changed or deleted. Returns (votes repaired, positions added, left)."""
+    keys = sorted({m.group(1) for (detail,) in conn.execute(
+        "SELECT detail FROM gaps WHERE detail LIKE 'senate-%: no senator for %'")
+        for m in [CUT_GAP.match(detail or "")] if m})
+    todo = {}
+    for key in keys:
+        row = conn.execute("SELECT date, roll FROM us_divisions WHERE division_key=? "
+                           "AND chamber='senate' AND record_source=?", (key, SOURCE)).fetchone()
+        if row and row[0]:
+            todo.setdefault(row[0], []).append((key, row[1]))
+    repaired = added = left = 0
+    for date in sorted(todo):
+        if budget is not None and budget.exhausted():
+            left += sum(len(v) for d, v in todo.items() if d >= date)
+            log(budget.disclose("Record days to repair", repaired))
+            break
+        day = roster.on(date) if isinstance(roster, TermRoster) else roster
+        pid = "CREC-{0}".format(date)
+        want = dict((roll, key) for key, roll in todo[date])
+        found = {}
+        try:
+            granules = rec.parse_mods(client.get_bytes(rec.MODS.format(pid), FEED,
+                                                       "mods-{0}".format(pid)))
+            dd = read_digest(client, pid, granules)
+            first = granules_to_read(granules, dd[2] if dd else None)
+            rest = [g for g in granules_to_read(granules) if g not in first]
+            for g in first + rest:
+                if len(found) == len(want):
+                    break
+                text = rec.page_text(client.get_bytes(rec.PAGE.format(pid, g["granule_id"]),
+                                                      FEED, g["granule_id"]))
+                for d in parse_record_votes(text):
+                    if d["roll"] in want and not d["error"]:
+                        found[d["roll"]] = d
+        except (FetchError, ValueError) as exc:
+            log("  [gap] repair {0}: {1}".format(pid, str(exc)[:80]))
+            left += len(want)
+            continue
+        for roll, key in sorted(want.items()):
+            d = found.get(roll)
+            if d is None:
+                log("  repair {0}: not found with matching lists; left".format(key))
+                left += 1
+                continue
+            unknown = resolve(d, day)
+            printed = sum(len(v) for v in d["lists"].values())
+            have = {b for (b,) in conn.execute(
+                "SELECT bioguide FROM us_votes WHERE division_key=?", (key,))}
+            new = [p for p in d["positions"] if p["bioguide"] not in have]
+            if unknown or len(have) + len(new) != printed or len(d["positions"]) != printed:
+                log("  repair {0}: names still do not add up ({1} stored, {2} new, {3} printed"
+                    "{4}); left".format(key, len(have), len(new), printed,
+                                        ", unknown " + ", ".join(unknown) if unknown else ""))
+                left += 1
+                continue
+            for p in new:
+                if not conn.execute("SELECT 1 FROM us_members WHERE bioguide=?",
+                                    (p["bioguide"],)).fetchone():
+                    conn.execute(us_store.MEMBER_UPSERT,
+                                 (p["bioguide"], None, p["party"], p["state"], None, "senate",
+                                  p.get("lis_id"), date, today, today))
+                    usr.fill_name(conn, p["bioguide"], p["name"])
+                conn.execute("INSERT INTO us_votes (division_key, bioguide, position, party, "
+                             "state) VALUES (?,?,?,?,?)",
+                             (key, p["bioguide"], p["position"], p["party"], p["state"]))
+                log("  repair {0}: added {1} ({2})".format(key, p["name"], p["position"]))
+            conn.commit()
+            repaired += 1
+            added += len(new)
+    return repaired, added, left
+
+
 def wv_missing(conn, client, today):
     """[(watch.vote id, roll, date)] of this session's Senate roll calls the
     store does not hold, oldest first. watch.vote lists newest first; paging
@@ -763,7 +846,25 @@ def main():
     ap.add_argument("--history", action="store_true",
                     help="a past period (the history backfill): match names against the "
                          "senators in office on each day; no watch.vote; exit 3 on gaps")
+    ap.add_argument("--repair-cut", action="store_true",
+                    help="add the positions left out of stored Record votes by a list's "
+                         "last name cut short (the 'no senator for' gaps); nothing else")
     args = ap.parse_args()
+    if args.repair_cut:
+        today = datetime.date.today().isoformat()
+        client = guard(HttpClient(raw_dir=os.path.join(ROOT, "data", "raw")), FEED)
+        conn = db.init_db(db.connect(args.db))
+        try:
+            roster = TermRoster.fetch(client)
+        except (FetchError, ValueError) as exc:
+            print("  [gap] the senators' terms did not answer: {0}".format(str(exc)[:80]))
+            return 1
+        r, a, left = repair_cut(conn, client, today, roster,
+                                budget=drain.Budget(args.budget_seconds))
+        conn.close()
+        print("us-senate-record: repaired {0} vote(s), {1} position(s) added, {2} left".format(
+            r, a, left))
+        return 3 if left else 0
     if args.history and not args.since:
         ap.error("--history needs --since")
     today = datetime.date.today().isoformat()

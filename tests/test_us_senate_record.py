@@ -332,6 +332,83 @@ class Record2021Tests(unittest.TestCase):
                          ["P000603", "T000476", "W000779"])
 
 
+class RepairCutTests(unittest.TestCase):
+    """--repair-cut (19 November 2026): the 2021-2022 votes stored before
+    find_cut, each missing the senator whose name GPO cut short."""
+
+    PID21 = "CREC-2021-02-04"
+    GID = "CREC-2021-02-04-pt1-PgS413-7"
+
+    def roster(self):
+        d = usrec.parse_record_votes(text(self.GID))[0]
+        recs, n = [], 0
+        for names in d["lists"].values():
+            for surname, state in names:
+                last = "Wyden" if surname == "Wyde" else surname
+                n += 1
+                recs.append(legislator("R{0:06d}".format(n), "A", last,
+                                       [(state or "S{0}".format(n % 50), "Democrat",
+                                         "2021-01-03", "2023-01-03")], lis="L{0}".format(n)))
+        return usrec.TermRoster(usrec.senate_terms(recs))
+
+    class NoCut:
+        """The roster as it was before find_cut."""
+        def __init__(self, day):
+            self.day = day
+
+        def find(self, surname, state=None):
+            return self.day.find(surname, state)
+
+    def setUp(self):
+        self.conn = db.init_db(sqlite3.connect(":memory:"))
+        self.day = self.roster().on("2021-02-04")
+        d = usrec.parse_record_votes(text(self.GID))[0]
+        ok, _areas, gap = usrec.store_vote(self.conn, d, "2021-02-04", self.NoCut(self.day),
+                                           TAX, WL, "2026-11-19")
+        self.assertTrue(ok)
+        self.assertEqual(gap, "senate-117-1-23: no senator for Wyde")
+        usrec._gap(self.conn, "2026-11-19", gap)
+        self.conn.commit()
+        self.client = FakeClient({
+            rec.MODS.format(self.PID21): mods((self.GID, "SENATE", "ALLOTHER")),
+            rec.PAGE.format(self.PID21, self.GID): page(self.GID)})
+
+    def votes(self):
+        return self.conn.execute("SELECT COUNT(*) FROM us_votes WHERE "
+                                 "division_key='senate-117-1-23'").fetchone()[0]
+
+    def test_the_missing_position_is_added_and_nothing_else_changes(self):
+        before = self.conn.execute("SELECT * FROM us_votes ORDER BY bioguide").fetchall()
+        div = self.conn.execute("SELECT * FROM us_divisions").fetchall()
+        self.assertEqual(len(before), 99)
+        got = usrec.repair_cut(self.conn, self.client, "2026-11-19", self.roster(),
+                               log=lambda *a: None)
+        self.assertEqual(got, (1, 1, 0))
+        self.assertEqual(self.votes(), 100)
+        after = self.conn.execute("SELECT * FROM us_votes ORDER BY bioguide").fetchall()
+        self.assertTrue(set(before) <= set(after))
+        self.assertEqual(self.conn.execute("SELECT * FROM us_divisions").fetchall(), div)
+        added = [r for r in after if r not in before]
+        self.assertEqual(added[0][2], "Nay")
+        # Again: nothing more to add.
+        self.assertEqual(usrec.repair_cut(self.conn, self.client, "2026-11-19", self.roster(),
+                                          log=lambda *a: None), (1, 0, 0))
+        self.assertEqual(self.votes(), 100)
+
+    def test_two_candidates_leave_the_vote_as_it_is(self):
+        recs = self.roster().terms + usrec.senate_terms([legislator(
+            "Z000001", "Zed", "Wydex", [("ZZ", "Democrat", "2021-01-03", "2023-01-03")])])
+        got = usrec.repair_cut(self.conn, self.client, "2026-11-19", usrec.TermRoster(recs),
+                               log=lambda *a: None)
+        self.assertEqual(got, (0, 0, 1))
+        self.assertEqual(self.votes(), 99)
+
+    def test_only_record_copies(self):
+        self.conn.execute("UPDATE us_divisions SET record_source=NULL")
+        self.assertEqual(usrec.repair_cut(self.conn, self.client, "2026-11-19", self.roster(),
+                                          log=lambda *a: None), (0, 0, 0))
+
+
 class RosterTests(unittest.TestCase):
     def test_every_name_on_both_votes_resolves_to_one_senator(self):
         roster = usrec.Roster(store(), 119)
