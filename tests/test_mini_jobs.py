@@ -428,13 +428,13 @@ class DeployRawPushTests(unittest.TestCase):
         push = src[src.index('if [ -n "$(find data/raw'):src.index("\nfi\n", src.index('if [ -n "$(find data/raw')) + 4]
         push = push.replace("t python3 tools/raw_state.py --push || exit 1", "echo PUSHED")
         with tempfile.TemporaryDirectory() as d:
-            os.makedirs(os.path.join(d, "data", "raw", "2026-11-19"))
-            old = os.path.join(d, "data", "raw", "2026-11-19", "old.json.gz")
+            os.makedirs(os.path.join(d, "data", "raw", "2099-01-01"))
+            old = os.path.join(d, "data", "raw", "2099-01-01", "old.json.gz")
             open(old, "w").close()
             os.utime(old, (1, 1))
             script = os.path.join(d, "s.sh")
             body = 'WORK="{0}"\ncd "{0}"\n{1}sleep 1\n{2}{3}'.format(
-                d, mark, "touch data/raw/2026-11-19/new.json.gz\n" if write else "", push)
+                d, mark, "touch data/raw/2099-01-01/new.json.gz\n" if write else "", push)
             with open(script, "w", encoding="utf-8") as h:
                 h.write(body)
             return subprocess.run(["bash", script], capture_output=True, text=True).stdout
