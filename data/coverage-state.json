@@ -1,4 +1,9 @@
 {
+  "empty:ar_news": {
+    "first": "2026-11-20",
+    "reported": "2026-11-20",
+    "reported_age": null
+  },
   "feed:ar_bills": {
     "first": "2026-11-12",
     "reported": "2026-11-19",
