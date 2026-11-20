@@ -4072,7 +4072,7 @@
       "sha256": "7cb4713d498bc539d4f9193cfce01c202ba52dffed74f21b9a8657de4be0e4be"
     },
     "2026-11-19": {
-      "bytes": 288588633,
+      "bytes": 400236267,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
@@ -4153,22 +4153,25 @@
         "us-states",
         "whatson"
       ],
-      "files": 51971,
-      "parts": 9,
+      "files": 57968,
+      "parts": 10,
       "published_by": "local",
-      "published_utc": "2026-11-19T23:55:24Z",
-      "sha256": "a1fd64fa21d95dd1d65859977dcc2819d774bcfdb1c174e2491b798b8338cf5d"
+      "published_utc": "2026-11-20T01:37:57Z",
+      "sha256": "f5eff0bb20f5f06c8711fc02669d152f11f0e4365169eb6d466aa1670193aed6"
     },
     "2026-11-20": {
-      "bytes": 15037672,
+      "bytes": 63518120,
       "feeds": [
-        "mx-rollcalls"
+        "br-chamber",
+        "mx-rollcalls",
+        "us-record",
+        "us-senate-record"
       ],
-      "files": 12087,
-      "parts": 2,
+      "files": 16569,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-11-20T01:33:12Z",
-      "sha256": "481d4c7bb004c1a2f5d24433e7a09d78cb89ae0f9b54b8728383d272d7a36825"
+      "published_utc": "2026-11-20T01:37:57Z",
+      "sha256": "c50a3e104007622575e08da09791f49e72b178f937d5e0e739cd14e3e9da36ae"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
