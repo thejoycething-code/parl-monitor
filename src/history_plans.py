@@ -48,14 +48,16 @@ def terms(tool, flag, rows, extra=(), budget=True, per=0):
     return tuple(out)
 
 
-def years(tool, argv_for, first=2010, last=None, per=0, prefix=""):
-    """One period a calendar year, newest first; argv_for(year, start, end)."""
+def years(tool, argv_for, first=2010, last=None, per=0, prefix="", hosts=()):
+    """One period a calendar year, newest first; argv_for(year, start, end).
+    hosts: the host each year reads (history_backfill.Period.hosts)."""
     last = last or int(TODAY[:4])
     out = []
     for y in range(last, first - 1, -1):
         start, end = "{0}-01-01".format(y), "{0}-12-31".format(y)
         out.append(Period(prefix + str(y), start, "" if y == int(TODAY[:4]) else end,
-                          tuple(["tools/" + tool] + list(argv_for(y, start, end))), per))
+                          tuple(["tools/" + tool] + list(argv_for(y, start, end))), per,
+                          hosts=tuple(hosts)))
     return tuple(out)
 
 
@@ -264,7 +266,7 @@ VOTES = [
                        extra=("--no-senate",))
          + years("us_senate_record.py", lambda y, s0, e0: ["--history", "--since", s0,
                                                            "--until", e0, "--budget-seconds", B],
-                 first=2009, last=2024, per=900, prefix="senate-"),
+                 first=2009, last=2024, per=900, prefix="senate-", hosts=("www.govinfo.gov",)),
          hosts=("clerk.house.gov", "www.govinfo.gov", "unitedstates.github.io")),
     Plan("ca", "votes", "ready",
          "openparliament.ca API (documented; the House's own hosts refuse us): divisions by session",
@@ -873,8 +875,8 @@ SPEECHES = [
          "1994", "On our ground, as the weekly; GovInfo's documented API.",
          periods=years("us_record.py", lambda y, s0, e0: ["--since", s0, "--until", e0,
                                                           "--budget-seconds", B],
-                       last=int(TODAY[:4]) - 1, per=1500),
-         hosts=("api.govinfo.gov",)),
+                       last=int(TODAY[:4]) - 1, per=1500, hosts=("www.govinfo.gov",)),
+         hosts=("api.govinfo.gov", "www.govinfo.gov")),
     Plan("ie", "speeches", "ready", "Oireachtas API debates by week (plenary and committee)",
          "1919", "Resumes by the weeks read (ie_windows).",
          periods=once("since-2010", "2010-01-01", ["tools/ie_debates.py", "--since", "2010-01-01",

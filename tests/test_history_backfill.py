@@ -196,6 +196,33 @@ class RunTests(unittest.TestCase):
         self.assertEqual(sorted(k[2] for k in hb.progress(self.conn)), ["t6", "t8"])
         self.assertEqual(list(hb.only_periods(self.p.periods, env={})), list(self.p.periods))
 
+    def test_a_period_whose_host_is_spent_is_not_started(self):
+        # 20 November 2026: US speeches 2017 began after the Senate years had
+        # sent the job's 6,000 requests to www.govinfo.gov and was marked failed.
+        import json as _json, tempfile as _tf
+        from unittest import mock
+        fd, counts = _tf.mkstemp(suffix=".json")
+        os.close(fd)
+        self.addCleanup(os.unlink, counts)
+        ps = tuple(hb.Period(p.label, p.start, p.end, p.argv, 100, hosts=("www.govinfo.gov",))
+                   for p in self.p.periods)
+        self.p = hb.Plan("us", "speeches", "ready", "test", periods=ps)
+        r = Runner([(0, "ok\n")] * 4)
+
+        def runner(argv, env, timeout, log=print):
+            out = r(argv, env, timeout, log)
+            with open(counts, "w") as fh:
+                _json.dump({"www.govinfo.gov": 10}, fh)     # the first period spends it
+            return out
+        with mock.patch.dict(os.environ, {"HB_SHARED_COUNTS": counts}):
+            self.run_(runner, cap=10)
+        self.assertEqual([c[0][2] for c in r.calls], ["9"])
+        self.assertEqual(sorted(k[2] for k in hb.progress(self.conn)), ["t9"])
+        self.assertTrue(any("www.govinfo.gov this run are spent" in line for line in self.out))
+        # A period naming no host is never held back by the count.
+        self.assertIsNone(hb.spent_host((), counts, 10))
+        self.assertEqual(hb.spent_host(("www.govinfo.gov",), counts, 10), "www.govinfo.gov")
+
     def test_a_waiting_scheduled_job_stops_the_run_between_periods(self):
         # 14 November 2026: Brazil 2019 ended and the run went on to 2015
         # while the edition publish waited. The run asks before each period.
