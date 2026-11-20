@@ -3,7 +3,7 @@
 
 > **How to read this edition.** Areas come from the shared taxonomy (v1.32) and config/watchlist-au.yaml, applied by bill ID. Bills are matched on their **titles only**: the explanatory memoranda and bills digests are on aph.gov.au, which refuses our collectors. A division takes its bills' areas, so every division line says whether its **own** words (the headings, the question and the motion) matched or only its **bill** did. Senate pairs are shown as pairs: the record does not say which side each paired senator was on. "Agreed to" and "negatived" are ayes against noes; whether a division helped or hurt is a human call and is never made here. Scores [0-3] and why-lines come from the judge (tools/au_triage.py, Australian frame): the session judge, Claude Code on the Mac Mini on the plan allowance, or the paid API judge (AU_JUDGE).
 
-*Sitting this week:* House: no plenary on the published agenda this week, next plenary Mon 23 Nov · Senate sitting (plenary Mon 16, Tue 17, Wed 18 and Thu 19 Nov)
+*Sitting this week:* House: no plenary on the published agenda this week, next plenary Mon 23 Nov · Senate: no plenary on the published agenda this week (committees meeting Fri 20 Nov), next plenary Mon 23 Nov
 
 ## This week · Fri 13 to Sun 22 November
 
@@ -31,7 +31,7 @@
 
 | Instrument | Procedure | Status | Issue |
 |---|---|---|---|
-| [Digital ID (AGDIS) Data Standards Amendment (Technical Amendments) Instrument 2026](https://www.legislation.gov.au/F2026L01492/asmade) (Legislative instrument, Department of Finance) | Disallowance: tabled in each House within 6 sitting days; either House may disallow on notice given within 15 sitting days (Legislation Act 2003, ss 38-42) | **Moved since the last edition.** Registered 2026-11-11 | free speech and civil liberties |
+| [Digital ID (AGDIS) Data Standards Amendment (Technical Amendments) Instrument 2026](https://www.legislation.gov.au/F2026L01492/asmade) (Legislative instrument, Department of Finance) | Disallowance: tabled in each House within 6 sitting days; either House may disallow on notice given within 15 sitting days (Legislation Act 2003, ss 38-42) | **Moved since the last edition.** Laid 2026-11-16 | free speech and civil liberties |
 
 ## Reference
 
@@ -61,24 +61,24 @@
 
 ### Top lines
 
-- **Parliament recorded no division on our ground this week.** The House last divided on 2026-10-29, the Senate on 2026-10-15; the last sitting day in the store is 2026-10-29.
+- **Parliament recorded no division on our ground this week.** The House last divided on 2026-10-29, the Senate on 2026-11-19; the last sitting day in the store is 2026-11-19.
 
 ### Dates that matter
 
 - **2028-07-21 at the latest** (616 days): The House of Representatives expires three years from its first meeting (22 July 2025), unless it is dissolved sooner; at the dissolution every bill not yet an Act lapses, and returns, if at all, under a new ID. **17 bill(s) on our ground are before Parliament now.**
-- **Monday 16 November**: Parliament next sits (the House or the Senate; see the sitting-days line). The last sitting day in the store is 2026-10-29.
-- **The Senate's calendar and Senate estimates** are published on aph.gov.au, which refuses our collectors; the Senate's sitting days in this edition are read from the Federal Register of Legislation's disallowance clock (the House's from its own calendar on HouseLive). The last sitting day in the store is 2026-10-29.
+- **Monday 16 November**: Parliament next sits (the House or the Senate; see the sitting-days line). The last sitting day in the store is 2026-11-19.
+- **The Senate's calendar and Senate estimates** are published on aph.gov.au, which refuses our collectors; the Senate's sitting days in this edition are read from the Federal Register of Legislation's disallowance clock (the House's from its own calendar on HouseLive). The last sitting day in the store is 2026-11-19.
 
 ### Instruments open for disallowance and the Parliament's state
 
-*The House's days are its own calendar on HouseLive (live.reps.gov.au), and its Daily Program and Notice Paper items on our ground are in This week and Further afield once each is up (usually the afternoon before a sitting). The Senate's calendar, Notice Paper and Order of Business are only on aph.gov.au, which refuses our collectors: its days are the Federal Register of Legislation's disallowance clock. Read 2026-11-13:*
+*The House's days are its own calendar on HouseLive (live.reps.gov.au), and its Daily Program and Notice Paper items on our ground are in This week and Further afield once each is up (usually the afternoon before a sitting). The Senate's calendar, Notice Paper and Order of Business are only on aph.gov.au, which refuses our collectors: its days are the Federal Register of Legislation's disallowance clock. Read 2026-11-20:*
 
 - **House**: next sitting Monday 23 November; days due to sit in the next 60 days (the House's calendar): 23 to 26 November.
 - **Senate**: next sitting Monday 16 November; days due to sit in the next 60 days (disallowance clocks): 16 to 19 November, 23 to 26 November.
 
 *The Senate's days are those the Register counts disallowance to: every one is a sitting day, but a sitting day on which no instrument's clock ends is missing, and Senate estimates are not shown.*
 
-**Instruments open for disallowance on our ground: 0 of 304.**
+**Instruments open for disallowance on our ground: 0 of 275.**
 *None of the instruments the Register lists as open for disallowance is on our ground (by name, by the Act it is made under, or by the bill that Act came from).*
 
 ### Divisions (none this week; last 30 days: 8)
@@ -169,7 +169,7 @@ _...and 31 more._
 
 | Bill | Areas | Stage | Why it matters, or where it stands |
 |---|---|---|---|
-| **[3]** [r7553](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7553) Online Safety Amendment (Digital Duty of Care) Bill 2026 | Free speech, privacy and civil liberties | Third Reading (House, 2026-10-28) | A new Online Safety Act amendment is now before the House. Any duty placed on platforms and the eSafety Commissioner shapes online speech, so this is the live… |
+| **[3]** [r7553](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7553) Online Safety Amendment (Digital Duty of Care) Bill 2026 | Free speech, privacy and civil liberties | Second Reading (Senate, 2026-11-16) | A new Online Safety Act amendment is now before the House. Any duty placed on platforms and the eSafety Commissioner shapes online speech, so this is the live… |
 | **[3]** [s1511](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=s1511) Migration Amendment (Overseas Organ Transplant Disclosure) Bill 2026 | Organ donation and transplant ethics | Second Reading (Senate, 2026-08-20) | Targets overseas organ transplant disclosure, touching transplant tourism and forced organ harvesting concerns tied to migration law. |
 | **[3]** [r7511](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7511) Human Rights (Children Born Alive Protection) Bill 2026 | Abortion | Second Reading (House, 2026-08-17) | A born-alive infant protection bill directly engages abortion law, defining legal obligations toward infants surviving termination procedures. |
 | **[3]** [s1505](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=s1505) Criminal Code Amendment (Equal Access to Voluntary Assisted Dying) Bill 2026 | Assisted dying | Second Reading (Senate, 2026-08-13) | Seeks to expand voluntary assisted dying access via the Criminal Code, extending euthanasia provisions nationally including the Territories. |
@@ -237,21 +237,21 @@ _...and 31 more._
 
 #### State coverage
 
-- **Collected:** 1597 bills and motions across the eight (44 on our ground), 314 Acts, 5109 divisions with every member's vote (NSW 4688, Vic 267, Qld 51, SA 60, Tas 37, ACT 6) from 1895 House sitting days' records. NSW read 2026-11-13; Vic read 2026-11-13; Qld read 2026-11-13; SA read 2026-11-13; WA read 2026-11-13; Tas read 2026-11-13 (empty); ACT read 2026-11-13; NT read 2026-11-13.
+- **Collected:** 1599 bills and motions across the eight (44 on our ground), 320 Acts, 5238 divisions with every member's vote (NSW 4688, Vic 267, Qld 51, SA 69, Tas 37, ACT 6, NT 120) from 1956 House sitting days' records. NSW read 2026-11-15; Vic read 2026-11-20; Qld read 2026-11-20; SA read 2026-11-20; WA read 2026-11-20; Tas read 2026-11-20 (empty); ACT read 2026-11-20; NT read 2026-11-20.
 - **Blocked:** every parliament's own website except Victoria's and South Australia's refuses our collectors with a bot challenge (Cloudflare: New South Wales, Tasmania, the ACT, the Northern Territory; Azure WAF: Queensland, Western Australia), from GitHub's runners as from the laptop, as do South Australia's Hansard search and the NSW and SA legislation registers. Divisions come from other official hosts: NSW's Hansard API, Victoria's and South Australia's Votes and Proceedings and Minutes, Tasmania's Hansard search engine, the ACT's Hansard site. None for Queensland, Western Australia or the Northern Territory, whose every record of a division is behind the challenges. Queensland bills read 'introduced' until passed or an Act of their name appears; Western Australia shows Acts only; Tasmania names its bills without a stage; the ACT shows only what its register listed in the last seven days.
 
 ### Coverage
 
-- Countdown: the tables read the shared agenda (country_agenda, src/agendas/au.py: HouseLive (the House's calendar, Daily Program and Notice Paper) and the Federal Register of Legislation's disallowance clocks, read by tools/au_schedule.py; committees' reporting dates and the Senate's notices of motion given aloud, from the Hansard (tools/au_committees.py, tools/au_debates.py); the Senate's Notice Paper is on aph.gov.au, which is blocked), 4 row(s) on our ground or watched to Sun 17 Jan; agenda read Fri 13 Nov (agenda run 2026-11-13), 168 point(s), 1 on our ground or watched.
+- Countdown: the tables read the shared agenda (country_agenda, src/agendas/au.py: HouseLive (the House's calendar, Daily Program and Notice Paper) and the Federal Register of Legislation's disallowance clocks, read by tools/au_schedule.py; committees' reporting dates and the Senate's notices of motion given aloud, from the Hansard (tools/au_committees.py, tools/au_debates.py); the Senate's Notice Paper is on aph.gov.au, which is blocked), 4 row(s) on our ground or watched to Sun 17 Jan; agenda read Fri 20 Nov (agenda run 2026-11-20), 74 point(s), 1 on our ground or watched.
 - The agenda's own state: the House's days and business are HouseLive's (a Daily Program is up the afternoon before its sitting); the Senate's days are those on which a disallowance clock ends, and its Notice Paper is on aph.gov.au, which is blocked: of the Senate's business only the notices of motion given aloud in the Hansard (one sitting day ahead) and the committees' reporting dates the Hansard records are here.
 - Sitting days: no published calendar read for the Senate's calendar and business (aph.gov.au refuses our collectors; the Senate's days shown are the Federal Register's disallowance clocks; the House's are its own, from HouseLive), so the line leaves it out.
 - Big dates are rows the free session judge scored 3 (0 of 4 row(s) read so far); a row it has not read shows on its tier and is never a big date.
-- **Secondary legislation:** Federal Register of Legislation (disallowance list and scrutiny record): read 2026-11-13, 305 in the window, 1 on our ground.
-- **Collected:** 288 bills of the 48th Parliament (21 on our ground, 154 became Acts), 3452 House and 6875 Senate divisions with every member's vote and the Senate's pairs, from 2092 Hansard sitting-day files. Last pull: 2026-11-13.
+- **Secondary legislation:** Federal Register of Legislation (disallowance list and scrutiny record): read 2026-11-20, 359 in the window, 1 on our ground.
+- **Collected:** 292 bills of the 48th Parliament (21 on our ground, 154 became Acts), 3452 House and 6949 Senate divisions with every member's vote and the Senate's pairs, from 2096 Hansard sitting-day files. Last pull: 2026-11-20.
 - **Blocked:** aph.gov.au and ParlInfo refuse our collectors (an Azure WAF block page on every request). So this edition has no bill texts, explanatory memoranda, bills digests or sponsors, no amendment sheets (committee-stage amendments read "bill only"), no Votes and Proceedings or Journals of the Senate, no Senate sitting calendar (the Senate's days in this edition are the Federal Register of Legislation's disallowance clock), no Senate Notice Paper or Order of Business, no Senate estimates, no committee inquiries or submissions, and no open e-petitions (petitions are collected once presented, from the Hansard). Divisions and bill stages come from the OpenAustralia Foundation's parse of the official Hansard; Acts from the Federal Register of Legislation.
-- **Debates:** 6159 speech(es) and motion(s) on our ground from 2092 Hansard day file(s) read for debates (the speeches themselves are never stored).
-- **Petitions:** 616 petition(s) presented to the House or tabled in the Senate and 141 ministerial response(s), from 71 Hansard day(s) read (the official Hansard XML, tools/au_petitions.py).
-- **States and territories:** 1597 bills and motions and 314 Acts from the eight state and territory sources (tools/au_states.py); what each answered and what is blocked is under State coverage above.
+- **Debates:** 6174 speech(es) and motion(s) on our ground from 2096 Hansard day file(s) read for debates (the speeches themselves are never stored).
+- **Petitions:** 617 petition(s) presented to the House or tabled in the Senate and 141 ministerial response(s), from 75 Hansard day(s) read (the official Hansard XML, tools/au_petitions.py).
+- **States and territories:** 1599 bills and motions and 320 Acts from the eight state and territory sources (tools/au_states.py); what each answered and what is blocked is under State coverage above.
 - **Not yet collected:** the High Court.
 - **Migration** is matched and stored but not shown, as in every edition here.
 - Specification and decisions: [docs/australia-scope.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/australia-scope.md).
