@@ -3,7 +3,7 @@
 
 > **How to read this edition.** Areas come from the shared taxonomy (v1.32), with Irish bills it cannot read by title added by key (config/watchlist-ie.yaml); its Irish vocabulary has not yet been reviewed by anyone who campaigns in Ireland. Bills are matched on their short and long titles. A division takes its bill's areas, so every division says whether its **own** text, the **amendment** moved, or only its **bill** matched. Outcomes, tallies and party splits are the record; whether a vote helped or hurt is a human call and is never made here. Scores [0-3] and why-lines come from the judge (src/triage.py, Irish frame): the session judge, Claude Code on the Mac Mini on the plan allowance, or the paid API judge (IE_JUDGE).
 
-*Sitting this week:* Dáil: no plenary on the published agenda this week · Seanad: no plenary on the published agenda this week
+*Sitting this week:* Dáil: no plenary on the published agenda this week, next plenary Tue 24 Nov · Seanad: no plenary on the published agenda this week, next plenary Tue 24 Nov
 
 ## This week · Fri 13 to Sun 22 November
 
@@ -13,14 +13,41 @@
 
 *Nothing on our issues in the published agendas yet.*
 
-## Key questions · Questions this week (2 on our ground, of 3,370 asked)
+## Key questions · Questions this week (21 on our ground, of 4,562 asked)
 
 *Parliamentary questions whose own words are on our ground (the Minister's office is struck before matching). One line of the answer and the link; never the answer.*
 
+- **[3]** **Ken O'Flynn** (II), 2026-11-11 to the Minister for Foreign Affairs and Trade, [Departmental Funding](https://www.oireachtas.ie/en/debates/question/2026-11-11/8/): the Minister for Foreign Affairs and Trade the rationale for the decision to increase Irish Government funding to the International Planned Parenthood Federation in 2026… *Answer (Minister of State at the Department of Foreign Affairs and Trade): The Department of Foreign Affairs and Trade is providing €2 million this year to the International Planned Parenthood Federation under the Irish Aid programme.* *Areas: Abortion.*
+  - *Government confirms €2 million to IPPF, the abortion provider, but fails to explain the rationale or budget source. Escalate now and demand the diverted funding lines.*
+- **[3]** **Michael Cahill** (FF), 2026-11-12 to the Minister for Social Protection, [Parental Leave](https://www.oireachtas.ie/en/debates/question/2026-11-12/313/): the Minister for Social Protection whether, in the context of forthcoming proposals on surrogacy leave, he will also consider additional income and financial supports fo… *Answer (Minister for Social Protection): The Minister for Health leads on the Health (Assisted Human Reproduction) Act 2024, which includes provisions in relation to surrogacy which have implications for the introduction of surrogacy...* *Areas: Surrogacy embryology.*
+  - *Surrogacy leave and financial supports for intended parents are being prepared, with the AHR Act cited. Commercial surrogacy must be opposed before these proposals publish.*
+- **[2]** **Carol Nolan** (Ind), 2026-11-10 to the Minister for Justice, Home Affairs and Migration, [Probation and Welfare Service](https://www.oireachtas.ie/en/debates/question/2026-11-10/647/): the Minister for Justice, Home Affairs and Migration if he will clarify whether the probation service maintains a list or record of approved places of worship with respe… *Answer (Minister for Justice, Home Affairs and Migration): As the Deputy is aware, the Probation Service has a central statutory role in the management of risk and rehabilitation of individuals who are subject to court ordered supervision.* *Areas: Freedom of religion.*
+  - *The answer dodges whether the State keeps a list of approved places of worship. Churches should press for a direct yes or no, since a register of approved worship would breach religious freedom.*
+- **[2]** **Barry Heneghan** (Ind), 2026-11-11 to the Minister for Health, [Assisted Human Reproduction](https://www.oireachtas.ie/en/debates/question/2026-11-11/227/): the Minister for Health who is responsible for reviewing cases where a woman is excluded from publicly funded assisted human reproduction treatment despite having an est… *Answer (Minister for Health): The Model of Care for Fertility was developed by the Department of Health in conjunction with the HSE’s National Women & Infants Health Programme to ensure that fertility-related issues are...* *Areas: Surrogacy embryology.*
+  - *Fertility model of care cited, but no appeals route confirmed for excluded patients. Track AHR eligibility changes, since wider IVF access widens embryo creation and surrogacy pressure.*
+- **[2]** **Brendan Smith** (FF), 2026-11-12 to the Minister for Foreign Affairs and Trade, [Human Rights](https://www.oireachtas.ie/en/debates/question/2026-11-12/211/): the Minister for Foreign Affairs and Trade further to Parliamentary Question No. 27878/26, and in view of the forthcoming event (details supplied), if she will raise aga… *Answer (Minister for Foreign Affairs and Trade): The protection and promotion of human rights, including the freedom of religion or belief, is a core tenet of Ireland's foreign policy.* *Areas: Freedom of religion.*
+  - *Minister reaffirms freedom of religion or belief as core foreign policy but commits to no new action on Christian persecution. Use this for pressure on UN and EU fora.*
+- **[1]** **Peter Roche** (FG), 2026-11-10 to the Minister for Justice, Home Affairs and Migration, [Child Protection](https://www.oireachtas.ie/en/debates/question/2026-11-10/693/): the Minister for Justice, Home Affairs and Migration if an assessment has been undertaken of the DBS Update Service and the Teaching Council’s disclosure-sharing arrange… *Answer (Minister for Justice, Home Affairs and Migration, data not held): To supplement this existing model, particularly in sectors where a suitable central authority to carry out vetting is not available, steps are now being taken to implement a number of key changes...* *Areas: Parental rights education.*
+  - *The answer confirms vetting reform is under way but gives no detail on the changes. Background only; church and voluntary groups should watch for the eventual scope of any new checks.*
+- **[1]** **Shane Moynihan** (FF), 2026-11-10 to the Minister for Children, Disability and Equality, [Child Protection](https://www.oireachtas.ie/en/debates/question/2026-11-10/786/): the Minister for Children, Disability and Equality if she has considered developing a nationally recognised safeguarding training framework for volunteers working with c… *Answer (Minister for Children, Disability and Equality The): adoption of a single nationally recognised safeguarding qualification framework is not under consideration by the Department at this time.* *Areas: Parental rights education.*
+  - *The Department has rejected a single safeguarding qualification for now. Background only, though faith groups running volunteer programmes should note the refusal and the absence of any recognition scheme.*
+- **[1]** **Ken O'Flynn** (II), 2026-11-10 to the Minister for Health, [Child Protection](https://www.oireachtas.ie/en/debates/question/2026-11-10/803/): the Minister for Health further to Parliamentary Question No. 73153/26, the reply to which from the Health Service Executive dated 21 October 2026 did not address whethe… *Answer (Minister for Health, data not held): The treatment must not be available within the State or not available within a time normally necessary for obtaining it.* *Areas: Parental rights education.*
+  - *The answer restates existing treatment-abroad criteria and ignores the child protection evidence question. Background only; no new commitment for campaigners to contest.*
 - **[1]** **Colm Burke** (FG), 2026-11-10 to the Minister for Enterprise, Tourism and Employment, [Maternity Leave](https://www.oireachtas.ie/en/debates/question/2026-11-10/95/): the Minister for Enterprise, Tourism and Employment the current status of the Pregnancy Loss (Miscellaneous Provisions) Bill 2025; and the changes that are envisaged. *Answer (Minister for Enterprise, Tourism and Employment (Deputy Peter Burke)): This is a Private Members' Bill that proposes introduction of paid leave following pregnancy loss.* *Areas: Abortion.*
   - *Paid leave after pregnancy loss is an employment measure, not abortion law. Background only, though it shows how Parliament treats pregnancy loss and could be framed around the unborn.*
+- **[1]** **Michael Cahill** (FF), 2026-11-12 to the Minister for Education and Youth, [Home Schooling](https://www.oireachtas.ie/en/debates/question/2026-11-12/265/): the Minister for Education and Youth if applications under the ISL home tuition scheme for the 2026/2027 school year have been delayed due to reviews or examinations of… *Answer (Minister of State at the Department of Education and Youth): My department does not comment on individual cases except to say that it is the department’s standard practice to conduct and review payment claims made in respect of any grant scheme on a...* *Areas: Parental rights education.*
+  - *Home tuition sanction letters for 2026/27 may be delayed, with no figures given. Background only; monitor for any parental rights implications.*
+- **[1]** **Michael Cahill** (FF), 2026-11-12 to the Minister for Education and Youth, [Home Schooling](https://www.oireachtas.ie/en/debates/question/2026-11-12/266/): the Minister for Education and Youth the current status of the review of outstanding ISL home tuition tutor payment claims; the reason some tutors have not received paym… *Answer (Minister of State at the Department of Education and Youth): My department does not comment on individual cases except to say that it is the department’s standard practice to conduct and review payment claims made in respect of any grant scheme on a...* *Areas: Parental rights education.*
+  - *Home tuition tutor payments stalled since February, with no completion date given. Background only; parental choice in education is the only link to our work.*
+- **[1]** **Claire Kerrane** (SF), 2026-11-12 to the Minister for Children, Disability and Equality, [Child Protection](https://www.oireachtas.ie/en/debates/question/2026-11-12/359/): the Minister for Children, Disability and Equality to provide information on the procedures in place where physical abuse of a child occurs and a medical report of said… *Answer (Minister for Children, Disability and Equality): Statutory and operational responsibility for the delivery of child protection and welfare services is a matter for Tusla, the Child and Family Agency.* *Areas: Parental rights education.*
+  - *Child protection medical examinations, handed to Tusla with no new commitment. Family-adjacent but outside our listed campaigns; background only.*
 - **[0]** **Johnny Mythen** (SF), 2026-11-10 to the Minister for Enterprise, Tourism and Employment, [Export Controls](https://www.oireachtas.ie/en/debates/question/2026-11-10/397/): the Minister for Enterprise, Tourism and Employment if he will outline the specific risk-assessment criteria applied by his Department when evaluating dual-use export li… *Answer (Minister for Enterprise, Tourism and Employment): My Department’s responsibilities centre around the control of exports of dual-use and military items under EU and national legislation.* *Areas: Free speech, privacy and civil liberties.*
   - *Dual-use export licensing for arms and encryption technology. It has no bearing on any CitizenGO campaign area, so there is no action and no reason to carry it.*
+- **[0]** **Claire Kerrane** (SF), 2026-11-10 to the Minister for Children, Disability and Equality, [Children in Care](https://www.oireachtas.ie/en/debates/question/2026-11-10/756/): the Minister for Children, Disability and Equality the total number of children currently in State care, excluding those in foster care; and the number of children in ea… *Answer (Minister for Children, Disability and Equality, referred for direct reply): As this question relates to operational information held by Tusla, the Child and Family Agency, the question has been referred to the Agency to reply directly to the Deputy.* *Areas: Parental rights education.*
+  - *The question seeks placement counts, but the answer defers to Tusla and gives no figures. Nothing here touches a campaign area; the private residential sector is worth noting only.*
+- **[0]** **Claire Kerrane** (SF), 2026-11-10 to the Minister for Children, Disability and Equality, [Children in Care](https://www.oireachtas.ie/en/debates/question/2026-11-10/761/): the Minister for Children, Disability and Equality if she will seek the introduction of detailed information on the remittance slips issued to foster carers for payment… *Answer (Minister for Children, Disability and Equality, referred for direct reply): As this question relates to operational information held by Tusla, the Child and Family Agency, the question has been referred to the Agency to reply directly to the Deputy.* *Areas: Parental rights education.*
+  - *This is a foster payments administration query with no bearing on any campaign area. The answer defers to Tusla and adds nothing for campaigners to act on.*
+- · and 6 more on our ground: Sex based rights 4, Free speech, privacy and civil liberties 1, Parental rights education 1.
 
 ## Government publications
 
@@ -28,6 +55,7 @@
 
 - 11 Nov · [HIQA to undertake overview of school health services in selected countries](https://www.hiqa.ie/hiqa-news-updates/hiqa-undertake-overview-school-health-services-selected-countries) (Health Information and Quality Authority, press release) · parental rights and education
   - In the text: "In Ireland, the Health Service Executive (HSE) school health programme operates in primary and post-primary settings. Children in public, private, and homeschool education are eligible to receive school health services delivered by public health nursing, dental, and vaccination services, aligned..."
+- 11 Nov · [General Scheme of the Pregnancy Loss Leave Bill 2026](https://www.oireachtas.ie/en/debates/debate/joint_committee_on_enterprise_tourism_and_employment/2026-11-11/4/) (Joint Committee on Enterprise, Tourism and Employment, bill draft) · abortion
 
 ## Reference
 
@@ -46,15 +74,16 @@
 
 ### Top lines
 
-- **The Oireachtas recorded no division on our ground this week.** The Dáil last divided on 2026-11-11, the Seanad on 2026-11-03.
+- **The Oireachtas recorded no division on our ground this week.** The Dáil last divided on 2026-11-18, the Seanad on 2026-11-12.
 - **[3]** [Criminal Justice (Unborn Victims of Crime) Bill 2026](https://www.oireachtas.ie/en/bills/bill/2026/108/): dáil second stage.
 - **[2]** [Broadcasting (Amendment) Bill 2026](https://www.oireachtas.ie/en/bills/bill/2026/54/): seanad committee stage.
-- **Debate:** 15 member(s) spoke on our ground in 6 debate(s); the most in Criminal Justice (Unborn Victims of Crime) Bill 2026 (Dáil, 2026-11-11).
-- **Questions:** 2 parliamentary question(s) on our ground of 3,370 asked.
+- **[1]** [Strategic Lawsuits against Public Participation Bill 2026](https://www.oireachtas.ie/en/bills/bill/2026/76/): seanad committee stage.
+- **Debate:** 18 member(s) spoke on our ground in 9 debate(s); the most in Criminal Justice (Unborn Victims of Crime) Bill 2026 (Dáil, 2026-11-11).
+- **Questions:** 21 parliamentary question(s) on our ground of 4,562 asked.
 
 ### Dates that matter
 
-- **2029-12-17** (1130 days): The latest the 34th Dáil can be dissolved (five years from its first sitting on 18 December 2024, by statute). Every bill lapses at the dissolution and can come back only by a restoration motion. **22 live bill(s) on our ground today.**
+- **2029-12-17** (1130 days): The latest the 34th Dáil can be dissolved (five years from its first sitting on 18 December 2024, by statute). Every bill lapses at the dissolution and can come back only by a restoration motion. **21 live bill(s) on our ground today.**
 - *Sittings:* The Dáil sits Tuesday to Thursday and takes most divisions in its Wednesday-evening division time (339 of 429 in this Dáil). Last winter it last divided on 17 December and returned on 13 January.
 
 ### Divisions (none this week; last 30 days: 1)
@@ -62,7 +91,7 @@
 - **[2]** **Dáil**, [division](https://www.oireachtas.ie/en/debates/vote/dail/34/2026-10-21/232/) 2026-10-21: [Non-Binary and Intersex Recognition Bill 2026](https://www.oireachtas.ie/en/bills/bill/2026/92/), Question put. **Lost** 63-87 (Tá-Níl); FF 0-42, FG 0-31, SF 36-0, Lab 9-0, SD 11-0, II 0-3, PBP-S 3-0, Aontú 0-2, GP 1-0, RDR 1-0, Ind 2-9. *Areas: Sex based rights (matched on bill only).*
   - *Non-binary legal recognition and civil registration changes would extend gender self-identification and affect sex-based legal categories.*
 
-### Debate this week (15 member(s) in 6 debate(s))
+### Debate this week (18 member(s) in 9 debate(s))
 
 *Members whose own words in a debate matched our ground, or who spoke at length in a debate on a bill or motion whose own title is on our ground (docs/ireland-scope.md has the rule). An excerpt of what they said, never the speech; the debate is at the link.*
 
@@ -86,25 +115,34 @@
 - **[0]** **Dáil**, 2026-11-11, [Short-Term Letting and Tourism Bill 2026](https://www.oireachtas.ie/en/bills/bill/2026/101/) ([debate](https://www.oireachtas.ie/en/debates/debate/dail/2026-11-11/18/)): 1 member(s) on our ground: Peter Burke (FG). *Areas: Free speech, privacy and civil liberties (matched on own words).*
   - Peter Burke (FG): "It will go into an enforcement regime in respect of people who have registered and are not planning-compliant. To address Deputy Michael Collins's point, if someone does not have planning and they are going on to register with Fáilte Ireland, there is a box they should tick saying they are in the p…"
   - *Planning and registration rules for short-term lets. Nothing here touches life, family, speech, education or migration, so it needs no place in our monitoring.*
+- **[0]** **COMMITTEE OF PUBLIC ACCOUNTS**, 2026-11-12, Financial Statements 2025: Rásaíocht Con Éireann ([debate](https://www.oireachtas.ie/en/debates/debate/committee_of_public_accounts/2026-11-12/3/)): 1 member(s) on our ground: Paul McAuliffe (FF). *Areas: Assisted dying (matched on own words).*
+  - Paul McAuliffe (FF): "RCÉ could decide to add the reason for the euthanasia to the database of information it collects."
+  - *Greyhound welfare record-keeping for euthanasia, a racing body matter outside every CitizenGO area. No action required.*
+- **[0]** **Seanad**, 2026-11-12, [Short-Term Letting and Tourism Bill 2026](https://www.oireachtas.ie/en/bills/bill/2026/101/) ([debate](https://www.oireachtas.ie/en/debates/debate/seanad/2026-11-12/15/)): 1 member(s) on our ground: Neale Richmond. *Areas: Free speech, privacy and civil liberties (matched on own words).*
+  - Neale Richmond: "A simplified administrative application process for retention was introduced on 29 September 2026. The Bill does not alter existing arrangements for genuine home-sharing. Letting rooms in a person's principal private residence will remain exempt from planning requirements. A home-sharer may also co…"
+  - *Short-term letting retention and home-sharing rules, outside every CitizenGO area. No action required.*
+- **[0]** **Seanad**, 2026-11-12, Alcohol Sales ([debate](https://www.oireachtas.ie/en/debates/debate/seanad/2026-11-12/9/)): 1 member(s) on our ground: Linda Nelson Murray (FG). *Areas: Free speech, privacy and civil liberties (matched on own words).*
+  - Linda Nelson Murray (FG): "I am proposing that we have proper age verification to be asked for at the point of sale and also on the physical delivery and I am also calling for a cap on the total volume allowed per customer per night. In Australia, they offer a two-hour safety pause between order and delivery, as that can rel…"
+  - *Alcohol sales age checks and delivery caps, outside every CitizenGO area. No action required.*
 
-### Bills that moved this week (2)
+### Bills that moved this week (3)
 
 | Bill | Areas | Stage | Sponsor | Why it matters, or the last stage |
 |---|---|---|---|---|
 | **[3]** [Bill 108 of 2026](https://www.oireachtas.ie/en/bills/bill/2026/108/) Criminal Justice (Unborn Victims of Crime) Bill 2026 | Abortion | Dáil Second Stage | Carol Nolan and 9 other(s) (Private Member) | A Private Members' bill to create offences for causing the death of an unborn child. Expect a Government timed amendment, so supporters should lobby TDs now. |
 | **[2]** [Bill 54 of 2026](https://www.oireachtas.ie/en/bills/bill/2026/54/) Broadcasting (Amendment) Bill 2026 | Free speech, privacy and civil liberties | Seanad Committee Stage | Minister for Culture, Communications and Sport (Government) | Expands Coimisiún na Meán powers over broadcasters and disclosure rules, relevant to CitizenGO's online safety and free speech watching brief. |
+| **[1]** [Bill 76 of 2026](https://www.oireachtas.ie/en/bills/bill/2026/76/) Strategic Lawsuits against Public Participation Bill 2026 | Free speech, privacy and civil liberties | Seanad Committee Stage | Minister for Justice, Home Affairs and Migration (Government) | Anti-SLAPP reform to defamation law shapes how public participation and speech are protected from abusive litigation. |
 
 ### New bills this week (0)
 
 *None introduced on our ground this week.*
 
-### Live bills (22)
+### Live bills (21)
 
 *Before the 34th Dáil or the 27th Seanad now: 'Current' in the Oireachtas data and either taken there or restored to the order paper. Ordered by score, then how far through, then recency. The stage is the last one completed.*
 
 | Bill | Areas | Stage | Sponsor | Why it matters, or the last stage |
 |---|---|---|---|---|
-| **[3]** [Bill 26 of 2023](https://www.oireachtas.ie/en/bills/bill/2023/26/) Health (Assisted Human Reproduction) Bill 2023 | Surrogacy embryology | Seanad Committee Stage | Catherine Ardagh and 1 other(s) (Private Member) | Sets up a body to decide eligibility criteria for funding AHR treatment, shaping state involvement in IVF and assisted reproduction access. |
 | **[3]** [Bill 34 of 2018](https://www.oireachtas.ie/en/bills/bill/2018/34/) Provision of Objective Sex Education Bill 2018 | Parental rights education | Dáil Committee Stage | Ruth Coppinger and 2 other(s) (Private Member) | Would strip school ethos exemptions from RSE, forcing faith schools to teach objective sex education regardless of character, directly hitting parental rights… |
 | **[3]** [Bill 77 of 2025](https://www.oireachtas.ie/en/bills/bill/2025/77/) Gender Recognition (Amendment) (Prisons) Bill 2025 | Sex based rights | Dáil Second Stage | Peadar Tóibín and 1 other(s) (Private Member) | Would mandate single-sex prison accommodation by amending gender recognition law, directly engaging sex-based rights versus self-ID policy. |
 | **[3]** [Bill 10 of 2026](https://www.oireachtas.ie/en/bills/bill/2026/10/) Health (Regulation of Termination of Pregnancy) (Amendment) Bill 2026 | Abortion | Dáil Second Stage | Ruth Coppinger and 2 other(s) (Private Member) | Private Member's bill would scrap the three-day wait, removing a key safeguard before abortion is performed under the 2018 Act. |
@@ -112,12 +150,12 @@
 | **[3]** [Bill 108 of 2026](https://www.oireachtas.ie/en/bills/bill/2026/108/) Criminal Justice (Unborn Victims of Crime) Bill 2026 | Abortion | Dáil Second Stage | Carol Nolan and 9 other(s) (Private Member) | A Private Members' bill to create offences for causing the death of an unborn child. Expect a Government timed amendment, so supporters should lobby TDs now. |
 | **[2]** [Bill 38 of 2021](https://www.oireachtas.ie/en/bills/bill/2021/38/) Organisation of Working Time (Reproductive Health Related Leave) Bill 2021 | Abortion | Dáil Committee Stage | Ivana Bacik and 4 other(s) (Private Member) | Paid leave for miscarriage or reproductive healthcare touches family policy and could extend to abortion-related leave entitlements. |
 | **[2]** [Bill 54 of 2026](https://www.oireachtas.ie/en/bills/bill/2026/54/) Broadcasting (Amendment) Bill 2026 | Free speech, privacy and civil liberties | Seanad Committee Stage | Minister for Culture, Communications and Sport (Government) | Expands Coimisiún na Meán powers over broadcasters and disclosure rules, relevant to CitizenGO's online safety and free speech watching brief. |
-| **[2]** [Bill 19 of 2026](https://www.oireachtas.ie/en/bills/bill/2026/19/) Media Regulation Bill 2026 | Free speech, privacy and civil liberties | Seanad Second Stage | Minister for Culture, Communications and Sport (Government) | Expands Coimisiún na Meán's powers over media mergers and state advertising, extending the online safety and media regulator's reach into speech and press matt… |
 | **[2]** [Bill 23 of 2025](https://www.oireachtas.ie/en/bills/bill/2025/23/) Pregnancy Loss (Miscellaneous Provisions) Bill 2025 | Abortion | Seanad Committee Stage | Nicole Ryan and 5 other(s) (Private Member) | Private Members' bill gives paid leave after pregnancy loss and an opt-in loss register; now delayed by a timed amendment, but it shapes how Ireland treats ear… |
 | **[2]** [Bill 77 of 2026](https://www.oireachtas.ie/en/bills/bill/2026/77/) Protection of Children (Online Age Verification) Bill 2026 | Parental rights education, Free speech, privacy and civil liberties | Seanad Committee Stage | Rónán Mullen and 8 other(s) (Private Member) | Would mandate age verification for online pornography, a child protection and online safety measure Coimisiún na Meán could be tasked with enforcing. |
 | **[2]** [Bill 92 of 2026](https://www.oireachtas.ie/en/bills/bill/2026/92/) Non-Binary and Intersex Recognition Bill 2026 | Sex based rights | Dáil Second Stage | Ruth Coppinger and 2 other(s) (Private Member) | Non-binary legal recognition and civil registration changes would extend gender self-identification and affect sex-based legal categories. |
 | **[2]** [Bill 93 of 2026](https://www.oireachtas.ie/en/bills/bill/2026/93/) Artificial Intelligence Companion Services (Protection of Children) Bill 2026 | Parental rights education, Free speech, privacy and civil liberties | Dáil Second Stage | Malcolm Byrne (Private Member) | AI companion services for children and Coimisiún na Meán age-assurance powers directly affect online safety regulation scope CitizenGO tracks. |
-| **[1]** [Bill 76 of 2026](https://www.oireachtas.ie/en/bills/bill/2026/76/) Strategic Lawsuits against Public Participation Bill 2026 | Free speech, privacy and civil liberties | Seanad Second Stage | Minister for Justice, Home Affairs and Migration (Government) | Anti-SLAPP reform to defamation law shapes how public participation and speech are protected from abusive litigation. |
+| **[2]** [Bill 19 of 2026](https://www.oireachtas.ie/en/bills/bill/2026/19/) Media Regulation Bill 2026 | Free speech, privacy and civil liberties | Dáil Cream List | Minister for Culture, Communications and Sport (Government) | Expands Coimisiún na Meán's powers over media mergers and state advertising, extending the online safety and media regulator's reach into speech and press matt… |
+| **[1]** [Bill 76 of 2026](https://www.oireachtas.ie/en/bills/bill/2026/76/) Strategic Lawsuits against Public Participation Bill 2026 | Free speech, privacy and civil liberties | Seanad Committee Stage | Minister for Justice, Home Affairs and Migration (Government) | Anti-SLAPP reform to defamation law shapes how public participation and speech are protected from abusive litigation. |
 | **[1]** [Bill 14 of 2022](https://www.oireachtas.ie/en/bills/bill/2022/14/) Child Trafficking and Child Sexual Exploitation Material (Amendment) Bill 2022 | Parental rights education, Free speech, privacy and civil liberties | Seanad Report Stage | Eileen Flynn and 3 other(s) (Private Member) | Technical renaming of child exploitation statutes, not within CitizenGO's listed campaign areas. |
 | **[1]** [Bill 45 of 2021](https://www.oireachtas.ie/en/bills/bill/2021/45/) Labour Exploitation and Trafficking (Audit of Supply Chains) Bill 2021 | Prostitution, trafficking and sexual exploitation | Dáil Committee Stage | Aodhán Ó Ríordáin and 2 other(s) (Private Member) | Supply chain transparency on labour exploitation and trafficking; peripheral to migration and trafficking concerns. |
 | **[1]** [Bill 8 of 2026](https://www.oireachtas.ie/en/bills/bill/2026/8/) Harassment, Harmful Communications and Related Offences (Amendment) Bill 2026 | Free speech, privacy and civil liberties | Dáil Second Stage | Máire Devine and 1 other(s) (Private Member) | Expands harmful communications offences and extends prosecution timeframes, worth watching for scope creep affecting online expression. |
@@ -127,33 +165,82 @@
 | **[0]** [Bill 37 of 2025](https://www.oireachtas.ie/en/bills/bill/2025/37/) Broadcasting (All Ireland Service) (Amendment) Bill 2025 | Free speech, privacy and civil liberties | Dáil Second Stage | Aengus Ó Snodaigh and 1 other(s) (Private Member) | Broadcasting access bill concerns cross-border public service media, not within CitizenGO's campaign areas. |
 | **[0]** [Bill 79 of 2025](https://www.oireachtas.ie/en/bills/bill/2025/79/) Civil Liability (Child Sexual Abuse Proceedings Against Unincorporated Bodies of Persons)… | Parental rights education | Dáil Second Stage | Ivana Bacik (Private Member) | Civil liability reform for child sexual abuse proceedings; no bearing on CitizenGO's campaign areas. |
 
-### Enacted since the Dáil first met (2)
+### Enacted since the Dáil first met (28)
 
 | Bill | Areas | Stage | Sponsor | Why it matters, or the last stage |
 |---|---|---|---|---|
 | **[1]** [Bill 74 of 2026](https://www.oireachtas.ie/en/bills/bill/2026/74/) Health (Provision of Contraception Prescribing Service in Retail Pharmacy Businesses) Bil… | Abortion | Enacted (Act 32 of 2026) | Minister for Health (Government) | Pharmacist prescribing of contraception expands access but is peripheral to core campaign priorities. |
 | **[0]** [Bill 66 of 2024](https://www.oireachtas.ie/en/bills/bill/2024/66/) Mental Health Bill 2024 | Parental rights education | Enacted (Act 11 of 2026) | Minister for Health (Government) | General mental health admission and treatment law falls outside CitizenGO's campaign areas. |
+| **[1]** [Bill 113 of 2022](https://www.oireachtas.ie/en/bills/bill/2022/113/) Family Courts Bill 2022 | Sex based rights, Marriage family | Enacted (Act 48 of 2024) | Minister for Justice (Government) | An enacted court-structure reform with no direct link to the campaign areas. Background only; marriage and family groups may note the new Family High Court for… |
+| **[2]** [Bill 105 of 2022](https://www.oireachtas.ie/en/bills/bill/2022/105/) Criminal Justice (Hate Offences) Bill 2022 | Free speech, privacy and civil liberties | Enacted (Act 41 of 2024) | Minister for Justice (Government) | This enacted law lets sentencing courts treat hatred against protected characteristics as an aggravating factor. Free speech groups should check how "hatred" i… |
+| **[1]** [Bill 45 of 2024](https://www.oireachtas.ie/en/bills/bill/2024/45/) Digital Services (Levy) Bill 2024 | Free speech, privacy and civil liberties | Enacted (Act 26 of 2024) | Minister for Enterprise, Trade and Employment (Government) | This levy funds the online safety regulator and does not change content rules. Background only, though it shows the regulator's budget is now secured by statut… |
+| **[1]** [Bill 26 of 2024](https://www.oireachtas.ie/en/bills/bill/2024/26/) Civil Registration (Electronic Registration) Bill 2024 | Abortion | Enacted (Act 27 of 2024) | Minister for Social Protection (Government) | This is an administrative registration bill with no campaign hook. Background only; the new national record of stillbirths may matter later if pro-life groups… |
+| **[1]** [Bill 62 of 2023](https://www.oireachtas.ie/en/bills/bill/2023/62/) Criminal Law (Sexual Offences and Human Trafficking) Bill 2023 | Free speech, privacy and civil liberties, Prostitution, trafficking and sexual exploitation | Enacted (Act 28 of 2024) | Minister for Justice (Government) | An enacted criminal procedure and trafficking law with no direct campaign hook. Background only; migration groups may note the deportation protection clause fo… |
+| **[2]** [Bill 29 of 2022](https://www.oireachtas.ie/en/bills/bill/2022/29/) Health (Assisted Human Reproduction) Bill 2022 | Surrogacy embryology | Enacted (Act 18 of 2024) | Minister for Health (Government) | This enacted law licenses surrogacy and embryo research under a new regulator. Campaigners opposing commercial surrogacy should track the AHRRA licensing decis… |
+| **[2]** [Bill 54 of 2023](https://www.oireachtas.ie/en/bills/bill/2023/54/) Health (Termination of Pregnancy Services) (Safe Access Zones) Bill 2023 | Abortion | Enacted (Act 13 of 2024) | Minister for Health (Government) | This enacted law creates safe access zones around abortion providers with criminal offences for conduct within them. Pro-life groups should track enforcement a… |
+| **[2]** [Bill 121 of 2022](https://www.oireachtas.ie/en/bills/bill/2022/121/) Human Tissue (Transplantation, Post-Mortem, Anatomical Examination and Public Display) Bi… | Organ donation and transplant ethics | Enacted (Act 5 of 2024) | Minister for Health (Government) | This enacted law sets a consent-based framework for organ removal and a register of objections. Transplant ethics campaigners should check how the objection re… |
+| **[1]** [Bill 89 of 2023](https://www.oireachtas.ie/en/bills/bill/2023/89/) Digital Services Bill 2023 | Free speech, privacy and civil liberties | Enacted (Act 2 of 2024) | Minister for Enterprise, Trade and Employment (Government) | This enacted law gives effect to the EU Digital Services Act in Irish law. It is background for online safety, though it sets no new content rules of its own. |
+| **[1]** [Bill 67 of 2023](https://www.oireachtas.ie/en/bills/bill/2023/67/) Domestic, Sexual and Gender-Based Violence Agency Bill 2023 | Sex based rights | Enacted (Act 31 of 2023) | Minister for Justice (Government) | This enacted agency bill moves some Child and Family Agency functions to a new body. It is background only, though it changes who handles child-protection reco… |
+| **[1]** [Bill 83 of 2022](https://www.oireachtas.ie/en/bills/bill/2022/83/) Criminal Justice (Miscellaneous Provisions) Bill 2022 | Abortion | Enacted (Act 24 of 2023) | Minister for Justice (Government) | Enacted law on harassment, stalking and protection orders. No change to abortion, speech or family law, so background only. |
+| **[2]** [Bill 6 of 2022](https://www.oireachtas.ie/en/bills/bill/2022/6/) Online Safety and Media Regulation Bill 2022 | Free speech, privacy and civil liberties | Enacted (Act 41 of 2022) | Minister for Tourism, Culture, Arts, Gaeltacht, S… (Government) | Enacted law creating Coimisiún na Meán, with power to regulate harmful online content and impose sanctions. Track its codes for free speech and online safety o… |
+| **[2]** [Bill 59 of 2019](https://www.oireachtas.ie/en/bills/bill/2019/59/) Blasphemy (Abolition of Offences and Related Matters) Bill 2019 | Free speech, privacy and civil liberties, Freedom of religion | Enacted (Act 43 of 2019) | Minister for Justice and Equality (Government) | Enacted Government Bill abolished blasphemy offences, shifting limits on religious expression and free speech. Track how courts and regulators apply the new po… |
+| **[1]** [Bill 78 of 2019](https://www.oireachtas.ie/en/bills/bill/2019/78/) Family Law Bill 2019 | Marriage family | Enacted (Act 37 of 2019) | Minister for Justice and Equality (Government) | Government family law reform on separation, divorce and recognition of UK divorces. Mostly procedural, so background for marriage and family work only. |
+| **[1]** [Bill 105 of 2018](https://www.oireachtas.ie/en/bills/bill/2018/105/) Health (Regulation of Termination of Pregnancy) Bill 2018 | Abortion | Enacted (Act 31 of 2018) | Minister for Health (Government) | This enacted 2018 abortion law is the framework under debate. Background for context; check any amendment proposal against its provisions. |
+| · [Bill 87 of 2018](https://www.oireachtas.ie/en/bills/bill/2018/87/) Thirty-seventh Amendment of the Constitution (Repeal of offence of publication or utteran… | Freedom of religion | Enacted (Act C37 of 2018) | Minister for Justice and Equality (Government) | Enacted (Act C37 of 2018), 2018-11-27 |
+| · [Bill 13 of 2017](https://www.oireachtas.ie/en/bills/bill/2017/13/) Domestic Violence Bill 2017 | Marriage family | Enacted (Act 6 of 2018) | Minister for Justice and Equality (Government) | Enacted (Act 6 of 2018), 2018-05-08 |
+| · [Bill 79 of 2015](https://www.oireachtas.ie/en/bills/bill/2015/79/) Criminal Law (Sexual Offences) Bill 2015 | Free speech, privacy and civil liberties | Enacted (Act 2 of 2017) | Minister for Justice and Equality (Government) | Enacted (Act 2 of 2017), 2017-02-22 |
+| · [Bill 78 of 2015](https://www.oireachtas.ie/en/bills/bill/2015/78/) Marriage Bill 2015 | Sex based rights, Marriage family | Enacted (Act 35 of 2015) | Minister for Justice and Equality (Government) | Enacted (Act 35 of 2015), 2015-10-29 |
+| · [Bill 5 of 2015](https://www.oireachtas.ie/en/bills/bill/2015/5/) Thirty-fourth Amendment of the Constitution (Marriage Equality) Bill 2015 | Marriage family | Enacted (Act C34 of 2015) | Minister for Justice and Equality (Government) | Enacted (Act C34 of 2015), 2015-08-29 |
+| · [Bill 116 of 2014](https://www.oireachtas.ie/en/bills/bill/2014/116/) Gender Recognition Bill 2014 | Sex based rights | Enacted (Act 25 of 2015) | Minister for Social Protection (Government) | Enacted (Act 25 of 2015), 2015-07-22 |
+| · [Bill 14 of 2015](https://www.oireachtas.ie/en/bills/bill/2015/14/) Children and Family Relationships Bill 2015 | Marriage family, Surrogacy embryology | Enacted (Act 9 of 2015) | Minister for Justice and Equality (Government) | Enacted (Act 9 of 2015), 2015-04-06 |
+| · [Bill 66 of 2013](https://www.oireachtas.ie/en/bills/bill/2013/66/) Protection of Life During Pregnancy Bill 2013 | Abortion | Enacted (Act 35 of 2013) | Minister for Health (Government) | Enacted (Act 35 of 2013), 2013-07-30 |
+| · [Bill 39 of 2013](https://www.oireachtas.ie/en/bills/bill/2013/39/) Criminal Law (Human Trafficking) (Amendment) Bill 2013 | Free speech, privacy and civil liberties, Prostitution, trafficking and sexual exploitation | Enacted (Act 24 of 2013) | Minister for Justice and Equality (Government) | Enacted (Act 24 of 2013), 2013-07-09 |
+| · [Bill 25 of 2011](https://www.oireachtas.ie/en/bills/bill/2011/25/) Finance (No. 3) Bill 2011 | Marriage family | Enacted (Act 18 of 2011) | Minister for Finance (Government) | Enacted (Act 18 of 2011), 2011-07-27 |
+| · [Bill 44 of 2009](https://www.oireachtas.ie/en/bills/bill/2009/44/) Civil Partnership and Certain Rights and Obligations of Cohabitants Bill 2009 | Marriage family | Enacted (Act 24 of 2010) | Minister for Justice, Equality and Law Reform (Government) | Enacted (Act 24 of 2010), 2010-07-19 |
 
 ### Defeated or withdrawn in this Dáil and Seanad (2)
 
 - [Reproductive Rights (Amendment) Bill 2026](https://www.oireachtas.ie/en/bills/bill/2026/40/): defeated after its First Stage (2026-04-28)
 - [Online Safety (Recommender Algorithms) Bill 2026](https://www.oireachtas.ie/en/bills/bill/2026/7/): defeated after its First Stage (2026-01-22)
 
-### Lapsed and not restored (11)
+### Lapsed and not restored (34)
 
 *On our ground, lapsed at the dissolution and never restored, though the Oireachtas data may still call them 'Current'. Only a restoration motion brings one back.*
 
+- [Health (Assisted Human Reproduction) Bill 2023](https://www.oireachtas.ie/en/bills/bill/2023/26/), last stage Seanad Committee Stage (seanad 26)
 - [Voluntary Assisted Dying Bill 2024](https://www.oireachtas.ie/en/bills/bill/2024/50/), last stage Dáil Second Stage (dail 33)
+- [Safe Access to Termination of Pregnancy Services Bill 2021](https://www.oireachtas.ie/en/bills/bill/2021/130/), last stage Seanad Fifth Stage (seanad 26)
 - [Gender Recognition (Amendment) Bill 2017](https://www.oireachtas.ie/en/bills/bill/2017/43/), last stage Seanad Second Stage (seanad 25)
 - [Prohibition of Conversion Therapies Bill 2018](https://www.oireachtas.ie/en/bills/bill/2018/39/), last stage Seanad Second Stage (seanad 25)
+- [Dying with Dignity Bill 2020](https://www.oireachtas.ie/en/bills/bill/2020/24/), last stage Dáil Second Stage (dail 33)
+- [Education (Health, Relationships and Sex Education) Bill 2021](https://www.oireachtas.ie/en/bills/bill/2021/147/), last stage Dáil Second Stage (dail 33)
 - [Education (Relationships and Sexuality Education) (Amendment) Bill 2022](https://www.oireachtas.ie/en/bills/bill/2022/108/), last stage Seanad Second Stage (seanad 26)
+- [Health (Regulation of Termination of Pregnancy) (Amendment) Bill 2023](https://www.oireachtas.ie/en/bills/bill/2023/10/), last stage Dáil Second Stage (dail 33)
 - [Protection of Children (Online Age Verification) Bill 2024](https://www.oireachtas.ie/en/bills/bill/2024/57/), last stage Seanad Second Stage (seanad 26)
 - [Criminal Justice (Hate Crime) Bill 2020](https://www.oireachtas.ie/en/bills/bill/2020/52/), last stage Seanad First Stage (seanad 26)
+- [Gender Recognition (Amendment) (Prisons) Bill 2023](https://www.oireachtas.ie/en/bills/bill/2023/95/), last stage Dáil First Stage (dail 33)
+- [Immigration, Residence and Protection Bill 2010](https://www.oireachtas.ie/en/bills/bill/2010/38/), last stage Dáil Second Stage (dail 30)
+- [Industrial Relations (Amendment) Bill 2011](https://www.oireachtas.ie/en/bills/bill/2011/39/), last stage Dáil Second Stage (dail 31)
+- [Down's Syndrome (Equality of Access) Bill 2013](https://www.oireachtas.ie/en/bills/bill/2013/85/), last stage Dáil Second Stage (dail 31)
+- [Criminal Law (Child Grooming) Bill 2014](https://www.oireachtas.ie/en/bills/bill/2014/89/), last stage Dáil Second Stage (dail 31)
+- [Criminal Justice (Aggravation by Prejudice) Bill 2016](https://www.oireachtas.ie/en/bills/bill/2016/75/), last stage Dáil Second Stage (dail 32)
+- [Mental Capacity and Guardianship Bill 2008](https://www.oireachtas.ie/en/bills/bill/2008/13/), last stage Seanad First Stage (seanad 23)
+- [Civil Registration (Marriage Equality) Bill 2013](https://www.oireachtas.ie/en/bills/bill/2013/33/), last stage Seanad First Stage (seanad 24)
+- [Gender Recognition Bill 2013](https://www.oireachtas.ie/en/bills/bill/2013/56/), last stage Dáil First Stage (dail 31)
+- [Legal Recognition of Gender Bill 2013](https://www.oireachtas.ie/en/bills/bill/2013/75/), last stage Seanad First Stage (seanad 24)
+- [Protection of Life During Pregnancy (Amendment) (Fatal Foetal Abnormalities) Bill 2015](https://www.oireachtas.ie/en/bills/bill/2015/20/), last stage Dáil First Stage (dail 31)
+- [Disability (Amendment) Bill 2015](https://www.oireachtas.ie/en/bills/bill/2015/58/), last stage Dáil First Stage (dail 31)
+- [Dying with Dignity Bill 2015](https://www.oireachtas.ie/en/bills/bill/2015/125/), last stage Dáil First Stage (dail 31)
+- [Thirty-fifth Amendment of the Constitution (Blasphemy) Bill 2017](https://www.oireachtas.ie/en/bills/bill/2017/103/), last stage Dáil First Stage (dail 32)
+- [Defamation (Amendment) Bill 2017](https://www.oireachtas.ie/en/bills/bill/2017/102/), last stage Dáil First Stage (dail 32)
+- [Child and Family Agency (Foster Care Oversight) Bill 2018](https://www.oireachtas.ie/en/bills/bill/2018/79/), last stage Dáil First Stage (dail 32)
 - [Coercion of a Minor (Misuse of Drugs Amendment) Bill 2022](https://www.oireachtas.ie/en/bills/bill/2022/9/), last stage Dáil Committee Stage (dail 33)
 - [Civil Registration (Amendment) (Certificate of Life) Bill 2022](https://www.oireachtas.ie/en/bills/bill/2022/96/), last stage Seanad Second Stage (seanad 26)
 - [Criminal Law (Human Trafficking) (Amendment) Bill 2022](https://www.oireachtas.ie/en/bills/bill/2022/11/), last stage Dáil Second Stage (dail 33)
 - [Ban on Sex for Rent Bill 2022](https://www.oireachtas.ie/en/bills/bill/2022/28/), last stage Dáil Committee Stage (dail 33)
+- [Residential Tenancies (Amendment) (Sex for Rent) Bill 2024](https://www.oireachtas.ie/en/bills/bill/2024/17/), last stage Dáil Second Stage (dail 33)
 - [Controlled Drugs and Harm Reduction Bill 2017](https://www.oireachtas.ie/en/bills/bill/2017/68/), last stage Seanad Second Stage (seanad 25)
+- [Health (Amendment) (No. 2) Bill 2019](https://www.oireachtas.ie/en/bills/bill/2019/53/), last stage Dáil First Stage (dail 32)
 
 ### Court rulings (1)
 
@@ -162,12 +249,12 @@
 
 ### Coverage
 
-- Countdown: the tables read the shared agenda (country_agenda, src/agendas/ie.py: the Oireachtas's detailed schedule (Dáil, Seanad and committees), read by tools/ie_schedule.py), 0 row(s) on our ground or watched to Sun 17 Jan; agenda read Fri 13 Nov (agenda run 2026-11-13), 0 point(s), 0 on our ground or watched.
-- The agenda's own state: Dáil Éireann: no business posted yet; it resumes on 2026-11-17; Seanad Éireann: no business posted yet; it resumes on 2026-11-17.
+- Countdown: the tables read the shared agenda (country_agenda, src/agendas/ie.py: the Oireachtas's detailed schedule (Dáil, Seanad and committees), read by tools/ie_schedule.py), 0 row(s) on our ground or watched to Sun 17 Jan; agenda read Fri 20 Nov (agenda run 2026-11-20), 0 point(s), 0 on our ground or watched.
+- The agenda's own state: Dáil Éireann: no business posted yet; it resumes on 2026-11-24; Seanad Éireann: no business posted yet; it resumes on 2026-11-24.
 - Big dates are rows the free session judge scored 3 (0 of 0 row(s) read so far); a row it has not read shows on its tier and is never a big date.
-- **Secondary legislation:** Irish Statute Book SIs (mirrored from gov docs): read 2026-11-13, 0 in the window, 0 on our ground; Oireachtas divisions on motions about instruments (mirrored): read 2026-11-13, 4 in the window, 0 on our ground; Instrument motions scheduled on the Dáil order paper (mirrored): read 2026-11-13, 2 in the window, 0 on our ground.
-- **Collected:** 433 bills with any event since the Dáil first met (176 alive, 37 on our ground), 458 Dáil, 227 Seanad and 68 committee divisions with every member's vote and party at the vote, 389 amendment divisions read against the transcript. Last pull: 2026-11-13.
-- **Questions and debate:** 138,100 question(s) read in 103 week(s) back to 2024-11-25, 2,594 on our ground and 25,134 member speech(es) read in 103 week(s) back to 2024-11-25, 768 on our ground. Weeks are read newest first; the backfill to the Dáil's first sitting drains over runs.
+- **Secondary legislation:** Irish Statute Book SIs (mirrored from gov docs): read 2026-11-20, 0 in the window, 0 on our ground; Oireachtas divisions on motions about instruments (mirrored): read 2026-11-20, 5 in the window, 0 on our ground; Instrument motions scheduled on the Dáil order paper (mirrored): read 2026-11-20, 2 in the window, 0 on our ground.
+- **Collected:** 2017 bills with any event since the Dáil first met (167 alive, 95 on our ground), 3496 Dáil, 2935 Seanad and 1086 committee divisions with every member's vote and party at the vote, 3333 amendment divisions read against the transcript. Last pull: 2026-11-20.
+- **Questions and debate:** 139,454 question(s) read in 104 week(s) back to 2024-11-25, 2,613 on our ground and 25,734 member speech(es) read in 104 week(s) back to 2024-11-25, 785 on our ground. Weeks are read newest first; the backfill to the Dáil's first sitting drains over runs.
 - **Committee witnesses** are collected for internal use only and never shown in an edition; members' words in committee are read as debate above.
 - **Not yet collected:** bill text (PDF only), gov.ie consultations (refused from the laptop), Iris Oifigiúil (its robots.txt forbids collection); statutory instruments are in the secondary legislation line above, without their laying or annulment (the Oireachtas laid-documents list is refused by robots.txt).
 - **Migration** is matched and stored but not shown, as in every edition here.
