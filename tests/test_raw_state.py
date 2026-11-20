@@ -1107,7 +1107,12 @@ class PushOnlyTests(RawReleaseFixture):
     """--push --only names the day folders to publish (20 November 2026: the
     deploy wrote one file in today's folder and sent five day folders whole)."""
 
-    setUp = AddOnTests.setUp
+    def setUp(self):
+        super().setUp()
+        rs.PART_BYTES = 10 ** 9
+        self.folder = os.path.join(self.raw, "2026-11-10")
+        self.log = []
+
     add = AddOnTests.add
     push = AddOnTests.push
 
