@@ -26,13 +26,14 @@
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell",
    "2026-10-30 tools/country_briefs.py refreshed by the builder",
-   "2026-11-06 tools/country_briefs.py refreshed by the builder"
+   "2026-11-06 tools/country_briefs.py refreshed by the builder",
+   "2026-11-20 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "ec412a1ddac40b9482050305118ccb0e80a853583dcc7ec31357fcd4672cc0d4",
+  "content": "3fbc19cd99a3f68f8a11f01f749d7d8c65457f6bff37a52e0b57335c03a0df21",
   "generated": "2026-10-21",
   "key": "2026/19",
   "ready": false,
-  "sha": "b5e684ab8ca2faa4a29b3337e4ec91265ec13e4a75614251afb04c94835bea6a",
+  "sha": "804e3940cda34c559d8ebfbbfb8c241113ff8d967b550a7067977b44c281d500",
   "title": "Media Regulation Bill 2026"
  },
  "ie-non-binary-and-intersex-recognition-bill-2026-2026-92": {
@@ -52,13 +53,14 @@
    "2026-10-21 tools/country_briefs.py drafted every cell",
    "2026-10-30 tools/country_briefs.py refreshed by the builder",
    "2026-11-06 tools/country_briefs.py refreshed by the builder",
-   "2026-11-13 tools/country_briefs.py refreshed by the builder"
+   "2026-11-13 tools/country_briefs.py refreshed by the builder",
+   "2026-11-20 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "578b0230c1c788bdaaa3f8f7bb5f2714385296c3f78ba70bc46c0d580825089b",
+  "content": "dcd02e659a2510ae1370539dff6db5667daba7419da37514eefaf76291450dcb",
   "generated": "2026-10-21",
   "key": "2026/76",
   "ready": false,
-  "sha": "29b7e29b999bd09e5cf4b3d5c7ef8e391373bbb9c1921aedb6f818585dfc9cb5",
+  "sha": "4c4250c0e5db8edb8ec548a5d6896f5d91d177072ba1302058376e6369d1b88d",
   "title": "Strategic Lawsuits against Public Participation Bill 2026"
  }
 }
