@@ -4160,14 +4160,15 @@
       "sha256": "a1fd64fa21d95dd1d65859977dcc2819d774bcfdb1c174e2491b798b8338cf5d"
     },
     "2026-11-20": {
-      "bytes": 4946402,
+      "bytes": 15037672,
       "feeds": [
         "mx-rollcalls"
       ],
-      "files": 4208,
-      "published_by": "run 44644174378",
-      "published_utc": "2026-11-20T01:26:56Z",
-      "sha256": "4f9de1a42736aee5256589a5d5a62d71cc6dcd57e1c351723a24898eda62c36b"
+      "files": 12087,
+      "parts": 2,
+      "published_by": "local",
+      "published_utc": "2026-11-20T01:33:12Z",
+      "sha256": "481d4c7bb004c1a2f5d24433e7a09d78cb89ae0f9b54b8728383d272d7a36825"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
