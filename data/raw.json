@@ -4160,7 +4160,7 @@
       "sha256": "f5eff0bb20f5f06c8711fc02669d152f11f0e4365169eb6d466aa1670193aed6"
     },
     "2026-11-20": {
-      "bytes": 289455914,
+      "bytes": 289455955,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
@@ -4211,6 +4211,7 @@
         "member-intel",
         "member-service",
         "mx-rollcalls",
+        "niassembly",
         "nl-agenda",
         "nl-chamber",
         "nl-rollcalls",
@@ -4239,11 +4240,11 @@
         "us-states",
         "whatson"
       ],
-      "files": 41285,
-      "parts": 10,
+      "files": 41286,
+      "parts": 11,
       "published_by": "local",
-      "published_utc": "2026-11-20T11:07:36Z",
-      "sha256": "1d4a2573907bbc8048c70b1d32c36b0666160dcf26e0d18c03f973d0f1c543d5"
+      "published_utc": "2026-11-20T12:46:02Z",
+      "sha256": "ed8c3656fa5e4da95f3a3882e7a67fb75fe8815f352a6163556b60ba3f4cde9a"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
