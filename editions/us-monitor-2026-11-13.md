@@ -3,13 +3,12 @@
 
 > **How to read this edition.** Areas come from the shared taxonomy (v1.32), whose American terms were added on 9 October 2026 and have not yet been reviewed by anyone who campaigns in the US. Bills are matched on their titles, their Congressional Research Service subject terms and summary. A vote takes its bill's areas, so every vote line says whether its **own** text matched or only its **bill** did. A House amendment vote whose purpose is known is matched on that **amendment purpose** alone and borrows nothing from the bill, so a vote to defund an unrelated programme no longer shows up because the spending bill mentions the Hyde Amendment. Results, tallies and party splits are the record; whether a vote helped or hurt is a human call and is never made here. Scores [0-3] and why-lines come from the judge (src/triage.py, US frame): the session judge, Claude Code on the Mac Mini on the plan allowance, or the paid API judge (US_JUDGE).
 
-*Sitting this week:* House sitting (plenary Thu 19 Nov) · Senate sitting (plenary Thu 19 Nov) · Legislature Co: on its agenda Thu 19 and Fri 20 Nov · House floor: floor list for the week of 9 November (17 item(s)); floor list for the week of 16 November (16 item(s))
+*Sitting this week:* House sitting (plenary Fri 20 Nov) · Senate: no plenary on the published agenda this week · Legislature Co: on its agenda Thu 19 and Fri 20 Nov · House floor: floor list for the week of 9 November (17 item(s)); floor list for the week of 16 November (16 item(s))
 
 ## This week · Fri 13 to Sun 22 November
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Thu 19 Nov | HOUSE | [Legislative Hearing on: H.R. 10307, "Anaktuvuk Pass Food Security Access Act", H.R. 10458, "Grand Ronde Land Transfer Act of 2026", H.R. 10751, "Tribal Oral Health Sovereignty Act", and H.R. 10956](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119604), House Subcommittee on Indian and Insular Affairs | free speech and civil liberties |
 | From Wed 18 Nov | HOUSE | [H.R. 5490 Dismantle Foreign Scam Syndicates Act](https://www.congress.gov/bill/119th-congress/house-bill/5490), floor list, under suspension of the rules | prostitution and trafficking |
 
 ## Further afield · Mon 23 November to 17 January
@@ -49,7 +48,7 @@
 
 ### Top lines
 
-- **Congress recorded no vote on our ground this week.** The House last voted on 2026-11-19, the Senate on 2026-11-18.
+- **Congress recorded no vote on our ground this week.** The House last voted on 2026-11-19, the Senate on 2026-11-19.
 - 3 new bill(s) on our ground were introduced.
 - 8 floor speech(es) on our ground in the Congressional Record, among them Chip Roy (R-TX) on H.R. 2.
 - 2 executive action(s) on our ground in the Federal Register, among them final rule: Calendar Year 2027 Home Health Prospective Payment System (HH PPS) Rate Update;….
@@ -293,15 +292,15 @@ _...and 78 more._
 
 ### Coverage
 
-- Countdown: the tables read the shared agenda (country_agenda, src/agendas/us.py: the House's committee calendar, the Clerk's next sitting, the Senate's committee and floor schedules and the Congressional Record's next Senate meeting, read by tools/us_schedule.py), 5 row(s) on our ground or watched to Sun 17 Jan; agenda read Thu 19 Nov (agenda run 2026-11-19), 21 point(s), 2 on our ground or watched.
-- Big dates are rows the free session judge scored 3 (1 of 5 row(s) read so far); a row it has not read shows on its tier and is never a big date.
-- **Secondary legislation:** Federal Register rules and Congressional Review Act resolutions (mirrored): read 2026-11-19, 3307 in the window, 24 on our ground.
-- **Collected:** 136024 bills and resolutions (6508 on our ground), 10887 House and 2470 Senate roll calls, every member's position on each, every cosponsorship. Last pull: 2026-11-19.
+- Countdown: the tables read the shared agenda (country_agenda, src/agendas/us.py: the House's committee calendar, the Clerk's next sitting, the Senate's committee and floor schedules and the Congressional Record's next Senate meeting, read by tools/us_schedule.py), 4 row(s) on our ground or watched to Sun 17 Jan; agenda read Fri 20 Nov (agenda run 2026-11-20), 4 point(s), 1 on our ground or watched.
+- Big dates are rows the free session judge scored 3 (1 of 4 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- **Secondary legislation:** Federal Register rules and Congressional Review Act resolutions (mirrored): read 2026-11-20, 3344 in the window, 24 on our ground.
+- **Collected:** 136024 bills and resolutions (6508 on our ground), 10887 House and 2921 Senate roll calls, every member's position on each, every cosponsorship. Last pull: 2026-11-20.
 - **The week ahead** (tools/us_schedule.py): the House floor list, House and Senate committee hearings and markups, and the Senate's next sitting, keyed on bill numbers.
-- **House amendment purposes** come first from the BILLSTATUS bulk files (keyless, a few days behind the floor), then from Congress.gov for what they have not explained (with a key): 3651 of 3645 House amendment votes carry one (74 from Congress.gov). A Senate amendment vote carries its purpose in the vote file (172 of 218). An amendment vote without one, or with only "In the nature of a substitute", still takes its bill's areas.
-- **Executive and Court:** 8489 Federal Register documents since 20 January 2025 (67 on our ground); 142 Supreme Court opinions and 122 certiorari grants (23 on our ground).
-- **Floor debate** (tools/us_record.py): 392 day(s) of the Congressional Record read (2025-01-02 to 2026-11-18), 30628 member speech(es) read, 1252 on our ground kept with an excerpt. "Floor N" on a bill line counts the Record's segments about or opening on that bill.
-- **State legislatures** (Open States; since 13 October 2026 also LegiScan's free API where a key is set, and the Kansas, California and Texas legislatures' own feeds, for the last day Open States' files lag): 4201 bills on our ground kept from 50 state(s), 5989 recorded votes with every legislator's position; 50 of 50 legislatures read, the last on 2026-11-19.
+- **House amendment purposes** come first from the BILLSTATUS bulk files (keyless, a few days behind the floor), then from Congress.gov for what they have not explained (with a key): 3651 of 3645 House amendment votes carry one (74 from Congress.gov). A Senate amendment vote carries its purpose in the vote file (172 of 239). An amendment vote without one, or with only "In the nature of a substitute", still takes its bill's areas.
+- **Executive and Court:** 8513 Federal Register documents since 20 January 2025 (67 on our ground); 142 Supreme Court opinions and 122 certiorari grants (23 on our ground).
+- **Floor debate** (tools/us_record.py): 1297 day(s) of the Congressional Record read (2017-01-03 to 2026-11-18), 101725 member speech(es) read, 5377 on our ground kept with an excerpt. "Floor N" on a bill line counts the Record's segments about or opening on that bill.
+- **State legislatures** (Open States; since 13 October 2026 also LegiScan's free API where a key is set, and the Kansas, California and Texas legislatures' own feeds, for the last day Open States' files lag): 4504 bills on our ground kept from 50 state(s), 6225 recorded votes with every legislator's position; 50 of 50 legislatures read, the last on 2026-11-20.
 - **Not yet collected:** Federal Register notices (only presidential documents and rules are read), and Supreme Court dockets beyond the granted cases.
 - **Migration** is matched and stored but not shown, as in every edition here.
 - Specification and decisions: [docs/us-scope.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/us-scope.md).
