@@ -159,6 +159,8 @@ class Period:
                                   # '{budget}' becomes the seconds this period may take
     est_requests: int = 0         # the plan's estimate for this period
     env: dict = None              # extra environment for this period's collector
+    hosts: tuple = ()             # the host(s) THIS period reads, when the plan's differ by
+                                  # period: a period whose host is spent is not started
 
 
 @dataclass
@@ -461,6 +463,16 @@ def run(conn, plan, since=SINCE_DEFAULT, minutes=MINUTES_DEFAULT, runner=None, c
                 log("  time is up: {0} period(s) left for the next run".format(
                     len(todo) - ran))
                 break
+            spent = spent_host(p.hosts, counts, cap)
+            if spent:
+                # 20 November 2026: US speeches 2017 and 2025 began after the
+                # Senate years had sent the job's 6,000 requests to
+                # www.govinfo.gov; every day was a gap and the period was
+                # marked failed. A period whose host has nothing left this
+                # run is not started: it is left for the next run, unmarked.
+                log("  stopped before {0}: the {1} requests to {2} this run are spent; the "
+                    "rest next run".format(p.label, cap, spent))
+                break
             budget = max(60, left - SHUTDOWN_GRACE_S)
             argv = fill(p.argv, budget)
             log("  {0} {1} {2} ({3} to {4}): {5}".format(
@@ -522,6 +534,21 @@ def run(conn, plan, since=SINCE_DEFAULT, minutes=MINUTES_DEFAULT, runner=None, c
     left = due(plan, since, progress(conn, plan.cc, plan.kind))
     log(left_line(plan, left))
     return rc_run
+
+
+def spent_host(hosts, counts_file, cap):
+    """The first of a period's hosts this run has already sent `cap` requests
+    to (the counts file the collectors keep), or None. A period naming no
+    host is never held back here."""
+    try:
+        with open(counts_file) as fh:
+            used = json.load(fh) or {}
+    except (OSError, ValueError, TypeError):
+        return None
+    for host in hosts or ():
+        if int(used.get(host) or 0) >= int(cap):
+            return host
+    return None
 
 
 def left_line(plan, left):
