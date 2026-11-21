@@ -84,11 +84,6 @@
   "last": "2026-11-21",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
  },
- "https://www.consultalex.gov.pt": {
-  "first": "2026-11-14",
-  "last": "2026-11-14",
-  "reason": "<urlopen error timed out>"
- },
  "https://www.cortsvalencianes.es": {
   "first": "2026-11-21",
   "last": "2026-11-21",
