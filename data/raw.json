@@ -4160,7 +4160,7 @@
       "sha256": "f5eff0bb20f5f06c8711fc02669d152f11f0e4365169eb6d466aa1670193aed6"
     },
     "2026-11-20": {
-      "bytes": 292257619,
+      "bytes": 314968380,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
@@ -4247,15 +4247,16 @@
         "us-states",
         "whatson"
       ],
-      "files": 42502,
-      "parts": 15,
+      "files": 43153,
+      "parts": 16,
       "published_by": "local",
-      "published_utc": "2026-11-20T22:56:20Z",
-      "sha256": "c50acf73ef235f4e9f753a14a0b9813e39d57df8f5c67a4a7978e281752c0de8"
+      "published_utc": "2026-11-21T04:46:48Z",
+      "sha256": "745d8c2b5804671391fd04f45e89086d2581c010fcf908d9f625929ed0acf401"
     },
     "2026-11-21": {
-      "bytes": 21459412,
+      "bytes": 854486072,
       "feeds": [
+        "ar-chamber",
         "at-agenda",
         "at-chamber",
         "at-courts",
@@ -4278,6 +4279,8 @@
         "be-regions",
         "be-rollcalls",
         "be-senators",
+        "cl-rollcalls",
+        "es-rollcalls",
         "hr-agenda",
         "hr-govdocs",
         "hr-ministers",
@@ -4285,6 +4288,8 @@
         "hr-questions",
         "hr-rollcalls",
         "hr-transcripts",
+        "hu-felicitas",
+        "ie-rollcalls",
         "it-agenda",
         "it-chamber",
         "it-courts",
@@ -4298,13 +4303,19 @@
         "it-secleg",
         "it-senato-amendments",
         "member-intel",
-        "member-service"
+        "member-service",
+        "nl-rollcalls",
+        "pl-rollcalls",
+        "sk-rollcalls",
+        "sv-rollcalls",
+        "us-record",
+        "us-senate-record"
       ],
-      "files": 1952,
-      "parts": 4,
+      "files": 17751,
+      "parts": 5,
       "published_by": "local",
-      "published_utc": "2026-11-21T03:16:08Z",
-      "sha256": "ae6f1caa34d11be48e0648cce46a75fcbb9d4296cd857fde6d196c549d942b91"
+      "published_utc": "2026-11-21T04:46:48Z",
+      "sha256": "1584a8a80f53627e883c02080a7d5897eb00285c58b515a14a62c0495d870aa2"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
