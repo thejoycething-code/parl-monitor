@@ -64,6 +64,11 @@
   "last": "2026-11-14",
   "reason": "<urlopen error timed out>"
  },
+ "https://www.cortsvalencianes.es": {
+  "first": "2026-11-21",
+  "last": "2026-11-21",
+  "reason": "<urlopen error timed out>"
+ },
  "https://www.gov.pl": {
   "first": "2026-11-15",
   "last": "2026-11-15",
@@ -74,9 +79,9 @@
   "last": "2026-11-14",
   "reason": "<urlopen error _ssl.c:1064: The handshake operation timed out>"
  },
- "https://www4.ti.ch": {
+ "https://www.juventudeinfancia.gob.es": {
   "first": "2026-11-21",
   "last": "2026-11-21",
-  "reason": "<urlopen error timed out>"
+  "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate signature failure (_ssl.c:1082)>"
  }
 }
