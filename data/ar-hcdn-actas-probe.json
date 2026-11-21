@@ -3,6 +3,18 @@
  "history": [
   {
    "actas_listed": 0,
+   "date": "2026-11-21",
+   "divisions_stored": 0,
+   "formats": {},
+   "listing_status": null,
+   "member_by_member": null,
+   "newest_date": null,
+   "requests": 0,
+   "run_at": "2026-11-21T18:45Z",
+   "verdict": "blocked"
+  },
+  {
+   "actas_listed": 0,
    "date": "2026-11-14",
    "divisions_stored": 0,
    "formats": {},
@@ -85,7 +97,7 @@
    "with_subject": 0
   },
   "candidates": [],
-  "date": "2026-11-14",
+  "date": "2026-11-21",
   "divisions_stored": 0,
   "doc_hosts": {},
   "documents": [],
@@ -113,11 +125,11 @@
     ],
     "crawl_delay": null,
     "disallows_for_us": [
-     "unreachable: robots.txt for www.hcdn.gob.ar unreachable (<urlopen error _ssl.c:1064: The handshake operation timed out>); host skipped until it answers"
+     "unreachable: robots.txt for www.hcdn.gob.ar unreachable (The read operation timed out); host skipped until it answers"
     ]
    }
   },
-  "run_at": "2026-11-14T18:43Z",
+  "run_at": "2026-11-21T18:45Z",
   "verdict": "blocked"
  }
 }
