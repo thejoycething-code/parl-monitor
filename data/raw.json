@@ -4254,7 +4254,7 @@
       "sha256": "745d8c2b5804671391fd04f45e89086d2581c010fcf908d9f625929ed0acf401"
     },
     "2026-11-21": {
-      "bytes": 854486072,
+      "bytes": 855048572,
       "feeds": [
         "ar-chamber",
         "at-agenda",
@@ -4308,14 +4308,15 @@
         "pl-rollcalls",
         "sk-rollcalls",
         "sv-rollcalls",
+        "us-division-brief",
         "us-record",
         "us-senate-record"
       ],
-      "files": 17751,
-      "parts": 5,
+      "files": 17785,
+      "parts": 6,
       "published_by": "local",
-      "published_utc": "2026-11-21T04:46:48Z",
-      "sha256": "1584a8a80f53627e883c02080a7d5897eb00285c58b515a14a62c0495d870aa2"
+      "published_utc": "2026-11-21T06:17:33Z",
+      "sha256": "88edd76fc332ae198cf14f4eb2206acaf1d636bb50a153ae7e70f7d6258d2ca8"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
