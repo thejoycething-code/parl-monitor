@@ -4254,7 +4254,7 @@
       "sha256": "745d8c2b5804671391fd04f45e89086d2581c010fcf908d9f625929ed0acf401"
     },
     "2026-11-21": {
-      "bytes": 939708372,
+      "bytes": 1022198842,
       "feeds": [
         "ar-agenda",
         "ar-chamber",
@@ -4317,7 +4317,14 @@
         "es-regions",
         "es-rollcalls",
         "eu-amendment-text",
+        "fr-agenda",
+        "fr-chamber",
+        "fr-courts",
+        "fr-govdocs-solidarites",
+        "fr-petitions",
+        "fr-pq-answers",
         "fr-rollcalls",
+        "fr-senat",
         "hn-rollcalls",
         "hr-agenda",
         "hr-govdocs",
@@ -4364,11 +4371,11 @@
         "us-schedule",
         "us-senate-record"
       ],
-      "files": 20074,
-      "parts": 12,
+      "files": 20179,
+      "parts": 13,
       "published_by": "local",
-      "published_utc": "2026-11-21T12:20:36Z",
-      "sha256": "55dfb6b5b38b7a3140478855cffc4dea1fd9b044d56a89c76d6fae204b33ad66"
+      "published_utc": "2026-11-21T13:23:37Z",
+      "sha256": "a4c37de2087158094a50a290d8c893bf1bea15fa0fea49ac5a0c0fbfe00777e4"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
