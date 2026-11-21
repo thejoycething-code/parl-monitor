@@ -34,6 +34,17 @@
   "sha": "e22f917fc325807db2d9f5d1b9f1d35da553b2fd7ae7e56d5230b5193bd9fa02",
   "title": "Altera a da Lei nº 13.756, de 12 de dezembro de 2018, para destinar percentual do produto da arrecadação dos operadores da loteria de apostas de quota fixa para o Fundo Nacional de Assistência Social - FNAS."
  },
+ "br-altera-a-da-lei-n-13-756-de-12-de-dezembro-de-20-camara-83408-4": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "cd2b29509c63278ef89bb73dfcb4cec11027033421a11e6d2bc25949088a3df8",
+  "generated": "2026-11-21",
+  "key": "camara-83408-4",
+  "ready": false,
+  "sha": "e057366c3637a994413bdbd87804beab004e7d45a3d88748ae4a210393bb9503",
+  "title": "Altera a da Lei nº 13.756, de 12 de dezembro de 2018, para destinar percentual do produto da arrecadação dos operadores da loteria de apostas de quota fixa para o Fundo Nacional de Assistência Social - FNAS."
+ },
  "br-altera-a-lei-n-11-343-2006-lei-de-drogas-para-cr-camara-83054-2": {
   "changelog": [
    "2026-10-29 tools/country_briefs.py drafted every cell",

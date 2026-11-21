@@ -4254,7 +4254,7 @@
       "sha256": "745d8c2b5804671391fd04f45e89086d2581c010fcf908d9f625929ed0acf401"
     },
     "2026-11-21": {
-      "bytes": 881159723,
+      "bytes": 939640050,
       "feeds": [
         "ar-agenda",
         "ar-chamber",
@@ -4269,6 +4269,7 @@
         "at-regional-agenda",
         "at-ris",
         "at-rollcalls",
+        "attendance",
         "au-agenda",
         "au-rollcalls",
         "be-agenda",
@@ -4286,7 +4287,13 @@
         "bo-rollcalls",
         "br-agenda",
         "br-chamber",
+        "br-govdocs",
+        "br-ministers",
+        "br-petitions",
+        "br-pq-answers",
+        "br-regional-agenda",
         "br-rollcalls",
+        "br-states",
         "ca-agenda",
         "ca-chamber",
         "ch-agenda",
@@ -4356,11 +4363,11 @@
         "us-schedule",
         "us-senate-record"
       ],
-      "files": 19092,
-      "parts": 10,
+      "files": 20047,
+      "parts": 11,
       "published_by": "local",
-      "published_utc": "2026-11-21T08:52:33Z",
-      "sha256": "da3794644f6e8b86efe8e21b42fde099474f7b392ceee764215d4d19e919fd70"
+      "published_utc": "2026-11-21T10:31:50Z",
+      "sha256": "80659c562a905b167203eb3345757a9bc16f7a7dbabc75948c7d40a60d98f6b6"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
