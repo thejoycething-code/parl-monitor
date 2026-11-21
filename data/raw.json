@@ -4254,8 +4254,15 @@
       "sha256": "c50acf73ef235f4e9f753a14a0b9813e39d57df8f5c67a4a7978e281752c0de8"
     },
     "2026-11-21": {
-      "bytes": 5694019,
+      "bytes": 10905642,
       "feeds": [
+        "hr-agenda",
+        "hr-govdocs",
+        "hr-ministers",
+        "hr-pq-answers",
+        "hr-questions",
+        "hr-rollcalls",
+        "hr-transcripts",
         "it-agenda",
         "it-chamber",
         "it-courts",
@@ -4268,12 +4275,14 @@
         "it-rollcalls",
         "it-secleg",
         "it-senato-amendments",
-        "member-intel"
+        "member-intel",
+        "member-service"
       ],
-      "files": 723,
+      "files": 1244,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-21T01:26:26Z",
-      "sha256": "43004efed2d3d50b4bd692d42bd0c4aef4785b47fd39c18b3860d2930d9c3eec"
+      "published_utc": "2026-11-21T01:45:55Z",
+      "sha256": "9fa461e3f91c1d6b679e357d46ba88bc6ee199c6c0c7c4599c269ac2304de553"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
