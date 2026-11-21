@@ -40,13 +40,14 @@
  "at-ausschussbegutachtung-betr-ja-zum-schutz-der-kin-xxviii-aua-107": {
   "changelog": [
    "2026-10-31 tools/country_briefs.py drafted every cell",
-   "2026-11-14 tools/country_briefs.py refreshed by the builder"
+   "2026-11-14 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "783daef5495216cd9064a631457b1b668ed7faaf3b6e513ca32303a76e824146",
+  "content": "f4299dd7f8c433e99ddb930193b1519a5f3a1d4e248f992c7713b152f7ae5254",
   "generated": "2026-10-31",
   "key": "XXVIII/AUA/107",
   "ready": false,
-  "sha": "4d3f2f9b2bcd2165531d2aee6e9cb077e86325ec171582592d83142fd57cb39e",
+  "sha": "0a423cacfa6fe145998ed9184947d6eab87de0061b551d6b593ed32078c27246",
   "title": "Ausschussbegutachtung betr. \"JA zum Schutz der Kinderrechte. JA zum 3. Fakultativprotokoll (individuelles Beschwerderecht für Kinder). NEIN zu den IGV der WHO, die Kinder- und Elternrechte nicht explizit schützen.\""
  },
  "at-burgerinitiative-betreffend-ja-zum-schutz-der-ki-a-pb-1-00932-top-24": {
@@ -100,18 +101,30 @@
   "sha": "4ce7aebd4a054aa392f4e4aa0baf515752330b3fe27ffec344b79dfeda4437e9",
   "title": "Europäisches Moratorium für Staatstrojaner und kommerzielle Spähsoftware (GRÜNE)"
  },
+ "at-klares-nein-osterreichs-zu-einer-anlasslosen-vor-xxviii-a-1181": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "384de4835b68f5edd60cdd54fc717400253f872fd744f593d8a0c5c7fabb67e7",
+  "generated": "2026-11-21",
+  "key": "XXVIII/A/1181",
+  "ready": false,
+  "sha": "85e48626922dae5c5016c214e564094a49468f808165581a36a42adfd07b930e",
+  "title": "Klares Nein Österreichs zu einer anlasslosen Vorratsdatenspeicherung auf EU-Ebene (GRÜNE)"
+ },
  "at-mehr-transparenz-bei-der-schulischen-sexualerzie-xxviii-a-1120": {
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-31 tools/country_briefs.py refreshed by the builder",
-   "2026-11-14 tools/country_briefs.py refreshed by the builder"
+   "2026-11-14 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "19ff43d51a134419729c3038b41a58a8d7406f78aad5f0581862d07f70c9ccb8",
+  "content": "5277ee060511723c031d57e63fe5edbf4842fb5e19f37a75406679682d9e8720",
   "generated": "2026-10-17",
   "key": "XXVIII/A/1120",
   "ready": false,
-  "sha": "14e2415b6b00e38d8483e8ec6bef92b741bff0878895ba4680a9aba8f4b43722",
+  "sha": "252a57acd90182fe58cd614ee167ea380c61760d8c727f1f0d40817b8e57e4bb",
   "title": "Mehr Transparenz bei der schulischen Sexualerziehung (FPÖ)"
  },
  "at-osterreichische-familien-entlasten-statt-weiter-xxviii-a-1143": {
@@ -120,13 +133,14 @@
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
    "2026-10-31 tools/country_briefs.py refreshed by the builder",
-   "2026-11-14 tools/country_briefs.py refreshed by the builder"
+   "2026-11-14 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "ff80ba5899c99600f2290cb11dbba5ee3e41e3491e0e963fee72b91a6895c59f",
+  "content": "e2c0d00fd1bf25673e1632f02d92da1f617a34ef5f76770f21c5a5149b8247f5",
   "generated": "2026-10-17",
   "key": "XXVIII/A/1143",
   "ready": false,
-  "sha": "ee2cd1c2f453f87fe4f8941cba91490dbc9361ce3f49201860bb671aefe457dd",
+  "sha": "cda52d44268b08f9ed23a44dc511b56b81db8c460faa1673d326d108bda74385",
   "title": "Österreichische Familien entlasten statt weiter vertrösten - Elterngeld jetzt! (FPÖ)"
  },
  "at-schutz-christlicher-minderheiten-als-voraussetzu-xxviii-a-1022": {
@@ -150,13 +164,14 @@
    "2026-10-17 tools/country_briefs.py refreshed by the builder",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "fbe176fac4f4ffe5461e6fcab0a8bba54ffbe43475b63b49ea897416f5ac69c7",
+  "content": "85015abd4844a6def009baadf3120cba221a3a9ed636a0903c798dc83d66542d",
   "generated": "2026-10-11",
   "key": "XXVIII/I/525",
   "ready": false,
-  "sha": "2d49a9bf664a9b3582d58b8e9c9f24b27e0133b7bba9f812e5bdc89eb4d922d5",
+  "sha": "a647329105168998d5737c0016c126877dd41957b4df551e400f3e7eb380942d",
   "title": "Sterbeverfügungsgesetz-Novelle 2026 - StVfG-Nov 2026"
  },
  "at-verbesserung-der-sterbeverfugung-fpo-xxviii-a-1026": {
@@ -164,13 +179,14 @@
    "2026-10-17 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "3f56e6215bd937e07d1d42c1cb5c0adff7008b07f3b737b936b7e867cde9abfb",
+  "content": "2b37ac1ee6eeac5f2ae9a3c3873c47800a33dc6b7abb5685b71d1a8e5b90f801",
   "generated": "2026-10-17",
   "key": "XXVIII/A/1026",
   "ready": false,
-  "sha": "14ab1c1b270632cbed489761f7a93ba4ed0c63aecd09e49cafba616e18d06870",
+  "sha": "5cd6e2369931282623f3b5b89fa6750b3fcd454dde70a5fec5308229ed7be8d5",
   "title": "Verbesserung der Sterbeverfügung (FPÖ)"
  },
  "at-verbesserung-der-sterbeverfugung-xxviii-a-1026": {
