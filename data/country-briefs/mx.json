@@ -25,13 +25,14 @@
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-11-07 tools/country_briefs.py refreshed by the builder"
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "f52c361ed5efb0b64bf16f98bc3e2985bc244a26ac1511dc9f7e1757541ff830",
+  "content": "326626aa4e84f442deabf24d1ba9266d0b1d649a3d2b643adc26c1034541fcbe",
   "generated": "2026-10-21",
   "key": "66/7909",
   "ready": false,
-  "sha": "e428c9687fdbf55b0883fd29d9d88883747541a5c2410917c1ed630ae0106fec",
+  "sha": "55f49d623dcd01797f418a33691d306505ff47ad379dfb0893de0a477ca63cb6",
   "title": "Que adiciona diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia del derecho a la muerte digna."
  },
  "mx-que-adiciona-diversas-disposiciones-de-la-consti-66-p-20261006-ii-1-html-iniciativa30": {
@@ -48,46 +49,50 @@
  "mx-que-adiciona-diversas-disposiciones-de-la-ley-ge-66-7436": {
   "changelog": [
    "2026-10-24 tools/country_briefs.py drafted every cell",
-   "2026-11-07 tools/country_briefs.py refreshed by the builder"
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "b3e97a9e0ccd41e0729f7054f5148283819a6d194bccd6843767d9d374150b82",
+  "content": "0e0e181fe6375be52daf4d0439f64f2aa6807ac8804e3ab3d2383bbee50acbf3",
   "generated": "2026-10-24",
   "key": "66/7436",
   "ready": false,
-  "sha": "b6f18962ab72d8b772ccac2e1272b69a0797f513041cb425fdd07f6cd2a96fff",
+  "sha": "3561111ee76bdb1204b5dcd68dc93a6a8fabde4f907736d37d578ca8659e201d",
   "title": "Que adiciona diversas disposiciones de la Ley General de Salud, en materia de reproducción asistida."
  },
  "mx-que-adiciona-diversas-disposiciones-de-la-ley-ge-66-8189": {
   "changelog": [
-   "2026-11-07 tools/country_briefs.py drafted every cell"
+   "2026-11-07 tools/country_briefs.py drafted every cell",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "4141506d9eb33386f508e89903ca95151ac96f01a1c0fe06f3ca3264f9aaca1b",
+  "content": "d5bc34747980f13cc35aa28fa8884402be2f0b5b1af5cfd9a40e18a89120f875",
   "generated": "2026-11-07",
   "key": "66/8189",
   "ready": false,
-  "sha": "8084c105230bce9b7798544443f726276e4abbbceb2acf9a355b32478406ccb0",
+  "sha": "1518b0505504ccff1a020f2b727f35ee849b8f2ff77b0b5d9d38a26c6ee594d7",
   "title": "Que adiciona diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de protección frente a la violencia y los contenidos perjudiciales en entornos digitales, así como de obligaciones de prevención, detección, retiro y no amplificación algorítmica por parte de las plataformas digitales."
  },
  "mx-que-adiciona-diversas-disposiciones-de-la-ley-ge-66-p-20261028-ii-6-html-iniciativa2": {
   "changelog": [
-   "2026-11-07 tools/country_briefs.py drafted every cell"
+   "2026-11-07 tools/country_briefs.py drafted every cell",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "acc11b0fc1cc3caa2397dfb6a4c638e6d0548a266befcde658a2d416afb11490",
+  "content": "b61732b84ad25e68d92734e0db9c843a5fe9ead68e4955f603493c57e49ff1e5",
   "generated": "2026-11-07",
   "key": "66/p/20261028-II-6.html#Iniciativa2",
   "ready": false,
-  "sha": "383d71741544bfaec12e4caade03d1eaeef34f3cdf98dc02f6829611eceb8b30",
+  "sha": "7200ec77c278d9b0235a16f6e4c68e97e76d90d4b32b1a0486016d640658f114",
   "title": "Que adiciona diversas disposiciones de la Ley General de Población y de la Ley General de Salud, en materia de registro y consulta de la voluntad de donación de órganos, tejidos y células con fines de trasplante a través de la clave única de registro de población."
  },
  "mx-que-adiciona-el-articulo-47-de-la-ley-general-de-66-7485": {
   "changelog": [
-   "2026-10-24 tools/country_briefs.py drafted every cell"
+   "2026-10-24 tools/country_briefs.py drafted every cell",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "73b67f8e0a5312451da18f8b9e967da76ae8083a72c8c74b47e6681c52e9c501",
+  "content": "da61dab2207c0d7418dc47656f864532d72e623d4f11b1b1bbf2833c74bfd834",
   "generated": "2026-10-24",
   "key": "66/7485",
   "ready": false,
-  "sha": "305b4950db0a3bbba0734aabae71c554a218ca47b40a6d2707babc01191a02df",
+  "sha": "87b3b18c74a6e05fbb5c5ad135326805e3300cc70745d78e9a27fbf745d7f62e",
   "title": "Que adiciona el artículo 47 de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de protección a la infancia contra la explotación comercial y trabajo infantil en entorno digital y redes sociales."
  },
  "mx-que-adiciona-el-articulo-4o-de-la-constitucion-p-66-p-20261020-ii-2-html-iniciativa4": {
@@ -106,40 +111,65 @@
    "2026-10-12 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-11-07 tools/country_briefs.py refreshed by the builder"
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "c24d8903b061d4658a1bbd35fe12392f8a08c81b8e4c1f98165210e4ee4cb2f0",
+  "content": "0337d6e87cd119e3b04a497161e319eb082f1402db06e93a8f2940ee854af21e",
   "generated": "2026-10-12",
   "key": "66/p/20260922-II-5.html#Iniciativa11",
   "ready": false,
-  "sha": "c1ce151af0d7325c2a33e835e2420e9458ab825710557e48b2e9e4d2181bfffc",
+  "sha": "ad68ab341eb16c438b1716a3c8bbfc6c908c9c7b5d06fc5e6f8e3b9223ca9dba",
   "title": "Que adiciona el artículo 91 de la Ley del Seguro Social, para garantizar a las personas trans el acceso a tratamientos hormonales, atención médica especializada e intervenciones médico-quirúrgicas bajo los principios de igualdad, no discriminación y libre desarrollo de la personalidad."
+ },
+ "mx-que-adiciona-los-articulos-101-bis-5-y-101-bis-6-66-p-20261118-ii-2-html-iniciativa5": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "96e71e8a947dc4ea8d12b07709f49eded52bc9701df494ac8681bcb8f0e779ec",
+  "generated": "2026-11-21",
+  "key": "66/p/20261118-II-2.html#Iniciativa5",
+  "ready": false,
+  "sha": "340cccf59d6fa8a860a11a0f44bd39c620db34ce8d1782aa50f2c7e09f7d80d1",
+  "title": "Que adiciona los artículos 101 Bis 5 y 101 Bis 6 a la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de protección integral de niñas, niños y adolescentes en el entorno digital, prevención de riesgos derivados del diseño de plataformas digitales y regulación de la publicidad basada en perfilado."
+ },
+ "mx-que-adiciona-tres-parrafos-al-articulo-4o-y-una-66-p-20261109-ii-1-html-iniciativa1": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "ac5b9af3b48da73a9391cb1ea17eaa0c8ef23c49168806ac4b34fb56255d6907",
+  "generated": "2026-11-21",
+  "key": "66/p/20261109-II-1.html#Iniciativa1",
+  "ready": false,
+  "sha": "79a7a2a20ea261417938cecce7dabcd9c6bc8b7e7022d29e001bc597973860a2",
+  "title": "Que adiciona tres párrafos al artículo 4o. y una fracción XXIX-AA al artículo 73, ambos de la Constitución Política de los Estados Unidos Mexicanos, con el objeto de reconocer el derecho a la muerte digna mediante la prestación de ayuda médica para morir."
  },
  "mx-que-adiciona-un-articulo-67-bis-a-la-ley-general-66-7722": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-11-07 tools/country_briefs.py refreshed by the builder"
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "37a4fdf0c7eab5e777c565d4210e216a35f566e39a1e00841baf63c9eef332fc",
+  "content": "e8a57c78121d29e86a9fc2f4e46fc6cff8e82b10890b3d540f4a1529af53975f",
   "generated": "2026-10-10",
   "key": "66/7722",
   "ready": false,
-  "sha": "338569544afaed9e30b278da006d95cf07803e3f96f23ba19c0f3551813ddccb",
+  "sha": "87531760e01c8c465d1735fd9eba492eddfe44926df7038c9d66bb81f366f268",
   "title": "Que adiciona un artículo 67 Bis a la Ley General de Salud, en materia de maternidad subrogada."
  },
  "mx-que-adiciona-un-parrafo-al-articulo-1o-de-la-con-66-7585": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-11-07 tools/country_briefs.py refreshed by the builder"
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "2f3d6710c400afd97cacdf9025ee86af05f66d5e6084b8842bf73f5d02c860c7",
+  "content": "817a45d43b3aa251683c67a8d081f7ca8a8efa9776af039546287d4c63df9dd4",
   "generated": "2026-10-21",
   "key": "66/7585",
   "ready": false,
-  "sha": "0568632e3c9f9f5d09ba417b42a576b2ee908e3d2418e252792f190a2ef5cbee",
+  "sha": "1f76b6dc6b5d4a7cfcd9bf9a7b5444ae1e98add9a8400abe57544c3105fb09d9",
   "title": "Que adiciona un párrafo al artículo 1o. de la Constitución Política de los Estados Unidos Mexicanos; en materia del derecho a una muerte digna y eutanasia."
  },
  "mx-que-adiciona-un-parrafo-al-articulo-4o-de-la-con-66-p-20260923-ii-1-html-iniciativa4": {
@@ -147,61 +177,66 @@
    "2026-10-12 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-11-07 tools/country_briefs.py refreshed by the builder"
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "64ee5a4e6ca725cc0ec724caf6cc7bf1f45f197e0ee96b668bed4b84ae1df92e",
+  "content": "4de167612a85b38e5c707318928c0f4c7bd125f6a07ed89d5515881ce0049ed8",
   "generated": "2026-10-12",
   "key": "66/p/20260923-II-1.html#Iniciativa4",
   "ready": false,
-  "sha": "cc262156269a6b0786f0406fff468c86cf4791705370148c5491df6ff1c0acc9",
+  "sha": "3018393419e686e6a9c5bff2ea6765ac40563c72dc9876b32acba7eaf7100902",
   "title": "Que adiciona un párrafo al artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos, en materia del derecho humano a una muerte digna, autodeterminación al final de la vida y eutanasia médicamente regulada."
  },
  "mx-que-expide-la-ley-federal-para-la-proteccion-int-66-p-20261027-ii-1-2-pdf-page-2": {
   "changelog": [
-   "2026-11-07 tools/country_briefs.py drafted every cell"
+   "2026-11-07 tools/country_briefs.py drafted every cell",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "41ef2143b1175cb8d6eb9ccf6d442d3602a3063d0790ff028be1e41993f2dea6",
+  "content": "ab00f0328b1febb28c6e166bbdb48730477ea3ef35071e4850d9345669360d45",
   "generated": "2026-11-07",
   "key": "66/p/20261027-II-1-2.pdf#page=2",
   "ready": false,
-  "sha": "24dbac045372a1273af5b290927ce66f487cbc0898158536d33a089d31de11a9",
+  "sha": "1dd13ce6e7738360b877b5d552725c4ad86b4c5224b633c5086566fd19553cf4",
   "title": "Que expide la Ley Federal para la Protección Integral de Niñas, Niños y Adolescentes en Entornos Digitales."
  },
  "mx-que-expide-la-ley-general-de-proteccion-del-desa-66-7978": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell",
-   "2026-10-24 tools/country_briefs.py refreshed by the builder"
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "336f7f6d1e29bc6aaed8d5cf6f0bc6181b2456b8f2eeb2077474c49438110a2a",
+  "content": "1dc9244d81e9bdab78461bb25635f2367fa20a49c7116e94fc3364197c3f320c",
   "generated": "2026-10-21",
   "key": "66/7978",
   "ready": false,
-  "sha": "f80bb318640f1e3df27326878529469bd72ea66ff8c4a7d619a04b044291fa11",
+  "sha": "9852952355215f6ef8889690bad8e8bd041e570bf2f7ceac3b287ca1c4680ade",
   "title": "Que expide la Ley General de Protección del Desarrollo Evolutivo de las Niñas, Niños y Adolescentes en Entornos Digitales."
  },
  "mx-que-reforma-adiciona-y-deroga-diversas-disposici-66-7586": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-11-07 tools/country_briefs.py refreshed by the builder"
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "31b711f76c72facf48fedad901fdfd6de758f28bea81630748ed76c20883bf07",
+  "content": "be2e0cfef76457135e4faea7a4db3c52d06a785c2bf7fe2e87531e25fccd45df",
   "generated": "2026-10-21",
   "key": "66/7586",
   "ready": false,
-  "sha": "909ccc53f53b651774a9e0340710da58715ccb1640b35eb54858172c7e3f9117",
+  "sha": "f5c57385cf8cb4792fe73555130f1c24cb277648c11238668267a05ff2e68a24",
   "title": "Que reforma, adiciona y deroga diversas disposiciones de la Ley General de Salud, en materia del derecho a una muerte digna y eutanasia."
  },
  "mx-que-reforma-diversas-disposiciones-de-la-constit-66-p-20260914-ii-2-html-iniciativa2": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell",
-   "2026-10-24 tools/country_briefs.py refreshed by the builder"
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "1ad975a004b18cf945677e990a3409920eba8bed21598b0424a76e639d5207e5",
+  "content": "70b76e9cb464b3a08b06d9c90e294453f1861a07e205d82fd0dbbbfe356d3079",
   "generated": "2026-10-21",
   "key": "66/p/20260914-II-2.html#Iniciativa2",
   "ready": false,
-  "sha": "7277e520854b07adbf14a123b1eda8585732b30bbfcd326ffa2b76b4917ec5db",
+  "sha": "a5548d73627bd81dc7bc3101e579238d53de868938cb7e32c2cc74bb72536ba0",
   "title": "Que reforma diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de libertad de expresión."
  },
  "mx-que-reforma-diversas-disposiciones-de-la-ley-gen-66-7785": {
@@ -209,26 +244,28 @@
    "2026-10-12 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-11-07 tools/country_briefs.py refreshed by the builder"
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "980d8390fc349fb8f92ed8bdb8bf3d26abb4f782e31261df4bc8b378c702dea1",
+  "content": "b6e5477c06f476e772a579758cc7ac1645d26a56ca859292e2bd37359417b40b",
   "generated": "2026-10-12",
   "key": "66/7785",
   "ready": false,
-  "sha": "43a4f4cc63c0f463938961669f4e1f843ea935dcf12d90f9fb6ec3c545b08bdc",
+  "sha": "d20628f1e66d4eb24c82a836003c1d2ed735cf78747e51ce257b65ee5cdeebc4",
   "title": "Que reforma diversas disposiciones de la Ley General para prevenir, sancionar y erradicar los Delitos en materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, en materia de armonización e incorporación de la SHCP a la comisión intersecretarial."
  },
  "mx-que-reforma-diversas-disposiciones-del-codigo-pe-66-7910": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-11-07 tools/country_briefs.py refreshed by the builder"
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "97feb8693137b2b22e8c5057f6b129e7c572216c621a066484793f8d4d89c78e",
+  "content": "27d4c3b614ee81885b19216b31ba70cc68d5edb91a113025d055be5d72a9b376",
   "generated": "2026-10-21",
   "key": "66/7910",
   "ready": false,
-  "sha": "9878bc611bebf967ae0b205eac377a42d5c094132e95fb501954150a32f2f104",
+  "sha": "35178a91b5ce7dc913e4cf414abcda6d58f6edcfca36aca59dd9afd5465b2316",
   "title": "Que reforma diversas disposiciones del Código Penal Federal y de la Ley General de Salud, en materia del derecho a la muerte digna."
  },
  "mx-que-reforma-diversas-disposiciones-del-codigo-pe-66-p-20261006-ii-1-html-iniciativa31": {
@@ -270,36 +307,50 @@
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-11-07 tools/country_briefs.py refreshed by the builder"
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "f3104074fba7fd4851673d5fe160405610857896424a59095940dfcce6290ca2",
+  "content": "11c23677447ed7a0f754162ba6c044b08cb202592ea1f239577bf5bf5645e1e3",
   "generated": "2026-10-21",
   "key": "66/p/20260914-II-1.html#Iniciativa46",
   "ready": false,
-  "sha": "85765e1bccc9001146ded534e11cb5164be8e39cabf5e36775dc71962b492567",
+  "sha": "035ae54f3086509a45a9d33b19b5f629ff5b14ed72b91deb97ff31b4191df8c3",
   "title": "Que reforma el artículo 312 del Código Penal Federal, en materia del derecho a una muerte digna y eutanasia."
  },
  "mx-que-reforma-el-articulo-46-de-la-ley-general-de-66-7437": {
   "changelog": [
    "2026-10-24 tools/country_briefs.py drafted every cell",
-   "2026-11-07 tools/country_briefs.py refreshed by the builder"
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "32016f0e45422833522d124baaf14f0f44fc2e74ee01bff3ebb81ef3ac9896be",
+  "content": "e6a768cc7a8482d73079ab2061157eef5949be923362959eb9b7292527967efd",
   "generated": "2026-10-24",
   "key": "66/7437",
   "ready": false,
-  "sha": "c3f03efd67a48006b85282ea35dd8cd83ca6781b7a916125847bce37b4ed6768",
+  "sha": "16b14a53e0427dc9ef68c1118d2810cd98091e628b2e11d512cf01d2e43abe18",
   "title": "Que reforma el artículo 46 de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias, en materia de reproducción asistida."
+ },
+ "mx-que-reforma-el-articulo-9o-de-la-ley-general-de-66-8284": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "ad882f1e9d54a723350d16cfb433cfcce670f2468e46641ce7513d4351823ff3",
+  "generated": "2026-11-21",
+  "key": "66/8284",
+  "ready": false,
+  "sha": "f47f5d118ee155c6e57b7a1b740da763d792dc060593d9dc70d7d9770201e479",
+  "title": "Que reforma el artículo 9o. de la Ley General de Cultura y Derechos Culturales, en materia de orientación sexual, expresión de género e identidad de género."
  },
  "mx-que-reforma-los-articulos-85-y-89-de-la-ley-gene-66-p-20261027-ii-1-html-iniciativa3": {
   "changelog": [
-   "2026-11-07 tools/country_briefs.py drafted every cell"
+   "2026-11-07 tools/country_briefs.py drafted every cell",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "35754771b6d21cb946e7eabf3a8275131d31ae7689799122f7c0707ebf811448",
+  "content": "3b00ccc4e728e11687b64920881a7815c98823259d64d618401997c18361ec1d",
   "generated": "2026-11-07",
   "key": "66/p/20261027-II-1.html#Iniciativa3",
   "ready": false,
-  "sha": "8a1cebb1900681ce44f745f3dc0354e17e056b7149779735d9d8837f13404cea",
+  "sha": "778802a6a0e134aa4e8e3beea2bd152dd5ab03134e87fbaae2cc5dda359604ca",
   "title": "Que reforma los artículos 85 y 89 de la Ley General para prevenir, sancionar y erradicar los Delitos en materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, en materia de actualización institucional, perspectiva de género y prevención de la revictimización."
  },
  "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-6709": {
@@ -307,13 +358,14 @@
    "2026-10-10 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-11-07 tools/country_briefs.py refreshed by the builder"
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "99a68dda20e600d2996d68109d30fd3c29d9b3f2219fdb0659a6907ca7d1ec1e",
+  "content": "c15b2a05bc74be379aa478a6170828fa68de43b8ab90511e78dbbc48fae2f195",
   "generated": "2026-10-10",
   "key": "66/6709",
   "ready": false,
-  "sha": "001fcf1b283453a343eeda43825f2ca40fa6ef2bdabc2e9d34f9af023f25b267",
+  "sha": "3743f642357050b76aae83370c357dbe1ff6c5539dfd5dd458582d5b925279d8",
   "title": "Que reforma y adiciona diversas disposiciones de la Ley General de Salud y del Código Penal Federal, en materia de despenalización y regulación de la eutanasia."
  },
  "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-7452": {
@@ -321,13 +373,14 @@
    "2026-10-12 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-11-07 tools/country_briefs.py refreshed by the builder"
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "05a97616ca0588d9ad8bf817150d55df98796b268a5938f38323a57c082dbd15",
+  "content": "bfdaad87087e78b371aaaf48e1420d6466f7a2a57a05f5dd51e796c8744d7613",
   "generated": "2026-10-12",
   "key": "66/7452",
   "ready": false,
-  "sha": "61817b825d28d4a01d1ed9e32b73a888a7cb03bdc04fbf00780c844358c3f5e8",
+  "sha": "48f8de0601b21125e46f5872c02e78af3d1ac69718c1bdf026dd66d2fb6aada3",
   "title": "Que reforma y adiciona diversas disposiciones de la Ley General de Turismo, de la Ley General de los Derechos de Niñas, Niños y Adolescentes y de la Ley General para prevenir, sancionar y erradicar los Delitos en materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, en materia de prevención de la trata y la explotación en contextos turísticos."
  },
  "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-7629": {
@@ -335,25 +388,27 @@
    "2026-10-10 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-11-07 tools/country_briefs.py refreshed by the builder"
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "e8d44b3e64f98a563758eacd79a64edb049975abaddb4d4cd4523388f0f2c591",
+  "content": "59485fe4cb97c4ef64718f5a522632a9b9018c5fb802a442df76f941507fed55",
   "generated": "2026-10-10",
   "key": "66/7629",
   "ready": false,
-  "sha": "9b1577b9f572b89a704a0dcd49457a6dc5ee2db791f2a0440b092caea26b290a",
+  "sha": "293bcc70d96be827e5689ead6b87dc403180633acdc000826cb936baead939ed",
   "title": "Que reforma y adiciona diversas disposiciones de la Ley General de Salud, de la Ley General para prevenir, sancionar y erradicar los Delitos en materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de Estos Delitos y del Código Penal Federal, en materia de prohibición de la gestación subrogada."
  },
  "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-7833": {
   "changelog": [
    "2026-10-24 tools/country_briefs.py drafted every cell",
-   "2026-11-07 tools/country_briefs.py refreshed by the builder"
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "cc5ab2d386ad572147db5b3bbfa21216045d3a8e4c73f87306192f699567ce95",
+  "content": "f4353c3c945b01aff2ba7766f8c5dbddf7ab0a3209c1cb1c84236463edb14ed8",
   "generated": "2026-10-24",
   "key": "66/7833",
   "ready": false,
-  "sha": "ee736df5c63e3125b49877223887b35551399e0f1ce4e0b9cc5c45a20edde989",
+  "sha": "be4ef4c302bd89685adc9de68fae28171be22100371237ccd48221fcdaa35218",
   "title": "Que reforma y adiciona diversas disposiciones de Ley General para prevenir, sancionar y erradicar los Delitos en materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, en materia de prohibición de la gestación subrogada."
  },
  "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-7836": {
@@ -361,35 +416,49 @@
    "2026-10-10 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-11-07 tools/country_briefs.py refreshed by the builder"
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "044aaf122059cbfc336e56b5a504665f812c86059949deeab07cf22daf60fbe6",
+  "content": "6a37dbcd6b0f2ab8ff9dff85c119d2b9f60beb0d966cfba239b3b01d06bb50ef",
   "generated": "2026-10-10",
   "key": "66/7836",
   "ready": false,
-  "sha": "0f1886d1d1df2780e9aaceddf5da6ade10493f307ed96b262ca87d7d67a45a10",
+  "sha": "ce31c3a3dc59a3ec9a378e911df6f7afc91ec9c6f287c1516b9ef225946a80e6",
   "title": "Que reforma y adiciona diversas disposiciones de la Ley General para prevenir, sancionar y erradicar los Delitos en materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de Estos Delitos, en materia de reclutamiento forzado de personas."
+ },
+ "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-8048": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "59beba6b7f69e5eb7b71fcba5d19cc57533c635eefacf2582d8922168b04af53",
+  "generated": "2026-11-21",
+  "key": "66/8048",
+  "ready": false,
+  "sha": "f4c2e038dc67b235381509927e039249f5228cf14c3ef72b552f1a9d491f978a",
+  "title": "Que reforma y adiciona diversas disposiciones de la Ley General de Educación, en materia de educación sexual integral obligatoria, con perspectiva de género y prevención del embarazo"
  },
  "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-8085": {
   "changelog": [
-   "2026-11-07 tools/country_briefs.py drafted every cell"
+   "2026-11-07 tools/country_briefs.py drafted every cell",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "0f8d5f2bbedb7169057e705f875848abef696a60b0ed86a7f3e0d64ccd076984",
+  "content": "0efae72f0809ea67bf3c7c5dcaa31e005f598109fcd9d1b4e0abe8ae9ba25a4d",
   "generated": "2026-11-07",
   "key": "66/8085",
   "ready": false,
-  "sha": "ff26f66ff8dbc107ef6cea83d9339949baff429b3bc86fc7b5827ac8b74ed991",
+  "sha": "3a8e701594afe5d5dcfe4ee9f93b48c2dccdaf4a2b8b98c65d40ff094accaf65",
   "title": "Que reforma y adiciona diversas disposiciones de la Ley General de Educación, en materia de educación en el hogar y de portabilidad de la trayectoria educativa."
  },
  "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-8142": {
   "changelog": [
-   "2026-11-07 tools/country_briefs.py drafted every cell"
+   "2026-11-07 tools/country_briefs.py drafted every cell",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "ff199d42a689c1d2c7e42b869981fbd53afb63eeddb63f7dba74b5a023c5ddd5",
+  "content": "c3a068156740e0df7e3747732719136080fef4af330759c28ca225e4b9341ab4",
   "generated": "2026-11-07",
   "key": "66/8142",
   "ready": false,
-  "sha": "9aeef15c1cb995b1e3ab2c5a105290b523eb16ecea07f0637146cb2b41958428",
+  "sha": "ba717af58a8de60a4ef767fee96c18f7a9b11636022eca73d378c55b3b8d7a26",
   "title": "Que reforma y adiciona diversas disposiciones de la Ley General para prevenir, sancionar y erradicar los Delitos en materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, de la Ley Federal contra la Delincuencia Organizada, de la Ley General de los Derechos de Niñas, Niños y Adolescentes y del Código Penal Federal."
  },
  "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-p-20260922-ii-1-2-pdf-page-69": {
@@ -397,13 +466,14 @@
    "2026-10-12 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-11-07 tools/country_briefs.py refreshed by the builder"
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "edeb34ce1fb809ab5f5783eaa2e54c648533912dd607758368d050494d232834",
+  "content": "dd8c74dc62d4cb0ea6ecf1a51f552c35d0418023e7fa720241e7af78950eb224",
   "generated": "2026-10-12",
   "key": "66/p/20260922-II-1-2.pdf#page=69",
   "ready": false,
-  "sha": "7b15019e30b90bd7f2be29608cc5cd075d29982be07150f4e12e40fd98824c7f",
+  "sha": "cc9a61304c1d3741881ffa21f195ddf2f9edd01864630345c3a91f728121e7a4",
   "title": "Que reforma y adiciona diversas disposiciones de la Ley General de Salud y del Código Penal Federal, en materia de muerte digna, eutanasia voluntaria y prestación médica de ayuda para morir."
  },
  "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-p-20260922-ii-2-html-iniciativa3": {
@@ -411,13 +481,14 @@
    "2026-10-12 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-11-07 tools/country_briefs.py refreshed by the builder"
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "d1f1b995a2b599b742f336c99b64d51cb2b62807e3f86e4ee3cc765f8896b01e",
+  "content": "ca7c00e9a89d95273fafcfbb9d9bf02fd7f2852054ab96c85407ca5723b93d77",
   "generated": "2026-10-12",
   "key": "66/p/20260922-II-2.html#Iniciativa3",
   "ready": false,
-  "sha": "6f6e3d37d335fcb4aeee3e2d065a34cf4aded8e167557ffa9d4b7e29ed569695",
+  "sha": "2df7f0ae9a45722e12e48796ee07363826c3304c16495ee0d82a8a649212f925",
   "title": "Que reforma y adiciona diversas disposiciones de las Leyes de Migración; General de los Derechos de Niñas, Niños y Adolescentes, y General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, en materia de protección integral de niñas, niños y adolescentes denominados \"jóvenes o niños de circuito\"."
  },
  "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-p-20260929-ii-6-1-pdf-page-81": {
@@ -425,13 +496,14 @@
    "2026-10-12 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-11-07 tools/country_briefs.py refreshed by the builder"
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "1da33151ace90e3aa8ed21fdad5eb83e1e3271016f2abd66b01bc26b65c73870",
+  "content": "a4e730a854fc417d5b145adae29a759ba29980a9a7b79c294c16aa6eb8eb4a86",
   "generated": "2026-10-12",
   "key": "66/p/20260929-II-6-1.pdf#page=81",
   "ready": false,
-  "sha": "765a023b7778d57851b43ce6cbd8b4b347e70deeb4a4e7ee2ca804bce4069a97",
+  "sha": "f71a9e5cef09cf1b58a285f8e9488d500e13d9e7b31ef41f294d0545a75655e6",
   "title": "Que reforma y adiciona diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de infancias seguras en el entorno digital."
  },
  "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-p-20261006-ii-1-html-iniciativa28": {
@@ -452,13 +524,14 @@
    "2026-10-10 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-11-07 tools/country_briefs.py refreshed by the builder"
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "82f05b4d00305fc3b5a2c62fd1bff9680ed16442ad12668e7b2174512a412dc0",
+  "content": "86fecaef5e2ceb02c1ea9a9a5f4fb18617932737b0aaa22fd42354f6f92f1ce4",
   "generated": "2026-10-10",
   "key": "66/p/20261007-II-5.html#Iniciativa1",
   "ready": false,
-  "sha": "8a9054ca27af26c2fe14e804da212e8b3e628998caecdcd7c0dc26a6403034d6",
+  "sha": "f3b8a39871a72cc251d969d5e1b50989deb49600581934984b0b360c9bd51b22",
   "title": "Que reforma y adiciona diversas disposiciones de la Ley General para prevenir, sancionar y erradicar los Delitos en materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de Estos Delitos, y de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de prevención y sanción de la explotación laboral y económica de niñas, niños y adolescentes."
  },
  "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-p-20261020-ii-1-4-pdf-page-79": {
@@ -483,18 +556,63 @@
   "sha": "d1774f5065f2dfc96ab97a896d56e0d9a80df89e815ec7f49bd93bc4653083a4",
   "title": "Que reforma y adiciona diversas disposiciones de la Ley General de Educación, en materia de educación en el hogar y de portabilidad de la trayectoria educativa."
  },
+ "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-p-20261103-ii-5-html-iniciativa3": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "6d8842bb6a12d591e7403aa97610b284b608b52d76980838f8fe0b0c498302a4",
+  "generated": "2026-11-21",
+  "key": "66/p/20261103-II-5.html#Iniciativa3",
+  "ready": false,
+  "sha": "97fb7230bdedf91a8dac1086cbebf64adaeb8811b3aa0be4a895da298df27350",
+  "title": "Que reforma y adiciona diversas disposiciones de la Ley General de Educación, de la Ley de Coordinación Fiscal y del Código Penal Federal, en materia de pueblos y comunidades afromexicanas, inclusión educativa, fiscalización de recursos y combate al discurso de odio racial."
+ },
+ "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-p-20261118-ii-1-1-html-iniciativa19": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "fcfa8ad5cc36b15d3d73d2811960694e573ac69783008b53f0f9cde3dc337644",
+  "generated": "2026-11-21",
+  "key": "66/p/20261118-II-1-1.html#Iniciativa19",
+  "ready": false,
+  "sha": "57e4c1a07d2f04f72557caed3970b5a5f8e452059dda5da6acbf649c8c1bb42b",
+  "title": "Que reforma y adiciona diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de protección integral y seguridad en el entorno digital."
+ },
+ "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-p-20261119-ii-1-html-iniciativa2": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "6660ac36bad4105c89e59632b34c4c1fa40546bfa1e0260fb48a158c08d56b49",
+  "generated": "2026-11-21",
+  "key": "66/p/20261119-II-1.html#Iniciativa2",
+  "ready": false,
+  "sha": "106bbb6bf2bc4191d8f516829d93ed4df5e835c9f8554b58b483add2d2507a70",
+  "title": "Que reforma y adiciona diversas disposiciones de la Ley de Asistencia Social, en materia de reconocimiento, protección y atención integral de la diversidad familiar."
+ },
  "mx-que-reforma-y-deroga-diversas-disposiciones-del-66-7467": {
   "changelog": [
    "2026-10-12 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
    "2026-10-24 tools/country_briefs.py refreshed by the builder",
-   "2026-11-07 tools/country_briefs.py refreshed by the builder"
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "8f23ed555c4c887925ea871d8a8fbff8e8c694737bafeb9ae60f5cd5871d7a01",
+  "content": "b3cdf4cd8edbda08659923ef7ec5c45e9249df377beead71bb9b2df1ae0cd8dd",
   "generated": "2026-10-12",
   "key": "66/7467",
   "ready": false,
-  "sha": "35b0771a05e93665828447d5e16bcc22eabaafb12cca3ab9f629f70206ee9c07",
+  "sha": "5bab6f9e40c38b4335e96b049cc9f5077f879b76ce8cf6558ca853a33baed7d6",
   "title": "Que reforma y deroga diversas disposiciones del Código Civil Federal y del Código de Comercio, en materia de matrimonio igualitario."
+ },
+ "mx-que-reforma-y-deroga-diversas-disposiciones-del-66-p-20261103-ii-1-1-html-iniciativa9": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "aa4f291717675fe5124784723ede6229f65216b4d3afe4c70f3fcd9e41bd139f",
+  "generated": "2026-11-21",
+  "key": "66/p/20261103-II-1-1.html#Iniciativa9",
+  "ready": false,
+  "sha": "04bad8c83c2f5c1005feb7ff3b9e5e09c98c4887a6c96dbbe1e4b97def8258e2",
+  "title": "Que reforma y deroga diversas disposiciones del Código Civil Federal, en materia de matrimonio igualitario, igualdad jurídica de los cónyuges y divorcio incausado."
  }
 }

@@ -44,6 +44,11 @@
   "last": "2026-11-15",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
  },
+ "https://legislacion.congresoedomex.gob.mx": {
+  "first": "2026-11-21",
+  "last": "2026-11-21",
+  "reason": "<urlopen error timed out>"
+ },
  "https://monitorpolski.gov.pl": {
   "first": "2026-11-15",
   "last": "2026-11-15",
