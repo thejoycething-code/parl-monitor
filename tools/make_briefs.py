@@ -114,6 +114,24 @@ RF4_COST_NEEDED = ("[CAMPAIGNER: the concrete cost if we lose: who is harmed "
                    "our campaign make things worse? Then the score line.]")
 
 
+def rf3_hint(subject, against_names):
+    """RF#3, who this campaign costs: the named public actors the store
+    knows (rulebook section 33 bans "not tracked" non-answers; Chris, 22
+    November 2026, "Build 1"). The sponsor of a bill, then the members
+    least aligned on the topic (a topic stance, so they are candidates to
+    check, not confirmed backers). How each pays stays the campaigner's:
+    the store cannot say what a campaign costs a person."""
+    names = []
+    if subject.get("sponsor"):
+        names.append("{0} (sponsor): their bill, their capital on the public record".format(subject["sponsor"]))
+    for who in against_names[:4]:
+        names.append("{0} (least aligned on this topic: check they back it)".format(who))
+    head = ("Named public actors from the monitor: " + "; ".join(names) + ". ") if names else ""
+    return head + ("[CAMPAIGNER: 3 to 5 items, `Who: how this campaign costs them`, sourced. "
+                   "Check the opponents register first; add the lobby groups and organisations "
+                   "giving evidence in favour. Public actors only, never personal.]")
+
+
 def with_rules(hints):
     """Each RF4 evidence hint followed by its scoring rule, in RF4 order.
 
@@ -1655,6 +1673,7 @@ def write_one(conn, s, cfg, today, api_key, source_text=None, rerender=False):
     fca_block = ""
     eu_rows = []
     rf4_ally_hint = "See the 5CA sheets for allies on this area."
+    against_names = []
     if s.get("nation") == "European Union":
         # The EU 5CA exists since 2026-09-01 (make_eu_5ca: verdicts x
         # roll calls x groups over SIGNED divisions). An EU brief gets
@@ -1676,6 +1695,7 @@ def write_one(conn, s, cfg, today, api_key, source_text=None, rerender=False):
         area = s["areas"][0]
         house = "Lords" if (s.get("house") or "").lower() == "lords" else "Commons"
         tally, top_for, top_against, n = fca_tally(conn, area, cfg, house)
+        against_names = list(top_against or [])
         fca_block = (
             "Suggested gradient for **{0}** ({1}, {2} decision-makers): "
             "{3}\n\nMost aligned on this topic: {4}\n\nLeast aligned on "
@@ -1707,7 +1727,7 @@ def write_one(conn, s, cfg, today, api_key, source_text=None, rerender=False):
     rf4_hints = [
         rf1_text,
         rf4_ally_hint,
-        "Opponent organisations are not tracked by the monitor; campaigner's knowledge.",
+        rf3_hint(s, against_names),
         drafted.get("rf4_gain") or RF4_GAIN_NEEDED,
         drafted.get("rf4_cost") or RF4_COST_NEEDED,
     ]
