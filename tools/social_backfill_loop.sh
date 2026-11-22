@@ -19,15 +19,19 @@ fails=0
 for ((pass = 1; pass <= max; pass++)); do
   # Two kinds of pass (22 November 2026, Chris: "Make all three changes"):
   # while accounts are left, a finding pass of SOCIAL_BATCH accounts with
-  # 200 reads; once every account is found, reading passes of
-  # SOCIAL_READ_BIG X (3,000) and SOCIAL_READ_BIG_FB Facebook (500) links,
+  # 375 X and 25 Facebook reads; once every account is found, reading passes of
+  # SOCIAL_READ_BIG X (3,450) and SOCIAL_READ_BIG_FB Facebook (50) links,
   # about an hour each, every one saved.
+  # Reading time moved to X (22 November 2026, Chris: "shift it to X"): the
+  # first batch's 200 Facebook reads gave 188 with no text and none of ours,
+  # so Facebook keeps a trickle (25 a finding pass, 50 a reading pass) to
+  # notice if it starts answering, and X takes the rest of the time.
   read -r accts unread < <(cd "$CLONE" && python3 tools/social_posts.py --left 2>/dev/null) || true
   if [ "${accts:-1}" = 0 ]; then
-    export SOCIAL_READ="${SOCIAL_READ_BIG:-3000}" SOCIAL_READ_FB="${SOCIAL_READ_BIG_FB:-500}" JOB_TIMEOUT=7200
+    export SOCIAL_READ="${SOCIAL_READ_BIG:-3450}" SOCIAL_READ_FB="${SOCIAL_READ_BIG_FB:-50}" JOB_TIMEOUT=7200
     kind="reading"
   else
-    export SOCIAL_READ=200 SOCIAL_READ_FB=200 JOB_TIMEOUT=7200
+    export SOCIAL_READ="${SOCIAL_FIND_READ:-375}" SOCIAL_READ_FB="${SOCIAL_FIND_READ_FB:-25}" JOB_TIMEOUT=7200
     kind="finding"
   fi
   echo "$(date -u +%FT%TZ) social backfill: pass $pass ($kind; ${accts:-?} account(s) to find, ${unread:-?} link(s) unread)"
