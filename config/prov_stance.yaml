@@ -8032,7 +8032,10 @@ bills:
   # (delete the line). Each text was read in full from nslegislature.ca
   # through the Mac Mini (the laptop's VPN exit is refused). Sponsorship
   # places only the sponsor, at weight 3, on every area the bill is tagged
-  # with. Newfoundland and Labrador has none: its five bills on our ground
+  # with. The evidence-only proposals carry `proposed:` instead of
+  # `placeable: false`, which outranks a draft and would sign them; to
+  # confirm one, replace both lines with `placeable: false`.
+  # Newfoundland and Labrador has none: its five bills on our ground
   # are government bills, and the store holds no sponsors for it.
   - key: ns-63-2/242
     title: "Protecting Access to Reproductive Health Care Act"
@@ -8131,7 +8134,7 @@ bills:
     sponsor: "Iain Rankin"
     source: https://nslegislature.ca/legc/bills/65th_1st/1st_read/b057.htm
     draft: true
-    placeable: false
+    proposed: "placeable: false (evidence only)"
     reason: >
       Names 21 March Down Syndrome Day; nothing else (passed September 2026).
       Tagged on 'Down syndrome'.
@@ -8140,7 +8143,7 @@ bills:
     sponsor: "Susan Leblanc"
     source: https://nslegislature.ca/legc/bills/63rd_3rd/1st_read/b073.htm
     draft: true
-    placeable: false
+    proposed: "placeable: false (evidence only)"
     reason: >
       Makes prescription and emergency contraception an insured service. Tagged
       on 'abortion' from s.4(5), a savings clause that keeps surgical abortion
@@ -8151,7 +8154,7 @@ bills:
     sponsor: "Claudia Chender"
     source: https://nslegislature.ca/legc/bills/64th_1st/1st_read/b080.htm
     draft: true
-    placeable: false
+    proposed: "placeable: false (evidence only)"
     reason: >
       As ns-63-3/73.
   - key: ns-65-1/84
@@ -8159,7 +8162,7 @@ bills:
     sponsor: "Susan Leblanc"
     source: https://nslegislature.ca/legc/bills/65th_1st/1st_read/b084.htm
     draft: true
-    placeable: false
+    proposed: "placeable: false (evidence only)"
     reason: >
       As ns-63-3/73.
   - key: ns-65-1/142
@@ -8167,7 +8170,7 @@ bills:
     sponsor: "Claudia Chender"
     source: https://nslegislature.ca/legc/bills/65th_1st/1st_read/b142.htm
     draft: true
-    placeable: false
+    proposed: "placeable: false (evidence only)"
     reason: >
       As ns-63-3/73, plus hormone replacement therapy for menopause.
   - key: ns-65-1/268
@@ -8175,7 +8178,7 @@ bills:
     sponsor: "Claudia Chender"
     source: https://nslegislature.ca/legc/bills/65th_1st/1st_read/b268.htm
     draft: true
-    placeable: false
+    proposed: "placeable: false (evidence only)"
     reason: >
       Free contraception and menopause treatment (as ns-65-1/142), a Publicly
       Funded IVF Program, and repeal of the Fertility and Surrogacy Tax Credit.
@@ -8188,7 +8191,7 @@ bills:
     sponsor: "Iain Rankin"
     source: https://nslegislature.ca/legc/bills/65th_1st/1st_read/b219.htm
     draft: true
-    placeable: false
+    proposed: "placeable: false (evidence only)"
     reason: >
       Paid leave for victims of gender-based violence. Tagged assisted dying on
       'coercion' and sex-based rights on 'gender expression' in definitions: not
@@ -8198,7 +8201,7 @@ bills:
     sponsor: "Derek Mombourquette"
     source: https://nslegislature.ca/legc/bills/65th_1st/1st_read/b217.htm
     draft: true
-    placeable: false
+    proposed: "placeable: false (evidence only)"
     reason: >
       Limits NDAs concealing harassment and violence. Tagged on 'coercion' and
       'gender expression' in definitions: not ours.
@@ -8207,7 +8210,7 @@ bills:
     sponsor: "Ronnie LeBlanc"
     source: https://nslegislature.ca/legc/bills/64th_1st/1st_read/b156.htm
     draft: true
-    placeable: false
+    proposed: "placeable: false (evidence only)"
     reason: >
       French-first-language school governance. Tagged on 'home education' in a
       clause on the Minister's supervision of home schooling for Conseil pupils:
@@ -8217,7 +8220,7 @@ bills:
     sponsor: "Angela Simmonds"
     source: https://nslegislature.ca/legc/bills/64th_1st/1st_read/b012.htm
     draft: true
-    placeable: false
+    proposed: "placeable: false (evidence only)"
     reason: >
       A ministerial anti-racism strategy and consultation; no offence or speech
       restriction. Tagged on 'Islamophobia'.
@@ -8226,7 +8229,7 @@ bills:
     sponsor: "Lenore Zann"
     source: https://nslegislature.ca/legc/bills/62nd_3rd/1st_read/b050.htm
     draft: true
-    placeable: false
+    proposed: "placeable: false (evidence only)"
     reason: >
       Campus sexual-violence policies. Tagged on 'gender expression' in the
       definition of sexual violence: not ours.
@@ -8235,7 +8238,7 @@ bills:
     sponsor: "Lenore Zann"
     source: https://nslegislature.ca/legc/bills/63rd_1st/1st_read/b083.htm
     draft: true
-    placeable: false
+    proposed: "placeable: false (evidence only)"
     reason: >
       As ns-62-3/50.
   - key: ns-63-2/102
@@ -8243,6 +8246,6 @@ bills:
     sponsor: "Lenore Zann"
     source: https://nslegislature.ca/legc/bills/63rd_2nd/1st_read/b102.htm
     draft: true
-    placeable: false
+    proposed: "placeable: false (evidence only)"
     reason: >
       As ns-62-3/50.
