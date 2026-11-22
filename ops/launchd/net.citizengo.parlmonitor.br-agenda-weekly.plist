@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Brazil's state assemblies' forward agendas on the Mac Mini (jobs/br-agenda-weekly.sh):
+     Saturdays at 08:30 London, an hour before the Brazil weekly, so its edition
+     shows what this read. Out of br-weekly since 22 November 2026 (Chris: "Yes,
+     separate job"): the SAPL assemblies' 60-second Crawl-delay needs up to 30
+     minutes. Time limit 65 minutes (the step's 30 plus collector_budget.sh's
+     25-minute reserve for the save, and the pulls). No GitHub backup.
+     Install: cp to ~/Library/LaunchAgents, then
+     launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.br-agenda-weekly.plist -->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>net.citizengo.parlmonitor.br-agenda-weekly</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/christopherjoyce/runner/parl-monitor/tools/mini_run.sh</string>
+    <string>br-agenda-weekly</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>JOB_TIMEOUT</key>
+    <string>3900</string>
+  </dict>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Weekday</key><integer>6</integer><key>Hour</key><integer>8</integer><key>Minute</key><integer>30</integer></dict>
+  </array>
+  <key>StandardOutPath</key>
+  <string>/Users/christopherjoyce/runner/logs/br-agenda-weekly.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/christopherjoyce/runner/logs/br-agenda-weekly.log</string>
+</dict>
+</plist>

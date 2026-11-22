@@ -126,11 +126,11 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
     echo "  [gap] the amendment text step failed (exit $r); last week's reads stand"
   fi
 fi
-# Forward regional agendas (tools/regional_agenda_step.sh, 16 October 2026):
-# the state assemblies' upcoming plenary and committee agendas into regional_agenda,
-# for the countdown. At most five minutes; a region not read is a [gap] line
-# and keeps its stored rows, never the run's.
-bash tools/regional_agenda_step.sh br "$SECONDS"
+# Forward regional agendas: the state assemblies' upcoming business is read by
+# jobs/br-agenda-weekly.sh, a job of its own an hour before this one (22
+# November 2026, Chris: "Yes, separate job"). Five minutes here read at most one
+# of the six SAPL assemblies a week (their robots.txt asks for 60 s between
+# requests); this job then reads what that one stored.
 # What was said and asked in the chamber (tools/br_chamber.py, parity layer 5):
 # time-boxed to what is left of the hour, never fatal, skipped on GitHub.
 bash tools/chamber_step.sh br "$SECONDS"
