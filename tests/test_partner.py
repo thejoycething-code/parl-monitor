@@ -265,6 +265,12 @@ class SiteTests(unittest.TestCase):
         # The calendar feed passes the gate only with the CALENDAR_KEY, before the password check (22 November 2026).
         self.assertIn('url.pathname === "/calendar.ics"', middleware)
         self.assertIn("ckey.length >= 16", middleware)
+        self.assertIn("await sameKey(", middleware)
+        self.assertNotIn('url.searchParams.get("key") === ckey', middleware)
+        # A missing or wrong key is a plain 401 from the calendar block itself, not the password page.
+        cal = middleware[middleware.index('url.pathname === "/calendar.ics"'):middleware.index("PARTNER_PASSPHRASE;")]
+        self.assertIn('new Response("Unauthorized"', cal)
+        self.assertIn("text/plain", cal)
         self.assertLess(middleware.index("CALENDAR_KEY"), middleware.index("PARTNER_PASSPHRASE;"))
         with open(os.path.join(tmp, "edition.html")) as handle:
             edition = handle.read()
