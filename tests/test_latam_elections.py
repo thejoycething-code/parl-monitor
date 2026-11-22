@@ -177,18 +177,26 @@ class ColombiaCongressTests(unittest.TestCase):
         title, rows = ev["co-2026-senate"]
         self.assertEqual(title, "Congress election: Senate, national list")
         by = {r["option_key"]: r for r in rows}
-        self.assertEqual(by["26"]["votes"], 100)                 # the list's own votes and its candidates', two mesas
-        self.assertEqual(by["26"]["option"], "Pacto Histórico")
-        self.assertEqual(by["26"]["kind"], "party")
-        self.assertEqual(by["4"]["votes"], 60)
+        self.assertEqual(by["pacto historico"]["votes"], 100)    # the list's own votes and its candidates', two mesas
+        self.assertEqual(by["pacto historico"]["option"], "Pacto Histórico")
+        self.assertEqual(by["pacto historico"]["kind"], "party")
+        self.assertEqual(by["partido centro democratico"]["votes"], 60)
         # The copy's TARJETAS_NO_MARCADAS are the blank votes (996), its VOTO_EN_BLANCO the unmarked (998).
         self.assertEqual((by["996"]["kind"], by["996"]["votes"]), ("blank", 40))
         self.assertEqual((by["997"]["kind"], by["997"]["votes"]), ("null", 10))
         self.assertEqual((by["998"]["kind"], by["998"]["votes"]), ("unmarked", 6))
         # Shares of the valid votes, blank included (200); null and unmarked have none.
-        self.assertEqual(by["26"]["share"], 50.0)
+        self.assertEqual(by["pacto historico"]["share"], 50.0)
         self.assertEqual(by["996"]["share"], 20.0)
         self.assertIsNone(by["998"]["share"])
+
+    def test_one_party_s_department_lists_are_one_row(self):
+        rows = hf_rows() + [{"corporacion": "CAMARA", "circunscripcion_nombre": "TERRITORIAL DEPARTAMENTAL",
+                             "cod_partido": "00099", "partido": "PACTO HISTÓRICO", "cod_candidato": "000",
+                             "tipo_registro": "SOLO_PARTIDO", "tipo_voto_especial": None, "votos": 7}]
+        by = {r["option_key"]: r for r in self.events(rows)["co-2026-house"][1]}
+        self.assertEqual(by["pacto historico"]["votes"], 107)
+        self.assertEqual(sum(r["kind"] == "party" for r in by.values()), 2)
 
     def test_identity_numbers_are_never_read(self):
         self.assertNotIn("candidato_cedula", le.CO_HF_COLUMNS)

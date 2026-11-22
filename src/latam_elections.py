@@ -414,7 +414,11 @@ def co_congress_events(sums):
         else:
             if not code:
                 raise Unreadable("a list with no party code in {0} {1}".format(corp, circ))
-            key, label, kind = str(int(code)) if code.isdigit() else code, title_case(party) or "List " + code, "party"
+            # Keyed by the list's name: a party standing in many departments
+            # has a code per department list in the House (Movimiento Político
+            # Pacto Histórico under four), and the national table is by party.
+            label = title_case(party) or "List " + code
+            key, kind = fold(label), "party"
         row = rows.setdefault(key, {"option_key": key, "option": label, "party": label if kind == "party" else None,
                                     "kind": kind, "votes": 0})
         row["votes"] += votes
