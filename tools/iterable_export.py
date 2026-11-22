@@ -26,12 +26,12 @@ or one of its spellings, or eligible for message type EN_GB), so supporters
 we may no longer email are counted too. Save as, CSV file, only email
 and geolocations ticked, Export. Then the UK marketable list
 (ITERABLE_MARKETABLE_LIST_ID: 444095, "[INTERNAL] UK marketable, pressure
-map": EN_GB eligible and in neither "Master No Marketable General" nor
-"Cluster 3 Restrictions", the suppressions every UK send applies), emails
-only, which marks who is marketable on the map (Chris, 22 November 2026:
-"some of those will be non marketable so it'd be good if that is
-distinguishable"; the EN_GB flag alone gave 377,000, more than any UK send
-reaches). Both files share the temporary folder and its deletion. The file goes to
+map": EN_GB eligible, in Master AA (active members), and in neither "Master
+No Marketable General" nor "Cluster 3 Restrictions": the audience a UK send
+reaches, 93,537 on 22 November 2026), emails only, which marks who is
+marketable on the map (Chris, 22 November 2026: "some of those will be non
+marketable so it'd be good if that is distinguishable"; the EN_GB flag alone
+gave 377,000, and without Master AA 244,605, both more than a UK send reaches). Both files share the temporary folder and its deletion. The file goes to
 a temporary folder outside the repo, is read by tools/pressure_map.py (only
 the postcode, and the email as an in-memory keyed hash), and is deleted in a
 finally block whatever happens. It is never archived: data/raw is for
