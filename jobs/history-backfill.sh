@@ -16,8 +16,8 @@
 #     HB_KIND       votes | members | questions | speeches | bills | committees |
 #                   secondary | petitions | registers (required)
 #     HB_SINCE      back to this date (default 2010-01-01)
-#     HB_MINUTES    the clock (default 240); keep JOB_TIMEOUT above it with
-#                   about twenty minutes to publish
+#     HB_MINUTES    the clock (default 240), cut to what JOB_TIMEOUT leaves
+#                   after the pull less 25 minutes (tools/collector_budget.sh)
 #     HB_FORCE_HOURS=1  run a plan with quiet hours (Germany's abgeordnetenwatch:
 #                   22:00-06:00 London) outside them
 #     HB_SKIP_WHEN_DONE=1  with HB_COUNTRY/HB_KIND: exit 0 at once, before the
@@ -78,13 +78,23 @@ if [ "${HB_SKIP_WHEN_DONE:-}" = "1" ] && [ -z "${HB_PLANS:-}" ]; then
 fi
 python3 tools/raw_state.py --pull || exit 1
 
+# The clock is HB_MINUTES or what the job has left, whichever is less (22
+# November 2026). HB_MINUTES alone started counting only here, after the pull
+# (63 raw folders a night), while JOB_TIMEOUT counts from the job's start: on
+# 20, 21 and 22 November the pool's clock ran past the job's limit, the job was
+# killed before the pool's own stop, and each night read as FAILED. Leaves
+# collector_budget.sh's 25 minutes for the pool's stop, the store's journal
+# and the stage.
+HB_CLOCK=$(( $(bash tools/collector_budget.sh $(( ${HB_MINUTES:-240} * 60 )) "$SECONDS") / 60 ))
+echo "history backfill: clock ${HB_CLOCK} min (HB_MINUTES ${HB_MINUTES:-240}, ${SECONDS}s spent of JOB_TIMEOUT ${JOB_TIMEOUT:-3600}s)"
+
 rc=0
 if [ -n "${HB_PLANS:-}" ]; then
   python3 tools/history_backfill.py --plans "$HB_PLANS" --workers "${HB_WORKERS:-4}" \
-    --since "${HB_SINCE:-2010-01-01}" --minutes "${HB_MINUTES:-240}" || rc=$?
+    --since "${HB_SINCE:-2010-01-01}" --minutes "$HB_CLOCK" || rc=$?
 else
   python3 tools/history_backfill.py --country "$HB_COUNTRY" --kind "$HB_KIND" \
-    --since "${HB_SINCE:-2010-01-01}" --minutes "${HB_MINUTES:-240}" || rc=$?
+    --since "${HB_SINCE:-2010-01-01}" --minutes "$HB_CLOCK" || rc=$?
 fi
 
 # The archive before the store; both merge, never clobber. A failed publish
