@@ -10,7 +10,7 @@ party: Labour · Hartlepool
 
 ## Anna Turley MP
 party:  · 
-> I am proud of the modern slavery amendments in this Bill. We are doing a huge amount to support victims of modern slavery, and how far we have come and the leadership this country shows should be recognised. Through this Bill, we are creating a power to devolve national referral mechanism decision making for children so that the Home Secretary can name a public authority as a decision maker on a case-by-case basis. That has been asked for by lots of people in the sector who recognise that local authorities, which are the corporate parent for many of these children and young people, are the best placed authority to fight for their wellbeing.
+> I am actually very proud of the modern slavery amendments in this Bill. We are doing a huge amount to support victims of modern slavery. I think there ought to be recognition of how far we have come and the leadership we show in this country. Through this Bill, we have created a power to devolve national referral mechanism decision-making for children, to allow the Home Secretary to name a public authority as a decision-maker on a case-by-case basis. This has been asked for by lots of people in the sector who recognise that local authorities, who have the corporate parenting for many of these children and young people, are the best-placed authority to fight for their wellbeing.
 
 ## Shabana Mahmood MP
 party:  · 

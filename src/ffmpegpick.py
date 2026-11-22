@@ -1,0 +1,45 @@
+"""Pick an ffmpeg that can burn captions (22 November 2026).
+
+The cutters took the first ffmpeg on PATH. On the Mini that became Homebrew's
+ffmpeg 9.0.2, built without libass, so it has no `ass` or `subtitles` filter:
+the Immigration and Asylum Bill reel was cut and rendered, then failed at the
+caption burn ("No option name near '...social-cut.ass:fontsdir=...'", exit 234).
+The bundled imageio-ffmpeg (7.1) has libass. So: the first candidate (PATH, then
+the bundle) whose filter list carries `ass` wins; if none does, the first that
+exists, and the caller fails where it always did.
+"""
+
+import shutil
+import subprocess
+
+
+def _has_libass(ff):
+    try:
+        out = subprocess.run([ff, "-hide_banner", "-filters"], capture_output=True, text=True, timeout=20).stdout
+    except (OSError, subprocess.SubprocessError):
+        return False
+    return any(line.split()[1:2] == ["ass"] for line in out.splitlines() if line.strip())
+
+
+def candidates():
+    found = []
+    path = shutil.which("ffmpeg")
+    if path:
+        found.append(path)
+    try:
+        import imageio_ffmpeg
+        bundled = imageio_ffmpeg.get_ffmpeg_exe()
+        if bundled and bundled not in found:
+            found.append(bundled)
+    except Exception:                                       # noqa: BLE001
+        pass
+    return found
+
+
+def find_ffmpeg(check=_has_libass):
+    """Path to an ffmpeg with libass, else the first ffmpeg found, else None."""
+    found = candidates()
+    for ff in found:
+        if check(ff):
+            return ff
+    return found[0] if found else None

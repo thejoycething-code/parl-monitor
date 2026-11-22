@@ -26,13 +26,8 @@ from src import socialcut  # noqa: E402
 
 def tools():
     yt = shutil.which("yt-dlp") or os.path.expanduser("~/Library/Python/{0}.{1}/bin/yt-dlp".format(*sys.version_info[:2]))
-    ff = shutil.which("ffmpeg")
-    if not ff:
-        try:
-            import imageio_ffmpeg
-            ff = imageio_ffmpeg.get_ffmpeg_exe()
-        except Exception:                                   # noqa: BLE001
-            ff = None
+    from src.ffmpegpick import find_ffmpeg
+    ff = find_ffmpeg()                                     # one with libass: captions are burned
     return (yt if os.path.exists(yt) else None), ff
 
 
