@@ -58,6 +58,7 @@ import gzip
 import hashlib
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -1164,6 +1165,71 @@ RESTORE_RETRY_DELAYS = (10, 30)      # the rename back, if the listing lags
 _sleep = time.sleep                  # tests replace it
 
 
+# THE HOURLY API LIMIT (22 November 2026). On 15 November hand-started
+# backfills spent the account's 5,000 API calls an hour; from 17:19 to 18:15
+# UTC every call was refused, and editions-session-judge's three retries
+# (two minutes) all fell inside it. gh reports a spent limit on `release
+# upload` as "release not found". A failure that looks like that now asks
+# GitHub's rate_limit endpoint (which costs no call) and, when the limit is
+# spent, waits for it to reset before the next attempt, at most
+# RATE_LIMIT_MAX_WAIT in all for one process.
+RATE_LIMIT_MAX_WAIT = 1800           # seconds one push may spend waiting for a reset
+RATE_LIMIT_LOW = 50                  # calls left below which a push waits
+RATE_LIMIT_MARGIN = 15               # seconds past the reset time
+_RATE_LIMIT_HINT = re.compile(r"rate limit|HTTP 403|403 Forbidden|release not found", re.I)
+_rate_waited = [0]
+_now = time.time                     # tests replace it
+
+
+def rate_limit_status(api_tok=None):
+    """(calls left, reset as epoch seconds) for the core API, or None."""
+    try:
+        if have_gh():
+            out = subprocess.run(["gh", "api", "rate_limit", "--jq",
+                                  '.resources.core | "\\(.remaining) \\(.reset)"'],
+                                 capture_output=True, text=True, timeout=60)
+            if out.returncode:
+                return None
+            left, reset = out.stdout.split()
+        elif api_tok:
+            core = json.loads(_api("/rate_limit", api_tok))["resources"]["core"]
+            left, reset = core["remaining"], core["reset"]
+        else:
+            return None
+        return int(left), int(reset)
+    except Exception:                                     # noqa: BLE001 -- unknown is "don't wait"
+        return None
+
+
+_rate_limit_status = rate_limit_status     # tests replace it
+
+
+def wait_out_rate_limit(error, api_tok=None, log=print):
+    """After a failed call: if `error` may be a spent API limit and GitHub says
+    it is, sleep until it resets (within RATE_LIMIT_MAX_WAIT). True if it slept."""
+    if not _RATE_LIMIT_HINT.search(str(error or "")):
+        return False
+    got = _rate_limit_status(api_tok)
+    if not got:
+        return False
+    left, reset = got
+    if left >= RATE_LIMIT_LOW:
+        return False
+    wait = max(0, int(reset - _now())) + RATE_LIMIT_MARGIN
+    at = datetime.datetime.fromtimestamp(reset, datetime.timezone.utc).strftime("%H:%M")
+    budget = RATE_LIMIT_MAX_WAIT - _rate_waited[0]
+    if wait > budget:
+        log("  GitHub's API limit is spent ({0} call(s) left; gh may call this \"release not "
+            "found\"). It resets at {1} UTC, {2} min away, beyond this run's {3} min of "
+            "waiting.".format(left, at, wait // 60, max(budget, 0) // 60))
+        return False
+    log("  GitHub's API limit is spent ({0} call(s) left; gh may call this \"release not "
+        "found\"). Waiting {1} min for it to reset at {2} UTC.".format(left, (wait + 59) // 60, at))
+    _sleep(wait)
+    _rate_waited[0] += wait
+    return True
+
+
 def _failed_upload_state(asset, prev, kept, held, ours, api_tok=None):
     """After a failed upload, what does the release say? -> (state, detail).
 
@@ -1283,6 +1349,9 @@ def swap_in_asset(upload, api_tok=None, log=print, asset=ASSET, prev=PREV, verif
             break
         except Exception as exc:                            # noqa: BLE001
             log(str(exc))
+            # A spent API limit: wait for its reset first, or the race check
+            # below and every retry are refused too (15 November 2026).
+            wait_out_rate_limit(exc, api_tok, log=log)
             # 14 Sept 2026: a laptop push raced the Monday publish. The publish
             # uploaded its store while ours was in flight, ours got a 404, and
             # the failure path then DELETED the publish's fresh asset as "a
@@ -1828,6 +1897,7 @@ def _upload_shard(path, name, gz_sha, gz_size, tok, api_tok, log=print):
             _upload_file(path, name, tok)
         except Exception as exc:                          # noqa: BLE001 -- retried
             log("  upload of {0} failed: {1}".format(name, str(exc)[:200]))
+            wait_out_rate_limit(exc, api_tok, log=log)
             continue
         if check_upload(name, gz_sha, gz_size, api_tok, log=log) is not False:
             return True

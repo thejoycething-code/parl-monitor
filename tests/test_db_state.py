@@ -988,6 +988,73 @@ class TransientUploadFailureTests(unittest.TestCase):
         self.assertIn("held=held_shas(), ours=gz_digest", body)
 
 
+class RateLimitWaitTests(unittest.TestCase):
+    """15 November 2026: the account's hourly API limit was spent for an hour;
+    gh called it "release not found" and editions-session-judge's retries all
+    fell inside it. A failure that may be the limit now waits for its reset."""
+
+    NOW = 1_763_226_000
+
+    def run_wait(self, error, status, waited=0):
+        slept, logs, asked = [], [], []
+
+        def probe(tok=None):
+            asked.append(tok)
+            return status
+        with mock.patch.multiple(db_state, _rate_limit_status=probe, _sleep=slept.append,
+                                 _now=lambda: self.NOW, _rate_waited=[waited]):
+            got = db_state.wait_out_rate_limit(error, log=logs.append)
+        return got, slept, "\n".join(logs), asked
+
+    def test_an_ordinary_failure_does_not_ask_github(self):
+        got, slept, _log, asked = self.run_wait("HTTP 404: Not Found", (0, self.NOW + 600))
+        self.assertFalse(got)
+        self.assertEqual((slept, asked), ([], []))
+
+    def test_a_spent_limit_waits_for_the_reset(self):
+        got, slept, log, _asked = self.run_wait(
+            "gh upload of store-ar-x.db.gz failed: release not found", (0, self.NOW + 600))
+        self.assertTrue(got)
+        self.assertEqual(slept, [600 + db_state.RATE_LIMIT_MARGIN])
+        self.assertIn("API limit is spent", log)
+        self.assertIn("release not found", log)
+
+    def test_calls_left_means_no_wait(self):
+        got, slept, _log, asked = self.run_wait("HTTP 403: Forbidden", (4000, self.NOW + 600))
+        self.assertFalse(got)
+        self.assertEqual(slept, [])
+        self.assertEqual(len(asked), 1)
+
+    def test_unknown_status_means_no_wait(self):
+        got, slept, _log, _asked = self.run_wait("API rate limit exceeded", None)
+        self.assertFalse(got)
+        self.assertEqual(slept, [])
+
+    def test_a_reset_beyond_the_budget_is_reported_not_waited(self):
+        got, slept, log, _asked = self.run_wait(
+            "release not found", (0, self.NOW + 1000), waited=db_state.RATE_LIMIT_MAX_WAIT - 300)
+        self.assertFalse(got)
+        self.assertEqual(slept, [])
+        self.assertIn("beyond this run", log)
+
+    def test_a_shard_upload_waits_then_publishes(self):
+        attempts, slept, logs = [0], [], []
+
+        def upload(path, name, tok, content_type=None):
+            attempts[0] += 1
+            if attempts[0] == 1:
+                raise RuntimeError("gh upload of {0} failed: release not found".format(name))
+        with mock.patch.multiple(db_state, _upload_file=upload, _delete_asset=lambda *a, **k: None,
+                                 check_upload=lambda *a, **k: True,
+                                 _rate_limit_status=lambda tok=None: (0, self.NOW + 120),
+                                 _sleep=slept.append, _now=lambda: self.NOW, _rate_waited=[0]):
+            ok = db_state._upload_shard("x.db.gz", "store-ar-x.db.gz", "sha", 1, None, None,
+                                        log=logs.append)
+        self.assertTrue(ok)
+        self.assertEqual(attempts[0], 2)
+        self.assertEqual(slept, [120 + db_state.RATE_LIMIT_MARGIN, db_state.UPLOAD_RETRY_DELAYS[0]])
+
+
 class FreshPrevPullTests(unittest.TestCase):
     """9-11 October 2026: a GitHub run's pull renamed .prev back while the Mini
     was uploading. A .prev set aside under 30 minutes ago is read, never renamed."""
