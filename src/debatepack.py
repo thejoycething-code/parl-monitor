@@ -48,6 +48,7 @@ _TAG = re.compile(r"<[^>]+>")
 CHAIR = re.compile(r"\bSpeaker\b|in the Chair|Chairman|Deputy Speaker|Madam Deputy", re.I)
 DIRECTION = {2: "With us, strongly", 1: "With us", 0: "Neutral or unclear", -1: "Against us", -2: "Against us, strongly"}
 WORDS_PER_SECOND = 2.5   # ~150 words a minute, the Commons' spoken pace
+CHAIR_MAX_S = 30.0       # the Chair rarely holds the floor longer; its printed lists are not spoken
 PAD_BEFORE = 5      # seconds of footage before the member rises
 PAD_AFTER = 4
 
@@ -188,7 +189,11 @@ def _interpolate_starts(rows):
     silent minutes. A contribution cannot have started later than either says, so
     the minimum is the safe estimate. After the last anchor only the run-on exists."""
     def weight(r):
-        return len(r["text"].split()) / WORDS_PER_SECOND + 6.0
+        # The Chair's text can carry a printed list it never reads out ("With this it
+        # will be convenient to discuss the following: ..." ran to 20,330 words on
+        # 17 November 2026), so the Chair is credited at most CHAIR_MAX_S of the gap.
+        w = len(r["text"].split()) / WORDS_PER_SECOND + 6.0
+        return min(w, CHAIR_MAX_S) if r.get("chair") else w
     i = 0
     while i < len(rows):
         if not rows[i].get("anchored") or rows[i]["start"] is None:
@@ -220,6 +225,89 @@ def _interpolate_starts(rows):
         i = j
 
 
+CLOCK_SLACK_S = 120     # Hansard's own timecodes run a few seconds out of order between members
+
+
+def _trusted_clocks(items, date):
+    """[datetime or None] per item: the clock each item may set, or None.
+
+    17 November 2026, Immigration and Asylum Bill (Report): the record's Timecodes
+    could not be taken at their word. The Deputy Speaker's selection list carried
+    "2026-11-17T00:00:00", a date-only placeholder, between the 15:03 "I beg to
+    move" and the Minister's opening speech, so the opener was placed hours from
+    where she spoke and the footage clock check never heard her. Later the same
+    timecode was copied onto several items ("15:28:15" on three speeches between
+    the 16:30 and 17:30 Timestamps; "18:58:33" on the Third Reading and on a
+    Timestamp printed "17:58:00"). The printed quarter-hour Timestamps stayed in
+    order. So a clock is trusted only if it is:
+      * not a midnight placeholder;
+      * a Timecode carried by this item alone (a copied one is nobody's);
+      * within the printed Timestamps around it (CLOCK_SLACK_S either side);
+      * not earlier than the last trusted clock (less CLOCK_SLACK_S).
+    A Timestamp item whose Timecode fails falls back on its printed Value, which
+    must pass the same order test."""
+    d = datetime.date.fromisoformat(date)
+    slack = datetime.timedelta(seconds=CLOCK_SLACK_S)
+
+    def timecode(it):
+        tc = it.get("Timecode")
+        if not tc or tc.endswith("T00:00:00"):
+            return None
+        try:
+            return datetime.datetime.fromisoformat(tc).replace(tzinfo=LONDON)
+        except ValueError:
+            return None
+
+    def printed(it):
+        if it.get("ItemType") != "Timestamp" or not it.get("Value"):
+            return None
+        m = re.match(r"(\d{1,2}):(\d{2})(?::(\d{2}))?", _clean(it["Value"]))
+        if not m:
+            return None
+        return datetime.datetime(d.year, d.month, d.day, int(m.group(1)), int(m.group(2)), int(m.group(3) or 0), tzinfo=LONDON)
+
+    counts = {}
+    for it in items:
+        if timecode(it):
+            counts[it["Timecode"]] = counts.get(it["Timecode"], 0) + 1
+    # the printed clocks that run in order (a sitting past midnight rolls the day)
+    marks = [None] * len(items)
+    last = None
+    for i, it in enumerate(items):
+        t = printed(it)
+        if t is None:
+            continue
+        if last is not None and t < last - datetime.timedelta(hours=12):
+            t += datetime.timedelta(days=1)
+        if last is None or t >= last:
+            marks[i] = last = t
+    prev_mark, next_mark = [None] * len(items), [None] * len(items)
+    m = None
+    for i in range(len(items)):
+        m = marks[i] if marks[i] is not None else m
+        prev_mark[i] = m
+    m = None
+    for i in range(len(items) - 1, -1, -1):
+        m = marks[i] if marks[i] is not None else m
+        next_mark[i] = m
+
+    out, last = [None] * len(items), None
+    for i, it in enumerate(items):
+        t = timecode(it)
+        if t is not None and (counts.get(it["Timecode"], 0) > 1
+                              or (prev_mark[i] is not None and t < prev_mark[i] - slack)
+                              or (next_mark[i] is not None and t > next_mark[i] + slack)):
+            t = None
+        if t is None:
+            t = marks[i]
+        if t is not None and last is not None and t < last - slack:
+            t = None
+        if t is not None:
+            out[i] = t
+            last = max(last, t) if last else t
+    return out
+
+
 def contributions(payload, date):
     """Every spoken contribution in order, each with a start clock.
 
@@ -229,19 +317,11 @@ def contributions(payload, date):
     rows = []
     clock = None
     pending = None
-    for it in payload.get("Items") or []:
-        if it.get("Timecode"):
-            try:
-                clock = datetime.datetime.fromisoformat(it["Timecode"]).replace(tzinfo=LONDON)
-            except ValueError:
-                pass
-        if it.get("ItemType") == "Timestamp" and it.get("Value") and not it.get("Timecode"):
-            m = re.match(r"(\d{1,2}):(\d{2})(?::(\d{2}))?", _clean(it["Value"]))
-            if m:
-                d = datetime.date.fromisoformat(date)
-                clock = datetime.datetime(d.year, d.month, d.day, int(m.group(1)), int(m.group(2)),
-                                          int(m.group(3) or 0), tzinfo=LONDON)
-        if it.get("ItemType") == "Timestamp" or it.get("Timecode"):
+    items = payload.get("Items") or []
+    trusted = _trusted_clocks(items, date)
+    for idx, it in enumerate(items):
+        if trusted[idx] is not None:
+            clock = trusted[idx]
             pending = clock                     # the next contribution starts here
         if it.get("ItemType") != "Contribution" or not it.get("Value") or not it.get("AttributedTo"):
             continue
