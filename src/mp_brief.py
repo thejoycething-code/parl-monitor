@@ -23,7 +23,8 @@ first; their paid ads. Capped to read on one page.
 OPENINGS, the reasons a member may be worth working on, from the record
 alone, no AI and no guessing:
 
-  mixed       a mixed voting record on the issue (some with us, some against)
+  mixed       a mixed voting record on the issue (some with us, some against;
+              full weight when the smaller side is at least a quarter)
   said-with   speaks or posts with us on the issue but votes mostly against
   said-against  speaks or posts against us but votes mostly with us
   rebel       has voted against their party's majority on our ground
@@ -52,14 +53,17 @@ MAX_VOTES = 6
 MAX_WORDS = 4
 MAX_POSTS = 4
 MAX_RECORDS = 3
-MAX_TARGETS = 40
-MAX_ALLIES = 40
+MAX_TARGETS = 50
+MAX_ALLIES = 200
 RECENT_DAYS = 90
 DRAFT = ("_Drawn from the Parliamentary Monitor's store on {0}. Stances and AUTOMATIC verdicts are draft "
          "readings: a lead to check against the linked record, never a charge to repeat._")
 
-WEIGHTS = {"mixed": 3, "said-with": 3, "contradiction-checked": 3, "said-against": 2, "rebel": 2,
-           "contradiction": 1, "engaged": 1, "recent": 1}
+WEIGHTS = {"mixed": 3, "mixed-lopsided": 1, "said-with": 3, "contradiction-checked": 3, "rebel": 2,
+           "said-against": 1, "contradiction": 1, "engaged": 1, "recent": 1}
+# A record is "mixed" for full weight when the minority side holds at least
+# this share of the votes: 8 with us and 1 against is a near ally, not a swing.
+BALANCED = 0.25
 
 
 def _clip(text, n):
@@ -127,7 +131,8 @@ def openings(person, areas=None, today=None):
     for a, r in record(person, areas).items():
         name, n = _area(a), r["with"] + r["against"]
         if r["with"] and r["against"]:
-            out.append((WEIGHTS["mixed"], "mixed", "Mixed record on {0}: {1} vote(s) with us, {2} against.".format(
+            kind = "mixed" if min(r["with"], r["against"]) / n >= BALANCED else "mixed-lopsided"
+            out.append((WEIGHTS[kind], "mixed", "Mixed record on {0}: {1} vote(s) with us, {2} against.".format(
                 name, r["with"], r["against"])))
         if r["said_with"] > r["said_against"] and n and r["against"] > r["with"]:
             out.append((WEIGHTS["said-with"], "said-with",
@@ -332,7 +337,8 @@ def targets(bill, people, today):
     out = ["# Targets: {0}".format(bill["title"]), "",
            "{0}, {1}{2}. Our issues on it: {3}. Bill {4}.".format(
                bill["house"], bill["stage"] or "stage not recorded",
-               ", next on {0}".format(bill["next"]) if bill.get("next") else "", names, bill["bill_id"]),
+               ", next on {0}".format(bill["next"]) if re.match(r"\d{4}-\d\d-\d\d", str(bill.get("next") or ""))
+               else "", names, bill["bill_id"]),
            "", DRAFT.format(today.isoformat()), "",
            "## Persuadable ({0})".format(len(persuadable)), "",
            "Ranked by the weight of their openings on these issues. Record: votes with us / against us on them.", ""]
@@ -341,7 +347,7 @@ def targets(bill, people, today):
         for i, (score, p, ops, w, b) in enumerate(persuadable[:MAX_TARGETS], 1):
             out.append("| {0} | {1} | {2} | {3} | {4} / {5} | {6} | {7} |".format(
                 i, p.get("name"), p.get("party") or "", p.get("seat") or "", w, b,
-                "; ".join(on_this_bill(p, bill["title"])[:2]) or "", " ".join(s for _w, _k, s in ops[:3])
+                "; ".join(on_this_bill(p, bill["title"])[:2]) or "", " ".join(s for _w, _k, s in ops[:2])
                 .replace("|", "/")))
         if len(persuadable) > MAX_TARGETS:
             out.append("")
