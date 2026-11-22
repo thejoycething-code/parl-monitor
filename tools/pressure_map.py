@@ -152,6 +152,9 @@ def main(argv=None):
             print("  {0:>7,}  {1}".format(k, seat))
         return 0
     path = os.path.expanduser(args.export or args.counts)
+    if not os.path.isfile(path):
+        print("no file at {0}: give the path of the CRM export (a .csv), e.g. ~/Downloads/supporters.csv".format(path))
+        return 1
     if inside_repo(path):
         print("refused: {0} is inside the repo. Keep supporter exports outside it (they are personal data).".format(path))
         return 1
