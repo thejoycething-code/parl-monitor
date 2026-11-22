@@ -744,7 +744,11 @@ def parse_speeches(text):
         if m:
             con = {"at": m.group(1), "words": int(m.group(2).replace(",", "")),
                    "url": (m.group(3) or "").rstrip(")"), "text": "",
-                   "anchored": "· clock" in line}       # Hansard timed it; not placed by interpolation
+                   "anchored": "· clock" in line,       # Hansard timed it; not placed by interpolation
+                   # which of Hansard's clocks: "timecode", "printed", or "" on a pack
+                   # written before 22 Nov 2026 (anchored, source not recorded)
+                   "clock": (re.search(r"· clock \((\w+)\)", line).group(1) if re.search(r"· clock \((\w+)\)", line)
+                             else ("" if "· clock" in line else None))}
             cur["contributions"].append(con)
             continue
         if con is not None and line.strip() and not line.startswith("*"):

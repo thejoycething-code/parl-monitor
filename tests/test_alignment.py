@@ -118,6 +118,80 @@ class CommitteeAnchorTests(unittest.TestCase):
         self.assertIn("opener Matt Vickers", rec["summary"]); self.assertIn("closer Ben Goldsborough", rec["summary"])
 
 
+TWO_CLOCKS = """# Speeches
+
+## Anna Turley
+
+**Pass read:** With us — Opens.
+
+*15:03:40, 271 words · [Hansard](https://e/0)*
+
+It is a pleasure to bring this Bill back to the House this afternoon. Before I set out the key Government amendments tabled for Report, let me briefly recap the case.
+
+*15:11:26, 77 words · clock (timecode) · [Hansard](https://e/1)*
+
+I entirely agree with the intention of the Minister and the Government on this matter and I ask her to say more about how the new appeals body will work in practice.
+
+*17:59:22, 2607 words · clock (timecode) · [Hansard](https://e/2)*
+
+I will make some progress; I have a huge amount to get through. The hon. Member for Westmorland and Lonsdale tabled amendment 78, which relates to refugee family reunion.
+
+## Shabana Mahmood
+
+**Pass read:** With us — Third Reading.
+
+*18:55:00, 501 words · clock (printed) · [Hansard](https://e/3)*
+
+I beg to move, That the Bill be now read the Third time. This is a significant moment, and one that we have reached thanks to the work of many Members across the House.
+"""
+
+
+class TwoClockTests(unittest.TestCase):
+    """17 Nov 2026 as measured: Hansard's timecodes 4-27 s ahead of the footage, its
+    printed Timestamps 35-42 s behind. Mixed, the anchors drifted 73 s apart on a
+    stream that kept time; paired on one clock, they agree."""
+    START = "2026-11-17T11:34:12+00:00"
+
+    def probe(self, manifest, a, b, out):
+        from src import socialcut as sc
+        by_at = {}
+        for s in sc.parse_speeches(TWO_CLOCKS):
+            for c in s["contributions"]:
+                at = __import__("src.speechcut", fromlist=["x"])._clock_seconds({"event_start": self.START}, c["at"])
+                shift = {"timecode": -12.0, "printed": +41.7}.get(c["clock"], +35.0)
+                by_at[at] = (at + shift, c["text"])
+        at = a + 30.0
+        if at in by_at:
+            t, text = by_at[at]
+            return [(w, t + i * 0.4, t + i * 0.4 + 0.3) for i, w in enumerate(text.split())]
+        return [("chatter", at, at + 0.3)] * 40
+
+    def write(self, text):
+        tmp = tempfile.mkdtemp()
+        json.dump({"event_start": self.START, "manifest": "https://x/m.m3u8"}, open(os.path.join(tmp, "pack.json"), "w"))
+        open(os.path.join(tmp, "speeches.md"), "w").write(text)
+        return tmp
+
+    def test_the_parser_reads_which_clock(self):
+        from src import socialcut as sc
+        clocks = [c["clock"] for s in sc.parse_speeches(TWO_CLOCKS) for c in s["contributions"]]
+        self.assertEqual(clocks, [None, "timecode", "timecode", "printed"])
+        old = sc.parse_speeches(TWO_CLOCKS.replace(" (timecode)", "").replace(" (printed)", ""))
+        self.assertEqual([c["clock"] for s in old for c in s["contributions"]], [None, "", "", ""])
+
+    def test_anchors_pair_on_one_clock_and_pass(self):
+        rec = alignment.check(self.write(TWO_CLOCKS), ff=None, probe=self.probe, log=lambda *_a: None)
+        self.assertTrue(rec["ok"], rec["summary"])
+        self.assertEqual([a["clock"] for a in rec["anchors"]], ["timecode", "timecode"])
+        self.assertEqual([round(a["offset_s"]) for a in rec["anchors"]], [-12, -12])
+
+    def test_a_pack_without_the_source_still_mixes_and_drifts(self):
+        old = TWO_CLOCKS.replace(" (timecode)", "").replace(" (printed)", "")
+        with self.assertRaises(SystemExit) as caught:
+            alignment.check(self.write(old), ff=None, probe=self.probe, log=lambda *_a: None)
+        self.assertIn("drift", str(caught.exception))
+
+
 class AlignmentTests(unittest.TestCase):
     def test_anchors_are_the_opener_and_the_closer_in_sitting_seconds(self):
         tmp = tempfile.mkdtemp(); pack(tmp)

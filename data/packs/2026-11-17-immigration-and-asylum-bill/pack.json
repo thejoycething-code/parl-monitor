@@ -1020,24 +1020,26 @@
   }
  ],
  "alignment": {
-  "measured_at": "2026-11-22T12:59:16",
-  "ok": false,
+  "measured_at": "2026-11-22T13:15:10",
+  "ok": true,
   "tolerance_s": 45.0,
-  "drift_s": 73.21999999734362,
+  "drift_s": 6.3599999983798625,
   "anchors": [
    {
     "label": "opener Anna Turley at 3:36:46",
     "expected_s": 13006.0,
     "heard_s": 12974.480000000409,
-    "offset_s": -31.519999999591164
+    "offset_s": -31.519999999591164,
+    "clock": "timecode"
    },
    {
-    "label": "closer Shabana Mahmood at 7:20:48",
-    "expected_s": 26448.0,
-    "heard_s": 26489.699999997752,
-    "offset_s": 41.69999999775246
+    "label": "closer Anna Turley at 6:18:35",
+    "expected_s": 22715.0,
+    "heard_s": 22689.83999999879,
+    "offset_s": -25.1600000012113,
+    "clock": "timecode"
    }
   ],
-  "summary": "opener Anna Turley at 3:36:46: -31.5s; closer Shabana Mahmood at 7:20:48: +41.7s; drift 73.2s"
+  "summary": "opener Anna Turley at 3:36:46: -31.5s; closer Anna Turley at 6:18:35: -25.2s; drift 6.4s"
  }
 }

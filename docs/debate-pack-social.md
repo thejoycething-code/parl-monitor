@@ -31,7 +31,14 @@ process (`.lock` in the pack folder; `PARL_FORCE_LOCK=1` only for a dead holder)
    offsets written to `pack.json`; a run stops if the two anchors drift apart by
    more than 20 seconds or either sits more than 45 seconds from Hansard's clock
    (Hansard's own times are ±30 s; on 11 Sept the opener read +27.7 s, the closer
-   +10.5 s, and the windows absorb that). A speech interrupted by interventions is one clip.
+   +10.5 s, and the windows absorb that). The two anchors come from ONE of Hansard's
+   clocks where speeches.md records which (`· clock (timecode)` for a contribution's own
+   Timecode, `· clock (printed)` for a printed Timestamp): on 17 Nov 2026 the timecodes ran
+   4-27 s ahead of the footage and the printed quarter-hours 35-42 s behind, so a mixed pair
+   drifted 73 s on a stream that kept time. Timecode pair first, then printed, then mixed
+   (packs written before 22 Nov 2026 say only `· clock`). Hansard timecodes that are
+   midnight placeholders, copied onto several items or out of order with the printed
+   Timestamps are not clocks at all (`debatepack._trusted_clocks`). A speech interrupted by interventions is one clip.
 6. **Report** — `tools/debate_report.py --pack F` (the vote is in, so no
    `--provisional`), then `--preview` to see the canvas alone.
 7. **Publish** — `tools/debate_report.py --pack F --publish --with-clips`: puts the

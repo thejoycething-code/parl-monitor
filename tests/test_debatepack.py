@@ -116,6 +116,7 @@ class ContributionTests(unittest.TestCase):
         # the opener follows the move and the Chair's call within a minute, not at the next clock
         self.assertLess(rows["open"]["start"].strftime("%H:%M:%S"), "15:04:00")
         self.assertEqual(rows["reply"]["start"].strftime("%H:%M:%S"), "15:09:50")
+        self.assertEqual((rows["move"]["clock"], rows["reply"]["clock"], rows["open"]["clock"]), ("printed", "timecode", None))
 
     def test_a_copied_or_out_of_order_timecode_is_no_clock(self):
         """17 November 2026: "15:28:15" sat on three speeches between the 16:30 and
@@ -138,6 +139,7 @@ class ContributionTests(unittest.TestCase):
         self.assertTrue("16:30:00" < hms["b"] < hms["c"] < "16:45:00")
         self.assertEqual(hms["d"], "16:45:00")
         self.assertEqual(hms["third"], "18:55:00")                 # the printed clock, not the copied timecode
+        self.assertEqual(rows["third"]["clock"], "printed")
         self.assertGreater(hms["reply"], "18:55:00")                # not sent back an hour by the misprint
         self.assertFalse(rows["late"]["anchored"])                  # past the next printed clock
         self.assertEqual(hms["after"], "19:00:00")
