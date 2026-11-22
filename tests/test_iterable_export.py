@@ -13,13 +13,15 @@ import iterable_export as ie  # noqa: E402
 import pressure_map as pm  # noqa: E402
 
 
-def _fake_export(rows="email,geolocations,subscribedMessageTypeIds\na@x.org,{},[4968]\n", seen=None):
-    def exporter(folder, list_id, headless):
+def _fake_export(rows="email,geolocations\na@x.org,{}\n", seen=None, asked=None):
+    def exporter(folder, list_id, headless, fields=ie.FIELDS, name="export.csv"):
+        if asked is not None:
+            asked.append((list_id, fields))
         if seen is not None:
             seen.append(folder)
-        path = os.path.join(folder, "export.csv")
+        path = os.path.join(folder, name)
         with open(path, "w") as fh:
-            fh.write(rows)
+            fh.write(rows if name == "export.csv" else "email\na@x.org\n")
         return path
     return exporter
 
@@ -52,33 +54,45 @@ class IterableExportTests(unittest.TestCase):
     def test_a_good_run_writes_counts_dms_and_deletes_the_export(self):
         folders = []
         rc = ie.run("2026-11-28", send=self.sent.append, exporter=_fake_export(seen=folders),
-                    counter=lambda paths, col, log: ({"Hull East": 150000, "Leeds Central": 180000}, 12),
+                    counter=lambda paths, col, log, mark_paths=None: ({"Hull East": 150000, "Leeds Central": 180000}, 12),
                     out=self.out, log=lambda *_: None)
         self.assertEqual(rc, 0)
         self.assertEqual(sum(pm.supporters(self.out).values()), 330000)
         self.assertFalse(os.path.exists(folders[0]))
         self.assertIn("330,000 supporters in 2 seats", self.sent[0])
 
-    def test_marketable_counts_are_stored_and_reported(self):
-        rc = ie.run("2026-11-28", send=self.sent.append, exporter=_fake_export(),
-                    counter=lambda paths, col, log: ({"Hull East": 150000, "Leeds Central": 180000}, 0,
-                                                     {"Hull East": 100000, "Leeds Central": 120000}),
-                    out=self.out, log=lambda *_: None)
+    def test_the_marketable_list_is_exported_as_emails_only_and_counted(self):
+        os.environ["ITERABLE_MARKETABLE_LIST_ID"] = "456"
+        asked, marks = [], []
+
+        def counter(paths, col, log, mark_paths=None):
+            marks.append([os.path.basename(m) for m in mark_paths])
+            return {"Hull East": 150000, "Leeds Central": 180000}, 0, {"Hull East": 100000, "Leeds Central": 120000}
+        try:
+            rc = ie.run("2026-11-28", send=self.sent.append, exporter=_fake_export(asked=asked), counter=counter,
+                        out=self.out, log=lambda *_: None)
+        finally:
+            del os.environ["ITERABLE_MARKETABLE_LIST_ID"]
         self.assertEqual(rc, 0)
+        self.assertEqual(asked, [("123", ("email", "geolocations")), ("456", ("email",))])
+        self.assertEqual(marks, [["marketable.csv"]])
         self.assertEqual(pm.split(self.out)[pm.norm_seat("Hull East")], (150000, 100000, 50000))
         self.assertIn("220,000 of them marketable", self.sent[0])
 
-    def test_an_export_without_the_eligibility_column_is_refused(self):
-        path = os.path.join(tempfile.mkdtemp(), "e.csv")
-        with open(path, "w") as fh:
-            fh.write("email,geolocations\na@x.org,{}\n")
-        with self.assertRaises(ValueError):
-            ie.check_header(path)
+    def test_without_a_marketable_list_marketable_stays_unknown(self):
+        os.environ.pop("ITERABLE_MARKETABLE_LIST_ID", None)
+        asked = []
+        rc = ie.run("2026-11-28", send=self.sent.append, exporter=_fake_export(asked=asked),
+                    counter=lambda paths, col, log, mark_paths=None: ({"Hull East": 150000}, 0, None),
+                    out=self.out, log=lambda *_: None)
+        self.assertEqual(rc, 0)
+        self.assertEqual(len(asked), 1)
+        self.assertEqual(pm.split(self.out)[pm.norm_seat("Hull East")], (150000, None, None))
 
     def test_a_big_drop_keeps_last_weeks_map(self):
         pm.store({"Hull East": 330000}, "old", "2026-11-21", self.out)
         rc = ie.run("2026-11-28", send=self.sent.append, exporter=_fake_export(),
-                    counter=lambda paths, col, log: ({"Hull East": 150000}, 0), out=self.out, log=lambda *_: None)
+                    counter=lambda paths, col, log, mark_paths=None: ({"Hull East": 150000}, 0), out=self.out, log=lambda *_: None)
         self.assertEqual(rc, 1)
         self.assertEqual(sum(pm.supporters(self.out).values()), 330000)
         self.assertIn("not refreshed", self.sent[0])

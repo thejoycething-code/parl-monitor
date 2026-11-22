@@ -1829,7 +1829,7 @@ in Chrome, with Chris's approval to automate the site.
 
 | Job | When | What | JOB_TIMEOUT | Heartbeat |
 |---|---|---|---|---|
-| `pressure-map` | Saturdays **07:40** | exports the saved UK dynamic list (email, geolocations and eligibility only), counts per seat, all and marketable, deletes the export, commits the seat file | 2400 | none (does not publish the store) |
+| `pressure-map` | Saturdays **07:40** | exports the saved UK dynamic list (email and geolocations only) and the UK marketable list (emails only), counts per seat, all and marketable, deletes the export, commits the seat file | 2400 | none (does not publish the store) |
 
 **Sign-in.** The job has its own Chrome profile, `~/runner/iterable-profile`,
 used for nothing else. Chris signs in there himself, at the Mini's screen or
@@ -1853,15 +1853,23 @@ Chrome; no browser download), `ITERABLE_LIST_ID=444090` in `~/runner/settings`
 is GB or one of its spellings, or Is eligible to receive message types equals
 EN_GB), the plist in `~/Library/LaunchAgents`, then the sign-in.
 
-**Marketable (22 November 2026).** The list holds UK supporters whether or not
-we may still email them; the export's eligibility column (headed
-`subscribedMessageTypeIds` in the CSV) marks who is marketable, EN_GB (id 4968).
-`data/seat-supporters.csv` keeps both counts, `supporters` (all) and
+**Marketable (22 November 2026).** The UK list holds supporters whether or
+not we may still email them. A second export each week, emails only, of the
+dynamic list 444095 "[INTERNAL] UK marketable, pressure map"
+(`ITERABLE_MARKETABLE_LIST_ID=444095` in `~/runner/settings`) marks who is
+marketable: eligible for EN_GB and in neither "[ALWAYS SELECT - EXCLUSION]
+Master No Marketable General" (283985: invalid, Do Not Mail, blocklisted,
+suspended, bouncing) nor "[EXCLUSION] Cluster 3 Restrictions" (315687:
+negative brand affinity), the suppressions every UK send applies. That gave
+244,605 on 22 November 2026; the EN_GB flag alone gave 377,000, more than any
+UK send reaches (Chris: "the average UK audience L1 send is lower than
+300,000"). Emails from both files are compared only as keyed hashes in
+memory. `data/seat-supporters.csv` keeps both counts, `supporters` (all) and
 `marketable`; the tracker's constituencies map colours seats by either, or by
-the not marketable remainder, and each seat's panel shows the split. The member
-briefs still rank by all supporters. The earlier list, 444078 (EN_GB members
-only), is no longer exported. The first run on the UK list moves the total by
-more than the guard allows, so it was run once by hand with `--force`.
+the not marketable remainder, and each seat's panel shows the split. The
+member briefs still rank by all supporters. The first run on the UK list
+moves the total by more than the guard allows, so it was run once by hand
+with `--force`.
 
 **Privacy.** The export lands in a temporary folder outside the repo and is
 deleted in a `finally` block whatever happens. It is never archived. Only the

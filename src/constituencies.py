@@ -487,7 +487,7 @@ INDEX_JS = r"""
     if (x[1] == null || !x[0]) return h;
     var w = Math.round(100 * x[1] / x[0]);
     h += '<div class="cs-bar2"><i title="Marketable ' + w + '%" style="width:' + w + '%;background:#3F7AE0"></i><i title="Not marketable" style="flex:1;background:#C9D3E3"></i></div>';
-    return h + [['#3F7AE0', 'Marketable', 'we may email them', x[1]], ['#C9D3E3', 'Not marketable', 'in our list, not to be emailed', x[2]]].map(function(t){
+    return h + [['#3F7AE0', 'Marketable', 'a UK send reaches them', x[1]], ['#C9D3E3', 'Not marketable', 'unsubscribed, suppressed or bouncing', x[2]]].map(function(t){
       return '<div class="cs-rp"><i style="background:' + t[0] + '"></i><span style="display:flex;justify-content:space-between;gap:.4rem"><span>' + t[1] + ' <small class="cs-mu">' + t[2] + '</small></span><b>' + fmtSup(t[3]) + '</b></span></div>'; }).join('');
   }
   function ini(n){ return String(n || '').replace(/^(Mr|Mrs|Ms|Miss|Dr|Sir|Dame) /, '').split(' ').filter(Boolean).map(function(w){ return w[0]; }).slice(0, 2).join(''); }
@@ -632,7 +632,7 @@ INDEX_JS = r"""
       if (mode === 'sup' && br) { var lo = [0].concat(br), hi = br.concat([null]);
         leg.innerHTML = '<span class="cs-mu">Supporters per seat, ' + SUPN[sub] + ':</span>' + SUPC.map(function(c, i){ return '<span><i style="background:' + c + (i ? '' : ';border:1px solid #ccd') + '"></i>' +
           (hi[i] == null ? lo[i].toLocaleString('en-GB') + '+' : lo[i].toLocaleString('en-GB') + '–' + (hi[i] - 1).toLocaleString('en-GB')) + '</span>'; }).join('') +
-          (sub !== 'all' ? '<span class="cs-mu">Marketable: we may email them (EN_GB)</span>' : ''); return; }
+          (sub !== 'all' ? '<span class="cs-mu">Marketable: reached by a UK send</span>' : ''); return; }
       if (lyr === 'pcon' && mode === 'maj') { leg.innerHTML = '<span><i style="background:#B80000"></i>under 1,000</span><span><i style="background:#F28B82"></i>1,000–5,000</span><span><i style="background:#FAD2CF"></i>5,000–10,000</span><span><i style="background:#E8F0FE;border:1px solid #ccd"></i>10,000+</span>'; return; }
     }
     leg.innerHTML = Object.keys(seen).sort().map(function(p){ return '<span><i style="background:' + seen[p] + '"></i>' + esc(short(p)) + '</span>'; }).join('');
@@ -841,7 +841,7 @@ def index_page(rows, dv, ch, areas, seats, dev, councils=None):
     sup_seg = ('<div class="cs-seg" id="cs-sup" hidden><button data-s="all" class="on">All</button><button data-s="mk">Marketable</button>'
                '<button data-s="nm">Not marketable</button></div>') if any(x[1] is not None for x in sups) else ""
     sup_note = (" Supporters: CitizenGO's UK supporters by the seat of their postcode, counted from Iterable each Saturday; marketable "
-                "ones are those we may email (EN_GB). A figure under 5 shows as fewer than 5.") if sups else ""      # no issue column (25 Oct 2026): 5CA lines are on the profiles
+                "ones are those a UK send reaches (EN_GB, less Iterable's suppressions). A figure under 5 shows as fewer than 5.") if sups else ""      # no issue column (25 Oct 2026): 5CA lines are on the profiles
     return (_head("Constituencies & councils · CitizenGO staff") + brand.header("Constituencies &amp; councils", "Every seat and council, and who represents it") +
             '<div class="cs-bar"><div class="cs-seg" id="cs-tabs"><button data-l="pcon" class="on">Westminster</button><button data-l="hol">Holyrood</button>'
             '<button data-l="sen">Senedd</button><button data-l="ni">Stormont</button><button data-l="lad">Councils</button></div>'
