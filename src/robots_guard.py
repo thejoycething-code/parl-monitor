@@ -135,6 +135,9 @@ DOCUMENTED_APIS = (
     "https://publish.twitter.com/oembed?",
     "https://publish.x.com/oembed?",              # where it redirects
     "https://graph.facebook.com/v22.0/oembed_post?",
+    # Meta's Ad Library API (tools/mp_ads.py; Chris, 22 November 2026: "Add
+    # in 5"): official and documented, read with his own token.
+    "https://graph.facebook.com/v22.0/ads_archive?",
     # United States
     "https://api.congress.gov/",
     "https://api.govinfo.gov/",

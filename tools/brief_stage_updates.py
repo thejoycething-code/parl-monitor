@@ -56,7 +56,7 @@ def pairs(conn):
     out = []
     for slug, asana_gid, status in conn.execute(
             "SELECT slug, asana_gid, status FROM brief_log WHERE slug LIKE 'bill-%'"):
-        if status == "rejected":
+        if status in ("rejected", "task-gone"):
             continue
         watched = conn.execute("SELECT bill_id FROM brief_stage_watch WHERE slug = ?", (slug,)).fetchone()
         row = by_id.get(watched[0]) if watched and watched[0] else by_slug.get(slug)

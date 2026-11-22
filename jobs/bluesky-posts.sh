@@ -17,9 +17,19 @@ export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Bluesky posts}"
 export PYTHONUNBUFFERED=1
 rc=0
 python3 tools/bluesky_posts.py --days "${BLUESKY_DAYS:-30}" || rc=1
-bash tools/session_judge.sh tools/bluesky_posts.py "${BLUESKY_READ_MAX:-100}" 25
+# Up to 200 a week, two sessions at once (22 November 2026, Chris: "Do 2"):
+# the X and Facebook backlog adds about 25 posts on our ground a week to
+# Bluesky's, and two workers keep it inside the job's hour.
+JUDGE_WORKERS="${JUDGE_WORKERS:-2}" bash tools/session_judge.sh tools/bluesky_posts.py "${BLUESKY_READ_MAX:-200}" 25
 jrc=$?
 [ "$jrc" -eq 0 ] || [ "$jrc" -eq 3 ] || rc=1      # 3 = a gap (no claude): posts wait unread
+# A second reading of each said-versus-voted record shown on a profile
+# (tools/on_record_check.py; 22 November 2026, Chris: "Do 3"): NO drops a
+# record a misreading made, YES marks it checked. Same free session judge.
+SESSION_JUDGE_PROMPT="$(python3 -c 'import sys; sys.path.insert(0, "tools"); import on_record_check as c; print(c.CHECK_PROMPT)')" \
+  bash tools/session_judge.sh tools/on_record_check.py "${ON_RECORD_CHECK_MAX:-100}" 25
+crc=$?
+[ "$crc" -eq 0 ] || [ "$crc" -eq 3 ] || rc=1
 python3 tools/raw_state.py --push || rc=1
 python3 tools/db_state.py --push || rc=1
 exit $rc

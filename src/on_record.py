@@ -173,6 +173,7 @@ def contradictions(conn, member_ids=None, per_member=PER_MEMBER, area_names=None
     from src import stance
     skip = set(getattr(stance, "HIDDEN_AREAS", ())) | set(getattr(stance, "NO_POSITION_AREAS", ()))
     words, votes = evidence(conn, member_ids, posts_path)
+    checks = checked(conn)
     found = {}
     for (mid, area), wl in words.items():
         if area in skip:          # migration: collated, never campaigned
@@ -181,7 +182,11 @@ def contradictions(conn, member_ids=None, per_member=PER_MEMBER, area_names=None
         if not vl:
             continue
         for r in pair(wl, vl):
-            r.update(area=area, area_name=(area_names or {}).get(area, str(area)), label=KINDS[r["kind"]])
+            verdict = checks.get((r["word"]["ref"], r["vote"]["ref"]))
+            if verdict == "not":         # a second reading found no contradiction
+                continue
+            r.update(area=area, area_name=(area_names or {}).get(area, str(area)), label=KINDS[r["kind"]],
+                     checked=verdict == "real")
             found.setdefault(mid, []).append(r)
     for mid, recs in found.items():
         recs.sort(key=lambda r: max(r["word"]["date"], r["vote"]["date"]), reverse=True)
@@ -196,6 +201,39 @@ def contradictions(conn, member_ids=None, per_member=PER_MEMBER, area_names=None
     return found
 
 
+def checked(conn):
+    """{(word ref, vote ref): 'real' | 'not'} from tools/on_record_check.py's second readings."""
+    if not _has(conn, "on_record_checks"):
+        return {}
+    return {(w, v): verdict for w, v, verdict in conn.execute(
+        "SELECT word_ref, vote_ref, verdict FROM on_record_checks")}
+
+
+def ads_summary(conn, member_id):
+    """A member's own paid political ads (tools/mp_ads.py), for a profile:
+    {'ads': n, 'ours': n, 'since': date, 'latest': [(started, body, url)]} or None."""
+    if not _has(conn, "mp_ads"):
+        return None
+    rows = conn.execute("SELECT started, body, snapshot_url, areas FROM mp_ads WHERE member_id = ? "
+                        "ORDER BY started DESC", (member_id,)).fetchall()
+    if not rows:
+        return None
+    ours = [r[:3] for r in rows if _areas(r[3])]
+    return {"ads": len(rows), "ours": len(ours), "since": rows[-1][0], "latest": ours[:3]}
+
+
+def ad_lines(summary):
+    if not summary:
+        return []
+    out = ["- {0} paid political ad(s) on Facebook and Instagram since {1}, {2} on our issues.".format(
+        summary["ads"], summary["since"], summary["ours"])]
+    for started, body, url in summary["latest"]:
+        t = " ".join((body or "").split())
+        out.append("- {0}: \"{1}\" ({2})".format(started, t if len(t) <= 200 else t[:199].rsplit(" ", 1)[0] + "...",
+                                                url))
+    return out
+
+
 def word_label(item):
     if item["kind"] == "post":
         return "Post on {0}".format(item.get("platform") or "social media")
@@ -207,7 +245,7 @@ def lines(records):
     out = []
     for r in records:
         w, v = r["word"], r["vote"]
-        out.append("- **{0}** on {1}: {2}, {3}: \"{4}\" ({5}). Then the vote, {6}: {7} ({8}).".format(
+        out.append("- **{0}** on {1}: {2}, {3}: \"{4}\" ({5}). Then the vote, {6}: {7} ({8}).{9}".format(
             r["label"], r["area_name"], word_label(w), w["date"], w["line"], w["ref"],
-            v["date"], v["line"], v["ref"]))
+            v["date"], v["line"], v["ref"], " Checked on a second reading." if r.get("checked") else ""))
     return out

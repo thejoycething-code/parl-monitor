@@ -389,6 +389,12 @@ def main():
                         ("5ca sheets", ["tools/make_5ca_web.py"]),
                         ("5ca matrix", ["tools/make_5ca_matrix.py"]),
                         ("briefs", ["tools/make_briefs.py"]),
+                        # Read each brief's Asana approval verdict and act on it
+                        # (re-wired 22 November 2026, Chris: "Yes, re-wire it"; it
+                        # was left out when the approval tasks came back on 31
+                        # August). Before the stage updates, so a rejected brief's
+                        # task is not commented on.
+                        ("brief approvals", ["tools/check_brief_approvals.py"]),
                         # Tell each bill brief's review task when its bill has moved
                         # on or closed (22 November 2026, Chris: "Build 1").
                         ("brief stage updates", ["tools/brief_stage_updates.py"]),

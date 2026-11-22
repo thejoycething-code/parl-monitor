@@ -175,6 +175,13 @@ def main():
         try:
             completed, decision = verdict(secrets, r["asana_gid"])
         except Exception as exc:
+            # A review task deleted in Asana answers 404 for ever: record it
+            # once instead of retrying every Monday (22 November 2026: 45 of
+            # the 63 briefs pending since 31 August).
+            if "404" in str(exc):
+                conn.execute("UPDATE brief_log SET status = 'task-gone' WHERE slug = ?", (r["slug"],))
+                print("  {0}: review task deleted in Asana; recorded as task-gone".format(r["slug"]))
+                continue
             print("  {0}: check failed ({1})".format(r["slug"], exc))
             continue
         if not completed:

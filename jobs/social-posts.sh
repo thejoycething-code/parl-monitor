@@ -24,6 +24,10 @@ args=()
 [ -n "${SOCIAL_READ:-}" ] && args+=(--read "$SOCIAL_READ")
 rc=0
 python3 tools/social_posts.py "${args[@]}" || rc=1
+# Members' own paid political ads (tools/mp_ads.py; Chris, 22 November 2026,
+# "Add in 5"): Meta's Ad Library API, only once meta_ad_library_token is in
+# config/secrets.yaml; until then one line says so. Never fails the job.
+python3 tools/mp_ads.py || echo "  [gap] mp ads failed; last week's stand"
 # The archive before the store; both merge, never clobber.
 python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1
 python3 tools/db_state.py --push || rc=1
