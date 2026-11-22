@@ -24,7 +24,10 @@ TEMPLATES = ("secrets.yaml.tpl", "runner-env.tpl", "google-service-account.json.
 REF = re.compile(r"\{\{ pass://CitizenGO/(.+?)/secret \}\}")
 PAT = "pst_FAKEPAT::fakekey"
 
-FAKE_PASS = r'''#!{py}
+# env, not the interpreter's own path: a shebang cannot hold a space, and the
+# Mini's venv is on "/Volumes/M6 Mini SSD" (22 November 2026). The python3 on
+# the fake bin's PATH is a link to sys.executable (setUp).
+FAKE_PASS = r'''#!/usr/bin/env python3
 import json, os, re, sys
 fake = os.environ["FAKE"]
 with open(os.path.join(fake, "argv.log"), "a") as h:
@@ -76,7 +79,7 @@ class MiniSecretsTests(unittest.TestCase):
         self.bin = os.path.join(self.tmp, "bin")
         os.makedirs(self.fake)
         os.makedirs(self.bin)
-        for name, body in (("pass-cli", FAKE_PASS.format(py=sys.executable)),
+        for name, body in (("pass-cli", FAKE_PASS.format()),
                            ("security", FAKE_SECURITY)):
             path = os.path.join(self.bin, name)
             with open(path, "w") as h:
