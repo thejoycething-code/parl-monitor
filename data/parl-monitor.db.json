@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 5226196992,
+  "bytes": 5226266624,
   "form": "shards",
   "gz_bytes": 136777478,
-  "gz_total_bytes": 1119021426,
-  "manifest_sha256": "98902cb95bf01c8f63cb0eb52c580bf5c373fbafe40e9a4afaa7cc3793948136",
+  "gz_total_bytes": 1119029699,
+  "manifest_sha256": "14407b80c4992a5b534bc67664faf33d3771684155a4600003f2ad7a552d3c79",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-11-22T20:48:02Z",
-  "sha256": "de662e6a577dc480b8c796bcd7615040de0aec1518d7ff0fc21ec3f041466f3e",
+  "published_utc": "2026-11-22T20:55:46Z",
+  "sha256": "d0753ec73a39eb1f9fa6b42a4ac5d46e6663c184584c38ad2af4dd089126567a",
   "shards": {
     "ar": {
       "asset": "store-ar-bf75e21c58a386b3.db.gz",
@@ -110,18 +110,18 @@
       "sha256": "7a1c631e521a5e9befcc53d48751c7ea2b98f8997471ce38c6789cd2fc6605df"
     },
     "co": {
-      "asset": "store-co-486dd6ae930f55e9.db.gz",
-      "bytes": 18563072,
-      "gz_bytes": 3022692,
-      "gz_sha256": "486dd6ae930f55e9528cce8ba1dc6882a4f5698b5eb4654740eaf00d196313d3",
-      "sha256": "af01b2b265418000e9559705d41a417e880426cada4d1cd3b951bb78629c3ba0"
+      "asset": "store-co-e6718291855ffc64.db.gz",
+      "bytes": 18620416,
+      "gz_bytes": 3031398,
+      "gz_sha256": "e6718291855ffc6408d1aa1a02407d98d2a257c1581dd2f52d68bda68a674ea1",
+      "sha256": "e87a6dd5292b2e1b2addd87c92b68682662228787b1edc423a7e38d3a569a760"
     },
     "core": {
-      "asset": "store-core-d5bc15fffddfce6c.db.gz",
-      "bytes": 283262976,
-      "gz_bytes": 46865928,
-      "gz_sha256": "d5bc15fffddfce6c4b2c0f94008f52c885b3952069a6978a31f8d294f22ff165",
-      "sha256": "9b7e86fe9ae5b719e6f9bbfc707e542f25db7ab44627229b093dcb49f9ca455e"
+      "asset": "store-core-10601d65faf5b1a2.db.gz",
+      "bytes": 283279360,
+      "gz_bytes": 46865456,
+      "gz_sha256": "10601d65faf5b1a24685d5d37deb4eb55f418599f266ea1a0e82e6760ee39f22",
+      "sha256": "d4dbcdbefb65156af9ac612bb6ae1b4ad6793ae91fa90c8ec84eccb743a58693"
     },
     "de": {
       "asset": "store-de-5080d8463904d89b.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "4e5139bc677b42f5f44204491345c2d4ed96ac1e113388d7d2190e97dcc3a609"
     },
     "runs": {
-      "asset": "store-runs-1aff5125d8a1f723.db.gz",
+      "asset": "store-runs-fc4ff18dbbf53ea5.db.gz",
       "bytes": 49152,
-      "gz_bytes": 10664,
-      "gz_sha256": "1aff5125d8a1f7238f58ade1b0cc9cd22a609c29d3bf48ee404ab58c785fa881",
-      "sha256": "e3bae1eb18194dc122eeb3b0d392716f3d86d5bfceddf5a6e386f5cb13bc4a8d"
+      "gz_bytes": 10703,
+      "gz_sha256": "fc4ff18dbbf53ea5496022d49340390e3c0baf4fd17366eaf54d0f8672ed0c75",
+      "sha256": "030642b0eca7af65a2610696385dbcc37c4cac6d3fb01247ec5252b9ab5bbbc2"
     },
     "sk": {
       "asset": "store-sk-9eba28cbd7222050.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "ca8f99289072c7c36cf754d3e8c115017f63f875e8a1db6a13d6fdb2d7ac2212"
     }
   },
-  "store_sha": "457981862a50466942a4c1014a444c272ff86d2a0b2fc892b8389c1c3cb2f9b2",
+  "store_sha": "4c9e4734ecf1d3757eac1483e7c325c6327498ddbfb5154d6b0a39fe7c86e07d",
   "tables": {
-    "_delta_applied": 150,
+    "_delta_applied": 151,
     "amendment_text": 66181,
     "api_spend": 5416,
     "appg_officers": 24,
@@ -538,12 +538,12 @@
     "clause_text": 16,
     "co_attendance": 1629,
     "co_bills": 1814,
-    "co_divisions": 785,
+    "co_divisions": 791,
     "co_gacetas": 5056,
     "co_members": 669,
     "co_registers": 1400,
     "co_rulings": 203,
-    "co_votes": 53510,
+    "co_votes": 53853,
     "committee_attendance": 812,
     "committee_business": 1583,
     "committee_calls": 2,
@@ -845,6 +845,7 @@
     "pe_vote_files": 77,
     "pe_vote_ocr": 18,
     "pe_votes": 7350,
+    "petition_alerts": 0,
     "petition_snapshots": 1133,
     "petitions": 148,
     "pl_divisions": 35267,
@@ -888,6 +889,7 @@
     "pull_log": 14,
     "regional_agenda": 15719,
     "regional_agenda_runs": 1986,
+    "response_drafts": 0,
     "sd_agenda": 529,
     "sd_bills": 11,
     "sd_committees": 19,
