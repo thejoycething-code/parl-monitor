@@ -507,7 +507,45 @@ def gather(conn, today, site_dir):
         out.append({"slug": slug, "label": label, "code": code, "chamber": chamber, "title": title,
                     "parliament": parliament, "people": people,
                     "live": _live_bills(tracker, parliament, today)})
+    _attach_on_record(conn, out)
     return out
+
+
+def _on_record_card(person):
+    """The said-versus-voted panel: words and the nearest vote on the same
+    subject pointing opposite ways (src/on_record.py). A lead to check."""
+    recs = person.get("on_record") or []
+    if not recs:
+        return ""
+    from src import on_record
+    rows = "".join(
+        '<div class="pp-q"><b>{0}</b> on {1}<br>{2}, {3}: \u201c{4}\u201d<br>Vote, {5}: {6}</div>'.format(
+            e(r["label"]), e(r["area_name"]), e(on_record.word_label(r["word"])), e(_day(r["word"]["date"])),
+            e(r["word"]["line"]), e(_day(r["vote"]["date"])), e(r["vote"]["line"]))
+        for r in recs)
+    return ('<div class="pp-panel pp-rec"><h3>Said versus voted</h3>{0}<p class="pp-note">Words and the nearest '
+            'vote on the same subject, read as pointing opposite ways. The readings are drafts: a lead to check '
+            'against the record, never a charge to publish.</p></div>').format(rows)
+
+
+def _attach_on_record(conn, chambers):
+    """Each Westminster member's said-versus-voted records (src/on_record.py;
+    22 November 2026, Chris: "Do A and B"). Only the chambers whose keys are
+    Members API ids, the ids mp_events and member_posts carry."""
+    from src import on_record
+    try:
+        found = on_record.contradictions(conn)
+    except Exception as exc:                                # noqa: BLE001
+        print("  [gap] on the record: not built ({0})".format(exc))
+        return
+    for ch in chambers:
+        if ch.get("slug") not in ("mps", "peers"):
+            continue
+        for p in ch["people"]:
+            recs = found.get(int(p["key"])) if str(p.get("key", "")).isdigit() else None
+            for r in recs or []:
+                r["area_name"] = _area_name(r["area"])
+            p["on_record"] = recs or []
 
 
 LIVE_WORDS = {"House of Commons": ("commons",), "House of Lords": ("lords",), "Scottish Parliament": ("holyrood", "scottish parliament"),
@@ -1130,12 +1168,13 @@ def profile_page(person, ch, vdb=None):
                 '<div class="pp-panel"><h3>Positions <button data-go="votes">Votes →</button></h3>{0}</div>'
                 '<div class="pp-panel"><h3>Recent activity <button data-go="timeline">Full timeline →</button></h3>{1}</div>'
                 '<div class="pp-panel"><h3>What they\'ve said{2}</h3>{3}</div></div>'
-                '<div>{4}{5}{6}</div></div></section>').format(
+                '<div>{7}{4}{5}{6}</div></div></section>').format(
         pos_html or '<p class="pp-empty">No scored vote on our issues yet.</p>',
         '<div class="pp-ev">' + recent + '</div>' if recent else '<p class="pp-empty">Nothing on our issues recorded yet.</p>',
         " · {0}".format(len(person["said"])) if person["said"] else "",
         said or '<p class="pp-empty">No quote from a debate pack yet.</p>',
-        _loyalty_card(person, ch), _committees_card(person, ch), _interests_card(person, ch))
+        _loyalty_card(person, ch), _committees_card(person, ch), _interests_card(person, ch),
+        _on_record_card(person))
     if person.get("archive"):
         # A former member no vote page shows (src/country_politicians.py,
         # 19 November 2026): their record as the weekly wrote it.
