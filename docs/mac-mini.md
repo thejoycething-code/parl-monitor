@@ -1082,6 +1082,24 @@ settings (pid N)`). A save never steps aside.
 **Two backfill lanes** by default (`MINI_BACKFILL_LANES`), so a hand-run
 backfill does not wait behind the nightly history drain.
 
+**Waiting for a backfill lane (22 November 2026).** On 19 November two
+history-backfill runs held both lanes for four hours; us-states-ar-backfill
+and gt-diario-backfill each queued on one, gave up after the writers' two
+hours (`FAILED at lock`), and their save phases then sent a second DM each
+(`save: nothing staged`). Now:
+
+- a backfill's collect phase waits up to `MINI_BACKFILL_LANE_WAIT` (default
+  21600 s, six hours) for a lane, since it holds up no one while it waits;
+- a collect waiter moves to another lane of its pool as soon as that lane
+  has no live holder and no live queue (`lane backfill-1 is busy and lane
+  backfill-2 is free: moving there`), instead of waiting out the lane it
+  picked on arrival;
+- a collect phase that failed (exit 1, its own DM already sent) with nothing
+  staged runs no save phase, so one failure is one DM;
+- every failure DM quotes the failure's reason, so a lock failure names the
+  holder and the queue (`waited 7204s; ahead of us when we gave up: none;
+  holder: history-backfill`).
+
 Tests: `tests/test_store_delta.py`, `tests/test_collect_stage.py`,
 `tests/test_host_pace.py`, `tests/test_collect_marks.py`,
 `tests/test_mini_run_snapshot.py`, `tests/test_mini_run_lock.py`.

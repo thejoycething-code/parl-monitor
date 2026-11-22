@@ -33,6 +33,7 @@ HARNESS = """set -u
 JOB="$1"
 RUNNER="$T"
 LOCK="$RUNNER/locks/state"
+[ -n "${LANE_LOCK:-}" ] && LOCK="$RUNNER/locks/state$LOCK_SUFFIX"
 LOCK_WAIT="${LOCK_WAIT:-30}"
 TICKET=
 fail() { echo "  FAILED at $STAGE: $*"; [ -n "$TICKET" ] && rm -f "$TICKET"; exit 1; }
@@ -41,6 +42,7 @@ echo "$JOB" >> "$RUNNER/order"
 sleep "${HOLD:-0.3}"
 [ "$(cat "$LOCK/pid" 2>/dev/null)" = "$$" ] && rm -rf "$LOCK"
 echo "DONE $JOB"
+if [ -n "${COLLECT_LANE:-}" ]; then echo "LANE $COLLECT_LANE"; fi
 """
 
 
@@ -274,6 +276,59 @@ class LockQueueTests(unittest.TestCase):
         self.assertNotIn("queued", out)
         self.assertEqual(self.finish(later)[0], 0)
         self.assertEqual(self.order(), ["us-weekly", "ie-weekly"])
+
+    def lane_start(self, job, lane, hold=0.3, wait=30, collect=True):
+        """A waiter in a backfill lane, as step 0c sets one up."""
+        extra = {"LOCK_SUFFIX": "-" + lane, "LANE_LOCK": "1"}
+        if collect:
+            extra.update({"COLLECT_LANE": lane, "COLLECT_POOL": "backfill", "COLLECT_LANES": "2"})
+        return self.start(job, hold=hold, wait=wait, extra=extra)
+
+    def lane_holder(self, lane):
+        try:
+            with open(os.path.join(self.tmp, "locks", "state-" + lane, "job")) as h:
+                return h.read().strip()
+        except OSError:
+            return ""
+
+    def test_a_collect_waiter_moves_to_the_lane_that_frees_first(self):
+        # 19 November 2026: us-states-ar-backfill queued on backfill-1 behind
+        # a four-hour history-backfill and gave up after two hours.
+        long1 = self.lane_start("history-backfill", "backfill-1", hold=8, collect=False)
+        self.until(lambda: self.lane_holder("backfill-1") == "history-backfill", "lane 1's holder")
+        short2 = self.lane_start("sk-export-backfill", "backfill-2", hold=1, collect=False)
+        self.until(lambda: self.lane_holder("backfill-2") == "sk-export-backfill", "lane 2's holder")
+        waiter = self.lane_start("us-states-ar-backfill", "backfill-1", hold=0.1, wait=20)
+        rc, out = self.finish(waiter)
+        self.assertEqual(rc, 0, out)
+        self.assertIn("lane backfill-1 is busy and lane backfill-2 is free: moving there", out)
+        self.assertIn("LANE backfill-2", out)
+        self.assertTrue(long1.poll() is None, "the waiter must not have waited out lane 1")
+        self.assertEqual(self.finish(short2)[0], 0)
+        self.assertEqual(self.finish(long1)[0], 0)
+
+    def test_a_collect_waiter_stays_put_while_every_lane_is_busy(self):
+        h1 = self.lane_start("history-backfill", "backfill-1", hold=3, collect=False)
+        h2 = self.lane_start("history-backfill-br", "backfill-2", hold=3, collect=False)
+        self.until(lambda: self.lane_holder("backfill-1") and self.lane_holder("backfill-2"),
+                   "both holders")
+        waiter = self.lane_start("gt-diario-backfill", "backfill-2", hold=0.1, wait=1)
+        rc, out = self.finish(waiter)
+        self.assertEqual(rc, 1, out)
+        self.assertNotIn("moving there", out)
+        self.assertRegex(out, r"FAILED at lock: waited \d+s; ahead of us when we gave up: none; "
+                              r"holder: history-backfill-br\n")
+        for p in (h1, h2):
+            self.assertEqual(self.finish(p)[0], 0)
+
+    def test_backfill_lanes_wait_longer_and_failures_say_why(self):
+        with open(os.path.join(ROOT, "tools", "mini_run.sh"), encoding="utf-8") as h:
+            src = h.read()
+        self.assertIn('[ "$pool" = backfill ] && LOCK_WAIT="${MINI_BACKFILL_LANE_WAIT:-21600}"', src)
+        # The DM quotes the reason even before the job's log exists (a lock failure).
+        self.assertIn('FAILED_DETAIL="$([ -n "$*" ] && echo "$*"; tail -n 15', src)
+        # A collect that failed with nothing staged sends no second DM from its save.
+        self.assertIn("the collect phase failed and nothing is staged: no save phase", src)
 
     def test_the_wrapper_keeps_its_contract(self):
         with open(os.path.join(ROOT, "tools", "mini_run.sh"), encoding="utf-8") as h:

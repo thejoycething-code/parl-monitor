@@ -64,7 +64,7 @@ fail() {
   { [ -f "$alert_dir/tools/alert_failure.py" ] && [ -e "$alert_dir/config/secrets.yaml" ]; } \
     || alert_dir="$RUNNER/parl-monitor"
   ( cd "$alert_dir" 2>/dev/null &&
-    FAILED_DETAIL="$(tail -n 15 "${JOBLOG:-/dev/null}" 2>/dev/null)" \
+    FAILED_DETAIL="$([ -n "$*" ] && echo "$*"; tail -n 15 "${JOBLOG:-/dev/null}" 2>/dev/null)" \
     FAILED_WORKFLOW="Mini: $JOB${JUDGE_PHASE:+ ($JUDGE_PHASE phase)}${COLLECT_PHASE:+ ($COLLECT_PHASE phase)}" FAILED_STEP="$STAGE" \
     FAILED_RUN_URL="Mac Mini log: $RUNNER/logs/$JOB.log" \
     python3 tools/alert_failure.py )
@@ -205,7 +205,7 @@ if [ "${DISK_CHECK:-1}" != 0 ] && [ -z "${COLLECT_PHASE:-}${JUDGE_PHASE:-}" ] &&
     >> "$RUNNER/logs/disk-check.log" 2>&1 < /dev/null &
 fi
 
-COLLECT_LANE=
+COLLECT_LANE=; COLLECT_POOL=; COLLECT_LANES=
 if [ -z "${LOCK_SUFFIX:-}" ] && [ "${MINI_COLLECT:-1}" != 0 ] && [ -z "${JUDGE_PHASE:-}" ] &&
    [ "$(cat "$LOCK/pid" 2>/dev/null)" != "$$" ] &&
    grep -qs '^# mini_run: collect-outside-lock' "$CLONE/jobs/$JOB.sh" \
@@ -239,6 +239,13 @@ if [ -z "${LOCK_SUFFIX:-}" ] && [ "${MINI_COLLECT:-1}" != 0 ] && [ -z "${JUDGE_P
           if [ -z "$best_load" ] || [ "$load" -lt "$best_load" ]; then best=$i; best_load=$load; fi
         done
         COLLECT_LANE="$pool-$best"
+        COLLECT_POOL="$pool"; COLLECT_LANES="$lanes"
+        # A backfill's collect waits for a lane, not for the writers: it
+        # holds up no one while it waits, and nobody waits on it. Two hours
+        # was the writers' rule; on 19 November 2026 us-states-ar-backfill
+        # and gt-diario-backfill each gave up after two hours behind
+        # four-hour backfills in both lanes (Asana: "lock failures").
+        [ "$pool" = backfill ] && LOCK_WAIT="${MINI_BACKFILL_LANE_WAIT:-21600}"
         WRITERS_CLONE="$CLONE"
         CLONE="$RUNNER/lane-$COLLECT_LANE"
         LOCK_SUFFIX="-$COLLECT_LANE"
@@ -253,6 +260,15 @@ if [ -z "${LOCK_SUFFIX:-}" ] && [ "${MINI_COLLECT:-1}" != 0 ] && [ -z "${JUDGE_P
         # The same backfill already queued or running elsewhere (step 1):
         # nothing collected here, so nothing to save either.
         [ "$COLLECT_RC" -eq 7 ] && exit 0
+        # The collect phase failed (its own DM went out: fail() exits 1) and
+        # nothing is staged, this run's or an earlier one's: a save would only
+        # say "nothing staged" and send a second DM for the same failure
+        # (19-20 November 2026, both backfills' lock failures).
+        if [ "$COLLECT_RC" -eq 1 ] &&
+           ! python3 "$(dirname "$0")/collect_stage.py" count >/dev/null 2>&1; then
+          echo "  the collect phase failed and nothing is staged: no save phase"
+          exit 1
+        fi
         [ "$COLLECT_RC" -eq 0 ] || echo "  the collect phase ended with exit $COLLECT_RC; saving whatever it staged"
         export COLLECT_RC
         export COLLECT_PHASE=save
@@ -382,6 +398,39 @@ while :; do
       echo "  stale lock from pid $owner ($(cat "$LOCK/job" 2>/dev/null)); taking it"
       rm -rf "$LOCK"; continue
     fi
+  fi
+  # A COLLECT WAITER TAKES WHICHEVER LANE FREES FIRST (22 November 2026).
+  # Its lane is picked once, at arrival (step 0c); when that lane's holder
+  # is a four-hour backfill and the other lane comes free first, the waiter
+  # moves there instead of waiting out the long one.
+  if [ -n "${COLLECT_LANE:-}" ] && [ -n "${COLLECT_POOL:-}" ]; then
+    moved=
+    for i in $(seq 1 "${COLLECT_LANES:-2}"); do
+      cand="$COLLECT_POOL-$i"
+      [ "$cand" = "$COLLECT_LANE" ] && continue
+      cpid=$(cat "$RUNNER/locks/state-$cand/pid" 2>/dev/null)
+      [ -n "$cpid" ] && kill -0 "$cpid" 2>/dev/null && continue
+      [ -d "$RUNNER/locks/state-$cand" ] && [ -z "$cpid" ] && continue   # being taken right now
+      cq="$RUNNER/locks/queue-$cand"; busy=
+      for qt in $(LC_ALL=C ls -1 "$cq" 2>/dev/null); do
+        qpid=${qt##*-}
+        if kill -0 "$qpid" 2>/dev/null; then
+          case "$(ps -p "$qpid" -o command= 2>/dev/null)" in *mini_run*) busy=1; break ;; esac
+        fi
+      done
+      [ -n "$busy" ] && continue
+      echo "  lane $COLLECT_LANE is busy and lane $cand is free: moving there"
+      rm -f "$TICKET" "$KEYS/${TICKET##*/}"; TICKET=
+      COLLECT_LANE="$cand"
+      CLONE="$RUNNER/lane-$COLLECT_LANE"
+      LOCK_SUFFIX="-$COLLECT_LANE"
+      LOCK="$RUNNER/locks/state$LOCK_SUFFIX"
+      QUEUE="$RUNNER/locks/queue$LOCK_SUFFIX"
+      KEYS="$RUNNER/locks/queue-keys$LOCK_SUFFIX"
+      mkdir -p "$QUEUE"
+      said=; moved=1; break
+    done
+    [ -n "$moved" ] && continue
   fi
   ahead=$(echo "$live" | sed "/^${TICKET##*/}\$/,\$d" | queue_jobs)
   holder=$(cat "$LOCK/job" 2>/dev/null); holder=${holder:-none}
