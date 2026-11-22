@@ -316,3 +316,11 @@ petition_exclusions:
     reason: "General election now: matched on 'rape gang' and 'small boats' used as rhetoric; not our ground"
   - id: 772026
     reason: "Human rights in Azad Kashmir: matched on 'freedom of expression' in passing; foreign policy, not our ground"
+
+# The monitor ideas board picks (22 November 2026).
+# B2 "Do this week": who owns an action, by issue area number; "default" for the rest.
+action_owners:
+  default: Chris
+# B5: a recess edition renders as a short edition (the week ahead and what moved
+# in government); false brings back the full recess edition.
+short_recess_editions: true

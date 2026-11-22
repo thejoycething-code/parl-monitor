@@ -110,6 +110,8 @@ class Edition:
     # (src/countdown.recorded_votes). None = not read (a hand-assembled
     # edition): the section is left out; [] = read, none: one line says so.
     recorded_votes: list = None
+    short_recess: bool = False    # B5: a recess edition renders short (run_weekly sets it from settings)
+    tracker: list = None          # B4: the signed-off divisions (countdown.load_tracker), for wins and losses
     devolved_board: list = field(default_factory=list)  # dicts: title/where/stage/next/areas/url
     key_questions: list = field(default_factory=list)   # countdown.key_questions clusters
     whatson_live: set = None      # event ids the Monday re-read saw; None = no re-read
@@ -1427,6 +1429,8 @@ def render(edition):
     from src import countdown
     validate(edition)
     recess = edition.mode == "recess"
+    if recess and edition.short_recess:
+        return render_short_recess(edition)
     ws, we, fs, he = countdown.windows(edition.week_commencing)
     parts = ["# Parliamentary Monitor",
              "### Edition {0} · Monday {1} {2} {3}{4} · Westminster, Holyrood, the Senedd and Northern Ireland".format(
@@ -1436,6 +1440,11 @@ def render(edition):
     if edition.sitting_line:
         parts += ["*Sitting this week:* {0}".format(edition.sitting_line), ""]
     timeline = countdown.timeline_for(edition)
+    # B2 (22 November 2026): "Do this week" at the top, up to three actions
+    # from the week's big dates and deadlines, each with an owner and a date.
+    block = countdown.render_do_this_week(timeline, ws.isoformat(), we.isoformat())
+    if block:
+        parts.append(block)
     big = sorted((r for r in timeline if r.big), key=countdown.Row.sort_key)
     block = countdown.render_big_dates(big)
     if block:
@@ -1470,6 +1479,10 @@ def render(edition):
     out.append("")
     parts.append("\n".join(out))
 
+    # B4 (22 November 2026): wins and losses since last week.
+    block = countdown.render_wins_losses(edition)
+    if block:
+        parts.append(block)
     block = countdown.render_key_questions(edition.key_questions)
     if block:
         parts.append(block)
@@ -1549,6 +1562,43 @@ def render(edition):
                  "legislatures' and governments' published business via the CitizenGO issue "
                  "taxonomy{0} with human review.*".format(
                      " v" + edition.taxonomy_version if edition.taxonomy_version else ""))
+    return "\n".join(parts) + "\n"
+
+
+SHORT_ROWS = 5
+SITE_EDITION = "https://parliamentary-monitor.vercel.app/"
+
+
+def render_short_recess(edition):
+    """B5 (Chris, 22 November 2026, "Short recess editions"): when nothing
+    sits, a five-line edition with only the week ahead and anything that
+    moved in government; the reference stays on the site."""
+    from src import countdown
+    ws, we, fs, he = countdown.windows(edition.week_commencing)
+    parts = ["# Parliamentary Monitor",
+             "### Edition {0} · Monday {1} {2} {3} · RECESS · short edition".format(
+                 edition.number, ws.day, countdown._MONTHS_LONG[ws.month], ws.year), ""]
+    if edition.recess_note:
+        parts += ["*{0}*".format(edition.recess_note), ""]
+    timeline = [r for r in countdown.timeline_for(edition) if not r.running and r.date]
+    ahead_end = (ws + datetime.timedelta(days=13)).isoformat()
+    ahead = sorted((r for r in timeline if ws.isoformat() <= r.date <= ahead_end), key=countdown.Row.sort_key)
+    lines = ["- {0} · {1} · {2}{3}".format(r.when, r.where, countdown._title_md(r),
+                                           ", " + r.detail if r.detail else "") for r in ahead[:SHORT_ROWS]]
+    parts += ["## The week ahead", ""] + (lines or ["- Nothing on our issues in the diary for the next two weeks."])
+    if len(ahead) > SHORT_ROWS:
+        parts.append("- and {0} more in the diary".format(len(ahead) - SHORT_ROWS))
+    parts.append("")
+    pubs = list(edition.gov_publications or [])
+    moved = ["- {0} · {1}{2}".format(countdown.day_label(p["date"])[4:],
+                                      "[{0}]({1})".format(p["title"], p["url"]) if p.get("url") else p["title"],
+                                      " ({0})".format(p["organisation"]) if p.get("organisation") else "")
+             for p in pubs[:SHORT_ROWS]]
+    moved += ["- " + l.text for l in (edition.statements or [])[:max(0, SHORT_ROWS - len(moved))]
+              if getattr(l, "text", None)]
+    parts += ["## Moved in government", ""] + (moved or ["- Nothing on our issues from the Government last week."])
+    parts += ["", "*Recess: the bills board, questions, petitions and the rest of the reference are on the "
+              "[staff site]({0}).*".format(SITE_EDITION), ""]
     return "\n".join(parts) + "\n"
 
 
