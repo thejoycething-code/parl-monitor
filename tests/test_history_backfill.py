@@ -11,6 +11,7 @@ import json
 import os
 import re
 import sqlite3
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -506,6 +507,33 @@ class JobTests(unittest.TestCase):
         self.assertLess(src.index("raw_state.py --push"), src.index("db_state.py --push"))
         self.assertFalse(os.path.exists(os.path.join(ROOT, "ops", "launchd",
                                                      "history-backfill.plist")))
+
+
+class ClockTests(unittest.TestCase):
+    """The pool's clock fits inside the job's limit (22 November 2026: killed
+    at JOB_TIMEOUT three nights running, before the pool's own stop)."""
+
+    def test_the_clock_comes_from_what_the_job_has_left(self):
+        src = open(os.path.join(ROOT, "jobs", "history-backfill.sh"), encoding="utf-8").read()
+        self.assertIn("tools/collector_budget.sh", src)
+        self.assertLess(src.index("raw_state.py --pull"), src.index("HB_CLOCK=$(("))
+        self.assertEqual(src.count('--minutes "$HB_CLOCK"'), 2)
+        self.assertNotIn('--minutes "${HB_MINUTES', src)
+
+    def _clock(self, minutes, spent, timeout):
+        env = dict(os.environ, JOB_TIMEOUT=str(timeout))
+        env.pop("GITHUB_ACTIONS", None)
+        out = subprocess.run(["bash", os.path.join(ROOT, "tools", "collector_budget.sh"),
+                              str(minutes * 60), str(spent)], capture_output=True, text=True,
+                             env=env).stdout
+        return int(out) // 60
+
+    def test_the_nightly_slot_leaves_room_after_a_long_pull(self):
+        # 15600 s limit, 20 minutes on the pull: 215 minutes, not 240.
+        self.assertEqual(self._clock(240, 1200, 15600), 215)
+        # A quick pull: the 25-minute reserve only.
+        self.assertEqual(self._clock(240, 30, 15600), 234)
+        self.assertEqual(self._clock(120, 30, 15600), 120)
 
 
 class AutoDrainTests(unittest.TestCase):
