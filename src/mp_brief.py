@@ -316,6 +316,37 @@ def pol_label(item):
 # ------------------------------------------------------------------ target lists
 
 HOUSE_SLUG = {"commons": "mps", "lords": "peers"}
+EXTENT_FILE = os.path.join(ROOT, "config", "bill-extent.yaml")
+NATIONS = ("England and Wales", "Great Britain", "United Kingdom", "Northern Ireland", "Scotland", "England", "Wales")
+
+
+def abstains(person):
+    """Sinn Féin MPs don't take their seats at Westminster: no ask can move a vote they never cast."""
+    return (person.get("party") or "").startswith("Sinn F")
+
+
+def bill_extent(bill_id, title, path=EXTENT_FILE):
+    """Where the bill would apply: the hand file first, then a title that names it; None when unknown."""
+    try:
+        import yaml
+        with open(path, encoding="utf-8") as fh:
+            got = ((yaml.safe_load(fh) or {}).get("extent") or {}).get(int(bill_id))
+        if got:
+            return str(got)
+    except (OSError, ValueError, TypeError):
+        pass
+    m = re.search(r"\((" + "|".join(NATIONS) + r")\)", title or "")
+    return m.group(1) if m else None
+
+
+def extent_note(extent):
+    """The line the list and the asks carry, so no ask tells a member the law reaches voters it does not."""
+    if not extent:
+        return "Extent not recorded (config/bill-extent.yaml)."
+    if extent == "United Kingdom":
+        return "Extends to the whole United Kingdom."
+    return ("Extends to {0} only. Members for seats outside it still vote on it, but it would not change the law "
+            "for their constituents: an ask to them must not say it would.".format(extent))
 
 
 def bill_areas(raw):
@@ -332,7 +363,8 @@ def live_bills(conn):
             "ORDER BY bill_id"):
         a = bill_areas(areas)
         if a and (house or "").lower() in HOUSE_SLUG:
-            out.append({"bill_id": bid, "title": title, "house": house, "stage": stage, "next": nxt, "areas": a})
+            out.append({"bill_id": bid, "title": title, "house": house, "stage": stage, "next": nxt, "areas": a,
+                        "extent": bill_extent(bid, title)})
     return out
 
 
@@ -357,6 +389,8 @@ def rank(bill, people, today, weights=None):
     areas = bill["areas"]
     persuadable, allies = [], []
     for p in people:
+        if abstains(p):
+            continue
         rec = record(p, areas)
         w = sum(r["with"] for r in rec.values())
         b = sum(r["against"] for r in rec.values())
@@ -382,6 +416,7 @@ def targets(bill, people, today, weights=None, asks=None, learned=False):
     today = today if hasattr(today, "isoformat") else datetime.date.fromisoformat(str(today))
     names = ", ".join(_area(a) for a in bill["areas"])
     persuadable, allies = rank(bill, people, today, weights)
+    sf = sum(1 for p in people if abstains(p))
     asks = asks or {}
     with_seats = any(p.get("supporters") is not None for p in people)
     out = ["# Targets: {0}".format(bill["title"]), "",
@@ -389,6 +424,9 @@ def targets(bill, people, today, weights=None, asks=None, learned=False):
                bill["house"], bill["stage"] or "stage not recorded",
                ", next on {0}".format(bill["next"]) if re.match(r"\d{4}-\d\d-\d\d", str(bill.get("next") or ""))
                else "", names, bill["bill_id"]),
+           "", extent_note(bill.get("extent")) + (
+               " Sinn Féin's {0} MP(s) are left out: they don't take their seats, so they never vote.".format(sf)
+               if sf else ""),
            "", DRAFT.format(today.isoformat()), "",
            "## Persuadable ({0})".format(len(persuadable)), "",
            "Ranked by the weight of their openings on these issues{0}, then by our supporters in their seat. "

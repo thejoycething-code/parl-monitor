@@ -1926,3 +1926,11 @@ Gegenstand page links the document at `/dokument/BR/VER-BR/80/TO_17003728.html`,
 which answers 200. src/agendas/at.to_paths now tries the listed path, then the
 same file under the entry's own Gegenstand when that differs; a gap names the
 HTTP status rather than a truncated URL.
+
+## publications.parliament.uk: bill text refused (22 November 2026)
+
+The Bills API (`/api/v1/Bills/{id}`) carries no territorial extent, and the bill
+and explanatory-notes PDFs its Publications endpoint links to, on
+publications.parliament.uk, answer our reader with HTTP 403. Extent is kept by
+hand in `config/bill-extent.yaml` (or read from a title that names it) for the
+target lists and drafted asks (src/mp_brief.py `bill_extent`).

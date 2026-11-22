@@ -1,0 +1,10 @@
+# Where each live bill would apply, for the target lists and drafted asks
+# (src/mp_brief.py; Chris, 22 November 2026). Parliament's Bills API carries
+# no extent, and publications.parliament.uk refuses our reader (HTTP 403), so
+# it is kept here by hand, from the bill's explanatory notes or extent clause.
+# A title that names its extent ("(England and Wales)") needs no entry.
+# Values: England and Wales | England | Wales | Scotland | Northern Ireland |
+# Great Britain | United Kingdom. Edit freely; a bill left out shows
+# "extent not recorded".
+extent: {}
+#  4157: England and Wales      # example: Terminally Ill Adults (End of Life) Bill, once checked
