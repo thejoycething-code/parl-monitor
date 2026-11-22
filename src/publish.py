@@ -285,8 +285,26 @@ def slack_upload_file(secrets, path, title, channel=None, thread_ts=None, commen
     return {"file_id": ticket["file_id"], "bytes": size}
 
 
-def slack_dm(secrets, text, transport=None):
+CHRIS_SLACK_ID = "U05LJP0BT61"
+
+
+def _to_chris(secrets):
+    """The Today page is Chris's: a DM addressed to someone else (a country
+    lead) is always sent."""
+    user = (secrets or {}).get("slack_dm_user_id")
+    return not user or user == CHRIS_SLACK_ID
+
+
+def slack_dm(secrets, text, transport=None, urgent=None, source=None):
     """Direct message the configured recipient.
+
+    THE TODAY PAGE (A1, Chris, 22 November 2026): on the Mac Mini
+    (TODAY_PAGE=1, set by tools/mini_run.sh) a DM that is not urgent is
+    written to data/today/ for the staff site's Today page instead of being
+    sent (src/today_feed.py). `urgent=True` sends it anyway; `source` names
+    the sender (default: the running script's name). Off the Mini nothing
+    changes. A routed message returns {"channel": "today-page", "today": path},
+    so callers that check for "error" or "skipped" treat it as delivered.
 
     Posts straight to the user id. chat.postMessage accepts one as `channel`
     where a DM conversation already exists, and ours does. The tidier
@@ -299,6 +317,9 @@ def slack_dm(secrets, text, transport=None):
     itself skipped rather than raising, as everything else here does: a
     scheduled job must still do its work and disclose what it could not send.
     """
+    from src import today_feed
+    if today_feed.routed(source, urgent) and _to_chris(secrets):
+        return {"channel": "today-page", "today": today_feed.add(text, source=source)}
     token = secrets.get("slack_bot_token")
     user = secrets.get("slack_dm_user_id")
     if not token or not user:

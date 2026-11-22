@@ -343,6 +343,23 @@ def fresh(found, ledger):
     return out
 
 
+def due_within_a_day(alert, today):
+    """Urgent enough for a DM under the Today page (A1, 22 November 2026):
+    something due today or tomorrow, or an urgent question on our issues.
+    Everything else waits on the morning page."""
+    trig, date = alert.get("trigger"), str(alert.get("date") or "")
+    if trig == "uq":
+        return True
+    if trig == "closing":
+        return date in ("0", "1")
+    if trig in ("stage", "whatson"):
+        try:
+            return (datetime.date.fromisoformat(date) - today).days <= 1
+        except ValueError:
+            return False
+    return False
+
+
 def message(alerts, today, gaps=()):
     lines = ["Same-day alerts, {0} (filter matches, not yet reviewed)".format(_day(today))]
     for trig in ORDER:

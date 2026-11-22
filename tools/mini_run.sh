@@ -30,6 +30,13 @@ LOCK="$RUNNER/locks/state"
 JOB_TIMEOUT="${JOB_TIMEOUT:-3600}"   # seconds
 # Exported: a job sizes its collectors' budgets from it (tools/collector_budget.sh).
 export JOB_TIMEOUT
+# THE TODAY PAGE (A1, 22 November 2026; Chris's pick from the monitor ideas
+# board): a DM that is not urgent goes to data/today/ for the staff site's
+# Today page instead of Slack (src/today_feed.py, src/publish.py slack_dm).
+# Failures, disk warnings, live debates and alerts due within a day still DM.
+# TODAY_PAGE=0 in ~/runner/settings sends every DM as before.
+export TODAY_PAGE="${TODAY_PAGE:-1}"
+export MINI_JOB="$JOB"
 # Seconds to queue behind another job. TWO HOURS (9 Oct 2026, 44 jobs on the
 # Mini): Day sweep and Division watch both start at 22:00 Mon-Thu, and four
 # country weeklies fall within an hour on Saturday afternoons. A Mini run that
@@ -901,7 +908,9 @@ elif [ -n "$store_unpublished" ]; then
   # sent nine briefs, lost the store race and left them uncommitted; the next
   # job's reset dropped data/vote-briefs/nl.json, its `git add -A data` swept
   # the untracked briefs in, and the rerun briefed the same nine bills again.
-  for d in data/briefs data/vote-briefs; do
+  # The Today page's messages (data/today/) record DMs too: each stood in
+  # for a DM that was not sent, so it must not be lost with the store.
+  for d in data/briefs data/vote-briefs data/today; do
     [ -e "$d" ] && git add -A -- "$d"
   done
 else
