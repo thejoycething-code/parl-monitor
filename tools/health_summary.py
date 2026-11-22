@@ -410,6 +410,94 @@ def meta_token_lines(runner=None, now=None):
     return out
 
 
+def _http_json(url, headers):
+    import urllib.request
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def monthly_cost_lines(now=None, db_path=None, marker_dir=None, minutes=None, http=None, pg_size=None):
+    """H4 (Chris, 22 November 2026, "Monthly cost line"): once a month, the
+    first health run of a London month, one line each for GitHub's Actions
+    minutes, the MCP copy's Supabase disk, Vercel's deployments, the Meta
+    token's expiry and the monitor's X reads. A part that cannot be read
+    says so in its line; the whole thing never raises. Returns [] on the
+    other days (marker data/health/costs-<YYYY-MM>.sent)."""
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    from zoneinfo import ZoneInfo
+    local = now.astimezone(ZoneInfo("Europe/London"))
+    month = local.strftime("%Y-%m")
+    marker_dir = marker_dir or os.path.join(ROOT, "data", "health")
+    marker = os.path.join(marker_dir, "costs-{0}.sent".format(month))
+    if os.path.exists(marker):
+        return []
+    http = http or _http_json
+    first = local.replace(day=1, hour=0, minute=0, second=0, microsecond=0).astimezone(datetime.timezone.utc)
+    prev = (local.replace(day=1) - datetime.timedelta(days=1))
+    out = ["\n*Monthly costs* ({0})".format(prev.strftime("%B %Y") if local.day <= 7 else local.strftime("%B %Y so far"))]
+    since = (first if local.day > 7 else prev.replace(day=1, hour=0, minute=0, second=0, microsecond=0)
+             .astimezone(datetime.timezone.utc))
+    try:
+        rows = minutes if minutes is not None else read_minutes(now, days=(now - since).days + 1)
+        if rows is None:
+            raise ValueError("Actions not readable")
+        used = sum(m for c, _e, m in rows if since <= c < (first if local.day <= 7 else now))
+        out.append("• GitHub Actions: {0:,} minutes".format(int(round(used))))
+    except Exception as exc:                                 # noqa: BLE001
+        out.append("• GitHub Actions: not read ({0})".format(str(exc)[:80]))
+    try:
+        size = pg_size() if pg_size else None
+        if size is None:
+            dsn = os.environ.get("PM_SYNC_DSN")
+            if not dsn:
+                raise ValueError("no PM_SYNC_DSN on this machine")
+            import psycopg
+            with psycopg.connect(dsn) as pg:
+                size = pg.execute("SELECT pg_database_size(current_database())").fetchone()[0]
+        out.append("• Supabase (the MCP copy): {0:.2f} GB on disk".format(size / 1e9))
+    except Exception as exc:                                 # noqa: BLE001
+        out.append("• Supabase: not read ({0})".format(str(exc)[:80]))
+    try:
+        token = os.environ.get("VERCEL_TOKEN")
+        if not token:
+            raise ValueError("no VERCEL_TOKEN on this machine")
+        team = os.environ.get("VERCEL_ORG_ID") or "team_rpnwoDBcJ5Wz1K5P8UCTGY2k"
+        project = os.environ.get("VERCEL_PROJECT_ID") or "prj_S8GXaZdccVrPLzoXQdWaiq1MyZGr"
+        got = http("https://api.vercel.com/v6/deployments?projectId={0}&teamId={1}&since={2}&limit=100".format(
+            project, team, int(since.timestamp() * 1000)), {"Authorization": "Bearer " + token})
+        deps = got.get("deployments") or []
+        failed = sum(1 for d in deps if (d.get("state") or d.get("readyState")) == "ERROR")
+        out.append("• Vercel: {0}{1} deployment(s) of the staff site, {2} failed".format(
+            len(deps), "+" if (got.get("pagination") or {}).get("next") else "", failed))
+    except Exception as exc:                                 # noqa: BLE001
+        out.append("• Vercel: not read ({0})".format(str(exc)[:80]))
+    expiry = None
+    try:
+        with open(os.path.join(os.path.expanduser("~"), "runner", "settings"), encoding="utf-8") as handle:
+            for line in handle:
+                if line.startswith("META_AD_TOKEN_EXPIRES="):
+                    expiry = line.split("=", 1)[1].strip().strip("'\"")
+    except OSError:
+        pass
+    out.append("• Meta Ad Library token: {0}".format(
+        "expires {0}".format(expiry) if expiry else "expiry not recorded (META_AD_TOKEN_EXPIRES)"))
+    try:
+        conn = sqlite3.connect("file:{0}?mode=ro".format(db_path or os.path.join(ROOT, "data", "parl-monitor.db")), uri=True)
+        n = conn.execute("SELECT COUNT(*) FROM social_seen WHERE platform = 'X' AND fetched_on >= ?",
+                         (since.date().isoformat(),)).fetchone()[0]
+        out.append("• X: {0:,} public posts read by the monitor (no paid API)".format(n))
+    except Exception as exc:                                 # noqa: BLE001
+        out.append("• X: not read ({0})".format(str(exc)[:80]))
+    try:
+        os.makedirs(marker_dir, exist_ok=True)
+        with open(marker, "w", encoding="utf-8") as handle:
+            handle.write(now.isoformat() + "\n")
+    except OSError:
+        pass
+    return out
+
+
 def backfill_lines(db_path, now=None):
     """The X and Facebook post backfill's progress (tools/social_posts.py;
     22 November 2026, Chris: "Build ... 4"): accounts still to look up, posts
@@ -648,6 +736,7 @@ def main(argv=None):
                   store=(store_size(os.path.join(ROOT, "data", "parl-monitor.db.json")) or [])
                   + (raw_size(os.path.join(ROOT, "data", "raw.json")) or [])
                   + disk_lines() + pass_lines() + meta_token_lines()
+                  + (monthly_cost_lines(now) if "--dm" in argv else [])
                   + backfill_lines(os.path.join(ROOT, "data", "parl-monitor.db"), now) or None,
                   stalls=stalls, warnings=source_warnings(full))
     print(text)
