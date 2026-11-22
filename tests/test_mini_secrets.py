@@ -14,6 +14,7 @@ import stat
 import subprocess
 import sys
 import tempfile
+import time
 import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -201,6 +202,22 @@ class MiniSecretsTests(unittest.TestCase):
         self.assertIn("no Proton Pass PAT in the login Keychain", out)
         self.assertIn("SSH login", out)
 
+    def test_over_ssh_a_recent_good_copy_is_kept_quietly(self):
+        state = os.path.join(self.runner, "secrets-state")
+        os.makedirs(state, exist_ok=True)
+        with open(os.path.join(state, "last-good"), "w") as h:
+            h.write("2026-11-22T10:00:00Z\n")
+        rc, out = self.run_it(SSH_CONNECTION="1 2 3 4")
+        self.assertEqual(rc, 3, out)
+        self.assertIn("keeping the copy rebuilt 2026-11-22T10:00:00Z", out)
+        self.assertFalse(os.path.exists(os.path.join(state, "last-error")))
+        # Older than the grace: a real failure again.
+        old = time.time() - 8 * 86400
+        os.utime(os.path.join(state, "last-good"), (old, old))
+        rc, out = self.run_it(SSH_CONNECTION="1 2 3 4")
+        self.assertEqual(rc, 1, out)
+        self.assertIn("SSH login", out)
+
     def test_a_revoked_pat_fails_cleanly(self):
         with open(os.path.join(self.fake, "keychain_pat"), "w") as h:
             h.write("pst_OTHER::x")
@@ -248,6 +265,7 @@ class HookTests(unittest.TestCase):
         block = self.src[start:self.src.index('[ -f "$RUNNER/env" ] && . "$RUNNER/env"')]
         self.assertIn("secrets-state/alerted", block)
         self.assertIn("alert_failure.py ) || true", block)
+        self.assertIn('[ "$secrets_rc" -ne 3 ]', block)       # skipped over SSH: no DM
         self.assertNotIn("fail ", block)
         self.assertNotIn("exit", block)
 

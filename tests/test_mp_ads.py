@@ -60,6 +60,22 @@ class AdsTests(unittest.TestCase):
         self.assertIn("2 paid political ad(s)", on_record.ad_lines(got)[0])
         self.assertEqual(conn.execute("SELECT page_id FROM mp_ad_pages").fetchall(), [("11",)])
 
+    def test_a_refused_token_says_so_in_words_the_health_dm_knows(self):
+        import urllib.error
+        from src.http import FetchError
+
+        class Refusing:
+            def get_bytes(self, url, feed, slug, headers=None, **kw):
+                raise FetchError(url, feed, slug, 1, urllib.error.HTTPError(url, 400, "Bad Request", {}, None))
+        conn = store()
+        for i in range(8, 11):
+            conn.execute("INSERT INTO member_contact VALUES (?, 'facebook', 'https://facebook.com/x')", (i,))
+            conn.execute("INSERT INTO members VALUES (?, ?)", (i, "Member Number{0}".format(i)))
+        lines = []
+        mp_ads.run(conn, Refusing(), "SECRET", TAX, WL, "2026-11-22", log=lines.append)
+        self.assertIn(mp_ads.TOKEN_REFUSED + " (HTTP 400)", lines[-2])
+        self.assertTrue(all("SECRET" not in l for l in lines))
+
     def test_name_matching(self):
         self.assertTrue(mp_ads.own_page("Sir Jo Bloggs MP", "Jo Bloggs", set(), "1"))
         self.assertFalse(mp_ads.own_page("Jo Smith", "Jo Bloggs", set(), "1"))

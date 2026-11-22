@@ -44,7 +44,11 @@ export PATH="$RUNNER/venv/bin:$HOME/.local/bin:/Library/Frameworks/Python.framew
 # good files, DMs once a day, and the job carries on: a Proton outage or an
 # expired PAT never stops the Monday publish. No marker: nothing changes.
 if [ -e "$RUNNER/secrets-from-pass" ] && [ -f "$RUNNER/parl-monitor/tools/mini_secrets.sh" ]; then
-  if ! bash "$RUNNER/parl-monitor/tools/mini_secrets.sh"; then
+  secrets_rc=0
+  bash "$RUNNER/parl-monitor/tools/mini_secrets.sh" || secrets_rc=$?
+  # 3: started over SSH, where the Keychain is locked, with a good copy under
+  # a week old: logged by mini_secrets.sh, no DM (22 November 2026).
+  if [ "$secrets_rc" -ne 0 ] && [ "$secrets_rc" -ne 3 ]; then
     day=$(date -u +%Y-%m-%d)
     if [ "$(cat "$RUNNER/secrets-state/alerted" 2>/dev/null)" != "$day" ]; then
       echo "$day" > "$RUNNER/secrets-state/alerted"

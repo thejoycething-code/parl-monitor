@@ -43,6 +43,8 @@ prefixed `pmon_`. Its tests came with it (`npm test` in `mcp_server/`).
 | `list_coverage` | What is held, by country, and how fresh the copy is |
 | `find_members` | UK members and every profiled member elsewhere, by name |
 | `get_member` | One member's record on our issues, with stance and 5CA placements |
+| `get_member_brief` | A one-page briefing on a UK MP or peer, for a meeting or a call (src/mp_brief.py) |
+| `get_bill_targets` | A live UK board bill's target list: the persuadable, ranked with reasons, and the allies |
 | `get_5ca_sheet` | A country's sheets, or one sheet's rows by placement |
 | `list_editions`, `get_edition` | The published editions |
 | `describe_tables`, `describe_table` | The store's tables, columns and notes |

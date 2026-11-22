@@ -126,6 +126,84 @@ class SourceWarningTests(unittest.TestCase):
         self.assertEqual(hs.BULK_LOGIN, us_states.BULK_LOGIN)
 
 
+class MetaTokenTests(unittest.TestCase):
+    """22 November 2026 (Chris: "Build ... 6"): the Ad Library token's expiry."""
+
+    def setUp(self):
+        import tempfile
+        self.tmp = tempfile.mkdtemp()
+        self.now = datetime.datetime(2026, 11, 22, 7, 30, tzinfo=UTC)
+
+    def settings(self, text):
+        with open(os.path.join(self.tmp, "settings"), "w") as fh:
+            fh.write(text)
+
+    def test_silent_without_the_date_or_far_from_it(self):
+        self.assertEqual(hs.meta_token_lines(self.tmp, self.now), [])
+        self.settings("META_AD_TOKEN_EXPIRES=2027-01-20\n")
+        self.assertEqual(hs.meta_token_lines(self.tmp, self.now), [])
+
+    def test_warns_ten_days_before_and_after(self):
+        self.settings("X=1\nMETA_AD_TOKEN_EXPIRES='2026-11-30'\n")
+        line = hs.meta_token_lines(self.tmp, self.now)[0]
+        self.assertIn("expires 2026-11-30 (8 days)", line)
+        self.settings("META_AD_TOKEN_EXPIRES=2026-11-01\n")
+        self.assertIn("expired 2026-11-01", hs.meta_token_lines(self.tmp, self.now)[0])
+
+    def test_a_refused_token_is_said_every_morning(self):
+        log = """2026-11-17T15:20:01Z mini_run social-posts (ref main)
+  [gap] mp-ads: three failures and nothing read: Meta Ad Library token refused (HTTP 400): renew it; stopping
+2026-11-17T16:00:00Z mini_run social-posts done
+""".splitlines()
+        lines = hs.source_warnings(hs.mini_runs_full(log))
+        self.assertEqual(len(lines), 1)
+        self.assertIn("paid ads are not being read", lines[0])
+        sys.path.insert(0, ROOT)
+        from tools import mp_ads
+        self.assertEqual(hs.META_REFUSED, mp_ads.TOKEN_REFUSED)
+
+
+class BackfillLineTests(unittest.TestCase):
+    """22 November 2026 (Chris: "Build ... 4"): the post backfill's progress."""
+
+    def store(self, rows, scanned=()):
+        import sqlite3
+        import tempfile
+        sys.path.insert(0, ROOT)
+        from src import db
+        path = os.path.join(tempfile.mkdtemp(), "s.db")
+        conn = sqlite3.connect(path)
+        conn.execute("CREATE TABLE member_contact (member_id INTEGER, kind TEXT, value TEXT)")
+        conn.execute(db.SOCIAL_SEEN_SQL)
+        conn.execute(db.SOCIAL_SCAN_SQL)
+        conn.execute("INSERT INTO member_contact (member_id, kind, value) VALUES (1, 'x', 'https://x.com/someone')")
+        for i, fetched in enumerate(rows):
+            conn.execute("INSERT INTO social_seen (url, member_id, platform, found_via, found_on, fetched_on) "
+                         "VALUES (?, 1, 'X', 'cdx', '2026-11-20', ?)", ("u{0}".format(i), fetched))
+        for acct in scanned:
+            conn.execute("INSERT INTO social_scan (platform, account, member_id, back_to, scanned_on) "
+                         "VALUES ('X', ?, 1, '2024-01-01', '2026-11-20')", (acct,))
+        conn.commit()
+        conn.close()
+        return path
+
+    NOW = datetime.datetime(2026, 11, 22, 7, 30, tzinfo=UTC)
+
+    def test_progress_and_a_finish_date(self):
+        path = self.store(["2026-11-21"] * 7 + [None] * 70)
+        line = hs.backfill_lines(path, self.NOW)[0]
+        self.assertIn("70 post(s) still to read", line)
+        self.assertIn("7 read in the last 7 days", line)
+        self.assertIn("about 10 weeks", line)
+
+    def test_nothing_read_lately(self):
+        self.assertIn("none read in the last 7 days", hs.backfill_lines(self.store([None]), self.NOW)[0])
+
+    def test_silent_when_done_or_absent(self):
+        self.assertEqual(hs.backfill_lines(self.store(["2026-11-21"], scanned=("someone",)), self.NOW), [])
+        self.assertEqual(hs.backfill_lines("/nonexistent/s.db", self.NOW), [])
+
+
 class RenderTests(unittest.TestCase):
     def test_failures_unfinished_runs_and_new_sources_are_named(self):
         mini = hs.mini_runs(LOG, SINCE)

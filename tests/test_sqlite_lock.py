@@ -278,7 +278,7 @@ class PoolLockRetryTests(unittest.TestCase):
         self.assertEqual(sorted(starts), ["bad", "bad", "ec", "ec"], text)   # one retry each
         self.assertIn("ec:votes  exit 0", text)                             # the retry won
         self.assertIn("bad:votes  exit 1", text)                            # only one retry
-        self.assertEqual(rc, 3)
+        self.assertEqual(rc, 2)          # a plan that still failed after its retry (#816: 2, not 3)
         self.assertIn("queued again for one retry", text)
 
 
