@@ -262,10 +262,52 @@ def check_newer_parliament(ctx, legislature):
     return {"newer_parliament": parl["number"], "newer_members": store_roster(ctx, parl, nodes)}
 
 
+def earlier_keys(conn, legislature):
+    """{folded full name: {member_key}} of members holding an 'api' term in a
+    parliament before `legislature`."""
+    out = {}
+    for key, name in conn.execute(
+            "SELECT DISTINCT m.member_key, m.name FROM prov_members m JOIN prov_member_terms t "
+            "ON t.prov=m.prov AND t.member_key=m.member_key WHERE m.prov=? AND t.source='api' "
+            "AND t.legislature<?", (PROV, legislature)):
+        if name:
+            out.setdefault(pn.fold(name), set()).add(key)
+    return out
+
+
+def carry_keys(conn, rows, legislature, log=print):
+    """ONE MEMBER, ONE KEY ACROSS PARLIAMENTS (22 November 2026). LIMS's
+    member id is our key, and until the 43rd it was kept from parliament to
+    parliament (36 of 36 members re-elected in 2024 kept theirs). The 44th
+    was listed with a NEW id for every member, the 53 re-elected among them
+    (Bruce Banman: 7 in the 43rd, 528 in the 44th), so each was stored as a
+    new member with no record, every 5CA placement fell to a former member
+    and the sheets placed no one sitting. A member whose id holds no term
+    before this parliament takes the key of the ONE earlier member of the
+    same full name; two earlier members of that name keep the new id, and
+    the run says so. Returns (rows rekeyed, [(earlier key, new id)])."""
+    named = earlier_keys(conn, legislature)
+    with_history = {k for keys in named.values() for k in keys}
+    out, moved = [], []
+    for key, m, t in rows:
+        if key not in with_history:
+            keys = named.get(pn.fold(m["name"] or "")) or set()
+            if len(keys) == 1:
+                old = next(iter(keys))
+                moved.append((old, key))
+                key = old
+            elif len(keys) > 1:
+                log("  bc roster parliament {0}: {1} (id {2}) has {3} earlier namesakes; kept as a new "
+                    "member".format(legislature, m["name"], key, len(keys)))
+        out.append((key, m, t))
+    return out, moved
+
+
 def store_roster(ctx, parl, nodes):
     rows = terms_from_members(nodes, parl)
     if ctx.dry_run:
         return len(rows)
+    rows, moved = carry_keys(ctx.conn, rows, parl["number"], log=ctx.log)
     # SITTING IS THE NEWEST PARLIAMENT'S (22 October 2026). The API's
     # `active` is per parliament: a member who served the whole 40th
     # Parliament is "active" in it. The backfill reads every parliament's
@@ -293,6 +335,12 @@ def store_roster(ctx, parl, nodes):
         # Alberta fault (ffd13b9e) was a re-read deleting every legislature's.
         ps.replace_terms(ctx.conn, PROV, key, [t], "api", legislature=t["legislature"])
     ctx.conn.commit()
+    if moved:
+        ctx.log("  bc roster parliament {0}: {1} member(s) kept their earlier key under a new LIMS id".format(
+            parl["number"], len(moved)))
+        # a read before this fix stored them under the new id: fold those rows in
+        ps.merge_split_members(ctx.conn, PROV, same_person=[{old, new} for old, new in moved],
+                               keep=[old for old, _ in moved], log=ctx.log)
     ctx.log("  bc roster parliament {0}: {1} member(s)".format(parl["number"], len(rows)))
     return len(rows)
 

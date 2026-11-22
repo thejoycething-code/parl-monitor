@@ -864,5 +864,76 @@ class DissolutionTests(unittest.TestCase):
         self.assertEqual(ctx.gaps, [])
 
 
+class NewIdsTests(unittest.TestCase):
+    """The 44th Parliament as LIMS listed it: every member under a new id,
+    the re-elected among them (Bruce Banman: 7 in the 43rd, 528 in the 44th).
+    They keep their 43rd keys, votes and sitting flag."""
+
+    def reply_44(self, shift=100000):
+        reply = json.loads(fx("bc_members_43.json"))
+        for n in reply["data"]["allMemberParliaments"]["nodes"]:
+            n["memberByMemberId"]["id"] = n["memberByMemberId"]["id"] + shift
+        return reply
+
+    def setUp(self):
+        self.conn = db.init_db(db.connect(":memory:"))
+        self.lines = []
+        sessions = json.loads(fx("bc_sessions.json"))
+        self.ctx = Context(self.conn, _Client({}, {"sessions": sessions,
+                                                   "members": json.loads(fx("bc_members_43.json"))}),
+                           "bc", log=self.lines.append)
+        bc.fetch_roster(self.ctx, bc.find_session(sessions["data"]["allSessions"]["nodes"], 43, 2))
+        self.keys_43 = {r[0] for r in self.conn.execute("SELECT member_key FROM prov_members WHERE prov='bc'")}
+        self.voter = sorted(self.keys_43)[0]
+        self.conn.execute("INSERT INTO prov_votes (division_key, ordinal, raw_label, member_key, position) "
+                          "VALUES ('bc-43-2-2026-05-01-1', 1, 'x', ?, 'Yea')", (self.voter,))
+
+    def sitting_keys(self):
+        return {r[0] for r in self.conn.execute("SELECT member_key FROM prov_members WHERE prov='bc' AND sitting=1")}
+
+    def test_re_elected_members_keep_their_earlier_keys(self):
+        bc.store_roster(self.ctx, P44, self.reply_44()["data"]["allMemberParliaments"]["nodes"])
+        keys = {r[0] for r in self.conn.execute("SELECT member_key FROM prov_members WHERE prov='bc'")}
+        self.assertEqual(keys, self.keys_43)
+        self.assertEqual(len(self.sitting_keys()), 91)
+        self.assertLessEqual(self.sitting_keys(), self.keys_43)
+        legs = {r[0] for r in self.conn.execute("SELECT legislature FROM prov_member_terms WHERE member_key=?",
+                                                (self.voter,))}
+        self.assertEqual(legs, {43, 44})
+        self.assertTrue(any("kept their earlier key under a new LIMS id" in l for l in self.lines))
+
+    def test_rows_stored_under_the_new_ids_before_the_fix_are_folded_in(self):
+        nodes = self.reply_44()["data"]["allMemberParliaments"]["nodes"]
+        # what the read before this fix did: the new ids as new members
+        for key, m, t in bc.terms_from_members(nodes, P44):
+            ps.upsert_member(self.conn, "bc", key, name=m["name"], surname=m["surname"], given=m["given"],
+                             sitting=1 if m["active"] else 0)
+            ps.replace_terms(self.conn, "bc", key, [t], "api", legislature=44)
+        bc.store_roster(self.ctx, P44, nodes)
+        keys = {r[0] for r in self.conn.execute("SELECT member_key FROM prov_members WHERE prov='bc'")}
+        self.assertEqual(keys, self.keys_43)
+        self.assertEqual(len(self.sitting_keys()), 91)
+        # one 44th term per member, not two
+        n44 = self.conn.execute("SELECT COUNT(*) FROM prov_member_terms WHERE prov='bc' AND legislature=44 "
+                                "AND member_key=?", (self.voter,)).fetchone()[0]
+        self.assertEqual(n44, 1)
+        self.assertEqual(self.conn.execute("SELECT member_key FROM prov_votes").fetchone()[0], self.voter)
+
+    def test_two_earlier_namesakes_keep_the_new_id(self):
+        m = {"name": "Pat Smith", "surname": "Smith", "given": "Pat"}
+        for key in ("1", "2"):
+            ps.upsert_member(self.conn, "bc", key, **m)
+            ps.replace_terms(self.conn, "bc", key, [{"legislature": 40, "riding": "R" + key}], "api",
+                             legislature=40)
+        rows, moved = bc.carry_keys(self.conn, [("900", dict(m), {"legislature": 44})], 44, log=self.lines.append)
+        self.assertEqual((rows[0][0], moved), ("900", []))
+        self.assertTrue(any("2 earlier namesakes" in l for l in self.lines))
+
+    def test_unchanged_ids_are_left_alone(self):
+        nodes = json.loads(fx("bc_members_43.json"))["data"]["allMemberParliaments"]["nodes"]
+        rows, moved = bc.carry_keys(self.conn, bc.terms_from_members(nodes, P44), 44)
+        self.assertEqual(moved, [])
+
+
 if __name__ == "__main__":
     unittest.main()
