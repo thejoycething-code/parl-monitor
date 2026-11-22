@@ -682,20 +682,13 @@ def second_record(ctx, day, divisions, index, resolver, hansard_note):
         url, hansard_note)
 
 
-def store_cover(ctx, cover, legislature, current):
-    """The day's members as that Assembly's terms (source 'hansard-cover');
-    on the newest day read of the current Assembly, they are the sitting
-    members."""
+def store_cover(ctx, cover, legislature, current, date):
+    """The day's members as that Assembly's terms (source 'hansard-cover'),
+    each under the key already holding the seat and dated to the covers it
+    was seen on (prov_store.store_cover_members); on the newest day read of
+    the current Assembly, they are the sitting members."""
     people = ([cover["speaker"]] if cover["speaker"] else []) + cover["members"]
-    if current:
-        ctx.conn.execute("UPDATE prov_members SET sitting=0 WHERE prov=?", (PROV,))
-    for m in people:
-        ps.upsert_member(ctx.conn, PROV, m["key"], name=m["name"], surname=m["surname"], given=m["given"],
-                         riding=m["riding"], party=None, sitting=1 if current else None)
-        ps.replace_terms(ctx.conn, PROV, m["key"], [{
-            "legislature": legislature, "party": None, "riding": m["riding"],
-            "start": None, "end": None, "party_dated": 0}], "hansard-cover", legislature=legislature)
-    return len(people)
+    return ps.store_cover_members(ctx.conn, PROV, people, legislature, date, current)
 
 
 def house_rose(text):
@@ -740,7 +733,8 @@ def read_day(ctx, day, wl, newest, want=None):
     if want and (leg, sess) != want:
         return 0, 0
     store_cover(ctx, cover, leg, current=(day["date"] == newest
-                                          and (leg, sess)[0] == parse_session(CURRENT_SESSION)[0]))
+                                          and (leg, sess)[0] == parse_session(CURRENT_SESSION)[0]),
+                date=day["date"])
     resolver = CoverResolver(cover)
     gaps = 0
     divisions = parse_votes(text)
@@ -803,4 +797,7 @@ def collect(ctx, session=None, roster=True, bills=True):
         divs += n
         gaps += g
     stats.update({"days_read": read, "divisions": divs, "tally_gaps": gaps})
+    # second keys for one seat, from covers read before keys were settled
+    # by seat (R.J. Simpson, 22 November 2026)
+    stats["merged_keys"] = len(ps.merge_split_members(ctx.conn, PROV, log=ctx.log))
     return stats

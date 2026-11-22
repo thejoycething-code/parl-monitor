@@ -330,28 +330,24 @@ def merge_titled(conn):
     return merged
 
 
-def stored_cover(conn, legislature):
-    """The members stored with a term in this General Assembly, as a cover."""
-    rows = conn.execute(
-        "SELECT DISTINCT m.member_key, m.name, m.given, m.surname, t.riding, t.party FROM prov_members m "
-        "JOIN prov_member_terms t ON t.prov=m.prov AND t.member_key=m.member_key "
-        "WHERE m.prov=? AND t.legislature=? ORDER BY m.member_key", (PROV, legislature)).fetchall()
+def stored_cover(conn, legislature, date):
+    """The members of this General Assembly on the stored cover nearest
+    `date`, as a cover (prov_store.cover_members_on). Before covers were
+    dated (22 November 2026) it was every member ever stored for the
+    Assembly, so a day after Steven Myers left still counted him in
+    Georgetown-Pownal beside Brendan Curran."""
+    rows = ps.cover_members_on(conn, PROV, legislature, date)
     return {"speaker": None, "members": [
         {"key": r[0], "name": r[1], "given": r[2], "surname": r[3], "riding": r[4], "party": r[5], "role": ""}
         for r in rows]}
 
 
-def store_cover(ctx, cover, legislature, current):
+def store_cover(ctx, cover, legislature, current, date):
+    """The day's members with the cover's party, under the keys holding
+    their seats, dated to the covers they were seen on
+    (prov_store.store_cover_members)."""
     people = ([cover["speaker"]] if cover["speaker"] else []) + cover["members"]
-    if current:
-        ctx.conn.execute("UPDATE prov_members SET sitting=0 WHERE prov=?", (PROV,))
-    for m in people:
-        ps.upsert_member(ctx.conn, PROV, m["key"], name=m["name"], surname=m["surname"], given=m["given"],
-                         riding=m["riding"], party=m["party"], sitting=1 if current else None)
-        ps.replace_terms(ctx.conn, PROV, m["key"], [{
-            "legislature": legislature, "party": m["party"], "riding": m["riding"],
-            "start": None, "end": None, "party_dated": 0}], "hansard-cover", legislature=legislature)
-    return len(people)
+    return ps.store_cover_members(ctx.conn, PROV, people, legislature, date, current, party=True)
 
 
 def read_day(ctx, day, wl, newest):
@@ -364,9 +360,10 @@ def read_day(ctx, day, wl, newest):
         return 0, 1
     text, cover, leg, sess = got
     if cover["members"]:
-        store_cover(ctx, cover, leg, current=(day["date"] == newest and (leg, sess) == parse_session(CURRENT_SESSION)))
+        store_cover(ctx, cover, leg, current=(day["date"] == newest and (leg, sess) == parse_session(CURRENT_SESSION)),
+                    date=day["date"])
     else:
-        cover = stored_cover(ctx.conn, leg)
+        cover = stored_cover(ctx.conn, leg, day["date"])
     party = {m["key"]: m["party"] for m in ([cover["speaker"]] if cover["speaker"] else []) + cover["members"]}
     resolver = SurnameResolver(cover)
     gaps = 0
@@ -509,4 +506,5 @@ def collect(ctx, session=None, roster=True, bills=True):
         divs += n
         gaps += g
     stats.update({"days_read": read, "divisions": divs, "tally_gaps": gaps})
+    stats["merged_keys"] = len(ps.merge_split_members(ctx.conn, PROV, log=ctx.log))
     return stats
