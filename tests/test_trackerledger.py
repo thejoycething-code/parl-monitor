@@ -234,6 +234,34 @@ class NotAreasTests(unittest.TestCase):
                      (ref, stance, tl.SIGNED_MODEL))
         conn.commit()
 
+    def test_the_social_media_votes_are_off_area_6_in_the_tracker(self):
+        off = tl.not_areas(tl.load_config())
+        for d in self.SOCIAL_MEDIA:
+            self.assertEqual(off.get("div:c%d" % d), {6}, "division %d" % d)
+        for d in self.SCHOOL_PHONES:
+            self.assertNotIn("div:c%d" % d, off)
+
+    def test_the_parental_rights_sheet_no_longer_rests_on_them(self):
+        from src import stance
+        conn = store()
+        stance.ensure_table(conn)
+        conn.execute("INSERT INTO members (id, name, party, seat, house) VALUES (1, 'A', 'Labour', 'S1', 'Commons')")
+        conn.execute("INSERT INTO members (id, name, party, seat, house) VALUES (2, 'B', 'Conservative', 'S2', 'Commons')")
+        # A: a Government-side Aye on 22 April, and nothing else on parental rights.
+        self._vote(conn, 1, "div:c2338:aye", [6], 2)
+        # B: a No on 15 April, and a vote against an RSE regulation (with us).
+        self._vote(conn, 2, "div:c2320:no", [6], -2, date="2026-04-15")
+        self._vote(conn, 2, "div:c1583:no", [6], 2, date="2023-06-28")
+        tl.apply_not_areas(conn, tl.load_config(), log=lambda *_: None)
+        rows = {r["member_id"]: r for r in stance.suggest_rows(conn, 6)}
+        self.assertNotIn(1, rows)                                   # no parental-rights evidence left
+        self.assertEqual(rows[2]["decided_ref"], "div:c1583:no")     # placed on the RSE vote alone
+        self.assertNotIn("div:c2320", rows[2]["comments"])
+        # The vote stays on the record, on no area, with its sign-off.
+        got = conn.execute("SELECT areas FROM mp_events WHERE ref = 'div:c2338:aye'").fetchone()[0]
+        self.assertIsNone(got)
+        self.assertEqual(conn.execute("SELECT stance FROM stance WHERE ref = 'div:c2338:aye'").fetchone()[0], 2)
+
     def test_only_the_named_area_comes_off_and_a_rerun_changes_nothing(self):
         cfg = {"issues": [{"id": "x", "area": 6}],
                "divisions": [{"id": 2338, "issue": "x", "not_areas": [6]}, {"id": 2275, "issue": "x"}]}
