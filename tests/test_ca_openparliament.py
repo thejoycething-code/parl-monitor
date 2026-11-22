@@ -141,10 +141,17 @@ class TriggerTests(unittest.TestCase):
         self.assertFalse(op.house_refused(conn, TODAY, ("ca-hansard",)))
         self.assertFalse(op.house_refused(conn, "2026-10-29", ("ca-rollcalls",)))
 
-    def test_a_closed_host_skipped_counts(self):
+    def test_a_closed_host_counts_by_the_refusals_that_closed_it(self):
+        # A request never sent is not stored as a gap (db.deferred, #803,
+        # 22 November 2026); the refusals that closed the host still are.
         conn = store()
         db.record_gaps(conn, "ca-hansard", ["45-1-150: www.ourcommons.ca not asked: refused 3 "
                                             "request(s) in a row (HTTP 403)"], edition=TODAY)
+        self.assertFalse(op.house_refused(conn, TODAY, ("ca-hansard",)))
+        db.record_gaps(conn, "ca-hansard", [
+            "45-1-149: fetch failed after 1 attempt(s) for ca-hansard/45-1-149: "
+            "https://www.ourcommons.ca/Content/House/451/Debates/149/HAN149-E.XML (HTTP Error 403: Forbidden)"],
+            edition=TODAY)
         self.assertTrue(op.house_refused(conn, TODAY, ("ca-hansard",)))
 
     def test_an_ordinary_gap_does_not(self):

@@ -44,6 +44,11 @@ def _date(v):
     return v if isinstance(v, datetime.date) else datetime.date.fromisoformat(str(v))
 
 
+def _later(d):
+    """A decision recorded after the 23 October draft and its 28 October answers."""
+    return d.get("draft") is False and _date(d["opened"]) > ANSWERED
+
+
 def _check_entry(test, cc, d):
     test.assertTrue(set(d) <= KEYS, (cc, d["id"], set(d) - KEYS))
     for k in BASE | {"source"}:
@@ -55,7 +60,8 @@ def _check_entry(test, cc, d):
     test.assertIn(d["owner"], ("Christopher", None), (cc, d["id"]))
     test.assertIsNone(d["decide_by"], (cc, d["id"]))          # the record sets none
     opened = _date(d["opened"])
-    test.assertLessEqual(opened, datetime.date(2026, 10, 23), (cc, d["id"]))
+    if not _later(d):
+        test.assertLessEqual(opened, datetime.date(2026, 10, 23), (cc, d["id"]))
     test.assertIn(d["status"], ("open", "decided"), (cc, d["id"]))
     if d["status"] == "open":
         test.assertNotIn("decided_on", d, (cc, d["id"]))
@@ -70,6 +76,12 @@ def _check_entry(test, cc, d):
         test.assertGreaterEqual(_date(d["decided_on"]), opened, (cc, d["id"]))
         # Drafted from the record by 23 October; answered by Chris on the
         # decisions page on 28 October (those carry draft: false).
+        # A question opened after the draft (from 23 October) is Chris's own
+        # answer as it was given: draft: false, decided that day, his words.
+        if _later(d):
+            test.assertEqual(_date(d["decided_on"]), opened, (cc, d["id"]))
+            test.assertTrue(d["outcome"].startswith("Chris, "), (cc, d["id"]))
+            return
         last = ANSWERED if d.get("draft") is False else datetime.date(2026, 10, 23)
         test.assertLessEqual(_date(d["decided_on"]), last, (cc, d["id"]))
 
@@ -104,7 +116,9 @@ class DraftLogTests(unittest.TestCase):
                 self.assertIs(cfg["draft"], True)
                 self.assertTrue(decisions.meta(_path(cc))["draft"])
                 for d in decisions.load(_path(cc)):
-                    if d.get("draft") is False:      # answered by Chris, 28 October
+                    if _later(d):                     # recorded as Chris gave it, later
+                        self.assertTrue(d["outcome"].startswith("Chris, "), d["id"])
+                    elif d.get("draft") is False:      # answered by Chris, 28 October
                         self.assertEqual(_date(d["decided_on"]), ANSWERED, d["id"])
                         self.assertIn("decisions page, 28 October 2026", d["outcome"], d["id"])
                     else:
