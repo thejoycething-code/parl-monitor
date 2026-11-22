@@ -33,13 +33,13 @@ Other
 
 ### 🔒 Background / Context
 
-What: PROYECTO DE "LEY INTEGRAL DE PREVENCION, ATENCION Y PROTECCION SANITARIA DE LAS PERSONAS CON ENFEREMEDAD RENAL CRONICA, AGILIZACION DE DONACION Y TRASPLANTE DE ORGANOS, Y GARANTIA DE INMUNOSUPRESORES". Who: [CAMPAIGNER: who brought it]. The decision lies with the Asamblea Legislativa Plurinacional. Where it stands: Proyecto de Ley en Tratamiento (last recorded event: 2026-11-14). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: PROYECTO DE "LEY INTEGRAL DE PREVENCION, ATENCION Y PROTECCION SANITARIA DE LAS PERSONAS CON ENFEREMEDAD RENAL CRONICA, AGILIZACION DE DONACION Y TRASPLANTE DE ORGANOS, Y GARANTIA DE INMUNOSUPRESORES". Who: [CAMPAIGNER: who brought it]. The decision lies with the Asamblea Legislativa Plurinacional. Where it stands: Proyecto de Ley en Tratamiento (last recorded event: 2026-11-17). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: PROYECTO DE "LEY INTEGRAL DE PREVENCION, ATENCION Y PROTECCION SANITARIA DE LAS PERSONAS CON ENFEREMEDAD RENAL CRONICA, AGILIZACION DE DONACION Y TRASPLANTE DE ORGANOS, Y GARANTIA DE INMUNOSUPRESORES" (PL 797/2025-2026 CD)
 - Who: [CAMPAIGNER: who brought it]; Asamblea Legislativa Plurinacional
-- Stage: Proyecto de Ley en Tratamiento (2026-11-14)
+- Stage: Proyecto de Ley en Tratamiento (2026-11-17)
 - Next date: none published
 - 5CA summary: N/A: this parliament publishes no member votes, so there is no 5CA.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -95,7 +95,7 @@ All members of the Asamblea Legislativa Plurinacional (asambleístas).
 
 ### 🔒 What is happening that we are responding to?
 
-2026-11-14: PROYECTO DE "LEY INTEGRAL DE PREVENCION, ATENCION Y PROTECCION SANITARIA DE LAS PERSONAS CON ENFEREMEDAD RENAL CRONIC..., stage 'Proyecto de Ley en Tratamiento'.
+2026-11-17: PROYECTO DE "LEY INTEGRAL DE PREVENCION, ATENCION Y PROTECCION SANITARIA DE LAS PERSONAS CON ENFEREMEDAD RENAL CRONIC..., stage 'Proyecto de Ley en Tratamiento'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -161,7 +161,7 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the BO store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `PL 797/2025-2026 CD`, https://diputados.gob.bo/leyes/pl-no-797-2025-2026/, areas 13 (organ donation).
 - Session judge: Bolivia's kidney disease bill promises to speed up organ donation and transplant. Check whether "agilizar" reaches consent rules, since that is where opt-out and deemed consent would enter.
-- Key dates: introduced 2026-11-14; last recorded event 2026-11-14; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Key dates: introduced 2026-11-17; last recorded event 2026-11-17; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `PL 797/2025-2026 CD` (no stance file yet). Add a `bill_directions` line (direction with/against, why) to config/bo_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc bo --confirm-direction PL 797/2025-2026 CD --by NAME`.
 - 5CA: none; the BO source publishes no member votes.
@@ -174,3 +174,4 @@ Changelog:
 - 2026-10-11 tools/country_briefs.py drafted every cell
 - 2026-10-21 tools/country_briefs.py refreshed by the builder
 - 2026-11-15 tools/country_briefs.py refreshed by the builder
+- 2026-11-22 tools/country_briefs.py refreshed by the builder

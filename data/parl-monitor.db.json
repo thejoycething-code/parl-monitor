@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 5112303616,
+  "bytes": 5112373248,
   "form": "shards",
   "gz_bytes": 136778077,
-  "gz_total_bytes": 1102243275,
-  "manifest_sha256": "80ee69078fd45c821713c6afadff6d2e0280ac74f78da63bb017b8b0aa55d1c9",
+  "gz_total_bytes": 1102259215,
+  "manifest_sha256": "e8257a3c0eb6203d08b73dcd0febac54d91d1183ecd3d8ced83fb8648c36eba6",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-11-22T10:07:03Z",
-  "sha256": "364d3f039c79e55c2596b79c414418235180ccfa29089d3d6c1945e2bffdb0df",
+  "published_utc": "2026-11-22T11:05:19Z",
+  "sha256": "ff641e60d57927c87aade51a7da9260f2e8648c3815325956095752fbc7e7c69",
   "shards": {
     "ar": {
       "asset": "store-ar-d3b74e9be55d69d7.db.gz",
@@ -68,11 +68,11 @@
       "sha256": "a971a5404475c339c68c2a2288ac5c4713202e697ab7f19f6dbbc73a76804505"
     },
     "bo": {
-      "asset": "store-bo-8b20c36a75ced609.db.gz",
-      "bytes": 9297920,
-      "gz_bytes": 2264167,
-      "gz_sha256": "8b20c36a75ced6097abd7766f0293cc57de4db662a8764e5c25ddf2d5805e6fb",
-      "sha256": "621c214367ca2166d0f2ac9f16a73a22530dd649dc5ec52dceb31ea8515c7761"
+      "asset": "store-bo-784ad0e32ca45490.db.gz",
+      "bytes": 9367552,
+      "gz_bytes": 2279534,
+      "gz_sha256": "784ad0e32ca454901f21efb5cc50ab455556f611e7081173e581911186aec066",
+      "sha256": "8bc002ffa89db92397574c24e45c3b8d90bf17716f5449ff365d336ef5bee09f"
     },
     "br": {
       "asset": "store-br-bb2bafc965cd954b.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "af01b2b265418000e9559705d41a417e880426cada4d1cd3b951bb78629c3ba0"
     },
     "core": {
-      "asset": "store-core-3fd12360359fc1ea.db.gz",
+      "asset": "store-core-3dd45aba8878cc29.db.gz",
       "bytes": 168095744,
-      "gz_bytes": 30569224,
-      "gz_sha256": "3fd12360359fc1eadc051afb72a883e7121bf847fc57538236b410e7ce504720",
-      "sha256": "20a85d5129c66454aab0810664ae17e0fbefe47ce1c2791169c5746c9da76741"
+      "gz_bytes": 30569761,
+      "gz_sha256": "3dd45aba8878cc294512143b3dac90edb3c49f31c464ec3c913eeb5438e577a4",
+      "sha256": "8ad81e963b7ca91de84f429a592925e42850f57eba711c6a285b337b138c90b4"
     },
     "de": {
       "asset": "store-de-df0a1f723f300856.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "5ce859904549c1fe00a0c92dce128807f09b1e6b53c7bf3d7092deb3e317ba53"
     },
     "runs": {
-      "asset": "store-runs-1e604784b5725d03.db.gz",
+      "asset": "store-runs-0ed97a6f5439b09e.db.gz",
       "bytes": 49152,
-      "gz_bytes": 10141,
-      "gz_sha256": "1e604784b5725d03822af3ae240282310e248acc035d4fc880f82047ac74c2dc",
-      "sha256": "d6c6537149a846d66cc40f77b547f394984a957c86d244b6bab743ee0c7b1a2a"
+      "gz_bytes": 10177,
+      "gz_sha256": "0ed97a6f5439b09e2645ddc31719e75aac8084622ce029f0affa3445d9db47fe",
+      "sha256": "e5e6f192fb2c130c517d08fe05301d594ea97b41feb5956036499e7fcb79a9c4"
     },
     "sk": {
       "asset": "store-sk-89fe33a1bc6f2efe.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "ca8f99289072c7c36cf754d3e8c115017f63f875e8a1db6a13d6fdb2d7ac2212"
     }
   },
-  "store_sha": "c292f2375d5500374b11a1d849386ed63b64060a5d9b553c448ca7f7f00b4c38",
+  "store_sha": "7ea18fb59b5b1efbd3944f68c77d405f8e8543e255cb25d9122f5362eee589a9",
   "tables": {
-    "_delta_applied": 139,
+    "_delta_applied": 140,
     "amendment_text": 66181,
     "api_spend": 5416,
     "appg_officers": 24,
@@ -436,8 +436,8 @@
     "ber_votes": 1,
     "bill_amendments": 1566,
     "bills_board": 14,
-    "bo_bill_changes": 1790,
-    "bo_bills": 1564,
+    "bo_bill_changes": 1911,
+    "bo_bills": 1683,
     "bo_members": 327,
     "bo_questions": 7120,
     "br_bills": 4442,
@@ -458,7 +458,7 @@
     "br_vote_keys": 9428,
     "br_votes": 1895751,
     "br_votes_n": 1895751,
-    "brief_log": 444,
+    "brief_log": 447,
     "brief_narrative_refusals": 0,
     "brief_narratives": 11,
     "brs_bills": 10315,
