@@ -278,7 +278,7 @@ jobs:
           # docs/mp-votes.html is no longer built or committed (23 October 2026:
           # Chris, 'Remove the partner vote trackers'): the UK's vote pages are
           # partner_site/uk-votes.html and the devolved chambers' (src/uk_vote_pages.py).
-          git add config/debate_watch.yaml data/ editions/ reviews/ docs/judge-eval.md partner_site/
+          git add config/debate_watch.yaml data/ editions/ reviews/ docs/judge-eval.md partner_site/ briefs/
           git diff --cached --quiet || git commit -m "Monday publish: $(date -u +%Y-%m-%dT%H:%M)Z"
           # The sidecar MUST land: the store was already published above,
           # so a failed push leaves the release ahead of the repo -- the

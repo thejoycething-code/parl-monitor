@@ -392,6 +392,9 @@ def main():
                         # Tell each bill brief's review task when its bill has moved
                         # on or closed (22 November 2026, Chris: "Build 1").
                         ("brief stage updates", ["tools/brief_stage_updates.py"]),
+                        # Pre-fill the Evaluate stage of every closed campaign's brief
+                        # that has its petition linked (rulebook section 35).
+                        ("brief evaluate", ["tools/brief_evaluate.py", "--due"]),
                         ("brief sheets", ["tools/publish_briefs_to_drive.py"]),
                         # Flag the week's debates for the evening pack task
                         # (17 Sept 2026): the week-ahead's debate-shaped items on
