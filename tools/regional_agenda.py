@@ -49,6 +49,8 @@ def main(argv=None):
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cc", nargs="*", help="country codes: " + " ".join(ra.COUNTRIES))
     ap.add_argument("--regions", nargs="*", help="region codes (default: all)")
+    ap.add_argument("--exclude", nargs="*", default=[],
+                    help="region codes read elsewhere this run (left alone, no gap)")
     ap.add_argument("--days", type=int, default=ra.DEFAULT_DAYS)
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
@@ -82,7 +84,7 @@ def main(argv=None):
         try:
             client = make_client(args.raw_dir, cc, budget=args.budget_seconds)
             s = ra.collect(conn, cc, client, today, days=args.days, regions=args.regions,
-                           budget_seconds=args.budget_seconds)
+                           budget_seconds=args.budget_seconds, exclude=args.exclude)
         except Exception as exc:                            # noqa: BLE001
             print("  [gap] {0}-regional-agenda failed: {1}".format(cc, str(exc)[:200]))
             db.record_gap(conn, ra.feed(cc), "failed: {0}".format(str(exc)[:200]))

@@ -399,7 +399,7 @@ def feed(cc):
     return "{0}-regional-agenda".format(cc)
 
 
-def collect(conn, cc, client, today, days=DEFAULT_DAYS, regions=None, log=print,
+def collect(conn, cc, client, today, days=DEFAULT_DAYS, regions=None, log=print, exclude=(),
             mod=None, budget_seconds=None):
     """Read one country's regional forward agendas into regional_agenda.
     Returns a summary dict; every region gets a regional_agenda_runs row and
@@ -417,7 +417,10 @@ def collect(conn, cc, client, today, days=DEFAULT_DAYS, regions=None, log=print,
         line = "{0} {1}: {2}".format(cc.upper(), code, detail)
         db.record_gap(conn, feed(cc), line)
 
-    wanted = [r for r in (regions or mod.REGIONS) if r in mod.REGIONS]
+    # exclude (22 November 2026): regions read elsewhere this run (Ticino by
+    # the Switzerland weekly's GitHub half when www4.ti.ch does not answer the
+    # Mini); left alone here, stored rows untouched, no gap.
+    wanted = [r for r in (regions or mod.REGIONS) if r in mod.REGIONS and r not in (exclude or ())]
     if not regions:
         wanted = by_staleness(conn, cc, wanted)
     for code in wanted:

@@ -141,6 +141,23 @@ class SalvadorTests(unittest.TestCase):
         res = sv.fetch(C(), TODAY)
         self.assertEqual(len(res.gaps), 2)
         self.assertEqual(res.entries, [])
+        self.assertFalse(res.skipped)
+
+    def test_a_refusal_is_one_request_and_a_skip(self):
+        # 22 November 2026: a 403 / Cloudflare challenge since 15 November.
+        class C:
+            asked = 0
+
+            def post_form(self, *a, **kw):
+                C.asked += 1
+                raise RuntimeError("fetch failed after 1 attempt(s) for sv-govdocs/list: "
+                                   "https://www.diariooficial.gob.sv/api/v1/diarios-disponibles "
+                                   "(HTTP Error 403: Forbidden)")
+        res = sv.fetch(C(), TODAY)
+        self.assertTrue(res.skipped)
+        self.assertEqual((res.entries, res.gaps), ([], []))
+        self.assertEqual(C.asked, 1)
+        self.assertIn("refused", res.note)
 
 
 if __name__ == "__main__":
