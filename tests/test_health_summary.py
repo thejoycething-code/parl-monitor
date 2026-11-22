@@ -47,6 +47,36 @@ class MiniLogTests(unittest.TestCase):
         self.assertEqual([j for j, _s, _o in hs.mini_runs(LOG, later)], ["eu-day-sweep"])
 
 
+class SourceWarningTests(unittest.TestCase):
+    """22 November 2026: Open States' bulk files answering with a sign-in page."""
+
+    WEEKLY = """2026-11-20T10:00:01Z mini_run us-weekly (ref main)
+  [gap] Open States bulk files now need a login: AK 34 answered with a web page, not a zip
+  [gap] Open States bulk files now need a login: AL 2026rs answered with a web page, not a zip
+2026-11-20T11:00:00Z mini_run us-weekly done
+""".splitlines()
+
+    def test_the_latest_weekly_says_it_every_morning(self):
+        lines = hs.source_warnings(hs.mini_runs_full(self.WEEKLY))
+        self.assertEqual(len(lines), 1)
+        self.assertIn("Open States bulk files now need a login", lines[0])
+        self.assertIn("2 session file(s)", lines[0])
+        text = hs.render(NOW, [], [], [], None, warnings=lines)
+        self.assertIn("*Sources that changed*", text)
+
+    def test_a_later_clean_weekly_clears_it(self):
+        clean = """2026-11-27T10:00:01Z mini_run us-weekly (ref main)
+2026-11-27T11:00:00Z mini_run us-weekly done
+""".splitlines()
+        self.assertEqual(hs.source_warnings(hs.mini_runs_full(self.WEEKLY + clean)), [])
+        self.assertNotIn("Sources that changed", hs.render(NOW, [], [], [], None, warnings=[]))
+
+    def test_the_words_match_the_collectors(self):
+        sys.path.insert(0, ROOT)
+        from tools import us_states
+        self.assertEqual(hs.BULK_LOGIN, us_states.BULK_LOGIN)
+
+
 class RenderTests(unittest.TestCase):
     def test_failures_unfinished_runs_and_new_sources_are_named(self):
         mini = hs.mini_runs(LOG, SINCE)

@@ -330,8 +330,29 @@ def london(when):
         return when.strftime("%a %H:%MZ")
 
 
+BULK_LOGIN = "Open States bulk files now need a login"   # tools/us_states.BULK_LOGIN
+
+
+def source_warnings(full):
+    """Lines for a source that changed under us, from each job's LATEST run
+    whatever its age (a weekly says it once a week; this repeats it every
+    morning until a run reads it again): Open States' bulk files answering
+    with a sign-in page (22 November 2026)."""
+    last = {}
+    for job, started, outcome, gaps in full or []:
+        last[job] = (started, gaps)
+    out = []
+    for job, (started, gaps) in sorted(last.items()):
+        hit = [g for g in gaps if BULK_LOGIN in g]
+        if hit:
+            out.append("• :warning: {0} ({1} at {2}, {3} session file(s)); the state "
+                       "legislatures fall back to the API's daily cap".format(
+                           BULK_LOGIN, job, london(started), len(hit)))
+    return out
+
+
 def render(now, mini, github, overdue, running_job, minutes=None, countries=None,
-           moved=0, country_jobs=(), store=None, stalls=None):
+           moved=0, country_jobs=(), store=None, stalls=None, warnings=None):
     """The summary text. `countries`: the lines of src/country_health.section,
     placed after the Mini and GitHub runs; `moved`: how many overdue sources
     that section took out of the general list (said in its heading);
@@ -346,6 +367,9 @@ def render(now, mini, github, overdue, running_job, minutes=None, countries=None
         for stall in stalls:
             stalled.add(stall["job"])
             out.append("• :rotating_light: " + stall_check.line(stall, now, london))
+    if warnings:
+        out.append("\n*Sources that changed*")
+        out.extend(warnings)
 
     out.append("\n*Mac Mini, last 24h*")
     if mini is None:
@@ -484,7 +508,7 @@ def main(argv=None):
                   store=(store_size(os.path.join(ROOT, "data", "parl-monitor.db.json")) or [])
                   + (raw_size(os.path.join(ROOT, "data", "raw.json")) or [])
                   + disk_lines() or None,
-                  stalls=stalls)
+                  stalls=stalls, warnings=source_warnings(full))
     print(text)
     if "--dm" in argv:
         from src import publish

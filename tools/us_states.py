@@ -808,6 +808,21 @@ def zip_through(stamp):
     return (datetime.date.fromisoformat(day) - datetime.timedelta(days=ZIP_LAG_DAYS)).isoformat()
 
 
+# The health DM's words when a bulk file answers with a sign-in page instead
+# of a zip (22 November 2026: Open States is now Plural's, and its bulk
+# downloads page asks for a login; the files themselves did not yet).
+BULK_LOGIN = "Open States bulk files now need a login"
+
+
+def bulk_login_page(raw):
+    """True when a bulk file's bytes are a web page (a sign-in form, or where
+    a redirect to one ended) rather than a zip."""
+    if not raw or raw[:2] == b"PK":
+        return False
+    head = raw[:4096].lower()
+    return b"<html" in head or b"<!doctype html" in head or b"login" in head
+
+
 def bulk_url(url):
     """A bulk file's URL made safe to request. Open States names some
     files after the session's display name, spaces and all ('CA_20252026
@@ -836,6 +851,11 @@ def bulk_read(conn, client, tax, wl, s, today, tally, since=None, log=print):
         _gap(conn, today, "{0} {1}: bulk file refused ({2})".format(
             st.upper(), s["session"], getattr(exc.cause, "code", exc.cause)))
         log("  [gap] {0} {1}: bulk file refused".format(st.upper(), s["session"]))
+        return False
+    if bulk_login_page(raw):
+        _gap(conn, today, "{0} {1}: {2}".format(st.upper(), s["session"], BULK_LOGIN))
+        log("  [gap] {0}: {1} {2} answered with a web page, not a zip".format(
+            BULK_LOGIN, st.upper(), s["session"]))
         return False
     known = known_ids(conn, st)
 

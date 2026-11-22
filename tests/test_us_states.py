@@ -74,6 +74,30 @@ def refusal(code, body):
     return FetchError("https://v3.openstates.org/bills", ust.FEED, "s", 1, err)
 
 
+class BulkLoginTests(unittest.TestCase):
+    """22 November 2026: Open States (now Plural) puts its bulk downloads page
+    behind a login. A bulk file answering with a web page is a clear gap."""
+
+    def test_a_login_page_is_not_a_zip(self):
+        self.assertTrue(ust.bulk_login_page(b"<!DOCTYPE html><html><form action='/accounts/login/'>"))
+        self.assertTrue(ust.bulk_login_page(b"\n\n<html><title>Log in | Plural</title>"))
+        self.assertFalse(ust.bulk_login_page(b"PK\x03\x04 a zip"))
+        self.assertFalse(ust.bulk_login_page(b""))
+
+    def test_the_gap_says_so_and_nothing_is_read(self):
+        conn = sqlite3.connect(":memory:")
+        client = mock.Mock()
+        client.get_bytes.return_value = b"<html><a href='/accounts/login/?next=/data/'>Log in</a></html>"
+        gaps, logged = [], []
+        with mock.patch.object(ust, "_gap", lambda c, t, m: gaps.append(m)):
+            ok = ust.bulk_read(conn, client, None, None,
+                               {"state": "ak", "session": "34", "zip_url": "https://x/a.zip"},
+                               "2026-11-27", ust.Tally(), log=logged.append)
+        self.assertFalse(ok)
+        self.assertEqual(gaps, ["AK 34: Open States bulk files now need a login"])
+        self.assertIn("[gap] Open States bulk files now need a login", logged[0])
+
+
 class BulkUrlTests(unittest.TestCase):
     """13 November 2026: a space in California's special-session bulk file
     name raised http.client.InvalidURL and ended the fifty-state loop."""
