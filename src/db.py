@@ -11,6 +11,31 @@ from __future__ import annotations
 import os
 import sqlite3
 
+# Brief follow-through and member posts (22 November 2026, Chris: "Build 1",
+# "Build 2", "Do A and B"). Declared here, the single source; the tools that
+# write them execute these same statements so a test store needs no init_db.
+BRIEF_STAGE_WATCH_SQL = """CREATE TABLE IF NOT EXISTS brief_stage_watch (
+  -- A bill brief's subject as last seen (tools/brief_stage_updates.py): the
+  -- baseline its stage moves and its close are compared with.
+  slug TEXT PRIMARY KEY, bill_id INTEGER, stage TEXT, status TEXT,
+  next_key_date TEXT, first_seen TEXT, updated_at TEXT, last_comment TEXT
+)"""
+BRIEF_EVALUATE_SQL = """CREATE TABLE IF NOT EXISTS brief_evaluate (
+  -- A brief's Evaluate links (tools/brief_evaluate.py): its petition ids and
+  -- the Asana and Doc links, and when the pre-fill ran.
+  slug TEXT PRIMARY KEY, petitions TEXT, asana_project TEXT, evaluate_task TEXT,
+  copy_doc TEXT, closed_at TEXT, filled_at TEXT, commented_at TEXT
+)"""
+MEMBER_POSTS_SQL = """CREATE TABLE IF NOT EXISTS member_posts (
+  -- A member's public social post on our ground (tools/member_posts.py by
+  -- hand, tools/bluesky_posts.py from Bluesky). Never read by the 5CA: posts
+  -- feed src/on_record.py only.
+  url TEXT PRIMARY KEY, member_id INTEGER, platform TEXT NOT NULL,
+  account TEXT, posted TEXT, text TEXT, areas TEXT, matched_terms TEXT,
+  tier INTEGER, stance INTEGER, stance_why TEXT, stance_by TEXT,
+  source TEXT NOT NULL, added_by TEXT, first_seen TEXT NOT NULL
+)"""
+
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS items (
   id TEXT PRIMARY KEY,            -- '{feed}:{source_id}'
@@ -2184,6 +2209,8 @@ CREATE TABLE IF NOT EXISTS sec_leg_runs (
   PRIMARY KEY (cc, source, run_date)
 );
 """
+SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL)) + ";\n"
+
 
 # NOT SENT IS NOT A GAP (22 November 2026, Chris: "Yes, quiet them"). A
 # request a client refused to send because this run's request cap was spent,
@@ -2948,6 +2975,9 @@ TABLES = (
     "de_seat_list",
     "de_seat_events",
     "brief_log",
+    "brief_stage_watch",
+    "brief_evaluate",
+    "member_posts",
     "publish_log",
     "stance",
     "pull_log",

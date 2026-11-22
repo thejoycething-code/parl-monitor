@@ -36,9 +36,7 @@ from src import db, publish  # noqa: E402
 
 
 def ensure(conn):
-    conn.execute("CREATE TABLE IF NOT EXISTS brief_stage_watch ("
-                 "slug TEXT PRIMARY KEY, bill_id INTEGER, stage TEXT, status TEXT, "
-                 "next_key_date TEXT, first_seen TEXT, updated_at TEXT, last_comment TEXT)")
+    conn.execute(db.BRIEF_STAGE_WATCH_SQL)
     conn.commit()
 
 

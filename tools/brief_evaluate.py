@@ -71,9 +71,7 @@ def _rows():
 
 
 def ensure(conn):
-    conn.execute("CREATE TABLE IF NOT EXISTS brief_evaluate ("
-                 "slug TEXT PRIMARY KEY, petitions TEXT, asana_project TEXT, evaluate_task TEXT, "
-                 "copy_doc TEXT, closed_at TEXT, filled_at TEXT, commented_at TEXT)")
+    conn.execute(db.BRIEF_EVALUATE_SQL)
     conn.commit()
 
 

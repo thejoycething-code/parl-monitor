@@ -1,7 +1,7 @@
 #!/bin/bash
 # Same-day alerts on the Mac Mini (tools/mini_run.sh alerts; run_alerts.py,
 # src/alerts.py; 22 November 2026, Chris: "Build 5 and 6", "DM to me only").
-# Weekdays 07:20 and 16:30 London: board bill stages in the next 7 days and
+# Weekdays 07:20 and 17:10 London: board bill stages in the next 7 days and
 # stage moves, the next sitting day's business, urgent questions on our
 # issues, new SIs under watched Acts, GOV.UK consultations just opened, and
 # tier-1 consultations 14, 7, 3 or 1 days from closing. One DM to Chris per
