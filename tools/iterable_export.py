@@ -23,11 +23,15 @@ and exits 3 (a gap).
 THE EXPORT: the saved UK dynamic list (ITERABLE_LIST_ID, in ~/runner/settings:
 444090, "[INTERNAL] UK supporters, pressure map": geolocations.country is GB
 or one of its spellings, or eligible for message type EN_GB), so supporters
-we may no longer email are counted too. Save as, CSV file, only email,
-geolocations and "Is eligible to receive message types" ticked, Export. The
-last marks who is marketable (EN_GB) on the map (Chris, 22 November 2026:
+we may no longer email are counted too. Save as, CSV file, only email
+and geolocations ticked, Export. Then the UK marketable list
+(ITERABLE_MARKETABLE_LIST_ID: 444095, "[INTERNAL] UK marketable, pressure
+map": EN_GB eligible and in neither "Master No Marketable General" nor
+"Cluster 3 Restrictions", the suppressions every UK send applies), emails
+only, which marks who is marketable on the map (Chris, 22 November 2026:
 "some of those will be non marketable so it'd be good if that is
-distinguishable"). The file goes to
+distinguishable"; the EN_GB flag alone gave 377,000, more than any UK send
+reaches). Both files share the temporary folder and its deletion. The file goes to
 a temporary folder outside the repo, is read by tools/pressure_map.py (only
 the postcode, and the email as an in-memory keyed hash), and is deleted in a
 finally block whatever happens. It is never archived: data/raw is for
@@ -62,9 +66,8 @@ import pressure_map as pm  # noqa: E402
 APP = "https://app.eu.iterable.com"
 PROFILE = os.path.expanduser(os.environ.get("ITERABLE_PROFILE", "~/runner/iterable-profile"))
 STATE = os.path.join(PROFILE, "session.json")          # the signed-in session, owner-only (0600)
-ELIGIBLE = "Is eligible to receive message types"   # the export dialog's label for it
-FIELDS = ("email", "geolocations", ELIGIBLE)         # ticked in the dialog
-COLUMNS = ("email", "geolocations", "subscribedMessageTypeIds")   # the CSV's header for them (measured 22 Nov 2026)
+FIELDS = ("email", "geolocations")       # ticked in the export dialog for the UK list
+MARK_FIELDS = ("email",)                  # and for the marketable list: emails only
 GUARD = 0.20
 FLOOR = 100000
 SOURCE = "Iterable UK supporters (weekly, Mac Mini)"
@@ -83,10 +86,10 @@ def signed_out(url):
 
 
 def check_header(path):
-    """The export's columns, refused unless email, geolocations and eligibility are there."""
+    """The export's columns, refused unless email and geolocations are there."""
     with open(path, newline="", encoding="utf-8-sig") as fh:
         head = [h.strip().lower() for h in next(csv.reader(fh), [])]
-    missing = [f for f in COLUMNS if f.lower() not in head]
+    missing = [f for f in FIELDS if f not in head]
     if missing:
         raise ValueError("the export has no {0} column (it has: {1})".format(", ".join(missing), ", ".join(head)))
     return head
@@ -167,10 +170,12 @@ def sign_in(ask=input):
             ctx.close()
 
 
-def _list_id():
-    got = (os.environ.get("ITERABLE_LIST_ID") or "").strip()
+def _list_id(var="ITERABLE_LIST_ID", needed=True):
+    got = (os.environ.get(var) or "").strip()
     if not got.isdigit():
-        raise SystemExit("ITERABLE_LIST_ID is not set (the saved EN_GB dynamic list's ID, in ~/runner/settings)")
+        if not needed:
+            return None
+        raise SystemExit("{0} is not set (the saved Iterable list's ID, in ~/runner/settings)".format(var))
     return got
 
 
@@ -192,7 +197,7 @@ def _tick_only(page, wanted):
     return dialog
 
 
-def export(folder, list_id, headless=True, check_only=False):
+def export(folder, list_id, headless=True, check_only=False, fields=FIELDS, name="export.csv"):
     """The list's CSV saved into folder; its path. Raises SignedOut."""
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
@@ -212,10 +217,10 @@ def export(folder, list_id, headless=True, check_only=False):
                 return None
             save_as.click()
             page.locator('[data-id="option-segmentation-sam-act-btn-csv"]').click(timeout=TIMEOUT_MS)
-            dialog = _tick_only(page, FIELDS)
+            dialog = _tick_only(page, fields)
             with page.expect_download(timeout=EXPORT_TIMEOUT_MS) as dl:
                 dialog.get_by_role("button", name="Export").click()
-            path = os.path.join(folder, "export.csv")
+            path = os.path.join(folder, name)
             dl.value.save_as(path)
             save_state(ctx)                                  # keep the session as Iterable last renewed it
             return path
@@ -243,7 +248,10 @@ def run(today=None, force=False, headless=True, send=None, exporter=None, counte
                "At the Mini, run: python3 tools/iterable_export.py --sign-in (in ~/runner/parl-monitor).", send)
             return 3
         check_header(path)
-        got = (counter or pm.count_seats)([path], None, log)
+        mark_id = _list_id("ITERABLE_MARKETABLE_LIST_ID", needed=False)
+        marks = [(exporter or export)(folder, mark_id, headless, fields=MARK_FIELDS, name="marketable.csv")] \
+            if mark_id else None
+        got = (counter or pm.count_seats)([path], None, log, mark_paths=marks)
         per_seat, missed, marketable = (tuple(got) + (None,))[:3]
     finally:
         shutil.rmtree(folder, ignore_errors=True)           # the export never outlives the run

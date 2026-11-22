@@ -5,7 +5,7 @@
     python3 tools/pressure_map.py --import ~/Downloads/signatures_*.csv   # several: each person once
     python3 tools/pressure_map.py --import FILE --column "Post Code" --source "CRM, Nov 2026"
     python3 tools/pressure_map.py --import iterable.csv   # an Iterable export with email and geolocations
-                                                          # (and eligibility: marketable counted too)
+    python3 tools/pressure_map.py --import uk.csv --marketable marketable.csv   # marketable counted too
     python3 tools/pressure_map.py --counts seats.csv     # already counted: seat,supporters
     python3 tools/pressure_map.py --status
 
@@ -23,9 +23,9 @@ PRIVACY, which decides the design:
   * An Iterable export has no postcode column of its own, only geolocations
     (JSON with city, region and country too). Only its postalCode is read
     (cell_postcode); the rest of each cell is dropped as the row is read.
-  * An export with Iterable's subscribedMessageTypeIds column
-    is read for one yes or no per person: may we email them for the UK
-    (EN_GB)? Only the count of yeses per seat is kept, beside the total.
+  * A marketable export (--marketable: Iterable's UK marketable list, emails
+    only) is read as keyed hashes like the rest, to mark each person yes or
+    no. Only the count of yeses per seat is kept, beside the total.
   * Each distinct postcode is sent once, bare, to postcodes.io's bulk lookup
     (open ONS data; src/robots_guard.DOCUMENTED_APIS), with nothing to say
     whose it is. The replies are not archived (HttpClient.post_json
@@ -65,18 +65,13 @@ COLUMNS = ("postcode", "post code", "post_code", "postal code", "postal_code", "
            "geolocations.postalcode", "geolocations")
 GB = {"gb", "uk", "united kingdom", "great britain", "england", "scotland", "wales", "northern ireland"}
 # Marketable (Chris, 22 November 2026: "some of those will be non marketable so
-# it'd be good if that is distinguishable"): a supporter Iterable may email in
-# English for the UK, message type EN_GB (id 4968). Iterable's export dialog
-# calls the field "Is eligible to receive message types"; the CSV heads it
-# subscribedMessageTypeIds. An export carrying it marks each row; one without
-# it leaves marketable unknown.
-ELIGIBLE = ("subscribedmessagetypeids", "is eligible to receive message types")
-MARKETABLE = {"4968", "en_gb"}
-
-
-def cell_marketable(raw):
-    """True when an eligibility cell (ids or names, in any list form) holds EN_GB."""
-    return any(t.lower() in MARKETABLE for t in re.findall(r"[A-Za-z0-9_]+", raw or ""))
+# it'd be good if that is distinguishable", then "the average UK audience L1
+# send is lower than 300,000"): a supporter a UK send actually reaches. That
+# is Iterable's own audience rule, not one column: eligible for EN_GB and in
+# neither "Master No Marketable General" (bad, blocked, bounced or suspended
+# addresses) nor "Cluster 3 Restrictions" (negative brand affinity). It lives
+# in Iterable as a dynamic list, exported as emails only; a person is
+# marketable when their email is in it (compared as keyed hashes, see _rows).
 
 
 def cell_postcode(raw):
@@ -113,14 +108,35 @@ def norm_seat(name):
     return re.sub(r"[^a-z0-9]+", " ", t.replace("&", " and ")).strip()
 
 
-def _rows(path, column=None, seen=None, key=None):
+def _digest(key, email):
+    import hashlib
+    import hmac
+    return hmac.new(key, email.strip().lower().encode("utf-8"), hashlib.sha256).digest()
+
+
+def marked(paths, key):
+    """The keyed hashes of every email in the marketable exports: no address is kept."""
+    out = set()
+    for path in paths:
+        with open(path, newline="", encoding="utf-8-sig") as fh:
+            reader = csv.DictReader(fh)
+            heads = {h.strip().lower(): h for h in reader.fieldnames or []}
+            mail = next((heads[c] for c in EMAILS if c in heads), None)
+            if not mail:
+                raise SystemExit("no email column in the marketable export {0}".format(os.path.basename(path)))
+            for row in reader:
+                if (row.get(mail) or "").strip():
+                    out.add(_digest(key, row[mail]))
+    return out
+
+
+def _rows(path, column=None, seen=None, key=None, mark=None):
     """(postcode, marketable or None) for each person in one CSV export.
 
     With seen (a set) and key, a person whose email is already in seen is
-    skipped; seen holds only keyed hashes. marketable is None for every row
-    when the file has no eligibility column."""
-    import hashlib
-    import hmac
+    skipped; seen holds only keyed hashes. With mark (keyed hashes from
+    marked()), marketable says whether the person's email is in it; without,
+    it is None (unknown)."""
     with open(path, newline="", encoding="utf-8-sig") as fh:
         reader = csv.DictReader(fh)
         heads = {h.strip().lower(): h for h in reader.fieldnames or []}
@@ -129,17 +145,16 @@ def _rows(path, column=None, seen=None, key=None):
             raise SystemExit("no postcode column in {0}: give --column (the columns are {1})".format(
                 os.path.basename(path), ", ".join(reader.fieldnames or [])))
         mail = next((heads[c] for c in EMAILS if c in heads), None) if seen is not None else None
-        elig = next((heads[c] for c in ELIGIBLE if c in heads), None)
         for row in reader:
             pc = cell_postcode(row.get(col))
             if not pc:
                 continue
-            if mail and (row.get(mail) or "").strip():
-                h = hmac.new(key, row[mail].strip().lower().encode("utf-8"), hashlib.sha256).digest()
+            h = _digest(key, row[mail]) if mail and (row.get(mail) or "").strip() else None
+            if h is not None:
                 if h in seen:
                     continue
                 seen.add(h)
-            yield pc, (cell_marketable(row.get(elig)) if elig else None)
+            yield pc, (None if mark is None else h is not None and h in mark)
 
 
 def read_postcodes(path, column=None, seen=None, key=None):
@@ -150,15 +165,16 @@ def read_postcodes(path, column=None, seen=None, key=None):
     return counts
 
 
-def read_many(paths, column=None, marketable=None):
+def read_many(paths, column=None, marketable=None, mark_paths=None):
     """(counts, files without an email column): every file's postcodes, each person once.
 
-    Given a dict as marketable, it is filled with {postcode: marketable
-    supporters} from the files that carry the eligibility column."""
+    Given mark_paths (marketable exports, emails only) and a dict as
+    marketable, the dict is filled with {postcode: marketable supporters}."""
     seen, key, counts, no_mail = set(), os.urandom(32), {}, []
+    mark = marked(mark_paths, key) if mark_paths else None
     for path in paths:
         before, got = len(seen), 0
-        for pc, mk in _rows(path, column, seen, key):
+        for pc, mk in _rows(path, column, seen, key, mark):
             got += 1
             counts[pc] = counts.get(pc, 0) + 1
             if mk and marketable is not None:
@@ -168,6 +184,8 @@ def read_many(paths, column=None, marketable=None):
         if got and len(seen) == before:
             no_mail.append(os.path.basename(path))
     seen.clear()
+    if mark is not None:
+        mark.clear()
     return counts, no_mail
 
 
@@ -187,12 +205,12 @@ def lookup(client, postcodes, log=print):
     return out
 
 
-def count_seats(paths, column=None, log=print, client=None):
+def count_seats(paths, column=None, log=print, client=None, mark_paths=None):
     """({seat: supporters}, unplaced, {seat: marketable} or None) from supporter
     exports: read, each person once, postcodes looked up bare, nothing kept but
-    the counts. The third is None when no export carries the eligibility column."""
+    the counts. The third is None without a marketable export (mark_paths)."""
     mk = {}
-    counts, no_mail = read_many(paths, column, mk)
+    counts, no_mail = read_many(paths, column, mk, mark_paths)
     log("{0:,} supporters with a UK postcode across {1} file(s), {2:,} distinct postcodes{3}".format(
         sum(counts.values()), len(paths), len(counts),
         ", {0:,} of them marketable".format(sum(mk.values())) if mk else ""))
@@ -205,7 +223,7 @@ def count_seats(paths, column=None, log=print, client=None):
         client = robots_guard.guard(HttpClient(raw_dir=os.path.join(ROOT, "data", "raw")), FEED)
     seats = lookup(client, counts)
     per_seat, missed = by_seat(counts, seats)
-    return per_seat, missed, (by_seat(mk, seats)[0] if mk else None)
+    return per_seat, missed, (by_seat(mk, seats)[0] if mark_paths else None)
 
 
 def by_seat(counts, seats):
@@ -275,6 +293,8 @@ def main(argv=None):
     g.add_argument("--counts", metavar="CSV", help="already counted: columns seat and supporters")
     g.add_argument("--status", action="store_true")
     ap.add_argument("--column", help="the postcode column's name, if not an obvious one")
+    ap.add_argument("--marketable", metavar="CSV", nargs="+",
+                    help="exports of the marketable audience (an email column): marks who is marketable")
     ap.add_argument("--source", default="CRM export")
     ap.add_argument("--out", default=PATH)
     args = ap.parse_args(argv)
@@ -303,7 +323,12 @@ def main(argv=None):
                     per_seat[row["seat"].strip()] = per_seat.get(row["seat"].strip(), 0) + int(row["supporters"])
         missed, marketable = 0, None
     else:
-        per_seat, missed, marketable = count_seats(paths, args.column)
+        marks = [os.path.expanduser(p) for p in args.marketable or []]
+        for m in marks:
+            if not os.path.isfile(m) or inside_repo(m):
+                print("refused: {0} is missing or inside the repo".format(m))
+                return 1
+        per_seat, missed, marketable = count_seats(paths, args.column, mark_paths=marks or None)
     n = store(per_seat, args.source, today, args.out, None if args.counts else marketable)
     print("pressure map: {0:,} supporters in {1} seat(s){2}; seats under {3} written as 0. Written to {4}: "
           "commit and push it.".format(sum(per_seat.values()), n, ", {0:,} not placed (postcode unknown)".format(missed)

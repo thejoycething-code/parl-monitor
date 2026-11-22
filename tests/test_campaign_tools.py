@@ -123,38 +123,40 @@ class PressureMapTests(unittest.TestCase):
         self.assertEqual(calls, [{"SW1A 1AA": 2, "M1 1AE": 1}])
         self.assertNotIn("x.org", open(out).read())
 
-    def test_marketable_is_counted_beside_the_total_from_the_eligibility_column(self):
-        self.assertTrue(pm.cell_marketable("[4968, 5012]"))
-        self.assertTrue(pm.cell_marketable('["EN_GB"]'))
-        self.assertFalse(pm.cell_marketable("[49680, 5012]"))
-        self.assertFalse(pm.cell_marketable(""))
-        path = os.path.join(tempfile.mkdtemp(), "uk.csv")
+    def test_marketable_is_membership_of_the_marketable_export_by_email(self):
+        d = tempfile.mkdtemp()
+        path, mark = os.path.join(d, "uk.csv"), os.path.join(d, "mk.csv")
         geo = lambda pc: json.dumps({"country": "GB", "postalCode": pc})
         with open(path, "w", newline="") as fh:
             w = csv.writer(fh)
-            w.writerow(["email", "geolocations", "subscribedMessageTypeIds"])
-            w.writerow(["a@x.org", geo("SW1A 1AA"), "[4968]"])
-            w.writerow(["b@x.org", geo("SW1A 1AA"), ""])
-            w.writerow(["c@x.org", geo("M1 1AE"), "[5012]"])
-            w.writerow(["a@x.org", geo("M1 1AE"), "[4968]"])           # a again: counted once
+            w.writerow(["email", "geolocations"])
+            w.writerow(["a@x.org", geo("SW1A 1AA")])
+            w.writerow(["b@x.org", geo("SW1A 1AA")])
+            w.writerow(["c@x.org", geo("M1 1AE")])
+            w.writerow(["A@x.org ", geo("M1 1AE")])                   # a again: counted once
+        with open(mark, "w") as fh:
+            fh.write("email\n a@X.org\nz@x.org\n")                 # z: marketable but not in the UK file
         mk = {}
-        counts, _ = pm.read_many([path], None, mk)
+        counts, _ = pm.read_many([path], None, mk, [mark])
         self.assertEqual(counts, {"SW1A 1AA": 2, "M1 1AE": 1})
         self.assertEqual(mk, {"SW1A 1AA": 1, "M1 1AE": 0})
         seats = {"SW1A 1AA": "Cities of London and Westminster", "M1 1AE": "Manchester Central"}
         orig = pm.lookup
         pm.lookup = lambda client, counts: seats
         try:
-            per_seat, missed, marketable = pm.count_seats([path], log=lambda *_: None, client=object())
+            per_seat, missed, marketable = pm.count_seats([path], log=lambda *_: None, client=object(),
+                                                          mark_paths=[mark])
+            self.assertIsNone(pm.count_seats([path], log=lambda *_: None, client=object())[2])
         finally:
             pm.lookup = orig
         self.assertEqual(marketable, {"Cities of London and Westminster": 1, "Manchester Central": 0})
-        plain = os.path.join(tempfile.mkdtemp(), "plain.csv")
-        with open(plain, "w") as fh:
-            fh.write("Email,Postcode\nx@x.org,SW1A 1AA\n")
-        mk = {}
-        pm.read_many([plain], None, mk)
-        self.assertEqual(mk, {})                                     # no column: unknown, not none
+        out = os.path.join(d, "out.csv")
+        pm.lookup = lambda client, counts: seats
+        try:
+            self.assertEqual(pm.main(["--import", path, "--marketable", mark, "--out", out]), 0)
+        finally:
+            pm.lookup = orig
+        self.assertNotIn("x.org", open(out).read())
 
     def test_the_split_keeps_small_parts_hidden_and_unknown_marketable_blank(self):
         path = os.path.join(tempfile.mkdtemp(), "s.csv")
