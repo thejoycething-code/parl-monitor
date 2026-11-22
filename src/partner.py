@@ -694,6 +694,16 @@ export default async function middleware(request) {
     url.hostname = HOME;
     return Response.redirect(url.toString(), 308);
   }
+  // The campaigns calendar feed (src/moments.py; 22 November 2026, Chris:
+  // "build 5"): a calendar app cannot type the password, so /calendar.ics
+  // opens with ?key= matching CALENDAR_KEY. No key set: the feed is closed
+  // like every page. Only that one file; the key opens nothing else.
+  if (url.pathname === "/calendar.ics") {
+    const ckey = process.env.CALENDAR_KEY;
+    if (ckey && ckey.length >= 16 && url.searchParams.get("key") === ckey) {
+      return; // serve the static feed
+    }
+  }
   const phrase = process.env.PARTNER_PASSPHRASE;
   if (!phrase) {
     return new Response("Access is not configured.", { status: 503 });

@@ -262,6 +262,10 @@ class SiteTests(unittest.TestCase):
         self.assertIn('const HOME = "parliamentary-monitor.vercel.app";', middleware)
         self.assertIn('const OLD = ["parl-monitor-partner.vercel.app"];', middleware)
         self.assertLess(middleware.index("Response.redirect(url.toString(), 308)"), middleware.index("PARTNER_PASSPHRASE;"))
+        # The calendar feed passes the gate only with the CALENDAR_KEY, before the password check (22 November 2026).
+        self.assertIn('url.pathname === "/calendar.ics"', middleware)
+        self.assertIn("ckey.length >= 16", middleware)
+        self.assertLess(middleware.index("CALENDAR_KEY"), middleware.index("PARTNER_PASSPHRASE;"))
         with open(os.path.join(tmp, "edition.html")) as handle:
             edition = handle.read()
         self.assertIn('href="/archive/2026-08-03.html"', edition)

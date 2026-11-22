@@ -297,6 +297,10 @@ t python3 tools/make_ministers_page.py partner_site || exit 1
 uk_pull python3 tools/pull_bill_stages.py --if-empty || echo "bill stages not pulled; bill pages show the board's stage only"
 uk_pull python3 tools/pull_sis.py --if-empty || echo "SIs not pulled; Acts show no regulations yet"
 t python3 tools/make_bills_page.py partner_site || exit 1
+# The campaigns calendar (src/moments.py; 22 November 2026, Chris: "build 5"):
+# calendar.html behind the password, calendar.ics for Google Calendar with
+# ?key=CALENDAR_KEY. Never fatal: last week's stays up.
+t python3 tools/make_calendar.py partner_site || echo "[gap] calendar not built; last deploy's stands"
 # Statements and publications archive (26 October 2026): the Sunday pull keeps the
 # statements table; until the store first has it, fetch the history here (about 25 minutes).
 # Statements: the last 90 days here (a few minutes); the Sunday pull reads back to July 2024.
