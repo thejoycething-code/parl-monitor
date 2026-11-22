@@ -34,6 +34,7 @@ ANCHOR_WORDS = 25          # Hansard words used to find the speech's first and l
 MARGIN_S = 25.0            # fetched either side of the Hansard span
 TAIL_MARGINS = (25.0, 150.0, 420.0)   # forward margins tried until the speech's last words are heard
 HEAD_LEADS = (0.0, 150.0, 420.0)       # extra seconds fetched BEFORE the span until its first words are heard
+EDGE_S = 3.0                           # a start this close to the window's front means it began before the window
 # Hansard's narrative printed under the member after the speech ends: never spoken by them.
 _NARRATIVE = re.compile(r"Debate interrupted \(|put forthwith the Question|Brought up, and (?:added|read)|"
                         r"The House divided:|Question put(?: forthwith)?, That")
@@ -355,8 +356,14 @@ def build(pack_dir, ff, log=print, whisper_model="small.en", only=None, provisio
                 log("  %s: last words not heard within %.0fs of the span's end; widening" % (s["name"], tail_margin))
                 i += 1
                 continue
-            if r1 is None and lead != HEAD_LEADS[-1]:
-                log("  %s: first words not heard within %.0fs before the span; widening back" % (s["name"], lead + MARGIN_S))
+            # A start at the very front of the window is not a start: the speech began
+            # before the window did. 22 Nov 2026, Turley's reply: the 150 s lead began
+            # 9 s after her first words, late_head matched her second sentence at the
+            # window's edge, and the clip opened mid-sentence.
+            at_edge = r1 is not None and start is not None and start < EDGE_S
+            if (r1 is None or at_edge) and lead != HEAD_LEADS[-1]:
+                log("  %s: %s within %.0fs before the span; widening back"
+                    % (s["name"], "speech starts at the window's edge" if at_edge else "first words not heard", lead + MARGIN_S))
                 nxt = HEAD_LEADS[HEAD_LEADS.index(lead) + 1]
                 tries = tries[:i + 1] + [(nxt, tail_margin)]
                 i += 1
