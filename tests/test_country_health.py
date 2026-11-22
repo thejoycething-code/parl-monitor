@@ -70,6 +70,15 @@ class ParseTests(unittest.TestCase):
         self.assertEqual(ch.step_of("[gap] country-drive: Drive failed"), "drive")
         self.assertEqual(ch.step_of("[gap] x: fetch failed for pa-rollcalls/agenda-list"), "source")
         self.assertEqual(ch.step_of("[gap] anything", "latam-courts-backfill"), "backfill")
+        # 22 November 2026: a closed host is the source's gap, not "backfill"
+        # (sv's "diariooficial" matched the backfill needle "diario"); a
+        # judge's refusal is the judge's, not "agenda" or "source".
+        self.assertEqual(ch.step_of("[gap] host www.diariooficial.gob.sv closed for this run: "
+                                    "refused 3 request(s) in a row (HTTP 403)"), "source")
+        self.assertEqual(ch.step_of("[gap] queue item refused: be:agenda:29859971-1: over 35 words"),
+                         "judge")
+        self.assertEqual(ch.step_of("[gap] queue item refused: it:question:19/4/09496: loaded"),
+                         "judge")
 
 
 class CadenceTests(unittest.TestCase):
