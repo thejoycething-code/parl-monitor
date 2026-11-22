@@ -2185,6 +2185,25 @@ CREATE TABLE IF NOT EXISTS sec_leg_runs (
 );
 """
 
+# NOT SENT IS NOT A GAP (22 November 2026, Chris: "Yes, quiet them"). A
+# request a client refused to send because this run's request cap was spent,
+# or because the host had already refused us and was closed (src/http.py
+# HostClosed: "<host> not asked: ..."; a job-wide close: "closed earlier in
+# this job"), is a deferral: the refusals that closed the host are recorded
+# as gaps themselves and the [breaker] line says it once. Recorded one by
+# one they buried real outages: 5,187 of November's 21,805 gap rows, 652 in
+# one day from Hungary's history backfill alone.
+_DEFERRED = __import__("re").compile(
+    r"not asked: (request cap \d+ reached for this run|refused \d+ request\(s\) in a row"
+    r"|closed earlier in this job|never requested by)"
+    r"|closed earlier in this job \(")
+
+
+def deferred(detail):
+    """True when `detail` is a request never sent (see _DEFERRED)."""
+    return bool(_DEFERRED.search(str(detail or "")))
+
+
 def record_gap(conn, feed, detail, edition=None):
     """Persist one gap AND print it. Returns the row's detail.
 
@@ -2200,6 +2219,9 @@ def record_gap(conn, feed, detail, edition=None):
     recoverable either.
     """
     import datetime as _dt
+    if deferred(detail):
+        print("  [deferred] {0}: {1}".format(feed, detail))
+        return detail
     conn.execute(
         "INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?, ?, ?)",
         (edition or _dt.date.today().isoformat(), feed, str(detail)))
@@ -2214,13 +2236,14 @@ def record_gaps(conn, feed, details, edition=None):
     The NI tools gather gaps as they go and report at the end, so they need
     the plural form; nothing else changes about how they read.
     """
-    for detail in details or []:
+    details = [d for d in details or [] if not deferred(d)]
+    for detail in details:
         conn.execute(
             "INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?, ?, ?)",
             (edition or __import__("datetime").date.today().isoformat(),
              feed, str(detail)))
     conn.commit()
-    return len(details or [])
+    return len(details)
 
 
 # Tables the schema is expected to create; used by init verification and tests.
