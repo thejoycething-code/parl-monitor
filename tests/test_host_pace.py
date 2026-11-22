@@ -42,6 +42,23 @@ class SharedGapTests(unittest.TestCase):
         # Another host is not held back.
         self.assertFalse(http.shared_gap("b.example", 2, sleep=sleep, wall=wall, env=self.env))
 
+    def test_a_stamp_rounded_up_past_the_gap_still_waits(self):
+        # The stamp is written to the millisecond: read straight after the
+        # write, last + gap - now can be a hair over gap. It must still wait.
+        with open(os.path.join(self.dir, "a.example"), "w") as h:
+            h.write("1000.001")
+        slept = []
+        self.assertTrue(http.shared_gap("a.example", 2, sleep=slept.append,
+                                        wall=lambda: 1000.0004, env=self.env))
+        self.assertEqual(slept, [2])
+
+    def test_a_stamp_in_the_future_costs_at_most_one_gap(self):
+        with open(os.path.join(self.dir, "a.example"), "w") as h:
+            h.write("5000")
+        slept = []
+        http.shared_gap("a.example", 2, sleep=slept.append, wall=lambda: 1000.0, env=self.env)
+        self.assertEqual(slept, [2])
+
     def test_two_processes_keep_the_gap(self):
         ctx = multiprocessing.get_context("fork") if hasattr(os, "fork") else None
         if ctx is None:

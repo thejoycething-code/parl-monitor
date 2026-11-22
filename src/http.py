@@ -814,8 +814,14 @@ def shared_gap(host, gap, sleep=time.sleep, wall=time.time, env=None):
                         last = float(last_fh.read().strip() or 0)
                 except (OSError, ValueError):
                     last = 0.0
-                wait = last + gap - wall()
-                if 0 < wait <= gap:
+                # Capped, not skipped, past the gap: the stamp is written to
+                # the millisecond, so read straight after a write the wait can
+                # be a hair over `gap`, and `0 < wait <= gap` then sent two
+                # requests back to back (tests/test_host_pace.py failed 2 in 15
+                # on the Mini, 22 November 2026). A stamp far in the future (a
+                # clock step) still costs at most one gap.
+                wait = min(last + gap - wall(), gap)
+                if wait > 0:
                     sleep(wait)
                     waited = True
                 with open(path, "w") as out:
