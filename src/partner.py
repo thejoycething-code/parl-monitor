@@ -688,6 +688,18 @@ ${retry ? '<p class="err">That password was not recognised.</p>' : ''}
 const HOME = "parliamentary-monitor.vercel.app";
 const OLD = ["parl-monitor-partner.vercel.app"];
 
+// Constant-time key check: both sides hashed to 32 bytes first, so neither
+// the length nor the first differing character shows in the timing.
+async function sameKey(given, expected) {
+  const enc = new TextEncoder();
+  const [a, b] = await Promise.all([given, expected].map(
+    (s) => crypto.subtle.digest("SHA-256", enc.encode(s))));
+  const x = new Uint8Array(a), y = new Uint8Array(b);
+  let diff = 0;
+  for (let i = 0; i < x.length; i++) diff |= x[i] ^ y[i];
+  return diff === 0;
+}
+
 export default async function middleware(request) {
   const url = new URL(request.url);
   if (OLD.includes(url.hostname)) {
@@ -696,13 +708,19 @@ export default async function middleware(request) {
   }
   // The campaigns calendar feed (src/moments.py; 22 November 2026, Chris:
   // "build 5"): a calendar app cannot type the password, so /calendar.ics
-  // opens with ?key= matching CALENDAR_KEY. No key set: the feed is closed
-  // like every page. Only that one file; the key opens nothing else.
+  // opens with ?key= matching CALENDAR_KEY. Only that one file; the key
+  // opens nothing else. A missing or wrong key (or no CALENDAR_KEY set) gets
+  // a plain 401, never the password page: a calendar app cannot use the page
+  // and would only store it as a broken feed (22 November 2026).
   if (url.pathname === "/calendar.ics") {
     const ckey = process.env.CALENDAR_KEY;
-    if (ckey && ckey.length >= 16 && url.searchParams.get("key") === ckey) {
+    if (ckey && ckey.length >= 16 && await sameKey(url.searchParams.get("key") || "", ckey)) {
       return; // serve the static feed
     }
+    return new Response("Unauthorized", {
+      status: 401,
+      headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "no-store" },
+    });
   }
   const phrase = process.env.PARTNER_PASSPHRASE;
   if (!phrase) {
