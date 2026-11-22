@@ -108,6 +108,16 @@ OPPOSITION_ITEMS_SQL = """CREATE TABLE IF NOT EXISTS opposition_items (
   areas TEXT, matched_terms TEXT, tier INTEGER, first_seen TEXT NOT NULL
 )"""
 
+# The 100,000 e-petition watch (tools/petition_watch.py; Chris, 22 November
+# 2026: "Build 3 ... petitions reaching 100k"): one row per petition and band
+# alerted, so each alert goes once.
+PETITION_ALERTS_SQL = """CREATE TABLE IF NOT EXISTS petition_alerts (
+  petition_id INTEGER NOT NULL,
+  band        TEXT NOT NULL,      -- 'on-course' | 'reached'
+  signatures  INTEGER NOT NULL,
+  sent_on     TEXT NOT NULL,
+  PRIMARY KEY (petition_id, band)
+)"""
 OPPOSITION_ECHOES_SQL = """CREATE TABLE IF NOT EXISTS opposition_echoes (
   -- A member naming one of those organisations in Parliament (a speech,
   -- question or motion held in mp_events): who carries their lines.
@@ -2334,7 +2344,7 @@ CREATE TABLE IF NOT EXISTS sec_leg_runs (
   PRIMARY KEY (cc, source, run_date)
 );
 """
-SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL, SOCIAL_SEEN_SQL, SOCIAL_SCAN_SQL, ON_RECORD_CHECKS_SQL, MP_ADS_SQL, MP_AD_PAGES_SQL, TARGET_ASKS_SQL, TARGET_SNAPSHOTS_SQL, OPPOSITION_ITEMS_SQL, OPPOSITION_ECHOES_SQL)) + ";\n"
+SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL, SOCIAL_SEEN_SQL, SOCIAL_SCAN_SQL, ON_RECORD_CHECKS_SQL, MP_ADS_SQL, MP_AD_PAGES_SQL, TARGET_ASKS_SQL, TARGET_SNAPSHOTS_SQL, OPPOSITION_ITEMS_SQL, OPPOSITION_ECHOES_SQL, PETITION_ALERTS_SQL)) + ";\n"
 
 
 # NOT SENT IS NOT A GAP (22 November 2026, Chris: "Yes, quiet them"). A
@@ -3114,6 +3124,7 @@ TABLES = (
     "target_snapshots",
     "opposition_items",
     "opposition_echoes",
+    "petition_alerts",
     "publish_log",
     "stance",
     "pull_log",
