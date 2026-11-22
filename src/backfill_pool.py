@@ -35,7 +35,11 @@ THE RULES
     deadline plus a grace is stopped.
   * Each plan keeps its own history_backfill_progress rows (committed per
     period); the summary lists every plan's exit and last line. Exit: 0 all
-    clean, 3 any plan ended with gaps or failed, 1 nothing could run.
+    clean; 3 partial: every plan that was not clean ended with gaps or
+    periods left (its exit 3) or was stopped at the clock; 2 at least one
+    plan failed (any other exit); 1 nothing could run. 22 November 2026
+    (Chris: "count partial backfill nights as ok"): jobs/history-backfill.sh
+    counts 3 as ok, 2 and 1 as failures.
 """
 
 from __future__ import annotations
@@ -195,6 +199,7 @@ def run_pool(keys, plans, db_path, since, minutes, workers=WORKERS_DEFAULT, extr
     lines = {k: [] for k in keys}
     results = {}                            # key -> (rc, last line, seconds)
     retried = set()                         # plans already given their lock retry
+    stopped = set()                         # plans the pool stopped at the clock
     lock = threading.Lock()
     fd, counts = tempfile.mkstemp(prefix="hb-pool-counts-", suffix=".json")
     os.close(fd)
@@ -244,6 +249,7 @@ def run_pool(keys, plans, db_path, since, minutes, workers=WORKERS_DEFAULT, extr
                     del running[key]
                 elif clock() > deadline + STOP_GRACE_S:
                     log("history backfill pool: {0}:{1} past the clock; stopping it".format(*key))
+                    stopped.add(key)
                     proc.terminate()
                     try:
                         proc.wait(timeout=60)
@@ -292,10 +298,13 @@ def run_pool(keys, plans, db_path, since, minutes, workers=WORKERS_DEFAULT, extr
                 pass
         if wal:
             log("history backfill pool: store journal back to {0}".format(store_back(db_path)))
-    return summarise(keys, results, [k for k, _ in waiting], log)
+    return summarise(keys, results, [k for k, _ in waiting], log, stopped=stopped)
 
 
-def summarise(keys, results, not_started, log=print):
+PARTIAL = 3                             # a plan's exit: stored what it could, gaps or periods left
+
+
+def summarise(keys, results, not_started, log=print, stopped=()):
     log("history backfill pool summary:")
     for k in keys:
         if k in results:
@@ -308,6 +317,12 @@ def summarise(keys, results, not_started, log=print):
         return 1
     if all(rc == 1 for rc in rcs):
         return 1
+    failed = [k for k in keys if k in results and results[k][0] not in (0, PARTIAL)
+              and k not in stopped]
+    if failed:
+        log("history backfill pool: failed: {0}".format(
+            " ".join("{0}:{1} (exit {2})".format(k[0], k[1], results[k][0]) for k in failed)))
+        return 2
     if any(rc != 0 for rc in rcs):
         return 3
     return 0
