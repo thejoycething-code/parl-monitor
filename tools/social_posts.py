@@ -22,7 +22,7 @@ member_contact kinds 'x' and 'facebook', never searched for or guessed):
     embeds or links to. robots.txt is asked first, as for every page.
 Every link goes into social_seen, the queue, once.
 
-READ, one post at a time, the oldest found first, capped per run so a long
+READ, one post at a time, the newest first, capped per run so a long
 backlog drains over several weeks:
   * X: X's official oEmbed API (publish.twitter.com/oembed, listed as a
     documented API by Chris's decision): the full text, the author and the
@@ -261,18 +261,32 @@ def keep(conn, row, text, posted, tax, wl, today):
     return True
 
 
+REFUSED_ONCE = "refused once"     # still unread, at the back of the queue
+NEWEST_FIRST = ("ORDER BY (outcome IS NOT NULL), "
+                "COALESCE(posted, substr(capture, 1, 4) || '-' || substr(capture, 5, 2) || '-' || "
+                "substr(capture, 7, 2)) DESC, url")
+
+
 def read_queue(conn, client, tax, wl, today, caps=None, log=print):
-    """Read the oldest unread links, up to each platform's cap. {platform: Counter-like dict}"""
+    """Read unread links, NEWEST FIRST (22 November 2026, Chris: recent posts
+    matter most for said versus voted), up to each platform's cap.
+
+    A post X or the archive refuses (403, 5xx, a timeout) goes to the back of
+    the queue ("refused once"); refused a second time it is recorded as
+    unavailable (a protected account, a capture that will not load). Three
+    refusals in a row stop that platform's reads for the run: then it is the
+    host refusing us, not one post. {platform: tally}"""
     caps = CAPS if caps is None else caps
     out = {}
     for platform, cap in caps.items():
-        tally = {"kept": 0, "not ours": 0, "gone": 0, "no text": 0, "wrong author": 0, "gap": 0}
+        tally = {"kept": 0, "not ours": 0, "gone": 0, "no text": 0, "wrong author": 0, "unavailable": 0,
+                 "gap": 0}
         rows = conn.execute(
-            "SELECT url, member_id, platform, account, post_id, capture FROM social_seen WHERE platform = ? "
-            "AND fetched_on IS NULL AND (? = 'X' OR capture IS NOT NULL) ORDER BY found_on, posted, url LIMIT ?",
-            (platform, platform, max(0, cap))).fetchall()
+            "SELECT url, member_id, platform, account, post_id, capture, outcome FROM social_seen "
+            "WHERE platform = ? AND fetched_on IS NULL AND (? = 'X' OR capture IS NOT NULL) "
+            + NEWEST_FIRST + " LIMIT ?", (platform, platform, max(0, cap))).fetchall()
         refused = 0
-        for url, mid, plat, handle, key, capture in rows:
+        for n, (url, mid, plat, handle, key, capture, before) in enumerate(rows, 1):
             try:
                 if plat == "X":
                     text, posted, author = read_x(client, url, key)
@@ -287,6 +301,12 @@ def read_queue(conn, client, tax, wl, today, caps=None, log=print):
                     tally["gap"] += 1
                     refused += 1
                     log("  [gap] {0}: {1}: {2}".format(FEED, url, getattr(exc, "cause", exc)))
+                    if before == REFUSED_ONCE:
+                        tally["unavailable"] += 1
+                        conn.execute("UPDATE social_seen SET fetched_on = ?, outcome = 'unavailable' WHERE url = ?",
+                                     (today, url))
+                    else:
+                        conn.execute("UPDATE social_seen SET outcome = ? WHERE url = ?", (REFUSED_ONCE, url))
                     if getattr(exc, "host_skipped", False) or refused >= 3:
                         break                         # the host refuses us: the rest wait for next run
                     continue
@@ -297,6 +317,8 @@ def read_queue(conn, client, tax, wl, today, caps=None, log=print):
             tally[outcome] += 1
             conn.execute("UPDATE social_seen SET fetched_on = ?, outcome = ?, posted = COALESCE(posted, ?) "
                          "WHERE url = ?", (today, outcome, posted, url))
+            if n % 200 == 0:
+                conn.commit()
         conn.commit()
         out[platform] = tally
     return out
@@ -339,6 +361,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--backfill", action="store_true", help="find links back to " + PARLIAMENT_START)
     ap.add_argument("--read", type=int, metavar="N", help="read at most N per platform this run (0: find only)")
+    ap.add_argument("--read-facebook", type=int, metavar="N", help="Facebook's cap when it differs from --read")
     ap.add_argument("--batch", type=int, metavar="N", help="with --backfill: only the next N accounts")
     ap.add_argument("--status", action="store_true")
     ap.add_argument("--left", action="store_true", help="print: accounts not backfilled, links unread")
@@ -358,8 +381,10 @@ def main(argv=None):
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
     client = robots_guard.guard(HttpClient(raw_dir=os.path.join(ROOT, "data", "raw")), FEED)
     caps = None if args.read is None else {p: args.read for p in CAPS}
+    if caps is not None and args.read_facebook is not None:
+        caps["Facebook"] = args.read_facebook
     run(conn, client, tax, wl, datetime.date.today().isoformat(), backfill=args.backfill,
-        read=args.read != 0, caps=caps, batch=args.batch)
+        read=bool(caps is None or any(caps.values())), caps=caps, batch=args.batch)
     return 0
 
 
