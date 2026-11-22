@@ -9,6 +9,7 @@ from the transcript alone.
 
 import json
 import os
+import re
 import sys
 import unittest
 
@@ -494,7 +495,12 @@ class _Client:
         q = json.loads(body)["query"]
         if "allMembers " in q:
             return self.posts.get("all")
-        return self.posts["sessions" if "allSessions" in q else "members"]
+        if "allParliaments" in q:
+            return self.posts.get("parliaments")
+        if "allSessions" in q:
+            return self.posts["sessions"]
+        pid = re.search(r"parliamentId: (\d+)", q)
+        return self.posts.get("members-" + pid.group(1), self.posts.get("members")) if pid else self.posts["members"]
 
 
 def fxb(name):
@@ -762,6 +768,100 @@ class CollectTests(unittest.TestCase):
         self.assertEqual(bc.store_voice(ctx, 43, 2, {DATE}), 1)
         row = conn.execute("SELECT kind, stage, yeas FROM prov_divisions").fetchone()
         self.assertEqual(tuple(row), ("voice", "First Reading", None))
+
+
+P44 = {"id": 76, "number": 44, "annotation": "th", "startDate": "2026-10-26", "endDate": None}
+
+
+class DissolutionTests(unittest.TestCase):
+    """The snap election of autumn 2026: the 43rd Parliament was dissolved on
+    22 September, LIMS kept its members `active`, and listed the 44th (from
+    26 October) with no session and no members. The store kept 91 BC
+    members sitting."""
+
+    def nodes_43(self):
+        return json.loads(fx("bc_members_43.json"))["data"]["allMemberParliaments"]["nodes"]
+
+    def sitting(self, conn):
+        return conn.execute("SELECT COUNT(*) FROM prov_members WHERE prov='bc' AND sitting=1").fetchone()[0]
+
+    def read(self, posts):
+        conn = db.init_db(db.connect(":memory:"))
+        lines = []
+        client = _Client({}, dict({"sessions": json.loads(fx("bc_sessions.json")),
+                                   "members": json.loads(fx("bc_members_43.json"))}, **posts))
+        ctx = Context(conn, client, "bc", log=lines.append)
+        s = bc.find_session(json.loads(fx("bc_sessions.json"))["data"]["allSessions"]["nodes"], 43, 2)
+        bc.fetch_roster(ctx, s)
+        stats = bc.check_newer_parliament(ctx, 43)
+        return conn, ctx, stats, lines
+
+    def test_a_dissolved_parliaments_terms_end_with_it_and_nobody_sits(self):
+        rows = bc.terms_from_members(self.nodes_43(), PARL)
+        self.assertTrue(all(t["end"] and t["end"] <= "2026-09-22" for _, _, t in rows))
+        self.assertFalse(any(m["active"] for _, m, _ in rows))
+
+    def test_a_sitting_parliaments_active_members_are_open_ended(self):
+        rows = bc.terms_from_members(self.nodes_43(), dict(PARL, endDate=None))
+        active = [t for _, m, t in rows if m["active"]]
+        self.assertTrue(active)
+        self.assertTrue(all(t["end"] is None for t in active))
+
+    def test_an_undated_inactive_row_in_a_sitting_parliament_is_not_a_member(self):
+        """The 44th's first listing: eleven inactive 'Darryl Kropp' rows in a
+        riding an active member holds."""
+        nodes = self.nodes_43()
+        active = next(n for n in nodes if n["active"] and n["memberByMemberId"]["lastName"] != "Seat")
+        ghost = json.loads(json.dumps(active))
+        ghost["active"] = False
+        ghost["memberByMemberId"].update(id=999999, firstName="Darryl", lastName="Kropp")
+        ghost["memberByMemberId"]["memberResignationsByMemberId"] = {"nodes": []}
+        rows = bc.terms_from_members([active, ghost], P44)
+        self.assertEqual([m["surname"] for _, m, _ in rows], [active["memberByMemberId"]["lastName"]])
+        # in a parliament that has ended, the same row is a former member's term
+        self.assertEqual(len(bc.terms_from_members([active, ghost], PARL)), 2)
+        # and an inactive member whose seat nobody active holds is kept
+        vacated = json.loads(json.dumps(ghost))
+        vacated["constituencyByConstituencyId"] = {"name": "Nowhere Held"}
+        self.assertEqual(len(bc.terms_from_members([active, vacated], P44)), 2)
+
+    def test_the_newest_parliament_above_ours(self):
+        nodes = [{"id": 43, "number": 43}, P44, {"id": 1, "number": 39}]
+        self.assertEqual(bc.newer_parliament(nodes, 43)["number"], 44)
+        self.assertIsNone(bc.newer_parliament(nodes, 44))
+        self.assertIsNone(bc.newer_parliament(None, 43))
+
+    def test_a_new_parliament_with_no_members_yet_is_said_not_a_gap(self):
+        empty = {"data": {"allMemberParliaments": {"nodes": []}}}
+        conn, ctx, stats, lines = self.read({"parliaments": {"data": {"allParliaments": {"nodes": [P44]}}},
+                                             "members-76": empty})
+        self.assertEqual(stats, {"newer_parliament": 44})
+        self.assertEqual(ctx.gaps, [])
+        self.assertTrue(any("Parliament 44 began 2026-10-26" in l for l in lines))
+        self.assertEqual(self.sitting(conn), 0)
+
+    def test_a_new_parliaments_members_are_read_the_week_they_are_listed(self):
+        # The 44th's members, as LIMS will list them: the 43rd's reply stands in.
+        conn, ctx, stats, _ = self.read({"parliaments": {"data": {"allParliaments": {"nodes": [P44]}}},
+                                         "members-76": json.loads(fx("bc_members_43.json"))})
+        self.assertEqual(stats["newer_parliament"], 44)
+        # 93 members, 91 sitting: the two who left seats nobody holds now
+        # (Gasper, Phillip) are kept as former members
+        self.assertEqual(stats["newer_members"], 93)
+        self.assertEqual(self.sitting(conn), 91)
+        legs = {r[0] for r in conn.execute("SELECT legislature FROM prov_member_terms WHERE prov='bc'")}
+        self.assertEqual(legs, {43, 44})
+        # the next week's read of the dissolved 43rd leaves the 44th's sitting flags alone
+        before = self.sitting(conn)
+        bc.fetch_roster(ctx, bc.find_session(json.loads(fx("bc_sessions.json"))["data"]["allSessions"]["nodes"],
+                                             43, 2))
+        self.assertEqual(self.sitting(conn), before)
+
+    def test_no_newer_parliament_changes_nothing(self):
+        conn, ctx, stats, _ = self.read({"parliaments": {"data": {"allParliaments": {"nodes": [
+            {"id": 43, "number": 43, "startDate": "2025-02-18", "endDate": "2026-09-22"}]}}}})
+        self.assertEqual(stats, {})
+        self.assertEqual(ctx.gaps, [])
 
 
 if __name__ == "__main__":

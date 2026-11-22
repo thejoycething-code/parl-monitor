@@ -112,6 +112,7 @@ BILL_TEXT = "https://lims.leg.bc.ca/pdms{0}"
 
 Q_SESSIONS = ("{ allSessions { nodes { id number annotation startDate endDate "
               "parliamentByParliamentId { id number annotation startDate endDate } } } }")
+Q_PARLIAMENTS = "{ allParliaments { nodes { id number annotation startDate endDate } } }"
 Q_MEMBERS = ("{{ allMemberParliaments(condition: {{parliamentId: {0}}}) {{ nodes {{ memberId active "
              "partyByPartyId {{ name abbreviation }} constituencyByConstituencyId {{ name }} "
              "memberByMemberId {{ id firstName lastName middleName "
@@ -170,6 +171,9 @@ def terms_from_members(nodes, parliament):
     """[(member_key, member dict, term dict)] from allMemberParliaments nodes."""
     out = []
     p_start, p_end = parliament.get("startDate"), parliament.get("endDate")
+    held_by_active = {(n.get("constituencyByConstituencyId") or {}).get("name")
+                      for n in nodes or [] if n.get("active")
+                      and (n.get("partyByPartyId") or {}).get("name") != "Vacant"} - {None}
     for n in nodes or []:
         m = n.get("memberByMemberId") or {}
         party = (n.get("partyByPartyId") or {}).get("name")
@@ -184,26 +188,81 @@ def terms_from_members(nodes, parliament):
         resigned = sorted(r["resignationDate"][:10] for r in
                           (m.get("memberResignationsByMemberId") or {}).get("nodes") or []
                           if r.get("resignationDate") and (not p_start or r["resignationDate"][:10] >= p_start))
-        end = resigned[0] if resigned else (None if n.get("active") else p_end)
+        # DISSOLUTION ENDS EVERY TERM (22 November 2026). LIMS leaves
+        # `active` true on the 43rd's members after its dissolution on
+        # 22 September 2026, so an active member of a parliament with an
+        # end date is not sitting: the term ends with the parliament.
+        end = resigned[0] if resigned else p_end
+        active = bool(n.get("active")) and not p_end
+        # A SUPERSEDED ROW. The 44th's first listing (22 November 2026) held
+        # 13 inactive rows with no resignation, eleven of them "Darryl Kropp"
+        # under eleven ids, each in a riding an active member of the same
+        # parliament holds. Stored, they would be open-ended terms the
+        # resolver reads as holding that seat. An inactive member whose seat
+        # nobody active holds (Reann Gasper and Joan Phillip, the 43rd's two
+        # vacated seats) is a real former member and is kept.
+        riding = (n.get("constituencyByConstituencyId") or {}).get("name")
+        if not p_end and not n.get("active") and not resigned and riding in held_by_active:
+            continue
         key = str(m["id"])
         given = " ".join(x for x in (m.get("firstName"), m.get("middleName")) if x)
         out.append((key, {"name": " ".join(x for x in (m.get("firstName"), m.get("lastName")) if x),
                           "surname": m.get("lastName"), "given": given,
                           "riding": (n.get("constituencyByConstituencyId") or {}).get("name"),
-                          "party": party, "active": n.get("active")},
+                          "party": party, "active": active},
                     {"legislature": parliament["number"], "party": party,
                      "riding": (n.get("constituencyByConstituencyId") or {}).get("name"),
                      "start": start, "end": end, "party_dated": 0}))
     return out
 
 
-def fetch_roster(ctx, s):
-    parl = s["parliamentByParliamentId"]
+def members_of(ctx, parl):
+    """(reply, nodes) of allMemberParliaments for one parliament."""
     reply = ctx.post_json(GRAPHQL, json.dumps({"query": Q_MEMBERS.format(parl["id"])}),
                           "members-{0}".format(parl["number"]))
-    nodes = (((reply or {}).get("data") or {}).get("allMemberParliaments") or {}).get("nodes")
+    return reply, (((reply or {}).get("data") or {}).get("allMemberParliaments") or {}).get("nodes")
+
+
+def fetch_roster(ctx, s):
+    parl = s["parliamentByParliamentId"]
+    reply, nodes = members_of(ctx, parl)
     if reply is not None and not nodes:
         ctx.gap("bc members of parliament {0}: none returned".format(parl["number"]))
+    return store_roster(ctx, parl, nodes)
+
+
+def newer_parliament(nodes, legislature):
+    """The newest parliament in LIMS's allParliaments numbered above
+    `legislature`, or None."""
+    newer = [p for p in nodes or [] if p.get("number") is not None and p["number"] > legislature]
+    return max(newer, key=lambda p: p["number"]) if newer else None
+
+
+def check_newer_parliament(ctx, legislature):
+    """A NEW PARLIAMENT BEFORE ITS FIRST SESSION (22 November 2026). After
+    the snap election of autumn 2026 LIMS listed the 44th Parliament (from
+    26 October) with no session and no members, and no fall sitting was
+    held. Until a session is listed, plan_sessions has nothing newer to read,
+    so the store would keep the dissolved 43rd's members as the sitting
+    Assembly. This reads the newer parliament's roster the week LIMS lists
+    its members, as the newest, so it decides who sits. With no members
+    listed yet it says so and records no gap: nothing is wrong, and the
+    session, when it comes, is the existing gap ("set CURRENT_SESSION")."""
+    reply = ctx.post_json(GRAPHQL, json.dumps({"query": Q_PARLIAMENTS}), "parliaments")
+    parl = newer_parliament((((reply or {}).get("data") or {}).get("allParliaments") or {}).get("nodes"),
+                            legislature)
+    if not parl:
+        return {}
+    _, nodes = members_of(ctx, parl)
+    if not nodes:
+        ctx.log("  bc: Parliament {0} began {1} and LIMS lists no members for it yet; the {2} "
+                "Parliament's members are kept as former, nobody is marked sitting".format(
+                    parl["number"], parl.get("startDate") or "(no date)", legislature))
+        return {"newer_parliament": parl["number"]}
+    return {"newer_parliament": parl["number"], "newer_members": store_roster(ctx, parl, nodes)}
+
+
+def store_roster(ctx, parl, nodes):
     rows = terms_from_members(nodes, parl)
     if ctx.dry_run:
         return len(rows)
@@ -1241,6 +1300,8 @@ def collect(ctx, session=CURRENT_SESSION, roster=True, bills=True):
     stats = {}
     if roster:
         stats["members"] = fetch_roster(ctx, s)
+        if session == CURRENT_SESSION:
+            stats.update(check_newer_parliament(ctx, leg))
     if bills:
         stats.update(fetch_bills(ctx, s, wl))
     listing = ctx.text(DEBATES.format(code), "debates-{0}".format(code))
