@@ -1095,6 +1095,18 @@ CREATE TABLE IF NOT EXISTS committee_publications (
   url TEXT
 );
 CREATE INDEX IF NOT EXISTS committee_publications_business ON committee_publications (business_id);
+-- Written evidence to inquiries on our issues (G3, Chris 22 November 2026):
+-- who submitted it, from the Committees API's /WrittenEvidence for kept
+-- business (tools/pull_committees.py). organisations: json [names].
+CREATE TABLE IF NOT EXISTS committee_written_evidence (
+  id INTEGER PRIMARY KEY,
+  business_id INTEGER NOT NULL,
+  reference TEXT, published TEXT,
+  witnesses TEXT,                 -- json [names]
+  organisations TEXT,             -- json [names]
+  url TEXT
+);
+CREATE INDEX IF NOT EXISTS committee_written_evidence_business ON committee_written_evidence (business_id);
 -- Westminster general election results by seat (tools/pull_seat_results.py,
 -- 25 October 2026): Parliament's results site for 2010 onwards (with its
 -- notional results on new boundaries), and each current seat's Wikipedia
@@ -3205,6 +3217,7 @@ TABLES = (
     "committee_sessions",
     "committee_witnesses",
     "committee_publications",
+    "committee_written_evidence",
     "seat_results",
     "seat_info",
     "council",

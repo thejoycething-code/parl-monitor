@@ -78,6 +78,7 @@ QUICK_PAGES = 4               # --if-empty: the newest 200 business only
 WORK = "https://committees.parliament.uk/work/{0}/"
 PUBLICATION = "https://committees.parliament.uk/publications/{0}/"
 TRANSCRIPT = "https://committees.parliament.uk/oralevidence/{0}/html/"
+WRITTEN = "https://committees.parliament.uk/writtenevidence/{0}/html/"
 
 
 def _day(value):
@@ -214,6 +215,31 @@ def publications_of(items, business_id):
              p.get("additionalContentUrl") or PUBLICATION.format(p.get("id"))) for p in items]
 
 
+def written_of(items, business_id):
+    """G3: (id, business, reference, published, witnesses, organisations, url) per written submission.
+    Read defensively: a submission names its witnesses, each with organisations, or an
+    organisation directly."""
+    out = []
+    for w in items:
+        if not w.get("id"):
+            continue
+        names, orgs = [], []
+        for x in w.get("witnesses") or []:
+            if x.get("name"):
+                names.append(x["name"].strip())
+            for o in x.get("organisations") or []:
+                if (o or {}).get("name"):
+                    orgs.append(o["name"].strip())
+        for o in w.get("organisations") or []:
+            if (o or {}).get("name"):
+                orgs.append(o["name"].strip())
+        orgs = list(dict.fromkeys(orgs))
+        out.append((w["id"], business_id, w.get("internalReference") or w.get("reference"),
+                    (w.get("publicationDate") or w.get("publishedDate") or "")[:10] or None,
+                    json.dumps(names, ensure_ascii=False), json.dumps(orgs, ensure_ascii=False), WRITTEN.format(w["id"])))
+    return out
+
+
 def read_business(client, bid, need_committee):
     """Everything for one kept business; raises FetchError."""
     committee = None
@@ -239,6 +265,15 @@ def read_business(client, bid, need_committee):
     return committee, sess, wit, publications_of(pubs, bid)
 
 
+def read_written(client, bid):
+    """G3: the business's written evidence, or None when it cannot be read (the stored rows stand)."""
+    try:
+        return written_of(paged(client, "WrittenEvidence?CommitteeBusinessId={0}".format(bid), "written-{0}".format(bid)), bid)
+    except FetchError as exc:
+        print("  [gap] committees: business {0} written evidence: {1}".format(bid, str(exc)[:160]))
+        return None
+
+
 def store_business(conn, row):
     conn.execute(
         "INSERT INTO committee_business (id, title, type, open_date, close_date, scope, evidence_periods, areas, "
@@ -252,7 +287,7 @@ def store_business(conn, row):
         row)
 
 
-def store_full(conn, bid, committee, sess, wit, pubs, today):
+def store_full(conn, bid, committee, sess, wit, pubs, today, written=None):
     if committee:
         conn.execute("UPDATE committee_business SET committee_id=?, committee=?, house=? WHERE id=?", committee + (bid,))
     old = [r[0] for r in conn.execute("SELECT activity_id FROM committee_sessions WHERE business_id=?", (bid,))]
@@ -262,6 +297,9 @@ def store_full(conn, bid, committee, sess, wit, pubs, today):
     conn.executemany("INSERT OR REPLACE INTO committee_sessions VALUES (?,?,?,?,?,?,?,?,?)", sess)
     conn.executemany("INSERT OR REPLACE INTO committee_witnesses VALUES (?,?,?,?,?,?)", wit)
     conn.executemany("INSERT OR REPLACE INTO committee_publications VALUES (?,?,?,?,?,?,?,?)", pubs)
+    if written is not None:            # None: not read this time, keep what is stored
+        conn.execute("DELETE FROM committee_written_evidence WHERE business_id=?", (bid,))
+        conn.executemany("INSERT OR REPLACE INTO committee_written_evidence VALUES (?,?,?,?,?,?,?)", written)
     conn.execute("UPDATE committee_business SET fetched=? WHERE id=?", (today, bid))
 
 
@@ -339,7 +377,8 @@ def main(argv=None):
             print("  [gap] committees: business {0} sessions/publications: {1}".format(bid, str(exc)[:160]))
             gaps += 1
             continue
-        db.write_retry(conn, lambda: store_full(conn, bid, *got, today.isoformat()))
+        written = read_written(client, bid)
+        db.write_retry(conn, lambda: store_full(conn, bid, *got, today.isoformat(), written))
         read_n += 1
         n_sess, n_wit, n_pub = n_sess + len(got[1]), n_wit + len(got[2]), n_pub + len(got[3])
     totals = conn.execute("SELECT (SELECT COUNT(*) FROM committee_business WHERE kept = 1), "
