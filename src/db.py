@@ -79,6 +79,42 @@ MP_AD_PAGES_SQL = """CREATE TABLE IF NOT EXISTS mp_ad_pages (
   PRIMARY KEY (member_id, page_id)
 )"""
 
+TARGET_ASKS_SQL = """CREATE TABLE IF NOT EXISTS target_asks (
+  -- A drafted ask to one persuadable member on one live bill, in their own
+  -- words where they have any (tools/target_asks.py, the free session judge;
+  -- Chris, 22 November 2026: "build 2"). Drafts only: nothing sends them.
+  -- status draft | approved | rejected, set by Chris (tools/target_asks.py).
+  bill_id INTEGER NOT NULL, member_id INTEGER NOT NULL, ask TEXT NOT NULL,
+  status TEXT NOT NULL DEFAULT 'draft', drafted_by TEXT, drafted_on TEXT NOT NULL, decided_on TEXT,
+  PRIMARY KEY (bill_id, member_id)
+)"""
+
+TARGET_SNAPSHOTS_SQL = """CREATE TABLE IF NOT EXISTS target_snapshots (
+  -- Each live bill's target list as it stood, once a week (tools/
+  -- target_outcomes.py; Chris, 22 November 2026: "build 3"), so the next
+  -- division on the bill can say which openings foretold a vote with us.
+  -- kind persuadable | ally; openings: JSON list of opening kinds.
+  bill_id INTEGER NOT NULL, member_id INTEGER NOT NULL, snapped_on TEXT NOT NULL,
+  kind TEXT NOT NULL, score REAL, openings TEXT, record_with INTEGER, record_against INTEGER,
+  supporters INTEGER, campaigned INTEGER,
+  PRIMARY KEY (bill_id, member_id, snapped_on)
+)"""
+
+OPPOSITION_ITEMS_SQL = """CREATE TABLE IF NOT EXISTS opposition_items (
+  -- What the campaigns on the other side publish on our issues (tools/
+  -- opposition_watch.py; Chris, 22 November 2026: "build 4"): each item from
+  -- the feeds in config/opposition.yaml that the taxonomy keeps.
+  url TEXT PRIMARY KEY, org TEXT NOT NULL, title TEXT, published TEXT, summary TEXT,
+  areas TEXT, matched_terms TEXT, tier INTEGER, first_seen TEXT NOT NULL
+)"""
+
+OPPOSITION_ECHOES_SQL = """CREATE TABLE IF NOT EXISTS opposition_echoes (
+  -- A member naming one of those organisations in Parliament (a speech,
+  -- question or motion held in mp_events): who carries their lines.
+  ref TEXT NOT NULL, member_id INTEGER, org TEXT NOT NULL, date TEXT, line TEXT,
+  first_seen TEXT NOT NULL, PRIMARY KEY (ref, org)
+)"""
+
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS items (
   id TEXT PRIMARY KEY,            -- '{feed}:{source_id}'
@@ -2298,7 +2334,7 @@ CREATE TABLE IF NOT EXISTS sec_leg_runs (
   PRIMARY KEY (cc, source, run_date)
 );
 """
-SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL, SOCIAL_SEEN_SQL, SOCIAL_SCAN_SQL, ON_RECORD_CHECKS_SQL, MP_ADS_SQL, MP_AD_PAGES_SQL)) + ";\n"
+SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL, SOCIAL_SEEN_SQL, SOCIAL_SCAN_SQL, ON_RECORD_CHECKS_SQL, MP_ADS_SQL, MP_AD_PAGES_SQL, TARGET_ASKS_SQL, TARGET_SNAPSHOTS_SQL, OPPOSITION_ITEMS_SQL, OPPOSITION_ECHOES_SQL)) + ";\n"
 
 
 # NOT SENT IS NOT A GAP (22 November 2026, Chris: "Yes, quiet them"). A
@@ -3074,6 +3110,10 @@ TABLES = (
     "on_record_checks",
     "mp_ads",
     "mp_ad_pages",
+    "target_asks",
+    "target_snapshots",
+    "opposition_items",
+    "opposition_echoes",
     "publish_log",
     "stance",
     "pull_log",

@@ -1,0 +1,160 @@
+"""Supporters per seat, drafted asks and target outcomes (Chris, 22 November 2026: "build 1, 2, 3")."""
+import datetime
+import json
+import os
+import sqlite3
+import sys
+import tempfile
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path[:0] = [ROOT, os.path.join(ROOT, "tools")]
+
+import pressure_map as pm  # noqa: E402
+import target_asks as ta_tool  # noqa: E402
+from src import db, mp_brief, target_asks, target_outcomes  # noqa: E402
+
+TODAY = datetime.date(2026, 11, 22)
+TIA = "Terminally Ill Adults (End of Life) Bill"
+
+
+def vote(day, verdict, word="Aye", stage="Second Reading"):
+    return {"d": day, "bill": TIA, "stage": stage, "word": word, "party": "Lab", "v": verdict, "auto": False,
+            "reb": False, "u": None, "a": [2]}
+
+
+def person(key, name, seat, votes, words=None, supporters=None):
+    return {"key": str(key), "name": name, "party": "Labour", "seat": seat, "votes": votes, "words": words or {},
+            "said": [], "on_record": [], "supporters": supporters, "campaigned": False}
+
+
+SWING_A = person(101, "Sam Swing", "Northtown", [vote("2025-06-20", "bad"), vote("2025-06-13", "bad", stage="Report"),
+                                                 vote("2024-11-29", "good", "No")],
+                 {2: [(datetime.date(2025, 5, 1), 2, {"date": "2025-05-01", "kind": "debate", "ref": "hansard:1",
+                                                      "line": "Spoke: palliative care first", "stance": 2})]},
+                 supporters=40)
+SWING_B = person(102, "Bo Swing", "Southtown", [vote("2025-06-20", "bad"), vote("2024-11-29", "good", "No")],
+                 supporters=900)
+CHAMBERS = [{"slug": "mps", "people": [SWING_A, SWING_B]}]
+
+
+def store():
+    conn = sqlite3.connect(":memory:")
+    conn.executescript(db.SCHEMA)
+    conn.execute("INSERT INTO bills_board (bill_id, title, house, stage, next_key_date, areas, status) "
+                 "VALUES (4157, ?, 'Commons', '2nd reading', '2026-12-05', '2', 'live')", (TIA,))
+    return conn
+
+
+class PressureMapTests(unittest.TestCase):
+    def test_postcodes_are_normalised_and_counted_from_one_column(self):
+        self.assertEqual(pm.norm_postcode(" sw1a1aa "), "SW1A 1AA")
+        self.assertIsNone(pm.norm_postcode("not a postcode"))
+        d = tempfile.mkdtemp()
+        path = os.path.join(d, "x.csv")
+        with open(path, "w") as fh:
+            fh.write("Email,Post Code\na@x,SW1A 1AA\nb@x,sw1a1aa\nc@x,\n")
+        self.assertEqual(pm.read_postcodes(path), {"SW1A 1AA": 2})
+
+    def test_lookup_sends_bare_postcodes_and_archives_nothing(self):
+        calls = []
+
+        class Client:
+            def post_json(self, url, body, feed, slug, archive=True):
+                calls.append((url, json.loads(body), archive))
+                return {"result": [{"query": "SW1A 1AA", "result": {"parliamentary_constituency_2024":
+                                                                     "Cities of London and Westminster"}},
+                                   {"query": "ZZ1 1ZZ", "result": None}]}
+        seats = pm.lookup(Client(), {"SW1A 1AA": 7, "ZZ1 1ZZ": 1})
+        self.assertEqual(calls[0][1], {"postcodes": ["SW1A 1AA", "ZZ1 1ZZ"]})
+        self.assertFalse(calls[0][2])
+        self.assertEqual(pm.by_seat({"SW1A 1AA": 7, "ZZ1 1ZZ": 1}, seats),
+                         ({"Cities of London and Westminster": 7}, 1))
+
+    def test_small_counts_are_written_as_zero_and_read_back_by_seat(self):
+        path = os.path.join(tempfile.mkdtemp(), "s.csv")
+        pm.store({"Ynys Môn": 3, "St. Albans": 120}, "test", "2026-11-22", path)
+        got = pm.supporters(path)
+        self.assertEqual(got[pm.norm_seat("Ynys Mon")], 0)
+        self.assertEqual(got[pm.norm_seat("St Albans")], 120)
+
+    def test_an_export_inside_the_repo_is_refused(self):
+        self.assertTrue(pm.inside_repo(os.path.join(ROOT, "data", "x.csv")))
+        self.assertEqual(pm.main(["--import", os.path.join(ROOT, "data", "x.csv")]), 1)
+
+    def test_supporters_break_ties_and_show_in_the_list(self):
+        bill = mp_brief.live_bills(store())[0]
+        persuadable, _ = mp_brief.rank(bill, [SWING_A, SWING_B], TODAY)
+        self.assertEqual(persuadable[1][1]["name"], "Bo Swing")      # Sam has more openings
+        md = mp_brief.targets(bill, [SWING_A, SWING_B], TODAY, asks={101: "ask draft"})
+        self.assertIn("| Our supporters |", md)
+        self.assertIn("| 900 |", md)
+        self.assertIn("ask draft", md)
+
+
+class AskTests(unittest.TestCase):
+    def test_round_trip_through_the_queue(self):
+        conn = store()
+        path = os.path.join(tempfile.mkdtemp(), "q.md")
+        orig = ta_tool.uk_chambers
+        ta_tool.uk_chambers = lambda conn, today, site: CHAMBERS
+        try:
+            self.assertEqual(ta_tool.queue_out(conn, path, "2026-11-22", 5, None, log=lambda *_: None), 2)
+        finally:
+            ta_tool.uk_chambers = orig
+        text = open(path).read()
+        self.assertIn("our position on the bill: we oppose it", text)    # No at Second Reading was with us
+        self.assertIn("Spoke: palliative care first", text)
+        text = text.replace("### item: 4157 || 101\n", "### item: 4157 || 101\n", 1)
+        parts = text.split("(write the ask here)")
+        text = parts[0] + "Subject: Palliative care first\n\nDear Sam Swing, ...\n\nCitizenGO UK" + parts[1] + "SKIP" + parts[2]
+        with open(path, "w") as fh:
+            fh.write(text)
+        lines = []
+        self.assertEqual(ta_tool.queue_in(conn, path, "2026-11-22", log=lines.append), 1)
+        self.assertIn("session queue: 1 item(s) scored", lines)
+        self.assertIn("1 skipped", lines[-1])
+        self.assertEqual(target_outcomes.ask_status(conn), {4157: {101: "ask draft"}})
+        pages = target_asks.pages(conn, CHAMBERS)
+        self.assertIn("## Sam Swing (draft, Northtown)", pages[4157])
+        # a rejected ask is never drafted again
+        conn.execute("UPDATE target_asks SET status = 'rejected'")
+        left = target_asks.pending(conn, CHAMBERS, TODAY, 10)
+        self.assertEqual([p["key"] for _b, p, _o in left], ["102"])
+
+    def test_em_dashes_and_long_drafts_are_refused(self):
+        path = os.path.join(tempfile.mkdtemp(), "q.md")
+        with open(path, "w") as fh:
+            fh.write(ta_tool.QUEUE_MARKER + "\n### item: 1 || 2\nASK:\nHello — there\nEND ASK\n"
+                     "### item: 1 || 3\nASK:\n" + "word " * 300 + "\nEND ASK\n")
+        got, _skip, refused, _blank = ta_tool.read_queue(path)
+        self.assertEqual(got, {})
+        self.assertEqual(len(refused), 2)
+
+
+class OutcomeTests(unittest.TestCase):
+    def test_a_snapshot_is_marked_by_the_next_division(self):
+        conn = store()
+        target_outcomes.snapshot(conn, CHAMBERS, datetime.date(2026, 9, 1), log=lambda *_: None)
+        self.assertEqual(target_outcomes.snapshot(conn, CHAMBERS, datetime.date(2026, 9, 3), log=lambda *_: None), 0)
+        conn.execute("INSERT INTO uk_bill_divisions (division_id, bill_id, date, title, seen) "
+                     "VALUES (2428, 4157, '2026-09-11', 'Second Reading', '2026-09-12')")
+        conn.executemany("INSERT INTO mp_events (member_id, date, kind, ref, line, areas) VALUES (?, ?, 'vote', ?, '', '[2]')",
+                         [(101, "2026-09-11", "div:c2428:no"), (102, "2026-09-11", "div:c2428:aye")])
+        conn.executemany("INSERT INTO stance (ref, stance) VALUES (?, ?)", [("div:c2428:no", 2), ("div:c2428:aye", -2)])
+        rows = target_outcomes.marked(conn)
+        self.assertEqual({(r["member_id"], r["with_us"]) for r in rows}, {(101, True), (102, False)})
+        md = target_outcomes.report(conn)
+        self.assertIn("| 2026-09-11 | Second Reading | 2 | 1 |", md)
+        self.assertEqual(target_outcomes.learned_weights(conn), {})           # too few to learn
+        orig = target_outcomes.MIN_N
+        target_outcomes.MIN_N = 1
+        try:
+            w = target_outcomes.learned_weights(conn)
+        finally:
+            target_outcomes.MIN_N = orig
+        self.assertEqual(w["said-with"], mp_brief.WEIGHTS["said-with"] * 2)  # Sam's opening: 100% vs 50%
+
+
+if __name__ == "__main__":
+    unittest.main()

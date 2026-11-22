@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <!-- Members' Bluesky posts on the Mac Mini (jobs/bluesky-posts.sh): Wednesdays
-     10:40 London, clear of the session judges and the weekday sweeps.
+     10:40 London, clear of the session judges and the weekday sweeps. Up to two hours
+     (22 November 2026: the drafted asks to target members run in it too).
      Install: cp to ~/Library/LaunchAgents, then
      launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.bluesky-posts.plist -->
 <plist version="1.0">
@@ -14,6 +15,11 @@
     <string>/Users/christopherjoyce/runner/parl-monitor/tools/mini_run.sh</string>
     <string>bluesky-posts</string>
   </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>JOB_TIMEOUT</key>
+    <string>7200</string>
+  </dict>
   <key>StartCalendarInterval</key>
   <array>
     <dict><key>Weekday</key><integer>3</integer><key>Hour</key><integer>10</integer><key>Minute</key><integer>40</integer></dict>

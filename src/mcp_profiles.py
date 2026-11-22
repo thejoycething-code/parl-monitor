@@ -212,7 +212,12 @@ def write_briefs(out_dir, conn, chambers, today, log=print):
     briefs = {file_name(ch["slug"], p["key"]): mp_brief.brief(p, ch, today) for ch in uk for p in ch["people"]}
     _replace(os.path.join(out_dir, "uk-brief"), briefs)
     lists = {"bill-{0}.md".format(bid): text for bid, (_t, text) in mp_brief.target_lists(conn, uk, today).items()}
+    from src import target_outcomes
+    lists["outcomes.md"] = target_outcomes.report(conn)
     _replace(os.path.join(out_dir, "uk-targets"), lists)
+    from src import target_asks
+    _replace(os.path.join(out_dir, "uk-asks"), {"bill-{0}.md".format(bid): text
+                                                for bid, text in target_asks.pages(conn, uk).items()})
     log("mcp-profiles uk: {0} briefing(s), {1} target list(s)".format(len(briefs), len(lists)))
     return len(briefs), len(lists)
 

@@ -149,10 +149,17 @@ function fakeStore(answers) {
     await assert.rejects(callTool(fakeStore([]), 'get_member_brief', {}), /key|name/);
   });
   await test('get_bill_targets lists the bills, then returns one by id', async () => {
-    const s = fakeStore([[/country = 'uk-targets' order by name/, [{ file: 'bill-4157.md', name: 'Targets: Terminally Ill Adults (End of Life) Bill' }]],
+    const s = fakeStore([[/country = 'uk-targets' and file like 'bill-%' order by name/, [{ file: 'bill-4157.md', name: 'Targets: Terminally Ill Adults (End of Life) Bill' }]],
       [/file = 'bill-4157\.md'/, [{ name: 'Targets: x', body: '# Targets: x\n## Persuadable (3)' }]]]);
     assert.match((await callTool(s, 'get_bill_targets', {})).text, /\| 4157 \|/);
     assert.match((await callTool(s, 'get_bill_targets', { bill: '4157' })).text, /Persuadable \(3\)/);
+  });
+  await test('get_bill_targets gives the drafted asks and the outcomes report', async () => {
+    const s = fakeStore([[/country = 'uk-asks' and file = 'bill-4157\.md'/, [{ body: '# Asks: x' }]],
+      [/file = 'outcomes\.md'/, [{ body: '# What the target lists foretold' }]]]);
+    assert.match((await callTool(s, 'get_bill_targets', { bill: '4157', asks: true })).text, /# Asks: x/);
+    assert.match((await callTool(s, 'get_bill_targets', { bill: 'outcomes' })).text, /foretold/);
+    await assert.rejects(callTool(s, 'get_bill_targets', { bill: 'x', asks: true }), /bill id/);
   });
   await test('find_members across countries leaves out briefings and target lists', async () => {
     const s = fakeStore([]);

@@ -1047,7 +1047,7 @@ class HttpClient:
                     extra_headers={"Range": spec})
         return self._fetch(url, feed, slug, timeout, archive=archive)
 
-    def post_json(self, url, body, feed, slug, headers=None, timeout=None):
+    def post_json(self, url, body, feed, slug, headers=None, timeout=None, archive=True):
         """POST a JSON body and parse the JSON response, archiving the reply.
 
         Added for the UN Journal's GlobalCalendar, which is POST-only. Kept
@@ -1083,7 +1083,10 @@ class HttpClient:
             self._breaker_check(url, feed, slug)
             self._throttle(state, urlsplit(url).netloc)
             raw = self._guarded(url, feed, slug, send)
-        self._archive(raw, feed, slug)
+        # archive=False (22 November 2026): a reply that holds personal data
+        # the caller must not keep (tools/pressure_map.py's postcode lookups).
+        if archive:
+            self._archive(raw, feed, slug)
         return json.loads(raw.decode("utf-8"))
 
     def post_form(self, url, fields, feed, slug, timeout=None, archive=False, encoding="utf-8"):

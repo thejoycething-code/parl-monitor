@@ -44,9 +44,12 @@ Nothing is fetched, nothing is scored by a model, nothing is published.
 from __future__ import annotations
 
 import datetime
+import os
 import re
 
 from src import politicians as pol
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 MAX_ISSUES = 6
 MAX_VOTES = 6
@@ -90,9 +93,36 @@ def attach(conn, chambers):
     by_member = {}
     for (mid, area), items in words.items():
         by_member.setdefault(str(mid), {})[area] = sorted(items, key=lambda x: x[0], reverse=True)
+    seats = seat_supporters()
+    try:
+        from src import stance
+        campaigned = {str(m) for m in stance.campaign_targets(conn)}
+    except Exception:                                       # noqa: BLE001
+        campaigned = set()
     for ch in chambers:
         for p in ch.get("people") or []:
             p["words"] = by_member.get(str(p.get("key")), {})
+            p["supporters"] = seats.get(_seat_key(p.get("seat"))) if p.get("seat") else None
+            p["campaigned"] = str(p.get("key")) in campaigned
+
+
+def _seat_key(seat):
+    import importlib.util
+    global _PM
+    if _PM is None:
+        spec = importlib.util.spec_from_file_location("pressure_map", os.path.join(ROOT, "tools", "pressure_map.py"))
+        _PM = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(_PM)
+    return _PM.norm_seat(seat)
+
+
+def seat_supporters(path=None):
+    """{normalised seat: CitizenGO supporters} from data/seat-supporters.csv (tools/pressure_map.py)."""
+    _seat_key("")
+    return _PM.supporters(path) if path else _PM.supporters()
+
+
+_PM = None
 
 
 def record(person, areas=None):
@@ -123,8 +153,10 @@ def record(person, areas=None):
     return out
 
 
-def openings(person, areas=None, today=None):
-    """[(weight, kind, sentence)], strongest first: why this member may be worth working on."""
+def openings(person, areas=None, today=None, weights=None):
+    """[(weight, kind, sentence)], strongest first: why this member may be worth working on.
+    `weights`: learned weights by kind (src/target_outcomes.learned_weights), else WEIGHTS."""
+    W = dict(WEIGHTS, **(weights or {}))
     today = today or datetime.date.today()
     recent = (today - datetime.timedelta(days=RECENT_DAYS)).isoformat()
     out = []
@@ -132,27 +164,27 @@ def openings(person, areas=None, today=None):
         name, n = _area(a), r["with"] + r["against"]
         if r["with"] and r["against"]:
             kind = "mixed" if min(r["with"], r["against"]) / n >= BALANCED else "mixed-lopsided"
-            out.append((WEIGHTS[kind], "mixed", "Mixed record on {0}: {1} vote(s) with us, {2} against.".format(
+            out.append((W[kind], "mixed", "Mixed record on {0}: {1} vote(s) with us, {2} against.".format(
                 name, r["with"], r["against"])))
         if r["said_with"] > r["said_against"] and n and r["against"] > r["with"]:
-            out.append((WEIGHTS["said-with"], "said-with",
+            out.append((W["said-with"], "said-with",
                         "Has spoken or posted with us on {0} ({1} time(s)) but votes mostly against ({2} of {3}).".format(
                             name, r["said_with"], r["against"], n)))
         elif r["said_against"] > r["said_with"] and n and r["with"] > r["against"]:
-            out.append((WEIGHTS["said-against"], "said-against",
+            out.append((W["said-against"], "said-against",
                         "Has spoken or posted against us on {0} but votes mostly with us ({1} of {2}).".format(
                             name, r["with"], n)))
         if not n and (r["said_with"] or r["said_against"]):
-            out.append((WEIGHTS["engaged"], "engaged", "Has spoken, asked or posted on {0} ({1} time(s), {2} with "
+            out.append((W["engaged"], "engaged", "Has spoken, asked or posted on {0} ({1} time(s), {2} with "
                         "us) with no vote on it recorded.".format(name, r["said_with"] + r["said_against"],
                                                                  r["said_with"])))
         if r["last_post"] and r["last_post"] >= recent:
-            out.append((WEIGHTS["recent"], "recent", "Posted on {0} on {1}.".format(name, r["last_post"])))
+            out.append((W["recent"], "recent", "Posted on {0} on {1}.".format(name, r["last_post"])))
     rebels = [v for v in person.get("votes") or [] if v.get("reb")
               and (not areas or set(v.get("a") or []) & set(areas))]
     if rebels:
         last = rebels[0]
-        out.append((WEIGHTS["rebel"], "rebel", "Has voted against their party's majority on {0} {1} {2}, most "
+        out.append((W["rebel"], "rebel", "Has voted against their party's majority on {0} {1} {2}, most "
                     "recently on the {3} ({4}).".format("these issues" if areas else "our ground", len(rebels),
                                                        "time" if len(rebels) == 1 else "times",
                                                        last.get("bill") or "a division", last.get("d"))))
@@ -160,7 +192,7 @@ def openings(person, areas=None, today=None):
         if areas and r.get("area") not in areas:
             continue
         kind = "contradiction-checked" if r.get("checked") else "contradiction"
-        out.append((WEIGHTS[kind], kind, "{0} on {1} ({2} then {3}){4}.".format(
+        out.append((W[kind], kind, "{0} on {1} ({2} then {3}){4}.".format(
             r["label"], r.get("area_name") or _area(r.get("area")), r["word"]["date"], r["vote"]["date"],
             ", confirmed on a second reading" if r.get("checked") else ", not yet checked")))
     out.sort(key=lambda x: -x[0])
@@ -205,6 +237,10 @@ def brief(person, chamber, today):
     out = ["# {0}".format(p.get("name") or "?"), "", "_One-page briefing._ " + ", ".join(who) + "."]
     if p.get("chips"):
         out.append("5CA: " + "; ".join("{0} {1}".format(a, c) for a, c in p["chips"]) + " (draft).")
+    if p.get("supporters") is not None:
+        out.append("CitizenGO supporters in their seat: {0}.".format(_sup(p)))
+    if p.get("campaigned"):
+        out.append("Named in one of our campaigns.")
     out += ["", DRAFT.format(today.isoformat()), "", "## In one line", "", _in_one_line(p), ""]
 
     rec = record(p)
@@ -315,11 +351,10 @@ def on_this_bill(person, title):
     return out
 
 
-def targets(bill, people, today):
-    """A live bill's target list, as Markdown."""
-    today = today if hasattr(today, "isoformat") else datetime.date.fromisoformat(str(today))
+def rank(bill, people, today, weights=None):
+    """(persuadable, allies) for one bill: persuadable [(score, person, openings, with, against)]
+    by score, then supporters in the seat; allies [(with, person, with, against)]."""
     areas = bill["areas"]
-    names = ", ".join(_area(a) for a in areas)
     persuadable, allies = [], []
     for p in people:
         rec = record(p, areas)
@@ -328,12 +363,27 @@ def targets(bill, people, today):
         if ally(p, areas):
             allies.append((w, p, w, b))
             continue
-        ops = openings(p, areas, today)
+        ops = openings(p, areas, today, weights)
         score = sum(o[0] for o in ops)
         if score >= 2:
             persuadable.append((score, p, ops, w, b))
-    persuadable.sort(key=lambda x: (-x[0], x[1].get("name") or ""))
-    allies.sort(key=lambda x: (-x[0], x[1].get("name") or ""))
+    persuadable.sort(key=lambda x: (-x[0], -(x[1].get("supporters") or 0), x[1].get("name") or ""))
+    allies.sort(key=lambda x: (-x[0], -(x[1].get("supporters") or 0), x[1].get("name") or ""))
+    return persuadable, allies
+
+
+def _sup(p):
+    n = p.get("supporters")
+    return "" if n is None else "{0:,}".format(n) if n else "under 5"
+
+
+def targets(bill, people, today, weights=None, asks=None, learned=False):
+    """A live bill's target list, as Markdown. `asks`: {member_id: status} of drafted asks."""
+    today = today if hasattr(today, "isoformat") else datetime.date.fromisoformat(str(today))
+    names = ", ".join(_area(a) for a in bill["areas"])
+    persuadable, allies = rank(bill, people, today, weights)
+    asks = asks or {}
+    with_seats = any(p.get("supporters") is not None for p in people)
     out = ["# Targets: {0}".format(bill["title"]), "",
            "{0}, {1}{2}. Our issues on it: {3}. Bill {4}.".format(
                bill["house"], bill["stage"] or "stage not recorded",
@@ -341,14 +391,20 @@ def targets(bill, people, today):
                else "", names, bill["bill_id"]),
            "", DRAFT.format(today.isoformat()), "",
            "## Persuadable ({0})".format(len(persuadable)), "",
-           "Ranked by the weight of their openings on these issues. Record: votes with us / against us on them.", ""]
+           "Ranked by the weight of their openings on these issues{0}, then by our supporters in their seat. "
+           "Record: votes with us / against us on them.{1}".format(
+               " (weights learned from past divisions)" if learned else "",
+               "" if with_seats else " Supporters per seat: not loaded yet (tools/pressure_map.py)."), ""]
     if persuadable:
-        out += ["| # | Member | Party | Seat | Record | On this bill | Why |", "|---|---|---|---|---|---|---|"]
+        out += ["| # | Member | Party | Seat | Our supporters | Record | On this bill | Why | Ask |",
+                "|---|---|---|---|---|---|---|---|---|"]
         for i, (score, p, ops, w, b) in enumerate(persuadable[:MAX_TARGETS], 1):
-            out.append("| {0} | {1} | {2} | {3} | {4} / {5} | {6} | {7} |".format(
-                i, p.get("name"), p.get("party") or "", p.get("seat") or "", w, b,
-                "; ".join(on_this_bill(p, bill["title"])[:2]) or "", " ".join(s for _w, _k, s in ops[:2])
-                .replace("|", "/")))
+            out.append("| {0} | {1} | {2} | {3} | {4} | {5} / {6} | {7} | {8} | {9} |".format(
+                i, p.get("name"), p.get("party") or "", p.get("seat") or "", _sup(p), w, b,
+                "; ".join(on_this_bill(p, bill["title"])[:2]) or "",
+                (" ".join(s for _w, _k, s in ops[:2]) + (" Named in one of our campaigns." if p.get("campaigned")
+                                                          else "")).replace("|", "/"),
+                asks.get(int(p["key"]) if str(p.get("key", "")).isdigit() else None, "")))
         if len(persuadable) > MAX_TARGETS:
             out.append("")
             out.append("And {0} more with a weaker case.".format(len(persuadable) - MAX_TARGETS))
@@ -358,10 +414,10 @@ def targets(bill, people, today):
             "Vote with us on these issues at least four times in five, and have said nothing against: ask them "
             "to speak, table or sign.", ""]
     if allies:
-        out += ["| Member | Party | Seat | Record | On this bill |", "|---|---|---|---|---|"]
+        out += ["| Member | Party | Seat | Our supporters | Record | On this bill |", "|---|---|---|---|---|---|"]
         for _k, p, w, b in allies[:MAX_ALLIES]:
-            out.append("| {0} | {1} | {2} | {3} / {4} | {5} |".format(
-                p.get("name"), p.get("party") or "", p.get("seat") or "", w, b,
+            out.append("| {0} | {1} | {2} | {3} | {4} / {5} | {6} |".format(
+                p.get("name"), p.get("party") or "", p.get("seat") or "", _sup(p), w, b,
                 "; ".join(on_this_bill(p, bill["title"])[:2])))
         if len(allies) > MAX_ALLIES:
             out += ["", "And {0} more.".format(len(allies) - MAX_ALLIES)]
@@ -372,10 +428,14 @@ def targets(bill, people, today):
 
 def target_lists(conn, chambers, today):
     """{bill_id: (title, Markdown)} for every live board bill, from gathered chambers."""
+    from src import target_outcomes
+    weights = target_outcomes.learned_weights(conn)
+    asks = target_outcomes.ask_status(conn)
     by_slug = {ch["slug"]: ch["people"] for ch in chambers}
     out = {}
     for bill in live_bills(conn):
         people = by_slug.get(HOUSE_SLUG[bill["house"].lower()])
         if people:
-            out[bill["bill_id"]] = (bill["title"], targets(bill, people, today))
+            out[bill["bill_id"]] = (bill["title"], targets(bill, people, today, weights, asks.get(bill["bill_id"]),
+                                                           learned=bool(weights)))
     return out

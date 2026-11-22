@@ -138,6 +138,11 @@ DOCUMENTED_APIS = (
     # Meta's Ad Library API (tools/mp_ads.py; Chris, 22 November 2026: "Add
     # in 5"): official and documented, read with his own token.
     "https://graph.facebook.com/v22.0/ads_archive?",
+    # postcodes.io's bulk lookup (tools/pressure_map.py; Chris, 22 November
+    # 2026: "build 1"): an open, documented, keyless API over ONS open data.
+    # Only bare postcodes are sent, each once; nothing in the reply is kept
+    # but the count per constituency.
+    "https://api.postcodes.io/postcodes",
     # United States
     "https://api.congress.gov/",
     "https://api.govinfo.gov/",
