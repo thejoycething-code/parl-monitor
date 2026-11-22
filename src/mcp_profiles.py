@@ -139,6 +139,14 @@ def render(person, chamber, today):
             out.append('- {0}, {1}: "{2}"'.format(_cell(d), _cell(topic), _cell(text)[:400]))
         out.append("")
 
+    if p.get("on_record"):
+        from src import on_record
+        out += ["## Said versus voted", "",
+                "_Words and the nearest vote on the same subject read as pointing opposite ways "
+                "(src/on_record.py). Draft readings: a lead to check, never a charge._", ""]
+        out += on_record.lines(p["on_record"])
+        out.append("")
+
     com, grp = f.get("com") or [], f.get("grp") or []
     if com or grp:
         out += ["## Committees and groups", ""]

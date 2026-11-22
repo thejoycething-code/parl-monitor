@@ -359,6 +359,22 @@ def asana_create_brief_approval(secrets, subject, slug, deadline=None,
             "permalink": data.get("permalink_url", "")}
 
 
+def asana_comment(secrets, task_gid, text, transport=None):
+    """Add a comment (a story) to an Asana task: how a brief's review task
+    hears that its subject moved on (tools/brief_stage_updates.py)."""
+    if not secrets.get("asana_pat"):
+        return {"skipped": "asana_pat missing from config/secrets.yaml"}
+    transport = transport or _post_json
+    reply = transport("https://app.asana.com/api/1.0/tasks/{0}/stories".format(task_gid),
+                      {"data": {"text": text}},
+                      {"Authorization": "Bearer " + secrets["asana_pat"],
+                       "Content-Type": "application/json"})
+    data = reply.get("data") or {}
+    if not data.get("gid"):
+        return {"error": "comment failed: {0}".format(reply.get("errors"))}
+    return {"story_gid": data["gid"]}
+
+
 def asana_create_ppae_followup(secrets, subject, slug, deadline=None,
                                drive_url=None, transport=None):
     """The task raised when a brief's approval comes back APPROVED.
