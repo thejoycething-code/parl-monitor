@@ -75,6 +75,8 @@ step python3 tools/pull_division_rolls.py
 # writes the gap lines for Monday's footer.
 step python3 tools/uk_petitions.py
 step python3 tools/govuk_docs.py
+step python3 tools/ministers_meetings.py
+step python3 tools/pull_ec_donations.py
 step python3 tools/dg_consultations.py --nation nhse # NHS England's consultation hub: draft service specifications (G5, 22 Nov 2026)
 # Official statistics release calendars (GOV.UK, PHS, NRS) on our topics
 # (22 October 2026; config/stats_watch.yaml).

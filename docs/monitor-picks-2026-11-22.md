@@ -38,6 +38,17 @@ batches; this file says what each one does and how to switch it off.
 | D3 After-the-vote kit | The division watch, for a division on a live board bill with a target list, writes `data/vote-kits/division-<id>.md` beside the brief: each persuadable and ally on the list with their lobby and how that compares with the forecast, a thank-you line and a disappointed line for supporters, and the links. Our lobby is read from the allies (three in four of those who voted); when they split, the kit gives lobbies only and the lines carry a [CHECK]. That run's DM goes straight away (urgent under A1). Nothing is sent to supporters. | `src/vote_kits.py after_vote, write_kit`, `tools/division_brief.py` | `kit_dir` / remove the call |
 | D4 Supporter guide to consultations | For every open consultation or call for evidence with a drafted response, a staff page `/consultations/guide/<key>.html`: what it is, when it closes, three points to make in your own words, how to respond, and the link. The session judge now writes the three points with each new response (a GUIDE block in the queue, kept in `response_guides`); older drafts use their first three headings. Listed on the consultations page; one Today line per guide. Staff only: nothing is sent. | `src/supporter_guides.py`, `tools/response_drafts.py`, `src/consultations_page.py` | |
 
+## Batch 4: new sources (G1 to G6)
+
+| Pick | What it does | Where | Off switch |
+|---|---|---|---|
+| G1 APPG officers | Already on every profile ("Committees and APPGs", from data/appg via tools/load_appgs.py in the Sunday pull). The register's site sits behind a Cloudflare check, so the refresh file is read as published; nothing new built. | `src/politicians.py`, `tools/load_appgs.py` | |
+| G2 Ministers' meetings | Each Sunday, every department's quarterly GOV.UK "ministers' gifts, hospitality, travel and meetings" release is found by the Search API, its meetings CSV read once, and the meetings naming a group on our issues (either side) or with a purpose on our ground kept. `/meetings.html` lists them, the other side flagged; new meetings with the other side put one line on the Today page. | `tools/ministers_meetings.py`, `src/meetings_page.py`, `src/issue_orgs.py`, deploy step | the Sunday pull line |
+| G3 Written evidence | Who submitted written evidence to inquiries on our issues, the other side tagged, on the committees page. | `tools/pull_committees.py`, `src/committees_page.py` | |
+| G4 Donations to MPs | Electoral Commission donations to MPs (and other regulated donees) from each group on our issues, one query per group name each Sunday, joined to the member by name; with the Register of Members' Financial Interests entries that name a group, they are listed on the profile's "Interests and money" card. | `tools/pull_ec_donations.py`, `src/politicians.py donations_from_groups` | the Sunday pull line |
+| G5 NHS England hub | NHS England's consultation hub (draft service specifications) joins the consultations page. | `tools/dg_consultations.py --nation nhse` | the Sunday pull line |
+| G6 Lobbyist register | **Dropped.** registerofconsultantlobbyists.org.uk did not answer GitHub's runners (robots.txt timed out, probe-hosts.yml run 79), and a host that does not answer is stopped, never worked around. Its clients are partly visible anyway in G2 (meetings name the lobbying firm and client). | | |
+
 ## Batch 5: the desk (citizengo-meta-reports PR #196 and this side)
 
 | Pick | What it does | Where | Off switch |

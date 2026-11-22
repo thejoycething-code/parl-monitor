@@ -296,6 +296,7 @@ t python3 tools/make_campaign_briefs.py partner_site || exit 1   # the UK RF4 ca
 # 23 October 2026), from the vote pages' own data, the 5CA and the tracker built above.
 t python3 tools/make_politicians.py partner_site || exit 1
 t python3 tools/make_vote_day.py partner_site || echo "[gap] vote-day sheets not built"   # D2 (22 Nov 2026)
+t python3 -c "from src import db, meetings_page; print('meetings page:', meetings_page.build('partner_site', db.connect('data/parl-monitor.db'))[1])" || echo "[gap] ministers' meetings page not built"   # G2 (22 Nov 2026)
 t python3 tools/make_petitions_page.py partner_site || exit 1
 # Consultations and calls for evidence (26 October 2026): the Sunday pull keeps
 # the committees' calls; until the store first has them, fetch them here.

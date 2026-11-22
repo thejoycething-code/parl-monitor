@@ -1107,6 +1107,35 @@ CREATE TABLE IF NOT EXISTS committee_written_evidence (
   url TEXT
 );
 CREATE INDEX IF NOT EXISTS committee_written_evidence_business ON committee_written_evidence (business_id);
+-- Ministers' meetings with groups on our issues (G2, 22 November 2026):
+-- tools/ministers_meetings.py from each department's quarterly GOV.UK
+-- transparency release. Only meetings naming a group on our issues
+-- (src/issue_orgs) or with a purpose on our ground are kept.
+CREATE TABLE IF NOT EXISTS ministerial_meetings (
+  doc_path TEXT NOT NULL, n INTEGER NOT NULL,
+  department TEXT, minister TEXT, date TEXT,
+  organisation TEXT, purpose TEXT,
+  groups TEXT,                    -- json [[name, 'ours'|'other']]
+  areas TEXT,                     -- json [issue area ids]
+  url TEXT, first_seen TEXT,
+  PRIMARY KEY (doc_path, n)
+);
+CREATE TABLE IF NOT EXISTS ministerial_meeting_docs (
+  path TEXT PRIMARY KEY, title TEXT, department TEXT, published TEXT,
+  files TEXT, read_on TEXT, rows INTEGER
+);
+CREATE TABLE IF NOT EXISTS ministerial_meeting_seen (
+  key TEXT PRIMARY KEY, first_seen TEXT
+);
+-- Electoral Commission donations to regulated donees FROM groups on our
+-- issues (G4, 22 November 2026): tools/pull_ec_donations.py. member_id is
+-- the members row the donee's name matches once, else NULL.
+CREATE TABLE IF NOT EXISTS ec_donations (
+  ec_ref TEXT PRIMARY KEY,
+  donee TEXT, donee_type TEXT, member_id INTEGER,
+  donor TEXT, org TEXT, side TEXT,
+  value REAL, accepted TEXT, nature TEXT, url TEXT, seen TEXT
+);
 -- Westminster general election results by seat (tools/pull_seat_results.py,
 -- 25 October 2026): Parliament's results site for 2010 onwards (with its
 -- notional results on new boundaries), and each current seat's Wikipedia
@@ -3218,6 +3247,10 @@ TABLES = (
     "committee_witnesses",
     "committee_publications",
     "committee_written_evidence",
+    "ministerial_meetings",
+    "ministerial_meeting_docs",
+    "ministerial_meeting_seen",
+    "ec_donations",
     "seat_results",
     "seat_info",
     "council",
