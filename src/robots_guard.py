@@ -127,6 +127,14 @@ DOCUMENTED_APIS = (
     # programs (version header, contact in the User-Agent, a rate limit),
     # and Chris chose this listing over asking for written permission.
     "https://api.openparliament.ca/",
+    # Members' posts on X and Facebook, one post at a time by its link
+    # (tools/social_posts.py; Chris, 22 November 2026: "Approve both
+    # oEmbeds"). Both are the platforms' official, documented embedding
+    # APIs; their hosts' robots.txt refuse every other path. X's undocumented
+    # syndication feed (cdn.syndication.twimg.com) is NOT listed.
+    "https://publish.twitter.com/oembed?",
+    "https://publish.x.com/oembed?",              # where it redirects
+    "https://graph.facebook.com/v22.0/oembed_post?",
     # United States
     "https://api.congress.gov/",
     "https://api.govinfo.gov/",

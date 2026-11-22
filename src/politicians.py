@@ -525,7 +525,7 @@ def _on_record_card(person):
         for r in recs)
     return ('<div class="pp-panel pp-rec"><h3>Said versus voted</h3>{0}<p class="pp-note">Words and the nearest '
             'vote on the same subject, read as pointing opposite ways. The readings are drafts: a lead to check '
-            'against the record, never a charge to publish.</p></div>').format(rows)
+            'against the record, never a charge to publish. {1}</p></div>').format(rows, e(on_record.COVERAGE_NOTE))
 
 
 def _attach_on_record(conn, chambers):
