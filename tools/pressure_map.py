@@ -66,10 +66,12 @@ COLUMNS = ("postcode", "post code", "post_code", "postal code", "postal_code", "
 GB = {"gb", "uk", "united kingdom", "great britain", "england", "scotland", "wales", "northern ireland"}
 # Marketable (Chris, 22 November 2026: "some of those will be non marketable so
 # it'd be good if that is distinguishable", then "the average UK audience L1
-# send is lower than 300,000"): a supporter a UK send actually reaches. That
-# is Iterable's own audience rule, not one column: eligible for EN_GB and in
-# neither "Master No Marketable General" (bad, blocked, bounced or suspended
-# addresses) nor "Cluster 3 Restrictions" (negative brand affinity). It lives
+# send is lower than 300,000", "closer to 100k"): a supporter a UK send
+# actually reaches. That is Iterable's own audience rule, not one column:
+# eligible for EN_GB, in Master AA (active members, the base of every Cluster 3
+# send list), and in neither "Master No Marketable General" (bad, blocked,
+# bounced or suspended addresses) nor "Cluster 3 Restrictions" (negative brand
+# affinity). It lives
 # in Iterable as a dynamic list, exported as emails only; a person is
 # marketable when their email is in it (compared as keyed hashes, see _rows).
 

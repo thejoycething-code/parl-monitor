@@ -1857,13 +1857,15 @@ EN_GB), the plist in `~/Library/LaunchAgents`, then the sign-in.
 not we may still email them. A second export each week, emails only, of the
 dynamic list 444095 "[INTERNAL] UK marketable, pressure map"
 (`ITERABLE_MARKETABLE_LIST_ID=444095` in `~/runner/settings`) marks who is
-marketable: eligible for EN_GB and in neither "[ALWAYS SELECT - EXCLUSION]
-Master No Marketable General" (283985: invalid, Do Not Mail, blocklisted,
-suspended, bouncing) nor "[EXCLUSION] Cluster 3 Restrictions" (315687:
-negative brand affinity), the suppressions every UK send applies. That gave
-244,605 on 22 November 2026; the EN_GB flag alone gave 377,000, more than any
-UK send reaches (Chris: "the average UK audience L1 send is lower than
-300,000"). Emails from both files are compared only as keyed hashes in
+marketable: eligible for EN_GB, in "Master AA" (284047: Active Members less
+the welcome pack, the base of the Cluster 3 Master OT and AA send lists), and
+in neither "[ALWAYS SELECT - EXCLUSION] Master No Marketable General" (283985:
+invalid, Do Not Mail, blocklisted, suspended, bouncing) nor "[EXCLUSION]
+Cluster 3 Restrictions" (315687: negative brand affinity), the suppressions
+every UK send applies. That gave 93,537 on 22 November 2026, against EN_GB L1
+sends of about 60,000 to 70,000 that week. The EN_GB flag alone gave 377,000
+and without Master AA 244,605 (Chris: "the average UK audience L1 send is
+lower than 300,000", then "closer to 100k"). Emails from both files are compared only as keyed hashes in
 memory. `data/seat-supporters.csv` keeps both counts, `supporters` (all) and
 `marketable`; the tracker's constituencies map colours seats by either, or by
 the not marketable remainder, and each seat's panel shows the split. The
