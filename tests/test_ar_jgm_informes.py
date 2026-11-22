@@ -109,12 +109,16 @@ class StoreTests(unittest.TestCase):
 class WiringTests(unittest.TestCase):
     def test_mini_only(self):
         job = open(os.path.join(ROOT, "jobs", "ar-weekly.sh"), encoding="utf-8").read()
-        line = [l for l in job.splitlines() if "ar_jgm_informes.py" in l and "python3" in l][0]
-        before = job[:job.index(line)]
-        self.assertTrue(before.rstrip().endswith('if [ "${GITHUB_ACTIONS:-}" != "true" ]; then'))
+        lines = [l for l in job.splitlines() if "ar_jgm_informes.py" in l and "python3" in l]
+        before = job[:job.index(lines[-1])]
+        self.assertTrue(before.rstrip().endswith('elif [ "${GITHUB_ACTIONS:-}" != "true" ]; then'))
+        # On GitHub only as the half, behind AR_HCDN_HALF (AR4 as changed by
+        # Chris, 22 November 2026).
         half = job.split('if [ "${AR_GITHUB_HALF:-}" = "true" ]; then', 1)[1].split("\nfi\n", 1)[0]
-        self.assertNotIn("ar_jgm_informes", half)
+        self.assertIn("ar_jgm_informes", half.split('if [ "${AR_HCDN_HALF:-}" = "true" ]; then', 1)[1])
+        self.assertNotIn("ar_jgm_informes", half.split('if [ "${AR_HCDN_HALF:-}" = "true" ]; then', 1)[0])
         os.environ["GITHUB_ACTIONS"] = "true"
+        os.environ.pop("AR_HCDN_HALF", None)
         try:
             self.assertEqual(jgm.main(["--db", "/nonexistent/x.db"]), 0)
         finally:

@@ -71,7 +71,8 @@ fi
 # (tools/github_half.sh: it holds its lock and waits; GitHub's run is the only
 # store writer meanwhile): the Boletín Oficial's week and ONE datos.hcdn.gob.ar
 # turn from GitHub's address, then the Mini takes its own one turn as before.
-# Still one request a run from each address; never www.hcdn.gob.ar (AR4).
+# Still one request a run from each address. www.hcdn.gob.ar only while it
+# does not answer the Mini (AR4 as changed by Chris, 22 November 2026).
 if [ "${AR_GITHUB_HALF:-}" = "true" ]; then
   echo "ar-weekly: the GitHub half: one datos.hcdn.gob.ar turn and the Boletín Oficial's week"
   r=0
@@ -80,6 +81,16 @@ if [ "${AR_GITHUB_HALF:-}" = "true" ]; then
   r=0
   python3 tools/country_gov_docs.py ar --sources bo || r=$?
   if [ "$r" -ne 0 ]; then echo "  [gap] ar-govdocs-bo (GitHub half) exited $r; what it read is stored"; fi
+  # www.hcdn.gob.ar FROM GITHUB (22 November 2026, Chris: "Yes, change AR4"):
+  # only when the Mini found the host silent (AR_HCDN_HALF), the same two
+  # steps the Mini runs, with the same pacing: one robots.txt, no retries.
+  if [ "${AR_HCDN_HALF:-}" = "true" ]; then
+    echo "ar-weekly: www.hcdn.gob.ar does not answer the Mini; reading it from GitHub's runner (AR4, 22 November 2026)"
+    python3 tools/ar_hcdn_actas.py --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+      || echo "  [gap] ar-hcdn-actas (GitHub half) recorded gaps or failed"
+    python3 tools/ar_jgm_informes.py --budget-seconds "$(bash tools/collector_budget.sh 420 "$SECONDS")" \
+      || echo "  [gap] ar-jgm-informes (GitHub half) recorded gaps or failed"
+  fi
   # The workflow publishes (AR_PUBLISH=false there); gaps are in the store.
   exit 0
 fi
@@ -95,14 +106,26 @@ if [ -z "${GITHUB_ACTIONS:-}" ]; then
   if python3 tools/ar_register_age.py --stale-days "${AR_REGISTER_STALE_DAYS:-14}"; then
     NEED_REGISTER=true
   fi
-  if [ "$NEED_BO" = "true" ] || [ "$NEED_REGISTER" = "true" ]; then
+  # www.hcdn.gob.ar went silent for the Mini on 14 November 2026 (every robots.txt
+  # timed out; the Senate answers). Chris, 22 November 2026: "Yes, change AR4":
+  # while it does not answer here, GitHub's half reads it. Any HTTP answer at
+  # all, even a refusal, keeps it on the Mini as before.
+  NEED_HCDN=false
+  hcdn_code=$(curl -sS -o /dev/null -m 30 -A "CitizenGO-ParlMonitor/1.0" -w '%{http_code}' \
+    "https://www.hcdn.gob.ar/robots.txt" 2>/dev/null || true)
+  if [ -z "$hcdn_code" ] || [ "$hcdn_code" = "000" ]; then
+    echo "ar-weekly: www.hcdn.gob.ar does not answer this machine"
+    NEED_HCDN=true
+  fi
+  if [ "$NEED_BO" = "true" ] || [ "$NEED_REGISTER" = "true" ] || [ "$NEED_HCDN" = "true" ]; then
     source tools/github_half.sh
-    if github_half ar-weekly.yml -f github_half=true; then
-      echo "GitHub published its half (Boletín $NEED_BO, register $NEED_REGISTER)"
+    if github_half ar-weekly.yml -f github_half=true -f hcdn_half="$NEED_HCDN"; then
+      echo "GitHub published its half (Boletín $NEED_BO, register $NEED_REGISTER, HCDN $NEED_HCDN)"
       # The Boletín is GitHub's this week: the Mini reads the consultations only.
       if [ "$NEED_BO" = "true" ]; then GOVDOCS_ARGS=(--sources cp); fi
+      if [ "$NEED_HCDN" = "true" ]; then HCDN_ON_GITHUB=true; fi
     else
-      echo "  [gap] the Argentina half on GitHub failed, never started or could not be asked for; the Boletín Oficial and GitHub's register turn are missing this week"
+      echo "  [gap] the Argentina half on GitHub failed, never started or could not be asked for; the Boletín Oficial, GitHub's register turn and www.hcdn.gob.ar are missing this week"
     fi
   fi
 fi
@@ -139,7 +162,10 @@ python3 tools/ar_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh
 # retry) and at most 12 meeting pages not read before, into
 # data/ar-hcdn-agenda.json; tools/country_agenda.py ar (below) adds those
 # meetings to country_agenda beside the Senate's (src/agendas/ar.py).
-if [ "${GITHUB_ACTIONS:-}" != "true" ]; then
+# When the Mini cannot reach the host, GitHub's half read it instead (above).
+if [ "${HCDN_ON_GITHUB:-}" = "true" ]; then
+  echo "ar-hcdn-actas: read by GitHub's half this week (www.hcdn.gob.ar does not answer the Mini)"
+elif [ "${GITHUB_ACTIONS:-}" != "true" ]; then
   python3 tools/ar_hcdn_actas.py --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS" 600)" \
     || echo "  [gap] ar-hcdn-actas recorded gaps or failed; the next weekly probes once more"
 else
@@ -152,7 +178,9 @@ fi
 # back to 2010; questions on our ground go to ar_questions (kind
 # 'jgm-informe') with the answer in pq_answers. robots.txt first, no retry, a
 # 10 s floor; Mac Mini only (AR4). A gap never costs the run.
-if [ "${GITHUB_ACTIONS:-}" != "true" ]; then
+if [ "${HCDN_ON_GITHUB:-}" = "true" ]; then
+  echo "ar-jgm-informes: read by GitHub's half this week (www.hcdn.gob.ar does not answer the Mini)"
+elif [ "${GITHUB_ACTIONS:-}" != "true" ]; then
   python3 tools/ar_jgm_informes.py --budget-seconds "$(bash tools/collector_budget.sh 420 "$SECONDS" 600)" \
     || echo "  [gap] ar-jgm-informes recorded gaps or failed; the next weekly asks once more"
 fi
