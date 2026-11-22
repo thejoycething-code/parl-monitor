@@ -52,7 +52,8 @@ EDITION_CCS = ("at", "be", "ch", "es", "fr", "hr", "hu", "it", "nl", "pl", "pt",
 STEPS = (
     ("drive", ("drive",)),
     ("vote briefs", ("vote brief",)),
-    ("judge", ("judge", "5ca", "stance digest", "rewrite failed", "rescore")),
+    ("judge", ("judge", "5ca", "stance digest", "rewrite failed", "rescore",
+               "queue item refused")),
     ("agenda", ("agenda", "week ahead", "week-ahead")),
     ("chamber", ("-chamber", "chamber step", "questions step", "debates step",
                  "questions skipped")),
@@ -75,6 +76,8 @@ def step_of(line, job=""):
         return "backfill"
     low = line.lower()
     if "fetch failed" in low:          # a collector's request: the source's gap
+        return SOURCE
+    if "closed for this run" in low:   # the breaker shut a host: the source's gap
         return SOURCE
     for name, needles in STEPS:
         if any(n in low for n in needles):

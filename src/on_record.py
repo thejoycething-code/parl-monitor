@@ -37,6 +37,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WINDOW_DAYS = 365
 PER_MEMBER = 5
 
+# Shown wherever these records are (22 November 2026, Chris: "Free, partial").
+COVERAGE_NOTE = ("Posts on X and Facebook are found through web archives and members' own websites and read "
+                 "one at a time, so many are missed; Facebook's are the opening of the post, dated when archived.")
+
 KINDS = {"said_with_voted_against": "Said with us, voted against",
          "said_against_voted_with": "Said against us, voted with us"}
 WORD_LABELS = {"debate": "Speech", "pq": "Written question", "edm": "EDM tabled",

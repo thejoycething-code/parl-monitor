@@ -5,7 +5,7 @@ THE SOURCE: https://echanges.dila.gouv.fr/OPENDATA/CONSTIT/, the Direction
 de l'information légale et administrative's bulk open data of every decision
 (Licence Ouverte; DILA_CONSTIT_Presentation_20170824.pdf in the same
 directory documents the XML). Its robots.txt allows us. The directory lists
-a full dump (Freemium_constit_global_*, 12 MB, never read here) and an
+a full dump (Freemium_constit_global_*, 13.5 MB, read only after a re-dump: below) and an
 incremental archive each time decisions are added, CONSTIT_YYYYMMDD-HHMMSS
 .tar.gz: 23 between July 2025 and October 2026, 6 KB to 750 KB each, a
 fortnight or so after the decisions they carry (the 19 October 2026 file
@@ -13,6 +13,18 @@ holds the QPC decisions of 8 and 16 October). So the reader lists the
 directory and reads every increment dated on or after `since`: one listing
 and at most a handful of small archives a week. Archives are read in memory
 (never unpacked to disk), XML members only.
+
+A FULL RE-DUMP (22 November 2026). On 8 November 2026 the DILA published a
+new Freemium_constit_global_20261108-140000.tar.gz and removed every
+increment, so the listing held the full dump and no increment at all, and
+the reader reported "layout may have changed" two weeks running. Nothing was
+missed (the dump ends at the decisions of 16 October 2026, all stored on 21
+October), but a re-dump can carry decisions whose increment was never
+listed. So when the newest full dump is dated inside the window and no
+increment is newer, the reader reads it (13.5 MB, about 7 s, in memory) and
+keeps the decisions dated GLOBAL_LOOKBACK_DAYS before `since` or later;
+stored decisions are upserted, so re-reading them changes nothing. The gap
+is reserved for a listing with neither increments nor a full dump.
 
 ONE DECISION PER XML (TEXTE_JURI_CONSTIT): NUMERO ('2026-1224'), NATURE
 ('QPC', 'DC', 'L', 'LP', 'ORGA', 'AN' ...), DATE_DEC, TITRE (the parties or
@@ -30,6 +42,7 @@ are not stored.
 
 from __future__ import annotations
 
+import datetime
 import io
 import re
 import tarfile
@@ -41,6 +54,8 @@ COURT = "Conseil constitutionnel"
 SOURCE = "echanges.dila.gouv.fr (DILA CONSTIT)"
 BASE = "https://echanges.dila.gouv.fr/OPENDATA/CONSTIT/"
 INCREMENT = re.compile(r'href="(CONSTIT_(\d{4})(\d{2})(\d{2})-\d{6}\.tar\.gz)"')
+GLOBAL = re.compile(r'href="(Freemium_constit_global_(\d{4})(\d{2})(\d{2})-\d{6}\.tar\.gz)"')
+GLOBAL_LOOKBACK_DAYS = 60
 MAX_ARCHIVE_BYTES = 20 * 1024 * 1024
 SKIP_NATURES = ("ORGA",)
 SAISINE_CHARS = 1500
@@ -51,6 +66,12 @@ JUGE = re.compile(r"\bJug[ée] par le Conseil constitutionnel|\bD[ée]lib[ée]r[
 def increments(listing_html):
     """[(iso date, file name)] of the incremental archives, oldest first."""
     out = {name: "{0}-{1}-{2}".format(y, m, d) for name, y, m, d in INCREMENT.findall(listing_html or "")}
+    return sorted(((d, n) for n, d in out.items()))
+
+
+def full_dumps(listing_html):
+    """[(iso date, file name)] of the full dumps, oldest first."""
+    out = {name: "{0}-{1}-{2}".format(y, m, d) for name, y, m, d in GLOBAL.findall(listing_html or "")}
     return sorted(((d, n) for n, d in out.items()))
 
 
@@ -112,11 +133,24 @@ def read(client, since, today, log=print, out_of_time=lambda: False):
         listing = client.get_text(BASE, "fr-courts", "constit-listing")
     except FetchError as exc:
         return [], ["the CONSTIT directory was unreadable: {0}".format(str(exc)[:160])]
-    files = [(d, n) for d, n in increments(listing) if since <= d <= today]
-    if not increments(listing):
-        return [], ["the CONSTIT directory listed no incremental archive; its layout may have changed"]
+    incs, dumps = increments(listing), full_dumps(listing)
+    if not incs and not dumps:
+        return [], ["the CONSTIT directory listed neither an incremental archive nor a full dump; "
+                    "its layout may have changed"]
+    files = [(d, n) for d, n in incs if since <= d <= today]
+    keep_from = None
+    if dumps:
+        dump_date, dump_name = dumps[-1]
+        if since <= dump_date <= today and not any(d > dump_date for d, _ in incs):
+            # A re-dump newer than every increment: read it, after the increments.
+            files.append((dump_date, dump_name))
+            keep_from = (datetime.date.fromisoformat(since)
+                         - datetime.timedelta(days=GLOBAL_LOOKBACK_DAYS)).isoformat()
+            log("  fr-courts: full dump {0} is newer than every increment; reading it for "
+                "decisions from {1}".format(dump_name, keep_from))
     rows, gaps = {}, []
     for d, name in files:
+        is_dump = name.startswith("Freemium_")
         if out_of_time():
             gaps.append("budget spent before {0}; the next run reads it".format(name))
             break
@@ -130,6 +164,8 @@ def read(client, since, today, log=print, out_of_time=lambda: False):
             continue
         try:
             for r in parse_archive(data):
+                if is_dump and (r["date"] or "") < keep_from:
+                    continue
                 rows[r["ruling_key"]] = r
         except (tarfile.TarError, OSError, EOFError) as exc:
             gaps.append("{0} is not a readable archive: {1}".format(name, str(exc)[:120]))

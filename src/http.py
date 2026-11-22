@@ -91,6 +91,13 @@ from urllib.parse import urlsplit
 # every request failed CERTIFICATE_VERIFY_FAILED. The Azores assembly's agenda.alra.pt does the
 # same with DigiCert's Global G2 TLS RSA SHA256 2020 CA1 (21 October 2026;
 # the file is DigiCert's own, cacerts.digicert.com, valid to 2031).
+# 22 November 2026, four more, each fetched from the URL in the site's own
+# certificate (Authority Information Access) and checked to chain to a root
+# Python already trusts: GlobalSign RSA OV SSL CA 2018 (Lazio's
+# www.consiglio.regione.lazio.it), Certum OV TLS G2 R39 CA (Warmia-Masuria's
+# bip.warmia.mazury.pl), home pl DV TLS G2 R35 CA (Lublin's dzienniki.luw.pl)
+# and Certum DV TLS G2 R39 CA (Lodz's dziennik.lodzkie.eu, Lesser Poland's
+# edziennik.malopolska.uw.gov.pl).
 TLS_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config", "tls")
 
 

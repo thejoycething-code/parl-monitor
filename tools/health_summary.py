@@ -60,6 +60,10 @@ GITHUB_IGNORE = {"Failure alert"}
 START = re.compile(r"^(\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ) mini_run (\S+) \(ref ")
 DONE = re.compile(r"^(\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ) mini_run (\S+) done")
 FAILED = re.compile(r"^\s+FAILED at (.+)$")
+# Printed by tools/mini_run.sh just before it starts itself again for the
+# collect phase ("collecting outside ...") or the judge's score phase
+# ("scoring outside ...").
+PHASE_SPLIT = "outside the writers' lock first"
 
 
 def _ts(text):
@@ -88,7 +92,11 @@ def mini_runs_full(lines):
             continue
         if cur is None:
             continue
-        if "re-running the new one" in line:
+        # The same holds for a run split into phases (14 November 2026,
+        # tools/mini_run.sh): the wrapper starts itself again for the collect
+        # or score phase and the child prints the start line again. Until 22
+        # November every such run read as one "never finished" plus one done.
+        if "re-running the new one" in line or PHASE_SPLIT in line:
             rerun = True
             continue
         if DONE.match(line):
@@ -102,7 +110,9 @@ def mini_runs_full(lines):
             runs.append(cur)
             cur = None
             continue
-        if "[gap]" in line:
+        # A gap printed again in the same run (the save phase re-running the
+        # new wrapper reprints the score phase's refusals) is one gap.
+        if "[gap]" in line and line.strip() not in cur[3]:
             cur[3].append(line.strip())
     if cur:
         runs.append(cur)

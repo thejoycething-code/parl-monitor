@@ -282,3 +282,49 @@ class HeadLeadTests(unittest.TestCase):
         self.assertIsNotNone(r1)                             # the head was heard, not Hansard time
         file_start = fetched[-1][0] - spc.MARGIN_S
         self.assertAlmostEqual(file_start + start, spoken_at, delta=1.0)
+
+
+class EdgeStartTests(unittest.TestCase):
+    """22 Nov 2026: Turley's reply was spoken 9 s before the widened window began;
+    the late-opening fallback matched her second sentence at the window's front."""
+
+    def test_a_start_at_the_windows_front_widens_back_again(self):
+        import json
+        import tempfile
+        from unittest import mock
+        from src import alignment, alignclip, hlsfetch
+        tmp = tempfile.mkdtemp()
+        text = " ".join("w%d" % i for i in range(1000))   # ends well inside the span: only the head is under test
+        state = {"event_start": "2026-11-17T11:34:12+00:00", "manifest": "m",
+                 "speakers": [{"name": "Anna Turley", "spans": [["2026-11-17T15:09:50+00:00", "2026-11-17T15:22:00+00:00"]]}]}
+        json.dump(state, open(os.path.join(tmp, "pack.json"), "w"))
+        open(os.path.join(tmp, "speeches.md"), "w").write(
+            "# S\n\n## Anna Turley\n\n**Pass read:** With us — x  ·  **confirmed: yes**\n\n"
+            "*15:09:50, 1000 words · clock (timecode) · [Hansard](https://e/1)*\n\n" + text + "\n")
+        span0 = spc.sitting_seconds(state, "2026-11-17T15:09:50+00:00")
+        spoken_at = span0 - 150.0 - spc.MARGIN_S - 9.0        # 9 s before the 150 s lead's window
+        fetched = []
+
+        def fetch(manifest, a, b, out, ff, height=None, margin=0, log=None):
+            fetched.append(a)
+            open(out, "w").close()
+            return a - margin, 1e6
+
+        def transcribe(media, wav, ff, model_size=None, words_json=None, log=None):
+            all_words = [(w, spoken_at + i * 0.4, spoken_at + i * 0.4 + 0.3) for i, w in enumerate(text.split())]
+            if media.endswith("-window.mp4"):
+                fs = json.load(open(media + ".json"))["file_start"]
+                words = [(w, a - fs, b - fs) for w, a, b in all_words if a >= fs]
+            else:
+                words = [(w, a - spoken_at, b - spoken_at) for w, a, b in all_words]
+            if words_json:
+                json.dump(words, open(words_json, "w"))
+            return words
+        with mock.patch.object(alignment, "check", lambda *a, **k: None), \
+                mock.patch.object(hlsfetch, "fetch_window", fetch), mock.patch.object(alignclip, "transcribe", transcribe), \
+                mock.patch.object(sc, "_run", lambda cmd: None), mock.patch.object(sc, "_dur", lambda ff, p: 100.0), \
+                mock.patch.object(spc.shutil, "copy", lambda a, b: None), mock.patch.object(sc, "copy_fonts", lambda d: None):
+            rows = spc.build(tmp, "ff", log=lambda *_a: None)
+        start = rows[0][2][0]
+        self.assertEqual(len(fetched), 3)                     # lead 0, 150, then 420
+        self.assertAlmostEqual(fetched[-1] - spc.MARGIN_S + start, spoken_at, delta=1.0)

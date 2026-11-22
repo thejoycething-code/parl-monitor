@@ -96,6 +96,27 @@ class ParliamentaryMonitorDrive(unittest.TestCase):
         self.assertEqual(drivepack.home_folder(fake.api, "t", "D"), "f-1")
         self.assertEqual(fake.folders, {"Parliamentary Monitor": "f-1"})
 
+    def test_a_dry_run_creates_no_folder_and_writes_nothing(self):
+        """22 Nov 2026: --dry-run made the pack's folder in the shared drive."""
+        tmp = tempfile.mkdtemp()
+        json.dump({"date": "2026-11-17", "title": "A Bill"}, open(os.path.join(tmp, "pack.json"), "w"))
+        os.makedirs(os.path.join(tmp, "clips", "final"))
+        open(os.path.join(tmp, "clips", "final", "speech-01-a.mp4"), "wb").write(b"x" * 10)
+        fake, said = FakeDrive(), []
+        url, done = drivepack.publish(tmp, log=said.append, dry_run=True, api=fake.api, token="t", drive_id="D")
+        self.assertIsNone(url)
+        self.assertEqual(fake.folders, {})                                       # nothing made
+        self.assertTrue(all(payload is None for _u, payload in fake.calls))       # only reads
+        self.assertTrue(any("would create the folder" in line for line in said))
+        self.assertTrue(any("would upload" in line and "speech-01-a.mp4" in line for line in said))
+        self.assertNotIn("drive", json.load(open(os.path.join(tmp, "pack.json"))))
+        # once the folders exist, a dry run reads them and still writes nothing
+        fake.folders = {"Parliamentary Monitor": "f-1", drivepack.folder_name({"date": "2026-11-17", "title": "A Bill"}): "f-2"}
+        fake.calls = []
+        url, _ = drivepack.publish(tmp, log=lambda *_a: None, dry_run=True, api=fake.api, token="t", drive_id="D")
+        self.assertTrue(url.endswith("/f-2"))
+        self.assertTrue(all(payload is None for _u, payload in fake.calls))
+
     def test_the_report_becomes_a_google_doc_once_until_it_changes(self):
         tmp = tempfile.mkdtemp()
         state = {"date": "2026-09-11", "title": "A Bill"}

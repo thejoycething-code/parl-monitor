@@ -166,6 +166,43 @@ class ReaderTests(unittest.TestCase):
         self.assertTrue(qpc["url"].startswith("https://www.conseil-constitutionnel.fr/"))
         self.assertFalse([r for r in rows if r["formation"] == "ORGA"])
 
+    def test_fr_constit_after_a_full_redump(self):
+        # 22 November 2026: on 8 November the DILA re-dumped CONSTIT and removed
+        # every increment; "layout may have changed" was a false alarm.
+        from src.court_sources import fr
+        only_dump = ('<a href="DILA_CONSTIT_Presentation_20170824.pdf">x</a>'
+                     '<a href="Freemium_constit_global_20261108-140000.tar.gz">x</a>')
+        self.assertEqual(fr.full_dumps(only_dump),
+                         [("2026-11-08", "Freemium_constit_global_20261108-140000.tar.gz")])
+
+        def client():
+            return FakeClient([("Freemium_constit_global_20261108", raw("fr_increment.tar.gz")),
+                               ("CONSTIT/", only_dump)])
+        # The dump is inside the window and newer than every increment: read.
+        c = client()
+        rows, gaps = fr.read(c, "2026-10-25", "2026-11-21", log=lambda *a: None)
+        self.assertEqual(gaps, [])
+        self.assertEqual(sum("Freemium_" in u for u in c.asked), 1)
+        self.assertIn("2026-1224 QPC", [r["case_no"] for r in rows])   # 2026-10-08, in the lookback
+        # Decisions older than the lookback are left out.
+        rows, gaps = fr.read(client(), "2026-12-20", "2026-12-28", log=lambda *a: None)
+        self.assertEqual((rows, gaps), ([], []))
+        # A dump older than the window is not read, and is not a gap either.
+        c = client()
+        rows, gaps = fr.read(c, "2026-11-10", "2026-11-28", log=lambda *a: None)
+        self.assertEqual((rows, gaps), ([], []))
+        self.assertFalse([u for u in c.asked if "Freemium_" in u])
+        # An increment newer than the dump: the increments alone, as before.
+        both = only_dump + '<a href="CONSTIT_20261119-211152.tar.gz">x</a>'
+        c = FakeClient([("CONSTIT_20261119", raw("fr_increment.tar.gz")), ("CONSTIT/", both)])
+        rows, gaps = fr.read(c, "2026-10-25", "2026-11-21", log=lambda *a: None)
+        self.assertEqual(gaps, [])
+        self.assertFalse([u for u in c.asked if "Freemium_" in u])
+        # Neither increments nor a dump: the layout gap.
+        rows, gaps = fr.read(FakeClient([("CONSTIT/", "<html></html>")]), "2026-10-25", "2026-11-21")
+        self.assertEqual(len(gaps), 1)
+        self.assertIn("neither", gaps[0])
+
     def test_es_boe(self):
         from src.court_sources import es
         client = FakeClient([("sumario/20261012", text("es_sumario_20261012.json"))])

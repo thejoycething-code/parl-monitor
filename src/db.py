@@ -36,6 +36,15 @@ MEMBER_POSTS_SQL = """CREATE TABLE IF NOT EXISTS member_posts (
   source TEXT NOT NULL, added_by TEXT, first_seen TEXT NOT NULL
 )"""
 
+SOCIAL_SEEN_SQL = """CREATE TABLE IF NOT EXISTS social_seen (
+  -- Every X or Facebook post link tools/social_posts.py has found for a
+  -- member, read or not: the queue it drains one post at a time, and the
+  -- record of what each link held (kept into member_posts, not ours, gone).
+  url TEXT PRIMARY KEY, member_id INTEGER, platform TEXT NOT NULL,
+  account TEXT, post_id TEXT, found_via TEXT NOT NULL, found_on TEXT NOT NULL,
+  capture TEXT, posted TEXT, fetched_on TEXT, outcome TEXT
+)"""
+
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS items (
   id TEXT PRIMARY KEY,            -- '{feed}:{source_id}'
@@ -2255,7 +2264,7 @@ CREATE TABLE IF NOT EXISTS sec_leg_runs (
   PRIMARY KEY (cc, source, run_date)
 );
 """
-SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL)) + ";\n"
+SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL, SOCIAL_SEEN_SQL)) + ";\n"
 
 
 # NOT SENT IS NOT A GAP (22 November 2026, Chris: "Yes, quiet them"). A
@@ -3026,6 +3035,7 @@ TABLES = (
     "brief_stage_watch",
     "brief_evaluate",
     "member_posts",
+    "social_seen",
     "publish_log",
     "stance",
     "pull_log",
