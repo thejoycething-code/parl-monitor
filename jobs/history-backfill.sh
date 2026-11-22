@@ -97,6 +97,16 @@ else
     --since "${HB_SINCE:-2010-01-01}" --minutes "$HB_CLOCK" || rc=$?
 fi
 
+# A PARTIAL NIGHT IS OK (22 November 2026, Chris: "count partial backfill
+# nights as ok"). Exit 3 is the drain doing its job: what it read is stored,
+# the periods left go to later nights, and its gaps are in the gaps table and
+# the log. Every night read FAILED for that alone, so a red X said nothing.
+# Still failures: a plan that failed (the pool's exit 2), nothing run (1), the
+# job's time limit (tools/mini_run.sh) and a failed publish (below).
+if [ "$rc" = "3" ]; then
+  echo "history backfill: a partial night (periods left for later nights; gaps above and in the gaps table); counted ok"
+  rc=0
+fi
 # The archive before the store; both merge, never clobber. A failed publish
 # is a failure whatever the backfill said.
 python3 tools/raw_state.py --push || rc=1
