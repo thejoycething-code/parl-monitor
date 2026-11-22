@@ -30,6 +30,14 @@ SESSION_JUDGE_PROMPT="$(python3 -c 'import sys; sys.path.insert(0, "tools"); imp
   bash tools/session_judge.sh tools/on_record_check.py "${ON_RECORD_CHECK_MAX:-100}" 25
 crc=$?
 [ "$crc" -eq 0 ] || [ "$crc" -eq 3 ] || rc=1
+# Drafted asks to the top persuadable members on each live bill
+# (tools/target_asks.py; 22 November 2026, Chris: "build 2"). Drafts only,
+# for Chris to approve; Sonnet, since each is a short letter, not a score.
+SESSION_JUDGE_PROMPT="$(python3 -c 'import sys; sys.path.insert(0, "tools"); import target_asks as c; print(c.ASK_PROMPT)')" \
+  CLAUDE_MODEL="${ASK_MODEL:-sonnet}" JUDGE_WORKERS="${ASK_WORKERS:-2}" \
+  bash tools/session_judge.sh tools/target_asks.py "${TARGET_ASK_MAX:-20}" 5
+arc=$?
+[ "$arc" -eq 0 ] || [ "$arc" -eq 3 ] || rc=1
 python3 tools/raw_state.py --push || rc=1
 python3 tools/db_state.py --push || rc=1
 exit $rc

@@ -226,9 +226,19 @@ async function getMemberBrief(store, { key, name }) {
   return ok(rows[0].body);
 }
 
-async function getBillTargets(store, { bill }) {
+async function getBillTargets(store, { bill, asks }) {
+  if (String(bill || '').trim().toLowerCase() === 'outcomes') {
+    const [r] = await store.sql(`select body from _profiles where country = 'uk-targets' and file = 'outcomes.md'`, 1);
+    return ok(r ? r.body : 'No outcomes report yet.');
+  }
+  if (asks) {
+    const aid = /^\d+$/.test(String(bill || '').trim()) ? int(bill, null, 1, 1e9) : null;
+    if (!aid) throw new Error('asks: give the bill id');
+    const [r] = await store.sql(`select body from _profiles where country = 'uk-asks' and file = ${lit(`bill-${aid}.md`)}`, 1);
+    return ok(r ? r.body : `No drafted asks for bill ${aid} yet: they are drafted weekly for the top of each list.`);
+  }
   if (!bill) {
-    const rows = await store.sql(`select file, name from _profiles where country = 'uk-targets' order by name`, 200);
+    const rows = await store.sql(`select file, name from _profiles where country = 'uk-targets' and file like 'bill-%' order by name`, 200);
     return ok([`${rows.length} live bill(s) with a target list. Pass bill (its id or part of its title) for one.\n`,
       table(['Bill id', 'List'], rows.map((r) => [String(r.file).replace(/^bill-|\.md$/g, ''), r.name]))].join('\n'));
   }
@@ -376,9 +386,10 @@ const TOOLS = [
   },
   {
     name: 'get_bill_targets',
-    description: 'The target list for a live bill on the UK board: members of the House it is in now who look persuadable on its issues (ranked, with the reasons) and the allies to mobilise. With no bill, lists the bills that have one.',
+    description: 'The target list for a live bill on the UK board: members of the House it is in now who look persuadable on its issues (ranked, with the reasons and our supporters in their seat) and the allies to mobilise. With no bill, lists the bills that have one. asks: true gives the drafted asks to the top targets (drafts until Chris approves them). bill "outcomes" gives what past lists foretold at the next division.',
     inputSchema: S({
-      bill: { type: 'string', description: 'The bill id, or part of its title.' },
+      bill: { type: 'string', description: 'The bill id, part of its title, or "outcomes".' },
+      asks: { type: 'boolean', description: 'The drafted asks for this bill (by id) instead of the list.' },
     }),
     handler: (store, a) => getBillTargets(store, a),
   },

@@ -1,0 +1,36 @@
+# The campaigns on the other side of our issues, read weekly by
+# tools/opposition_watch.py (Chris, 22 November 2026: "build 4").
+# Each feed is read through src/http.py and the robots guard; an item is kept
+# only when the taxonomy matches it. `names` are what a member would say in
+# Parliament when citing them (matched in mp_events speech excerpts).
+# Probed 22 November 2026. Feeds that answered with no items or not at all,
+# left out until they do: Dignity in Dying and Compassion in Dying (a
+# challenge page, not the feed), BPAS and Doctors for Choice UK (no feed),
+# Mermaids (HTTP 500). Their names are still matched in Parliament.
+orgs:
+  - name: My Death My Decision
+    feed: https://www.mydeath-mydecision.org.uk/feed/
+    names: ["My Death My Decision"]
+  - name: Humanists UK
+    feed: https://humanists.uk/feed/
+    names: ["Humanists UK", "British Humanist Association"]
+  - name: MSI Reproductive Choices UK
+    feed: https://www.msichoices.org.uk/feed/
+    names: ["MSI Reproductive Choices", "Marie Stopes"]
+  - name: Abortion Rights
+    feed: https://www.abortionrights.org.uk/feed/
+    names: ["Abortion Rights"]
+  - name: Stonewall
+    feed: https://www.stonewall.org.uk/rss.xml
+    names: ["Stonewall"]
+  - name: TransActual
+    feed: https://www.transactual.org.uk/feed/
+    names: ["TransActual"]
+  - name: Dignity in Dying
+    names: ["Dignity in Dying"]
+  - name: Compassion in Dying
+    names: ["Compassion in Dying"]
+  - name: BPAS
+    names: ["BPAS", "British Pregnancy Advisory Service"]
+  - name: Mermaids
+    names: ["Mermaids"]

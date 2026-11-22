@@ -100,7 +100,7 @@ class TargetTests(unittest.TestCase):
         lists = mp_brief.target_lists(self.store(), [CHAMBER], TODAY)
         title, md = lists[4157]
         self.assertIn("## Persuadable (1)", md)
-        self.assertIn("| 1 | Sam Swing | Labour | Northtown | 0 / 2 |", md)
+        self.assertIn("| 1 | Sam Swing | Labour | Northtown |  | 0 / 2 |", md)
         self.assertIn("Aye at Second Reading (2025-06-20, against us)", md)
         self.assertIn("## Allies to mobilise (1)", md)
         self.assertIn("| Alex Ally |", md)
@@ -121,7 +121,7 @@ class WriteTests(unittest.TestCase):
             mcp_profiles.gather, mp_brief.attach = orig_g, orig_a
         self.assertEqual(sorted(os.listdir(os.path.join(out, "uk-brief"))),
                          ["mps-101.md", "mps-102.md", "mps-103.md"])
-        self.assertEqual(os.listdir(os.path.join(out, "uk-targets")), ["bill-4157.md"])
+        self.assertEqual(sorted(os.listdir(os.path.join(out, "uk-targets"))), ["bill-4157.md", "outcomes.md"])
         self.assertIn("mps-101.md", os.listdir(os.path.join(out, "uk")))
 
 

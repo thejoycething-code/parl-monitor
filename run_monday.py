@@ -401,6 +401,10 @@ def main():
                         # Pre-fill the Evaluate stage of every closed campaign's brief
                         # that has its petition linked (rulebook section 35).
                         ("brief evaluate", ["tools/brief_evaluate.py", "--due"]),
+                        # Keep this week's target list for every live bill, for
+                        # the next division to mark (22 November 2026, Chris:
+                        # "build 3"; src/target_outcomes.py).
+                        ("target snapshots", ["tools/target_outcomes.py", "--snapshot"]),
                         ("brief sheets", ["tools/publish_briefs_to_drive.py"]),
                         # Flag the week's debates for the evening pack task
                         # (17 Sept 2026): the week-ahead's debate-shaped items on

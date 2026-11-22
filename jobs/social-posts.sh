@@ -28,6 +28,10 @@ python3 tools/social_posts.py "${args[@]}" || rc=1
 # "Add in 5"): Meta's Ad Library API, only once meta_ad_library_token is in
 # config/secrets.yaml; until then one line says so. Never fails the job.
 python3 tools/mp_ads.py || echo "  [gap] mp ads failed; last week's stand"
+# The other side's campaigns: their feeds on our issues, and members naming
+# them in Parliament, DMed to Chris when new (tools/opposition_watch.py;
+# 22 November 2026, Chris: "build 4").
+python3 tools/opposition_watch.py || echo "  [gap] opposition watch failed; next week catches up"
 # The archive before the store; both merge, never clobber.
 python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1
 python3 tools/db_state.py --push || rc=1
