@@ -218,6 +218,8 @@ def write_briefs(out_dir, conn, chambers, today, log=print):
     from src import target_asks
     _replace(os.path.join(out_dir, "uk-asks"), {"bill-{0}.md".format(bid): text
                                                 for bid, text in target_asks.pages(conn, uk).items()})
+    from src import response_drafts
+    _replace(os.path.join(out_dir, "uk-responses"), response_drafts.pages(conn, today))
     log("mcp-profiles uk: {0} briefing(s), {1} target list(s)".format(len(briefs), len(lists)))
     return len(briefs), len(lists)
 

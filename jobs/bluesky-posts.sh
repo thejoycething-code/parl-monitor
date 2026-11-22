@@ -38,6 +38,15 @@ SESSION_JUDGE_PROMPT="$(python3 -c 'import sys; sys.path.insert(0, "tools"); imp
   bash tools/session_judge.sh tools/target_asks.py "${TARGET_ASK_MAX:-20}" 5
 arc=$?
 [ "$arc" -eq 0 ] || [ "$arc" -eq 3 ] || rc=1
+# Drafted responses to open consultations and calls for evidence on our issues
+# (tools/response_drafts.py; 22 November 2026, Chris: "Definitely build 2").
+# Soonest deadline first, a few a week; Chris gets a DM listing the new ones.
+SESSION_JUDGE_PROMPT="$(python3 -c 'import sys; sys.path.insert(0, "tools"); import response_drafts as c; print(c.RESPONSE_PROMPT)')" \
+  CLAUDE_MODEL="${RESPONSE_MODEL:-sonnet}" JUDGE_WORKERS=1 \
+  bash tools/session_judge.sh tools/response_drafts.py "${RESPONSE_DRAFT_MAX:-3}" 1
+drc=$?
+[ "$drc" -eq 0 ] || [ "$drc" -eq 3 ] || rc=1
+python3 tools/response_drafts.py --notify || echo "  [gap] response drafts: the DM step failed"
 python3 tools/raw_state.py --push || rc=1
 python3 tools/db_state.py --push || rc=1
 exit $rc

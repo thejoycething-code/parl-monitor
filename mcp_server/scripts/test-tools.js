@@ -161,6 +161,12 @@ function fakeStore(answers) {
     assert.match((await callTool(s, 'get_bill_targets', { bill: 'outcomes' })).text, /foretold/);
     await assert.rejects(callTool(s, 'get_bill_targets', { bill: 'x', asks: true }), /bill id/);
   });
+  await test('get_response_draft lists the open calls, then gives a draft by key', async () => {
+    const s = fakeStore([[/country = 'uk-responses' and file = 'index\.md'/, [{ body: '# Consultations and calls for evidence on our issues' }]],
+      [/file = 'committee-9370\.md'/, [{ body: '# Border security' }]]]);
+    assert.match((await callTool(s, 'get_response_draft', {})).text, /calls for evidence/);
+    assert.match((await callTool(s, 'get_response_draft', { key: 'committee:9370' })).text, /# Border security/);
+  });
   await test('find_members across countries leaves out briefings and target lists', async () => {
     const s = fakeStore([]);
     await callTool(s, 'find_members', { name: 'bloggs' });

@@ -39,6 +39,12 @@ python3 tools/day_sweep.py "${ARGS[@]}" --dry-run | tee "$LOGS/pending.log"
 python3 tools/day_sweep.py --dm "${ARGS[@]}" 2>&1 | tee "$LOGS/sweep.log"
 rc=$?
 
+# E-petitions on our issues near 100,000 (tools/petition_watch.py; 22 November
+# 2026, Chris: "Build 3"): a DM the morning one is on course or crosses.
+if [ "$SLOT" = morning ]; then
+  python3 tools/petition_watch.py || echo "  [gap] the petition watch failed"
+fi
+
 # Supreme Court backfill, a daily drip on the morning slot until it is done.
 if [ "$SLOT" = morning ] && [ ! -f data/ca-courts-backfill.done ]; then
   python3 tools/ca_courts.py --backfill --since 2010 --limit 150 --budget-seconds 900 2>&1 \
