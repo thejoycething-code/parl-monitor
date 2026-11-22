@@ -87,7 +87,8 @@ def context(bill, person, ops):
                                                                    bill.get("stage") or "stage not recorded", issues),
              "- our position on the bill: {0}".format(
                  {"oppose": "we oppose it", "support": "we support it"}.get(bill.get("side"),
-                                                                            "not stated: ask them to stand with us on " + issues))]
+                                                                            "not stated: ask them to stand with us on " + issues)),
+             "- where the bill applies: " + mp_brief.extent_note(bill.get("extent"))]
     for v in mp_brief.on_this_bill(person, bill["title"])[:4]:
         lines.append("- their vote on this bill: " + v)
     for _w, _k, s in ops[:4]:

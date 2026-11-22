@@ -118,6 +118,29 @@ class PressureMapTests(unittest.TestCase):
         self.assertIn("ask draft", md)
 
 
+class SinnFeinAndExtentTests(unittest.TestCase):
+    def test_sinn_fein_mps_are_left_out_and_counted(self):
+        bill = mp_brief.live_bills(store())[0]
+        sf = dict(SWING_B, key="103", name="Abs Tentionist", party="Sinn Féin", supporters=5000)
+        persuadable, allies = mp_brief.rank(bill, [SWING_A, sf], TODAY)
+        self.assertNotIn("Abs Tentionist", [p["name"] for _s, p, *_ in persuadable + allies])
+        self.assertIn("Sinn Féin's 1 MP(s) are left out", mp_brief.targets(bill, [SWING_A, sf], TODAY))
+
+    def test_extent_comes_from_the_file_then_the_title(self):
+        path = os.path.join(tempfile.mkdtemp(), "e.yaml")
+        with open(path, "w") as fh:
+            fh.write("extent:\n  4157: England and Wales\n")
+        self.assertEqual(mp_brief.bill_extent(4157, TIA, path), "England and Wales")
+        self.assertEqual(mp_brief.bill_extent(4277, "Registration of Stillbirths (England and Wales) Bill", path),
+                         "England and Wales")
+        self.assertIsNone(mp_brief.bill_extent(9, "Health Bill", path))
+        self.assertIn("must not say it would", mp_brief.extent_note("England and Wales"))
+        bill = dict(mp_brief.live_bills(store())[0], extent="England and Wales")
+        self.assertIn("Extends to England and Wales only", mp_brief.targets(bill, [SWING_A], TODAY))
+        self.assertIn("- where the bill applies: Extends to England and Wales only",
+                      "\n".join(target_asks.context(bill, SWING_A, [])))
+
+
 class AskTests(unittest.TestCase):
     def test_round_trip_through_the_queue(self):
         conn = store()

@@ -54,6 +54,8 @@ RULES
   quotation, a figure, a constituent, an event or a position.
 - If our position is "not stated", ask them to stand with us on the issue
   without saying how to vote.
+- Mind where the bill applies (the item says). Never tell a member it would
+  change the law for their constituents if their seat is outside it.
 - Courteous and specific, never threatening, never sarcastic. No claims about
   their motives. Do not mention CitizenGO's internal targeting or this record.
 - British spelling. No em dashes.
