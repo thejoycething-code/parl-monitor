@@ -4409,7 +4409,7 @@
       "sha256": "9ff555d56bb34fc6bc539acec7f2b381b561d61cccc0a024e47ea85d29014846"
     },
     "2026-11-22": {
-      "bytes": 358103387,
+      "bytes": 365508787,
       "feeds": [
         "bills",
         "bo-questions",
@@ -4461,11 +4461,11 @@
         "whatson",
         "wms"
       ],
-      "files": 22786,
-      "parts": 7,
+      "files": 23363,
+      "parts": 8,
       "published_by": "local",
-      "published_utc": "2026-11-22T19:26:16Z",
-      "sha256": "a2e6eebc1ba7382ed68c5eb596e85cbe5d59695741a67375900cf6939db5cc09"
+      "published_utc": "2026-11-22T19:50:29Z",
+      "sha256": "4784277c38f70aa80994641136a4286871390e8aa71ace8936b264cb257b025f"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
