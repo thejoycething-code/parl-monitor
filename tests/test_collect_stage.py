@@ -216,6 +216,21 @@ class WrapperTests(unittest.TestCase):
         self.assertEqual(run("ni-weekly"), "collect-2")
         self.assertEqual(run("history-backfill"), "backfill-1")
 
+        # Two long drains in backfill lanes 1 and 2 (19 November 2026): a
+        # third backfill takes a free lane, not a queue behind one of them.
+        for i in (1, 2):
+            os.makedirs(os.path.join(tmp, "locks", "state-backfill-%d" % i))
+            with open(os.path.join(tmp, "locks", "state-backfill-%d" % i, "pid"), "w") as h:
+                h.write(str(os.getpid()))
+        self.assertEqual(run("gt-diario-backfill"), "backfill-3")
+
+    def test_a_lane_wait_names_the_lane_and_since_when(self):
+        src = self.src()
+        self.assertIn('lanes="${MINI_BACKFILL_LANES:-4}"', src)
+        self.assertIn('holder="$holder (lane $COLLECT_LANE${since:+, since $since})"', src)
+        pause = open(os.path.join(ROOT, "tools", "mini_pause.sh")).read()
+        self.assertIn('LANES_BACKFILL="${MINI_BACKFILL_LANES:-4}"', pause)
+
     def test_a_job_started_inside_a_phase_starts_afresh(self):
         src = self.src()
         self.assertIn('if [ "${COLLECT_FOR:-}" != "$JOB" ] || [ -n "${COLLECT_FRESH:-}" ]; then', src)

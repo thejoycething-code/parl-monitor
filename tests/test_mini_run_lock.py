@@ -259,6 +259,17 @@ class LockQueueTests(unittest.TestCase):
             self.assertEqual(self.finish(p)[0], 0)
         self.assertEqual(self.order(), ["hr-weekly", "us-weekly", "be-weekly"])
 
+    def test_a_lane_wait_names_the_lane_and_since_when(self):
+        # 19 November 2026: "holder: history-backfill" did not say it was a
+        # backfill lane, nor which of two history runs held it.
+        holder = self.start("history-backfill", hold=4)
+        self.until(lambda: self.holder() == "history-backfill", "the holder")
+        late = self.start("gt-diario-backfill", wait=1, extra={"COLLECT_LANE": "backfill-1"})
+        rc, out = self.finish(late)
+        self.assertEqual(rc, 1, out)
+        self.assertRegex(out, r"holder: history-backfill \(lane backfill-1, since \d\d-\d\d:\d\dZ\)\n")
+        self.assertEqual(self.finish(holder)[0], 0)
+
     def test_a_re_exec_keeps_its_place_and_never_queues(self):
         # Step 2's re-exec: the same PID already holds the lock when the new
         # wrapper starts. A later waiter queues meanwhile; the re-exec must go

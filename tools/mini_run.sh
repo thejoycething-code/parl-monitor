@@ -176,7 +176,7 @@ fi
 #   COLLECT: this wrapper again with COLLECT_PHASE=collect, in one of
 #     MINI_COLLECT_LANES (default 2) collect lanes (~/runner/lane-collect-N,
 #     each its own clone and lock; the least busy is taken), or for a
-#     *-backfill one of MINI_BACKFILL_LANES (default 2) of its own
+#     *-backfill one of MINI_BACKFILL_LANES (default 4) of its own
 #     (~/runner/lane-backfill-N), so collectors run side by side, never wait
 #     for writers, and never wait behind a backfill. A backfill in its lane
 #     does not yield (step 2b): it holds no lock anyone else needs. The
@@ -223,10 +223,14 @@ if [ -z "${LOCK_SUFFIX:-}" ] && [ "${MINI_COLLECT:-1}" != 0 ] && [ -z "${JUDGE_P
     case "${COLLECT_PHASE:-}" in
       collect)
         # The least busy collect lane: free first, then the shortest queue.
-        # Backfills have lanes of their own (MINI_BACKFILL_LANES, default 2),
-        # so a scheduled job never waits behind a four-hour backfill.
+        # Backfills have lanes of their own (MINI_BACKFILL_LANES, default 4),
+        # so a scheduled job never waits behind a four-hour backfill. Four,
+        # not two (22 November 2026): on 19 November the nightly history
+        # drain held lane 1 and the Brazil speeches drain lane 2, both for
+        # over three hours, so us-states-ar-backfill and gt-diario-backfill
+        # each queued behind one and gave up at LOCK_WAIT with nothing done.
         case "$JOB" in
-          *-backfill) pool=backfill; lanes="${MINI_BACKFILL_LANES:-2}" ;;
+          *-backfill) pool=backfill; lanes="${MINI_BACKFILL_LANES:-4}" ;;
           *) pool=collect; lanes="${MINI_COLLECT_LANES:-2}" ;;
         esac
         # A re-exec (step 2) already holds its lane: the same PID, the same lane.
@@ -434,6 +438,13 @@ while :; do
   fi
   ahead=$(echo "$live" | sed "/^${TICKET##*/}\$/,\$d" | queue_jobs)
   holder=$(cat "$LOCK/job" 2>/dev/null); holder=${holder:-none}
+  # In a lane, say which lane and since when (22 November 2026): "holder:
+  # history-backfill" read as the writers' lock, and no one could tell which
+  # of two history runs it was.
+  if [ -n "${COLLECT_LANE:-}" ] && [ "$holder" != none ]; then
+    since=$(date -u -r "$LOCK" +%d-%H:%MZ 2>/dev/null)
+    holder="$holder (lane $COLLECT_LANE${since:+, since $since})"
+  fi
   # Say we queued BEFORE deciding to give up: the clock is whole seconds,
   # so a first look that crosses a second boundary could reach LOCK_WAIT
   # and fail with the log never showing the job had queued at all.

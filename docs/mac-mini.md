@@ -972,7 +972,7 @@ same shape as the judges above:
 
 1. **Collect**, outside the writers' lock, in a lane of its own:
    `~/runner/lane-collect-N` (`MINI_COLLECT_LANES`, default 2) for scheduled
-   jobs, `~/runner/lane-backfill-N` (`MINI_BACKFILL_LANES`, default 2) for
+   jobs, `~/runner/lane-backfill-N` (`MINI_BACKFILL_LANES`, default 4) for
    `*-backfill` jobs, so a scheduled job never waits behind a four-hour
    backfill. Each lane is its own clone and lock; the least busy lane is
    taken. The published store is pulled there as a copy and
@@ -1079,8 +1079,14 @@ settings (job_key) while a copy is queued or running, in a lane or under the
 writers' lock, steps aside at once (`already queued or running with the same
 settings (pid N)`). A save never steps aside.
 
-**Two backfill lanes** by default (`MINI_BACKFILL_LANES`), so a hand-run
-backfill does not wait behind the nightly history drain.
+**Four backfill lanes** by default (`MINI_BACKFILL_LANES`), so a hand-run
+backfill does not wait behind the nightly history drain. Two until 22
+November 2026: on 19 November the nightly history drain (lane 1) and the
+Brazil speeches drain (lane 2) each held a lane for over three hours, and
+us-states-ar-backfill and gt-diario-backfill queued behind them and gave up
+at `LOCK_WAIT` (2 h) with nothing collected. A lane wait now names the lane
+and when its holder took it (`holder: history-backfill (lane backfill-1,
+since 19-20:58Z)`). An idle lane costs only its git clone.
 
 **Waiting for a backfill lane (22 November 2026).** On 19 November two
 history-backfill runs held both lanes for four hours; us-states-ar-backfill

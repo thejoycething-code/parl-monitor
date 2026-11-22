@@ -20,7 +20,7 @@ RUNNER="${RUNNER_HOME:-$HOME/runner}"
 LOCKS="$RUNNER/locks"
 PAUSE_PID="$LOCKS/pause.pid"
 LANES_COLLECT="${MINI_COLLECT_LANES:-2}"
-LANES_BACKFILL="${MINI_BACKFILL_LANES:-2}"
+LANES_BACKFILL="${MINI_BACKFILL_LANES:-4}"
 
 locks() {   # every lock a job can hold
   echo "$LOCKS/state"
