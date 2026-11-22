@@ -39,8 +39,9 @@ the store already guarantees the key, so the unique index only cost disk:
 2.9 GB of the 10.4 GB database, with no recorded use (pg_stat_user_indexes).
 Rows in key order put each division's votes in a few adjacent pages, which a
 BRIN index of a few hundred kB finds as fast as a B-tree did; the member
-indexes stay as they were. A big table whose copy still has its old primary
-key is copied again in the new form, MIGRATE_PER_RUN a night, so the one-off
+indexes stay as they were. A big table whose copy has no BRIN index yet (the
+old form, keyed or with its key dropped by hand on 22 November) is copied
+again in the new form, MIGRATE_PER_RUN a night, so the one-off
 rewrite never piles up write-ahead log on the Supabase disk.
 
 Tables the store no longer has are dropped from pm. pm._tables records what
@@ -474,12 +475,14 @@ def record_table(pg, table, rows, fp, cols, sql):
             (table, rows, fp, json.dumps([{"name": c, "type": t} for c, t, _ in cols]), sql))
 
 
-def keyed_tables(pg):
-    """Names of the pm copies that hold a primary key."""
+def brin_tables(pg):
+    """Names of the pm copies that have a BRIN index (the big-table form)."""
     with pg.cursor() as cur:
-        cur.execute("SELECT c.relname FROM pg_constraint k JOIN pg_class c ON c.oid = k.conrelid "
+        cur.execute("SELECT DISTINCT c.relname FROM pg_index x JOIN pg_class i ON i.oid = x.indexrelid "
+                    "JOIN pg_am a ON a.oid = i.relam JOIN pg_class c ON c.oid = x.indrelid "
                     "JOIN pg_namespace n ON n.oid = c.relnamespace "
-                    "WHERE n.nspname = %s AND k.contype = 'p'", (SCHEMA,))
+                    "WHERE n.nspname = %s AND a.amname = 'brin' AND i.relname NOT LIKE 'zz\\_%%'",
+                    (SCHEMA,))
         return {r[0] for r in cur.fetchall()}
 
 
@@ -591,7 +594,7 @@ def sync(dsn, store_path=STORE, only=None):
         pg.execute("SET statement_timeout = 0")
         known = known_fingerprints(pg)
         known_cols = known_columns(pg)
-        keyed = keyed_tables(pg)
+        in_new_form = brin_tables(pg)
         pg.commit()
         migrations = 0
         tables = store_tables(store)
@@ -601,9 +604,9 @@ def sync(dsn, store_path=STORE, only=None):
             t0 = time.time()
             rows, fp = fingerprint(store, table)
             big = rows >= BIG_ROWS
-            # A big copy still in the old keyed form is copied again in the
-            # new one, a few a night (MIGRATE_PER_RUN).
-            migrate = big and table in keyed and migrations < MIGRATE_PER_RUN
+            # A big copy not yet in the new form (no BRIN index) is copied
+            # again in it, a few a night (MIGRATE_PER_RUN).
+            migrate = big and table not in in_new_form and migrations < MIGRATE_PER_RUN
             if known.get(table) == fp and not migrate:
                 kept += 1
                 continue
