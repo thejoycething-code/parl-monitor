@@ -32,6 +32,17 @@ each kind (data/5ca/*.csv) into pm._fiveca, the member profiles
 (profiles/<cc>/*.md) into pm._profiles and the editions (editions/*.md) into
 pm._editions. Each set is reloaded whole when any of its files changed.
 
+BIG TABLES (22 November 2026). A table of BIG_ROWS rows or more (the vote
+tables, us_cosponsors) is copied in its key order and given a BRIN index on
+the key's first column instead of a primary key. The copy is read-only and
+the store already guarantees the key, so the unique index only cost disk:
+2.9 GB of the 10.4 GB database, with no recorded use (pg_stat_user_indexes).
+Rows in key order put each division's votes in a few adjacent pages, which a
+BRIN index of a few hundred kB finds as fast as a B-tree did; the member
+indexes stay as they were. A big table whose copy still has its old primary
+key is copied again in the new form, MIGRATE_PER_RUN a night, so the one-off
+rewrite never piles up write-ahead log on the Supabase disk.
+
 Tables the store no longer has are dropped from pm. pm._tables records what
 each copy held; pm._sync_runs one row per run, for the MCP's freshness line.
 """
@@ -82,6 +93,11 @@ OWN = ("_tables", "_sync_runs", "_fiveca", "_profiles", "_editions")
 #   api_spend         the pipeline's own ledger of paid AI calls
 #   looker_campaigns  CitizenGO's campaign results from Looker (make_briefs.py)
 HIDDEN = ("api_spend", "looker_campaigns")
+# Big tables: copied in key order, BRIN on the key's first column, no primary
+# key (see the module notes).
+BIG_ROWS = 1_000_000
+BRIN_PAGES = 32
+MIGRATE_PER_RUN = 3
 PLACEMENTS = ("++", "+", "0", "-", "--")
 CSV_FIELD_LIMIT = 50 * 1024 * 1024
 
@@ -360,11 +376,43 @@ def edition_rows(directory=EDITIONS_DIR):
                clean(open(path, encoding="utf-8").read()))
 
 
+def key_order_select(conn, table, cols, pk):
+    """SELECT for a big table's whole copy, in key order without a sort: an
+    interned table read straight from its number table in that table's own
+    (WITHOUT ROWID) key order, joined to its dictionary; any other table by
+    ORDER BY its key, which SQLite answers from the key's index."""
+    names = [c for c, _, _ in cols]
+    spec = _interned(conn).get(table)
+    if spec is None:
+        sql = "SELECT {0} FROM {1}".format(", ".join(q(c) for c in names), q(table))
+        return sql + (" ORDER BY " + ", ".join(q(c) for c in pk) if pk else "")
+    kinds = dict(spec.columns)
+    sel, joins = [], []
+    for i, c in enumerate(names):
+        if not kinds.get(c):
+            sel.append("v.{0}".format(q(c)))
+            continue
+        alias = "k{0}".format(i)
+        sel.append("{0}.k".format(alias))
+        joins.append("{0} {1} {2} ON {2}.id = v.{3}".format(
+            "JOIN" if c in spec.pk else "LEFT JOIN", q(spec.keys), alias, q(c)))
+    return "SELECT {0} FROM {1} v {2} ORDER BY {3}".format(
+        ", ".join(sel), q(spec.store), " ".join(joins),
+        ", ".join("v." + q(c) for c in spec.pk))
+
+
+def pk_of(cols):
+    return [c for c, _, k in sorted(cols, key=lambda c: c[2]) if k]
+
+
 # --- the Postgres side -------------------------------------------------------------
 
-def copy_table(pg, store, table, cols):
-    """Load a store table into pm.<table>__load. Returns the row count."""
+def copy_table(pg, store, table, cols, big=False):
+    """Load a store table into pm.<table>__load (a big one in key order).
+    Returns the row count."""
     load = table + LOAD_SUFFIX
+    select = key_order_select(store, table, cols, pk_of(cols)) if big else \
+        "SELECT {0} FROM {1}".format(", ".join(q(c) for c, _, _ in cols), q(table))
     with pg.cursor() as cur:
         cur.execute("DROP TABLE IF EXISTS {0}.{1}".format(SCHEMA, q(load)))
         cur.execute("CREATE TABLE {0}.{1} ({2})".format(
@@ -373,8 +421,7 @@ def copy_table(pg, store, table, cols):
         n = 0
         with cur.copy("COPY {0}.{1} ({2}) FROM STDIN".format(
                 SCHEMA, q(load), ", ".join(q(c) for c, _, _ in cols))) as cp:
-            for row in store.execute("SELECT {0} FROM {1}".format(
-                    ", ".join(q(c) for c, _, _ in cols), q(table))):
+            for row in store.execute(select):
                 if text_cols:
                     row = list(row)
                     for i in text_cols:
@@ -384,12 +431,17 @@ def copy_table(pg, store, table, cols):
     return n
 
 
-def finish_table(pg, table, cols, idx, run_tag):
-    """Key, index and swap pm.<table>__load in for pm.<table>."""
+def finish_table(pg, table, cols, idx, run_tag, big=False):
+    """Key, index and swap pm.<table>__load in for pm.<table>. A big table
+    gets a BRIN index on its key's first column in place of the key."""
     load = table + LOAD_SUFFIX
-    pk = [c for c, _, k in sorted(cols, key=lambda c: c[2]) if k]
+    pk = pk_of(cols)
     with pg.cursor() as cur:
-        if pk:
+        if pk and big:
+            name = "brin_{0}_{1}".format(hashlib.md5(table.encode()).hexdigest()[:12], run_tag)
+            cur.execute("CREATE INDEX {0} ON {1}.{2} USING brin ({3}) WITH (pages_per_range = {4})".format(
+                q(name), SCHEMA, q(load), q(pk[0]), BRIN_PAGES))
+        elif pk:
             # SQLite lets a key hold NULLs and duplicates that Postgres refuses;
             # the copy is still useful without the constraint, so keep it.
             cur.execute("SAVEPOINT pk")
@@ -420,6 +472,15 @@ def record_table(pg, table, rows, fp, cols, sql):
             "rows = excluded.rows, fingerprint = excluded.fingerprint, "
             "columns = excluded.columns, create_sql = excluded.create_sql, synced_at = now()",
             (table, rows, fp, json.dumps([{"name": c, "type": t} for c, t, _ in cols]), sql))
+
+
+def keyed_tables(pg):
+    """Names of the pm copies that hold a primary key."""
+    with pg.cursor() as cur:
+        cur.execute("SELECT c.relname FROM pg_constraint k JOIN pg_class c ON c.oid = k.conrelid "
+                    "JOIN pg_namespace n ON n.oid = c.relnamespace "
+                    "WHERE n.nspname = %s AND k.contype = 'p'", (SCHEMA,))
+        return {r[0] for r in cur.fetchall()}
 
 
 def known_fingerprints(pg):
@@ -530,20 +591,28 @@ def sync(dsn, store_path=STORE, only=None):
         pg.execute("SET statement_timeout = 0")
         known = known_fingerprints(pg)
         known_cols = known_columns(pg)
+        keyed = keyed_tables(pg)
         pg.commit()
+        migrations = 0
         tables = store_tables(store)
         for table in tables:
             if only and table not in only:
                 continue
             t0 = time.time()
             rows, fp = fingerprint(store, table)
-            if known.get(table) == fp:
+            big = rows >= BIG_ROWS
+            # A big copy still in the old keyed form is copied again in the
+            # new one, a few a night (MIGRATE_PER_RUN).
+            migrate = big and table in keyed and migrations < MIGRATE_PER_RUN
+            if known.get(table) == fp and not migrate:
                 kept += 1
                 continue
             cols = columns(store, table)
             if not cols:
                 continue
-            if rows > int(str(known.get(table) or "0:").split(":", 1)[0] or 0) and \
+            if migrate:
+                migrations += 1
+            elif rows > int(str(known.get(table) or "0:").split(":", 1)[0] or 0) and \
                     known_cols.get(table) == [(c, t) for c, t, _ in cols]:
                 try:
                     got = append_rows(pg, store, table, cols, known.get(table))
@@ -561,8 +630,8 @@ def sync(dsn, store_path=STORE, only=None):
                         table, rows - int(str(known.get(table)).split(":", 1)[0]), n, time.time() - t0))
                     continue
                 pg.rollback()
-            n = copy_table(pg, store, table, cols)
-            finish_table(pg, table, cols, indexes(store, table), run_tag)
+            n = copy_table(pg, store, table, cols, big)
+            finish_table(pg, table, cols, indexes(store, table), run_tag, big)
             record_table(pg, table, n, fp, cols, create_sql(store, table))
             pg.commit()
             loaded += 1
