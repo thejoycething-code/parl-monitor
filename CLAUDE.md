@@ -73,7 +73,10 @@ what ran where, what failed, what is overdue, and GitHub's minutes.
   in the CitizenGO vault, config/secrets.yaml.tpl holds `{{ pass://... }}`
   references, and `tools/secrets_from_pass.sh` writes the file (`--check`
   reports drift). Rotate a key in Pass, then rerun it; never hand-edit the
-  generated file. The Mini's secrets.yaml and ~/runner/env are separate.
+  generated file. The Mini works the same way (22 November 2026): tools/mini_secrets.sh
+  rebuilds its secrets.yaml, ~/runner/env and Google key from Pass before every job,
+  logging in with a read-only PAT from its Keychain; never edit ~/runner/env by hand
+  (plain settings go in ~/runner/settings). docs/mac-mini.md, "Secrets from Proton Pass".
 
 **Rules for working with the runner** (they keep the repo under 60 GitHub
 Actions minutes a day, the bar for making it private again):

@@ -37,6 +37,26 @@ export JOB_TIMEOUT
 # at once, and every holder is bounded by its own JOB_TIMEOUT.
 LOCK_WAIT="${LOCK_WAIT:-7200}"
 export PATH="$RUNNER/venv/bin:$HOME/.local/bin:/Library/Frameworks/Python.framework/Versions/3.14/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin"
+# THE SECRETS FROM PROTON PASS (22 November 2026; Chris: "Yes, as proposed").
+# With the marker ~/runner/secrets-from-pass, tools/mini_secrets.sh (the
+# writers' clone's copy) rebuilds config/secrets.yaml, ~/runner/env and the
+# Google key from Pass before anything reads them. A failure keeps the last
+# good files, DMs once a day, and the job carries on: a Proton outage or an
+# expired PAT never stops the Monday publish. No marker: nothing changes.
+if [ -e "$RUNNER/secrets-from-pass" ] && [ -f "$RUNNER/parl-monitor/tools/mini_secrets.sh" ]; then
+  if ! bash "$RUNNER/parl-monitor/tools/mini_secrets.sh"; then
+    day=$(date -u +%Y-%m-%d)
+    if [ "$(cat "$RUNNER/secrets-state/alerted" 2>/dev/null)" != "$day" ]; then
+      echo "$day" > "$RUNNER/secrets-state/alerted"
+      ( cd "$RUNNER/parl-monitor" &&
+        FAILED_WORKFLOW="Mini: secrets from Proton Pass" \
+        FAILED_STEP="refresh before $JOB (running on the last good copy from $(cat "$RUNNER/secrets-state/last-good" 2>/dev/null || echo never))" \
+        FAILED_DETAIL="$(cat "$RUNNER/secrets-state/last-error" 2>/dev/null)" \
+        FAILED_RUN_URL="Mac Mini log: $RUNNER/logs/$JOB.log" \
+        python3 tools/alert_failure.py ) || true
+    fi
+  fi
+fi
 [ -f "$RUNNER/env" ] && . "$RUNNER/env"
 REF="${RUNNER_REF:-main}"
 UPPER=$(echo "$JOB" | tr 'a-z-' 'A-Z_')
