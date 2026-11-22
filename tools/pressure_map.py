@@ -2,6 +2,7 @@
 """CitizenGO supporters per Westminster seat, for the target lists and briefings.
 
     python3 tools/pressure_map.py --import ~/Downloads/supporters.csv
+    python3 tools/pressure_map.py --import ~/Downloads/signatures_*.csv   # several: each person once
     python3 tools/pressure_map.py --import FILE --column "Post Code" --source "CRM, Nov 2026"
     python3 tools/pressure_map.py --counts seats.csv     # already counted: seat,supporters
     python3 tools/pressure_map.py --status
@@ -12,7 +13,11 @@ supporters whose MP is a target.
 
 PRIVACY, which decides the design:
   * The export stays where it is, outside the repo (refused inside it). Only
-    one column is read: the postcode. Names, emails and ids are never read.
+    one column is read for counting: the postcode. Names and ids are never
+    read. The email column is read only to count a person once when they are
+    in several files (or twice in one): each address is reduced to a keyed
+    hash with a key made fresh for the run, held in memory, and dropped at
+    the end. No address is written, printed or sent anywhere.
   * Each distinct postcode is sent once, bare, to postcodes.io's bulk lookup
     (open ONS data; src/robots_guard.DOCUMENTED_APIS), with nothing to say
     whose it is. The replies are not archived (HttpClient.post_json
@@ -47,6 +52,7 @@ API = "https://api.postcodes.io/postcodes"
 BATCH = 100                      # postcodes.io's bulk limit
 MIN_SHOWN = 5
 POSTCODE = re.compile(r"^([A-Z]{1,2}[0-9][A-Z0-9]?)\s*([0-9][A-Z]{2})$")
+EMAILS = ("email", "e-mail", "email address", "email_address", "emailaddress", "mail")
 COLUMNS = ("postcode", "post code", "post_code", "postal code", "postal_code", "zip", "zip code", "zipcode")
 
 
@@ -62,8 +68,14 @@ def norm_seat(name):
     return re.sub(r"[^a-z0-9]+", " ", t.replace("&", " and ")).strip()
 
 
-def read_postcodes(path, column=None):
-    """{postcode: supporters} from one column of a CSV export."""
+def read_postcodes(path, column=None, seen=None, key=None):
+    """{postcode: supporters} from one column of a CSV export.
+
+    With seen (a set) and key, a person whose email is already in seen is not
+    counted again; seen holds only keyed hashes. Returns the counts; when the
+    file has no email column, seen is left untouched and every row counts."""
+    import hashlib
+    import hmac
     counts = {}
     with open(path, newline="", encoding="utf-8-sig") as fh:
         reader = csv.DictReader(fh)
@@ -72,11 +84,32 @@ def read_postcodes(path, column=None):
         if not col:
             raise SystemExit("no postcode column in {0}: give --column (the columns are {1})".format(
                 os.path.basename(path), ", ".join(reader.fieldnames or [])))
+        mail = next((heads[c] for c in EMAILS if c in heads), None) if seen is not None else None
         for row in reader:
             pc = norm_postcode(row.get(col))
-            if pc:
-                counts[pc] = counts.get(pc, 0) + 1
+            if not pc:
+                continue
+            if mail and (row.get(mail) or "").strip():
+                h = hmac.new(key, row[mail].strip().lower().encode("utf-8"), hashlib.sha256).digest()
+                if h in seen:
+                    continue
+                seen.add(h)
+            counts[pc] = counts.get(pc, 0) + 1
     return counts
+
+
+def read_many(paths, column=None):
+    """(counts, files without an email column): every file's postcodes, each person once."""
+    seen, key, counts, no_mail = set(), os.urandom(32), {}, []
+    for path in paths:
+        before = len(seen)
+        got = read_postcodes(path, column, seen, key)
+        if got and len(seen) == before:
+            no_mail.append(os.path.basename(path))
+        for pc, n in got.items():
+            counts[pc] = counts.get(pc, 0) + n
+    seen.clear()
+    return counts, no_mail
 
 
 def lookup(client, postcodes, log=print):
@@ -137,7 +170,8 @@ def inside_repo(path):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     g = ap.add_mutually_exclusive_group(required=True)
-    g.add_argument("--import", dest="export", metavar="CSV", help="a supporter export with a postcode column")
+    g.add_argument("--import", dest="export", metavar="CSV", nargs="+",
+                   help="one or more supporter exports with a postcode column; a person in several counts once")
     g.add_argument("--counts", metavar="CSV", help="already counted: columns seat and supporters")
     g.add_argument("--status", action="store_true")
     ap.add_argument("--column", help="the postcode column's name, if not an obvious one")
@@ -151,13 +185,15 @@ def main(argv=None):
         for seat, k in sorted(got.items(), key=lambda kv: -kv[1])[:10]:
             print("  {0:>7,}  {1}".format(k, seat))
         return 0
-    path = os.path.expanduser(args.export or args.counts)
-    if not os.path.isfile(path):
-        print("no file at {0}: give the path of the CRM export (a .csv), e.g. ~/Downloads/supporters.csv".format(path))
-        return 1
-    if inside_repo(path):
-        print("refused: {0} is inside the repo. Keep supporter exports outside it (they are personal data).".format(path))
-        return 1
+    paths = [os.path.expanduser(p) for p in (args.export or [args.counts])]
+    for path in paths:
+        if not os.path.isfile(path):
+            print("no file at {0}: give the path of the CRM export (a .csv), e.g. ~/Downloads/supporters.csv".format(path))
+            return 1
+        if inside_repo(path):
+            print("refused: {0} is inside the repo. Keep supporter exports outside it (they are personal data).".format(path))
+            return 1
+    path = paths[0]
     if args.counts:
         per_seat = {}
         with open(path, newline="", encoding="utf-8-sig") as fh:
@@ -169,8 +205,12 @@ def main(argv=None):
     else:
         from src import robots_guard
         from src.http import HttpClient
-        counts = read_postcodes(path, args.column)
-        print("{0:,} supporters with a UK postcode, {1:,} distinct postcodes".format(sum(counts.values()), len(counts)))
+        counts, no_mail = read_many(paths, args.column)
+        print("{0:,} supporters with a UK postcode across {1} file(s), {2:,} distinct postcodes".format(
+            sum(counts.values()), len(paths), len(counts)))
+        if no_mail and len(paths) > 1:
+            print("  note: no email column in {0}, so a person there who is also in another file may count "
+                  "twice".format(", ".join(no_mail)))
         client = robots_guard.guard(HttpClient(raw_dir=os.path.join(ROOT, "data", "raw")), FEED)
         per_seat, missed = by_seat(counts, lookup(client, counts))
         del counts
