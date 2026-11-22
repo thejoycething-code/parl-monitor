@@ -118,6 +118,20 @@ PETITION_ALERTS_SQL = """CREATE TABLE IF NOT EXISTS petition_alerts (
   sent_on     TEXT NOT NULL,
   PRIMARY KEY (petition_id, band)
 )"""
+# Drafted responses to open consultations and calls for evidence on our issues
+# (src/response_drafts.py; Chris, 22 November 2026: "Definitely build 2, this
+# will be big for us"). Drafts only: Chris edits and submits.
+RESPONSE_DRAFTS_SQL = """CREATE TABLE IF NOT EXISTS response_drafts (
+  key         TEXT PRIMARY KEY,   -- 'govuk:<base_path>' | 'committee:<business id>'
+  kind        TEXT NOT NULL,      -- 'consultation' | 'evidence'
+  title       TEXT NOT NULL,
+  url         TEXT,
+  closes      TEXT,               -- YYYY-MM-DD; NULL = no deadline given
+  draft       TEXT NOT NULL,
+  status      TEXT NOT NULL DEFAULT 'draft',  -- draft | approved | rejected | submitted | skipped
+  drafted_by  TEXT, drafted_on TEXT NOT NULL,
+  notified_on TEXT, decided_on TEXT
+)"""
 OPPOSITION_ECHOES_SQL = """CREATE TABLE IF NOT EXISTS opposition_echoes (
   -- A member naming one of those organisations in Parliament (a speech,
   -- question or motion held in mp_events): who carries their lines.
@@ -2344,7 +2358,7 @@ CREATE TABLE IF NOT EXISTS sec_leg_runs (
   PRIMARY KEY (cc, source, run_date)
 );
 """
-SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL, SOCIAL_SEEN_SQL, SOCIAL_SCAN_SQL, ON_RECORD_CHECKS_SQL, MP_ADS_SQL, MP_AD_PAGES_SQL, TARGET_ASKS_SQL, TARGET_SNAPSHOTS_SQL, OPPOSITION_ITEMS_SQL, OPPOSITION_ECHOES_SQL, PETITION_ALERTS_SQL)) + ";\n"
+SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL, SOCIAL_SEEN_SQL, SOCIAL_SCAN_SQL, ON_RECORD_CHECKS_SQL, MP_ADS_SQL, MP_AD_PAGES_SQL, TARGET_ASKS_SQL, TARGET_SNAPSHOTS_SQL, OPPOSITION_ITEMS_SQL, OPPOSITION_ECHOES_SQL, PETITION_ALERTS_SQL, RESPONSE_DRAFTS_SQL)) + ";\n"
 
 
 # NOT SENT IS NOT A GAP (22 November 2026, Chris: "Yes, quiet them"). A
@@ -3125,6 +3139,7 @@ TABLES = (
     "opposition_items",
     "opposition_echoes",
     "petition_alerts",
+    "response_drafts",
     "publish_log",
     "stance",
     "pull_log",
