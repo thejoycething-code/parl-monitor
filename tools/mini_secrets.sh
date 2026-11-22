@@ -24,6 +24,8 @@
 # login Keychain (service parl-monitor-pass-pat), read by launchd jobs (SSH
 # logins cannot read the Keychain). A PAT session lasts 2 hours and cannot be
 # locked, so this logs in again whenever `pass-cli info` says it has lapsed.
+# Exit 0 rebuilt or fresh; 1 failed (last good copy kept); 3 skipped over SSH
+# with a good copy under a week old (no DM).
 # The PAT goes to pass-cli through its environment, never its arguments (ps).
 # NEVER prints a secret value.
 set -u
@@ -95,6 +97,16 @@ fi
 if ! pass-cli info >/dev/null 2>&1; then
   pat=$(security find-generic-password -a "$USER" -s "$KEYCHAIN_SERVICE" -w 2>/dev/null) || pat=
   if [ -z "$pat" ]; then
+    # A job started over SSH (the social backfill loop, a hand-run job) cannot
+    # read the Keychain. That is expected, not a fault: with a good copy from
+    # the last SSH_GRACE_DAYS it says so and exits 3, which mini_run.sh logs
+    # without a DM, and last-error is left as it was (22 November 2026, Chris:
+    # "Build ... 5": the daily DM while the backfill ran meant nothing).
+    if [ -n "${SSH_CONNECTION:-}" ] && [ -z "$MODE" ] && [ -f "$STATE/last-good" ] \
+       && [ $(( $(date +%s) - $(mtime "$STATE/last-good") )) -lt $(( ${SSH_GRACE_DAYS:-7} * 86400 )) ]; then
+      say "SSH login: the Keychain is locked; keeping the copy rebuilt $(cat "$STATE/last-good")"
+      exit 3
+    fi
     hint=""; [ -n "${SSH_CONNECTION:-}" ] && hint=" (this is an SSH login, where the Keychain is locked)"
     die "no Proton Pass PAT in the login Keychain (service $KEYCHAIN_SERVICE)$hint"
   fi
