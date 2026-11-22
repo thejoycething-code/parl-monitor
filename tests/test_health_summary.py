@@ -29,6 +29,55 @@ store pulled and verified
 """.splitlines()
 
 
+PHASED = """2026-11-21T20:45:07Z mini_run co-gaceta-backfill (ref main)
+  collecting outside the writers' lock first, then saving under it
+2026-11-21T20:45:07Z mini_run co-gaceta-backfill (ref main)
+  collect phase: lane backfill-1, its own lock
+2026-11-21T20:48:00Z mini_run co-gaceta-backfill collect phase done
+2026-11-21T20:48:01Z mini_run co-gaceta-backfill: save phase (JOB_TIMEOUT 2700s)
+2026-11-21T20:50:08Z mini_run co-gaceta-backfill done
+2026-11-22T05:05:03Z mini_run vote-verdicts-judge (ref main)
+  scoring outside the writers' lock first, then saving under it
+2026-11-22T05:05:03Z mini_run vote-verdicts-judge (ref main)
+  score phase: own clone and lock
+  [gap] queue item refused: be:agenda:1: over 35 words
+2026-11-22T05:30:00Z mini_run vote-verdicts-judge score phase done
+  the wrapper changed; re-running the new one
+2026-11-22T05:30:00Z mini_run vote-verdicts-judge (ref main)
+  [gap] queue item refused: be:agenda:1: over 35 words
+2026-11-22T05:34:34Z mini_run vote-verdicts-judge done
+2026-11-22T00:20:02Z mini_run history-backfill (ref main)
+  collecting outside the writers' lock first, then saving under it
+2026-11-22T00:20:02Z mini_run history-backfill (ref main)
+  collect phase: the job itself: timed out after 15600s (what it did is staged)
+  FAILED at jobs/history-backfill.sh: collect phase: exit 3
+""".splitlines()
+
+
+class PhasedRunTests(unittest.TestCase):
+    """A run split into phases is ONE run (22 November 2026: every collect
+    and judge run read as one "never finished" plus one done)."""
+
+    def test_one_run_per_phased_run(self):
+        runs = hs.mini_runs_full(PHASED)
+        self.assertEqual([(j, o) for j, _s, o, _g in runs], [
+            ("co-gaceta-backfill", "ok"),
+            ("vote-verdicts-judge", "ok"),
+            ("history-backfill", "FAILED at jobs/history-backfill.sh: collect phase: exit 3"),
+        ])
+
+    def test_a_gap_printed_twice_in_a_run_counts_once(self):
+        runs = hs.mini_runs_full(PHASED)
+        self.assertEqual(runs[1][3], ["[gap] queue item refused: be:agenda:1: over 35 words"])
+
+    def test_a_new_start_of_another_job_is_still_a_new_run(self):
+        lines = PHASED[:2] + ["2026-11-21T20:45:09Z mini_run other-job (ref main)",
+                              "2026-11-21T20:46:00Z mini_run other-job done"]
+        runs = hs.mini_runs_full(lines)
+        self.assertEqual([(j, o) for j, _s, o, _g in runs],
+                         [("co-gaceta-backfill", "running"), ("other-job", "ok")])
+
+
 class MiniLogTests(unittest.TestCase):
     def test_runs_and_outcomes(self):
         runs = hs.mini_runs(LOG, SINCE)
