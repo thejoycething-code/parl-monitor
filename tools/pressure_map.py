@@ -4,6 +4,7 @@
     python3 tools/pressure_map.py --import ~/Downloads/supporters.csv
     python3 tools/pressure_map.py --import ~/Downloads/signatures_*.csv   # several: each person once
     python3 tools/pressure_map.py --import FILE --column "Post Code" --source "CRM, Nov 2026"
+    python3 tools/pressure_map.py --import iterable.csv   # an Iterable export with email and geolocations
     python3 tools/pressure_map.py --counts seats.csv     # already counted: seat,supporters
     python3 tools/pressure_map.py --status
 
@@ -18,6 +19,9 @@ PRIVACY, which decides the design:
     in several files (or twice in one): each address is reduced to a keyed
     hash with a key made fresh for the run, held in memory, and dropped at
     the end. No address is written, printed or sent anywhere.
+  * An Iterable export has no postcode column of its own, only geolocations
+    (JSON with city, region and country too). Only its postalCode is read
+    (cell_postcode); the rest of each cell is dropped as the row is read.
   * Each distinct postcode is sent once, bare, to postcodes.io's bulk lookup
     (open ONS data; src/robots_guard.DOCUMENTED_APIS), with nothing to say
     whose it is. The replies are not archived (HttpClient.post_json
@@ -53,7 +57,31 @@ BATCH = 100                      # postcodes.io's bulk limit
 MIN_SHOWN = 5
 POSTCODE = re.compile(r"^([A-Z]{1,2}[0-9][A-Z0-9]?)\s*([0-9][A-Z]{2})$")
 EMAILS = ("email", "e-mail", "email address", "email_address", "emailaddress", "mail")
-COLUMNS = ("postcode", "post code", "post_code", "postal code", "postal_code", "zip", "zip code", "zipcode")
+COLUMNS = ("postcode", "post code", "post_code", "postal code", "postal_code", "zip", "zip code", "zipcode",
+           "geolocations.postalcode", "geolocations")
+GB = {"gb", "uk", "united kingdom", "great britain", "england", "scotland", "wales", "northern ireland"}
+
+
+def cell_postcode(raw):
+    """The postcode in one cell: a plain postcode, or an Iterable geolocations
+    export (JSON, one object or a list), where only postalCode is read: the
+    newest UK entry that holds a valid postcode. City, region and the rest
+    are never kept."""
+    text = (raw or "").strip()
+    if not text.startswith(("[", "{")):
+        return norm_postcode(text)
+    try:
+        got = json.loads(text)
+    except ValueError:
+        return None
+    entries = [g for g in (got if isinstance(got, list) else [got]) if isinstance(g, dict)]
+    found = []
+    for g in entries:
+        pc = norm_postcode(str(g.get("postalCode") or ""))
+        country = str(g.get("country") or "").strip().lower()
+        if pc and (not country or country in GB):
+            found.append((str(g.get("date") or g.get("createdAt") or ""), pc))
+    return max(found)[1] if found else None
 
 
 def norm_postcode(raw):
@@ -86,7 +114,7 @@ def read_postcodes(path, column=None, seen=None, key=None):
                 os.path.basename(path), ", ".join(reader.fieldnames or [])))
         mail = next((heads[c] for c in EMAILS if c in heads), None) if seen is not None else None
         for row in reader:
-            pc = norm_postcode(row.get(col))
+            pc = cell_postcode(row.get(col))
             if not pc:
                 continue
             if mail and (row.get(mail) or "").strip():

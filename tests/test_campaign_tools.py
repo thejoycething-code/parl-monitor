@@ -1,5 +1,6 @@
 """Supporters per seat, drafted asks and target outcomes (Chris, 22 November 2026: "build 1, 2, 3")."""
 import datetime
+import csv
 import json
 import os
 import sqlite3
@@ -55,6 +56,23 @@ class PressureMapTests(unittest.TestCase):
         with open(path, "w") as fh:
             fh.write("Email,Post Code\na@x,SW1A 1AA\nb@x,sw1a1aa\nc@x,\n")
         self.assertEqual(pm.read_postcodes(path), {"SW1A 1AA": 2})
+
+    def test_an_iterable_geolocations_column_gives_only_the_newest_uk_postcode(self):
+        geo = json.dumps([{"city": "Leeds", "country": "GB", "postalCode": "ls1 4ap", "date": "2025-01-01"},
+                          {"city": "Hull", "country": "GB", "postalCode": "HU1 1AA", "date": "2026-03-01"},
+                          {"city": "Paris", "country": "FR", "postalCode": "75001", "date": "2026-09-01"}])
+        self.assertEqual(pm.cell_postcode(geo), "HU1 1AA")
+        self.assertEqual(pm.cell_postcode(json.dumps({"country": "United Kingdom", "postalCode": "M1 1AE"})),
+                         "M1 1AE")
+        self.assertIsNone(pm.cell_postcode(json.dumps([{"country": "FR", "postalCode": "75001"}])))
+        self.assertIsNone(pm.cell_postcode("[not json"))
+        path = os.path.join(tempfile.mkdtemp(), "it.csv")
+        with open(path, "w", newline="") as fh:
+            w = csv.writer(fh)
+            w.writerow(["email", "geolocations"])
+            w.writerow(["a@x.org", geo])
+            w.writerow(["b@x.org", ""])
+        self.assertEqual(pm.read_many([path])[0], {"HU1 1AA": 1})
 
     def test_lookup_sends_bare_postcodes_and_archives_nothing(self):
         calls = []
